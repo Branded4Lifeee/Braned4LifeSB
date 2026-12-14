@@ -6,7 +6,7 @@
   import type { Place } from '../settings.svelte';
 
   import { fromTheme, saveStudy } from '../studies';
-  let { books, go, opened = null, onopen, openStudy }: { books: Book[]; go: (p: Place) => void; opened?: string | null; onopen: (k: string | null) => void; openStudy?: (id: string) => void } = $props();
+  let { books, go, opened = null, onopen, follow: followNow = false, openStudy }: { books: Book[]; go: (p: Place) => void; opened?: string | null; onopen: (k: string | null) => void; follow?: boolean; openStudy?: (id: string) => void } = $props();
   async function makeStudy() {
     if (!topic || !openStudy) return;
     const s = await saveStudy(fromTheme(topic[1], steps));
@@ -86,6 +86,14 @@
   });
   $effect(() => {
     if (!topic) following = false;
+  });
+  // Opened from a study pack: start following as soon as the passages are in.
+  let followedFor: string | null = null;
+  $effect(() => {
+    if (followNow && topic && steps.length && followedFor !== opened) {
+      followedFor = opened;
+      follow();
+    }
   });
   function onkey(e: KeyboardEvent) {
     if (!following || (e.target as HTMLElement)?.closest('input, textarea')) return;
