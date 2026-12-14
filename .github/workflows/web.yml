@@ -98,5 +98,5 @@ jobs:
               npx wrangler versions upload -c wrangler.preview.jsonc --preview-alias "$alias" | tee publish.log
             fi
           fi
-          url=$(grep -oE 'https://[a-zA-Z0-9.-]+\.workers\.dev' publish.log | tail -1)
+          url=$(grep -oE 'https://[a-zA-Z0-9.-]+\.workers\.dev' publish.log | tail -1 || true)
           echo "### Published: $url" >> "$GITHUB_STEP_SUMMARY"
