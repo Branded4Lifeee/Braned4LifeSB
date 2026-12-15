@@ -72,8 +72,26 @@ class MarkBar extends StatelessWidget {
           fit: BoxFit.scaleDown,
           child: Row(mainAxisSize: MainAxisSize.min, children: buttons),
         );
+        Future<void> writeNote() async {
+          final written = await showDialog<(String, String)>(
+            context: context,
+            builder: (_) => _NoteDialog(
+              note: mark.note,
+              folder: mark.folder,
+              folders: userData.folders(),
+            ),
+          );
+          if (written case (final note, final folder)) {
+            save(note: note.trim(), folder: folder.trim());
+          }
+        }
+
+        void copy() => Clipboard.setData(ClipboardData(text: quote));
         return Column(
+          mainAxisSize: MainAxisSize.min,
           children: [
+            // The colours first, then the four things most often done, then
+            // the rest as small icons.
             row([
               for (var index = 0; index < highlightColors.length; index++)
                 IconButton(
@@ -84,44 +102,59 @@ class MarkBar extends StatelessWidget {
                   ),
                   onPressed: () => save(highlight: index),
                 ),
-              IconButton(
-                tooltip: mark.bookmarked ? t('Remove bookmark') : t('Bookmark'),
-                icon: Icon(
-                  mark.bookmarked ? Icons.bookmark : Icons.bookmark_border,
-                ),
-                onPressed: () => save(bookmarked: !mark.bookmarked),
-              ),
-              IconButton(
-                tooltip: t('Note'),
-                icon: Icon(
-                  mark.note.isEmpty ? Icons.note_add_outlined : Icons.note,
-                ),
-                onPressed: () async {
-                  final written = await showDialog<(String, String)>(
-                    context: context,
-                    builder: (_) => _NoteDialog(
-                      note: mark.note,
-                      folder: mark.folder,
-                      folders: userData.folders(),
-                    ),
-                  );
-                  if (written case (final note, final folder)) {
-                    save(note: note.trim(), folder: folder.trim());
-                  }
-                },
-              ),
             ]),
-            row([
-              IconButton(
-                tooltip: t('Add to a list'),
-                icon: const Icon(Icons.playlist_add),
-                onPressed: () => showAddToList(
-                  context,
-                  userData,
-                  ListItem(passage.book, passage.chapter, passage.verse!),
-                  quote.split('\n— ').last,
-                ),
+            Padding(
+              padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
+              child: Row(
+                children: [
+                  _Big(
+                    tooltip: t('Note'),
+                    label: t('Note'),
+                    icon: mark.note.isEmpty
+                        ? Icons.note_add_outlined
+                        : Icons.note,
+                    onTap: writeNote,
+                  ),
+                  if (device != null)
+                    _Big(
+                      tooltip: t('Share verse'),
+                      label: t('Share'),
+                      icon: Icons.share_outlined,
+                      onTap: () => device.share(quote),
+                    )
+                  else
+                    _Big(
+                      tooltip: t('Copy verse'),
+                      label: t('Copy'),
+                      icon: Icons.copy,
+                      onTap: copy,
+                    ),
+                  _Big(
+                    tooltip: mark.bookmarked
+                        ? t('Remove bookmark')
+                        : t('Bookmark'),
+                    label: t('Bookmark'),
+                    icon: mark.bookmarked
+                        ? Icons.bookmark
+                        : Icons.bookmark_border,
+                    lit: mark.bookmarked,
+                    onTap: () => save(bookmarked: !mark.bookmarked),
+                  ),
+                  _Big(
+                    tooltip: t('Add to a list'),
+                    label: t('List'),
+                    icon: Icons.playlist_add,
+                    onTap: () => showAddToList(
+                      context,
+                      userData,
+                      ListItem(passage.book, passage.chapter, passage.verse!),
+                      quote.split('\n— ').last,
+                    ),
+                  ),
+                ],
               ),
+            ),
+            row([
               IconButton(
                 tooltip: userData.isLearning(passage)
                     ? t('Stop learning this verse')
@@ -149,17 +182,13 @@ class MarkBar extends StatelessWidget {
                   }
                 },
               ),
-              IconButton(
-                tooltip: t('Copy verse'),
-                icon: const Icon(Icons.copy),
-                onPressed: () => Clipboard.setData(ClipboardData(text: quote)),
-              ),
-              if (device != null) ...[
+              if (device != null)
                 IconButton(
-                  tooltip: t('Share verse'),
-                  icon: const Icon(Icons.share),
-                  onPressed: () => device.share(quote),
+                  tooltip: t('Copy verse'),
+                  icon: const Icon(Icons.copy),
+                  onPressed: copy,
                 ),
+              if (device != null)
                 IconButton(
                   tooltip: t('Share as a picture'),
                   icon: const Icon(Icons.image_outlined),
@@ -178,11 +207,67 @@ class MarkBar extends StatelessWidget {
                     );
                   },
                 ),
-              ],
             ]),
           ],
         );
       },
+    );
+  }
+}
+
+/// One of the four large buttons: an icon over its name.
+class _Big extends StatelessWidget {
+  const _Big({
+    required this.tooltip,
+    required this.label,
+    required this.icon,
+    required this.onTap,
+    this.lit = false,
+  });
+
+  final String tooltip;
+  final String label;
+  final IconData icon;
+  final VoidCallback onTap;
+  final bool lit;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Expanded(
+      child: Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 4),
+        child: Tooltip(
+          message: tooltip,
+          child: Material(
+            color: lit ? scheme.primaryContainer : scheme.surfaceContainerHigh,
+            borderRadius: BorderRadius.circular(14),
+            child: InkWell(
+              borderRadius: BorderRadius.circular(14),
+              onTap: onTap,
+              child: Padding(
+                padding: const EdgeInsets.symmetric(vertical: 10),
+                child: Column(
+                  mainAxisSize: MainAxisSize.min,
+                  children: [
+                    Icon(icon, color: scheme.primary),
+                    const SizedBox(height: 4),
+                    MediaQuery.withClampedTextScaling(
+                      maxScaleFactor: 1.3,
+                      child: Text(
+                        label,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(fontSize: 12.5),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
     );
   }
 }
