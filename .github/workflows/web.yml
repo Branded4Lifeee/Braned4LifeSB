@@ -58,14 +58,34 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Let Android open branded4life.net links in the app
+        # The SHA-256 of the app's signing key (notes/SIGNING.md), served at
+        # /.well-known/assetlinks.json and used as the app's passkey origin.
+        # Without the key's secrets nothing changes.
+        if: github.event_name != 'pull_request'
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE" ]; then
+            echo "::notice::No Android signing key set, so links open on the website only."
+            exit 0
+          fi
+          echo "$KEYSTORE" | base64 --decode > "$RUNNER_TEMP/app.keystore"
+          fp=$(keytool -list -v -keystore "$RUNNER_TEMP/app.keystore" -alias gecko -storepass:env KEYSTORE_PASSWORD | sed -n 's/^[[:space:]]*SHA256: *//p' | head -1)
+          rm "$RUNNER_TEMP/app.keystore"
+          if ! echo "$fp" | grep -qE '^([0-9A-F]{2}:){31}[0-9A-F]{2}$'; then
+            echo "::warning::Could not read the signing key's fingerprint."
+            exit 0
+          fi
+          echo "export const APP_CERTS: string[] = ['$fp'];" > worker/app-cert.ts
+
       - name: Publish
         if: github.event_name != 'pull_request'
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           BRANCH: ${{ github.ref_name }}
-          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
-          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
             echo "::notice::Cloudflare secrets are not set yet, so nothing was published. See notes/WEB_NOTES.md."
@@ -85,15 +105,7 @@ jobs:
             tail -n 8 d1-list.log
             echo "::notice::The accounts database could not be made. Give the Cloudflare API token the permission D1: Edit (see notes/WEB_NOTES.md), then run this again."
           fi
-          # The Android app's signing certificate, so passkeys work in the app
-          # (/.well-known/assetlinks.json and the app's passkey origin).
           vars=()
-          if [ -n "$KEYSTORE" ]; then
-            echo "$KEYSTORE" | base64 --decode > "$RUNNER_TEMP/app.keystore"
-            fp=$(keytool -list -v -keystore "$RUNNER_TEMP/app.keystore" -alias gecko -storepass "$KEYSTORE_PASSWORD" 2>/dev/null | sed -n 's/^.*SHA256: *//p' | head -n 1 || true)
-            rm -f "$RUNNER_TEMP/app.keystore"
-            if [ -n "$fp" ]; then vars=(--var "ANDROID_CERT_SHA256:$fp"); else echo "::warning::Could not read the app's signing certificate; passkeys will not work in the app."; fi
-          fi
           if [ "$BRANCH" = "main" ] || ! npx wrangler deployments list >/dev/null 2>&1; then
             # main, or the very first publish (a preview needs the site to exist).
             npx wrangler deploy "${vars[@]}" | tee publish.log

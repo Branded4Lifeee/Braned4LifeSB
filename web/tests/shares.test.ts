@@ -28,6 +28,8 @@ describe('share links', () => {
     expect(checkedShare({ ...study, title: ' ' })).toBe('A share needs a title.');
     expect(checkedShare({ ...study, body: null })).toBe('That share is empty.');
     expect(typeof checkedShare({ kind: 'friend', title: 'Read with me', body: { book: 43, chapter: 3 } })).toBe('object');
+    // Reading lists, notes and plans: the study file, as the app and site send it.
+    for (const kind of ['list', 'notes', 'plan']) expect(typeof checkedShare({ kind, title: 'Comfort', body: { geckoStudy: 1, kind, title: 'Comfort', entries: [['PSA', 23, 0]] } })).toBe('object');
     // A reading code must never be sent with a friend share.
     expect(checkedShare({ kind: 'friend', title: 'Read with me', body: { book: 43, chapter: 3, code: 'ABCD-EFGH-JKMN' } })).toBe('A friend share holds only a place.');
   });

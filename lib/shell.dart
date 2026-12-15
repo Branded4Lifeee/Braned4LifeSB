@@ -1,7 +1,10 @@
 import 'account/account_service.dart';
 import 'together/together.dart';
 import 'share/share_links.dart';
-import 'study/studies_screen.dart';
+import 'study/share_study.dart' show offerStudy, openSharedLink;
+import 'data/study_share.dart' show readStudy, studyCodeStart;
+import 'plans/group_plans.dart' show groupIdInLink;
+import 'plans_screen.dart' show openGroupLink;
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -419,7 +422,29 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
       case WidgetOpen.search:
         _search();
       case WidgetOpen.shared:
-        // A branded4life.net/s/ link: a study to follow, or a friend's chapter.
+        // A branded4life.net group plan link.
+        if (groupIdInLink(target.text!) case final id?) {
+          _show(_today);
+          openGroupLink(context, widget.settings, id);
+          return;
+        }
+        // An old gecko-study: code still opens: it is offered to add.
+        if (target.text!.contains(studyCodeStart)) {
+          try {
+            final found = readStudy(widget.repository, target.text!);
+            offerStudy(
+              context,
+              userData: widget.userData,
+              settings: widget.settings,
+              found: found,
+            );
+            return;
+          } on FormatException {
+            // Not a whole code: looked for as words below.
+          }
+        }
+        // A branded4life.net/s/ link: a study to follow, a reading list, notes
+        // or a plan, or a friend's chapter.
         if (shareIdFrom(target.text!) case final id?) {
           // A friend's link also carries the reading code after the #.
           if (roomCodeFrom(target.text!) case final code?) {
@@ -441,14 +466,12 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
   }
 
   Future<void> _openShare(String id) async {
-    final picked = await Navigator.of(context).push<Passage>(
-      MaterialPageRoute(
-        builder: (_) => SharedLinkScreen(
-          repository: widget.repository,
-          settings: widget.settings,
-          id: id,
-        ),
-      ),
+    final picked = await openSharedLink(
+      context,
+      repository: widget.repository,
+      userData: widget.userData,
+      settings: widget.settings,
+      id: id,
     );
     if (picked != null && mounted) _read(picked);
   }
