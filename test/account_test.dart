@@ -25,23 +25,44 @@ class FakeAccounts implements AccountServer {
   final passkeys = <String>{};
   final sessions = <String>{};
   final wraps = <String, ({String locked, String check})>{};
+  final emails = <String, String>{}; // code id -> address
+  String? email;
+  var emailReady = true;
   final sent = <Object?>[];
   var _n = 0;
 
   Map<String, dynamic> _me(String token) => {
-    'account': {'id': 'u1', 'name': 'Ruth', 'colour': 2, 'created': 0},
+    'account': {
+      'id': 'u1',
+      'name': 'Ruth',
+      'colour': 2,
+      'created': 0,
+      'email': email,
+    },
     'syncLinked': wraps.isNotEmpty,
     'passkeys': [
-      for (final p in passkeys) {'id': p, 'label': 'Android app', 'created': 0, 'used': 0},
+      for (final p in passkeys)
+        {'id': p, 'label': 'Android app', 'created': 0, 'used': 0},
     ],
     'sessions': [
-      {'id': 's', 'label': 'Android app', 'created': 0, 'seen': 0, 'current': true},
+      {
+        'id': 's',
+        'label': 'Android app',
+        'created': 0,
+        'seen': 0,
+        'current': true,
+      },
     ],
     'token': token,
   };
 
   @override
-  Future<AccountReply> call(String method, String path, {String? token, Object? body}) async {
+  Future<AccountReply> call(
+    String method,
+    String path, {
+    String? token,
+    Object? body,
+  }) async {
     sent.add(body);
     final b = (body as Map?)?.cast<String, dynamic>() ?? {};
     final options = {
@@ -54,6 +75,34 @@ class FakeAccounts implements AccountServer {
       },
     };
     switch ((method, path)) {
+      case ('GET', '/email'):
+        return (status: 200, body: <String, dynamic>{'ready': emailReady});
+      case ('POST', '/email/start'):
+        final id = 'e${_n++}';
+        emails[id] = b['email'] as String;
+        return (status: 200, body: <String, dynamic>{'id': id});
+      case ('POST', '/email/verify'):
+        final address = emails[b['id']];
+        if (address == null || b['code'] != '123456') {
+          return (
+            status: 400,
+            body: <String, dynamic>{
+              'error': 'That code is not right. Check it and try again.',
+            },
+          );
+        }
+        if (sessions.contains(token)) {
+          email = address;
+          return (status: 200, body: _me(token!));
+        }
+        if (email != address) {
+          if (b['name'] == null)
+            return (status: 200, body: <String, dynamic>{'needName': true});
+          email = address;
+        }
+        final t = 'token${_n++}';
+        sessions.add(t);
+        return (status: 200, body: _me(t));
       case ('POST', '/register/options') || ('POST', '/login/options'):
         return (status: 200, body: {'id': 'ch', 'options': options});
       case ('POST', '/register/verify'):
@@ -71,7 +120,8 @@ class FakeAccounts implements AccountServer {
         sessions.add(t);
         return (status: 200, body: _me(t));
     }
-    if (!sessions.contains(token)) return (status: 401, body: <String, dynamic>{});
+    if (!sessions.contains(token))
+      return (status: 401, body: <String, dynamic>{});
     switch ((method, path)) {
       case ('GET', ''):
         return (status: 200, body: _me(token!));
@@ -91,7 +141,10 @@ class FakeAccounts implements AccountServer {
       case ('PUT', '/sync'):
         final check = b['check'] as String;
         wraps.removeWhere((_, w) => w.check != check);
-        wraps[b['passkey'] as String] = (locked: b['locked'] as String, check: check);
+        wraps[b['passkey'] as String] = (
+          locked: b['locked'] as String,
+          check: check,
+        );
         return (status: 200, body: <String, dynamic>{});
       case ('DELETE', '/sync'):
         wraps.clear();
@@ -129,7 +182,9 @@ class FakePasskeys implements PasskeyDevice {
   Future<String> create(String requestJson) async {
     requests.add(jsonDecode(requestJson) as Map<String, dynamic>);
     final id = 'key${secrets.length}';
-    secrets[id] = Uint8List.fromList(List.generate(32, (i) => i * 7 + secrets.length));
+    secrets[id] = Uint8List.fromList(
+      List.generate(32, (i) => i * 7 + secrets.length),
+    );
     use = id;
     return jsonEncode(_answer(id));
   }
@@ -146,12 +201,25 @@ void main() {
     final secret = Uint8List.fromList(List.generate(32, (i) => i + 1));
 
     test('asks passkeys for the same input as the website', () {
-      expect(prfSalt, b64url(sha256.convert(utf8.encode('branded4life account sync v1')).bytes));
+      expect(
+        prfSalt,
+        b64url(
+          sha256.convert(utf8.encode('branded4life account sync v1')).bytes,
+        ),
+      );
     });
 
     test('opens what the website locked, and locks it the same way', () {
       expect(unlockCode(secret, 'cred-123', webLocked), webCode);
-      expect(lockCode(secret, 'cred-123', webCode, iv: Uint8List.fromList(List.generate(12, (i) => i))), webLocked);
+      expect(
+        lockCode(
+          secret,
+          'cred-123',
+          webCode,
+          iv: Uint8List.fromList(List.generate(12, (i) => i)),
+        ),
+        webLocked,
+      );
       expect(unlockCode(secret, 'cred-999', webLocked), isNull);
       expect(unlockCode(Uint8List(32), 'cred-123', webLocked), isNull);
       expect(unlockCode(secret, 'cred-123', 'garbage'), isNull);
@@ -179,7 +247,12 @@ void main() {
       sync = Sync(userData: userData, settings: settings, server: FakeServer());
       accounts = FakeAccounts();
       keys = FakePasskeys();
-      account = Account(settings: settings, sync: sync, server: accounts, passkeys: keys);
+      account = Account(
+        settings: settings,
+        sync: sync,
+        server: accounts,
+        passkeys: keys,
+      );
     });
     tearDown(() {
       account.dispose();
@@ -197,8 +270,14 @@ void main() {
       expect(wrap.locked, isNot(contains(sync.code.substring(0, 5))));
       expect(unlockCode(keys.secrets['key0']!, 'key0', wrap.locked), sync.code);
       // The passkey was asked for its secret, and the secret was never sent.
-      expect(keys.requests.first['extensions']['prf']['eval']['first'], prfSalt);
-      expect(jsonEncode(accounts.sent), isNot(contains(b64url(keys.secrets['key0']!))));
+      expect(
+        keys.requests.first['extensions']['prf']['eval']['first'],
+        prfSalt,
+      );
+      expect(
+        jsonEncode(accounts.sent),
+        isNot(contains(b64url(keys.secrets['key0']!))),
+      );
     });
 
     test('signing in again brings sync back by itself', () async {
@@ -254,6 +333,78 @@ void main() {
       await account.load();
       expect(account.status, AccountStatus.signedOut);
       expect(accounts.sent, isEmpty);
+    });
+  });
+
+  group('email codes', () {
+    late UserData userData;
+    late Settings settings;
+    late Sync sync;
+    late FakeAccounts accounts;
+    late Account account;
+
+    setUp(() async {
+      SharedPreferences.setMockInitialValues({});
+      settings = Settings(await SharedPreferences.getInstance());
+      userData = UserData(sqlite3.openInMemory());
+      sync = Sync(userData: userData, settings: settings, server: FakeServer());
+      accounts = FakeAccounts();
+      account = Account(
+        settings: settings,
+        sync: sync,
+        server: accounts,
+        passkeys: FakePasskeys(),
+      );
+    });
+    tearDown(() {
+      account.dispose();
+      sync.dispose();
+      userData.close();
+    });
+
+    test('knows whether the site can send codes', () async {
+      await account.loadEmailReady();
+      expect(account.emailReady, isTrue);
+      accounts.emailReady = false;
+      await account.loadEmailReady();
+      expect(account.emailReady, isFalse);
+    });
+
+    test(
+      'makes an account with a code, then signs in with a new one',
+      () async {
+        final id = await account.sendEmailCode('ruth@example.com');
+        expect(accounts.sent.last, containsPair('lang', 'en'));
+        await expectLater(
+          account.signInWithCode(id, '000000'),
+          throwsA(isA<AccountException>()),
+        );
+        expect(await account.signInWithCode(id, '123456'), isFalse);
+        expect(account.signedIn, isFalse);
+        expect(
+          await account.signInWithCode(id, '123456', name: 'Ruth', adult: true),
+          isTrue,
+        );
+        expect(account.signedIn, isTrue);
+        expect(account.info!.email, 'ruth@example.com');
+        expect(settings.accountToken, isNotEmpty);
+        // No passkey secret, so sync waits for the reader.
+        expect(sync.on, isFalse);
+        expect(account.syncState, AccountSync.off);
+
+        await account.signOut();
+        final again = await account.sendEmailCode('ruth@example.com');
+        expect(await account.signInWithCode(again, '123456'), isTrue);
+        expect(account.signedIn, isTrue);
+      },
+    );
+
+    test('adds an address to a passkey account', () async {
+      await account.signUp('Ruth');
+      expect(account.info!.email, isNull);
+      final id = await account.sendEmailCode('ruth@example.com');
+      await account.addEmail(id, '123456');
+      expect(account.info!.email, 'ruth@example.com');
     });
   });
 }
