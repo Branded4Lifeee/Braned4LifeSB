@@ -2,6 +2,7 @@
   import { siege, openSiege } from './siege/siege.svelte';
   import { t as tr } from './i18n/index.svelte';
   import { flushSync } from 'svelte';
+  import { newLook } from './preview';
   import { chapter as loadChapter, translated, warm, direction, engravings, skipped as loadSkipped, TRANSLATIONS, TRANSLATION_LANG, HeldError, type Book, type Verse, type Engraving, type Skipped } from './data';
   import { lines, letter, indent } from './layout';
   import ArtBlock from './ArtBlock.svelte';
@@ -367,6 +368,7 @@
   {#if error}
     <p class="error" role="alert">{error}</p>
   {:else if shown}
+    {#if newLook}<div class="progress" aria-hidden="true"></div>{/if}
     <article aria-labelledby="chapter-title">
       <h1 id="chapter-title">
         <span class="book">{books.find((b) => b.id === shown!.book)?.name}</span>
@@ -410,6 +412,7 @@
           class:gap={!focus && v.setting?.g && !v.heading}
           class:poem
           class:picked={selected === i}
+          class:opening={newLook && !focus && verses.findIndex((x) => x.label !== '0') === i}
           class:speaking={speakingHere && listen.ord === i}
           style:--fill={speakingHere && listen.ord === i ? listen.fill : undefined}
           data-h={m?.highlight ?? undefined}
@@ -738,11 +741,8 @@
   }
   /* New look: the chosen verse is lit like a candle, not boxed. */
   :global(html[data-look='new']) .verse.picked {
-    box-shadow:
-      inset 3px 0 0 color-mix(in srgb, var(--accent) 85%, transparent),
-      0 0 0 1px color-mix(in srgb, var(--accent) 22%, transparent),
-      0 10px 30px -14px color-mix(in srgb, var(--accent) 45%, transparent);
-    background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 13%, transparent), color-mix(in srgb, var(--accent) 4%, transparent));
+    box-shadow: 0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent);
+    background: color-mix(in srgb, var(--accent) 10%, transparent);
     transition: background-color var(--dur-2) var(--ease-out), box-shadow var(--dur-2) var(--ease-out);
     padding-inline: 12px;
     margin-inline: -12px;
@@ -961,6 +961,158 @@
   @keyframes shimmer {
     to {
       background-position: -200% 0;
+    }
+  }
+  /* ---- New look, in depth: the chapter opens like a title card in a film.
+     A huge gilded number surfaces out of a glow, the rule draws itself, the
+     first letter is a gold drop cap, section headings sit between two rules,
+     verses surface as you scroll, and a lit thread at the top shows how far
+     through the chapter you are. */
+  .progress {
+    display: none;
+  }
+  @supports (animation-timeline: scroll()) {
+    :global(html[data-look='new']) .progress {
+      display: block;
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 2px;
+      z-index: 11;
+      transform-origin: 0 50%;
+      background: linear-gradient(90deg, color-mix(in srgb, var(--glow) 60%, transparent), var(--accent));
+      animation: progress linear both;
+      animation-timeline: scroll(root);
+    }
+  }
+  @keyframes progress {
+    from {
+      transform: scaleX(0);
+    }
+    to {
+      transform: scaleX(1);
+    }
+  }
+  :global(html[data-look='new']) h1 {
+    position: relative;
+    margin: var(--space-7) 0 var(--space-6);
+    isolation: isolate;
+  }
+  :global(html[data-look='new']) h1::before {
+    content: '';
+    position: absolute;
+    left: 50%;
+    top: 58%;
+    width: min(420px, 90vw);
+    aspect-ratio: 1;
+    translate: -50% -50%;
+    z-index: -1;
+    background: radial-gradient(circle, color-mix(in srgb, var(--glow) 30%, transparent), transparent 60%);
+    animation: candle 5s ease-in-out infinite alternate;
+    pointer-events: none;
+  }
+  @keyframes candle {
+    from {
+      opacity: 0.65;
+      scale: 0.94;
+    }
+    to {
+      opacity: 1;
+      scale: 1.05;
+    }
+  }
+  :global(html[data-look='new']) h1 .book {
+    animation: spread 1.2s cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  @keyframes spread {
+    from {
+      letter-spacing: 0.9em;
+      opacity: 0;
+      filter: blur(6px);
+    }
+  }
+  :global(html[data-look='new']) h1 .number {
+    display: inline-block;
+    font-size: clamp(6rem, 34vw, 11rem);
+    line-height: 0.9;
+    letter-spacing: -0.04em;
+    color: var(--text);
+    animation: emerge 1.4s cubic-bezier(0.22, 1, 0.36, 1) 120ms both;
+  }
+  @keyframes emerge {
+    from {
+      opacity: 0;
+      transform: scale(1.25) translateY(10px);
+      filter: blur(18px);
+    }
+  }
+  :global(html[data-look='new']) h1::after {
+    width: 120px;
+    height: 1.5px;
+    animation: draw 1.4s cubic-bezier(0.22, 1, 0.36, 1) 500ms both;
+  }
+  @keyframes draw {
+    from {
+      width: 0;
+      opacity: 0;
+    }
+  }
+  :global(html[data-look='new']) .opening p.line:first-of-type::first-letter {
+    float: left;
+    font-family: var(--heading-font), serif;
+    font-size: 3.7em;
+    line-height: 0.82;
+    margin: 0.06em 0.1em 0 0;
+    color: var(--accent);
+  }
+  :global(html[data-look='new']) .opening .num {
+    display: none;
+  }
+  :global(html[data-look='new']) .heading {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    font-size: 1.15rem;
+    margin: var(--space-7) 0 var(--space-4);
+  }
+  :global(html[data-look='new']) .heading::before,
+  :global(html[data-look='new']) .heading::after {
+    content: '';
+    flex: 1;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, color-mix(in srgb, var(--accent) 55%, transparent));
+  }
+  :global(html[data-look='new']) .heading::after {
+    background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 55%, transparent), transparent);
+  }
+  :global(html[data-look='new']) .num {
+    color: color-mix(in srgb, var(--accent) 80%, transparent);
+    font-weight: 600;
+  }
+  @supports (animation-timeline: view()) {
+    :global(html[data-look='new']) .verse,
+    :global(html[data-look='new']) .heading {
+      animation: verse-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 35%;
+    }
+  }
+  @keyframes verse-in {
+    from {
+      opacity: 0.35;
+      transform: translateY(8px);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :global(html[data-look='new']) h1::before,
+    :global(html[data-look='new']) h1 .book,
+    :global(html[data-look='new']) h1 .number,
+    :global(html[data-look='new']) h1::after,
+    :global(html[data-look='new']) .verse,
+    :global(html[data-look='new']) .heading,
+    :global(html[data-look='new']) .progress {
+      animation: none;
     }
   }
 </style>

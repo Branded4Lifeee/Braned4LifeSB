@@ -369,33 +369,18 @@
       inset 0 1px 0 color-mix(in srgb, var(--accent) 45%, transparent),
       0 30px 80px -20px color-mix(in srgb, var(--glow) 40%, transparent),
       var(--elev-3);
-    animation: arrive 520ms cubic-bezier(0.2, 1.2, 0.35, 1);
-  }
-  .panel :global([role='option']) {
-    animation: cascade 520ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
-  }
-  .panel :global([role='option']:nth-child(2)) { animation-delay: 30ms; }
-  .panel :global([role='option']:nth-child(3)) { animation-delay: 60ms; }
-  .panel :global([role='option']:nth-child(4)) { animation-delay: 90ms; }
-  .panel :global([role='option']:nth-child(5)) { animation-delay: 120ms; }
-  .panel :global([role='option']:nth-child(n + 6)) { animation-delay: 150ms; }
-  @keyframes cascade {
-    from {
-      opacity: 0;
-      transform: translateY(10px);
-    }
+    animation: arrive 180ms cubic-bezier(0.23, 1, 0.32, 1);
   }
   @media (prefers-reduced-motion: reduce) {
-    .panel,
-    .panel :global([role='option']) {
+    .panel {
       animation: none;
     }
   }
   @keyframes arrive {
     from {
       opacity: 0;
-      transform: scale(0.92) translateY(-24px);
-      filter: blur(10px);
+      transform: scale(0.97) translateY(-6px);
+      filter: blur(2px);
     }
   }
   @keyframes fade {

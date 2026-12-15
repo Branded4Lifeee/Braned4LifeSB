@@ -773,8 +773,10 @@
     box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--text) 14%, transparent);
     transition: background-color var(--dur-1), transform var(--dur-1) var(--ease-out);
   }
-  :global(html[data-look='new']) .soft:hover {
-    background: color-mix(in srgb, var(--text) 16%, transparent);
+  @media (hover: hover) and (pointer: fine) {
+    :global(html[data-look='new']) .soft:hover {
+      background: color-mix(in srgb, var(--text) 16%, transparent);
+    }
   }
   :global(html[data-look='new']) .soft:active {
     transform: scale(0.96);
@@ -801,7 +803,6 @@
   }
   :global(html[data-look='new']) .bar div {
     border-radius: 3px;
-    box-shadow: 0 0 12px -2px color-mix(in srgb, var(--glow) 70%, transparent);
   }
   :global(html[data-look='new']) .for {
     margin-top: var(--space-6);
@@ -821,9 +822,11 @@
       transform var(--dur-2) var(--ease-out),
       box-shadow var(--dur-2) var(--ease-out);
   }
-  :global(html[data-look='new']) .card:hover {
-    transform: translateY(-2px);
-    box-shadow: var(--elev-2);
+  @media (hover: hover) and (pointer: fine) {
+    :global(html[data-look='new']) .card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--elev-2);
+    }
   }
   :global(html[data-look='new']) .card small {
     font-size: 0.8rem;
@@ -856,7 +859,6 @@
     font-size: clamp(2.6rem, 12vw, 4rem);
     margin: var(--space-5) var(--space-2) var(--space-2);
     color: var(--text);
-    text-shadow: 0 0 28px color-mix(in srgb, var(--glow) 45%, transparent);
   }
   .ch {
     display: inline-block;

@@ -243,33 +243,28 @@
       0 -20px 60px -20px color-mix(in srgb, var(--glow) 35%, transparent),
       var(--elev-3);
     border-color: color-mix(in srgb, var(--accent) 22%, var(--line));
-    animation: rise-bold 620ms cubic-bezier(0.2, 1.25, 0.35, 1) backwards;
+    animation: rise-bold 420ms cubic-bezier(0.32, 0.72, 0, 1) backwards;
   }
   dialog.fresh .body > :global(*:not(.grip)) {
-    animation: settle-in 700ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    animation: settle-in 320ms cubic-bezier(0.23, 1, 0.32, 1) backwards;
   }
-  dialog.fresh .body > :global(*:nth-child(2)) { animation-delay: 80ms; }
-  dialog.fresh .body > :global(*:nth-child(3)) { animation-delay: 130ms; }
-  dialog.fresh .body > :global(*:nth-child(4)) { animation-delay: 180ms; }
-  dialog.fresh .body > :global(*:nth-child(5)) { animation-delay: 230ms; }
-  dialog.fresh .body > :global(*:nth-child(6)) { animation-delay: 280ms; }
-  dialog.fresh .body > :global(*:nth-child(n + 7)) { animation-delay: 330ms; }
+  dialog.fresh .body > :global(*:nth-child(2)) { animation-delay: 60ms; }
+  dialog.fresh .body > :global(*:nth-child(3)) { animation-delay: 100ms; }
+  dialog.fresh .body > :global(*:nth-child(4)) { animation-delay: 130ms; }
+  dialog.fresh .body > :global(*:nth-child(5)) { animation-delay: 155ms; }
+  dialog.fresh .body > :global(*:nth-child(n + 6)) { animation-delay: 175ms; }
   dialog.fresh .grip {
     background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 40%, transparent), var(--accent), color-mix(in srgb, var(--accent) 40%, transparent));
-    box-shadow: 0 0 14px color-mix(in srgb, var(--glow) 70%, transparent);
   }
   @keyframes rise-bold {
     from {
-      transform: translateY(70%) scale(0.96);
-      opacity: 0;
-      filter: blur(8px);
+      transform: translateY(100%);
     }
   }
   @keyframes settle-in {
     from {
       opacity: 0;
-      transform: translateY(18px);
-      filter: blur(6px);
+      transform: translateY(8px);
     }
   }
   @media (prefers-reduced-motion: reduce) {

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { countUp } from './count';
   import { t, msg, lang, locale } from './i18n/index.svelte';
   import LanguagePicker from './i18n/LanguagePicker.svelte';
   import Reminder from './Reminder.svelte';
@@ -499,9 +500,9 @@
     {@render accountCard()}
 
     <div class="stats">
-      <div><b>{read}</b><span>{t('chapters read')}</span></div>
-      <div><b>{marks.filter((m) => m.note).length}</b><span>{t('notes')}</span></div>
-      <div><b>{marks.filter((m) => m.highlight !== null).length}</b><span>{t('highlights')}</span></div>
+      <div><b use:countUp>{read}</b><span>{t('chapters read')}</span></div>
+      <div><b use:countUp>{marks.filter((m) => m.note).length}</b><span>{t('notes')}</span></div>
+      <div><b use:countUp>{marks.filter((m) => m.highlight !== null).length}</b><span>{t('highlights')}</span></div>
     </div>
 
     <div class="tabs" role="tablist" aria-label={t('Yours')}>
@@ -1057,4 +1058,25 @@
   .avatar.empty { background: var(--raised); color: var(--muted); border: 1px solid var(--line); }
   .avatar.empty svg { fill: none; stroke: currentColor; stroke-width: 1.6; }
   .tourbtn { min-height: 44px; padding: 0 var(--space-4); border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--text); font: inherit; cursor: pointer; }
+  /* New look: the numbers glow in gold on lit tiles. */
+  :global(html[data-look='new']) .stats {
+    gap: var(--space-2);
+    border: none;
+    margin-top: 0;
+  }
+  :global(html[data-look='new']) .stats div {
+    border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--line));
+    border-radius: var(--radius-lg);
+    background: radial-gradient(90% 70% at 50% 0, color-mix(in srgb, var(--glow) 16%, transparent), transparent 70%), var(--surface);
+    box-shadow: var(--elev-1);
+    padding: var(--space-5) 0 var(--space-4);
+  }
+  :global(html[data-look='new']) .stats div + div {
+    border-left: 1px solid color-mix(in srgb, var(--accent) 22%, var(--line));
+  }
+  :global(html[data-look='new']) .stats b {
+    font-size: 2.6rem;
+    font-variant-numeric: tabular-nums;
+    color: var(--accent);
+  }
 </style>

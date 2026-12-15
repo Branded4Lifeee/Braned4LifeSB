@@ -2292,15 +2292,15 @@
     "semantic_hash": ""
   },
   "web/src/App.svelte": {
-    "mtime": 1797369124.5777996,
-    "seen": 1797369154.0372868,
-    "ast_hash": "8f459c797c885bd977347b38c295d41d",
+    "mtime": 1797372027.4274032,
+    "seen": 1797372080.3509924,
+    "ast_hash": "81167af31ed9136df701429202cd2bc0",
     "semantic_hash": ""
   },
   "web/src/app.css": {
-    "mtime": 1797369010.8355112,
-    "seen": 1797369154.0372896,
-    "ast_hash": "0af31c5484cc2f39bd22b1f95d0a9e9a",
+    "mtime": 1797371862.6240728,
+    "seen": 1797372080.3509948,
+    "ast_hash": "4ef97f7907d7db08785fae9c01a53cea",
     "semantic_hash": ""
   },
   "web/src/lib/About.svelte": {
@@ -2400,9 +2400,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/MarkBar.svelte": {
-    "mtime": 1797367455.6900005,
-    "seen": 1797367489.114149,
-    "ast_hash": "f532348fe9cdc07ef450e7987846c35b",
+    "mtime": 1797372027.4293475,
+    "seen": 1797372080.351361,
+    "ast_hash": "a5f6bfd12595d35c8653fb67b659432d",
     "semantic_hash": ""
   },
   "web/src/lib/Memory.svelte": {
@@ -2412,9 +2412,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/Mine.svelte": {
-    "mtime": 1797363000.1048307,
-    "seen": 1797364509.3991268,
-    "ast_hash": "ae9345e31e1fc81e6d8c7abf3b96ea5d",
+    "mtime": 1797372027.4306135,
+    "seen": 1797372080.3513823,
+    "ast_hash": "392769844d6eeb0481d38321691771c7",
     "semantic_hash": ""
   },
   "web/src/lib/Notebook.svelte": {
@@ -2478,9 +2478,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/Reader.svelte": {
-    "mtime": 1797368787.0774677,
-    "seen": 1797369154.0378802,
-    "ast_hash": "c5e0437b24598fb2b9ed1b7f27edce71",
+    "mtime": 1797372027.4298098,
+    "seen": 1797372080.3515844,
+    "ast_hash": "aaaf8df98d959abf2c24f51713ea5397",
     "semantic_hash": ""
   },
   "web/src/lib/Recap.svelte": {
@@ -2514,9 +2514,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/Sheet.svelte": {
-    "mtime": 1797369915.464838,
-    "seen": 1797369975.2570422,
-    "ast_hash": "a4fa6dae3b955e92467d42cede1365d8",
+    "mtime": 1797372027.4302018,
+    "seen": 1797372080.3516817,
+    "ast_hash": "79da6279de6c4ed12df1df25370a08f8",
     "semantic_hash": ""
   },
   "web/src/lib/Studies.svelte": {
@@ -2538,15 +2538,15 @@
     "semantic_hash": ""
   },
   "web/src/lib/Today.svelte": {
-    "mtime": 1797369087.9870143,
-    "seen": 1797369154.0380487,
-    "ast_hash": "6a10dc5fd5ca96ce4b02749e4e888038",
+    "mtime": 1797372027.4289768,
+    "seen": 1797372080.3517382,
+    "ast_hash": "f4efe35de471bbaf85b2f44b57c7dda3",
     "semantic_hash": ""
   },
   "web/src/lib/Together.svelte": {
-    "mtime": 1797363000.1048307,
-    "seen": 1797364509.399158,
-    "ast_hash": "313ddc4c243ebd9a619b74efd4ef5b51",
+    "mtime": 1797371810.1579533,
+    "seen": 1797372080.3517396,
+    "ast_hash": "df4accea18da7ea33e7775b85d1e6fd7",
     "semantic_hash": ""
   },
   "web/src/lib/TogetherSheet.svelte": {
@@ -3918,9 +3918,9 @@
     "semantic_hash": ""
   },
   "web/landing/index.html": {
-    "mtime": 1797369883.929187,
-    "seen": 1797369975.2631233,
-    "ast_hash": "67ef331c70119f2e7adb07d280fb368b",
+    "mtime": 1797371983.5596094,
+    "seen": 1797372080.3595755,
+    "ast_hash": "eeae70afb47351c9e0ffb395f397da27",
     "semantic_hash": ""
   },
   "web/landing/verse-widget.html": {
@@ -5802,9 +5802,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/Command.svelte": {
-    "mtime": 1797369923.4413896,
-    "seen": 1797369975.2564855,
-    "ast_hash": "583e2cee9fa33d9e45fc3012300479c0",
+    "mtime": 1797371862.6213117,
+    "seen": 1797372080.3511386,
+    "ast_hash": "48c7aa5902d87a6dfe67263c455d0c45",
     "semantic_hash": ""
   },
   "web/src/lib/menu.ts": {
@@ -5883,6 +5883,12 @@
     "mtime": 1797370024.8486536,
     "seen": 1797370169.9988196,
     "ast_hash": "b48f87a676ab885713b034213550859c",
+    "semantic_hash": ""
+  },
+  "web/src/lib/count.ts": {
+    "mtime": 1797371810.1251726,
+    "seen": 1797372080.3518379,
+    "ast_hash": "993138675298392ffec4e15a36d3a6aa",
     "semantic_hash": ""
   },
   "web/package-lock.json": {

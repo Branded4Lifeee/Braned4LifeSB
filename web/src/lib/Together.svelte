@@ -217,4 +217,49 @@
     text-decoration: none;
     cursor: pointer;
   }
+  /* New look: the friend card is the page's centrepiece, with two rings of
+     light pulsing out like presence. */
+  :global(html[data-look='new']) .friend {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding: var(--space-6) var(--space-5);
+    border-radius: 28px;
+    border: 1px solid color-mix(in srgb, var(--accent) 30%, var(--line));
+    background: radial-gradient(80% 60% at 85% 0%, color-mix(in srgb, var(--glow) 24%, transparent), transparent 70%), var(--surface);
+    box-shadow: inset 0 1px 0 color-mix(in srgb, var(--accent) 35%, transparent), var(--elev-2);
+  }
+  :global(html[data-look='new']) .friend::before,
+  :global(html[data-look='new']) .friend::after {
+    content: '';
+    position: absolute;
+    right: -60px;
+    top: -60px;
+    width: 220px;
+    height: 220px;
+    z-index: -1;
+    border-radius: 50%;
+    border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent);
+    animation: presence 3.6s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  }
+  :global(html[data-look='new']) .friend::after {
+    animation-delay: 1.8s;
+  }
+  @keyframes presence {
+    from {
+      transform: scale(0.3);
+      opacity: 0.9;
+    }
+    to {
+      transform: scale(1.6);
+      opacity: 0;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :global(html[data-look='new']) .friend::before,
+    :global(html[data-look='new']) .friend::after {
+      animation: none;
+      opacity: 0.3;
+    }
+  }
 </style>

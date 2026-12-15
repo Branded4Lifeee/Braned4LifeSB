@@ -427,12 +427,10 @@
   }
   :global(html[data-look='new']) .big.on {
     box-shadow:
-      inset 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent),
-      0 0 18px -6px color-mix(in srgb, var(--accent) 60%, transparent);
+      inset 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent);
   }
   :global(html[data-look='new']) .dot.on {
     border-color: var(--accent);
-    box-shadow: 0 0 12px -2px color-mix(in srgb, var(--accent) 70%, transparent);
   }
   :global(html[data-look='new']) .tool {
     background: transparent;

@@ -210,17 +210,49 @@
   // The light behind the open section glides from the last one to it.
   let dockEl: HTMLElement | undefined = $state();
   let ember = $state({ x: 0, y: 0, w: 0, h: 0, on: false, ready: false });
+  let emberTail: ReturnType<typeof setTimeout> | undefined;
   function placeEmber() {
     const b = dockEl?.querySelector<HTMLElement>('button.on');
     if (!b) return void (ember.on = false);
     const first = !ember.on;
-    ember = { x: b.offsetLeft, y: b.offsetTop, w: b.offsetWidth, h: b.offsetHeight, on: true, ready: ember.ready && !first };
+    const to = { x: b.offsetLeft, y: b.offsetTop, w: b.offsetWidth, h: b.offsetHeight };
+    // New look: the light moves like a drop of liquid. Its leading edge reaches
+    // the new place first, stretching it across both, then the tail follows.
+    if (newLook && !first && ember.ready && to.y === ember.y && to.x !== ember.x && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const left = Math.min(ember.x, to.x);
+      const right = Math.max(ember.x + ember.w, to.x + to.w);
+      ember = { ...ember, x: left, w: right - left, on: true };
+      clearTimeout(emberTail);
+      emberTail = setTimeout(() => (ember = { ...ember, ...to }), 170);
+      return;
+    }
+    ember = { ...to, on: true, ready: ember.ready && !first };
     if (!ember.ready) requestAnimationFrame(() => requestAnimationFrame(() => (ember.ready = true)));
   }
   $effect(() => {
     void view;
     void tr('Today');
     void tick().then(placeEmber);
+  });
+
+  // New look: a ripple of light wherever a finger or pointer presses, and a
+  // short buzz on the dock's tabs where the phone allows it.
+  $effect(() => {
+    if (!newLook || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const press = (e: PointerEvent) => {
+      // Only on things that can be pressed: a scroll should not flash.
+      const target = (e.target as HTMLElement | null)?.closest?.('button, a, [role="option"], [role="tab"], .verse');
+      if (!target) return;
+      const ring = document.createElement('span');
+      ring.className = 'touchlight';
+      ring.style.left = `${e.clientX}px`;
+      ring.style.top = `${e.clientY}px`;
+      document.body.append(ring);
+      ring.addEventListener('animationend', () => ring.remove(), { once: true });
+      if (target.closest('.dock button')) navigator.vibrate?.(8);
+    };
+    addEventListener('pointerdown', press, { passive: true });
+    return () => removeEventListener('pointerdown', press);
   });
 
   // Siege, the Bible teacher, shows its button once the server says it is on.
@@ -755,6 +787,59 @@
       width 460ms var(--ease-spring),
       height 460ms var(--ease-spring),
       opacity var(--dur-1);
+  }
+  /* New look: the open tab's icon comes alive, and the light pours between tabs. */
+  :global(html[data-look='new']) .ember.ready {
+    transition:
+      translate 300ms cubic-bezier(0.22, 1, 0.36, 1),
+      width 300ms cubic-bezier(0.22, 1, 0.36, 1),
+      height 300ms cubic-bezier(0.22, 1, 0.36, 1),
+      opacity var(--dur-1);
+  }
+  :global(html[data-look='new']) .ember {
+    background:
+      radial-gradient(60% 90% at 50% 0%, color-mix(in srgb, var(--glow) 35%, transparent), transparent 70%),
+      color-mix(in srgb, var(--accent) 14%, transparent);
+    box-shadow:
+      inset 0 0 0 1px color-mix(in srgb, var(--accent) 30%, transparent),
+      0 6px 16px -8px rgb(0 0 0 / 0.6);
+  }
+  :global(html[data-look='new']) .dock button.on .ico {
+    animation: come-alive 320ms cubic-bezier(0.22, 1, 0.36, 1);
+  }
+  @keyframes come-alive {
+    0% {
+      transform: scale(0.85) rotate(-8deg);
+    }
+    100% {
+      transform: none;
+    }
+  }
+  :global(html[data-look='new']) .dock button:active .ico {
+    transform: scale(0.85);
+    transition: transform 90ms;
+  }
+  :global(.touchlight) {
+    position: fixed;
+    z-index: 9999;
+    width: 120px;
+    height: 120px;
+    margin: -60px 0 0 -60px;
+    border-radius: 50%;
+    pointer-events: none;
+    background: radial-gradient(circle, color-mix(in srgb, var(--accent) 45%, transparent) 0%, color-mix(in srgb, var(--glow) 18%, transparent) 40%, transparent 70%);
+    mix-blend-mode: screen;
+    animation: touchlight 650ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  }
+  @keyframes touchlight {
+    from {
+      transform: scale(0.1);
+      opacity: 1;
+    }
+    to {
+      transform: scale(1.4);
+      opacity: 0;
+    }
   }
   @media (min-width: 1100px) {
     .ember {
