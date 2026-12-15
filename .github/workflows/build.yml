@@ -83,6 +83,8 @@ jobs:
       - run: python3 tool/make_widgets.py manifest android/app/src/main/AndroidManifest.xml
       - run: grep -c 'android.appwidget.provider' android/app/src/main/AndroidManifest.xml | grep -qx 4
       # Phones are ARM. Leaving out the x86 copy makes the download much smaller.
+      # Passkeys for the optional account (android_kotlin/Passkeys.kt).
+      - run: printf '\ndependencies {\n    implementation("androidx.credentials:credentials:1.5.0")\n    implementation("androidx.credentials:credentials-play-services-auth:1.5.0")\n}\n' >> android/app/build.gradle.kts
       - run: printf '\nandroid {\n    packaging {\n        jniLibs {\n            excludes += "lib/x86_64/**"\n        }\n    }\n}\n' >> android/app/build.gradle.kts
       - run: flutter pub get
       - uses: actions/upload-artifact@v7
