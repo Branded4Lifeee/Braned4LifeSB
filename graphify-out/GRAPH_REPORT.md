@@ -1,7 +1,7 @@
 # Graph Report - Gecko-Bible  (2026-12-15)
 
 ## Corpus Check
-- 627 files · ~799,845 words
+- 627 files · ~799,937 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 250 file(s) not represented in the graph (top: .xml 204, .gz 18, .ttf 13)
 - WARNING: 250 of 1240 files seen (20%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
@@ -12,7 +12,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `dda4b123`
+- Built from commit: `e98b6973`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -352,10 +352,10 @@
 10. `Place` - 50 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Rules every step keeps` --references--> `t()`  [INFERRED]
-  notes/SIEGE.md → web/src/lib/i18n/index.svelte.ts
 - `New in 0.31.0` --references--> `chaptersSeen()`  [INFERRED]
   notes/HANDOFF.md → web/src/lib/seen.ts
+- `Rules every step keeps` --references--> `t()`  [INFERRED]
+  notes/SIEGE.md → web/src/lib/i18n/index.svelte.ts
 - `Step 1: the Bible database` --references--> `topic()`  [INFERRED]
   notes/SIEGE.md → web/worker/siege/tools.ts
 - `Open decisions` --references--> `VerseTileService`  [INFERRED]
@@ -1597,7 +1597,7 @@ Cohesion: 0.04
 Nodes (50): Open decisions, Today and reader in five languages (1.1.0), vitest, base, names, src, targets, web (+42 more)
 
 ## Knowledge Gaps
-- **4656 isolated node(s):** `_base`, `_call`, `chapters`, `clean`, `client` (+4651 more)
+- **4656 isolated node(s):** `visible`, `repository`, `settings`, `userData`, `player` (+4651 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 7134 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **34 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -1605,10 +1605,10 @@ Nodes (50): Open decisions, Today and reader in five languages (1.1.0), vitest, 
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `New in 0.33.0` connect `ShareProvider` to `meaning.ts`, `Branded 4 Life Study Bible handoff`?**
-  _High betweenness centrality (0.141) - this node is a cross-community bridge._
+  _High betweenness centrality (0.142) - this node is a cross-community bridge._
 - **Are the 2 inferred relationships involving `t()` (e.g. with `Rules every step keeps` and `Putting the add-on in the stores (owner, on a phone)`) actually correct?**
   _`t()` has 2 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `_base`, `_call`, `chapters` to the rest of the system?**
+- **What connects `visible`, `repository`, `settings` to the rest of the system?**
   _4656 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `Mine.svelte` be split into smaller, more focused modules?**
   _Cohesion score 0.04108108108108108 - nodes in this community are weakly interconnected._
@@ -1617,4 +1617,4 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `Today.svelte` be split into smaller, more focused modules?**
   _Cohesion score 0.03215359703909322 - nodes in this community are weakly interconnected._
 - **Why does `Study` connect `ShareProvider` to `Mine.svelte`, `store.ts`?**
-  _High betweenness centrality (0.125) - this node is a cross-community bridge._
+  _High betweenness centrality (0.128) - this node is a cross-community bridge._

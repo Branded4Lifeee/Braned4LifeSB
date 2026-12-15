@@ -804,9 +804,9 @@
     "semantic_hash": ""
   },
   "lib/reader/reader_screen.dart": {
-    "mtime": 1797363000.0612276,
-    "seen": 1797364509.3988338,
-    "ast_hash": "f1a5f5617d0d9a88610616b73f9d49df",
+    "mtime": 1797372109.8945367,
+    "seen": 1797372117.4093354,
+    "ast_hash": "3f994f2472534b80460b1843bef7149b",
     "semantic_hash": ""
   },
   "lib/reader/verse_tile.dart": {

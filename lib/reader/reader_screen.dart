@@ -939,14 +939,49 @@ class ReaderScreenState extends State<ReaderScreen> {
               ],
             ),
           ),
+          // The number surfaces like a film's title card each new chapter,
+          // with a gold rule that draws itself beneath it.
           ExcludeSemantics(
-            child: Text(
-              '${passage.chapter}',
-              style: TextStyle(
-                fontFamily: 'Spectral',
-                fontSize: 88,
-                height: 1,
-                color: theme.colorScheme.primary,
+            child: TweenAnimationBuilder<double>(
+              key: ValueKey('${passage.book}.${passage.chapter}'),
+              tween: Tween(begin: 0, end: 1),
+              duration: MediaQuery.disableAnimationsOf(context)
+                  ? Duration.zero
+                  : const Duration(milliseconds: 900),
+              curve: Curves.easeOutQuart,
+              builder: (context, t, _) => Column(
+                crossAxisAlignment: CrossAxisAlignment.end,
+                children: [
+                  Opacity(
+                    opacity: t,
+                    child: Transform.scale(
+                      scale: 1.18 - 0.18 * t,
+                      alignment: Alignment.bottomRight,
+                      child: Text(
+                        '${passage.chapter}',
+                        style: TextStyle(
+                          fontFamily: 'Spectral',
+                          fontSize: 96,
+                          height: 1,
+                          color: theme.colorScheme.primary,
+                        ),
+                      ),
+                    ),
+                  ),
+                  const SizedBox(height: 6),
+                  Container(
+                    width: 64 * t,
+                    height: 1.5,
+                    decoration: BoxDecoration(
+                      gradient: LinearGradient(
+                        colors: [
+                          theme.colorScheme.primary.withValues(alpha: 0),
+                          theme.colorScheme.primary,
+                        ],
+                      ),
+                    ),
+                  ),
+                ],
               ),
             ),
           ),
