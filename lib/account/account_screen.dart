@@ -31,6 +31,13 @@ const _colours = [
 class _AccountScreenState extends State<AccountScreen> {
   final _name = TextEditingController();
   final _code = TextEditingController();
+  final _email = TextEditingController();
+  final _emailCode = TextEditingController();
+
+  /// Signing in or adding an address with an email code: the address, then
+  /// the code, then (for a new account) a name.
+  _EmailStep _emailStep = _EmailStep.none;
+  String _codeId = '';
   bool _making = false;
   bool _adult = false;
   String? _error;
@@ -44,12 +51,15 @@ class _AccountScreenState extends State<AccountScreen> {
     if (account.status == AccountStatus.unknown || account.signedIn) {
       account.load();
     }
+    account.loadEmailReady();
   }
 
   @override
   void dispose() {
     _name.dispose();
     _code.dispose();
+    _email.dispose();
+    _emailCode.dispose();
     super.dispose();
   }
 
@@ -129,6 +139,145 @@ class _AccountScreenState extends State<AccountScreen> {
     await Clipboard.setData(ClipboardData(text: text));
   }, t('Everything your account holds was copied, ready to paste and keep.'));
 
+  void _closeEmail() => setState(() {
+    _emailStep = _EmailStep.none;
+    _emailCode.clear();
+    _codeId = '';
+  });
+
+  Future<void> _sendCode() => _run(
+    () async {
+      _codeId = await account.sendEmailCode(_email.text.trim());
+      _emailCode.clear();
+      if (mounted) setState(() => _emailStep = _EmailStep.code);
+    },
+    fill(
+      t(
+        'A code is on its way to {email}. Check your spam folder if it does not come.',
+      ),
+      {'email': _email.text.trim()},
+    ),
+  );
+
+  Future<void> _useCode() => _run(() async {
+    if (account.signedIn) {
+      await account.addEmail(_codeId, _emailCode.text);
+      _closeEmail();
+      return;
+    }
+    if (await account.signInWithCode(_codeId, _emailCode.text)) {
+      _closeEmail();
+    } else if (mounted) {
+      setState(() => _emailStep = _EmailStep.name);
+    }
+  });
+
+  Future<void> _makeWithCode() => _run(() async {
+    await account.signInWithCode(
+      _codeId,
+      _emailCode.text,
+      name: _name.text,
+      adult: _adult,
+    );
+    _closeEmail();
+  });
+
+  List<Widget> _emailForm(ThemeData theme, {required bool signingIn}) =>
+      switch (_emailStep) {
+        _EmailStep.address => [
+          TextField(
+            controller: _email,
+            keyboardType: TextInputType.emailAddress,
+            autofillHints: const [AutofillHints.email],
+            autocorrect: false,
+            maxLength: 254,
+            decoration: InputDecoration(labelText: t('Email')),
+            onChanged: (_) => setState(() {}),
+          ),
+          Wrap(
+            spacing: 8,
+            children: [
+              FilledButton(
+                onPressed: account.busy || !_email.text.contains('@')
+                    ? null
+                    : _sendCode,
+                child: Text(t('Send me a code')),
+              ),
+              TextButton(onPressed: _closeEmail, child: Text(t('Cancel'))),
+            ],
+          ),
+        ],
+        _EmailStep.code => [
+          TextField(
+            controller: _emailCode,
+            keyboardType: TextInputType.number,
+            autofillHints: const [AutofillHints.oneTimeCode],
+            maxLength: 7,
+            decoration: InputDecoration(
+              labelText: t('The 6-digit code from the email'),
+            ),
+            onChanged: (_) => setState(() {}),
+          ),
+          Wrap(
+            spacing: 8,
+            children: [
+              FilledButton(
+                onPressed:
+                    account.busy ||
+                        _emailCode.text.replaceAll(RegExp(r'\D'), '').length !=
+                            6
+                    ? null
+                    : _useCode,
+                child: Text(signingIn ? t('Sign in') : t('Add this email')),
+              ),
+              OutlinedButton(
+                onPressed: account.busy ? null : _sendCode,
+                child: Text(t('Send a new code')),
+              ),
+              TextButton(onPressed: _closeEmail, child: Text(t('Cancel'))),
+            ],
+          ),
+        ],
+        _EmailStep.name => [
+          Text(t('No account uses this email yet. Choose a name to make one.')),
+          const SizedBox(height: 8),
+          ..._nameFields(),
+          Wrap(
+            spacing: 8,
+            children: [
+              FilledButton(
+                onPressed: account.busy || !_adult ? null : _makeWithCode,
+                child: Text(t('Make the account')),
+              ),
+              TextButton(onPressed: _closeEmail, child: Text(t('Cancel'))),
+            ],
+          ),
+        ],
+        _EmailStep.none => const [],
+      };
+
+  List<Widget> _nameFields() => [
+    TextField(
+      controller: _name,
+      maxLength: 40,
+      textCapitalization: TextCapitalization.words,
+      decoration: InputDecoration(
+        labelText: t('Your name'),
+        helperText: t(
+          'Shown to people in the same groups. It can be a first name or a nickname.',
+        ),
+        helperMaxLines: 3,
+      ),
+    ),
+    CheckboxListTile(
+      contentPadding: EdgeInsets.zero,
+      value: _adult,
+      onChanged: (v) => setState(() => _adult = v ?? false),
+      title: Text(t('I am 13 or older')),
+      controlAffinity: ListTileControlAffinity.leading,
+    ),
+  ];
+
   String _date(int ms) {
     final d = DateTime.fromMillisecondsSinceEpoch(ms);
     return '${d.day}/${d.month}/${d.year}';
@@ -144,26 +293,10 @@ class _AccountScreenState extends State<AccountScreen> {
     const SizedBox(height: 20),
     if (account.status == AccountStatus.unavailable)
       Text(t('Accounts are not ready yet.'))
+    else if (_emailStep != _EmailStep.none)
+      ..._emailForm(theme, signingIn: true)
     else if (_making) ...[
-      TextField(
-        controller: _name,
-        maxLength: 40,
-        textCapitalization: TextCapitalization.words,
-        decoration: InputDecoration(
-          labelText: t('Your name'),
-          helperText: t(
-            'Shown to people in the same groups. It can be a first name or a nickname.',
-          ),
-          helperMaxLines: 3,
-        ),
-      ),
-      CheckboxListTile(
-        contentPadding: EdgeInsets.zero,
-        value: _adult,
-        onChanged: (v) => setState(() => _adult = v ?? false),
-        title: Text(t('I am 13 or older')),
-        controlAffinity: ListTileControlAffinity.leading,
-      ),
+      ..._nameFields(),
       Wrap(
         spacing: 8,
         children: [
@@ -200,12 +333,32 @@ class _AccountScreenState extends State<AccountScreen> {
         onPressed: account.busy ? null : () => setState(() => _making = true),
         child: Text(t('Make an account')),
       ),
+      if (account.emailReady) ...[
+        const SizedBox(height: 8),
+        OutlinedButton.icon(
+          icon: const Icon(Icons.mail_outline),
+          label: Text(t('Use an email code')),
+          onPressed: account.busy
+              ? null
+              : () => setState(() => _emailStep = _EmailStep.address),
+        ),
+        const SizedBox(height: 8),
+        Text(
+          t(
+            'No passkey? We email you a 6-digit code to sign in or make an account.',
+          ),
+          style: theme.textTheme.bodySmall,
+        ),
+      ],
     ],
     const SizedBox(height: 12),
     Text(t('Signing in needs a connection.'), style: theme.textTheme.bodySmall),
   ];
 
-  List<Widget> _sync(ThemeData theme) => switch (account.syncState) {
+  List<Widget> _sync(
+    ThemeData theme,
+    AccountInfo info,
+  ) => switch (account.syncState) {
     AccountSync.linked => [
       GalleryRow(
         leading: const Icon(Icons.cloud_done_outlined),
@@ -214,6 +367,20 @@ class _AccountScreenState extends State<AccountScreen> {
           'Your notes sync by themselves on every device where you sign in. They are locked so only your devices can read them.',
         ),
         line: false,
+      ),
+    ],
+    AccountSync.off when info.passkeys.isEmpty => [
+      Text(
+        t(
+          'Add a passkey to this account and your notes follow you to every device where you sign in, locked so only your devices can read them. Without one, turn on Sync between devices below and type its code on each device.',
+        ),
+      ),
+      const SizedBox(height: 8),
+      FilledButton(
+        onPressed: account.busy
+            ? null
+            : () => _run(account.addPasskey, t('Passkey added.')),
+        child: Text(t('Add a passkey')),
       ),
     ],
     AccountSync.off => [
@@ -236,11 +403,15 @@ class _AccountScreenState extends State<AccountScreen> {
           'This account already syncs from another device. Open it here with your passkey, or type the sync code from that device once.',
         ),
       ),
-      const SizedBox(height: 8),
-      FilledButton(
-        onPressed: account.busy ? null : () => _run(account.unlockWithPasskey),
-        child: Text(t('Open with my passkey')),
-      ),
+      if (info.passkeys.isNotEmpty) ...[
+        const SizedBox(height: 8),
+        FilledButton(
+          onPressed: account.busy
+              ? null
+              : () => _run(account.unlockWithPasskey),
+          child: Text(t('Open with my passkey')),
+        ),
+      ],
       const SizedBox(height: 8),
       TextField(
         controller: _code,
@@ -331,7 +502,7 @@ class _AccountScreenState extends State<AccountScreen> {
       onTap: () => _rename(info),
     ),
     const SizedBox(height: 16),
-    ..._sync(theme),
+    ..._sync(theme, info),
     const SizedBox(height: 24),
     Text(t('Passkeys'), style: theme.textTheme.titleSmall),
     for (final k in info.passkeys)
@@ -339,7 +510,7 @@ class _AccountScreenState extends State<AccountScreen> {
         leading: const Icon(Icons.key),
         title: k.label,
         under: fill(t('Last used {when}'), {'when': _date(k.used)}),
-        trailing: info.passkeys.length > 1
+        trailing: info.passkeys.length > 1 || info.email != null
             ? IconButton(
                 tooltip: t('Remove'),
                 icon: const Icon(Icons.close),
@@ -359,6 +530,40 @@ class _AccountScreenState extends State<AccountScreen> {
           ? null
           : () => _run(account.addPasskey, t('Passkey added.')),
     ),
+    if (info.email != null || account.emailReady) ...[
+      const SizedBox(height: 24),
+      Text(t('Email'), style: theme.textTheme.titleSmall),
+      if (info.email case final email?)
+        GalleryRow(
+          leading: const Icon(Icons.mail_outline),
+          title: email,
+          under: t(
+            'Used only to send you sign-in codes, never for newsletters.',
+          ),
+          trailing: info.passkeys.isNotEmpty
+              ? IconButton(
+                  tooltip: t('Remove'),
+                  icon: const Icon(Icons.close),
+                  onPressed: account.busy
+                      ? null
+                      : () => _run(account.removeEmail),
+                )
+              : const SizedBox.shrink(),
+        )
+      else if (_emailStep != _EmailStep.none)
+        ..._emailForm(theme, signingIn: false)
+      else
+        GalleryRow(
+          leading: const Icon(Icons.add),
+          title: t('Add an email'),
+          under: t(
+            'Add an email to sign in with a code when you do not have your passkey with you. It is used only for sign-in codes.',
+          ),
+          onTap: account.busy
+              ? null
+              : () => setState(() => _emailStep = _EmailStep.address),
+        ),
+    ],
     const SizedBox(height: 24),
     Text(t('Signed-in devices'), style: theme.textTheme.titleSmall),
     for (final s in info.sessions)
@@ -427,3 +632,5 @@ class _AccountScreenState extends State<AccountScreen> {
     ),
   );
 }
+
+enum _EmailStep { none, address, code, name }

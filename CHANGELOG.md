@@ -2,6 +2,7 @@
 
 ## 1.3.0 (2026-12-15)
 - Accounts, as on the website: in Yours, Settings, Account, make an optional account with a passkey (your fingerprint, face or screen lock; no password). The same account works on the app and on branded4life.net. Pick a name and colour, see your passkeys and the devices signed in, sign out, download everything the account holds or delete it. Everything still works without one.
+- Sign in with an email code: no passkey on your phone? In Account, Use an email code sends a 6-digit code to your email to sign in or make an account. You can also add an email to a passkey account, to get back in after losing a phone. The address is used only for sign-in codes.
 - Sync by itself when signed in: making an account turns sync between devices on and the account carries it. Sign in on another phone or on the website and your notes come along by themselves, with no code to type. The code is locked with your passkey on the device, so the server still cannot read your notes. A passkey that cannot carry sync asks for the code once.
 ## 1.2.0 (2026-12-14)
 - Study packs: in Explore, Learn, Study packs, ready-made courses such as Romans a chapter a day, Psalms for hard times and Meet Jesus in John. One tap on Start this pack adds its reading plan to Today, its verses to Learn by heart and gives you its theme to follow through the Bible. The pack page shows where you are in each. The website has the same packs, and a pack's plan goes along with backups and sync.

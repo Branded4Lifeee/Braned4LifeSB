@@ -1,5 +1,6 @@
 /// The optional account, the same one as on the website
-/// (notes/ACCOUNTS_DESIGN.md): a name and the passkeys that sign in to it.
+/// (notes/ACCOUNTS_DESIGN.md): a name, the passkeys that sign in to it and an
+/// optional email address for sign-in codes.
 /// It holds nothing about the reader's notes; everything in the app works
 /// without it. Signed in, sync turns on by itself and follows the reader to
 /// every device where they sign in, locked with the passkey (sync_wrap.dart).
@@ -35,6 +36,17 @@ final serverTexts = [
     'This is the only way into your account, so it cannot be removed. Delete the account instead.',
   ),
   msg('Not signed in.'),
+  msg('Email codes are not ready yet. Use a passkey for now.'),
+  msg('Type a whole email address, such as name@example.com.'),
+  msg('Too many codes. Wait an hour and try again.'),
+  msg('The email could not be sent. Check the address and try again.'),
+  msg('That code has run out. Ask for a new one.'),
+  msg('Too many wrong codes. Ask for a new one.'),
+  msg('That code is not right. Check it and try again.'),
+  msg('That email is already used by another account.'),
+  msg(
+    'This is the only way into your account, so it cannot be removed. Add a passkey first, or delete the account.',
+  ),
 ];
 
 class AccountException implements Exception {
@@ -174,6 +186,7 @@ class AccountInfo {
     : id = (json['account'] as Map?)?['id'] as String? ?? '',
       name = (json['account'] as Map?)?['name'] as String? ?? '',
       colour = (json['account'] as Map?)?['colour'] as int? ?? 0,
+      email = (json['account'] as Map?)?['email'] as String?,
       syncLinked = json['syncLinked'] == true,
       passkeys = [
         for (final k in (json['passkeys'] as List?) ?? const [])
@@ -196,6 +209,9 @@ class AccountInfo {
   final String id;
   final String name;
   final int colour;
+
+  /// The address sign-in codes go to, if the account has one.
+  final String? email;
   final bool syncLinked;
   final List<({String id, String label, int used})> passkeys;
   final List<({String id, String label, int seen, bool current})> sessions;
@@ -575,4 +591,69 @@ class Account extends ChangeNotifier {
     syncState = AccountSync.off;
     notifyListeners();
   }
+
+  // Email codes: for people without a passkey on this phone, or to get back in
+  // after losing one. The address is kept only to send codes.
+
+  /// Whether branded4life.net can send email codes yet.
+  bool emailReady = false;
+
+  Future<void> loadEmailReady() async {
+    try {
+      emailReady = (await _call('GET', '/email'))['ready'] == true;
+    } on AccountException {
+      emailReady = false;
+    }
+    notifyListeners();
+  }
+
+  /// Sends a 6-digit code to [email]; gives the id to check it with.
+  Future<String> sendEmailCode(String email) async {
+    busy = true;
+    notifyListeners();
+    try {
+      final body = await _call('POST', '/email/start', {
+        'email': email,
+        'lang': Menus.code,
+      });
+      return body['id'] as String;
+    } finally {
+      busy = false;
+      notifyListeners();
+    }
+  }
+
+  /// Signs in (or, with [name], makes the account) with the code from the
+  /// email. False when no account has this address yet and a name is needed.
+  Future<bool> signInWithCode(
+    String id,
+    String code, {
+    String? name,
+    bool adult = false,
+  }) async {
+    var done = false;
+    await _work(() async {
+      final body = await _call('POST', '/email/verify', {
+        'id': id,
+        'code': code,
+        'label': 'Android app',
+        if (name != null) ...{'name': name, 'adult': adult},
+      });
+      if (body['needName'] == true) return;
+      _signedIn(body);
+      done = true;
+      await syncAfterSignIn();
+    });
+    return done;
+  }
+
+  /// Adds the address the code was sent to, to the account signed in here.
+  Future<void> addEmail(String id, String code) => _work(
+    () async => _signedIn(
+      await _call('POST', '/email/verify', {'id': id, 'code': code}),
+    ),
+  );
+
+  Future<void> removeEmail() =>
+      _work(() async => _signedIn(await _call('DELETE', '/email')));
 }
