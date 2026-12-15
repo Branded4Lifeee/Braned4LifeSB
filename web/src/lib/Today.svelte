@@ -710,4 +710,130 @@
       animation: none;
     }
   }
+
+  /* ---- New look (?look=new): one large greeting, the verse as the page's
+     centrepiece, labels in plain case, cards that scroll sideways on a phone. */
+  :global(html[data-look='new']) .hello {
+    margin: var(--space-4) var(--space-2) var(--space-4);
+    font-family: var(--heading-font), serif;
+    font-size: clamp(1.9rem, 8vw, 2.6rem);
+    font-weight: 400;
+    letter-spacing: -0.01em;
+    text-transform: none;
+    line-height: 1.05;
+    color: var(--text);
+  }
+  :global(html[data-look='new']) .hero {
+    min-height: clamp(340px, 52vh, 520px);
+    border-radius: var(--radius-lg);
+    border-color: color-mix(in srgb, var(--accent) 26%, transparent);
+    box-shadow: var(--elev-2);
+  }
+  :global(html[data-look='new']) .fade {
+    background:
+      radial-gradient(120% 70% at 50% 100%, var(--base) 18%, transparent 70%),
+      linear-gradient(to top, var(--base) 2%, color-mix(in srgb, var(--base) 55%, transparent) 45%, transparent 100%);
+  }
+  :global(html[data-look='new']) .words {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-5) var(--space-5) var(--space-5);
+  }
+  :global(html[data-look='new']) .words h2 {
+    order: 2;
+    margin-bottom: var(--space-3);
+    font-size: 0.86rem;
+    letter-spacing: 0.01em;
+    text-transform: none;
+    font-weight: 600;
+  }
+  :global(html[data-look='new']) .vod {
+    order: 1;
+    margin: 0 0 var(--space-3);
+    font-size: clamp(1.6rem, 6.6vw, 2.3rem);
+    line-height: 1.2;
+    text-wrap: balance;
+    text-shadow: 0 1px 18px color-mix(in srgb, var(--base) 70%, transparent);
+  }
+  :global(html[data-look='new']) .vod-foot {
+    order: 3;
+  }
+  :global(html[data-look='new']) .soft {
+    background: color-mix(in srgb, var(--text) 10%, transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--text) 14%, transparent);
+    transition: background-color var(--dur-1), transform var(--dur-1) var(--ease-out);
+  }
+  :global(html[data-look='new']) .soft:hover {
+    background: color-mix(in srgb, var(--text) 16%, transparent);
+  }
+  :global(html[data-look='new']) .soft:active {
+    transform: scale(0.96);
+  }
+  :global(html[data-look='new']) .next {
+    margin-top: var(--space-5);
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    box-shadow: var(--elev-1);
+  }
+  :global(html[data-look='new']) .next h2,
+  :global(html[data-look='new']) .for h2 {
+    font-size: 0.86rem;
+    letter-spacing: 0.01em;
+    text-transform: none;
+    color: var(--muted);
+  }
+  :global(html[data-look='new']) .next-words strong {
+    font-size: 1.9rem;
+  }
+  :global(html[data-look='new']) .bar {
+    height: 6px;
+    border-radius: 3px;
+  }
+  :global(html[data-look='new']) .bar div {
+    border-radius: 3px;
+    box-shadow: 0 0 12px -2px color-mix(in srgb, var(--glow) 70%, transparent);
+  }
+  :global(html[data-look='new']) .for {
+    margin-top: var(--space-6);
+  }
+  :global(html[data-look='new']) .for h2 {
+    font-family: var(--heading-font), serif;
+    font-size: 1.45rem;
+    font-weight: 400;
+    color: var(--text);
+  }
+  :global(html[data-look='new']) .card {
+    min-height: 150px;
+    border-radius: var(--radius-lg);
+    background: var(--surface);
+    transition:
+      border-color var(--dur-1),
+      transform var(--dur-2) var(--ease-out),
+      box-shadow var(--dur-2) var(--ease-out);
+  }
+  :global(html[data-look='new']) .card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--elev-2);
+  }
+  :global(html[data-look='new']) .card small {
+    font-size: 0.8rem;
+    letter-spacing: 0.01em;
+    text-transform: none;
+    color: var(--accent);
+  }
+  @media (max-width: 640px) {
+    :global(html[data-look='new']) .cards {
+      display: flex;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      scroll-padding-inline: var(--space-4);
+      margin-inline: calc(-1 * var(--space-4));
+      padding: 2px var(--space-4) var(--space-3);
+      scrollbar-width: none;
+    }
+    :global(html[data-look='new']) .card {
+      flex: 0 0 68%;
+      scroll-snap-align: start;
+    }
+  }
 </style>
