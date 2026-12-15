@@ -1220,5 +1220,19 @@
  "Children": "Thiếu nhi",
  "Outreach, people new to faith": "Truyền giáo, người mới tin",
  "Richer plan": "Dàn bài phong phú hơn",
- "A stronger model studies longer and writes in more depth. Takes a few minutes.": "Một mô hình mạnh hơn nghiên cứu lâu hơn và viết sâu hơn. Mất vài phút."
+ "A stronger model studies longer and writes in more depth. Takes a few minutes.": "Một mô hình mạnh hơn nghiên cứu lâu hơn và viết sâu hơn. Mất vài phút.",
+ "Conversations are kept in your account, so they open on every device where you sign in.": "Các cuộc trò chuyện được giữ trong tài khoản của bạn, để mở được trên mọi thiết bị bạn đăng nhập.",
+ "Let Siege remember things": "Cho phép Siege ghi nhớ",
+ "Siege may ask to keep short facts, like your church role or what you are studying. Nothing is kept unless you tap Keep.": "Siege có thể xin giữ vài điều ngắn, như vai trò của bạn trong hội thánh hay điều bạn đang học. Không có gì được giữ nếu bạn không nhấn Giữ.",
+ "What Siege remembers": "Điều Siege ghi nhớ",
+ "Forget “{title}”": "Quên “{title}”",
+ "Forget everything": "Quên tất cả",
+ "Nothing yet.": "Chưa có gì.",
+ "Your conversations and the facts you keep are stored in your account until you delete them. Deleting your account removes them.": "Các cuộc trò chuyện và những điều bạn giữ được lưu trong tài khoản cho đến khi bạn xóa. Xóa tài khoản sẽ xóa chúng.",
+ "Siege would like to remember": "Siege muốn ghi nhớ",
+ "Siege would like to remember:": "Siege muốn ghi nhớ:",
+ "Kept. You can see it in Siege settings.": "Đã giữ. Bạn có thể xem trong cài đặt Siege.",
+ "Not kept.": "Không giữ.",
+ "Keep": "Giữ",
+ "No thanks": "Không, cảm ơn"
 }

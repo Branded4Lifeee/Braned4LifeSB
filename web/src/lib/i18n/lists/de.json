@@ -1220,5 +1220,19 @@
  "Children": "Kinder",
  "Outreach, people new to faith": "Für Menschen, die neu im Glauben sind",
  "Richer plan": "Ausführlicherer Plan",
- "A stronger model studies longer and writes in more depth. Takes a few minutes.": "Ein stärkeres Modell studiert länger und schreibt tiefer. Dauert ein paar Minuten."
+ "A stronger model studies longer and writes in more depth. Takes a few minutes.": "Ein stärkeres Modell studiert länger und schreibt tiefer. Dauert ein paar Minuten.",
+ "Conversations are kept in your account, so they open on every device where you sign in.": "Gespräche bleiben in deinem Konto, damit sie sich auf jedem Gerät öffnen, auf dem du angemeldet bist.",
+ "Let Siege remember things": "Siege Dinge merken lassen",
+ "Siege may ask to keep short facts, like your church role or what you are studying. Nothing is kept unless you tap Keep.": "Siege kann fragen, ob es kurze Fakten behalten darf, etwa deine Aufgabe in der Gemeinde oder was du gerade studierst. Nichts wird gespeichert, solange du nicht auf Behalten tippst.",
+ "What Siege remembers": "Was Siege sich merkt",
+ "Forget “{title}”": "„{title}“ vergessen",
+ "Forget everything": "Alles vergessen",
+ "Nothing yet.": "Noch nichts.",
+ "Your conversations and the facts you keep are stored in your account until you delete them. Deleting your account removes them.": "Deine Gespräche und die Fakten, die du behältst, bleiben in deinem Konto, bis du sie löschst. Wenn du dein Konto löschst, werden sie entfernt.",
+ "Siege would like to remember": "Siege möchte sich etwas merken",
+ "Siege would like to remember:": "Siege möchte sich merken:",
+ "Kept. You can see it in Siege settings.": "Behalten. Du findest es in den Siege-Einstellungen.",
+ "Not kept.": "Nicht behalten.",
+ "Keep": "Behalten",
+ "No thanks": "Nein, danke"
 }

@@ -19,6 +19,7 @@ import type { RegistrationResponseJSON, AuthenticationResponseJSON } from '@simp
 import { mailReady, sendCode, type MailEnv } from './email';
 import { APP_CERTS } from './app-cert';
 import { serveCopy, deleteAll, type Env as FilesEnv } from './sync';
+import { forgetUser, exportUser, type MemoryFiles } from './siege/memory';
 import { oauth, waysIn, type OAuthEnv } from './oauth';
 
 /** The little of D1 used here (the tests run it on SQLite). */
@@ -157,6 +158,9 @@ export async function tidy(db: D1Database, now: number) {
     db.prepare('DELETE FROM sync_wraps WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
     db.prepare('DELETE FROM passkeys WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
     db.prepare('DELETE FROM identities WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
+    db.prepare('DELETE FROM siege_memory WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
+    db.prepare('DELETE FROM siege_conv WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
+    db.prepare("DELETE FROM siege_memory WHERE state = 'pending' AND made < ?").bind(now - 7 * DAY),
     db.prepare('DELETE FROM users WHERE seen < ?').bind(gone),
   ]);
 }
@@ -554,8 +558,9 @@ export async function account(request: Request, rest: string, env: Env, now = Da
         notes = 'Your notes could not be read for this file. Save a backup file from Settings instead.';
       }
     }
+    const siege = await exportUser(db, env.FILES as unknown as MemoryFiles | undefined, session.user).catch(() => null);
     return json(
-      { what: 'Your Branded 4 Life account', made: new Date(now).toISOString(), ...data, notes },
+      { what: 'Your Branded 4 Life account', made: new Date(now).toISOString(), ...data, notes, siege },
       200,
       { 'content-disposition': 'attachment; filename="branded-4-life-account.json"' },
     );
@@ -565,6 +570,7 @@ export async function account(request: Request, rest: string, env: Env, now = Da
     const body = await readBody(request);
     if (body?.confirm !== 'delete') return fail('That did not work. Try again.', 400);
     if (env.FILES) await deleteAll({ FILES: env.FILES }, notesAt(session.user));
+    await forgetUser(db, env.FILES as unknown as MemoryFiles | undefined, session.user);
     await db.batch([
       db.prepare('DELETE FROM sessions WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM sync_wraps WHERE user = ?').bind(session.user),
