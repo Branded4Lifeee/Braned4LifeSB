@@ -1,10 +1,4 @@
 {
-  ".claude/settings.json": {
-    "mtime": 1797352605.5885007,
-    "seen": 1797352611.4893365,
-    "ast_hash": "0a0ef578e59e2bb38c69f1dcb49a0e1a",
-    "semantic_hash": ""
-  },
   ".github/actions/voice-setup/action.yml": {
     "mtime": 1797352605.5899656,
     "seen": 1797352611.4893434,
@@ -3537,12 +3531,6 @@
     "mtime": 1797352982.8233578,
     "seen": 1797353013.2838476,
     "ast_hash": "a40fa5f3101ef8b43001d3d0391eab43",
-    "semantic_hash": ""
-  },
-  "CLAUDE.md": {
-    "mtime": 1797352605.59007,
-    "seen": 1797352611.4898498,
-    "ast_hash": "83002ea5db332b40a385c8bc35c52169",
     "semantic_hash": ""
   },
   "README.md": {

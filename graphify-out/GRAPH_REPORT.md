@@ -329,7 +329,6 @@
 - Book dates
 - archive/README.md
 - data.js
-- CLAUDE.md
 - parallels.dart
 - mccheyne_days.dart
 - daily_verses.dart
