@@ -14,6 +14,7 @@
   import Command from './lib/Command.svelte';
   import Jump from './lib/Jump.svelte';
   import { newLook } from './lib/preview';
+  import Embers from './lib/Embers.svelte';
   import { tick } from 'svelte';
   import Tour from './lib/Tour.svelte';
   import Today from './lib/Today.svelte';
@@ -101,13 +102,25 @@
     if (document.hidden) void snapshot().catch(() => {});
   });
 
+  // The five places of the dock, in order, so moving between them can slide
+  // the way the finger would expect.
+  const TAB_OF: Partial<Record<View, number>> = { today: 0, read: 1, explore: 2, together: 3, mine: 4 };
+  function moveTo(next: View) {
+    if (!newLook) return 'pick';
+    const buttons = [...(dockEl?.querySelectorAll('button') ?? [])];
+    const from = buttons.findIndex((b) => b.classList.contains('on'));
+    const to = TAB_OF[next] ?? -1;
+    if (from < 0 || to < 0 || from === to) return 'pick';
+    return to > from ? 'tab-next' : 'tab-prev';
+  }
+
   function show(next: View) {
     if (view === next) return;
     const swap = () => {
       view = next;
       scrollTo({ top: 0, behavior: 'instant' });
     };
-    document.documentElement.dataset.move = 'pick';
+    document.documentElement.dataset.move = moveTo(next);
     if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(swap);
     else swap();
     if (next !== 'plans') planKey = null;
@@ -265,6 +278,7 @@
 <Jump {books} go={(p) => go(p, 'pick')} />
 {/if}
 <Aurora base={t.base} glow={t.glow} />
+{#if newLook && t.dark && view !== 'read'}<Embers glow={t.glow} />{/if}
 
 <a class="skip" href="#main">{tr('Skip to the page')}</a>
 <header class="bar">

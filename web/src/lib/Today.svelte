@@ -5,6 +5,7 @@
   // its picture, and under it only what is waiting for the reader.
   import { onMount } from 'svelte';
   import { at } from './base';
+  import { newLook } from './preview';
   import { allEngravings, chapter as loadChapter, type Book, type Engraving } from './data';
   import type { Place } from './settings.svelte';
   import { onChange, memories } from './user/store';
@@ -214,15 +215,24 @@
 </script>
 
 <div class="today">
-  <p class="hello">{greeting}</p>
+  {#if newLook}
+    <p class="hello" aria-label={greeting}>{#each [...greeting] as ch, i (i)}<span class="ch" style="--c: {i}" aria-hidden="true">{ch === ' ' ? '\u00a0' : ch}</span>{/each}</p>
+  {:else}
+    <p class="hello">{greeting}</p>
+  {/if}
   {#if verse}
     {@const v = verse as { ref: string; text: string; place: Place | null }}
     <section class="hero" class:ready aria-labelledby="vod-title">
       {#if art}<img class="art" src={at(`data/${art.image}`)} alt="" decoding="async" />{/if}
       <div class="fade" aria-hidden="true"></div>
+      {#if newLook}<div class="rays" aria-hidden="true"></div>{/if}
       <div class="words">
         <h2 id="vod-title">{t('Verse of the day')}</h2>
-        <p class="vod" lang="en">{v.text}</p>
+        {#if newLook}
+          <p class="vod" lang="en" aria-label={v.text}>{#each v.text.split(' ') as word, i (i)}<span class="w" style="--w: {i}" aria-hidden="true">{word}</span>{' '}{/each}</p>
+        {:else}
+          <p class="vod" lang="en">{v.text}</p>
+        {/if}
         <div class="vod-foot">
           <span>{v.ref}</span>
           <span class="acts">
@@ -834,6 +844,134 @@
     :global(html[data-look='new']) .card {
       flex: 0 0 68%;
       scroll-snap-align: start;
+    }
+  }
+  /* ---- New look, bold pass: the verse of the day as a film still. The
+     picture runs edge to edge and dissolves into the page, drifts slowly
+     (Ken Burns), light rays turn behind it, and the words surface one by one. */
+  .rays {
+    display: none;
+  }
+  :global(html[data-look='new']) .hello {
+    font-size: clamp(2.6rem, 12vw, 4rem);
+    margin: var(--space-5) var(--space-2) var(--space-2);
+    color: var(--text);
+    text-shadow: 0 0 28px color-mix(in srgb, var(--glow) 45%, transparent);
+  }
+  .ch {
+    display: inline-block;
+    animation: letter 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: calc(var(--c) * 38ms);
+  }
+  @keyframes letter {
+    from {
+      opacity: 0;
+      transform: translateY(0.45em) rotate(4deg);
+      filter: blur(8px);
+    }
+  }
+  :global(html[data-look='new']) .hero {
+    min-height: clamp(460px, 74vh, 720px);
+    margin-inline: calc(-1 * var(--space-4));
+    border: none;
+    border-radius: 0;
+    box-shadow: none;
+    background: transparent;
+    -webkit-mask-image: linear-gradient(to bottom, transparent 0, black 14%, black 86%, transparent 100%);
+    mask-image: linear-gradient(to bottom, transparent 0, black 14%, black 86%, transparent 100%);
+  }
+  :global(html[data-look='new']) .ready .art {
+    animation: drift 28s ease-in-out 1s infinite alternate;
+    filter: sepia(0.35) saturate(1.1) contrast(1.08) brightness(0.92);
+  }
+  @keyframes drift {
+    from {
+      transform: scale(1) translate(0, 0);
+    }
+    to {
+      transform: scale(1.16) translate(-3%, 2%);
+    }
+  }
+  :global(html[data-look='new']) .rays {
+    display: block;
+    position: absolute;
+    inset: -40%;
+    pointer-events: none;
+    background: repeating-conic-gradient(
+      from 0deg at 50% 18%,
+      color-mix(in srgb, var(--glow) 28%, transparent) 0deg 4deg,
+      transparent 4deg 13deg
+    );
+    -webkit-mask-image: radial-gradient(circle at 50% 18%, black 0, transparent 55%);
+    mask-image: radial-gradient(circle at 50% 18%, black 0, transparent 55%);
+    mix-blend-mode: screen;
+    opacity: 0.55;
+    animation: turn 60s linear infinite;
+  }
+  @keyframes turn {
+    to {
+      rotate: 360deg;
+    }
+  }
+  :global(html[data-look='new']) .words {
+    padding: var(--space-6) var(--space-5) calc(var(--space-6) + 4vh);
+  }
+  :global(html[data-look='new']) .vod {
+    font-size: clamp(2rem, 8.6vw, 3.1rem);
+    line-height: 1.12;
+    font-weight: 300;
+    letter-spacing: -0.012em;
+  }
+  .w {
+    display: inline-block;
+    animation: word 1100ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: calc(500ms + var(--w) * 70ms);
+  }
+  @keyframes word {
+    from {
+      opacity: 0;
+      transform: translateY(0.6em);
+      filter: blur(10px);
+    }
+  }
+  :global(html[data-look='new']) .words h2 {
+    color: var(--accent);
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    font-size: 0.74rem;
+    animation: word 900ms cubic-bezier(0.22, 1, 0.36, 1) 1.4s both;
+  }
+  :global(html[data-look='new']) .vod-foot {
+    animation: word 900ms cubic-bezier(0.22, 1, 0.36, 1) 1.6s both;
+  }
+  /* Cards rise into place as they scroll into view. */
+  @supports (animation-timeline: view()) {
+    :global(html[data-look='new']) .next,
+    :global(html[data-look='new']) .card,
+    :global(html[data-look='new']) .for h2 {
+      animation: surface linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 80%;
+    }
+  }
+  @keyframes surface {
+    from {
+      opacity: 0;
+      transform: translateY(40px) scale(0.96);
+      filter: blur(6px);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ch,
+    .w,
+    .rays,
+    :global(html[data-look='new']) .hello,
+    :global(html[data-look='new']) .ready .art,
+    :global(html[data-look='new']) .words h2,
+    :global(html[data-look='new']) .vod-foot,
+    :global(html[data-look='new']) .next,
+    :global(html[data-look='new']) .card {
+      animation: none !important;
     }
   }
 </style>

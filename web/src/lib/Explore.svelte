@@ -313,4 +313,75 @@
       height: 210px;
     }
   }
+  /* Bold pass: each room is unveiled by a wipe of light, and its picture
+     drifts against the scroll like a window onto a deeper scene. */
+  :global(html[data-look='new']) .tile {
+    animation: unveil 1000ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: calc(120ms + var(--i) * 90ms);
+  }
+  @keyframes unveil {
+    from {
+      clip-path: inset(100% 0 0 0 round var(--radius-lg));
+      transform: translateY(40px) scale(0.94);
+      opacity: 0;
+    }
+    to {
+      clip-path: inset(0 0 0 0 round var(--radius-lg));
+    }
+  }
+  :global(html[data-look='new']) .tile::after {
+    background:
+      linear-gradient(115deg, transparent 35%, color-mix(in srgb, var(--accent) 30%, transparent) 50%, transparent 65%) -200% 0 / 250% 100% no-repeat,
+      linear-gradient(to top, rgb(11 9 8 / 0.94) 10%, rgb(11 9 8 / 0.3) 55%, transparent 80%);
+    animation: sheen 1600ms cubic-bezier(0.22, 1, 0.36, 1) both;
+    animation-delay: calc(500ms + var(--i) * 90ms);
+  }
+  @keyframes sheen {
+    from {
+      background-position: -200% 0, 0 0;
+    }
+    to {
+      background-position: 200% 0, 0 0;
+    }
+  }
+  @supports (animation-timeline: view()) {
+    :global(html[data-look='new']) .tile img {
+      inset: -12% 0;
+      height: 124%;
+      animation: parallax linear both;
+      animation-timeline: view();
+    }
+  }
+  @keyframes parallax {
+    from {
+      transform: translateY(-8%);
+    }
+    to {
+      transform: translateY(8%);
+    }
+  }
+  :global(html[data-look='new']) .words strong {
+    font-size: 1.5rem;
+    text-shadow: 0 2px 20px rgb(0 0 0 / 0.6);
+  }
+  :global(html[data-look='new']) .pg > h1 {
+    font-size: clamp(2.8rem, 12vw, 4rem);
+    animation: unveil-text 900ms cubic-bezier(0.22, 1, 0.36, 1) both;
+  }
+  @keyframes unveil-text {
+    from {
+      opacity: 0;
+      transform: translateY(0.4em);
+      filter: blur(10px);
+      letter-spacing: 0.08em;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :global(html[data-look='new']) .tile,
+    :global(html[data-look='new']) .tile::after,
+    :global(html[data-look='new']) .tile img,
+    :global(html[data-look='new']) .pg > h1 {
+      animation: none;
+    }
+  }
 </style>

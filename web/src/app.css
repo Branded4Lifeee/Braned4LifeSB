@@ -77,6 +77,28 @@ html[data-move='pick']::view-transition-new(chapter) { animation-name: lift; }
 @keyframes in-right { from { transform: translateX(28%) scale(0.98); opacity: 0; } }
 @keyframes out-right { to { transform: translateX(28%) scale(0.96); opacity: 0; filter: blur(4px); } }
 @keyframes in-left { from { transform: translateX(-28%) scale(0.98); opacity: 0; } }
+/* New look: whole pages move like cards in a deck. Tabs slide toward the
+   side you tapped, with depth and blur; anything opened rises out of a haze. */
+html[data-look='new']::view-transition-group(root) { animation-duration: 560ms; }
+html[data-look='new']::view-transition-old(root),
+html[data-look='new']::view-transition-new(root) {
+  animation-duration: 560ms;
+  animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  animation-fill-mode: both;
+}
+html[data-look='new'][data-move='tab-next']::view-transition-old(root) { animation-name: deck-out-left; }
+html[data-look='new'][data-move='tab-next']::view-transition-new(root) { animation-name: deck-in-right; }
+html[data-look='new'][data-move='tab-prev']::view-transition-old(root) { animation-name: deck-out-right; }
+html[data-look='new'][data-move='tab-prev']::view-transition-new(root) { animation-name: deck-in-left; }
+html[data-look='new'][data-move='pick']::view-transition-old(root) { animation-name: haze-out; animation-duration: 360ms; }
+html[data-look='new'][data-move='pick']::view-transition-new(root) { animation-name: haze-in; }
+@keyframes deck-out-left { to { transform: translateX(-18%) scale(0.9); opacity: 0; filter: blur(10px) brightness(0.6); } }
+@keyframes deck-in-right { from { transform: translateX(30%) scale(1.04); opacity: 0; filter: blur(12px); } }
+@keyframes deck-out-right { to { transform: translateX(18%) scale(0.9); opacity: 0; filter: blur(10px) brightness(0.6); } }
+@keyframes deck-in-left { from { transform: translateX(-30%) scale(1.04); opacity: 0; filter: blur(12px); } }
+@keyframes haze-out { to { transform: scale(0.94); opacity: 0; filter: blur(12px) brightness(0.5); } }
+@keyframes haze-in { from { transform: translateY(48px) scale(1.03); opacity: 0; filter: blur(16px); } }
+
 @keyframes sink { to { transform: scale(0.94); opacity: 0; filter: blur(6px); } }
 @keyframes lift { from { transform: translateY(40px); opacity: 0; } }
 
@@ -120,6 +142,24 @@ html[data-look='new'] .pg .search:focus { border-color: var(--accent); box-shado
 html[data-look='new'] .pg .chips button { transition: background-color var(--dur-2) var(--ease-out), border-color var(--dur-2), color var(--dur-2); }
 html[data-look='new'] .pg .chips button:hover { border-color: color-mix(in srgb, var(--accent) 50%, var(--line)); }
 html[data-look='new'] .pg .chips button.on, html[data-look='new'] .pg .chips button[aria-pressed='true'] { background: color-mix(in srgb, var(--accent) 16%, transparent); border-color: color-mix(in srgb, var(--accent) 70%, transparent); color: var(--accent); }
+
+/* New look, bold pass: everything you press gives under the finger, and
+   lists and pictures surface as they scroll into view. */
+html[data-look='new'] button:not(:disabled):active,
+html[data-look='new'] a:active { transform: scale(0.965); transition: transform 90ms ease-out; }
+@supports (animation-timeline: view()) {
+  html[data-look='new'] .pg .row,
+  html[data-look='new'] .pg h2 {
+    animation: surface-in linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 70%;
+  }
+}
+@keyframes surface-in { from { opacity: 0; transform: translateY(32px) scale(0.97); filter: blur(5px); } }
+@media (prefers-reduced-motion: reduce) {
+  html[data-look='new'] .pg .row, html[data-look='new'] .pg h2 { animation: none; }
+  html[data-look='new'] button:active, html[data-look='new'] a:active { transform: none; }
+}
 
 @media print {
   header.bar, nav.dock, .dock-fade, .skip, .listenbar { display: none !important; }

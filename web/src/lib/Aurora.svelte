@@ -3,6 +3,7 @@
   // A port of shaders/aurora.frag from the Android app to WebGL2.
   import { onMount } from 'svelte';
   import { rgb } from './themes';
+  import { newLook } from './preview';
 
   let { base, glow }: { base: string; glow: string } = $props();
   let canvas: HTMLCanvasElement;
@@ -25,6 +26,8 @@
   uniform float uTime;
   uniform vec3 uBase;
   uniform vec3 uGlow;
+  uniform float uStrength;
+  uniform float uReach;
   out vec4 fragColor;
   void main() {
     vec2 uv = gl_FragCoord.xy / uSize;
@@ -34,8 +37,8 @@
     float b = sin((uv.x + uv.y) * 2.3 - t + a);
     float band = pow(max(0.0, 0.5 * a + 0.5 * b), 3.0);
     // A quiet glow near the top that fades out well before the text.
-    float fade = 1.0 - smoothstep(0.0, 0.75, uv.y);
-    fragColor = vec4(mix(uBase, uGlow, band * fade * fade * 0.2), 1.0);
+    float fade = 1.0 - smoothstep(0.0, uReach, uv.y);
+    fragColor = vec4(mix(uBase, uGlow, band * fade * fade * uStrength), 1.0);
   }`;
 
   onMount(() => {
@@ -66,6 +69,8 @@
     const uTime = gl.getUniformLocation(prog, 'uTime');
     const uBase = gl.getUniformLocation(prog, 'uBase');
     const uGlow = gl.getUniformLocation(prog, 'uGlow');
+    const uStrength = gl.getUniformLocation(prog, 'uStrength');
+    const uReach = gl.getUniformLocation(prog, 'uReach');
 
     // The bands are soft, so half resolution looks the same and costs a quarter.
     const scale = 0.5;
@@ -85,11 +90,14 @@
     // One full cycle every 40 seconds, as in the app.
     const draw = (now: number) => {
       resize();
-      const t = reduce.matches ? 0.18 : ((now - start) / 40000) % 1;
+      const t = reduce.matches ? 0.18 : ((now - start) / (newLook ? 22000 : 40000)) % 1;
       gl.uniform2f(uSize, canvas.width, canvas.height);
       gl.uniform1f(uTime, t);
       gl.uniform3fv(uBase, colours.base);
       gl.uniform3fv(uGlow, colours.glow);
+      // The new look burns brighter and its light reaches further down the page.
+      gl.uniform1f(uStrength, newLook ? 0.5 : 0.2);
+      gl.uniform1f(uReach, newLook ? 1.1 : 0.75);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
     };
     const loop = (now: number) => {
