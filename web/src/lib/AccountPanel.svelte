@@ -13,13 +13,14 @@
     removePasskey, signOutDevice, signOut, downloadAccount, deleteAccount,
     accountNotes, setAccountNotes,
     emailState, loadEmailReady, sendEmailCode, signInWithCode, addEmail, removeEmail, COLOURS,
+    otherSites, loadOtherSites, signInWith, takeReturn, finishWithSite, removeSite, SITE_NAMES,
   } from './user/account.svelte';
 
   let { joinCode = '' }: { joinCode?: string } = $props();
 
 
   /** What the signed-out page shows: the start, the new-account form, or the email code steps. */
-  let step = $state<'start' | 'create'>('start');
+  let step = $state<'start' | 'create' | 'finish'>('start');
   let name = $state('');
   let adult = $state(false);
   let editing = $state(false);
@@ -36,10 +37,36 @@
   let codeId = $state('');
   let code = $state('');
 
+  /** A new account after signing in with another site: its one-time code. */
+  let finishCode = $state('');
+
   onMount(() => {
-    loadAccount();
     loadEmailReady();
+    loadOtherSites();
+    run(async () => {
+      const r = await takeReturn();
+      if (!r) return loadAccount();
+      if (r.error) throw new Error(r.error);
+      if (r.finish) {
+        finishCode = r.finish.code;
+        name = r.finish.name;
+        step = 'finish';
+      }
+      if (r.linked) note = t('{site} added. You can sign in with it now.', { site: r.linked });
+    });
   });
+
+  const finish = () =>
+    run(async () => {
+      await finishWithSite(finishCode, name, adult);
+      step = 'start';
+      finishCode = '';
+      name = '';
+      adult = false;
+    });
+
+  /** How many ways in the account has: one cannot be removed. */
+  const ways = $derived(accountState.info ? accountState.info.passkeys.length + (accountState.info.account.email ? 1 : 0) + (accountState.info.identities?.length ?? 0) : 0);
 
   const when = (ms: number) => new Date(ms).toLocaleDateString(lang.code === 'en' ? undefined : locale(), { dateStyle: 'medium' });
 
@@ -231,16 +258,23 @@
             <svg viewBox="0 0 24 24" width="20" height="20"><circle cx="8" cy="12" r="4" /><path d="M12 12h9M18 12v3M21 12v2" /></svg>
           </span>
           <span class="grow"><span class="rt">{t('Passkey')} · {k.label}</span><span class="rs">{t('Last used {when}', { when: when(k.used) })}</span></span>
-          {#if info.passkeys.length > 1 || info.account.email}<button class="text" disabled={busy} onclick={() => run(() => removePasskey(k.id))}>{t('Remove')}</button>{/if}
+          {#if ways > 1}<button class="text" disabled={busy} onclick={() => run(() => removePasskey(k.id))}>{t('Remove')}</button>{/if}
         </li>
       {/each}
       {#if info.account.email}
         <li>
           <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="20" height="20"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="M3 7l9 6 9-6" /></svg></span>
           <span class="grow"><span class="rt">{info.account.email}</span><span class="rs">{t('Email code, for when your passkey is not with you')}</span></span>
-          {#if info.passkeys.length > 0}<button class="text" disabled={busy} onclick={() => run(removeEmail)}>{t('Remove')}</button>{/if}
+          {#if ways > 1}<button class="text" disabled={busy} onclick={() => run(removeEmail)}>{t('Remove')}</button>{/if}
         </li>
       {/if}
+      {#each info.identities ?? [] as o (o.provider + o.subject)}
+        <li>
+          <span class="icon site" aria-hidden="true">{(SITE_NAMES[o.provider] ?? o.provider)[0]}</span>
+          <span class="grow"><span class="rt">{SITE_NAMES[o.provider] ?? o.provider}{o.email ? ` · ${o.email}` : ''}</span><span class="rs">{t('Last used {when}', { when: when(o.used) })}</span></span>
+          {#if ways > 1}<button class="text" disabled={busy} onclick={() => run(() => removeSite(o.provider, o.subject))}>{t('Remove')}</button>{/if}
+        </li>
+      {/each}
     </ul>
     {#if emailStep}
       {@render emailForm(false)}
@@ -248,6 +282,9 @@
       <div class="buttons">
         {#if works}<button disabled={busy} onclick={() => run(addPasskey, t('Passkey added.'))}>{t('Add a passkey')}</button>{/if}
         {#if !info.account.email && emailState.ready}<button disabled={busy} onclick={() => (emailStep = 'address')}>{t('Add an email')}</button>{/if}
+        {#each otherSites.ready.filter((p) => !info.identities?.some((o) => o.provider === p)) as p (p)}
+          <button disabled={busy} onclick={() => run(() => signInWith(p, true))}>{t('Add {site}', { site: SITE_NAMES[p] ?? p })}</button>
+        {/each}
       </div>
       <p class="quiet small">{t('Add a passkey on each phone or computer you use, or an email, so losing one does not lock you out.')}</p>
     {/if}
@@ -291,7 +328,21 @@
         <button onclick={() => (step = 'start')}>{t('Cancel')}</button>
       </div>
       <p class="quiet small">{t('Your phone or computer will ask for its screen lock (fingerprint, face or PIN) to make a passkey. There is no password.')}</p>
+    {:else if step === 'finish'}
+      <p class="quiet">{t('Almost there. Choose the name others see.')}</p>
+      {@render nameFields()}
+      <div class="buttons">
+        <button class="primary" disabled={busy || name.trim().length < 2 || !adult} onclick={finish}>{t('Create the account')}</button>
+        <button onclick={() => { step = 'start'; finishCode = ''; }}>{t('Cancel')}</button>
+      </div>
     {:else}
+      {#if otherSites.ready.length}
+        <div class="stack">
+          {#each otherSites.ready as p (p)}
+            <button class="site-button" disabled={busy} onclick={() => run(() => signInWith(p))}>{t('Continue with {site}', { site: SITE_NAMES[p] ?? p })}</button>
+          {/each}
+        </div>
+      {/if}
       {#if works}
         <div class="stack">
           <button class="primary" disabled={busy} onclick={() => (step = 'create')}>{t('Create an account')}</button>
@@ -337,6 +388,8 @@
   .small { font-size: 0.88rem; }
   .warn { color: #ff8a80; }
   .nudge { color: var(--accent); margin: var(--space-2) 0; }
+  .icon.site { font-weight: 700; font-size: 1.05rem; color: var(--accent); text-align: center; }
+  .site-button { background: var(--text); color: var(--base); border-color: var(--text); font-weight: 600; }
   .grow { flex: 1; min-width: 0; }
   .who { display: flex; align-items: center; gap: var(--space-3); }
   .name { font-family: var(--heading-font, 'Spectral'), serif; font-size: 1.4rem; }

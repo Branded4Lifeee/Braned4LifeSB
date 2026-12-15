@@ -1095,5 +1095,13 @@
  "Notes on this device only": "Ghi chú chỉ trên thiết bị này",
  "notes saved": "đã lưu ghi chú",
  "notes on this device": "ghi chú trên thiết bị này",
- "Sign in again to keep your notes in your account.": "Đăng nhập lại để tiếp tục lưu ghi chú trong tài khoản."
+ "Sign in again to keep your notes in your account.": "Đăng nhập lại để tiếp tục lưu ghi chú trong tài khoản.",
+ "{site} added. You can sign in with it now.": "Đã thêm {site}. Giờ bạn có thể đăng nhập bằng nó.",
+ "Add {site}": "Thêm {site}",
+ "Almost there. Choose the name others see.": "Sắp xong. Chọn tên mà người khác sẽ thấy.",
+ "Continue with {site}": "Tiếp tục với {site}",
+ "That way of signing in is not ready yet.": "Cách đăng nhập này chưa sẵn sàng.",
+ "Signing in was cancelled.": "Đã hủy đăng nhập.",
+ "Signing in did not work. Try again.": "Đăng nhập không thành công. Hãy thử lại.",
+ "That account is already used to sign in to another account here.": "Tài khoản đó đã được dùng để đăng nhập vào một tài khoản khác ở đây."
 }
