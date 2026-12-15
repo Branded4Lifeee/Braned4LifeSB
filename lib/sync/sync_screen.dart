@@ -120,7 +120,7 @@ class _SyncScreenState extends State<SyncScreen> {
           children: [
             Text(
               t(
-                'Keep your notes, highlights, lists, plans, sermon notes and prayers the same on this phone, other phones and the website. There is no account. Everything is locked on the device with your sync code before it is sent, so nobody else can read it, not even the server that keeps it.',
+                'Keep your notes, highlights, lists, plans, sermon notes and prayers the same on this phone, other phones and the website. No account is needed. Everything is locked on the device with your sync code before it is sent, so nobody else can read it, not even the server that keeps it.',
               ),
               style: theme.textTheme.bodyMedium,
             ),

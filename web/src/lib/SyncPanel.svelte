@@ -89,7 +89,7 @@
 
   {#if !syncState.code}
     <p class="quiet">
-      {t('Keep your notes, highlights, lists, plans and answers the same on your phone and computer. There is no account: your devices share a code, and everything is locked with it before it leaves the device, so nobody else can read it, not even this site.')}
+      {t('Keep your notes, highlights, lists, plans and answers the same on your phone and computer. No account is needed: your devices share a code, and everything is locked with it before it leaves the device, so nobody else can read it, not even this site.')}
     </p>
     {#if syncState.message}<p class="message" role="status">{t(syncState.message)}</p>{/if}
     <div class="buttons">

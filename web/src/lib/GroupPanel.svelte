@@ -178,7 +178,7 @@
     </form>
     <p class="quiet small">{t('Without a name, the group sees only how many have read each day, never who.')}</p>
   {:else}
-    <p class="quiet">{t('Share this plan by link so a church or a small group reads the same passages together. There are no accounts.')}</p>
+    <p class="quiet">{t('Share this plan by link so a church or a small group reads the same passages together. No account is needed.')}</p>
     <label class="start">
       <span>{t('Start together on')}</span>
       <input type="date" bind:value={start} />

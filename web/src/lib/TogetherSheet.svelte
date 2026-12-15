@@ -75,7 +75,7 @@
 <Sheet bind:open label={t('Read with a friend')}>
   <h2>{t('Read with a friend')}</h2>
   {#if !together.code}
-    <p class="quiet">{t('Open the same chapter together and see each other’s highlights as you make them. No accounts. What you send is locked with the code, so only those with it can read it, and nothing is kept once you leave.')}</p>
+    <p class="quiet">{t('Open the same chapter together and see each other’s highlights as you make them. No account needed. What you send is locked with the code, so only those with it can read it, and nothing is kept once you leave.')}</p>
     <label class="field">
       <span>{t('Your name (shown to your friend)')}</span>
       <input bind:value={name} maxlength="30" autocomplete="given-name" placeholder={t('Optional')} />
