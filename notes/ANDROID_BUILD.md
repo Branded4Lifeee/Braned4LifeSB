@@ -38,7 +38,8 @@ The "Check the Android project" step in build.yml fails if any of these go.
    point tools, tests, code comments and notes at the new places.
 3. done: drop the regenerate and patch steps from build.yml, keep the checks
    (as one step), cache Gradle (setup-java) and Flutter (flutter-action).
-4. doing: confirm Build (analyze, test, APK, signing) is green on main.
+4. done: Build is green on main (run 49670629482 on efe8fb4: check, analyze,
+   test, APK with ARM-only libraries, signed with the b4l key).
 
 ## Open questions
 - None. No release is made here; v1.7.2 stays the owner's call.
