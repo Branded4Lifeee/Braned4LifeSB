@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.2.1 (2026-12-15)
+- Every share is now a branded4life.net link: Share plan, Share on a reading list and sharing your notes offer Send a link, which opens in the app or on the website. Study codes (gecko-study:…) are no longer made; old ones still open, by pasting them or sharing them into the app.
+- branded4life.net links open in the app: tap a /s/ link or a group plan link in a message and the app opens it (a study to follow, a reading list, notes, a plan, a friend's chapter or a group plan to join). Sharing a group plan link into the app opens it too. Open a study someone sent now takes a pasted link as well as an old code.
 ## 1.2.0 (2026-12-14)
 - Study packs: in Explore, Learn, Study packs, ready-made courses such as Romans a chapter a day, Psalms for hard times and Meet Jesus in John. One tap on Start this pack adds its reading plan to Today, its verses to Learn by heart and gives you its theme to follow through the Bible. The pack page shows where you are in each. The website has the same packs, and a pack's plan goes along with backups and sync.
 - Sermon mode: in Sermon notes, tap the cast button to put your notes on a TV or projector (cast your phone's screen or use a cable). It steps through the title, each point and then every verse you typed under it, one verse at a time in large letters. Tap the right side or use a keyboard's arrows to go on; Verses only leaves your own notes off the screen. The website has the same, from Present on a screen.

@@ -1,7 +1,8 @@
 // Optional accounts: sign up and sign in with a passkey (a real P-256 key made
 // here, signing as a phone would), sessions, names, export and delete.
 import { describe, expect, it } from 'vitest';
-import { account, cleanName, rpId, type Env } from '../worker/account';
+import { account, cleanName, rpId, PRF_SALT, type Env } from '../worker/account';
+import { createHash } from 'node:crypto';
 import { fakeD1 } from './d1';
 
 const ORIGIN = 'https://branded4life.net';
@@ -239,6 +240,42 @@ describe('accounts', () => {
     await s.call('POST', '/login/options', {});
     expect((s.DB.raw.prepare('SELECT COUNT(*) AS n FROM users').get() as { n: number }).n).toBe(0);
     expect((s.DB.raw.prepare('SELECT COUNT(*) AS n FROM passkeys').get() as { n: number }).n).toBe(0);
+  });
+
+  it('asks every passkey for the same sync secret', async () => {
+    expect(PRF_SALT).toBe(createHash('sha256').update('branded4life account sync v1').digest('base64url'));
+    const s = setup();
+    expect((await s.call('POST', '/login/options', {})).body.options.extensions.prf.eval.first).toBe(PRF_SALT);
+    expect((await s.call('POST', '/register/options', { name: 'Ruth', adult: true })).body.options.extensions.prf.eval.first).toBe(PRF_SALT);
+  });
+
+  it('keeps one locked sync code per passkey, for one code at a time', async () => {
+    const s = setup();
+    const a = await makePasskey();
+    await signUp(s, a);
+    expect((await s.call('GET', '')).body.syncLinked).toBe(false);
+    const locked = 'L'.repeat(60);
+    expect((await s.call('PUT', '/sync', { passkey: 'not-mine-at-all-xxxxx', locked, check: 'ab'.repeat(16) })).status).toBe(400);
+    expect((await s.call('PUT', '/sync', { passkey: a.id, locked, check: 'ab'.repeat(16) })).status).toBe(200);
+    expect((await s.call('GET', '')).body.syncLinked).toBe(true);
+    // A second passkey with the same code is added beside it.
+    const b = await makePasskey();
+    const o = await s.call('POST', '/register/options', {});
+    await s.call('POST', '/register/verify', { id: o.body.id, response: await b.create(o.body.options) });
+    await s.call('PUT', '/sync', { passkey: b.id, locked: 'M'.repeat(60), check: 'ab'.repeat(16) });
+    expect((await s.call('GET', '/sync')).body.wraps).toHaveLength(2);
+    // A new code replaces the old one for every passkey.
+    await s.call('PUT', '/sync', { passkey: b.id, locked: 'N'.repeat(60), check: 'cd'.repeat(16) });
+    expect((await s.call('GET', '/sync')).body.wraps).toEqual([{ passkey: b.id, locked: 'N'.repeat(60), check: 'cd'.repeat(16) }]);
+    // Removing the passkey removes its copy; turning sync off removes all.
+    await s.call('PUT', '/sync', { passkey: a.id, locked, check: 'cd'.repeat(16) });
+    await s.call('DELETE', `/passkeys/${b.id}`);
+    expect((await s.call('GET', '/sync')).body.wraps.map((w: any) => w.passkey)).toEqual([a.id]);
+    await s.call('DELETE', '/sync');
+    expect((await s.call('GET', '/sync')).body.wraps).toEqual([]);
+    await s.call('PUT', '/sync', { passkey: a.id, locked, check: 'cd'.repeat(16) });
+    await s.call('DELETE', '', { confirm: 'delete' });
+    expect((s.DB.raw.prepare('SELECT COUNT(*) AS n FROM sync_wraps').get() as { n: number }).n).toBe(0);
   });
 
   it('exports the account and deletes everything about it', async () => {

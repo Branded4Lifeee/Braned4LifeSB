@@ -2,7 +2,8 @@ import 'fake-indexeddb/auto';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { readStudy, studyCode, StudyError } from '../src/lib/user/share';
+import { readStudy, studyCode, studyBody, StudyError } from '../src/lib/user/share';
+import { shareIdFrom } from '../src/lib/shares';
 import * as store from '../src/lib/user/store';
 import type { Book } from '../src/lib/data';
 
@@ -39,6 +40,19 @@ describe('shared studies', () => {
     const code = await studyCode(books, study);
     expect(code.startsWith('gecko-study:')).toBe(true);
     expect((await readStudy(books, code)).study).toEqual(study);
+  });
+
+  it('shares as the body of a /s/ link, read back the same', async () => {
+    const study = { kind: 'plan' as const, title: 'Luke', entries: [{ book: 42, chapter: 1, verse: 0, note: '', highlight: null }, { book: 42, chapter: 2, verse: 0, note: '', highlight: null }], days: 2, planKey: 'luke' };
+    const body = studyBody(books, study);
+    expect(JSON.stringify(body)).not.toContain('gecko-study:');
+    expect((await readStudy(books, JSON.stringify(body))).study).toEqual(study);
+  });
+
+  it('finds the id in a pasted link', () => {
+    expect(shareIdFrom('Luke\nOpen it: https://branded4life.net/s/abc123xyz9 thanks')).toBe('abc123xyz9');
+    expect(shareIdFrom('http://localhost:8787/s/abc123xyz9')).toBe('abc123xyz9');
+    expect(shareIdFrom('gecko-study:H4sI')).toBeNull();
   });
 
   it('refuses what is not a study', async () => {

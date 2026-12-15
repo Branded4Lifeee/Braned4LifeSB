@@ -1,6 +1,7 @@
 // Studies one reader sends another: a reading list, notes or a reading plan,
-// as a file or a `gecko-study:` code (base64url of the gzipped file). The same
-// format as lib/data/study_share.dart, so codes move between the app and the site.
+// as a file or a branded4life.net/s/ link whose body is the same file. Old
+// `gecko-study:` codes (base64url of the gzipped file) still open, but are no
+// longer made. The same format as lib/data/study_share.dart.
 
 import type { Book } from '../data';
 import { HIGHLIGHTS } from './backup';
@@ -71,7 +72,10 @@ export function studyFile(books: Book[], study: Study): string {
   });
 }
 
-/** The study as one line of letters that survives being sent in a message. */
+/** The study file as the body of a /s/ share (kind = the study's kind). */
+export const studyBody = (books: Book[], study: Study): unknown => JSON.parse(studyFile(books, study));
+
+/** The study as one line of letters. Only for old codes and tests: shares are /s/ links now. */
 export async function studyCode(books: Book[], study: Study): Promise<string> {
   const gz = await pipe(new TextEncoder().encode(studyFile(books, study)), new CompressionStream('gzip'));
   return STUDY_CODE_START + toBase64Url(gz);

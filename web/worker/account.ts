@@ -85,6 +85,13 @@ async function overLimit(db: D1Database, action: string, request: Request, now: 
 
 const UNUSED_DAYS = 730;
 
+/**
+ * What every device asks each passkey for (the PRF extension's input), so the
+ * same passkey gives the same secret on the site and in the app. Base64url of
+ * SHA-256("branded4life account sync v1").
+ */
+export const PRF_SALT = '9j0bqxWq19L6PkcHBVqlk9dD9ExPgd5661KxcxPgkKk';
+
 /** Clears what has run out: challenges, limits, old sessions, and accounts unused for 2 years. */
 export async function tidy(db: D1Database, now: number) {
   const gone = now - UNUSED_DAYS * DAY;
@@ -93,6 +100,7 @@ export async function tidy(db: D1Database, now: number) {
     db.prepare('DELETE FROM limits WHERE reset < ?').bind(now),
     db.prepare('DELETE FROM sessions WHERE seen < ?').bind(now - SESSION_DAYS * DAY),
     db.prepare('DELETE FROM sessions WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
+    db.prepare('DELETE FROM sync_wraps WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
     db.prepare('DELETE FROM passkeys WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
     db.prepare('DELETE FROM users WHERE seen < ?').bind(gone),
   ]);
@@ -152,8 +160,10 @@ async function me(db: D1Database, user: string, sessionId: string) {
   const u = await db.prepare('SELECT id, name, colour, created FROM users WHERE id = ?').bind(user).first<{ id: string; name: string; colour: number; created: number }>();
   const keys = await db.prepare('SELECT id, label, created, used FROM passkeys WHERE user = ? ORDER BY created').bind(user).all<{ id: string; label: string; created: number; used: number }>();
   const sessions = await db.prepare('SELECT id, label, created, seen FROM sessions WHERE user = ? ORDER BY seen DESC').bind(user).all<{ id: string; label: string; created: number; seen: number }>();
+  const linked = await db.prepare('SELECT COUNT(*) AS n FROM sync_wraps WHERE user = ?').bind(user).first<{ n: number }>();
   return {
     account: u,
+    syncLinked: (linked?.n ?? 0) > 0,
     passkeys: keys.results,
     sessions: sessions.results.map((s) => ({ ...s, current: s.id === sessionId })),
   };
@@ -224,6 +234,7 @@ export async function account(request: Request, rest: string, env: Env, now = Da
       attestationType: 'none',
       excludeCredentials: exclude,
       authenticatorSelection: { residentKey: 'required', userVerification: 'preferred' },
+      extensions: { prf: { eval: { first: PRF_SALT } } } as never,
     });
     const id = random(12);
     await db
@@ -273,7 +284,7 @@ export async function account(request: Request, rest: string, env: Env, now = Da
   if (parts[0] === 'login' && parts[1] === 'options' && method === 'POST') {
     if (await overLimit(db, 'login', request, now)) return fail('Too many tries. Wait an hour and try again.', 429);
     await tidy(db, now);
-    const options = await generateAuthenticationOptions({ rpID: rp, userVerification: 'preferred' });
+    const options = await generateAuthenticationOptions({ rpID: rp, userVerification: 'preferred', extensions: { prf: { eval: { first: PRF_SALT } } } as never });
     const id = random(12);
     await db.prepare('INSERT INTO challenges (id, challenge, kind, expires) VALUES (?, ?, ?, ?)').bind(id, options.challenge, 'login', now + CHALLENGE_MS).run();
     return json({ id, options });
@@ -341,8 +352,37 @@ export async function account(request: Request, rest: string, env: Env, now = Da
   if (parts[0] === 'passkeys' && parts[1] && method === 'DELETE') {
     const count = await db.prepare('SELECT COUNT(*) AS n FROM passkeys WHERE user = ?').bind(session.user).first<{ n: number }>();
     if ((count?.n ?? 0) <= 1) return fail('This is the only way into your account, so it cannot be removed. Delete the account instead.', 400);
-    await db.prepare('DELETE FROM passkeys WHERE id = ? AND user = ?').bind(decodeURIComponent(parts[1]), session.user).run();
+    const id = decodeURIComponent(parts[1]);
+    await db.batch([
+      db.prepare('DELETE FROM sync_wraps WHERE passkey = ? AND user = ?').bind(id, session.user),
+      db.prepare('DELETE FROM passkeys WHERE id = ? AND user = ?').bind(id, session.user),
+    ]);
     return json(await me(db, session.user, session.id));
+  }
+
+  // Sync carried by the account: locked copies of the sync code, one per passkey.
+  if (parts[0] === 'sync' && parts.length === 1) {
+    if (method === 'GET') {
+      const rows = await db.prepare('SELECT passkey, locked, code_check AS "check" FROM sync_wraps WHERE user = ?').bind(session.user).all<{ passkey: string; locked: string; check: string }>();
+      return json({ wraps: rows.results });
+    }
+    if (method === 'PUT') {
+      const body = await readBody(request);
+      const passkey = body?.passkey, locked = body?.locked, check = body?.check;
+      if (typeof passkey !== 'string' || typeof locked !== 'string' || typeof check !== 'string' || !/^[A-Za-z0-9_-]{20,400}$/.test(locked) || !/^[0-9a-f]{16,64}$/.test(check)) return fail('That did not work. Try again.', 400);
+      const own = await db.prepare('SELECT 1 FROM passkeys WHERE id = ? AND user = ?').bind(passkey, session.user).first();
+      if (!own) return fail('That passkey is not part of this account.', 400);
+      await db.batch([
+        // A different code replaces the old one everywhere: one account, one sync.
+        db.prepare('DELETE FROM sync_wraps WHERE user = ? AND code_check != ?').bind(session.user, check),
+        db.prepare('INSERT OR REPLACE INTO sync_wraps (passkey, user, locked, code_check, changed) VALUES (?, ?, ?, ?, ?)').bind(passkey, session.user, locked, check, now),
+      ]);
+      return json({ ok: true });
+    }
+    if (method === 'DELETE') {
+      await db.prepare('DELETE FROM sync_wraps WHERE user = ?').bind(session.user).run();
+      return json({ ok: true });
+    }
   }
 
   if (parts[0] === 'export' && method === 'GET') {
@@ -359,6 +399,7 @@ export async function account(request: Request, rest: string, env: Env, now = Da
     if (body?.confirm !== 'delete') return fail('That did not work. Try again.', 400);
     await db.batch([
       db.prepare('DELETE FROM sessions WHERE user = ?').bind(session.user),
+      db.prepare('DELETE FROM sync_wraps WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM passkeys WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM challenges WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM users WHERE id = ?').bind(session.user),

@@ -1,3 +1,4 @@
+import { APP_CERTS } from './app-cert';
 import { UK_COUNTRIES, isHeld, HELD_PATHS } from './region';
 import { isAppPage } from './routes';
 import { voice } from './voice';
@@ -71,6 +72,7 @@ export default {
     const country = (request.cf?.country as string | undefined) ?? null;
     const path = url.pathname;
 
+    if (path === '/.well-known/assetlinks.json') return assetLinks();
     if (path === '/download/android' || path === '/download/branded-4-life.apk') return apk(request, env);
     if (path.startsWith('/download/')) return new Response('Not found', { status: 404 });
 
@@ -133,3 +135,19 @@ export default {
     return response;
   },
 } satisfies ExportedHandler<Env>;
+
+/**
+ * Lets Android open branded4life.net links (/s/…, group plans) straight in
+ * the app (https://developer.android.com/training/app-links/verify-android-applinks).
+ */
+function assetLinks(): Response {
+  const body = APP_CERTS.length
+    ? [
+        {
+          relation: ['delegate_permission/common.handle_all_urls'],
+          target: { namespace: 'android_app', package_name: 'io.github.ghostkrampus.gecko_bible', sha256_cert_fingerprints: APP_CERTS },
+        },
+      ]
+    : [];
+  return Response.json(body, { headers: { 'cache-control': 'public, max-age=3600' } });
+}
