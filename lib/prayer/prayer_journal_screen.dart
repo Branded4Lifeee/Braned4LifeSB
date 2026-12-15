@@ -13,6 +13,7 @@ import '../data/bible_repository.dart';
 import '../settings.dart';
 import '../study/sermons_screen.dart';
 import '../ui/gallery.dart';
+import 'pray_through_screen.dart';
 
 /// One prayer.
 class Prayer {
@@ -78,6 +79,57 @@ List<Prayer> prayersIn(Settings settings) =>
 
 void savePrayers(Settings settings, List<Prayer> prayers) => settings.prayers =
     prayers.isEmpty ? '' : jsonEncode([for (final p in prayers) p.toJson()]);
+
+/// Whole days from one 2026-12-12 date to another; 0 when either is missing.
+int daysFrom(String from, String to) {
+  final a = DateTime.tryParse('${from}T00:00:00Z');
+  final b = DateTime.tryParse('${to}T00:00:00Z');
+  if (a == null || b == null) return 0;
+  final d = b.difference(a).inHours / 24;
+  return d < 0 ? 0 : d.round();
+}
+
+/// How the journal stands, as web/src/lib/prayers.ts.
+typedef PrayerCounts = ({int waiting, int answered, int longest, int thisYear});
+
+PrayerCounts countsOf(List<Prayer> all, String today) {
+  final answered = [for (final p in all) if (p.answered.isNotEmpty) p];
+  var longest = 0;
+  for (final p in answered) {
+    final d = daysFrom(p.date, p.answered);
+    if (d > longest) longest = d;
+  }
+  return (
+    waiting: all.length - answered.length,
+    answered: answered.length,
+    longest: longest,
+    thisYear: answered
+        .where((p) => p.answered.length >= 4 && today.length >= 4 && p.answered.substring(0, 4) == today.substring(0, 4))
+        .length,
+  );
+}
+
+/// Answered prayers by the month they were answered (2026-12), newest first.
+List<(String, List<Prayer>)> answeredByMonth(List<Prayer> all) {
+  final answered = [for (final p in all) if (p.answered.length >= 7) p]
+    ..sort((a, b) {
+      final by = b.answered.compareTo(a.answered);
+      return by != 0 ? by : b.at.compareTo(a.at);
+    });
+  final groups = <String, List<Prayer>>{};
+  for (final p in answered) {
+    (groups[p.answered.substring(0, 7)] ??= []).add(p);
+  }
+  return [for (final e in groups.entries) (e.key, e.value)];
+}
+
+const _months = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+
+/// "December 2026" for 2026-12.
+String monthTitle(String month) {
+  final m = int.tryParse(month.substring(5, 7)) ?? 1;
+  return '${_months[(m - 1).clamp(0, 11)]} ${month.substring(0, 4)}';
+}
 
 /// Turns a line of sermon notes into a prayer in the journal, waiting to be
 /// answered, with [note] saying where it came from. Gives back its id.
@@ -152,6 +204,7 @@ class _PrayerJournalScreenState extends State<PrayerJournalScreen> {
     );
     if (note != null) {
       _replace(prayer.changed(answered: todayText(), note: note));
+      if (mounted) showAnswered(context);
     }
   }
 
@@ -195,13 +248,42 @@ class _PrayerJournalScreenState extends State<PrayerJournalScreen> {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(
-              prayer.answered.isEmpty
-                  ? prayer.date
-                  : '${prayer.date} · answered ${prayer.answered}',
-              style: theme.textTheme.bodySmall?.copyWith(
-                color: theme.colorScheme.onSurfaceVariant,
-              ),
+            Wrap(
+              crossAxisAlignment: WrapCrossAlignment.center,
+              spacing: 8,
+              runSpacing: 4,
+              children: [
+                if (prayer.answered.isNotEmpty)
+                  Container(
+                    padding: const EdgeInsets.symmetric(horizontal: 10, vertical: 2),
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(99),
+                      color: theme.colorScheme.primary.withValues(alpha: 0.18),
+                    ),
+                    child: Text(
+                      'Answered after ${daysFrom(prayer.date, prayer.answered)} days',
+                      style: theme.textTheme.labelMedium?.copyWith(
+                        color: theme.colorScheme.primary,
+                        fontWeight: FontWeight.w700,
+                      ),
+                    ),
+                  ),
+                Text(
+                  prayer.answered.isEmpty
+                      ? prayer.date
+                      : '${prayer.date} → ${prayer.answered}',
+                  style: theme.textTheme.bodySmall?.copyWith(
+                    color: theme.colorScheme.onSurfaceVariant,
+                  ),
+                ),
+                if (prayer.answered.isEmpty)
+                  Text(
+                    'Praying for ${daysFrom(prayer.date, todayText())} days',
+                    style: theme.textTheme.bodySmall?.copyWith(
+                      color: theme.colorScheme.primary,
+                    ),
+                  ),
+              ],
             ),
             const SizedBox(height: 4),
             Text(
@@ -213,13 +295,33 @@ class _PrayerJournalScreenState extends State<PrayerJournalScreen> {
               ),
             ),
             if (prayer.note.isNotEmpty)
-              Padding(
-                padding: const EdgeInsets.only(top: 6),
-                child: Text(
-                  prayer.note,
-                  style: theme.textTheme.bodyMedium?.copyWith(
-                    color: theme.colorScheme.primary,
-                  ),
+              Container(
+                margin: const EdgeInsets.only(top: 8),
+                padding: const EdgeInsets.fromLTRB(12, 8, 12, 8),
+                decoration: prayer.answered.isEmpty
+                    ? null
+                    : BoxDecoration(
+                        borderRadius: BorderRadius.circular(12),
+                        color: theme.colorScheme.primary.withValues(alpha: 0.08),
+                      ),
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    if (prayer.answered.isNotEmpty)
+                      Text(
+                        'HOW IT WAS ANSWERED',
+                        style: theme.textTheme.labelSmall?.copyWith(
+                          color: theme.colorScheme.primary,
+                          letterSpacing: 1.2,
+                        ),
+                      ),
+                    Text(
+                      prayer.note,
+                      style: theme.textTheme.bodyMedium?.copyWith(
+                        color: prayer.answered.isEmpty ? theme.colorScheme.primary : null,
+                      ),
+                    ),
+                  ],
                 ),
               ),
             const SizedBox(height: 6),
@@ -308,6 +410,7 @@ class _PrayerJournalScreenState extends State<PrayerJournalScreen> {
                   ),
                 ),
               ),
+              _Tally(counts: countsOf(all, todayText())),
               Padding(
                 padding: const EdgeInsets.fromLTRB(16, 0, 16, 12),
                 child: Wrap(
@@ -326,7 +429,59 @@ class _PrayerJournalScreenState extends State<PrayerJournalScreen> {
                   ],
                 ),
               ),
-              for (final prayer in shown) _prayer(prayer),
+              if (!_answered && shown.isNotEmpty)
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 0, 16, 16),
+                  child: Align(
+                    alignment: Alignment.centerLeft,
+                    child: OutlinedButton.icon(
+                      style: OutlinedButton.styleFrom(
+                        minimumSize: const Size(0, 48),
+                        side: BorderSide(color: theme.colorScheme.primary),
+                        shape: const StadiumBorder(),
+                      ),
+                      icon: const Icon(Icons.local_fire_department_outlined),
+                      label: const Text('Pray through the list'),
+                      onPressed: () => Navigator.of(context).push(
+                        PageRouteBuilder<void>(
+                          opaque: true,
+                          transitionDuration: const Duration(milliseconds: 360),
+                          pageBuilder: (_, _, _) => PrayThroughScreen(
+                            repository: widget.repository,
+                            settings: settings,
+                            onAnswer: _markAnswered,
+                          ),
+                          transitionsBuilder: (_, animation, _, child) => FadeTransition(
+                            opacity: CurvedAnimation(parent: animation, curve: Curves.easeOut),
+                            child: child,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              if (_answered)
+                for (final (month, prayers) in answeredByMonth(all)) ...[
+                  Padding(
+                    padding: const EdgeInsets.fromLTRB(20, 12, 20, 8),
+                    child: Text.rich(
+                      TextSpan(
+                        children: [
+                          TextSpan(text: monthTitle(month), style: theme.textTheme.titleLarge),
+                          TextSpan(
+                            text: '  ${prayers.length}',
+                            style: theme.textTheme.bodyMedium?.copyWith(
+                              color: theme.colorScheme.onSurfaceVariant,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  ),
+                  for (final prayer in prayers) _prayer(prayer),
+                ]
+              else
+                for (final prayer in shown) _prayer(prayer),
               if (shown.isEmpty)
                 Padding(
                   padding: const EdgeInsets.all(20),
@@ -386,4 +541,180 @@ class _AnsweredDialogState extends State<_AnsweredDialog> {
       ),
     ],
   );
+}
+
+/// How many prayers are answered, waiting and answered this year.
+class _Tally extends StatelessWidget {
+  const _Tally({required this.counts});
+
+  final PrayerCounts counts;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final gold = theme.colorScheme.primary;
+    Widget number(int n, String label, {bool big = false}) => Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Text(
+          '$n',
+          style: (big ? theme.textTheme.displaySmall : theme.textTheme.headlineMedium)?.copyWith(
+            color: big ? gold : null,
+            fontWeight: FontWeight.w600,
+            height: 1,
+          ),
+        ),
+        const SizedBox(height: 4),
+        Text(label, style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+      ],
+    );
+    return Semantics(
+      container: true,
+      label: 'Your prayers',
+      child: Container(
+        margin: const EdgeInsets.fromLTRB(16, 4, 16, 16),
+        padding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(22),
+          border: Border.all(color: gold.withValues(alpha: 0.35)),
+          gradient: RadialGradient(
+            center: Alignment.topLeft,
+            radius: 1.6,
+            colors: [gold.withValues(alpha: 0.16), theme.colorScheme.surfaceContainer],
+            stops: const [0, 0.6],
+          ),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              crossAxisAlignment: CrossAxisAlignment.end,
+              children: [
+                Expanded(flex: 14, child: number(counts.answered, 'answered', big: true)),
+                Expanded(flex: 10, child: number(counts.waiting, 'waiting')),
+                Expanded(flex: 10, child: number(counts.thisYear, 'answered this year')),
+              ],
+            ),
+            if (counts.longest > 0) ...[
+              const SizedBox(height: 10),
+              Text(
+                'Longest wait before an answer: ${counts.longest} days',
+                style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant),
+              ),
+            ],
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// A moment of thanks when a prayer is marked answered: a card that rises
+/// with a burst of light behind it, then fades.
+void showAnswered(BuildContext context) {
+  final overlay = Overlay.maybeOf(context);
+  if (overlay == null) return;
+  late OverlayEntry entry;
+  entry = OverlayEntry(builder: (_) => _Thanks(onDone: () => entry.remove()));
+  overlay.insert(entry);
+}
+
+class _Thanks extends StatefulWidget {
+  const _Thanks({required this.onDone});
+
+  final VoidCallback onDone;
+
+  @override
+  State<_Thanks> createState() => _ThanksState();
+}
+
+class _ThanksState extends State<_Thanks> with SingleTickerProviderStateMixin {
+  late final _c = AnimationController(vsync: this, duration: const Duration(milliseconds: 2600));
+
+  @override
+  void initState() {
+    super.initState();
+    _c.forward().whenComplete(widget.onDone);
+  }
+
+  @override
+  void dispose() {
+    _c.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final gold = theme.colorScheme.primary;
+    final still = MediaQuery.maybeDisableAnimationsOf(context) ?? false;
+    return Positioned(
+      left: 24,
+      right: 24,
+      bottom: MediaQuery.paddingOf(context).bottom + 96,
+      child: IgnorePointer(
+        child: AnimatedBuilder(
+          animation: _c,
+          builder: (context, child) {
+            final t = _c.value * 2600;
+            final inV = still ? 1.0 : Curves.easeOutQuint.transform((t / 420).clamp(0.0, 1.0));
+            final outV = ((t - 2380) / 220).clamp(0.0, 1.0);
+            final burst = Curves.easeOutQuint.transform((t / 900).clamp(0.0, 1.0));
+            return Opacity(
+              opacity: inV * (1 - outV),
+              child: Transform.scale(
+                scale: 0.85 + 0.15 * inV,
+                child: Center(
+                  child: Container(
+                    constraints: const BoxConstraints(minWidth: 260, maxWidth: 420),
+                    padding: const EdgeInsets.fromLTRB(24, 16, 24, 16),
+                    clipBehavior: Clip.antiAlias,
+                    decoration: BoxDecoration(
+                      borderRadius: BorderRadius.circular(22),
+                      border: Border.all(color: gold),
+                      color: theme.colorScheme.surfaceContainerHigh,
+                      boxShadow: [BoxShadow(color: gold.withValues(alpha: 0.4), blurRadius: 50, spreadRadius: -16, offset: const Offset(0, 20))],
+                    ),
+                    child: Stack(
+                      alignment: Alignment.center,
+                      clipBehavior: Clip.none,
+                      children: [
+                        if (!still)
+                          Opacity(
+                            opacity: 1 - burst,
+                            child: Transform.scale(
+                              scale: 0.2 + burst * 12,
+                              child: Container(
+                                width: 30,
+                                height: 30,
+                                decoration: BoxDecoration(
+                                  shape: BoxShape.circle,
+                                  gradient: RadialGradient(colors: [gold.withValues(alpha: 0.7), gold.withValues(alpha: 0)]),
+                                ),
+                              ),
+                            ),
+                          ),
+                        child!,
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            );
+          },
+          child: Material(
+            type: MaterialType.transparency,
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text('Prayer answered', style: theme.textTheme.titleLarge?.copyWith(color: gold)),
+                const SizedBox(height: 2),
+                Text('It is kept in your answered archive.', style: theme.textTheme.bodySmall),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
 }

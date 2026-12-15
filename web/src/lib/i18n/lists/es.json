@@ -599,7 +599,6 @@
  "Add to the journal": "Añadir al diario",
  "Waiting ({n})": "En espera ({n})",
  "Answered ({n})": "Respondidas ({n})",
- "answered {date}": "respondida el {date}",
  "How it was answered": "Cómo fue respondida",
  "Mark answered": "Marcar como respondida",
  "Back to waiting": "Volver a en espera",
@@ -1261,5 +1260,18 @@
  "Read today to start a new streak.": "Lee hoy para empezar una nueva racha.",
  "Best: {n}": "Mejor: {n}",
  "The last seven days": "Los últimos siete días",
- "not read": "sin leer"
+ "not read": "sin leer",
+ "Your prayers": "Tus oraciones",
+ "answered": "respondidas",
+ "waiting": "en espera",
+ "answered this year": "respondidas este año",
+ "Longest wait before an answer: {n} days": "La espera más larga antes de una respuesta: {n} días",
+ "Answered after {n} days": "Respondida tras {n} días",
+ "Praying for {n} days": "Orando desde hace {n} días",
+ "Pray through the list": "Orar por toda la lista",
+ "Prayer answered": "Oración respondida",
+ "It is kept in your answered archive.": "Queda guardada en tu archivo de respuestas.",
+ "Previous": "Anterior",
+ "Amen, next": "Amén, siguiente",
+ "Amen": "Amén"
 }

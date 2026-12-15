@@ -599,7 +599,6 @@
  "Add to the journal": "Thêm vào nhật ký",
  "Waiting ({n})": "Đang chờ ({n})",
  "Answered ({n})": "Đã được nhậm ({n})",
- "answered {date}": "được nhậm ngày {date}",
  "How it was answered": "Đã được nhậm thế nào",
  "Mark answered": "Đánh dấu đã được nhậm",
  "Back to waiting": "Trở lại đang chờ",
@@ -1261,5 +1260,18 @@
  "Read today to start a new streak.": "Hãy đọc hôm nay để bắt đầu chuỗi mới.",
  "Best: {n}": "Cao nhất: {n}",
  "The last seven days": "Bảy ngày qua",
- "not read": "chưa đọc"
+ "not read": "chưa đọc",
+ "Your prayers": "Lời cầu nguyện của bạn",
+ "answered": "đã được nhậm",
+ "waiting": "đang chờ",
+ "answered this year": "được nhậm năm nay",
+ "Longest wait before an answer: {n} days": "Lâu nhất trước khi được nhậm: {n} ngày",
+ "Answered after {n} days": "Được nhậm sau {n} ngày",
+ "Praying for {n} days": "Đã cầu nguyện {n} ngày",
+ "Pray through the list": "Cầu nguyện theo danh sách",
+ "Prayer answered": "Lời cầu nguyện đã được nhậm",
+ "It is kept in your answered archive.": "Được lưu trong kho lời cầu nguyện đã được nhậm.",
+ "Previous": "Trước",
+ "Amen, next": "A-men, tiếp",
+ "Amen": "A-men"
 }

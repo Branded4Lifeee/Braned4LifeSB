@@ -599,7 +599,6 @@
  "Add to the journal": "Ajouter au journal",
  "Waiting ({n})": "En attente ({n})",
  "Answered ({n})": "Exaucées ({n})",
- "answered {date}": "exaucée le {date}",
  "How it was answered": "Comment elle a été exaucée",
  "Mark answered": "Marquer comme exaucée",
  "Back to waiting": "Remettre en attente",
@@ -1261,5 +1260,18 @@
  "Read today to start a new streak.": "Lisez aujourd’hui pour commencer une nouvelle série.",
  "Best: {n}": "Record : {n}",
  "The last seven days": "Les sept derniers jours",
- "not read": "non lu"
+ "not read": "non lu",
+ "Your prayers": "Vos prières",
+ "answered": "exaucées",
+ "waiting": "en attente",
+ "answered this year": "exaucées cette année",
+ "Longest wait before an answer: {n} days": "Plus longue attente avant une réponse : {n} jours",
+ "Answered after {n} days": "Exaucée après {n} jours",
+ "Praying for {n} days": "En prière depuis {n} jours",
+ "Pray through the list": "Prier toute la liste",
+ "Prayer answered": "Prière exaucée",
+ "It is kept in your answered archive.": "Elle est gardée dans vos prières exaucées.",
+ "Previous": "Précédent",
+ "Amen, next": "Amen, suivante",
+ "Amen": "Amen"
 }

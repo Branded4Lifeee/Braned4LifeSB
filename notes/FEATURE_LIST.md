@@ -22,8 +22,8 @@ Status: todo, doing, done (with commit), blocked (with why).
 |---|---------|--------|-------|
 | 1 | Follow-up chips (tap-to-ask next questions under Siege answers) | done | notes/SIEGE.md "Follow-up chips". App part reaches phones only with the next release. | |
 | 2 | Reading streaks | done | Logic web/src/lib/streak.ts and lib/data/streak.dart (same rules, tested both sides); cards web/src/lib/Streak.svelte (Today, under the reading) and lib/today/streak_card.dart (Today, first row). A day counts after ~20 s on a chapter, marking a chapter or plan day read; the days chapters were first read count too. Reading days are kept on the device only (web kv 'readingDays', app Settings.readingDays); add them to backup and sync in step 20. | |
-| 3 | Prayer list and answered archive | doing | Journal with `answered` exists (lib/prayer/prayer_journal_screen.dart, web/src/lib/PrayerJournal.svelte) |
-| 4 | Yearly recap | todo | Exists: web/src/lib/Recap.svelte, lib/mine/your_year_screen.dart; make it a cinematic year in review |
+| 3 | Prayer list and answered archive | done | Tally (answered, waiting, this year, longest wait), "Praying for N days", answered archive by month with "Answered after N days", a moment of thanks on marking answered, and "Pray through the list" (one prayer at a time, dark candlelit page). Web: PrayerJournal.svelte + prayers.ts; app: prayer_journal_screen.dart + pray_through_screen.dart (app journal strings are plain English, as before). |
+| 4 | Yearly recap | doing | Exists: web/src/lib/Recap.svelte, lib/mine/your_year_screen.dart; make it a cinematic year in review |
 | 5 | Memory verse trainer | todo | Exists: lib/memory/memory_screen.dart, web/src/lib/Memory.svelte |
 | 6 | Sermon notes editor | todo | Exists: lib/study/sermons_screen.dart, web/src/lib/Sermons.svelte |
 | 7 | Sharable sermons | todo | Share store: web/worker/shares.ts |
@@ -43,7 +43,7 @@ Status: todo, doing, done (with commit), blocked (with why).
 | 21 | Animated map | todo | Owner said "Astra" is GPT Astra 6.3 (another AI); we cannot run it, so build the map in our own code; owner may send visuals made there. Atlas in motion exists in the app (lib/study/atlas_screen.dart) |
 
 ## Current step
-Doing 3, prayer list and answered archive: an "Answered" archive view with dates and how God answered, a count, and a moment when a prayer is marked answered (website and app).
+Doing 4, yearly recap: turn "Your year" (web/src/lib/Recap.svelte, lib/mine/your_year_screen.dart) into a cinematic year in review, a story of full-screen cards (chapters, days, streak, top book, highlights, prayers answered, sermons) with a share card.
 
 ## Open questions for the owner
 - Which donation service?
