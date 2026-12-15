@@ -163,22 +163,29 @@ def literal(v):
     return "'" + str(v).replace("'", "''") + "'"
 
 
-def dump(db, path, per_insert=200):
-    """Plain SQL for D1: the tables, their rows, then the indexes."""
+def dump(db, path, per_insert=200, most_bytes=90_000):
+    """Plain SQL for D1: the tables, their rows, then the indexes. D1 refuses a
+    statement over 100,000 bytes, so an INSERT also ends before most_bytes."""
     tables = [r[0] for r in db.execute("SELECT name FROM sqlite_master WHERE type = 'table' ORDER BY rowid")]
     with open(path, 'w', encoding='utf-8') as f:
         for t in tables:
             f.write(f'DROP TABLE IF EXISTS {t};\n')
         f.write(SCHEMA.strip() + '\n')
         for t in tables:
-            batch = []
+            head = f'INSERT INTO {t} VALUES '
+            batch, size = [], len(head.encode())
             for row in db.execute(f'SELECT * FROM {t}'):
-                batch.append('(' + ','.join(literal(v) for v in row) + ')')
-                if len(batch) == per_insert:
-                    f.write(f'INSERT INTO {t} VALUES ' + ','.join(batch) + ';\n')
-                    batch = []
+                one = '(' + ','.join(literal(v) for v in row) + ')'
+                n = len(one.encode()) + 1
+                if size + n > most_bytes - len(head) and not batch:
+                    raise SystemExit(f'A row of {t} is too long for one D1 statement ({n} bytes).')
+                if batch and (len(batch) == per_insert or size + n > most_bytes):
+                    f.write(head + ','.join(batch) + ';\n')
+                    batch, size = [], len(head.encode())
+                batch.append(one)
+                size += n
             if batch:
-                f.write(f'INSERT INTO {t} VALUES ' + ','.join(batch) + ';\n')
+                f.write(head + ','.join(batch) + ';\n')
         f.write(INDEXES.strip() + '\n')
 
 
