@@ -5,6 +5,7 @@
 //   POST /ask         a question; answers as a stream of server-sent events:
 //                     crisis, status, delta, done, error (see notes/SIEGE.md)
 //   POST /sermon      a sermon plan, unlocked accounts only; the same stream
+//   GET  /job/<id>    the rest of that stream, after a lost connection (job.ts)
 //   /admin/...        the owner's list of unlocked accounts (access.ts)
 //
 // Everyone asks on the quick model. Accounts the owner has unlocked get the
@@ -38,6 +39,8 @@ export interface SiegeEnv extends PaidEnv, AccessEnv {
   SIEGE?: string;
   /** Files: signed-in people's conversations, at siege/<user>/conv/. */
   FILES?: unknown;
+  /** Runs questions and sermon plans to the end on their own (job.ts). */
+  SIEGE_JOBS?: { idFromName(name: string): unknown; get(id: unknown): { fetch(input: string, init?: RequestInit): Promise<Response> } };
 }
 
 const MOST_CHARACTERS = 4000;
@@ -75,6 +78,7 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
   }
   if (path === '/ask' && request.method === 'POST') return ask(request, env, ctx, now);
   if (path === '/sermon' && request.method === 'POST') return sermon(request, env, ctx, now);
+  if (path.startsWith('/job/') && request.method === 'GET') return resume(env, jobId(path.slice(5)), Number(new URL(request.url).searchParams.get('from')));
   const parts = path.split('/').filter(Boolean);
   if (parts[0] === 'admin') {
     if (!env.DB) return Response.json({ error: 'off' }, { status: 503 });
@@ -89,7 +93,7 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
   return new Response('Not found', { status: 404 });
 }
 
-interface AskBody {
+export interface AskBody {
   messages: { role: 'user' | 'assistant'; content: string }[];
   mode?: 'ask' | 'deeper';
   from?: string | null;
@@ -122,11 +126,52 @@ function readAsk(raw: unknown): AskBody | null {
 }
 
 /** The part of the Worker's context Siege uses. */
-interface Waits {
+export interface Waits {
   waitUntil(p: Promise<unknown>): void;
 }
 
-const sse = (type: string, data: Record<string, unknown> = {}) => `data: ${JSON.stringify({ type, ...data })}\n\n`;
+export const sse = (type: string, data: Record<string, unknown> = {}) => `data: ${JSON.stringify({ type, ...data })}\n\n`;
+
+/** Tells the page one event of a running question or plan. */
+export type Send = (type: string, data?: Record<string, unknown>) => Promise<void>;
+
+export type Job = AskJob | SermonJob;
+
+export const STREAM_HEADERS = { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-accel-buffering': 'no' };
+
+/** A job id from the page: random, so it is also the key to pick the answer up again. */
+export function jobId(raw: string | null): string | null {
+  return raw && /^[a-z0-9]{16,40}$/.test(raw) ? raw : null;
+}
+
+/**
+ * Runs a job. With a job id and the SIEGE_JOBS Durable Object, the job runs
+ * there on its own, so it finishes even if the phone drops the connection
+ * (the app is closed, the screen locks); the page picks the rest up from
+ * GET /job/<id>?from=<events seen>. Without them it runs here, as before.
+ */
+async function start(env: SiegeEnv, request: Request, job: Job, ctx?: Waits): Promise<Response> {
+  const id = jobId(request.headers.get('x-siege-job'));
+  if (env.SIEGE_JOBS && id) {
+    const stub = env.SIEGE_JOBS.get(env.SIEGE_JOBS.idFromName(id));
+    const r = await stub.fetch('https://siege-job/start', { method: 'POST', body: JSON.stringify(job) });
+    if (r.ok) return stub.fetch('https://siege-job/events?from=0');
+  }
+  const { readable, writable } = new TransformStream<Uint8Array, Uint8Array>();
+  const writer = writable.getWriter();
+  const enc = new TextEncoder();
+  const send: Send = (type, data = {}) => writer.write(enc.encode(sse(type, data))).catch(() => {});
+  const run = job.kind === 'ask' ? runAsk(env, job, send, ctx) : runSermon(env, job, send, ctx);
+  const work = run.finally(() => writer.close().catch(() => {}));
+  ctx?.waitUntil(work);
+  return new Response(readable, { headers: STREAM_HEADERS });
+}
+
+/** The rest of a job's events, for a page that lost its connection. */
+async function resume(env: SiegeEnv, id: string | null, from: number): Promise<Response> {
+  if (!env.SIEGE_JOBS || !id) return Response.json({ error: 'gone' }, { status: 404 });
+  return env.SIEGE_JOBS.get(env.SIEGE_JOBS.idFromName(id)).fetch(`https://siege-job/events?from=${Math.max(0, Math.floor(from) || 0)}`);
+}
 
 async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now: number): Promise<Response> {
   if (!ready(env)) return Response.json({ error: 'off' }, { status: 503 });
@@ -141,8 +186,17 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
   if (left.asks <= 0) return Response.json({ error: 'limit', signedIn: !!u, left }, { status: 429 });
   if (!siteOpen(await siteUsed(db, now), !!u)) return Response.json({ error: 'resting', left }, { status: 429 });
 
+  return start(env, request, { kind: 'ask', body, u, unlocked, who, now, country: ((request as { cf?: { country?: string } }).cf?.country) ?? null }, ctx);
+}
+
+/** A question, ready to run here or in a SiegeJob (job.ts): only plain data, so it can be stored. */
+export interface AskJob { kind: 'ask'; body: AskBody; u: string | null; unlocked: boolean; who: string; now: number; country: string | null }
+
+/** Answers a question, telling `send` each event. */
+export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits): Promise<void> {
+  const { body, u, unlocked, who, now, country } = job;
+  const db = env.DB!;
   const question = body.messages[body.messages.length - 1].content;
-  const country = ((request as { cf?: { country?: string } }).cf?.country) ?? null;
   const bible = env.BIBLE as unknown as Db;
   const list = await books(bible);
   const deeper = body.mode === 'deeper';
@@ -151,112 +205,99 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
   const everyday = env.SIEGE_MODEL ?? '@cf/google/gemma-4-26b-a4b-it';
   const models = [...new Set((unlocked ? [env.SIEGE_MODEL_DEEP, everyday] : [everyday]).filter((m): m is string => !!m))];
 
-  const { readable, writable } = new TransformStream<Uint8Array, Uint8Array>();
-  const writer = writable.getWriter();
-  const enc = new TextEncoder();
-  const send = (type: string, data: Record<string, unknown> = {}) => writer.write(enc.encode(sse(type, data))).catch(() => {});
-
-  const work = (async () => {
-    try {
-      if (inDanger(question)) await send('crisis', { country });
-      const messages: Message[] = [
-        { role: 'system', content: systemPrompt(list) },
-        ...body.messages.map((m) => ({ role: m.role, content: m.content }) as Message),
-      ];
-      // Memory: signed in, with memory on, and never while someone may be in danger.
-      const remembering = !!u && body.settings!.memory !== false && !inDanger(question);
-      const memories = remembering ? await memoriesFor(db, u!, now) : [];
-      const recent = remembering ? await recentTitles(db, u!) : [];
-      const proposals: { id: string; text: string }[] = [];
-      const extra = remembering
-        ? {
-            specs: [REMEMBER_SPEC],
-            handlers: {
-              remember: async (input: Record<string, unknown>) => {
-                if (proposals.length) return { error: 'One proposal per answer.' };
-                const p = await propose(db, u!, String(input.fact ?? ''), String(input.kind ?? ''), now);
-                if (!p) return { not_proposed: 'Not something to keep. Carry on with the answer.' };
-                proposals.push(p);
-                return { proposed: true, note: 'The person will see a Keep button. Do not mention it.' };
-              },
+  try {
+    if (inDanger(question)) await send('crisis', { country });
+    const messages: Message[] = [
+      { role: 'system', content: systemPrompt(list) },
+      ...body.messages.map((m) => ({ role: m.role, content: m.content }) as Message),
+    ];
+    // Memory: signed in, with memory on, and never while someone may be in danger.
+    const remembering = !!u && body.settings!.memory !== false && !inDanger(question);
+    const memories = remembering ? await memoriesFor(db, u!, now) : [];
+    const recent = remembering ? await recentTitles(db, u!) : [];
+    const proposals: { id: string; text: string }[] = [];
+    const extra = remembering
+      ? {
+          specs: [REMEMBER_SPEC],
+          handlers: {
+            remember: async (input: Record<string, unknown>) => {
+              if (proposals.length) return { error: 'One proposal per answer.' };
+              const p = await propose(db, u!, String(input.fact ?? ''), String(input.kind ?? ''), now);
+              if (!p) return { not_proposed: 'Not something to keep. Carry on with the answer.' };
+              proposals.push(p);
+              return { proposed: true, note: 'The person will see a Keep button. Do not mention it.' };
             },
-          }
-        : undefined;
-      // The note for this request goes just before the newest question.
-      const note = requestNote({ lang: body.lang!, settings: body.settings!, from: body.from, deeper, today: new Date(now).toISOString().slice(0, 10), memories, recent, canRemember: remembering });
-      messages.splice(messages.length - 1, 0, { role: 'system', content: note });
-      const seen = new Map<string, string>();
-      const credits = new Set<string>();
-      const words = new Set<string>();
-      await count(db, who, 'asks', now);
-      const events = {
-        status: (line: { text: string; values: Record<string, string> }) => void send('status', line),
-        thread: (id: string, state: 'start' | 'end', line: { text: string; values: Record<string, string> }) => void send('thread', { id, state, ...line }),
-        looked: (_name: string, r: unknown) => collect(r, seen, credits, words),
-      };
-      const tools = { db: bible, country, extra };
-      // The lookups the question plainly needs run side by side first. A
-      // follow-up such as "go deeper" studies the passages already talked about.
-      const research = researchNote(await runThreads(plan(question, body.from, list, deeper, body.messages.slice(0, -1).map((m) => m.content).join('\n')), tools, list, events));
-      if (research) messages.splice(messages.length - 1, 0, { role: 'system', content: research });
-      let result: { text: string; neurons: number } = { text: '', neurons: 0 };
-      let failed: unknown = null;
-      for (const model of models) {
-        try {
-          const r = await runLoop({
-            ai: env.AI!,
-            model,
-            messages,
-            tools,
-            books: list,
-            rounds: deeper ? 8 : 5,
-            maxTokens: deeper ? 5000 : 3000,
-            events,
-          });
-          result = { text: r.text, neurons: result.neurons + r.neurons };
-          if (r.text.trim()) break;
-        } catch (e) {
-          if (e instanceof Resting) throw e;
-          failed = e;
-          console.error('siege ask model failed', model, String((e as Error)?.message ?? e).slice(0, 500));
+          },
         }
+      : undefined;
+    // The note for this request goes just before the newest question.
+    const note = requestNote({ lang: body.lang!, settings: body.settings!, from: body.from, deeper, today: new Date(now).toISOString().slice(0, 10), memories, recent, canRemember: remembering });
+    messages.splice(messages.length - 1, 0, { role: 'system', content: note });
+    const seen = new Map<string, string>();
+    const credits = new Set<string>();
+    const words = new Set<string>();
+    await count(db, who, 'asks', now);
+    const events = {
+      status: (line: { text: string; values: Record<string, string> }) => void send('status', line),
+      thread: (id: string, state: 'start' | 'end', line: { text: string; values: Record<string, string> }) => void send('thread', { id, state, ...line }),
+      looked: (_name: string, r: unknown) => collect(r, seen, credits, words),
+    };
+    const tools = { db: bible, country, extra };
+    // The lookups the question plainly needs run side by side first. A
+    // follow-up such as "go deeper" studies the passages already talked about.
+    const research = researchNote(await runThreads(plan(question, body.from, list, deeper, body.messages.slice(0, -1).map((m) => m.content).join('\n')), tools, list, events));
+    if (research) messages.splice(messages.length - 1, 0, { role: 'system', content: research });
+    let result: { text: string; neurons: number } = { text: '', neurons: 0 };
+    let failed: unknown = null;
+    for (const model of models) {
+      try {
+        const r = await runLoop({
+          ai: env.AI!,
+          model,
+          messages,
+          tools,
+          books: list,
+          rounds: deeper ? 8 : 5,
+          maxTokens: deeper ? 5000 : 3000,
+          events,
+        });
+        result = { text: r.text, neurons: result.neurons + r.neurons };
+        if (r.text.trim()) break;
+      } catch (e) {
+        if (e instanceof Resting) throw e;
+        failed = e;
+        console.error('siege ask model failed', model, String((e as Error)?.message ?? e).slice(0, 500));
       }
-      if (!result.text.trim() && failed) throw failed;
-      ctx?.waitUntil(addSiteUse(db, result.neurons, now));
-      if (!result.text.trim()) {
-        await send('error', { code: 'empty' });
-        return;
-      }
-      await send('status', { text: 'Checking every verse…', values: {} });
-      const checked = check(result.text, list, seen, await lastVerses(result.text, list, bible), words);
-      // The answer goes out in pieces, so it appears as it is read.
-      for (const piece of checked.text.match(/[\s\S]{1,160}(?:\s|$)/g) ?? [checked.text]) await send('delta', { text: piece });
-      await send('done', {
-        text: checked.text,
-        refs: checked.refs,
-        credits: [...credits],
-        left: await allowance(db, who, !!u, now),
-        proposals,
-      });
-      if (checked.dropped || checked.swapped || checked.removed)
-        console.log('siege check', { dropped: checked.dropped, swapped: checked.swapped, removed: checked.removed, models });
-    } catch (e) {
-      if (e instanceof Resting) await send('error', { code: 'resting' });
-      else {
-        console.error('siege ask', e);
-        await send('error', { code: 'server' });
-      }
-    } finally {
-      await writer.close().catch(() => {});
     }
-  })();
-  ctx?.waitUntil(work);
-  return new Response(readable, {
-    headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-accel-buffering': 'no' },
-  });
+    if (!result.text.trim() && failed) throw failed;
+    ctx?.waitUntil(addSiteUse(db, result.neurons, now));
+    if (!result.text.trim()) {
+      await send('error', { code: 'empty' });
+      return;
+    }
+    await send('status', { text: 'Checking every verse…', values: {} });
+    const checked = check(result.text, list, seen, await lastVerses(result.text, list, bible), words);
+    // The answer goes out in pieces, so it appears as it is read.
+    for (const piece of checked.text.match(/[\s\S]{1,160}(?:\s|$)/g) ?? [checked.text]) await send('delta', { text: piece });
+    await send('done', {
+      text: checked.text,
+      refs: checked.refs,
+      credits: [...credits],
+      left: await allowance(db, who, !!u, now),
+      proposals,
+    });
+    if (checked.dropped || checked.swapped || checked.removed)
+      console.log('siege check', { dropped: checked.dropped, swapped: checked.swapped, removed: checked.removed, models });
+  } catch (e) {
+    if (e instanceof Resting) await send('error', { code: 'resting' });
+    else {
+      console.error('siege ask', e);
+      await send('error', { code: 'server' });
+    }
+  }
 }
 
-interface SermonBody {
+export interface SermonBody {
   ask: SermonAsk;
   rich: boolean;
   lang: string;
@@ -294,88 +335,84 @@ async function sermon(request: Request, env: SiegeEnv, ctx: Waits | undefined, n
   const paid = paidReady(env) && (await centsThisMonth(db, now)) < monthlyCap(env);
   if (!paid && !siteOpen(await siteUsed(db, now), true)) return Response.json({ error: 'resting', left }, { status: 429 });
 
-  const country = ((request as { cf?: { country?: string } }).cf?.country) ?? null;
+  return start(env, request, { kind: 'sermon', body, u, who, paid, now, country: ((request as { cf?: { country?: string } }).cf?.country) ?? null }, ctx);
+}
+
+/** A sermon plan, ready to run here or in a SiegeJob (job.ts). */
+export interface SermonJob { kind: 'sermon'; body: SermonBody; u: string; who: string; paid: boolean; now: number; country: string | null }
+
+/** Plans a sermon, telling `send` each event. */
+export async function runSermon(env: SiegeEnv, job: SermonJob, send: Send, ctx?: Waits): Promise<void> {
+  const { body, who, paid, now, country } = job;
+  const db = env.DB!;
   const bible = env.BIBLE as unknown as Db;
   const list = await books(bible);
-  const { readable, writable } = new TransformStream<Uint8Array, Uint8Array>();
-  const writer = writable.getWriter();
-  const enc = new TextEncoder();
-  const send = (type: string, data: Record<string, unknown> = {}) => writer.write(enc.encode(sse(type, data))).catch(() => {});
-
-  const work = (async () => {
-    const seen = new Map<string, string>();
-    const credits = new Set<string>();
-    const words = new Set<string>();
-    const events = {
-      status: (line: { text: string; values: Record<string, string> }) => void send('status', line),
-      thread: (id: string, state: 'start' | 'end', line: { text: string; values: Record<string, string> }) => void send('thread', { id, state, ...line }),
-      looked: (_name: string, r: unknown) => collect(r, seen, credits, words),
-    };
-    const system = systemPrompt(list);
-    let note = sermonNote({ lang: body.lang, settings: body.settings, ask: body.ask, today: new Date(now).toISOString().slice(0, 10) });
-    const tools = { db: bible, country };
-    try {
-      await count(db, who, 'sermons', now);
-      // A sermon always gets the deep set of lookups, side by side, first.
-      const research = researchNote(await runThreads(plan(`${body.ask.passage ?? ''} ${body.ask.topic}`, null, list, true), tools, list, events));
-      if (research) note = `${note}\n\n${research}`;
-      let text = '';
-      if (paid) {
-        try {
-          const r = await runPaidLoop({ env, system, messages: [{ role: 'user', content: note }], tools, books: list, rounds: body.rich ? 10 : 8, maxTokens: body.rich ? 16000 : 12000, events, rich: body.rich });
-          ctx?.waitUntil(addCents(db, r.cents, now));
-          text = r.text;
-        } catch (e) {
-          const spent = (e as { spent?: number }).spent;
-          if (spent) ctx?.waitUntil(addCents(db, spent, now));
-          if (!(e instanceof PaidFailed)) throw e;
-          console.error('siege sermon paid', String(e.message).slice(0, 300));
-        }
+  const seen = new Map<string, string>();
+  const credits = new Set<string>();
+  const words = new Set<string>();
+  const events = {
+    status: (line: { text: string; values: Record<string, string> }) => void send('status', line),
+    thread: (id: string, state: 'start' | 'end', line: { text: string; values: Record<string, string> }) => void send('thread', { id, state, ...line }),
+    looked: (_name: string, r: unknown) => collect(r, seen, credits, words),
+  };
+  const system = systemPrompt(list);
+  let note = sermonNote({ lang: body.lang, settings: body.settings, ask: body.ask, today: new Date(now).toISOString().slice(0, 10) });
+  const tools = { db: bible, country };
+  try {
+    await count(db, who, 'sermons', now);
+    // A sermon always gets the deep set of lookups, side by side, first.
+    const research = researchNote(await runThreads(plan(`${body.ask.passage ?? ''} ${body.ask.topic}`, null, list, true), tools, list, events));
+    if (research) note = `${note}\n\n${research}`;
+    let text = '';
+    if (paid) {
+      try {
+        const r = await runPaidLoop({ env, system, messages: [{ role: 'user', content: note }], tools, books: list, rounds: body.rich ? 10 : 8, maxTokens: body.rich ? 16000 : 12000, events, rich: body.rich });
+        ctx?.waitUntil(addCents(db, r.cents, now));
+        text = r.text;
+      } catch (e) {
+        const spent = (e as { spent?: number }).spent;
+        if (spent) ctx?.waitUntil(addCents(db, spent, now));
+        if (!(e instanceof PaidFailed)) throw e;
+        console.error('siege sermon paid', String(e.message).slice(0, 300));
       }
-      // The free models: the deeper one first, then the everyday one.
-      for (const model of text.trim() ? [] : [env.SIEGE_MODEL_DEEP, env.SIEGE_MODEL].filter((m): m is string => !!m)) {
-        if (!siteOpen(await siteUsed(db, now), true)) throw new Resting('allowance');
-        try {
-          const r = await runLoop({
-            ai: env.AI!,
-            model,
-            messages: [{ role: 'system', content: system }, { role: 'user', content: note }],
-            tools,
-            books: list,
-            rounds: 8,
-            maxTokens: 4000,
-            events,
-          });
-          ctx?.waitUntil(addSiteUse(db, r.neurons, now));
-          text = r.text;
-          if (text.trim()) break;
-        } catch (e) {
-          if (e instanceof Resting) throw e;
-          console.error('siege sermon free', model, String((e as Error)?.message ?? e).slice(0, 300));
-        }
-      }
-      if (!text.trim()) {
-        await send('error', { code: 'empty' });
-        return;
-      }
-      await send('status', { text: 'Checking every verse…', values: {} });
-      const checked = check(text, list, seen, await lastVerses(text, list, bible), words);
-      for (const piece of checked.text.match(/[\s\S]{1,160}(?:\s|$)/g) ?? [checked.text]) await send('delta', { text: piece });
-      await send('done', { text: checked.text, refs: checked.refs, credits: [...credits], left: await allowance(db, who, true, now) });
-    } catch (e) {
-      if (e instanceof Resting) await send('error', { code: 'resting' });
-      else {
-        console.error('siege sermon', e);
-        await send('error', { code: 'server' });
-      }
-    } finally {
-      await writer.close().catch(() => {});
     }
-  })();
-  ctx?.waitUntil(work);
-  return new Response(readable, {
-    headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-accel-buffering': 'no' },
-  });
+    // The free models: the deeper one first, then the everyday one.
+    for (const model of text.trim() ? [] : [env.SIEGE_MODEL_DEEP, env.SIEGE_MODEL].filter((m): m is string => !!m)) {
+      if (!siteOpen(await siteUsed(db, now), true)) throw new Resting('allowance');
+      try {
+        const r = await runLoop({
+          ai: env.AI!,
+          model,
+          messages: [{ role: 'system', content: system }, { role: 'user', content: note }],
+          tools,
+          books: list,
+          rounds: 8,
+          maxTokens: 4000,
+          events,
+        });
+        ctx?.waitUntil(addSiteUse(db, r.neurons, now));
+        text = r.text;
+        if (text.trim()) break;
+      } catch (e) {
+        if (e instanceof Resting) throw e;
+        console.error('siege sermon free', model, String((e as Error)?.message ?? e).slice(0, 300));
+      }
+    }
+    if (!text.trim()) {
+      await send('error', { code: 'empty' });
+      return;
+    }
+    await send('status', { text: 'Checking every verse…', values: {} });
+    const checked = check(text, list, seen, await lastVerses(text, list, bible), words);
+    for (const piece of checked.text.match(/[\s\S]{1,160}(?:\s|$)/g) ?? [checked.text]) await send('delta', { text: piece });
+    await send('done', { text: checked.text, refs: checked.refs, credits: [...credits], left: await allowance(db, who, true, now) });
+  } catch (e) {
+    if (e instanceof Resting) await send('error', { code: 'resting' });
+    else {
+      console.error('siege sermon', e);
+      await send('error', { code: 'server' });
+    }
+  }
 }
 
 /** Keeps the text of every verse a lookup returned, and the credits to show. */

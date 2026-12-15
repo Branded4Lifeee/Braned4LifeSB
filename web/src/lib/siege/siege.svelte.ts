@@ -266,6 +266,51 @@ async function* events(body: ReadableStream<Uint8Array>): AsyncGenerator<Record<
   }
 }
 
+/** A random id for one question or plan, which is also the key to pick its answer up again. */
+function jobKey(): string {
+  return Array.from(crypto.getRandomValues(new Uint8Array(20)), (b) => (b % 36).toString(36)).join('');
+}
+
+/** Waits until the page is on screen and online again, then a moment more. */
+async function backSoon(tries: number) {
+  while (document.visibilityState === 'hidden' || !navigator.onLine) await new Promise((r) => setTimeout(r, 1000));
+  await new Promise((r) => setTimeout(r, Math.min(500 * tries, 4000)));
+}
+
+/**
+ * The events of a question or plan. The server runs it to the end on its own,
+ * so if the connection drops (the phone locks, another app opens) this asks
+ * for the rest, from the last event seen, until it has the answer.
+ */
+async function* follow(first: ReadableStream<Uint8Array>, job: string): AsyncGenerator<Record<string, any>> {
+  let body: ReadableStream<Uint8Array> | null = first;
+  let seen = 0;
+  for (let tries = 0; tries < 40; tries++) {
+    if (body) {
+      try {
+        for await (const ev of events(body)) {
+          seen++;
+          tries = 0;
+          yield ev;
+          if (ev.type === 'done' || ev.type === 'error') return;
+        }
+      } catch {
+        // Lost the connection; ask again below.
+      }
+    }
+    await backSoon(tries + 1);
+    try {
+      const r = await fetch(at(`api/siege/job/${job}?from=${seen}`), { credentials: 'same-origin', cache: 'no-store' });
+      if (r.status === 404) throw new Error('gone');
+      body = r.ok ? r.body : null;
+    } catch (e) {
+      if ((e as Error).message === 'gone') throw e;
+      body = null;
+    }
+  }
+  throw new Error('lost');
+}
+
 export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
   const text = question.trim();
   if (!text || siege.busy) return;
@@ -290,11 +335,12 @@ export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
   siege.crisis = false;
   siege.error = null;
   let crisis = false;
+  const job = jobKey();
   try {
     const r = await fetch(at('api/siege/ask'), {
       method: 'POST',
       credentials: 'same-origin',
-      headers: { 'content-type': 'application/json' },
+      headers: { 'content-type': 'application/json', 'x-siege-job': job },
       body: JSON.stringify({
         messages: c.said.map((s) => ({ role: s.role, content: s.content })),
         mode,
@@ -310,7 +356,7 @@ export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
       // The question stays, so it can be sent again.
       return;
     }
-    for await (const ev of events(r.body)) {
+    for await (const ev of follow(r.body, job)) {
       if (ev.type === 'crisis') siege.crisis = crisis = true;
       else if (ev.type === 'thread') siege.threads = thread(siege.threads, ev);
       else if (ev.type === 'status') siege.status = { text: String(ev.text ?? ''), values: ev.values ?? {} };
@@ -386,11 +432,12 @@ export async function planSermon(a: SermonPlanAsk) {
     return;
   }
   Object.assign(sermonPlan, { busy: true, status: null, threads: [], text: '', credits: [], error: null, saved: null });
+  const job = jobKey();
   try {
     const r = await fetch(at('api/siege/sermon'), {
       method: 'POST',
       credentials: 'same-origin',
-      headers: { 'content-type': 'application/json' },
+      headers: { 'content-type': 'application/json', 'x-siege-job': job },
       body: JSON.stringify({ ...a, lang: lang.code, settings: { tradition: siege.settings.tradition } }),
     });
     if (!r.ok || !r.body) {
@@ -400,7 +447,7 @@ export async function planSermon(a: SermonPlanAsk) {
       return;
     }
     let partial = '';
-    for await (const ev of events(r.body)) {
+    for await (const ev of follow(r.body, job)) {
       if (ev.type === 'thread') sermonPlan.threads = thread(sermonPlan.threads, ev);
       else if (ev.type === 'status') sermonPlan.status = { text: String(ev.text ?? ''), values: ev.values ?? {} };
       else if (ev.type === 'delta') {

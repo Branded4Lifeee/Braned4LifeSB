@@ -162,9 +162,10 @@ class HttpSiegeServer implements SiegeServer {
   const HttpSiegeServer({this.host = 'branded4life.net'});
   final String host;
 
-  Future<HttpClientRequest> _open(HttpClient client, String method, String path, String? token, Object? body) async {
-    final request = await client.openUrl(method, Uri.https(host, '/StudyBible/api/siege$path'));
+  Future<HttpClientRequest> _open(HttpClient client, String method, String path, String? token, Object? body, {String? job, Map<String, String>? query}) async {
+    final request = await client.openUrl(method, Uri.https(host, '/StudyBible/api/siege$path', query));
     request.headers.set('x-b4l-client', 'app');
+    if (job != null) request.headers.set('x-siege-job', job);
     if (token != null && token.isNotEmpty) request.headers.set('authorization', 'Bearer $token');
     if (body != null) {
       final bytes = utf8.encode(jsonEncode(body));
@@ -197,13 +198,43 @@ class HttpSiegeServer implements SiegeServer {
     }
   }
 
+  /// A random id for one question or plan, which is also the key to pick its answer up again.
+  static String _jobKey() => List.generate(20, (_) => '0123456789abcdefghijklmnopqrstuvwxyz'[Siege._random.nextInt(36)]).join();
+
+  /// Reads server-sent events, counting them in [seen].
+  Stream<Map> _read(HttpClientResponse response, void Function() seen) async* {
+    var buffer = '';
+    await for (final piece in response.transform(utf8.decoder).timeout(const Duration(minutes: 5))) {
+      buffer += piece;
+      int i;
+      while ((i = buffer.indexOf('\n\n')) >= 0) {
+        final chunk = buffer.substring(0, i);
+        buffer = buffer.substring(i + 2);
+        if (!chunk.startsWith('data: ')) continue;
+        seen();
+        try {
+          final event = jsonDecode(chunk.substring(6));
+          if (event is Map) yield event;
+        } on FormatException {
+          // A broken event is skipped.
+        }
+      }
+    }
+  }
+
+  /// The server runs each question or plan to the end on its own, so when the
+  /// connection drops (the phone locks, another app opens) this asks for the
+  /// rest, from the last event seen, until the answer is in.
   @override
   Stream<Object> events(String path, Object body, {String? token}) async* {
-    final client = HttpClient()
+    final job = _jobKey();
+    var count = 0;
+    void seen() => count++;
+    var client = HttpClient()
       ..userAgent = 'Branded4Life'
       ..connectionTimeout = const Duration(seconds: 10);
     try {
-      final response = await (await _open(client, 'POST', path, token, body)).close().timeout(const Duration(seconds: 60));
+      final response = await (await _open(client, 'POST', path, token, body, job: job)).close().timeout(const Duration(seconds: 60));
       yield response.statusCode;
       if (response.statusCode != 200) {
         final text = await response.transform(utf8.decoder).join();
@@ -215,22 +246,36 @@ class HttpSiegeServer implements SiegeServer {
         }
         return;
       }
-      var buffer = '';
-      await for (final piece in response.transform(utf8.decoder).timeout(const Duration(minutes: 5))) {
-        buffer += piece;
-        int i;
-        while ((i = buffer.indexOf('\n\n')) >= 0) {
-          final chunk = buffer.substring(0, i);
-          buffer = buffer.substring(i + 2);
-          if (!chunk.startsWith('data: ')) continue;
+      HttpClientResponse? next = response;
+      for (var tries = 0; tries < 40; tries++) {
+        if (next != null) {
           try {
-            final event = jsonDecode(chunk.substring(6));
-            if (event is Map) yield event;
-          } on FormatException {
-            // A broken event is skipped.
+            await for (final event in _read(next, seen)) {
+              tries = 0;
+              yield event;
+              if (event['type'] == 'done' || event['type'] == 'error') return;
+            }
+          } on Exception {
+            // Lost the connection; ask again below.
           }
         }
+        await Future<void>.delayed(Duration(milliseconds: min(500 * (tries + 1), 4000)));
+        client.close(force: true);
+        client = HttpClient()
+          ..userAgent = 'Branded4Life'
+          ..connectionTimeout = const Duration(seconds: 10);
+        try {
+          final again = await (await _open(client, 'GET', '/job/$job', token, null, query: {'from': '$count'})).close().timeout(const Duration(seconds: 30));
+          if (again.statusCode == 404) throw const SocketException('The answer is gone');
+          next = again.statusCode == 200 ? again : null;
+        } on SocketException catch (e) {
+          if (e.message == 'The answer is gone') rethrow;
+          next = null;
+        } on Exception {
+          next = null;
+        }
       }
+      throw const SocketException('Lost the connection');
     } finally {
       client.close(force: true);
     }

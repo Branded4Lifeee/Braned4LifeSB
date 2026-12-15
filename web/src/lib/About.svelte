@@ -78,7 +78,7 @@
       </ul>
 
       <h2>Siege, the Bible teacher</h2>
-      <p>When you ask Siege something, your question and the conversation so far are sent to answer it. Questions are answered by AI models that run on Cloudflare (Workers AI). Sermon plans may be written by an AI service the site pays for, which does not use what is sent to it to train its models. Neither keeps what you ask for this site.</p>
+      <p>When you ask Siege something, your question and the conversation so far are sent to answer it. Questions are answered by AI that runs on Cloudflare. Sermon plans may be written by an AI service the site pays for, which does not use what is sent to it for training. Neither keeps what you ask for this site.</p>
       <ul>
         <li>Without an account, your conversations stay in your browser. The server keeps only a count of questions per day, linked to a scrambled form of your internet address, for a week, so everyone gets a fair share.</li>
         <li>With an account, your conversations and any short facts you chose to keep (you tap Keep each time) are stored in your account until you delete them, in Siege's settings or by deleting the account. They are in your account download too.</li>
@@ -125,7 +125,7 @@
       <p>The Bible texts, notes, maps and pictures come from the people and projects listed under <a href="/StudyBible/about">Sources and credits</a>, each under its own license. Many are in the public domain. If you copy them elsewhere, follow the license given there. The site's own code is open on <a href="https://github.com/Branded4Lifeee/Braned4LifeSB" rel="noopener">GitHub</a>.</p>
 
       <h2>The Guide and study helps</h2>
-      <p>Siege is a 1/1 custom-built Bible super intelligence, made only for this site and app. It runs on AI models, so it can be wrong, even though every verse it shows comes from this site's own Bible text. Siege is not a pastor, a counsellor or a prophet; check what it says against Scripture and talk with your church. Use it for Bible study and faith, not to harm anyone. Daily limits keep it free for everyone.</p>
+      <p>Siege is an AI trained on the Bible, made only for this site and app. It can be wrong, even though every verse it shows comes from this site's own Bible text. Siege is not a pastor, a counsellor or a prophet; check what it says against Scripture and talk with your church. Use it for Bible study and faith, not to harm anyone. Daily limits keep it free for everyone.</p>
       <p>Notes, summaries and answers in the study helps and the Guide are aids to reading the Bible, not a replacement for it, for your church, or for a pastor. Check what you read against Scripture.</p>
 
       <h2>No promises</h2>

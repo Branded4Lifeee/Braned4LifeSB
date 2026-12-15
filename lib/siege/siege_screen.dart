@@ -333,7 +333,7 @@ class _SiegeScreenState extends State<SiegeScreen> {
                   children: [
                     if (c == null) ...[
                       Text(
-                        t('A 1/1 custom-built Bible super intelligence, made only for Branded 4 Life.').toUpperCase(),
+                        t('An AI trained on the Bible, made only for Branded 4 Life.').toUpperCase(),
                         style: theme.textTheme.labelSmall?.copyWith(letterSpacing: 1.6, color: theme.colorScheme.primary),
                       ),
                       const SizedBox(height: 8),
@@ -437,7 +437,7 @@ class _SiegeScreenState extends State<SiegeScreen> {
                         Padding(
                           padding: const EdgeInsets.only(top: 8),
                           child: Text(
-                            t('Siege is a 1/1 custom-built Bible super intelligence, made only for this app. It runs on AI models and can still make mistakes, so check the verses and talk with your pastor.'),
+                            t('Siege is an AI trained on the Bible, made only for this app. It can still make mistakes, so check the verses and talk with your pastor.'),
                             style: theme.textTheme.bodySmall,
                           ),
                         ),
@@ -816,7 +816,7 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
                   value: richer,
                   onChanged: (v) => setState(() => richer = v ?? false),
                   title: Text(t('Richer plan')),
-                  subtitle: Text(t('A stronger model studies longer and writes in more depth. Takes a few minutes.')),
+                  subtitle: Text(t('Studies longer and writes in more depth. Takes a few minutes.')),
                 ),
               const SizedBox(height: 8),
               FilledButton(
@@ -934,7 +934,7 @@ class _SiegeSettingsScreenState extends State<SiegeSettingsScreen> {
               ],
             ],
             const SizedBox(height: 16),
-            Text(t('Siege is a 1/1 custom-built Bible super intelligence, made only for this app. It runs on AI models and can still make mistakes, so check the verses and talk with your pastor.'), style: theme.textTheme.bodySmall),
+            Text(t('Siege is an AI trained on the Bible, made only for this app. It can still make mistakes, so check the verses and talk with your pastor.'), style: theme.textTheme.bodySmall),
             const SizedBox(height: 8),
             Text(
               siege.signedIn

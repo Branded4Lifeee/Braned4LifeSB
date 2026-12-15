@@ -61,3 +61,15 @@ The owner unlocks and locks accounts at `/StudyBible/admin` (`web/public/admin.h
 - Each thread sends `thread` events (`id`, `state` start|end, `text`, `values`); the page keeps the running ones (`siege.threads`, `sermonPlan.threads`; app `Siege.threads`, `planThreads`).
 - The brain: `web/src/lib/siege/brain.ts` (shape, regions, colours, `stageOf`), `brainGL.ts` (WebGL renderer: points, neurons, links, pulses; quality high/medium/low from the device, drops a level when frames run slow; stops off screen or in a hidden tab; still for reduced motion), `Brain.svelte`. App: `lib/siege/siege_brain.dart` (same generator and colours, drawn with drawRawAtlas; still when the phone asks for less motion, which tests use so pages settle).
 - Each part has its own colour: frontal violet (thinking), occipital blue (reading), right temporal teal (searching), left temporal orange (original words), parietal gold (checking), cerebellum and stem ember (writing). While Siege works every part glows a little, the parts of running threads burn bright, and random parts flare as other threads run.
+
+## Finishing without the page
+
+Each question and sermon plan carries a random job id (`x-siege-job`). The
+Worker hands it to a `SiegeJob` Durable Object (worker/siege/job.ts), which
+runs it in an alarm, so it finishes even when the phone locks or leaves the
+app. Every event is kept in order; a page that lost its connection asks
+`GET /api/siege/job/<id>?from=<events seen>` for the rest. Jobs are deleted an
+hour after they finish. Without the binding (tests, local) the job runs in the
+Worker as before. The brain's stages also come from the server: "Thinking…"
+before each model turn, "Writing the answer…" on the last one, and "Checking
+every verse…" before the verse check.

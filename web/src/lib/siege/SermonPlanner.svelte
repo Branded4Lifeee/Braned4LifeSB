@@ -103,7 +103,7 @@
       {#if siege.rich}
         <label class="check">
           <input type="checkbox" bind:checked={ask.rich} />
-          <span>{t('Richer plan')}<small>{t('A stronger model studies longer and writes in more depth. Takes a few minutes.')}</small></span>
+          <span>{t('Richer plan')}<small>{t('Studies longer and writes in more depth. Takes a few minutes.')}</small></span>
         </label>
       {/if}
       <button class="go" type="submit" disabled={sermonPlan.busy || (!ask.topic.trim() && !ask.passage.trim())}>{sermonPlan.busy ? t('Planning…') : t('Plan the sermon')}</button>

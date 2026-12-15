@@ -12,6 +12,7 @@ import { shares, sharePage } from './shares';
 import { siege } from './siege/index';
 
 export { Room } from './room';
+export { SiegeJob } from './siege/job';
 
 interface Env {
   ASSETS: Fetcher;
