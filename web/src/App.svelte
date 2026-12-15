@@ -14,6 +14,8 @@
   import Jump from './lib/Jump.svelte';
   import Tour from './lib/Tour.svelte';
   import Today from './lib/Today.svelte';
+  import Siege from './lib/siege/Siege.svelte';
+  import { siege, loadStatus as loadSiege, openSiege } from './lib/siege/siege.svelte';
   import Plans from './lib/Plans.svelte';
   import Guide from './lib/Guide.svelte';
   import { pwa, applyUpdate } from './lib/pwa.svelte';
@@ -186,6 +188,9 @@
     history.pushState(null, '', at(key ? `plans/${encodeURIComponent(key)}` : 'plans'));
   }
 
+  // Siege, the Bible teacher, shows its button once the server says it is on.
+  void loadSiege();
+
   function go(p: Place, from?: 'next' | 'prev' | 'pick') {
     if (from === 'pick') document.documentElement.dataset.move = 'pick';
     if (view !== 'read') {
@@ -236,6 +241,11 @@
   <button class="tool" class:on={view === 'search'} onclick={() => show('search')} aria-label={tr('Search')} aria-current={view === 'search' ? 'page' : undefined}>
     <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
   </button>
+  {#if siege.on}
+    <button class="tool" class:on={siege.open} onclick={() => (siege.open ? (siege.open = false) : openSiege())} aria-label={tr('Ask Siege')} aria-expanded={siege.open}>
+      <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" /><path d="M12 7.5v6M9.5 9.5h5" /></svg>
+    </button>
+  {/if}
   <button class="tool type" onclick={() => (display = true)} aria-label={tr('Reading display')} aria-haspopup="dialog">Aa</button>
 </header>
 
@@ -389,6 +399,9 @@
 {/if}
 <DisplaySheet bind:open={display} {held} />
 <ListenBar {books} />
+{#if books.length && siege.on}
+  <Siege {books} {country} go={(p) => go(p, 'pick')} />
+{/if}
 
 <style>
   .skip {

@@ -150,6 +150,8 @@ export async function tidy(db: D1Database, now: number) {
     db.prepare('DELETE FROM email_codes WHERE expires < ?').bind(now),
     db.prepare('DELETE FROM oauth_states WHERE expires < ?').bind(now),
     db.prepare('DELETE FROM oauth_pending WHERE expires < ?').bind(now),
+    db.prepare('DELETE FROM siege_use WHERE day < ?').bind(new Date(now - 7 * DAY).toISOString().slice(0, 10)),
+    db.prepare('DELETE FROM siege_day WHERE day < ?').bind(new Date(now - 60 * DAY).toISOString().slice(0, 10)),
     db.prepare('DELETE FROM sessions WHERE seen < ?').bind(now - SESSION_DAYS * DAY),
     db.prepare('DELETE FROM sessions WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
     db.prepare('DELETE FROM sync_wraps WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
@@ -173,7 +175,7 @@ function token(request: Request): string | null {
   return m ? m[1] : null;
 }
 
-async function currentSession(db: D1Database, request: Request, now: number): Promise<Session | null> {
+export async function currentSession(db: D1Database, request: Request, now: number): Promise<Session | null> {
   const t = token(request);
   if (!t) return null;
   const s = await db.prepare('SELECT id, user, seen FROM sessions WHERE hash = ?').bind(await sha256(t)).first<Session>();
