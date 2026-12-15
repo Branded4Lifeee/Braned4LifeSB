@@ -13,6 +13,8 @@ export interface AccountInfo {
   account: { id: string; name: string; colour: number; created: number; email?: string | null };
   syncLinked: boolean;
   passkeys: { id: string; label: string; created: number; used: number }[];
+  /** Other sites that sign in to this account (Google for now). */
+  identities?: { provider: string; subject: string; email: string | null; created: number; used: number }[];
   sessions: { id: string; label: string; created: number; seen: number; current: boolean }[];
 }
 
@@ -59,6 +61,7 @@ msg('Too many wrong codes. Ask for a new one.');
 msg('That code is not right. Check it and try again.');
 msg('That email is already used by another account.');
 msg('This is the only way into your account, so it cannot be removed. Add a passkey first, or delete the account.');
+msg('That way of signing in is not ready yet.');
 
 async function call(method: string, path: string, body?: unknown): Promise<any> {
   let r: Response;
@@ -288,3 +291,64 @@ export async function signInWithCode(id: string, code: string, name?: string, ad
 /** Adds the address the code was sent to, to the account signed in here. */
 export const addEmail = async (id: string, code: string) => signedIn(await call('POST', '/email/verify', { id, code }));
 export const removeEmail = async () => signedIn(await call('DELETE', '/email'));
+
+// Signing in with another site (worker/oauth.ts): the browser goes there and
+// comes back to the Account page with what happened after the #.
+
+/** The sites that can sign in here now, such as 'google'. */
+export const otherSites = $state<{ ready: string[] }>({ ready: [] });
+
+export const SITE_NAMES: Record<string, string> = { google: 'Google', facebook: 'Facebook', apple: 'Apple' };
+
+export async function loadOtherSites() {
+  try {
+    otherSites.ready = ((await call('GET', '/oauth')).providers as string[]) ?? [];
+  } catch {
+    otherSites.ready = [];
+  }
+}
+
+/** Goes to [site] to sign in, or (signed in) to add it as a way in. */
+export async function signInWith(site: string, link = false) {
+  const { url } = await call('POST', `/oauth/${site}/start`, { label: deviceLabel(), link });
+  location.assign(url);
+}
+
+const RETURN_ERRORS: Record<string, string> = {
+  cancelled: msg('Signing in was cancelled.'),
+  expired: msg('That took too long. Try again.'),
+  failed: msg('Signing in did not work. Try again.'),
+  taken: msg('That account is already used to sign in to another account here.'),
+};
+
+/**
+ * Reads what a return from another site left after the # and tidies it away:
+ * signed in, a way in added, a new account that needs a name, or an error.
+ */
+export async function takeReturn(): Promise<{ finish?: { code: string; name: string }; error?: string; linked?: string } | null> {
+  const hash = location.hash.slice(1);
+  const m = hash.match(/^(signedin|linked|finish|signin)(?:=([A-Za-z0-9_-]{1,64}))?$/);
+  if (!m) return null;
+  history.replaceState(history.state, '', location.pathname + location.search);
+  if (m[1] === 'signin') return { error: RETURN_ERRORS[m[2] ?? ''] ?? RETURN_ERRORS.failed };
+  if (m[1] === 'finish' && m[2]) {
+    const body = await call('POST', '/oauth/finish', { code: m[2] });
+    if (!body.needName) {
+      signedIn(body);
+      await notesAfterSignIn();
+      return {};
+    }
+    return { finish: { code: m[2], name: body.name ?? '' } };
+  }
+  await loadAccount(true);
+  return m[1] === 'linked' ? { linked: SITE_NAMES[m[2] ?? ''] ?? '' } : {};
+}
+
+/** Makes the new account after signing in with another site. */
+export async function finishWithSite(code: string, name: string, adult: boolean) {
+  signedIn(await call('POST', '/oauth/finish', { code, name, adult, label: deviceLabel() }));
+  await notesAfterSignIn();
+}
+
+export const removeSite = async (provider: string, subject: string) =>
+  signedIn(await call('DELETE', `/identities/${encodeURIComponent(provider)}/${encodeURIComponent(subject)}`));

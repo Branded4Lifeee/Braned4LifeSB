@@ -87,6 +87,8 @@ jobs:
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           BRANCH: ${{ github.ref_name }}
           EMAIL_API_KEY: ${{ secrets.EMAIL_API_KEY }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
             echo "::notice::Cloudflare secrets are not set yet, so nothing was published. See notes/WEB_NOTES.md."
@@ -107,14 +109,11 @@ jobs:
             echo "::notice::The accounts database could not be made. Give the Cloudflare API token the permission D1: Edit (see notes/WEB_NOTES.md), then run this again."
           fi
           vars=()
-          # The key for sending email sign-in codes (resend.com). Without it,
-          # sign-in by email says it is not ready; passkeys work as before.
-          if [ -n "$EMAIL_API_KEY" ]; then
-            node -e 'process.stdout.write(JSON.stringify({EMAIL_API_KEY: process.env.EMAIL_API_KEY}))' > "$RUNNER_TEMP/secrets.json"
-            vars+=(--secrets-file "$RUNNER_TEMP/secrets.json")
-          else
-            echo "::notice::The secret EMAIL_API_KEY is not set, so sign-in by email code is off. See notes/WEB_NOTES.md."
-          fi
+          # Worker secrets, each optional: the key for sending email sign-in
+          # codes (resend.com) and the Google sign-in client. Without one, that
+          # way of signing in says it is not ready; everything else works.
+          node -e 'const k=["EMAIL_API_KEY","GOOGLE_CLIENT_ID","GOOGLE_CLIENT_SECRET"];const o={};for(const n of k)if(process.env[n])o[n]=process.env[n];else console.log(`::notice::The secret ${n} is not set, so what needs it is off. See notes/WEB_NOTES.md.`);if(Object.keys(o).length)require("fs").writeFileSync(process.env.RUNNER_TEMP+"/secrets.json",JSON.stringify(o))'
+          if [ -f "$RUNNER_TEMP/secrets.json" ]; then vars+=(--secrets-file "$RUNNER_TEMP/secrets.json"); fi
           if [ "$BRANCH" = "main" ] || ! npx wrangler deployments list >/dev/null 2>&1; then
             # main, or the very first publish (a preview needs the site to exist).
             npx wrangler deploy "${vars[@]}" | tee publish.log

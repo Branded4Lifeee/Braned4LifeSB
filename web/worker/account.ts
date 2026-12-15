@@ -1,5 +1,6 @@
 // Optional accounts (notes/ACCOUNTS_DESIGN.md). An account is a name, the
-// ways in (passkeys, an email address for sign-in codes) and, when the reader
+// ways in (passkeys, an email address for sign-in codes, Google and other
+// sites, see oauth.ts) and, when the reader
 // keeps them there, their notes: one copy in the R2 bucket under
 // notes/<account>/, in the backup format, so every device where they sign in
 // has the same. Everything on the site works without an account.
@@ -18,6 +19,7 @@ import type { RegistrationResponseJSON, AuthenticationResponseJSON } from '@simp
 import { mailReady, sendCode, type MailEnv } from './email';
 import { APP_CERTS } from './app-cert';
 import { serveCopy, deleteAll, type Env as FilesEnv } from './sync';
+import { oauth, waysIn, type OAuthEnv } from './oauth';
 
 /** The little of D1 used here (the tests run it on SQLite). */
 interface D1Statement {
@@ -31,7 +33,7 @@ export interface D1Database {
   batch(statements: D1Statement[]): Promise<unknown>;
 }
 
-export interface Env extends MailEnv {
+export interface Env extends MailEnv, OAuthEnv {
   DB?: D1Database;
   /** Where notes kept in an account are stored. */
   FILES?: FilesEnv['FILES'];
@@ -69,27 +71,27 @@ const COOKIE_PATH = '/StudyBible/api/';
 /** A session that goes unused this long ends. */
 const SESSION_DAYS = 90;
 const DAY = 86_400_000;
-const CHALLENGE_MS = 5 * 60_000;
+export const CHALLENGE_MS = 5 * 60_000;
 const MAX_BODY = 20_000;
-const COLOURS = 8;
+export const COLOURS = 8;
 const MAX_PASSKEYS = 10;
 const MAX_SESSIONS = 20;
 
 /** Requests per hour from one address, by action. */
-export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600 };
+export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600, oauth: 30 };
 
 /** Where an account's notes are kept in the R2 bucket. */
 const notesAt = (user: string) => `notes/${user}/`;
 const CODE_MS = 10 * 60_000;
 const CODE_TRIES = 5;
 
-const json = (body: unknown, status = 200, headers: Record<string, string> = {}) =>
+export const json = (body: unknown, status = 200, headers: Record<string, string> = {}) =>
   Response.json(body, { status, headers: { 'cache-control': 'private, no-store', ...headers } });
-const fail = (error: string, status: number) => json({ error }, status);
+export const fail = (error: string, status: number) => json({ error }, status);
 
 const b64url = (bytes: Uint8Array) => btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
 const fromB64url = (s: string) => Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0));
-const random = (n: number) => b64url(crypto.getRandomValues(new Uint8Array(n)));
+export const random = (n: number) => b64url(crypto.getRandomValues(new Uint8Array(n)));
 export async function sha256(text: string): Promise<string> {
   const d = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(text)));
   return Array.from(d, (b) => b.toString(16).padStart(2, '0')).join('');
@@ -103,7 +105,7 @@ export function cleanName(raw: unknown): string | null {
   return length >= 2 && length <= 40 ? name : null;
 }
 
-const cleanLabel = (raw: unknown) => (typeof raw === 'string' ? raw.replace(/[\p{Cc}\p{Cf}]/gu, '').trim().slice(0, 60) : '') || 'A device';
+export const cleanLabel = (raw: unknown) => (typeof raw === 'string' ? raw.replace(/[\p{Cc}\p{Cf}]/gu, '').trim().slice(0, 60) : '') || 'A device';
 
 /** The passkey's site: branded4life.net for it and www, otherwise the address itself (previews). */
 export function rpId(hostname: string): string {
@@ -117,7 +119,7 @@ export function cleanEmail(raw: unknown): string | null {
   return email.length <= 254 && /^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[a-z0-9-]{2,}$/.test(email) ? email : null;
 }
 
-async function overLimit(db: D1Database, action: string, request: Request, now: number, about?: string): Promise<boolean> {
+export async function overLimit(db: D1Database, action: string, request: Request, now: number, about?: string): Promise<boolean> {
   const who = about ?? request.headers.get('cf-connecting-ip') ?? 'unknown';
   const key = `${action}:${(await sha256(`b4l limit ${who}`)).slice(0, 24)}`;
   const row = await db.prepare('SELECT count, reset FROM limits WHERE key = ?').bind(key).first<{ count: number; reset: number }>();
@@ -146,15 +148,18 @@ export async function tidy(db: D1Database, now: number) {
     db.prepare('DELETE FROM challenges WHERE expires < ?').bind(now),
     db.prepare('DELETE FROM limits WHERE reset < ?').bind(now),
     db.prepare('DELETE FROM email_codes WHERE expires < ?').bind(now),
+    db.prepare('DELETE FROM oauth_states WHERE expires < ?').bind(now),
+    db.prepare('DELETE FROM oauth_pending WHERE expires < ?').bind(now),
     db.prepare('DELETE FROM sessions WHERE seen < ?').bind(now - SESSION_DAYS * DAY),
     db.prepare('DELETE FROM sessions WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
     db.prepare('DELETE FROM sync_wraps WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
     db.prepare('DELETE FROM passkeys WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
+    db.prepare('DELETE FROM identities WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
     db.prepare('DELETE FROM users WHERE seen < ?').bind(gone),
   ]);
 }
 
-interface Session {
+export interface Session {
   id: string;
   user: string;
   seen: number;
@@ -186,11 +191,11 @@ async function currentSession(db: D1Database, request: Request, now: number): Pr
   return s;
 }
 
-const cookieHeader = (value: string, maxAge: number) =>
+export const cookieHeader = (value: string, maxAge: number) =>
   `${COOKIE}=${value}; Path=${COOKIE_PATH}; HttpOnly; Secure; SameSite=Lax; Max-Age=${maxAge}`;
 
 /** Makes a session and answers with it: a cookie for the site, the token itself for the app. */
-async function signedIn(db: D1Database, request: Request, user: string, label: string, now: number, extra: Record<string, unknown> = {}): Promise<Response> {
+export async function signedIn(db: D1Database, request: Request, user: string, label: string, now: number, extra: Record<string, unknown> = {}): Promise<Response> {
   const t = random(32);
   const id = random(9);
   // Keep the newest sessions only, so a lost list cannot grow without end.
@@ -204,21 +209,24 @@ async function signedIn(db: D1Database, request: Request, user: string, label: s
   return json({ ...(await me(db, user, id)), ...extra, ...(app ? { token: t } : {}) }, 200, app ? {} : { 'set-cookie': cookieHeader(t, SESSION_DAYS * 86_400) });
 }
 
-async function me(db: D1Database, user: string, sessionId: string) {
+export async function me(db: D1Database, user: string, sessionId: string) {
   const u = await db.prepare('SELECT id, name, colour, created, email FROM users WHERE id = ?').bind(user).first<{ id: string; name: string; colour: number; created: number; email: string | null }>();
   const keys = await db.prepare('SELECT id, label, created, used FROM passkeys WHERE user = ? ORDER BY created').bind(user).all<{ id: string; label: string; created: number; used: number }>();
   const sessions = await db.prepare('SELECT id, label, created, seen FROM sessions WHERE user = ? ORDER BY seen DESC').bind(user).all<{ id: string; label: string; created: number; seen: number }>();
   const linked = await db.prepare('SELECT COUNT(*) AS n FROM sync_wraps WHERE user = ?').bind(user).first<{ n: number }>();
+  const others = await db.prepare('SELECT provider, subject, email, created, used FROM identities WHERE user = ? ORDER BY created').bind(user).all<{ provider: string; subject: string; email: string | null; created: number; used: number }>();
   return {
     account: u,
     /** Only for app 1.3.0, which still carries the old locked sync. */
     syncLinked: (linked?.n ?? 0) > 0,
     passkeys: keys.results,
+    /** Other sites (Google, Facebook, Apple) that sign in to this account. */
+    identities: others.results,
     sessions: sessions.results.map((s) => ({ ...s, current: s.id === sessionId })),
   };
 }
 
-async function readBody(request: Request): Promise<Record<string, unknown> | null> {
+export async function readBody(request: Request): Promise<Record<string, unknown> | null> {
   const text = await request.text();
   if (text.length > MAX_BODY) return null;
   try {
@@ -250,7 +258,9 @@ export async function account(request: Request, rest: string, env: Env, now = Da
 
   // Anything that changes something must carry this header. Other sites cannot
   // add it without the browser asking first, and this API allows no other site.
-  if (method !== 'GET' && request.headers.get('x-b4l') !== '1') return fail('Not allowed.', 403);
+  // (Apple sends the reader back with a form POST, guarded by its state instead.)
+  const returning = parts[0] === 'oauth' && parts[2] === 'callback';
+  if (method !== 'GET' && !returning && request.headers.get('x-b4l') !== '1') return fail('Not allowed.', 403);
 
   const session = await currentSession(db, request, now);
 
@@ -433,6 +443,8 @@ export async function account(request: Request, rest: string, env: Env, now = Da
     return signedIn(db, request, user, cleanLabel(body.label), now);
   }
 
+  if (parts[0] === 'oauth') return oauth(request, parts, env, db, session, now);
+
   // Everything below needs a signed-in session.
   if (!session) return fail('Not signed in.', 401);
 
@@ -466,21 +478,27 @@ export async function account(request: Request, rest: string, env: Env, now = Da
   }
 
   if (parts[0] === 'email' && parts.length === 1 && method === 'DELETE') {
-    const count = await db.prepare('SELECT COUNT(*) AS n FROM passkeys WHERE user = ?').bind(session.user).first<{ n: number }>();
-    if ((count?.n ?? 0) < 1) return fail('This is the only way into your account, so it cannot be removed. Add a passkey first, or delete the account.', 400);
+    if ((await waysIn(db, session.user)) <= 1) return fail('This is the only way into your account, so it cannot be removed. Add a passkey first, or delete the account.', 400);
     await db.prepare('UPDATE users SET email = NULL WHERE id = ?').bind(session.user).run();
     return json(await me(db, session.user, session.id));
   }
 
   if (parts[0] === 'passkeys' && parts[1] && method === 'DELETE') {
-    const count = await db.prepare('SELECT COUNT(*) AS n FROM passkeys WHERE user = ?').bind(session.user).first<{ n: number }>();
-    const email = await db.prepare('SELECT email FROM users WHERE id = ?').bind(session.user).first<{ email: string | null }>();
-    if ((count?.n ?? 0) <= 1 && !email?.email) return fail('This is the only way into your account, so it cannot be removed. Delete the account instead.', 400);
     const id = decodeURIComponent(parts[1]);
+    const own = await db.prepare('SELECT 1 FROM passkeys WHERE id = ? AND user = ?').bind(id, session.user).first();
+    if (own && (await waysIn(db, session.user)) <= 1) return fail('This is the only way into your account, so it cannot be removed. Delete the account instead.', 400);
     await db.batch([
       db.prepare('DELETE FROM sync_wraps WHERE passkey = ? AND user = ?').bind(id, session.user),
       db.prepare('DELETE FROM passkeys WHERE id = ? AND user = ?').bind(id, session.user),
     ]);
+    return json(await me(db, session.user, session.id));
+  }
+
+  if (parts[0] === 'identities' && parts.length === 3 && method === 'DELETE') {
+    const [provider, subject] = [decodeURIComponent(parts[1]), decodeURIComponent(parts[2])];
+    const own = await db.prepare('SELECT 1 FROM identities WHERE provider = ? AND subject = ? AND user = ?').bind(provider, subject, session.user).first();
+    if (own && (await waysIn(db, session.user)) <= 1) return fail('This is the only way into your account, so it cannot be removed. Delete the account instead.', 400);
+    await db.prepare('DELETE FROM identities WHERE provider = ? AND subject = ? AND user = ?').bind(provider, subject, session.user).run();
     return json(await me(db, session.user, session.id));
   }
 
@@ -549,6 +567,9 @@ export async function account(request: Request, rest: string, env: Env, now = Da
       db.prepare('DELETE FROM sessions WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM sync_wraps WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM passkeys WHERE user = ?').bind(session.user),
+      db.prepare('DELETE FROM identities WHERE user = ?').bind(session.user),
+      db.prepare('DELETE FROM oauth_pending WHERE user = ?').bind(session.user),
+      db.prepare('DELETE FROM oauth_states WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM challenges WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM email_codes WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM users WHERE id = ?').bind(session.user),

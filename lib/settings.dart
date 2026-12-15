@@ -267,6 +267,10 @@ class Settings extends ChangeNotifier {
   String get syncAccount => _store.getString('sync.account') ?? '';
   set syncAccount(String value) => _store.setString('sync.account', value);
 
+  /// The secret for a sign-in with another site that has not come back yet.
+  String get oauthVerifier => _store.getString('account.oauth') ?? '';
+  set oauthVerifier(String value) => _store.setString('account.oauth', value);
+
   /// Whether keeping notes in the account was turned off on this phone.
   bool get accountNotesOff => _store.getBool('account.notesOff') ?? false;
   set accountNotesOff(bool value) => _store.setBool('account.notesOff', value);

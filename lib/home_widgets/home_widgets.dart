@@ -11,8 +11,9 @@ import 'daily_verses.dart';
 import 'widget_look.dart';
 
 /// What a tap on a home screen widget, a long-press shortcut or the quick
-/// settings tile asks the app to show, or words shared from another app.
-enum WidgetOpen { passage, resume, today, memory, search, shared }
+/// settings tile asks the app to show, words shared from another app, or the
+/// way back from signing in with another site.
+enum WidgetOpen { passage, resume, today, memory, search, shared, signin }
 
 class WidgetTarget {
   const WidgetTarget(this.open, [this.passage, this.text]);
@@ -22,7 +23,8 @@ class WidgetTarget {
   /// Set when [open] is [WidgetOpen.passage].
   final Passage? passage;
 
-  /// The shared words, when [open] is [WidgetOpen.shared].
+  /// The shared words, when [open] is [WidgetOpen.shared], or the link back
+  /// when it is [WidgetOpen.signin].
   final String? text;
 
   /// Reads what Android passes on, or null if it makes no sense.
@@ -30,7 +32,7 @@ class WidgetTarget {
     if (from is! Map) return null;
     final open = WidgetOpen.values.asNameMap()[from['open']];
     if (open == null) return null;
-    if (open == WidgetOpen.shared) {
+    if (open == WidgetOpen.shared || open == WidgetOpen.signin) {
       final text = from['text'];
       return text is String && text.trim().isNotEmpty
           ? WidgetTarget(open, null, text)

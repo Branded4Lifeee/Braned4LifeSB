@@ -532,5 +532,12 @@
  "Saving…": "Đang lưu…",
  "notes on this device": "ghi chú trên thiết bị này",
  "notes saved": "đã lưu ghi chú",
- "{n} notes were changed on two devices before they synced. Both versions are kept, one under the other, so you can tidy them.": "{n} ghi chú đã bị sửa trên hai thiết bị trước khi đồng bộ. Cả hai bản đều được giữ, bản này dưới bản kia, để bạn sắp xếp lại."
+ "{n} notes were changed on two devices before they synced. Both versions are kept, one under the other, so you can tidy them.": "{n} ghi chú đã bị sửa trên hai thiết bị trước khi đồng bộ. Cả hai bản đều được giữ, bản này dưới bản kia, để bạn sắp xếp lại.",
+ "Add {site}": "Thêm {site}",
+ "Almost there. Choose the name others see.": "Sắp xong. Chọn tên mà người khác sẽ thấy.",
+ "Continue with {site}": "Tiếp tục với {site}",
+ "Signing in did not work. Try again.": "Đăng nhập không thành công. Hãy thử lại.",
+ "Signing in was cancelled.": "Đã hủy đăng nhập.",
+ "That account is already used to sign in to another account here.": "Tài khoản đó đã được dùng để đăng nhập vào một tài khoản khác ở đây.",
+ "That way of signing in is not ready yet.": "Cách đăng nhập này chưa sẵn sàng."
 }
