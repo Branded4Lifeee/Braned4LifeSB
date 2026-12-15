@@ -57,6 +57,14 @@ describe('the paid service', () => {
     expect(back[2].content[0]).toMatchObject({ type: 'tool_result', tool_use_id: 't1' });
     expect(r.cents).toBeCloseTo(cents(price(PAID), 6000, 1600));
   });
+
+  it('uses the richer model when asked and it is set', async () => {
+    const svc = paidService();
+    const env = { ...PAID, SIEGE_MODEL_SERMON_RICH: 'rich', SIEGE_PRICE_SERMON_RICH: '2,10' };
+    const r = await runPaidLoop({ env, system: 'sys', messages: [{ role: 'user', content: 'plan' }], tools: { db: bible, country: null }, books: list, rounds: 4, maxTokens: 1000, events: { status() {}, looked() {} }, fetcher: svc.fetcher, rich: true });
+    expect(svc.sent[0].model).toBe('rich');
+    expect(r.cents).toBeCloseTo(cents([2, 10], 6000, 1600));
+  });
 });
 
 describe('the sermon route', () => {
@@ -73,6 +81,7 @@ describe('the sermon route', () => {
   const read = async (r: Response) => (await r.text()).split('\n\n').filter((x) => x.startsWith('data: ')).map((x) => JSON.parse(x.slice(6)));
 
   it('reads the request', () => {
+    expect(readSermon({ topic: 'x', rich: true })?.rich).toBe(true);
     expect(readSermon({ topic: 'x', minutes: 999, audience: 'aliens' })?.ask).toEqual({ topic: 'x', passage: null, audience: 'church', minutes: 60 });
     expect(readSermon({ topic: ' ' })).toBeNull();
     expect(sermonNote({ lang: 'de', settings: {}, ask: { topic: 'hope', passage: null, audience: 'youth', minutes: 20 }, today: '2026-12-15' })).toContain('German');
