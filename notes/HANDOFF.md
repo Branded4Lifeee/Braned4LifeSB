@@ -2,6 +2,10 @@
 
 > 2026-12-10: the old GitHub Pages site (docs/) and its tools are archived in archive/ (see archive/README.md). The website is now branded4life.net, built from web/. Notes below about docs/ and the site tools describe the archive.
 
+## Work in progress
+
+- Feature list build (owner's list of 21 features, easiest to hardest): live tracker with status, current step and open questions in notes/FEATURE_LIST.md. Read it first.
+
 ## Where things stand (1.7.1, 2026-12-15)
 
 - Repository: Branded4Lifeee/Braned4LifeSB (renamed from Gecko-Bible; the history was started again, so there are no older tags). Every link to it (lib/update/updates.dart, lib/app_info_screen.dart, tool/release_info.py, web/worker/index.ts, web/worker/voice.ts, About, the landing page, README) uses this name.

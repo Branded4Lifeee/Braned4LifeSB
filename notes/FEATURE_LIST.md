@@ -1,0 +1,51 @@
+# Feature list build (started 2026-12-15)
+
+The owner asked for these features, built easiest to hardest, each on both the
+website (web/) and the app (lib/) where it applies. This file is the live
+tracker: it is updated and committed before each step starts and after it ends,
+so another agent can pick up exactly where work stopped.
+
+## Rules for whoever picks this up
+- Push straight to main, authored `Branded4Life <help@branded4life.net>`, plain messages, no trailers or mentions of tools. No pull requests, no branches.
+- Do not edit .github/workflows/build.yml (another piece of work is moving Android to a committed folder).
+- Do not publish an app release (v* tag) without the owner's OK.
+- Siege is described only as "an AI trained on the Bible"; never mention models in user-facing text.
+- Admin emails only as hashes (SIEGE_ADMINS in web/wrangler.jsonc).
+- Our Daily Bread text is copyrighted: write our own devotionals, at most link out to ODB.
+- UI: bold, cinematic, polished. Use Impeccable, frontend-design, Emil Kowalski skills and ui-ux-pro-max together (installed in the container only, kept out of git).
+- After code changes: `graphify update .` and commit graphify-out/.
+
+## Order and status
+Status: todo, doing, done (with commit), blocked (with why).
+
+| # | Feature | Status | Notes |
+|---|---------|--------|-------|
+| 1 | Follow-up chips (tap-to-ask next questions under Siege answers) | todo | |
+| 2 | Reading streaks | todo | |
+| 3 | Prayer list and answered archive | todo | Journal with `answered` exists (lib/prayer/prayer_journal_screen.dart, web/src/lib/PrayerJournal.svelte) |
+| 4 | Yearly recap | todo | Exists: web/src/lib/Recap.svelte, lib/mine/your_year_screen.dart; make it a cinematic year in review |
+| 5 | Memory verse trainer | todo | Exists: lib/memory/memory_screen.dart, web/src/lib/Memory.svelte |
+| 6 | Sermon notes editor | todo | Exists: lib/study/sermons_screen.dart, web/src/lib/Sermons.svelte |
+| 7 | Sharable sermons | todo | Share store: web/worker/shares.ts |
+| 8 | Daily devotionals (our own, ODB link only) | todo | |
+| 9 | Character profiles | todo | |
+| 10 | Siege lite | blocked | Asked owner what it means (guess: "explain this verse" in the reader) |
+| 11 | Study path builder | todo | Paths exist: lib/study/paths_screen.dart, web/src/lib/Paths.svelte |
+| 12 | Small group guide generator | todo | Siege sermon planner already has a "small group" audience |
+| 13 | Accessibility mode (dyslexic, screen reader) | todo | Atkinson Hyperlegible already in assets/fonts |
+| 14 | Verse art studio | todo | Exists: lib/study/verse_picture.dart |
+| 15 | Donations built in | blocked | Asked owner which service (Ko-fi, Stripe, PayPal); donors could auto-unlock Siege (web/worker/siege/access.ts) |
+| 16 | Kids mode | todo | |
+| 17 | Church mode | todo | Presenter exists (web/src/lib/Presenter.svelte, lib/study/sermon_presenter.dart) |
+| 18 | Public study | todo | |
+| 19 | Group study rooms with group chat | todo | Rooms (Durable Object, web/worker/room.ts) and group plans (web/worker/groups.ts) exist |
+| 20 | Accounts sync everywhere | todo | Accounts and sync exist (notes/ACCOUNTS_DESIGN.md) |
+| 21 | Animated map | blocked | Asked owner what "Astra 6.3" is. Atlas in motion exists in the app (lib/study/atlas_screen.dart) |
+
+## Current step
+Setting up; next is 1, follow-up chips.
+
+## Open questions for the owner
+- What is "Astra 6.3"?
+- What should Siege lite be?
+- Which donation service?
