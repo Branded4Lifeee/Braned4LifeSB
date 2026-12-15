@@ -51,7 +51,7 @@
     openMemory?: () => void;
     openPaths?: () => void;
     openPlans?: () => void;
-    openView?: (v: 'mine' | 'settings' | 'journal' | 'sermons' | 'studies' | 'recap' | 'notebook' | 'about' | 'privacy') => void;
+    openView?: (v: 'mine' | 'settings' | 'journal' | 'sermons' | 'studies' | 'recap' | 'notebook' | 'about' | 'privacy' | 'terms') => void;
     /** Yours shows what you have made; Settings holds saving, backups, sync and the rest. */
     part?: 'yours' | 'settings';
     /** A page inside Settings: 'account'. */
@@ -468,6 +468,7 @@
     <nav class="more" aria-label={t('About')}>
       <button onclick={() => openView('about')}><strong>{t('Sources and credits')}</strong><span>{t('Where the texts, notes and pictures come from')}</span></button>
       <button onclick={() => openView('privacy')}><strong>{t('Privacy')}</strong><span>{t('Nothing about you is collected')}</span></button>
+      <button onclick={() => openView('terms')}><strong>{t('Terms of use')}</strong><span>{t('Plain rules for the site, the app and accounts')}</span></button>
     </nav>
   {/if}
   {:else}

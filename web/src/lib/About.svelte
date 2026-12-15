@@ -3,7 +3,7 @@
   // site does and does not do with anything about you.
   import { credits } from './data';
 
-  let { page, open }: { page: 'about' | 'privacy'; open: (p: 'about' | 'privacy') => void } = $props();
+  let { page, open }: { page: 'about' | 'privacy' | 'terms'; open: (p: 'about' | 'privacy' | 'terms') => void } = $props();
 
   // Credits for parts of the phone app the browser version does not have.
   const PHONE_ONLY = new Set(['PDF files']);
@@ -21,6 +21,7 @@
   <div class="tabs" role="tablist" aria-label="About">
     <button role="tab" aria-selected={page === 'about'} class:on={page === 'about'} onclick={() => open('about')}>Sources and credits</button>
     <button role="tab" aria-selected={page === 'privacy'} class:on={page === 'privacy'} onclick={() => open('privacy')}>Privacy</button>
+    <button role="tab" aria-selected={page === 'terms'} class:on={page === 'terms'} onclick={() => open('terms')}>Terms</button>
   </div>
 
   {#if page === 'privacy'}
@@ -88,6 +89,45 @@
       <h2>Questions</h2>
       <p>Open an issue on <a href="https://github.com/GhostKrampus/Gecko-Bible/issues" rel="noopener">GitHub</a>. Issues are public, so leave private details out.</p>
       <p class="quiet">Last changed December 15, 2026, to describe notes kept in your account and signing in with Google.</p>
+    </article>
+  {:else if page === 'terms'}
+    <article>
+      <h1>Terms of use</h1>
+      <p class="lead">Branded 4 Life Study Bible is free, because nobody should have to pay to learn about God. These terms cover the website at branded4life.net and the Android app. By using them you agree to what is below. It is short and plain on purpose.</p>
+
+      <h2>Free to use</h2>
+      <p>Everything here is free, with no ads and nothing to buy. You can read, study and keep notes without an account. Please don't try to break the site, overload it, or get into accounts or data that are not yours.</p>
+
+      <h2>Accounts</h2>
+      <ul>
+        <li>An account is optional and is for people aged 13 and over.</li>
+        <li>Keep your ways in (passkeys, email address, or a site you sign in with, such as Google) safe. What is done while signed in to your account counts as yours.</li>
+        <li>You can download everything your account holds, or delete the account, at any time on the Account page. The <a href="/StudyBible/privacy">privacy notice</a> says what is kept and for how long.</li>
+        <li>An account used to harm others or to break these terms may be closed.</li>
+      </ul>
+
+      <h2>What you write and share</h2>
+      <ul>
+        <li>Your notes, prayers and studies stay yours. Keeping them in your account only lets this site store them and show them back to you.</li>
+        <li>When you share something, such as a study, a reading list or a group reading plan, anyone with the link can open it. Share only what you are happy for others to see, and leave out other people's private details.</li>
+        <li>Don't share anything unlawful, hateful, threatening, sexual, or that you do not have the right to share. Shared things that break this may be removed.</li>
+      </ul>
+
+      <h2>Bible texts and other sources</h2>
+      <p>The Bible texts, notes, maps and pictures come from the people and projects listed under <a href="/StudyBible/about">Sources and credits</a>, each under its own license. Many are in the public domain. If you copy them elsewhere, follow the license given there. The site's own code is open on <a href="https://github.com/GhostKrampus/Gecko-Bible" rel="noopener">GitHub</a>.</p>
+
+      <h2>The Guide and study helps</h2>
+      <p>Notes, summaries and answers in the study helps and the Guide are aids to reading the Bible, not a replacement for it, for your church, or for a pastor. Check what you read against Scripture.</p>
+
+      <h2>No promises</h2>
+      <p>The site and app are offered as they are. We work to keep them running and your notes safe, but we cannot promise they will always be available or free of mistakes. Keep a backup of notes that matter to you; Settings can save one as a file. As far as the law allows, we are not responsible for any loss that comes from using them.</p>
+
+      <h2>Changes</h2>
+      <p>These terms may change as the site grows. The date below shows the last change. If a change matters for accounts, the site will say so before it applies.</p>
+
+      <h2>Questions</h2>
+      <p>Open an issue on <a href="https://github.com/GhostKrampus/Gecko-Bible/issues" rel="noopener">GitHub</a>. Issues are public, so leave private details out.</p>
+      <p class="quiet">Last changed December 15, 2026.</p>
     </article>
   {:else}
     <article>

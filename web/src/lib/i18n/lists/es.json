@@ -1103,5 +1103,7 @@
  "That way of signing in is not ready yet.": "Esa forma de iniciar sesión aún no está lista.",
  "Signing in was cancelled.": "Se canceló el inicio de sesión.",
  "Signing in did not work. Try again.": "No se pudo iniciar sesión. Inténtalo de nuevo.",
- "That account is already used to sign in to another account here.": "Esa cuenta ya se usa para iniciar sesión en otra cuenta aquí."
+ "That account is already used to sign in to another account here.": "Esa cuenta ya se usa para iniciar sesión en otra cuenta aquí.",
+ "Terms of use": "Condiciones de uso",
+ "Plain rules for the site, the app and accounts": "Reglas sencillas para el sitio, la aplicación y las cuentas"
 }
