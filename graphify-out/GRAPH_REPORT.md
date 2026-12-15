@@ -1,7 +1,7 @@
 # Graph Report - Gecko-Bible  (2026-12-15)
 
 ## Corpus Check
-- 623 files · ~793,476 words
+- 623 files · ~793,663 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 250 file(s) not represented in the graph (top: .xml 204, .gz 18, .ttf 13)
 - WARNING: 250 of 1228 files seen (20%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
@@ -12,7 +12,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `a7b07924`
+- Built from commit: `0c48540d`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -1608,7 +1608,7 @@ Cohesion: 0.40
 Nodes (5): Kind, MEMORY, PLAN, RESUME, VERSE
 
 ## Knowledge Gaps
-- **4629 isolated node(s):** `_base`, `_call`, `chapters`, `clean`, `client` (+4624 more)
+- **4629 isolated node(s):** `Night`, `Woodsy`, `deep`, `bar`, `raised` (+4624 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 7104 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **36 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -1616,16 +1616,16 @@ Nodes (5): Kind, MEMORY, PLAN, RESUME, VERSE
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `New in 0.33.0` connect `ShareProvider` to `meaning.ts`, `Branded 4 Life Study Bible handoff`?**
-  _High betweenness centrality (0.159) - this node is a cross-community bridge._
+  _High betweenness centrality (0.165) - this node is a cross-community bridge._
 - **Are the 2 inferred relationships involving `t()` (e.g. with `Rules every step keeps` and `Putting the add-on in the stores (owner, on a phone)`) actually correct?**
   _`t()` has 2 INFERRED edges - model-reasoned connections that need verification._
-- **What connects `_base`, `_call`, `chapters` to the rest of the system?**
+- **What connects `Night`, `Woodsy`, `deep` to the rest of the system?**
   _4629 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `saving` be split into smaller, more focused modules?**
   _Cohesion score 0.056261343012704176 - nodes in this community are weakly interconnected._
 - **Why does `ShareProvider` connect `ShareProvider` to `DeviceChannel.kt`?**
-  _High betweenness centrality (0.158) - this node is a cross-community bridge._
+  _High betweenness centrality (0.164) - this node is a cross-community bridge._
 - **Should `Today.svelte` be split into smaller, more focused modules?**
   _Cohesion score 0.031421838177533384 - nodes in this community are weakly interconnected._
-- **Why does `Open decisions` connect `Place` to `Today.svelte`, `Car.kt`, `Widgets.kt`, `Topics.svelte`, `VerseTile.kt`, `Studies.svelte`, `data.ts`, `Branded 4 Life Study Bible handoff`, `MainActivity`?**
-  _High betweenness centrality (0.145) - this node is a cross-community bridge._
+- **Why does `Study` connect `ShareProvider` to `t`, `store.ts`?**
+  _High betweenness centrality (0.153) - this node is a cross-community bridge._

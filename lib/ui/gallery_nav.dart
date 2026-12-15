@@ -24,6 +24,7 @@ class GalleryNav extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
+    final still = MediaQuery.disableAnimationsOf(context);
     return Material(
       color: scheme.surfaceContainerLowest,
       child: DecoratedBox(
@@ -35,36 +36,77 @@ class GalleryNav extends StatelessWidget {
         child: SafeArea(
           top: false,
           child: SizedBox(
-            height: 64,
-            child: Row(
-              children: [
-                for (final (i, (id, label, icon, lit)) in tabs.indexed)
-                  Expanded(
-                    child: TourTarget(
-                      id: 'nav-$id',
-                      child: Semantics(
-                        selected: i == index,
-                        button: true,
-                        child: InkResponse(
-                          containedInkWell: true,
-                          highlightShape: BoxShape.rectangle,
-                          onTap: () {
-                            HapticFeedback.selectionClick();
-                            onChanged(i);
-                          },
-                          child: _Place(
-                            icon: i == index ? lit : icon,
-                            lit: i == index,
-                            label: t(label),
-                            colour: i == index
-                                ? scheme.primary
-                                : scheme.onSurfaceVariant,
+            height: 68,
+            child: LayoutBuilder(
+              builder: (context, box) {
+                final each = box.maxWidth / tabs.length;
+                const inset = 8.0;
+                return Stack(
+                  children: [
+                    // The ember: a soft lit pill that glides to the open place.
+                    AnimatedPositioned(
+                      duration: still
+                          ? Duration.zero
+                          : const Duration(milliseconds: 420),
+                      curve: Curves.easeOutBack,
+                      left: each * index + inset,
+                      top: 8,
+                      bottom: 8,
+                      width: each - inset * 2,
+                      child: IgnorePointer(
+                        child: DecoratedBox(
+                          decoration: BoxDecoration(
+                            borderRadius: BorderRadius.circular(16),
+                            color: scheme.primary.withValues(alpha: 0.12),
+                            border: Border.all(
+                              color: scheme.primary.withValues(alpha: 0.28),
+                              width: 0.8,
+                            ),
+                            boxShadow: [
+                              BoxShadow(
+                                color: scheme.primary.withValues(alpha: 0.22),
+                                blurRadius: 18,
+                                spreadRadius: -4,
+                              ),
+                            ],
                           ),
                         ),
                       ),
                     ),
-                  ),
-              ],
+                    Row(
+                      children: [
+                        for (final (i, (id, label, icon, lit)) in tabs.indexed)
+                          Expanded(
+                            child: TourTarget(
+                              id: 'nav-$id',
+                              child: Semantics(
+                                selected: i == index,
+                                button: true,
+                                child: InkResponse(
+                                  containedInkWell: true,
+                                  highlightShape: BoxShape.rectangle,
+                                  borderRadius: BorderRadius.circular(16),
+                                  onTap: () {
+                                    HapticFeedback.selectionClick();
+                                    onChanged(i);
+                                  },
+                                  child: _Place(
+                                    icon: i == index ? lit : icon,
+                                    lit: i == index,
+                                    label: t(label),
+                                    colour: i == index
+                                        ? scheme.primary
+                                        : scheme.onSurfaceVariant,
+                                  ),
+                                ),
+                              ),
+                            ),
+                          ),
+                      ],
+                    ),
+                  ],
+                );
+              },
             ),
           ),
         ),
@@ -90,9 +132,14 @@ class _Place extends StatelessWidget {
   Widget build(BuildContext context) => Column(
     mainAxisAlignment: MainAxisAlignment.center,
     children: [
-      AnimatedSwitcher(
-        duration: const Duration(milliseconds: 220),
-        child: Icon(icon, key: ValueKey(lit), size: 26, color: colour),
+      AnimatedScale(
+        scale: lit ? 1.08 : 1,
+        duration: const Duration(milliseconds: 260),
+        curve: Curves.easeOutBack,
+        child: AnimatedSwitcher(
+          duration: const Duration(milliseconds: 220),
+          child: Icon(icon, key: ValueKey(lit), size: 26, color: colour),
+        ),
       ),
       const SizedBox(height: 2),
       // The bar keeps its height, so its words grow only so far.
@@ -102,7 +149,11 @@ class _Place extends StatelessWidget {
           label,
           maxLines: 1,
           overflow: TextOverflow.ellipsis,
-          style: TextStyle(fontSize: 11.5, color: colour),
+          style: TextStyle(
+            fontSize: 11.5,
+            color: colour,
+            fontWeight: lit ? FontWeight.w600 : FontWeight.w400,
+          ),
         ),
       ),
     ],

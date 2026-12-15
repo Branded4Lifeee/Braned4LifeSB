@@ -143,7 +143,7 @@ ThemeData appTheme(Brightness brightness, {Color? paper, bool woodsy = false}) {
     width: woodsy ? 1.2 : 0.8,
   );
   // Squarer corners, like cut boards, in the woodsy look.
-  final corner = woodsy ? 5.0 : 8.0;
+  final corner = woodsy ? 5.0 : 14.0;
   final base = ThemeData(brightness: brightness, colorScheme: scheme);
 
   return ThemeData(
@@ -180,6 +180,8 @@ ThemeData appTheme(Brightness brightness, {Color? paper, bool woodsy = false}) {
     ),
     chipTheme: ChipThemeData(
       backgroundColor: Colors.transparent,
+      selectedColor: scheme.primary.withValues(alpha: 0.16),
+      checkmarkColor: scheme.primary,
       side: hairline,
       shape: woodsy
           ? RoundedRectangleBorder(borderRadius: BorderRadius.circular(6))
@@ -190,11 +192,23 @@ ThemeData appTheme(Brightness brightness, {Color? paper, bool woodsy = false}) {
       color: scheme.surfaceContainerLow,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(corner),
+        // A faint gold rim, as on the website's cards.
+        side: BorderSide(
+          color: woodsy
+              ? scheme.outlineVariant
+              : Color.alphaBlend(
+                  scheme.primary.withValues(alpha: 0.16),
+                  scheme.outlineVariant,
+                ),
+          width: 0.8,
+        ),
       ),
     ),
     bottomSheetTheme: BottomSheetThemeData(
       backgroundColor: scheme.surfaceContainerLow,
       surfaceTintColor: Colors.transparent,
+      dragHandleColor: scheme.onSurfaceVariant.withValues(alpha: 0.45),
+      dragHandleSize: const Size(40, 4),
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(
           top: Radius.circular(woodsy ? 12 : 22),
@@ -211,6 +225,17 @@ ThemeData appTheme(Brightness brightness, {Color? paper, bool woodsy = false}) {
               side: hairline,
             )
           : null,
+    ),
+    snackBarTheme: SnackBarThemeData(
+      behavior: SnackBarBehavior.floating,
+      backgroundColor: scheme.surfaceContainerHigh,
+      contentTextStyle: base.textTheme.bodyMedium?.copyWith(
+        color: scheme.onSurface,
+      ),
+      actionTextColor: scheme.primary,
+      shape: RoundedRectangleBorder(
+        borderRadius: BorderRadius.circular(woodsy ? 6 : 14),
+      ),
     ),
     progressIndicatorTheme: ProgressIndicatorThemeData(
       linearMinHeight: 2,
