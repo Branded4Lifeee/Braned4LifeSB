@@ -47,7 +47,7 @@
 
 <section aria-labelledby="remind-title">
   <h2 id="remind-title">{t('Daily reminder')}</h2>
-  <p>{t('Add a daily event to your phone\'s calendar so it reminds you to read. Nothing is sent from this site, and there is no account.')}</p>
+  <p>{t('Add a daily event to your phone\'s calendar so it reminds you to read. Nothing is sent from this site, and you don\'t need an account.')}</p>
   <div class="line">
     <label for="remind-time">{t('Time')}</label>
     <input id="remind-time" type="time" bind:value={time} />

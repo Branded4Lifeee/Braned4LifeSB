@@ -313,7 +313,9 @@ class MineScreen extends StatelessWidget {
                     title: t('Sync between devices'),
                     under: sync.on
                         ? t('On: this phone, your other devices and the website')
-                        : t('Your notes on every device, locked, no account'),
+                        : t(
+                            'Your notes on every device, locked, no account needed',
+                          ),
                     onTap: () => Navigator.of(context).push<void>(
                       MaterialPageRoute(builder: (_) => SyncScreen(sync: sync)),
                     ),
