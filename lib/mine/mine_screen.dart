@@ -20,7 +20,6 @@ import '../study/mark_bar.dart';
 import '../study/sermons_screen.dart';
 import '../account/account_screen.dart';
 import '../account/account_service.dart';
-import '../sync/sync_screen.dart';
 import '../sync/sync_service.dart';
 import '../settings.dart';
 import '../tour/tour_target.dart';
@@ -304,7 +303,7 @@ class MineScreen extends StatelessWidget {
                     leading: const Icon(Icons.account_circle_outlined),
                     title: t('Account and sync'),
                     under: account.signedIn
-                        ? '${account.info?.name ?? ''} · ${sync?.on == true ? t('in sync') : t('sync off')}'
+                        ? '${account.info?.name ?? ''} · ${sync?.mode == SyncMode.account ? t('notes saved') : t('notes on this device')}'
                         : sync?.on == true
                         ? t('Synced with a code')
                         : t('Not signed in'),
@@ -345,7 +344,7 @@ class MineScreen extends StatelessWidget {
   Widget _profile(BuildContext context, Account account) {
     final theme = Theme.of(context);
     final info = account.signedIn ? account.info : null;
-    final syncing = sync?.on == true;
+    final syncing = sync?.on == true || sync?.mode == SyncMode.account;
     return Padding(
       padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
       child: Material(
@@ -387,9 +386,9 @@ class MineScreen extends StatelessWidget {
                           Expanded(
                             child: Text(
                               info != null
-                                  ? (syncing
-                                        ? t('Notes in sync')
-                                        : t('Sync is off on this device'))
+                                  ? (sync?.mode == SyncMode.account
+                                        ? t('Notes saved in your account')
+                                        : t('Notes on this device only'))
                                   : syncing
                                   ? t('Synced with a code')
                                   : t(

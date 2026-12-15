@@ -263,6 +263,14 @@ class Settings extends ChangeNotifier {
   set syncCode(String value) => _store.setString('sync.code', value);
 
   /// The copy both sides last agreed on, as backup text; empty for none.
+  /// The account whose notes this phone keeps (empty when it keeps none).
+  String get syncAccount => _store.getString('sync.account') ?? '';
+  set syncAccount(String value) => _store.setString('sync.account', value);
+
+  /// Whether keeping notes in the account was turned off on this phone.
+  bool get accountNotesOff => _store.getBool('account.notesOff') ?? false;
+  set accountNotesOff(bool value) => _store.setBool('account.notesOff', value);
+
   String get syncBase => _store.getString('sync.base') ?? '';
   set syncBase(String value) => _store.setString('sync.base', value);
 

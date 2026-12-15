@@ -3,6 +3,7 @@ import 'package:flutter/services.dart';
 
 import '../i18n/i18n.dart';
 import '../sync/sync_screen.dart';
+import '../sync/sync_service.dart';
 import '../ui/gallery.dart';
 import 'account_service.dart';
 
@@ -70,7 +71,6 @@ class AccountAvatar extends StatelessWidget {
 
 class _AccountScreenState extends State<AccountScreen> {
   final _name = TextEditingController();
-  final _code = TextEditingController();
   final _email = TextEditingController();
   final _emailCode = TextEditingController();
 
@@ -97,7 +97,6 @@ class _AccountScreenState extends State<AccountScreen> {
   @override
   void dispose() {
     _name.dispose();
-    _code.dispose();
     _email.dispose();
     _emailCode.dispose();
     super.dispose();
@@ -202,7 +201,7 @@ class _AccountScreenState extends State<AccountScreen> {
         title: Text(t('Delete my account')),
         content: Text(
           t(
-            'Deleting your account removes your name, how you sign in and your signed-in devices from the server straight away. Your notes are not part of the account and stay on your devices.',
+            'Deleting your account removes your name, how you sign in, your signed-in devices and the notes saved in it from the server straight away. Notes on your devices stay there.',
           ),
         ),
         actions: [
@@ -230,6 +229,11 @@ class _AccountScreenState extends State<AccountScreen> {
   String _date(int ms) {
     final d = DateTime.fromMillisecondsSinceEpoch(ms);
     return '${d.day}/${d.month}/${d.year}';
+  }
+
+  String _whenTime(int ms) {
+    final d = DateTime.fromMillisecondsSinceEpoch(ms);
+    return '${_date(ms)} ${d.hour}:${d.minute.toString().padLeft(2, '0')}';
   }
 
   void _closeEmail() => setState(() {
@@ -464,107 +468,50 @@ class _AccountScreenState extends State<AccountScreen> {
   ];
 
   Widget _syncCard(ThemeData theme, AccountInfo info) {
-    final on = account.sync.on;
-    final children = <Widget>[];
-    if (account.syncState == AccountSync.off && info.passkeys.isEmpty && !on) {
-      children.addAll([
-        Text(t('Sync'), style: theme.textTheme.titleMedium),
-        const SizedBox(height: 4),
-        Text(
-          t(
-            'Add a passkey to this account and your notes follow you to every device where you sign in, locked so only your devices can read them.',
-          ),
-        ),
-        const SizedBox(height: 8),
-        FilledButton(
-          onPressed: account.busy
-              ? null
-              : () => _run(account.addPasskey, t('Passkey added.')),
-          child: Text(t('Add a passkey')),
-        ),
-        TextButton(
-          onPressed: _openSync,
-          child: Text(t('Sync with a code instead')),
-        ),
-      ]);
-    } else {
-      final needCode = !on && account.syncState == AccountSync.needCode;
-      children.add(
-        SwitchListTile(
-          contentPadding: EdgeInsets.zero,
-          title: Text(t('Sync')),
-          subtitle: Text(
-            on
-                ? t(
-                    'Notes, highlights, plans and prayers follow you to every device where you sign in. Locked so only your devices can read them.',
-                  )
-                : t(
-                    'Off on this device. Turn it on and your notes follow you to every device where you sign in.',
-                  ),
-          ),
-          value: on,
-          onChanged: account.busy || needCode
-              ? null
-              : (v) => v
-                    ? _run(account.linkSync, t('Sync is on for this account.'))
-                    : _run(
-                        () async => account.sync.turnOffHere(),
-                        t(
-                          'Sync is off on this device. Your other devices keep syncing.',
-                        ),
-                      ),
-        ),
+    final sync = account.sync;
+    final on = account.notesOn;
+    final String under;
+    if (!on) {
+      under = t(
+        'Off on this device. Your notes here are kept on this device only.',
       );
-      if (needCode) {
-        children.addAll([
-          Text(
-            t(
-              'This account already syncs from another device. Open it here with your passkey, or type the sync code from that device once.',
-            ),
-          ),
-          if (info.passkeys.isNotEmpty) ...[
-            const SizedBox(height: 8),
-            FilledButton(
-              onPressed: account.busy
-                  ? null
-                  : () => _run(account.unlockWithPasskey),
-              child: Text(t('Open with my passkey')),
-            ),
-          ],
-          TextField(
-            controller: _code,
-            textCapitalization: TextCapitalization.characters,
-            autocorrect: false,
-            decoration: InputDecoration(
-              labelText: t('Sync code'),
-              hintText: 'XXXXX-XXXXX-XXXXX-XXXXX-XXXXX',
-            ),
-          ),
-          const SizedBox(height: 8),
-          OutlinedButton(
-            onPressed: account.busy
-                ? null
-                : () => _run(() async {
-                    await account.joinAccountSync(_code.text.trim());
-                    _code.clear();
-                  }, t('Joined. Everything from both devices is now on each.')),
-            child: Text(t('Join')),
-          ),
-        ]);
-      }
-      if (on) {
-        children.add(
-          Align(
-            alignment: AlignmentDirectional.centerStart,
-            child: TextButton(
-              style: TextButton.styleFrom(padding: EdgeInsets.zero),
-              onPressed: _openSync,
-              child: Text(t('Sync code and options')),
-            ),
-          ),
-        );
-      }
+    } else if (sync.state == SyncState.syncing) {
+      under = t('Saving…');
+    } else if (sync.state == SyncState.failed ||
+        sync.state == SyncState.offline) {
+      under = t(sync.message);
+    } else if (sync.mode == SyncMode.account && sync.last > 0) {
+      under = fill(t('Saved in your account {when}.'), {
+        'when': _whenTime(sync.last),
+      });
+    } else {
+      under = t(
+        'Notes, highlights, plans and prayers are saved in your account, so they are on every device where you sign in.',
+      );
     }
+    final children = <Widget>[
+      SwitchListTile(
+        contentPadding: EdgeInsets.zero,
+        title: Text(t('Keep my notes in my account')),
+        subtitle: Text(under),
+        value: on,
+        onChanged: account.busy ? null : (v) => _run(() => account.setNotes(v)),
+      ),
+      if (sync.joined > 0)
+        Text(
+          sync.joined == 1
+              ? t(
+                  'One note was changed on two devices before they synced. Both versions are kept, one under the other, so you can tidy them.',
+                )
+              : fill(
+                  t(
+                    '{n} notes were changed on two devices before they synced. Both versions are kept, one under the other, so you can tidy them.',
+                  ),
+                  {'n': '${sync.joined}'},
+                ),
+          style: TextStyle(color: theme.colorScheme.primary),
+        ),
+    ];
     return Card.outlined(
       margin: const EdgeInsets.only(top: 16),
       child: Padding(
