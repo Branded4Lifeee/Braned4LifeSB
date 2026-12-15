@@ -6,7 +6,7 @@ import { sync, type Env as SyncEnv } from './sync';
 import { radio } from './radio';
 import { chapterPage, sitemap, robots } from './seo';
 import { embed, passage, today } from './verses';
-import { account } from './account';
+import { account, assetLinks } from './account';
 import { ROOM_ID } from './together';
 import { shares, sharePage } from './shares';
 
@@ -17,6 +17,8 @@ interface Env {
   FILES: R2Bucket;
   /** Accounts; missing until the Website workflow has made the database. */
   DB?: D1Database;
+  /** The Android app's signing certificate's SHA-256 (Website workflow), for passkeys in the app. */
+  ANDROID_CERT_SHA256?: string;
   /** Reading rooms (worker/room.ts). Missing on a preview made before the first live publish with them. */
   ROOMS?: DurableObjectNamespace;
 }
@@ -112,6 +114,7 @@ export default {
 
     if (path === `${APP}sitemap.xml`) return sitemap(request, env);
     if (path === '/robots.txt') return robots(request);
+    if (path === '/.well-known/assetlinks.json') return assetLinks(env);
     if (path.startsWith(`${APP}read/`)) {
       const page = await chapterPage(request, env);
       if (page) return page;

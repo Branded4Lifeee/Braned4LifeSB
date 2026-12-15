@@ -64,6 +64,8 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           BRANCH: ${{ github.ref_name }}
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
             echo "::notice::Cloudflare secrets are not set yet, so nothing was published. See notes/WEB_NOTES.md."
@@ -83,19 +85,28 @@ jobs:
             tail -n 8 d1-list.log
             echo "::notice::The accounts database could not be made. Give the Cloudflare API token the permission D1: Edit (see notes/WEB_NOTES.md), then run this again."
           fi
+          # The Android app's signing certificate, so passkeys work in the app
+          # (/.well-known/assetlinks.json and the app's passkey origin).
+          vars=()
+          if [ -n "$KEYSTORE" ]; then
+            echo "$KEYSTORE" | base64 --decode > "$RUNNER_TEMP/app.keystore"
+            fp=$(keytool -list -v -keystore "$RUNNER_TEMP/app.keystore" -alias gecko -storepass "$KEYSTORE_PASSWORD" 2>/dev/null | sed -n 's/^.*SHA256: *//p' | head -n 1 || true)
+            rm -f "$RUNNER_TEMP/app.keystore"
+            if [ -n "$fp" ]; then vars=(--var "ANDROID_CERT_SHA256:$fp"); else echo "::warning::Could not read the app's signing certificate; passkeys will not work in the app."; fi
+          fi
           if [ "$BRANCH" = "main" ] || ! npx wrangler deployments list >/dev/null 2>&1; then
             # main, or the very first publish (a preview needs the site to exist).
-            npx wrangler deploy | tee publish.log
+            npx wrangler deploy "${vars[@]}" | tee publish.log
           else
             alias=$(echo "$BRANCH" | tr -c 'a-zA-Z0-9\n' '-' | tr 'A-Z' 'a-z' | cut -c1-40 | sed 's/-*$//')
             set -o pipefail
-            if ! npx wrangler versions upload --preview-alias "$alias" 2>&1 | tee publish.log; then
+            if ! npx wrangler versions upload "${vars[@]}" --preview-alias "$alias" 2>&1 | tee publish.log; then
               # A preview cannot add a new Durable Object (that needs the live
               # publish). Publish the preview without it; reading together then
               # says it is not on this copy yet.
               grep -q -i -E 'migration|durable' publish.log || exit 1
               grep -v -E '"(durable_objects|migrations)"' wrangler.jsonc > wrangler.preview.jsonc
-              npx wrangler versions upload -c wrangler.preview.jsonc --preview-alias "$alias" | tee publish.log
+              npx wrangler versions upload "${vars[@]}" -c wrangler.preview.jsonc --preview-alias "$alias" | tee publish.log
             fi
           fi
           # Cloudflare gives no preview address to a worker with a Durable

@@ -1,7 +1,7 @@
 // Optional accounts: sign up and sign in with a passkey (a real P-256 key made
 // here, signing as a phone would), sessions, names, export and delete.
 import { describe, expect, it } from 'vitest';
-import { account, cleanName, rpId, PRF_SALT, type Env } from '../worker/account';
+import { account, cleanName, rpId, PRF_SALT, androidOrigin, assetLinks, type Env } from '../worker/account';
 import { createHash } from 'node:crypto';
 import { fakeD1 } from './d1';
 
@@ -72,9 +72,11 @@ async function makePasskey(rp = 'branded4life.net') {
   };
 }
 
+const CERT = 'AB:'.repeat(31) + 'CD';
+
 function setup() {
   const DB = fakeD1();
-  const env = { DB } as unknown as Env;
+  const env = { DB, ANDROID_CERT_SHA256: CERT } as unknown as Env;
   let now = Date.UTC(2026, 11, 12);
   let cookie = '';
   const call = async (method: string, path: string, body?: unknown, headers: Record<string, string> = {}) => {
@@ -144,6 +146,26 @@ describe('accounts', () => {
     expect(back.status).toBe(200);
     expect(back.body.account.name).toBe('Ruth');
     expect(back.body.sessions).toHaveLength(2);
+  });
+
+  it('lets the Android app use passkeys for branded4life.net', async () => {
+    const origin = androidOrigin(CERT)!;
+    expect(origin).toBe(`android:apk-key-hash:${Buffer.from(CERT.replace(/:/g, ''), 'hex').toString('base64url')}`);
+    expect(androidOrigin('nonsense')).toBeNull();
+    const links = await assetLinks({ ANDROID_CERT_SHA256: CERT.toLowerCase() }).json();
+    expect(links).toEqual([{ relation: ['delegate_permission/common.handle_all_urls', 'delegate_permission/common.get_login_creds'], target: { namespace: 'android_app', package_name: 'io.github.ghostkrampus.gecko_bible', sha256_cert_fingerprints: [CERT] } }]);
+    expect(await assetLinks({}).json()).toEqual([]);
+
+    const s = setup();
+    const key = await makePasskey();
+    const o = await s.call('POST', '/register/options', { name: 'Boaz', adult: true }, { 'x-b4l-client': 'app' });
+    const r = await s.call('POST', '/register/verify', { id: o.body.id, response: await key.create(o.body.options, origin) }, { 'x-b4l-client': 'app' });
+    expect(r.status).toBe(200);
+    const l = await s.call('POST', '/login/options', {});
+    expect((await s.call('POST', '/login/verify', { id: l.body.id, response: await key.get(l.body.options, origin) })).status).toBe(200);
+    // Another app's signature is refused.
+    const l2 = await s.call('POST', '/login/options', {});
+    expect((await s.call('POST', '/login/verify', { id: l2.body.id, response: await key.get(l2.body.options, 'android:apk-key-hash:' + 'x'.repeat(43)) })).status).toBe(400);
   });
 
   it('gives the app its token in the answer instead of a cookie', async () => {

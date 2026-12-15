@@ -28,6 +28,30 @@ export interface D1Database {
 
 export interface Env {
   DB?: D1Database;
+  /** SHA-256 of the Android app's signing certificate, as keytool prints it (set by the Website workflow). */
+  ANDROID_CERT_SHA256?: string;
+}
+
+export const ANDROID_PACKAGE = 'io.github.ghostkrampus.gecko_bible';
+
+/** The app's passkey origin: "android:apk-key-hash:" and the certificate's SHA-256 in base64url. */
+export function androidOrigin(sha256: string | undefined): string | null {
+  const hex = (sha256 ?? '').replace(/[^0-9a-fA-F]/g, '');
+  if (hex.length !== 64) return null;
+  const bytes = Uint8Array.from(hex.match(/../g)!, (h) => parseInt(h, 16));
+  return `android:apk-key-hash:${b64url(bytes)}`;
+}
+
+/** /.well-known/assetlinks.json: lets the Android app use passkeys made for branded4life.net, and the other way. */
+export function assetLinks(env: Env): Response {
+  const fingerprint = (env.ANDROID_CERT_SHA256 ?? '').toUpperCase();
+  const list = /^([0-9A-F]{2}:){31}[0-9A-F]{2}$/.test(fingerprint)
+    ? [{
+        relation: ['delegate_permission/common.handle_all_urls', 'delegate_permission/common.get_login_creds'],
+        target: { namespace: 'android_app', package_name: ANDROID_PACKAGE, sha256_cert_fingerprints: [fingerprint] },
+      }]
+    : [];
+  return Response.json(list, { headers: { 'cache-control': 'public, max-age=3600' } });
 }
 
 const COOKIE = 'b4l_session';
@@ -196,7 +220,8 @@ export async function account(request: Request, rest: string, env: Env, now = Da
   const parts = rest.split('/').filter(Boolean);
   const method = request.method;
   const rp = rpId(url.hostname);
-  const origin = url.origin;
+  const app = androidOrigin(env.ANDROID_CERT_SHA256);
+  const origin = app ? [url.origin, app] : url.origin;
 
   // Anything that changes something must carry this header. Other sites cannot
   // add it without the browser asking first, and this API allows no other site.
