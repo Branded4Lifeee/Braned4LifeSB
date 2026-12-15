@@ -123,7 +123,6 @@
  "Write a note on this verse": "Schreib eine Notiz zu diesem Vers",
  "Folder (optional)": "Ordner (optional)",
  "Folder": "Ordner",
- "That is not a study code or file. Check it was copied whole.": "Das ist kein Studiencode und keine Studiendatei. Prüfe, ob alles kopiert wurde.",
  "The study could not be read.": "Die Studie konnte nicht gelesen werden.",
  "Now following “{name}”. It is kept and goes into backups.": "Du folgst jetzt „{name}“. Er wird behalten und gesichert.",
  "You already follow “{name}”.": "Du folgst „{name}“ bereits.",
@@ -212,8 +211,6 @@
  "A copy is kept each day you work, and before every restore. The last seven are kept in this browser.": "An jedem Tag, an dem du arbeitest, und vor jeder Wiederherstellung wird eine Kopie behalten. Die letzten sieben bleiben in diesem Browser.",
  "Bring back": "Zurückholen",
  "Open a study someone sent": "Eine zugeschickte Studie öffnen",
- "Paste a study code or file from the app or this site: a reading list, notes or a plan.": "Füge einen Studiencode oder eine Datei aus der App oder von dieser Website ein: eine Leseliste, Notizen oder einen Plan.",
- "Study code": "Studiencode",
  "Open": "Öffnen",
  "A reading plan of {days}": "Ein Leseplan über {days}",
  "A reading list": "Eine Leseliste",
@@ -1055,5 +1052,9 @@
  "Not signed in.": "Nicht angemeldet.",
  "Cancelled.": "Abgebrochen.",
  "This device already has a passkey for this account.": "Dieses Gerät hat bereits einen Passkey für dieses Konto.",
- "The passkey did not work here. Try again, or try another device.": "Der Passkey hat hier nicht funktioniert. Versuche es erneut oder nimm ein anderes Gerät."
+ "The passkey did not work here. Try again, or try another device.": "Der Passkey hat hier nicht funktioniert. Versuche es erneut oder nimm ein anderes Gerät.",
+ "That is not a study link, code or file. Check it was copied whole.": "Das ist kein Studienlink, -code und keine Studiendatei. Prüfe, ob alles kopiert wurde.",
+ "Paste a branded4life.net link, or an older study code or file, from the app or this site: a reading list, notes or a plan.": "Füge einen branded4life.net-Link oder einen älteren Studiencode bzw. eine Studiendatei aus der App oder von dieser Seite ein: eine Leseliste, Notizen oder einen Plan.",
+ "Link or study code": "Link oder Studiencode",
+ "Open it in the Android app": "In der Android-App öffnen"
 }

@@ -1,3 +1,4 @@
+import 'dart:convert';
 import 'dart:io';
 
 import 'package:flutter/material.dart';
@@ -9,12 +10,21 @@ import '../data/study_share.dart';
 import '../data/user_data.dart';
 import '../settings.dart';
 import '../device/device.dart';
+import '../share/share_links.dart';
+import 'studies_screen.dart' show SharedLinkScreen;
 import 'study_pdf.dart';
+
+/// Puts a study up under a new branded4life.net/s/ link and returns its id.
+/// Tests replace it, so that nothing is sent.
+@visibleForTesting
+Future<String> Function(Settings, String kind, String title, Object body)
+makeStudyShare = makeShare;
 
 /// Ways to send a study, and to save it for later.
 Future<void> showShareStudy(
   BuildContext context, {
   required BibleRepository repository,
+  required Settings settings,
   required Study study,
   Future<Directory> Function() folder = getTemporaryDirectory,
   Future<PdfFonts> Function() fonts = PdfFonts.load,
@@ -55,7 +65,47 @@ Future<void> showShareStudy(
     await device!.shareFile('$file.pdf', 'application/pdf');
   }, 'The phone could not make the PDF.');
 
+  // Every share is a branded4life.net/s/ link kept on the server, the same
+  // as the website makes. Study codes are no longer made (old ones still open).
+  Future<void> sendLink() async {
+    say('Making the link…');
+    final String link;
+    try {
+      link = shareLink(
+        await makeStudyShare(
+          settings,
+          study.kind.name,
+          study.title,
+          jsonDecode(studyFile(repository, study)) as Object,
+        ),
+      );
+    } on Object catch (error) {
+      messenger.hideCurrentSnackBar();
+      say(
+        error is HttpException
+            ? error.message
+            : 'The link could not be made. Check the connection and try again.',
+      );
+      return;
+    }
+    messenger.hideCurrentSnackBar();
+    final text =
+        '${study.title}\nOpen it in the Branded 4 Life Study Bible: $link';
+    if (device != null) {
+      await guard(() => device.share(text), 'The phone could not send that.');
+    } else {
+      await Clipboard.setData(ClipboardData(text: text));
+      say('Link copied. Paste it into a message.');
+    }
+  }
+
   final ways = <(IconData, String, String, Future<void> Function())>[
+    (
+      Icons.link,
+      'Send a link',
+      'A branded4life.net link that opens in the app or on the website',
+      sendLink,
+    ),
     if (device != null)
       (
         Icons.notes,
@@ -108,17 +158,6 @@ Future<void> showShareStudy(
           }
         }, 'The phone could not save the file.'),
       ),
-    (
-      Icons.copy,
-      'Copy a study code',
-      'One line to paste into a message',
-      () async {
-        await Clipboard.setData(
-          ClipboardData(text: studyCode(repository, study)),
-        );
-        say('Study code copied. Paste it into a message.');
-      },
-    ),
   ];
 
   return showModalBottomSheet<void>(
@@ -189,37 +228,31 @@ Future<void> showOpenStudy(
       return;
     }
     if (text == null || !context.mounted) return;
+    // A branded4life.net/s/ link: fetched, then added like a file.
+    if (shareIdFrom(text) case final id?) {
+      await openSharedLink(
+        context,
+        repository: repository,
+        userData: userData,
+        settings: settings,
+        id: id,
+      );
+      return;
+    }
     final ({Study study, int skipped}) found;
     try {
       found = readStudy(repository, text);
     } on FormatException {
-      say('That is not a Branded 4 Life study.');
+      say('That is not a Branded 4 Life link or study.');
       return;
     }
     if (!context.mounted) return;
-    final study = found.study;
-    final sure = await showDialog<bool>(
-      context: context,
-      builder: (dialog) => AlertDialog(
-        title: Text('Add "${study.title}"?'),
-        content: Text(_about(userData, study, found.skipped)),
-        actions: [
-          TextButton(
-            onPressed: () => Navigator.of(dialog).pop(false),
-            child: const Text('Cancel'),
-          ),
-          TextButton(
-            onPressed: () => Navigator.of(dialog).pop(true),
-            child: const Text('Add'),
-          ),
-        ],
-      ),
+    await offerStudy(
+      context,
+      userData: userData,
+      settings: settings,
+      found: found,
     );
-    if (sure != true) return;
-    final added = study.kind == StudyKind.plan
-        ? addPlan(settings, study)
-        : addStudy(userData, study);
-    say(_done(study, added));
   }
 
   return showModalBottomSheet<void>(
@@ -250,7 +283,7 @@ Future<void> showOpenStudy(
         ListTile(
           contentPadding: const EdgeInsets.symmetric(horizontal: 24),
           leading: const Icon(Icons.paste),
-          title: const Text('Paste a study code'),
+          title: const Text('Paste a link or study code'),
           subtitle: const Text('Copy the message that holds it first'),
           onTap: () {
             Navigator.of(sheet).pop();
@@ -261,6 +294,100 @@ Future<void> showOpenStudy(
         ),
         const SizedBox(height: 16),
       ],
+    ),
+  );
+}
+
+/// Asks before adding a study someone sent, then adds it.
+Future<void> offerStudy(
+  BuildContext context, {
+  required UserData userData,
+  required Settings settings,
+  required ({Study study, int skipped}) found,
+}) async {
+  final messenger = ScaffoldMessenger.of(context);
+  final study = found.study;
+  final sure = await showDialog<bool>(
+    context: context,
+    builder: (dialog) => AlertDialog(
+      title: Text('Add "${study.title}"?'),
+      content: Text(_about(userData, study, found.skipped)),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.of(dialog).pop(false),
+          child: const Text('Cancel'),
+        ),
+        TextButton(
+          onPressed: () => Navigator.of(dialog).pop(true),
+          child: const Text('Add'),
+        ),
+      ],
+    ),
+  );
+  if (sure != true) return;
+  final added = study.kind == StudyKind.plan
+      ? addPlan(settings, study)
+      : addStudy(userData, study);
+  messenger.showSnackBar(SnackBar(content: Text(_done(study, added))));
+}
+
+/// The kinds of /s/ link that hold a study file: a reading list, notes or a
+/// reading plan.
+const studyFileKinds = {'list', 'notes', 'plan'};
+
+/// Opens a branded4life.net/s/ link: a reading list, notes or a plan is
+/// offered to add; anything else (a study to follow, a friend's chapter) opens
+/// its own page. Returns a place to read, when the link names one.
+Future<Passage?> openSharedLink(
+  BuildContext context, {
+  required BibleRepository repository,
+  required UserData userData,
+  required Settings settings,
+  required String id,
+}) async {
+  final messenger = ScaffoldMessenger.of(context);
+  final Share share;
+  try {
+    share = await fetchShare(id);
+  } on Object catch (error) {
+    messenger.showSnackBar(
+      SnackBar(
+        content: Text(
+          error is HttpException
+              ? error.message
+              : 'Could not open the link. Check the connection and try again.',
+        ),
+      ),
+    );
+    return null;
+  }
+  if (!context.mounted) return null;
+  if (studyFileKinds.contains(share.kind)) {
+    final ({Study study, int skipped}) found;
+    try {
+      found = readStudy(repository, jsonEncode(share.body));
+    } on FormatException {
+      messenger.showSnackBar(
+        const SnackBar(content: Text('That is not a Branded 4 Life study.')),
+      );
+      return null;
+    }
+    await offerStudy(
+      context,
+      userData: userData,
+      settings: settings,
+      found: found,
+    );
+    return null;
+  }
+  return Navigator.of(context).push<Passage>(
+    MaterialPageRoute(
+      builder: (_) => SharedLinkScreen(
+        repository: repository,
+        settings: settings,
+        id: id,
+        share: share,
+      ),
     ),
   );
 }

@@ -2,6 +2,7 @@
   // The page a shared plan's link opens: what it is, who has read, and a button to follow it.
   import { t } from './i18n/index.svelte';
   import { getValue } from './user/store';
+  import OpenInApp from './OpenInApp.svelte';
   import { fetchGroup, counts, join, groupKey, groupDay, startOf, type GroupPlan, type Counts } from './groups';
 
   let { id, openPlan }: { id: string; openPlan: (key: string) => void } = $props();
@@ -53,6 +54,7 @@
       <button class="go" disabled={busy} onclick={take}>{t('Follow this plan')}</button>
     {/if}
     <p class="credit">{t('This plan is kept on this device once followed. The group sees how many have read each day, and the first names of those who choose to show one.')}</p>
+    <OpenInApp path={`/StudyBible/group/${id}`} />
   {:else}
     <p class="quiet">{t('Opening…')}</p>
   {/if}

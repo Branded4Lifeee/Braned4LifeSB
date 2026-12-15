@@ -177,7 +177,8 @@ void main() {
         findsOneWidget,
       );
       expect(find.text('24 chapters over 24 days'), findsOneWidget);
-      expect(find.text('Copy a study code'), findsOneWidget);
+      expect(find.text('Send a link'), findsOneWidget);
+      expect(find.text('Copy a study code'), findsNothing);
     },
   );
 }
