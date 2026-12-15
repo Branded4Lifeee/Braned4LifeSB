@@ -63,11 +63,11 @@ void main() {
     expect(find.textContaining(RegExp(r'^John \d+$')), findsOneWidget);
   });
 
-  testWidgets('four places along the foot, and settings behind a gear', (
+  testWidgets('five places along the foot, and settings behind a gear', (
     tester,
   ) async {
     await pump(tester);
-    for (final tab in ['Today', 'Read', 'Explore', 'Yours']) {
+    for (final tab in ['Today', 'Bible', 'Explore', 'Together', 'You']) {
       expect(
         find.descendant(of: find.byType(GalleryNav), matching: find.text(tab)),
         findsOneWidget,
@@ -84,7 +84,8 @@ void main() {
 
     await tester.pageBack();
     await tester.pumpAndSettle();
-    await goTo(tester, 'Yours');
+    await goTo(tester, 'You');
+    await youTab(tester, 'Prayer');
     expect(find.text('Sermon notes'), findsOneWidget);
     expect(find.text('Account and sync'), findsNothing);
     await tester.tap(find.byTooltip('Settings'));
@@ -93,7 +94,7 @@ void main() {
     expect(find.text('Back up and restore'), findsOneWidget);
   });
 
-  testWidgets('Yours lists what was marked lately', (tester) async {
+  testWidgets('You lists what was marked lately', (tester) async {
     await pump(tester);
     await tester.tap(find.textContaining('In the beginning God created'));
     await tester.pumpAndSettle();
@@ -101,7 +102,7 @@ void main() {
     await tester.pumpAndSettle();
     await tester.tap(find.byTooltip('Bookmark'));
     await tester.pumpAndSettle();
-    await goTo(tester, 'Yours');
+    await goTo(tester, 'You');
     expect(find.text('Marked lately'), findsOneWidget);
     expect(find.text('Genesis 1:1'), findsOneWidget);
   });

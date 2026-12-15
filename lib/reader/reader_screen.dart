@@ -309,7 +309,7 @@ class ReaderScreenState extends State<ReaderScreen> {
     setState(() {});
   }
 
-  void _openTogether() => showTogether(
+  void openTogether() => showTogether(
     context,
     repository: widget.repository,
     settings: widget.settings,
@@ -342,7 +342,7 @@ class ReaderScreenState extends State<ReaderScreen> {
     return Material(
       color: theme.colorScheme.primaryContainer,
       child: InkWell(
-        onTap: _openTogether,
+        onTap: openTogether,
         child: Padding(
           padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 8),
           child: Row(
@@ -957,7 +957,7 @@ class ReaderScreenState extends State<ReaderScreen> {
 
   Widget _menu() {
     final screens = <String, VoidCallback>{
-      t('With a friend'): _openTogether,
+      t('With a friend'): openTogether,
       t('Notes and highlights'): () => _openFrom(
         MarksScreen(
           repository: widget.repository,

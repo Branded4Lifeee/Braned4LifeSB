@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.5.0 (2026-12-15)
+- A cleaner layout, the same as the website: five places along the foot, Today, Bible, Explore, Together and You, with simple line icons.
+- Together: a new place for reading with others. Start or join reading with a friend, see the group plans you follow and how many are reading, start a group plan, and open the studies friends shared with you.
+- You: your account card and stats at the top, then four tabs, Notes, Plans, Prayer and Studies, so the page is short. Settings stay behind the gear.
+- Today: a verse of the day card, the same verse as the home screen widget, with Read in context and Share. Today's reading shows how far through the plan you are.
+- The verse bar: the highlight colours first, then four large buttons, Note, Share, Bookmark and List, then Learn by heart, Reflect, Copy and Share as a picture.
 ## 1.4.0 (2026-12-15)
 - Notes kept in your account: signed in, your notes, highlights, plans, prayers and sermon notes are saved in your account, so every phone and the website where you sign in has the same, with nothing to type. Turn Keep my notes in my account off in Account to keep a phone's notes on that phone only.
 - One Account page: the card at the top of Yours, or Settings, Account and sync, shows your name, whether your notes are saved, how you sign in, the devices signed in, and sign out, download and delete. Without an account, Sync with a code still works as before.
