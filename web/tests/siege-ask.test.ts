@@ -176,6 +176,34 @@ describe('the routes', () => {
     expect(done.left.asks).toBe(LIMITS.signedOut.asks - 1);
   });
 
+  it('answers with the everyday model when the deeper one fails', async () => {
+    const models: string[] = [];
+    const ai = {
+      async run(model: string) {
+        models.push(model);
+        if (model.includes('gpt-oss')) throw new Error('InferenceUpstreamError: bad input');
+        return { choices: [{ message: { content: 'Deeper: God works [[ROM.8.28]].' } }] };
+      },
+    };
+    const e = { ...env(ai), SIEGE_MODEL_DEEP: '@cf/openai/gpt-oss-120b' };
+    const r = await siege(
+      new Request('https://x/StudyBible/api/siege/ask', {
+        method: 'POST',
+        headers: { 'content-type': 'application/json', 'cf-connecting-ip': '9.9.9.9' },
+        body: JSON.stringify({ mode: 'deeper', lang: 'en', messages: [{ role: 'user', content: 'What does Romans 8:28 mean?' }, { role: 'assistant', content: 'God works for good [[ROM.8.28]].' }, { role: 'user', content: 'Please go deeper.' }] }),
+      }),
+      '/ask',
+      e,
+    );
+    const list = await events(r);
+    expect(models).toEqual(['@cf/openai/gpt-oss-120b', '@cf/google/gemma-4-26b-a4b-it']);
+    expect(list.at(-1).type).toBe('done');
+    // "Go deeper" studies the passage already talked about, not the words "go deeper".
+    const threads = list.filter((x) => x.type === 'thread' && x.state === 'start').map((x) => x.text);
+    expect(threads).toContain('Reading {ref}…');
+    expect(threads).not.toContain('Searching the Bible for “{words}”…');
+  });
+
   it('shows help first when someone may be in danger', async () => {
     const e = env(fakeAi([say('I am so glad you told me. [[PSA.34.18]]')]));
     const list = await events(await ask(e, 'I want to end my life'));

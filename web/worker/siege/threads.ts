@@ -34,7 +34,7 @@ export function refsIn(text: string, list: Book[], most = 2): Ref[] {
 
 /** Words worth searching for: the question without its small words. */
 export function keyWords(text: string): string {
-  const small = new Set('a an and are as at be but by can did do does for from god had has have how i if in is it its me my of on or our so that the their them then there these they this to was we were what when where which who why will with would you your about does mean meaning bible verse verses say says said tell explain'.split(' '));
+  const small = new Set('please go deeper more further again continue expand elaborate a an and are as at be but by can did do does for from god had has have how i if in is it its me my of on or our so that the their them then there these they this to was we were what when where which who why will with would you your about does mean meaning bible verse verses say says said tell explain'.split(' '));
   return text
     .toLowerCase()
     .replace(/[^a-z\s']/g, ' ')
@@ -47,8 +47,17 @@ export function keyWords(text: string): string {
 export type Call = { name: string; input: Record<string, unknown> };
 
 /** The lookups to start straight away for a question. */
-export function plan(question: string, from: string | null | undefined, list: Book[], deeper: boolean): Call[] {
+export function plan(question: string, from: string | null | undefined, list: Book[], deeper: boolean, before = ''): Call[] {
+  // A follow-up that names no passage ("go deeper", "what about verse 5?") studies the ones already talked about.
   const refs = refsIn(question, list);
+  if (!refs.length && before) {
+    for (const m of before.matchAll(/\[\[(?:q:)?([1-4]?[A-Z]{2,4}[A-Z0-9]?\.\d+(?:\.\d+)?(?:-\d+(?:\.\d+)?)?)\]\]/g)) {
+      const r = parseRef(m[1], list);
+      if (r && !refs.some((x) => token(x) === token(r))) refs.push(r);
+      if (refs.length >= 2) break;
+    }
+    if (!refs.length) refs.push(...refsIn(before, list));
+  }
   const start = from ? parseRef(from, list) : null;
   if (start && !refs.some((r) => token(r) === token(start))) refs.unshift(start);
   const calls: Call[] = [];

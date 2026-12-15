@@ -134,7 +134,9 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
   const bible = env.BIBLE as unknown as Db;
   const list = await books(bible);
   const deeper = body.mode === 'deeper';
-  const model = (deeper ? env.SIEGE_MODEL_DEEP : env.SIEGE_MODEL) ?? env.SIEGE_MODEL ?? '@cf/google/gemma-4-26b-a4b-it';
+  // The model for this kind of question first; if it fails, the other one answers instead.
+  const everyday = env.SIEGE_MODEL ?? '@cf/google/gemma-4-26b-a4b-it';
+  const models = [...new Set((deeper ? [env.SIEGE_MODEL_DEEP, everyday] : [everyday, env.SIEGE_MODEL_DEEP]).filter((m): m is string => !!m))];
 
   const { readable, writable } = new TransformStream<Uint8Array, Uint8Array>();
   const writer = writable.getWriter();
@@ -180,19 +182,33 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
         looked: (_name: string, r: unknown) => collect(r, seen, credits, words),
       };
       const tools = { db: bible, country, extra };
-      // The lookups the question plainly needs run side by side first.
-      const research = researchNote(await runThreads(plan(question, body.from, list, deeper), tools, list, events));
+      // The lookups the question plainly needs run side by side first. A
+      // follow-up such as "go deeper" studies the passages already talked about.
+      const research = researchNote(await runThreads(plan(question, body.from, list, deeper, body.messages.slice(0, -1).map((m) => m.content).join('\n')), tools, list, events));
       if (research) messages.splice(messages.length - 1, 0, { role: 'system', content: research });
-      const result = await runLoop({
-        ai: env.AI!,
-        model,
-        messages,
-        tools,
-        books: list,
-        rounds: deeper ? 8 : 5,
-        maxTokens: deeper ? 2500 : 1400,
-        events,
-      });
+      let result: { text: string; neurons: number } = { text: '', neurons: 0 };
+      let failed: unknown = null;
+      for (const model of models) {
+        try {
+          const r = await runLoop({
+            ai: env.AI!,
+            model,
+            messages,
+            tools,
+            books: list,
+            rounds: deeper ? 8 : 5,
+            maxTokens: deeper ? 5000 : 3000,
+            events,
+          });
+          result = { text: r.text, neurons: result.neurons + r.neurons };
+          if (r.text.trim()) break;
+        } catch (e) {
+          if (e instanceof Resting) throw e;
+          failed = e;
+          console.error('siege ask model failed', model, String((e as Error)?.message ?? e).slice(0, 500));
+        }
+      }
+      if (!result.text.trim() && failed) throw failed;
       ctx?.waitUntil(addSiteUse(db, result.neurons, now));
       if (!result.text.trim()) {
         await send('error', { code: 'empty' });
@@ -209,7 +225,7 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
         proposals,
       });
       if (checked.dropped || checked.swapped || checked.removed)
-        console.log('siege check', { dropped: checked.dropped, swapped: checked.swapped, removed: checked.removed, model });
+        console.log('siege check', { dropped: checked.dropped, swapped: checked.swapped, removed: checked.removed, models });
     } catch (e) {
       if (e instanceof Resting) await send('error', { code: 'resting' });
       else {
