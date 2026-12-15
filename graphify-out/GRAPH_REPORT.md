@@ -1,18 +1,18 @@
 # Graph Report - Gecko-Bible  (2026-12-15)
 
 ## Corpus Check
-- 624 files · ~795,379 words
+- 624 files · ~797,550 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 250 file(s) not represented in the graph (top: .xml 204, .gz 18, .ttf 13)
 - WARNING: 250 of 1229 files seen (20%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
 
 ## Summary
-- 10603 nodes · 18626 edges · 348 communities (309 shown, 39 thin omitted)
-- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 298 edges (avg confidence: 0.86)
+- 10603 nodes · 18625 edges · 348 communities (309 shown, 39 thin omitted)
+- Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 297 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `9dde2f17`
+- Built from commit: `3eb5263c`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -367,16 +367,16 @@
 10. `Place` - 50 edges
 
 ## Surprising Connections (you probably didn't know these)
-- `Rules every step keeps` --references--> `t()`  [INFERRED]
-  notes/SIEGE.md → web/src/lib/i18n/index.svelte.ts
 - `Step 1: the Bible database` --references--> `topic()`  [INFERRED]
   notes/SIEGE.md → web/worker/siege/tools.ts
+- `Rules every step keeps` --references--> `t()`  [INFERRED]
+  notes/SIEGE.md → web/src/lib/i18n/index.svelte.ts
 - `New in 0.33.0` --references--> `Study`  [INFERRED]
   notes/HANDOFF.md → web/src/lib/user/share.ts
-- `Done` --references--> `MyStudy`  [INFERRED]
-  notes/WEB_NOTES.md → web/src/lib/user/backup.ts
 - `Listen in the car, Android Auto (1.1.0)` --references--> `CarService`  [INFERRED]
   notes/HANDOFF.md → android_kotlin/Car.kt
+- `Open decisions` --references--> `VerseTileService`  [INFERRED]
+  notes/HANDOFF.md → android_kotlin/VerseTile.kt
 
 ## Import Cycles
 - 2-file cycle: `web/worker/account.ts -> web/worker/oauth.ts -> web/worker/account.ts`
@@ -1646,14 +1646,14 @@ Nodes (4): copies, out, root, web
 
 ## Knowledge Gaps
 - **4629 isolated node(s):** `_base`, `_call`, `chapters`, `clean`, `client` (+4624 more)
-  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 7107 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
+  These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 7108 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **39 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `New in 0.33.0` connect `ShareProvider` to `share.ts`, `meaning.ts`, `Branded 4 Life Study Bible handoff`?**
-  _High betweenness centrality (0.157) - this node is a cross-community bridge._
+  _High betweenness centrality (0.146) - this node is a cross-community bridge._
 - **Are the 2 inferred relationships involving `t()` (e.g. with `Rules every step keeps` and `Putting the add-on in the stores (owner, on a phone)`) actually correct?**
   _`t()` has 2 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `_base`, `_call`, `chapters` to the rest of the system?**
@@ -1661,8 +1661,8 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `Mine.svelte` be split into smaller, more focused modules?**
   _Cohesion score 0.020627252511310482 - nodes in this community are weakly interconnected._
 - **Why does `ShareProvider` connect `ShareProvider` to `DeviceChannel.kt`?**
-  _High betweenness centrality (0.155) - this node is a cross-community bridge._
+  _High betweenness centrality (0.145) - this node is a cross-community bridge._
 - **Should `Today.svelte` be split into smaller, more focused modules?**
   _Cohesion score 0.03978678850180849 - nodes in this community are weakly interconnected._
 - **Why does `Study` connect `share.ts` to `Mine.svelte`, `ShareProvider`, `store.ts`?**
-  _High betweenness centrality (0.144) - this node is a cross-community bridge._
+  _High betweenness centrality (0.136) - this node is a cross-community bridge._

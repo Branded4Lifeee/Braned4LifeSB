@@ -2514,9 +2514,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/Sheet.svelte": {
-    "mtime": 1797366914.981274,
-    "seen": 1797367489.1145864,
-    "ast_hash": "d9fc83b1f2f240121b2e67d0810bf515",
+    "mtime": 1797369915.464838,
+    "seen": 1797369975.2570422,
+    "ast_hash": "a4fa6dae3b955e92467d42cede1365d8",
     "semantic_hash": ""
   },
   "web/src/lib/Studies.svelte": {
@@ -3918,9 +3918,9 @@
     "semantic_hash": ""
   },
   "web/landing/index.html": {
-    "mtime": 1797363000.1034253,
-    "seen": 1797364509.39948,
-    "ast_hash": "42579ff364cae153037a1845b359c2cb",
+    "mtime": 1797369883.929187,
+    "seen": 1797369975.2631233,
+    "ast_hash": "67ef331c70119f2e7adb07d280fb368b",
     "semantic_hash": ""
   },
   "web/landing/verse-widget.html": {
@@ -5802,9 +5802,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/Command.svelte": {
-    "mtime": 1797367063.8559425,
-    "seen": 1797367489.1139371,
-    "ast_hash": "2789c03a696dc9a6f92b47ab343dd4e4",
+    "mtime": 1797369923.4413896,
+    "seen": 1797369975.2564855,
+    "ast_hash": "583e2cee9fa33d9e45fc3012300479c0",
     "semantic_hash": ""
   },
   "web/src/lib/menu.ts": {

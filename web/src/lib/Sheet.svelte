@@ -225,6 +225,59 @@
       display: none;
     }
   }
+  /* Bold pass: the sheet rises out of a warm haze with a little overshoot,
+     lit along its top edge, and its contents settle in one after another. */
+  dialog.fresh::backdrop {
+    background:
+      radial-gradient(90% 50% at 50% 100%, color-mix(in srgb, var(--glow) 22%, transparent), transparent 70%),
+      rgb(0 0 0 / 0.58);
+    backdrop-filter: blur(10px) saturate(1.2);
+    -webkit-backdrop-filter: blur(10px) saturate(1.2);
+  }
+  dialog.fresh .body {
+    background:
+      radial-gradient(70% 120px at 50% 0, color-mix(in srgb, var(--glow) 16%, transparent), transparent 100%),
+      linear-gradient(180deg, var(--raised), color-mix(in srgb, var(--raised) 70%, var(--base)));
+    box-shadow:
+      inset 0 1px 0 color-mix(in srgb, var(--accent) 45%, transparent),
+      0 -20px 60px -20px color-mix(in srgb, var(--glow) 35%, transparent),
+      var(--elev-3);
+    border-color: color-mix(in srgb, var(--accent) 22%, var(--line));
+    animation: rise-bold 620ms cubic-bezier(0.2, 1.25, 0.35, 1) backwards;
+  }
+  dialog.fresh .body > :global(*:not(.grip)) {
+    animation: settle-in 700ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  dialog.fresh .body > :global(*:nth-child(2)) { animation-delay: 80ms; }
+  dialog.fresh .body > :global(*:nth-child(3)) { animation-delay: 130ms; }
+  dialog.fresh .body > :global(*:nth-child(4)) { animation-delay: 180ms; }
+  dialog.fresh .body > :global(*:nth-child(5)) { animation-delay: 230ms; }
+  dialog.fresh .body > :global(*:nth-child(6)) { animation-delay: 280ms; }
+  dialog.fresh .body > :global(*:nth-child(n + 7)) { animation-delay: 330ms; }
+  dialog.fresh .grip {
+    background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 40%, transparent), var(--accent), color-mix(in srgb, var(--accent) 40%, transparent));
+    box-shadow: 0 0 14px color-mix(in srgb, var(--glow) 70%, transparent);
+  }
+  @keyframes rise-bold {
+    from {
+      transform: translateY(70%) scale(0.96);
+      opacity: 0;
+      filter: blur(8px);
+    }
+  }
+  @keyframes settle-in {
+    from {
+      opacity: 0;
+      transform: translateY(18px);
+      filter: blur(6px);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    dialog.fresh .body,
+    dialog.fresh .body > :global(*) {
+      animation: none;
+    }
+  }
   @keyframes rise-sheet {
     from {
       transform: translateY(40%);

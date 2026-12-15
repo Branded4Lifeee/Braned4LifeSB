@@ -351,11 +351,51 @@
       opacity 140ms ease-in,
       transform 140ms ease-in;
   }
+  /* Bold pass: the menu drops out of a warm haze, lit along its edges, and
+     its rows cascade in. */
+  .menu::backdrop {
+    background:
+      radial-gradient(70% 45% at 50% 10%, color-mix(in srgb, var(--glow) 24%, transparent), transparent 70%),
+      color-mix(in srgb, var(--base) 70%, transparent);
+    backdrop-filter: blur(14px) saturate(1.1);
+    -webkit-backdrop-filter: blur(14px) saturate(1.1);
+  }
+  .panel {
+    background:
+      radial-gradient(80% 140px at 50% 0, color-mix(in srgb, var(--glow) 14%, transparent), transparent 100%),
+      var(--raised);
+    border-color: color-mix(in srgb, var(--accent) 30%, var(--line));
+    box-shadow:
+      inset 0 1px 0 color-mix(in srgb, var(--accent) 45%, transparent),
+      0 30px 80px -20px color-mix(in srgb, var(--glow) 40%, transparent),
+      var(--elev-3);
+    animation: arrive 520ms cubic-bezier(0.2, 1.2, 0.35, 1);
+  }
+  .panel :global([role='option']) {
+    animation: cascade 520ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  .panel :global([role='option']:nth-child(2)) { animation-delay: 30ms; }
+  .panel :global([role='option']:nth-child(3)) { animation-delay: 60ms; }
+  .panel :global([role='option']:nth-child(4)) { animation-delay: 90ms; }
+  .panel :global([role='option']:nth-child(5)) { animation-delay: 120ms; }
+  .panel :global([role='option']:nth-child(n + 6)) { animation-delay: 150ms; }
+  @keyframes cascade {
+    from {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .panel,
+    .panel :global([role='option']) {
+      animation: none;
+    }
+  }
   @keyframes arrive {
     from {
       opacity: 0;
-      transform: scale(0.97) translateY(-6px);
-      filter: blur(4px);
+      transform: scale(0.92) translateY(-24px);
+      filter: blur(10px);
     }
   }
   @keyframes fade {
