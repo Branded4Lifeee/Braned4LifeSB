@@ -4,18 +4,20 @@
 //   GET  /status      whether Siege is on here, and what is left today
 //   POST /ask         a question; answers as a stream of server-sent events:
 //                     crisis, status, delta, done, error (see notes/SIEGE.md)
+//   POST /sermon      a sermon plan, signed in only; the same stream
 //
 // Nothing a person asks is stored: the conversation is kept on their device
 // and sent with each question. Only daily counts are kept, for fair use.
 import { books, type Book, type Db } from './tools';
 import { runLoop, Resting, type AiBinding, type Message } from './model';
 import { check, lastVerses } from './check';
-import { systemPrompt, requestNote, type Settings } from './prompt';
+import { systemPrompt, requestNote, sermonNote, AUDIENCES, type Settings, type SermonAsk, type Audience } from './prompt';
+import { paidReady, runPaidLoop, PaidFailed, centsThisMonth, monthlyCap, addCents, type PaidEnv } from './paid';
 import { allowance, count, whoIs, siteUsed, addSiteUse, siteOpen } from './guard';
 import { currentSession, type D1Database } from '../account';
 import { needsUrgentHelp } from '../../src/lib/feelings';
 
-export interface SiegeEnv {
+export interface SiegeEnv extends PaidEnv {
   /** Siege's read-only Bible database (tool/build_siege_db.py); missing until the Website workflow has loaded it. */
   BIBLE?: D1Database;
   /** Accounts, and Siege's daily counts. */
@@ -65,6 +67,7 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
     }
   }
   if (path === '/ask' && request.method === 'POST') return ask(request, env, ctx, now);
+  if (path === '/sermon' && request.method === 'POST') return sermon(request, env, ctx, now);
   return new Response('Not found', { status: 404 });
 }
 
@@ -176,6 +179,120 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
       if (e instanceof Resting) await send('error', { code: 'resting' });
       else {
         console.error('siege ask', e);
+        await send('error', { code: 'server' });
+      }
+    } finally {
+      await writer.close().catch(() => {});
+    }
+  })();
+  ctx?.waitUntil(work);
+  return new Response(readable, {
+    headers: { 'content-type': 'text/event-stream; charset=utf-8', 'cache-control': 'no-store', 'x-accel-buffering': 'no' },
+  });
+}
+
+interface SermonBody {
+  ask: SermonAsk;
+  lang: string;
+  settings: Settings;
+}
+
+export function readSermon(raw: unknown): SermonBody | null {
+  if (!raw || typeof raw !== 'object') return null;
+  const b = raw as Record<string, unknown>;
+  const topic = typeof b.topic === 'string' ? b.topic.trim().slice(0, 300) : '';
+  const passage = typeof b.passage === 'string' && b.passage.trim() ? b.passage.trim().slice(0, 60) : null;
+  if (!topic && !passage) return null;
+  const audience = (AUDIENCES as readonly string[]).includes(b.audience as string) ? (b.audience as Audience) : 'church';
+  const minutes = Math.min(60, Math.max(5, Math.round(Number(b.minutes) || 25)));
+  const s = (b.settings ?? {}) as Record<string, unknown>;
+  return {
+    ask: { topic, passage, audience, minutes },
+    lang: typeof b.lang === 'string' && LANGS.has(b.lang) ? b.lang : 'en',
+    settings: { tradition: typeof s.tradition === 'string' ? s.tradition : null },
+  };
+}
+
+async function sermon(request: Request, env: SiegeEnv, ctx: Waits | undefined, now: number): Promise<Response> {
+  if (!ready(env)) return Response.json({ error: 'off' }, { status: 503 });
+  const body = readSermon(await request.json().catch(() => null));
+  if (!body) return Response.json({ error: 'bad request' }, { status: 400 });
+  const db = env.DB!;
+  const u = await user(env, request, now);
+  if (!u) return Response.json({ error: 'sign in' }, { status: 401 });
+  const who = await whoIs(request, u);
+  const left = await allowance(db, who, true, now);
+  if (left.sermons <= 0) return Response.json({ error: 'limit', signedIn: true, left }, { status: 429 });
+  const paid = paidReady(env) && (await centsThisMonth(db, now)) < monthlyCap(env);
+  if (!paid && !siteOpen(await siteUsed(db, now), true)) return Response.json({ error: 'resting', left }, { status: 429 });
+
+  const country = ((request as { cf?: { country?: string } }).cf?.country) ?? null;
+  const bible = env.BIBLE as unknown as Db;
+  const list = await books(bible);
+  const { readable, writable } = new TransformStream<Uint8Array, Uint8Array>();
+  const writer = writable.getWriter();
+  const enc = new TextEncoder();
+  const send = (type: string, data: Record<string, unknown> = {}) => writer.write(enc.encode(sse(type, data))).catch(() => {});
+
+  const work = (async () => {
+    const seen = new Map<string, string>();
+    const credits = new Set<string>();
+    const words = new Set<string>();
+    const events = {
+      status: (line: { text: string; values: Record<string, string> }) => void send('status', line),
+      looked: (_name: string, r: unknown) => collect(r, seen, credits, words),
+    };
+    const system = systemPrompt(list);
+    const note = sermonNote({ lang: body.lang, settings: body.settings, ask: body.ask, today: new Date(now).toISOString().slice(0, 10) });
+    const tools = { db: bible, country };
+    try {
+      await count(db, who, 'sermons', now);
+      let text = '';
+      if (paid) {
+        try {
+          const r = await runPaidLoop({ env, system, messages: [{ role: 'user', content: note }], tools, books: list, rounds: 8, maxTokens: 12000, events });
+          ctx?.waitUntil(addCents(db, r.cents, now));
+          text = r.text;
+        } catch (e) {
+          const spent = (e as { spent?: number }).spent;
+          if (spent) ctx?.waitUntil(addCents(db, spent, now));
+          if (!(e instanceof PaidFailed)) throw e;
+          console.error('siege sermon paid', String(e.message).slice(0, 300));
+        }
+      }
+      // The free models: the deeper one first, then the everyday one.
+      for (const model of text.trim() ? [] : [env.SIEGE_MODEL_DEEP, env.SIEGE_MODEL].filter((m): m is string => !!m)) {
+        if (!siteOpen(await siteUsed(db, now), true)) throw new Resting('allowance');
+        try {
+          const r = await runLoop({
+            ai: env.AI!,
+            model,
+            messages: [{ role: 'system', content: system }, { role: 'user', content: note }],
+            tools,
+            books: list,
+            rounds: 8,
+            maxTokens: 4000,
+            events,
+          });
+          ctx?.waitUntil(addSiteUse(db, r.neurons, now));
+          text = r.text;
+          if (text.trim()) break;
+        } catch (e) {
+          if (e instanceof Resting) throw e;
+          console.error('siege sermon free', model, String((e as Error)?.message ?? e).slice(0, 300));
+        }
+      }
+      if (!text.trim()) {
+        await send('error', { code: 'empty' });
+        return;
+      }
+      const checked = check(text, list, seen, await lastVerses(text, list, bible), words);
+      for (const piece of checked.text.match(/[\s\S]{1,160}(?:\s|$)/g) ?? [checked.text]) await send('delta', { text: piece });
+      await send('done', { text: checked.text, refs: checked.refs, credits: [...credits], left: await allowance(db, who, true, now) });
+    } catch (e) {
+      if (e instanceof Resting) await send('error', { code: 'resting' });
+      else {
+        console.error('siege sermon', e);
         await send('error', { code: 'server' });
       }
     } finally {

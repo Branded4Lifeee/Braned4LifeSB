@@ -251,3 +251,68 @@ export function retry() {
   c.said.pop();
   void ask(last.content);
 }
+
+export interface SermonPlanAsk {
+  topic: string;
+  passage: string;
+  audience: 'church' | 'youth' | 'small group' | 'children' | 'outreach';
+  minutes: number;
+}
+
+export const AUDIENCE_NAMES: [SermonPlanAsk['audience'], string][] = [
+  ['church', msg('Sunday church')],
+  ['youth', msg('Youth group')],
+  ['small group', msg('Small group')],
+  ['children', msg('Children')],
+  ['outreach', msg('Outreach, people new to faith')],
+];
+
+/** The sermon being planned: kept on the page until saved to Sermon notes or planned again. */
+export const sermonPlan = $state({
+  busy: false,
+  status: null as { text: string; values: Record<string, string> } | null,
+  text: '',
+  credits: [] as string[],
+  error: null as null | 'limit' | 'resting' | 'offline' | 'server' | 'empty' | 'sign in',
+  saved: null as string | null,
+});
+
+export async function planSermon(a: SermonPlanAsk) {
+  if (sermonPlan.busy || (!a.topic.trim() && !a.passage.trim())) return;
+  if (!navigator.onLine) {
+    sermonPlan.error = 'offline';
+    return;
+  }
+  Object.assign(sermonPlan, { busy: true, status: null, text: '', credits: [], error: null, saved: null });
+  try {
+    const r = await fetch(at('api/siege/sermon'), {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ ...a, lang: lang.code, settings: { tradition: siege.settings.tradition } }),
+    });
+    if (!r.ok || !r.body) {
+      const e = await r.json().catch(() => ({}));
+      sermonPlan.error = r.status === 401 ? 'sign in' : e.error === 'limit' ? 'limit' : e.error === 'resting' ? 'resting' : 'server';
+      if (e.left) siege.left = e.left;
+      return;
+    }
+    let partial = '';
+    for await (const ev of events(r.body)) {
+      if (ev.type === 'status') sermonPlan.status = { text: String(ev.text ?? ''), values: ev.values ?? {} };
+      else if (ev.type === 'delta') {
+        sermonPlan.status = null;
+        partial += String(ev.text ?? '');
+      } else if (ev.type === 'done') {
+        sermonPlan.text = String(ev.text ?? partial);
+        sermonPlan.credits = ev.credits ?? [];
+        if (ev.left) siege.left = ev.left;
+      } else if (ev.type === 'error') sermonPlan.error = ev.code === 'resting' ? 'resting' : ev.code === 'empty' ? 'empty' : 'server';
+    }
+  } catch {
+    sermonPlan.error = navigator.onLine ? 'server' : 'offline';
+  } finally {
+    sermonPlan.busy = false;
+    sermonPlan.status = null;
+  }
+}
