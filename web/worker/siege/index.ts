@@ -141,6 +141,7 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
       messages.splice(messages.length - 1, 0, { role: 'system', content: note });
       const seen = new Map<string, string>();
       const credits = new Set<string>();
+      const words = new Set<string>();
       await count(db, who, 'asks', now);
       const result = await runLoop({
         ai: env.AI!,
@@ -152,7 +153,7 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
         maxTokens: deeper ? 2500 : 1400,
         events: {
           status: (line) => void send('status', line),
-          looked: (_name, r) => collect(r, seen, credits),
+          looked: (_name, r) => collect(r, seen, credits, words),
         },
       });
       ctx?.waitUntil(addSiteUse(db, result.neurons, now));
@@ -160,7 +161,7 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
         await send('error', { code: 'empty' });
         return;
       }
-      const checked = check(result.text, list, seen, await lastVerses(result.text, list, bible));
+      const checked = check(result.text, list, seen, await lastVerses(result.text, list, bible), words);
       // The answer goes out in pieces, so it appears as it is read.
       for (const piece of checked.text.match(/[\s\S]{1,160}(?:\s|$)/g) ?? [checked.text]) await send('delta', { text: piece });
       await send('done', {
@@ -188,7 +189,7 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
 }
 
 /** Keeps the text of every verse a lookup returned, and the credits to show. */
-function collect(result: unknown, seen: Map<string, string>, credits: Set<string>) {
+function collect(result: unknown, seen: Map<string, string>, credits: Set<string>, words?: Set<string>) {
   if (!result || typeof result !== 'object') return;
   const r = result as Record<string, unknown>;
   const other = typeof r.translation === 'string' && r.translation.length <= 3;
@@ -198,6 +199,10 @@ function collect(result: unknown, seen: Map<string, string>, credits: Set<string
     for (const v of list) if (v && typeof v.ref === 'string' && typeof v.text === 'string') seen.set(v.ref, v.text);
   }
   if (Array.isArray(r.notes)) for (const n of r.notes) if (n && typeof n.source === 'string' && n.source !== 'Tyndale') credits.add(n.source);
+  if (words) {
+    if (typeof r.strong === 'string') words.add(r.strong);
+    if (Array.isArray(r.words)) for (const w of r.words) if (w && typeof w.strong === 'string') words.add(w.strong);
+  }
   if (typeof r.credit === 'string') credits.add(r.credit);
   if (typeof r.source === 'string') credits.add(r.source);
 }

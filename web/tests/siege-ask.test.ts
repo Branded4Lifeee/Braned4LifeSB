@@ -92,6 +92,8 @@ describe('the check', () => {
   it('keeps real references, turns wrong ones into words', () => {
     const c = check('See [[ROM.8.28]] and ⟦q:JHN.3.16⟧ and [[ROM.99.1]] and [[w:g0026]].', list, new Map());
     expect(c.text).toBe('See [[ROM.8.28]] and [[q:JHN.3.16]] and ROM 99 1 and [[w:G26]].');
+    const only = check('Love is [[w:G26]], not [[w:G5230]].', list, new Map(), undefined, new Set(['G26']));
+    expect(only.text).toBe('Love is [[w:G26]], not .');
     expect(c.refs).toEqual(['ROM.8.28', 'JHN.3.16']);
     expect(c.dropped).toBe(1);
   });
