@@ -9,6 +9,7 @@
   const PHONE_ONLY = new Set(['PDF files']);
   // Credits for parts only the website has.
   const WEB_ONLY: [string, string][] = [
+    ['Resend', 'Sends the sign-in codes for accounts that use an email address.'],
     ['SimpleWebAuthn', 'Passkey sign-in for the optional accounts, by Matthew Miller and contributors. MIT License.'],
   ];
   let list: [string, string][] | null = $state(null);
@@ -25,7 +26,7 @@
   {#if page === 'privacy'}
     <article>
       <h1>Privacy</h1>
-      <p class="lead">Branded 4 Life Study Bible works fully without an account, and has no ads and no tracking. An account is optional, signed in with a passkey, and nothing about you is collected unless you choose to make one. Your notes, highlights, searches and anything you type in the Guide are never sent anywhere, unless you turn on sync, and then only in a locked form that nobody else can read.</p>
+      <p class="lead">Branded 4 Life Study Bible works fully without an account, and has no ads and no tracking. An account is optional, signed in with a passkey or an email code, and nothing about you is collected unless you choose to make one. Your notes, highlights, searches and anything you type in the Guide are never sent anywhere, unless you turn on sync, and then only in a locked form that nobody else can read.</p>
 
       <h2>What stays in your browser</h2>
       <ul>
@@ -49,8 +50,9 @@
       <h2>If you make an account</h2>
       <p>An account is optional. Everything on the site works without one; it is only for being known by name to other readers, in groups and messages as they are added.</p>
       <ul>
-        <li><strong>What is kept:</strong> the name and colour you choose, when the account was made and last used, the public half of each passkey (the private half never leaves your phone or computer), and a list of the devices you are signed in on, named like "Chrome on Android", with when each was last used.</li>
-        <li><strong>What is not:</strong> your notes, highlights, bookmarks, prayer journal, sermon notes, reading or searches. They are not part of an account; when synced they are kept only in the locked form described under sync. No email, phone number, password, location or contacts are asked for.</li>
+        <li><strong>What is kept:</strong> the name and colour you choose, when the account was made and last used, the public half of each passkey (the private half never leaves your phone or computer), your email address if you add one, and a list of the devices you are signed in on, named like "Chrome on Android", with when each was last used.</li>
+        <li><strong>What is not:</strong> your notes, highlights, bookmarks, prayer journal, sermon notes, reading or searches. They are not part of an account; when synced they are kept only in the locked form described under sync. No phone number, password, location or contacts are asked for, and an email address only if you choose to sign in with one.</li>
+        <li><strong>Email codes:</strong> if you sign in with an email code, or add an email to your account, the address is kept with the account and used only to send you 6-digit sign-in codes. Never newsletters, and it is not shown to other readers. The emails are sent by Resend (resend.com), which receives the address and the code to deliver them. The server keeps only a scrambled form of each code, for 10 minutes. You can remove the address once the account has a passkey, and deleting the account removes it.</li>
         <li><strong>Sync with your account:</strong> when you are signed in, sync turns on by itself. Your sync code is locked on your device with a secret that only your passkey can give, and only that locked form is kept with your account. Signing in with the same passkey on another device unlocks it there. The server cannot unlock it, so it still cannot read your notes. Turning sync off on every device removes the locked code from your account.</li>
         <li><strong>Who sees it:</strong> your name and colour will be shown only to people in the same groups as you. There are no public profiles and no way to search for people.</li>
         <li><strong>One cookie:</strong> signing in sets a single cookie that keeps you signed in. It is only sent to this site's account service, cannot be read by scripts on the page, and is removed when you sign out. Without an account, no cookie is set.</li>
@@ -84,7 +86,7 @@
 
       <h2>Questions</h2>
       <p>Open an issue on <a href="https://github.com/GhostKrampus/Gecko-Bible/issues" rel="noopener">GitHub</a>. Issues are public, so leave private details out.</p>
-      <p class="quiet">Last changed December 15, 2026, to describe sync carried by your account.</p>
+      <p class="quiet">Last changed December 15, 2026, to describe sync carried by your account and sign-in by email code.</p>
     </article>
   {:else}
     <article>

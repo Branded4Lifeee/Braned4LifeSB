@@ -2,6 +2,7 @@
 
 ## 1.3.0 (2026-12-15)
 - Accounts, as on the website: in Yours, Settings, Account, make an optional account with a passkey (your fingerprint, face or screen lock; no password). The same account works on the app and on branded4life.net. Pick a name and colour, see your passkeys and the devices signed in, sign out, download everything the account holds or delete it. Everything still works without one.
+- Sign in with an email code: no passkey on your phone? In Account, Use an email code sends a 6-digit code to your email to sign in or make an account. You can also add an email to a passkey account, to get back in after losing a phone. The address is used only for sign-in codes.
 - Sync by itself when signed in: making an account turns sync between devices on and the account carries it. Sign in on another phone or on the website and your notes come along by themselves, with no code to type. The code is locked with your passkey on the device, so the server still cannot read your notes. A passkey that cannot carry sync asks for the code once.
 ## 1.2.1 (2026-12-15)
 - Every share is now a branded4life.net link: Share plan, Share on a reading list and sharing your notes offer Send a link, which opens in the app or on the website. Study codes (gecko-study:…) are no longer made; old ones still open, by pasting them or sharing them into the app.
