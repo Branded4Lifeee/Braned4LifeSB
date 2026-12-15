@@ -98,6 +98,12 @@ String? groupIdFrom(String text) {
   return match?[1];
 }
 
+/// The plan in a branded4life.net group link inside other words (a tapped
+/// link, or a message shared into the app), or null.
+String? groupIdInLink(String text) => RegExp(
+  r'branded4life\.net/StudyBible/group/([a-z0-9]{10,16})\b',
+).firstMatch(text)?[1];
+
 /// The key a joined plan is kept under, as the website keeps it.
 String groupKey(String id) => 'own.g-$id';
 
