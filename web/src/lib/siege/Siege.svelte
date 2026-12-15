@@ -187,7 +187,7 @@
             {/await}
           </section>
         {/if}
-        <p class="quiet small">{t('Siege is an AI study helper and can make mistakes. Check the verses, and talk with your pastor.')}</p>
+        <p class="quiet small">{t('Siege is a 1/1 custom-built Bible super intelligence, made only for this app. It runs on AI models and can still make mistakes, so check the verses and talk with your pastor.')}</p>
         <p class="quiet small">{siege.signedIn ? t('Your conversations and the facts you keep are stored in your account until you delete them. Deleting your account removes them.') : t('What you ask is sent to answer it and is not stored on the server. Only a count of questions is kept, for fair use.')}</p>
       </div>
     {:else}
@@ -195,6 +195,7 @@
       <div class="scroll" bind:this={list} aria-live="polite">
         {#if !conversation}
           <div class="welcome">
+            <p class="tag">{t('A 1/1 custom-built Bible super intelligence, made only for Branded 4 Life.')}</p>
             <p class="lede">{t('I’m Siege. I can open any passage with you, explain the original words, compare what different Christians believe, or help you think something through.')}</p>
             {#if siege.from}<p class="quiet">{t('About {ref}', { ref: siege.from.name })}</p>{/if}
             <div class="starters">
@@ -248,7 +249,7 @@
               {#if siege.error === 'server' || siege.error === 'empty' || siege.error === 'offline'}<button class="link" onclick={retry}>{t('Try again')}</button>{/if}
             </p>
           {/if}
-          {#if conversation.said.length <= 2}<p class="quiet small">{t('Siege is an AI study helper and can make mistakes. Check the verses, and talk with your pastor.')}</p>{/if}
+          {#if conversation.said.length <= 2}<p class="quiet small">{t('Siege is a 1/1 custom-built Bible super intelligence, made only for this app. It runs on AI models and can still make mistakes, so check the verses and talk with your pastor.')}</p>{/if}
         {/if}
         {#if !conversation && siege.error}<p class="error" role="alert">{errorText}</p>{/if}
       </div>
@@ -300,6 +301,7 @@
   .tool:hover, .tool.on { color: var(--text); border-color: var(--line); }
   .tool svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; }
   .scroll { flex: 1; overflow-y: auto; padding: var(--space-4); display: flex; flex-direction: column; gap: var(--space-3); }
+  .welcome .tag { margin: 0 0 var(--space-2); font-family: var(--ui-font); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
   .welcome .lede { font-family: var(--reading-font); font-size: 1.15rem; line-height: 1.6; }
   .starters { display: flex; flex-direction: column; gap: var(--space-2); margin-top: var(--space-3); }
   .starters button { text-align: left; min-height: 44px; padding: var(--space-2) var(--space-4); border-radius: var(--radius); border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 60%, transparent); color: var(--text); font: inherit; cursor: pointer; }

@@ -630,7 +630,6 @@
  "Short": "Breve",
  "Siege": "Siege",
  "Siege could not put an answer together. Try asking another way.": "Siege non è riuscito a preparare una risposta. Prova a chiedere in un altro modo.",
- "Siege is an AI study helper and can make mistakes. Check the verses, and talk with your pastor.": "Siege è un aiuto allo studio con IA e può sbagliare. Controlla i versetti e parla con il tuo pastore.",
  "Siege is resting until tomorrow; everyone has used today’s free questions. The rest of the app works as usual.": "Siege riposa fino a domani; le domande gratuite di oggi sono finite. Il resto dell’app funziona come sempre.",
  "Siege may ask to keep short facts, like your church role or what you are studying. Nothing is kept unless you tap Keep.": "Siege può chiedere di tenere brevi informazioni, come il tuo ruolo in chiesa o ciò che stai studiando. Non si tiene nulla se non tocchi Tieni.",
  "Siege needs a connection. Your saved answers still open, and the Bible works offline.": "Siege ha bisogno di una connessione. Le risposte salvate si aprono ancora e la Bibbia funziona offline.",
@@ -668,5 +667,7 @@
  "brain|Searching": "Sto cercando",
  "brain|Original words": "Parole originali",
  "brain|Checking": "Sto verificando",
- "brain|Writing": "Sto scrivendo"
+ "brain|Writing": "Sto scrivendo",
+ "Siege is a 1/1 custom-built Bible super intelligence, made only for this app. It runs on AI models and can still make mistakes, so check the verses and talk with your pastor.": "Siege è una super intelligenza biblica unica, costruita su misura solo per questa app. Funziona con modelli di IA e può comunque sbagliare: controlla i versetti e parla con il tuo pastore.",
+ "A 1/1 custom-built Bible super intelligence, made only for Branded 4 Life.": "Una super intelligenza biblica unica, costruita su misura solo per Branded 4 Life."
 }

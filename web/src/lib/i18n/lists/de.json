@@ -1163,7 +1163,6 @@
  "Short": "Kurz",
  "Normal": "Normal",
  "Long": "Lang",
- "Siege is an AI study helper and can make mistakes. Check the verses, and talk with your pastor.": "Siege ist eine KI-Lernhilfe und kann Fehler machen. Prüfe die Verse und sprich mit deinem Pastor.",
  "What you ask is sent to answer it and is not stored on the server. Only a count of questions is kept, for fair use.": "Was du fragst, wird zum Beantworten gesendet und nicht auf dem Server gespeichert. Nur die Zahl der Fragen wird gezählt, für eine faire Nutzung.",
  "I’m Siege. I can open any passage with you, explain the original words, compare what different Christians believe, or help you think something through.": "Ich bin Siege. Ich kann jede Stelle mit dir aufschlagen, die ursprünglichen Wörter erklären, vergleichen, was verschiedene Christen glauben, oder dir helfen, etwas zu durchdenken.",
  "About {ref}": "Zu {ref}",
@@ -1240,5 +1239,7 @@
  "brain|Searching": "Sucht",
  "brain|Original words": "Ursprüngliche Wörter",
  "brain|Checking": "Prüft",
- "brain|Writing": "Schreibt"
+ "brain|Writing": "Schreibt",
+ "Siege is a 1/1 custom-built Bible super intelligence, made only for this app. It runs on AI models and can still make mistakes, so check the verses and talk with your pastor.": "Siege ist eine einzigartige, eigens gebaute Bibel-Superintelligenz, nur für diese App. Sie läuft mit KI-Modellen und kann sich trotzdem irren – prüfe die Verse und sprich mit deinem Pastor.",
+ "A 1/1 custom-built Bible super intelligence, made only for Branded 4 Life.": "Eine einzigartige, eigens gebaute Bibel-Superintelligenz, nur für Branded 4 Life."
 }
