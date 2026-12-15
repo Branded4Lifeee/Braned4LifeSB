@@ -4,6 +4,8 @@
   import { t } from './i18n/index.svelte';
   import type { Book } from './data';
   import { href } from './route.svelte';
+  import { at } from './base';
+  import OpenInApp from './OpenInApp.svelte';
   import { fetchShare, type Share } from './shares';
   import { follow, readBody, getStudy, stepName } from './studies';
 
@@ -37,6 +39,11 @@
         if (want !== id) return;
         share = s;
         if (s.kind === 'study') void getStudy(`f-${s.id}`).then((had) => (following = !!had));
+        // A reading list, notes or a plan: Yours offers to add it.
+        if (s.kind === 'list' || s.kind === 'notes' || s.kind === 'plan') {
+          location.replace(`${at('mine')}#s=${s.id}`);
+          return;
+        }
         if (s.kind === 'friend') {
           const b = s.body as { book: number; chapter: number };
           location.replace(href({ book: b.book, chapter: b.chapter }, books) + location.hash);
@@ -61,6 +68,7 @@
     </ol>
     <button class="go" disabled={busy || !preview.steps.length} onclick={take}>{following ? t('Open the study') : t('Follow this study')}</button>
     <p class="quiet small">{t('Following keeps a copy on this device, with your place in it. Nothing about you is sent to the person who shared it.')}</p>
+    <OpenInApp path={`/s/${id}`} />
   {:else if share && share.kind !== 'friend'}
     <h1>{share.title}</h1>
     <p class="quiet">{t('This version of the site cannot open this kind of link yet. Reload the page to get the newest version.')}</p>

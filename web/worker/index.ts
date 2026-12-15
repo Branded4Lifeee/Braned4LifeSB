@@ -17,8 +17,6 @@ interface Env {
   FILES: R2Bucket;
   /** Accounts; missing until the Website workflow has made the database. */
   DB?: D1Database;
-  /** The Android app's signing certificate's SHA-256 (Website workflow), for passkeys in the app. */
-  ANDROID_CERT_SHA256?: string;
   /** Reading rooms (worker/room.ts). Missing on a preview made before the first live publish with them. */
   ROOMS?: DurableObjectNamespace;
 }
@@ -73,6 +71,7 @@ export default {
     const country = (request.cf?.country as string | undefined) ?? null;
     const path = url.pathname;
 
+    if (path === '/.well-known/assetlinks.json') return assetLinks();
     if (path === '/download/android' || path === '/download/branded-4-life.apk') return apk(request, env);
     if (path.startsWith('/download/')) return new Response('Not found', { status: 404 });
 
@@ -114,7 +113,6 @@ export default {
 
     if (path === `${APP}sitemap.xml`) return sitemap(request, env);
     if (path === '/robots.txt') return robots(request);
-    if (path === '/.well-known/assetlinks.json') return assetLinks(env);
     if (path.startsWith(`${APP}read/`)) {
       const page = await chapterPage(request, env);
       if (page) return page;
@@ -136,3 +134,4 @@ export default {
     return response;
   },
 } satisfies ExportedHandler<Env>;
+

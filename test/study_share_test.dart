@@ -11,6 +11,7 @@ import 'package:gecko_bible/device/device.dart';
 import 'package:gecko_bible/lists/lists_screen.dart';
 import 'package:gecko_bible/marks_screen.dart';
 import 'package:gecko_bible/settings.dart';
+import 'package:gecko_bible/share/share_links.dart' show makeShare;
 import 'package:gecko_bible/study/share_study.dart';
 import 'package:gecko_bible/study/study_pdf.dart';
 import 'package:gecko_bible/ui/backdrop.dart';
@@ -283,7 +284,7 @@ void main() {
       await tester.pumpAndSettle();
     }
 
-    testWidgets('a list is sent as text, as a file, or as a code', (
+    testWidgets('a list is sent as text, as a file, or as a link', (
       tester,
     ) async {
       final calls = phone(tester);
@@ -293,6 +294,13 @@ void main() {
       data.addItem(list, const ListItem(john, 3, 16));
       final folder = Directory.systemTemp.createTempSync('study');
       addTearDown(() => folder.deleteSync(recursive: true));
+      final settings = await newSettings();
+      final made = <(String, String, Object)>[];
+      makeStudyShare = (_, kind, title, body) async {
+        made.add((kind, title, body));
+        return 'abcde12345';
+      };
+      addTearDown(() => makeStudyShare = makeShare);
       await show(
         tester,
         Builder(
@@ -302,6 +310,7 @@ void main() {
                 onPressed: () => showShareStudy(
                   context,
                   repository: repository,
+                  settings: settings,
                   study: Study.fromList('For Mom', data.items(list)),
                   folder: () async => folder,
                 ),
@@ -339,12 +348,18 @@ void main() {
 
       await tester.tap(find.text('open'));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('Copy a study code'));
+      expect(find.text('Copy a study code'), findsNothing);
+      await tester.tap(find.text('Send a link'));
       await tester.pumpAndSettle();
-      expect(copied, startsWith('gecko-study:'));
+      // A branded4life.net link, never a gecko-study code.
+      final text = (calls.last.arguments as Map)['text'] as String;
+      expect(text, contains('https://branded4life.net/s/abcde12345'));
+      expect(text, isNot(contains('gecko-study:')));
+      final (kind, title, body) = made.single;
+      expect((kind, title), ('list', 'For Mom'));
       expect(
-        find.text('Study code copied. Paste it into a message.'),
-        findsOneWidget,
+        readStudy(repository, jsonEncode(body)).study.entries.single.verse,
+        16,
       );
     });
 
@@ -353,6 +368,7 @@ void main() {
       clipboard(tester);
       final folder = Directory.systemTemp.createTempSync('studypdf');
       addTearDown(() => folder.deleteSync(recursive: true));
+      final settings = await newSettings();
       await show(
         tester,
         Builder(
@@ -361,6 +377,7 @@ void main() {
               onPressed: () => showShareStudy(
                 context,
                 repository: repository,
+                settings: settings,
                 study: notes(),
                 folder: () async => folder,
                 fonts: () => PdfFonts.load(
@@ -390,10 +407,13 @@ void main() {
       );
     });
 
-    testWidgets('a phone without the bridge can still copy a code', (
+    testWidgets('a phone without the bridge can still copy a link', (
       tester,
     ) async {
       clipboard(tester);
+      final settings = await newSettings();
+      makeStudyShare = (_, _, _, _) async => 'abcde12345';
+      addTearDown(() => makeStudyShare = makeShare);
       await show(
         tester,
         Builder(
@@ -402,6 +422,7 @@ void main() {
               onPressed: () => showShareStudy(
                 context,
                 repository: repository,
+                settings: settings,
                 study: notes(),
               ),
               child: const Text('open'),
@@ -414,7 +435,9 @@ void main() {
       await tester.pumpAndSettle();
       expect(find.text('Send as text'), findsNothing);
       expect(find.text('Save a study file'), findsNothing);
-      expect(find.text('Copy a study code'), findsOneWidget);
+      await tester.tap(find.text('Send a link'));
+      await tester.pumpAndSettle();
+      expect(copied, contains('https://branded4life.net/s/abcde12345'));
     });
 
     testWidgets('a pasted code is previewed, then added', (tester) async {
@@ -429,7 +452,7 @@ void main() {
       );
       await tester.tap(find.text('Open a study someone sent'));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('Paste a study code'));
+      await tester.tap(find.text('Paste a link or study code'));
       await tester.pumpAndSettle();
       expect(find.text('Add "Love"?'), findsOneWidget);
       expect(
@@ -442,7 +465,7 @@ void main() {
 
       await tester.tap(find.text('Open a study someone sent'));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('Paste a study code'));
+      await tester.tap(find.text('Paste a link or study code'));
       await tester.pumpAndSettle();
       await tester.tap(find.text('Add'));
       await tester.pumpAndSettle();
@@ -496,14 +519,23 @@ void main() {
       await tester.tap(find.text('Open a study someone sent'));
       await tester.pumpAndSettle();
       expect(find.text('Open a study file'), findsNothing);
-      await tester.tap(find.text('Paste a study code'));
+      await tester.tap(find.text('Paste a link or study code'));
       await tester.pumpAndSettle();
-      expect(find.text('That is not a Branded 4 Life study.'), findsOneWidget);
+      expect(
+        find.text('That is not a Branded 4 Life link or study.'),
+        findsOneWidget,
+      );
       expect(data.lists(), isEmpty);
     });
 
     testWidgets('the notes screen shares one folder', (tester) async {
       clipboard(tester);
+      Object? sentBody;
+      makeStudyShare = (_, _, _, body) async {
+        sentBody = body;
+        return 'abcde12345';
+      };
+      addTearDown(() => makeStudyShare = makeShare);
       final data = newData();
       data.save(
         const Passage(john, 3, 16),
@@ -528,9 +560,9 @@ void main() {
       expect(find.text('Share "Love"'), findsOneWidget);
       await tester.tap(find.text('Share "Love"'));
       await tester.pumpAndSettle();
-      await tester.tap(find.text('Copy a study code'));
+      await tester.tap(find.text('Send a link'));
       await tester.pumpAndSettle();
-      final sent = readStudy(repository, copied!).study;
+      final sent = readStudy(repository, jsonEncode(sentBody)).study;
       expect(sent.title, 'Love');
       expect(sent.entries.single.note, 'Gospel');
     });
