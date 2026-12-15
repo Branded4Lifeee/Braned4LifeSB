@@ -134,6 +134,11 @@ class Sync extends ChangeNotifier {
   var _applying = false;
   var _listening = false;
 
+  /// Told when sync is turned on here, and when it is turned off on every
+  /// device (the optional account links and unlinks it, lib/account/).
+  void Function()? onTurnedOn;
+  Future<void> Function()? onTurnedOffEverywhere;
+
   String get code => _keys?.code ?? '';
   bool get on => _keys != null;
   int get last => settings.syncLast;
@@ -161,6 +166,7 @@ class Sync extends ChangeNotifier {
     _listen();
     notifyListeners();
     await syncNow();
+    onTurnedOn?.call();
   }
 
   /// When the app comes back to the front.
@@ -490,6 +496,7 @@ class Sync extends ChangeNotifier {
       }
     }
     turnOffHere();
+    await onTurnedOffEverywhere?.call();
   }
 
   @override

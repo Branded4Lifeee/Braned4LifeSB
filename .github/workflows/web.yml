@@ -60,7 +60,8 @@ jobs:
 
       - name: Let Android open branded4life.net links in the app
         # The SHA-256 of the app's signing key (notes/SIGNING.md), served at
-        # /.well-known/assetlinks.json. Without the key's secrets nothing changes.
+        # /.well-known/assetlinks.json and used as the app's passkey origin.
+        # Without the key's secrets nothing changes.
         if: github.event_name != 'pull_request'
         env:
           KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
@@ -104,19 +105,20 @@ jobs:
             tail -n 8 d1-list.log
             echo "::notice::The accounts database could not be made. Give the Cloudflare API token the permission D1: Edit (see notes/WEB_NOTES.md), then run this again."
           fi
+          vars=()
           if [ "$BRANCH" = "main" ] || ! npx wrangler deployments list >/dev/null 2>&1; then
             # main, or the very first publish (a preview needs the site to exist).
-            npx wrangler deploy | tee publish.log
+            npx wrangler deploy "${vars[@]}" | tee publish.log
           else
             alias=$(echo "$BRANCH" | tr -c 'a-zA-Z0-9\n' '-' | tr 'A-Z' 'a-z' | cut -c1-40 | sed 's/-*$//')
             set -o pipefail
-            if ! npx wrangler versions upload --preview-alias "$alias" 2>&1 | tee publish.log; then
+            if ! npx wrangler versions upload "${vars[@]}" --preview-alias "$alias" 2>&1 | tee publish.log; then
               # A preview cannot add a new Durable Object (that needs the live
               # publish). Publish the preview without it; reading together then
               # says it is not on this copy yet.
               grep -q -i -E 'migration|durable' publish.log || exit 1
               grep -v -E '"(durable_objects|migrations)"' wrangler.jsonc > wrangler.preview.jsonc
-              npx wrangler versions upload -c wrangler.preview.jsonc --preview-alias "$alias" | tee publish.log
+              npx wrangler versions upload "${vars[@]}" -c wrangler.preview.jsonc --preview-alias "$alias" | tee publish.log
             fi
           fi
           # Cloudflare gives no preview address to a worker with a Durable

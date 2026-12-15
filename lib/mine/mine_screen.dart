@@ -18,6 +18,8 @@ import '../prayer/prayer_journal_screen.dart';
 import '../plans_screen.dart';
 import '../study/mark_bar.dart';
 import '../study/sermons_screen.dart';
+import '../account/account_screen.dart';
+import '../account/account_service.dart';
 import '../sync/sync_screen.dart';
 import '../sync/sync_service.dart';
 import '../settings.dart';
@@ -40,6 +42,7 @@ class MineScreen extends StatelessWidget {
     this.onTour,
     this.updates,
     this.sync,
+    this.account,
   });
 
   final BibleRepository repository;
@@ -63,6 +66,9 @@ class MineScreen extends StatelessWidget {
 
   /// Sync between devices; null where it is not offered.
   final Sync? sync;
+
+  /// The optional account; null where it is not offered.
+  final Account? account;
 
   Future<void> _open(BuildContext context, WidgetBuilder page) async {
     final picked = await Navigator.of(
@@ -251,7 +257,7 @@ class MineScreen extends StatelessWidget {
     title: t('Settings'),
     plain: true,
     body: ListenableBuilder(
-      listenable: Listenable.merge([settings, ?sync]),
+      listenable: Listenable.merge([settings, ?sync, ?account]),
       builder: (context, _) => ListView(
         padding: const EdgeInsets.only(bottom: 24),
         children: [
@@ -286,6 +292,21 @@ class MineScreen extends StatelessWidget {
                 _backUp(context),
                 _lock(context),
                 _language(context),
+                if (account case final account?)
+                  GalleryRow(
+                    leading: const Icon(Icons.account_circle_outlined),
+                    title: t('Account'),
+                    under: account.signedIn
+                        ? (account.info?.name ?? '')
+                        : t(
+                            'Optional: your notes on every device where you sign in',
+                          ),
+                    onTap: () => Navigator.of(context).push<void>(
+                      MaterialPageRoute(
+                        builder: (_) => AccountScreen(account: account),
+                      ),
+                    ),
+                  ),
                 if (sync case final sync?)
                   GalleryRow(
                     leading: const Icon(Icons.sync),
