@@ -50,7 +50,8 @@
       <p>An account is optional. Everything on the site works without one; it is only for being known by name to other readers, in groups and messages as they are added.</p>
       <ul>
         <li><strong>What is kept:</strong> the name and colour you choose, when the account was made and last used, the public half of each passkey (the private half never leaves your phone or computer), and a list of the devices you are signed in on, named like "Chrome on Android", with when each was last used.</li>
-        <li><strong>What is not:</strong> your notes, highlights, bookmarks, prayer journal, sermon notes, reading or searches. They are not part of an account. No email, phone number, password, location or contacts are asked for.</li>
+        <li><strong>What is not:</strong> your notes, highlights, bookmarks, prayer journal, sermon notes, reading or searches. They are not part of an account; when synced they are kept only in the locked form described under sync. No email, phone number, password, location or contacts are asked for.</li>
+        <li><strong>Sync with your account:</strong> when you are signed in, sync turns on by itself. Your sync code is locked on your device with a secret that only your passkey can give, and only that locked form is kept with your account. Signing in with the same passkey on another device unlocks it there. The server cannot unlock it, so it still cannot read your notes. Turning sync off on every device removes the locked code from your account.</li>
         <li><strong>Who sees it:</strong> your name and colour will be shown only to people in the same groups as you. There are no public profiles and no way to search for people.</li>
         <li><strong>One cookie:</strong> signing in sets a single cookie that keeps you signed in. It is only sent to this site's account service, cannot be read by scripts on the page, and is removed when you sign out. Without an account, no cookie is set.</li>
         <li><strong>Limits:</strong> to stop misuse, the server counts sign-in tries from each internet address for an hour, keeping only a scrambled form of the address.</li>
@@ -83,7 +84,7 @@
 
       <h2>Questions</h2>
       <p>Open an issue on <a href="https://github.com/GhostKrampus/Gecko-Bible/issues" rel="noopener">GitHub</a>. Issues are public, so leave private details out.</p>
-      <p class="quiet">Last changed December 14, 2026, to describe the optional accounts, reading with a friend, group names and share links.</p>
+      <p class="quiet">Last changed December 15, 2026, to describe sync carried by your account.</p>
     </article>
   {:else}
     <article>

@@ -6,6 +6,7 @@
   import { onMount } from 'svelte';
   import { syncState, turnOn, turnOffHere, turnOffEverywhere, syncNow, syncLink, earlierCopies, bringBack } from './user/sync.svelte';
   import { saving } from './user/status.svelte';
+  import { syncAfterSignIn, syncTurnedOffEverywhere } from './user/account.svelte';
 
   let { joinCode = '' }: { joinCode?: string } = $props();
 
@@ -43,10 +44,12 @@
   const start = () => run(async () => {
     await turnOn();
     showCode = true;
+    await syncAfterSignIn().catch(() => undefined);
   });
   const join = () => run(async () => {
     await turnOn(typed);
     typed = '';
+    await syncAfterSignIn().catch(() => undefined);
     joining = false;
     note = t('Joined. Everything from both devices is now on each.');
   });
@@ -160,7 +163,7 @@
       <p class="quiet">{t('Your notes stay on every device either way.')}</p>
       <div class="buttons">
         <button disabled={busy} onclick={() => run(turnOffHere)}>{t('Only on this device')}</button>
-        <button disabled={busy} onclick={() => run(turnOffEverywhere)}>{t('On every device, and delete the synced copy')}</button>
+        <button disabled={busy} onclick={() => run(async () => { await turnOffEverywhere(); await syncTurnedOffEverywhere(); })}>{t('On every device, and delete the synced copy')}</button>
       </div>
     </details>
   {/if}
