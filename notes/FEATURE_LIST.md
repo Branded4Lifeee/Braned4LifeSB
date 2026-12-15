@@ -20,8 +20,8 @@ Status: todo, doing, done (with commit), blocked (with why).
 
 | # | Feature | Status | Notes |
 |---|---------|--------|-------|
-| 1 | Follow-up chips (tap-to-ask next questions under Siege answers) | doing | |
-| 2 | Reading streaks | todo | |
+| 1 | Follow-up chips (tap-to-ask next questions under Siege answers) | done | notes/SIEGE.md "Follow-up chips". App part reaches phones only with the next release. | |
+| 2 | Reading streaks | doing | |
 | 3 | Prayer list and answered archive | todo | Journal with `answered` exists (lib/prayer/prayer_journal_screen.dart, web/src/lib/PrayerJournal.svelte) |
 | 4 | Yearly recap | todo | Exists: web/src/lib/Recap.svelte, lib/mine/your_year_screen.dart; make it a cinematic year in review |
 | 5 | Memory verse trainer | todo | Exists: lib/memory/memory_screen.dart, web/src/lib/Memory.svelte |
@@ -29,7 +29,7 @@ Status: todo, doing, done (with commit), blocked (with why).
 | 7 | Sharable sermons | todo | Share store: web/worker/shares.ts |
 | 8 | Daily devotionals (our own, ODB link only) | todo | |
 | 9 | Character profiles | todo | |
-| 10 | Siege lite (offline Siege) | todo | Means: past Siege answers and sermon plans/notes cached so they open without signal, app and website |
+| 10 | Siege lite (offline Siege) | todo | Owner: "an offline version of Siege". Two parts: (a) lite, no extra download: answer from on-device data (meaning search lib/data/meaning.dart, topics, study notes, word studies) and keep past answers and sermon plans readable offline; (b) owner WANTS the optional "Download offline Siege" (a small on-device model, about 0.4 to 2 GB, opt-in, app only; verses still looked up on the phone). |
 | 11 | Study path builder | todo | Paths exist: lib/study/paths_screen.dart, web/src/lib/Paths.svelte |
 | 12 | Small group guide generator | todo | Siege sermon planner already has a "small group" audience |
 | 13 | Accessibility mode (dyslexic, screen reader) | todo | Atkinson Hyperlegible already in assets/fonts |
@@ -40,11 +40,10 @@ Status: todo, doing, done (with commit), blocked (with why).
 | 18 | Public study | todo | |
 | 19 | Group study rooms with group chat | todo | Rooms (Durable Object, web/worker/room.ts) and group plans (web/worker/groups.ts) exist |
 | 20 | Accounts sync everywhere | todo | Accounts and sync exist (notes/ACCOUNTS_DESIGN.md) |
-| 21 | Animated map | blocked | Asked owner what "Astra 6.3" is. Atlas in motion exists in the app (lib/study/atlas_screen.dart) |
+| 21 | Animated map | todo | Owner said "Astra" is GPT Astra 6.3 (another AI); we cannot run it, so build the map in our own code; owner may send visuals made there. Atlas in motion exists in the app (lib/study/atlas_screen.dart) |
 
 ## Current step
-Doing 1, follow-up chips: Siege suggests two or three next questions after each answer, shown as tap-to-ask chips (website and app).
+Doing 2, reading streaks: days in a row with reading, shown on Today and You (website and app), with a best streak.
 
 ## Open questions for the owner
-- What is "Astra 6.3"?
 - Which donation service?

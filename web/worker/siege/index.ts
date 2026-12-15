@@ -13,6 +13,7 @@
 //
 // Nothing a person asks is stored: the conversation is kept on their device
 // and sent with each question. Only daily counts are kept, for fair use.
+import { splitNext } from './next';
 import { books, type Book, type Db } from './tools';
 import { plan, researchNote, runThreads } from './threads';
 import { runLoop, Resting, type AiBinding, type Message } from './model';
@@ -276,7 +277,8 @@ export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits
       return;
     }
     await send('status', { text: 'Checking every verse…', values: {} });
-    const checked = check(result.text, list, seen, await lastVerses(result.text, list, bible), words);
+    const { text: answer, next } = splitNext(result.text);
+    const checked = check(answer, list, seen, await lastVerses(answer, list, bible), words);
     // The answer goes out in pieces, so it appears as it is read.
     for (const piece of checked.text.match(/[\s\S]{1,160}(?:\s|$)/g) ?? [checked.text]) await send('delta', { text: piece });
     await send('done', {
@@ -285,6 +287,7 @@ export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits
       credits: [...credits],
       left: await allowance(db, who, !!u, now),
       proposals,
+      next,
     });
     if (checked.dropped || checked.swapped || checked.removed)
       console.log('siege check', { dropped: checked.dropped, swapped: checked.swapped, removed: checked.removed, models });

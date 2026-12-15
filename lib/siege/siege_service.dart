@@ -15,6 +15,12 @@ import '../i18n/i18n.dart';
 import '../settings.dart';
 
 /// One thing said in a conversation.
+/// Up to three suggested questions from a Siege answer.
+List<String> nextQuestions(Object? json) => [
+  for (final q in json is List ? json : const [])
+    if (q is String && q.trim().isNotEmpty) q.trim(),
+].take(3).toList();
+
 class Said {
   Said({
     required this.role,
@@ -24,6 +30,7 @@ class Said {
     this.crisis = false,
     this.sermon = false,
     List<Proposal>? proposals,
+    this.next = const [],
   }) : proposals = proposals ?? [];
 
   final String role;
@@ -40,6 +47,9 @@ class Said {
   /// Facts Siege asked to remember: kept only if the person taps Keep.
   final List<Proposal> proposals;
 
+  /// Questions Siege suggests asking next, shown as buttons under the answer.
+  final List<String> next;
+
   bool get mine => role == 'user';
 
   Map<String, Object?> toJson() => {
@@ -50,6 +60,7 @@ class Said {
     if (crisis) 'crisis': true,
     if (sermon) 'sermon': true,
     if (proposals.isNotEmpty) 'proposals': [for (final p in proposals) p.toJson()],
+    if (next.isNotEmpty) 'next': next,
   };
 
   static Said? fromJson(Object? json) {
@@ -66,6 +77,7 @@ class Said {
       crisis: json['crisis'] == true,
       sermon: json['sermon'] == true,
       proposals: [for (final p in json['proposals'] is List ? json['proposals'] as List : const []) ?Proposal.fromJson(p)],
+      next: nextQuestions(json['next']),
     );
   }
 }
@@ -510,6 +522,7 @@ class Siege extends ChangeNotifier {
               credits: [for (final x in (e['credits'] as List?) ?? const []) if (x is String) x],
               crisis: gotCrisis,
               proposals: [for (final p in (e['proposals'] as List?) ?? const []) ?Proposal.fromJson(p)],
+              next: nextQuestions(e['next']),
             ));
             left = _allowance(e['left']) ?? left;
             _keep();

@@ -227,6 +227,13 @@
                   </div>
                 {/each}
                 {#if s.credits?.length}<p class="credits">{s.credits.join(' · ')}</p>{/if}
+                {#if s.next?.length && i === conversation.said.length - 1 && !siege.busy}
+                  <div class="next" role="group" aria-label={t('Ask next')}>
+                    {#each s.next as q, k (q)}
+                      <button style="--k:{k}" onclick={() => send(q)}><span>{q}</span><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6" /></svg></button>
+                    {/each}
+                  </div>
+                {/if}
                 <div class="after">
                   <button onclick={() => copy(s, i)}>{copied === i ? t('Copied') : t('Copy')}</button>
                   {#if i === conversation.said.length - 1 && !siege.busy && siege.unlocked}<button onclick={() => send(t('Please go deeper.'), 'deeper')}>{t('Go deeper')}</button>{/if}
@@ -317,6 +324,15 @@
   .partial p { margin: 0 0 0.7em; }
   .chip { display: inline; padding: 0 0.45em; margin: 0 0.05em; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--accent); font-family: var(--ui-font); font-size: 0.85em; line-height: 1.5; white-space: nowrap; cursor: pointer; }
   .credits { font-family: var(--ui-font); font-size: 0.78rem; color: var(--muted); }
+  .next { display: flex; flex-direction: column; align-items: flex-start; gap: var(--space-2); margin: var(--space-2) 0 var(--space-3); }
+  .next button { display: inline-flex; align-items: center; gap: 0.6em; max-width: 100%; min-height: 44px; padding: 0.5em 0.9em 0.5em 1.05em; border-radius: 22px; border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent); background: linear-gradient(100deg, color-mix(in srgb, var(--accent) 16%, transparent), color-mix(in srgb, var(--accent) 4%, transparent)); color: var(--text); font: inherit; font-family: var(--ui-font); font-size: 0.92rem; line-height: 1.3; text-align: left; cursor: pointer; box-shadow: 0 0 0 0 color-mix(in srgb, var(--accent) 0%, transparent); transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1), border-color 160ms, box-shadow 220ms; animation: nextIn 420ms cubic-bezier(0.23, 1, 0.32, 1) both; animation-delay: calc(var(--k) * 70ms - var(--k) * var(--k) * 10ms); }
+  .next button:first-child { border-color: var(--accent); }
+  .next button svg { flex: none; fill: none; stroke: var(--accent); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; transition: transform 200ms cubic-bezier(0.23, 1, 0.32, 1); }
+  @media (hover: hover) { .next button:hover { border-color: var(--accent); box-shadow: 0 6px 24px -10px color-mix(in srgb, var(--accent) 70%, transparent); } .next button:hover svg { transform: translateX(3px); } }
+  .next button:active { transform: scale(0.97); }
+  .next button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  @keyframes nextIn { from { opacity: 0; transform: translateY(10px) scale(0.96); } }
+  @media (prefers-reduced-motion: reduce) { .next button { animation: none; transition: none; } }
   .after { display: flex; gap: var(--space-2); }
   .after button { min-height: 36px; padding: 0 var(--space-3); border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--muted); font: inherit; font-family: var(--ui-font); font-size: 0.85rem; cursor: pointer; }
   .after button:hover { color: var(--text); }

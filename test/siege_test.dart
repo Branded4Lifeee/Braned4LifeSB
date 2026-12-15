@@ -46,6 +46,15 @@ Future<Settings> freshSettings() async {
 }
 
 void main() {
+  test('suggested next questions are kept with the answer', () {
+    expect(nextQuestions(['What is faith?', ' ', 3, 'Why?', 'How?', 'More?']), ['What is faith?', 'Why?', 'How?']);
+    expect(nextQuestions(null), isEmpty);
+    final said = Said(role: 'assistant', content: 'Grace.', at: 1, next: const ['What is faith?']);
+    expect(Said.fromJson(said.toJson())!.next, ['What is faith?']);
+    expect(Said.fromJson({'role': 'assistant', 'content': 'Old answer', 'at': 2})!.next, isEmpty);
+  });
+
+
   group('answers read like the website', () {
     test('paragraphs, items, headings, chips and quotes', () {
       final blocks = blocksOf(

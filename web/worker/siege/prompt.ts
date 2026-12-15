@@ -54,7 +54,9 @@ HOW TO WORK
 - When you need more, ask for every lookup you need in the same turn; they all run at the same time. Usually one more turn of lookups is enough. Then answer.
 
 LENGTH
-About 120 to 250 words unless the request says to go deeper, then up to about 600. End with one short line inviting a follow-up only when it helps.`;
+About 120 to 250 words unless the request says to go deeper, then up to about 600. Do not end with a question inviting a follow-up; instead, after the answer, add one last line of exactly this shape:
+NEXT: first question | second question | third question
+Two or three short questions (under 60 characters each) the person would naturally ask next, written as they would type them, in the answer's language, each one a real next step from this answer. The app shows them as buttons and hides this line.`;
 }
 
 export interface Settings {

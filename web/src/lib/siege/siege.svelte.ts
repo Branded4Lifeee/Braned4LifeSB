@@ -17,6 +17,8 @@ export interface Said {
   crisis?: boolean;
   /** Facts Siege asked to remember: kept only if the person taps Keep. */
   proposals?: { id: string; text: string; state?: 'kept' | 'dropped' }[];
+  /** Questions Siege suggests asking next, shown as buttons under the answer. */
+  next?: string[];
   at: number;
 }
 
@@ -366,7 +368,7 @@ export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
         siege.status = null;
         siege.partial += String(ev.text ?? '');
       } else if (ev.type === 'done') {
-        c.said.push({ role: 'assistant', content: String(ev.text ?? siege.partial), refs: ev.refs ?? [], credits: ev.credits ?? [], crisis, proposals: ev.proposals?.length ? ev.proposals : undefined, at: Date.now() });
+        c.said.push({ role: 'assistant', content: String(ev.text ?? siege.partial), refs: ev.refs ?? [], credits: ev.credits ?? [], crisis, proposals: ev.proposals?.length ? ev.proposals : undefined, next: Array.isArray(ev.next) && ev.next.length ? ev.next.filter((q: unknown) => typeof q === 'string').slice(0, 3) : undefined, at: Date.now() });
         if (ev.left) siege.left = ev.left;
         keep();
         pushConversation(c);

@@ -86,3 +86,7 @@ lib/siege/siege_service.dart).
 
 The owner's rule: Siege is "an AI trained on the Bible". User-facing text and
 the system prompt never mention models or model names.
+
+## Follow-up chips (2026-12-15)
+
+The system prompt asks Siege to end each answer with one line `NEXT: question | question | question`. `web/worker/siege/next.ts` (`splitNext`) cuts that line off before the verse check, so nobody sees it, and the `done` event carries the questions as `next` (up to three). The website (`Said.next` in siege.svelte.ts, `.next` buttons in Siege.svelte) and the app (`Said.next`, `nextQuestions`, `NextQuestions` in lib/siege/siege_screen.dart) keep them with the answer and show them under the newest answer only; a tap asks that question. Older answers and older app builds simply have none. Sermon plans have no follow-ups. Test: web/tests/siege-next.test.ts, test/siege_test.dart.

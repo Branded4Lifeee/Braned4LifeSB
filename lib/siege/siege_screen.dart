@@ -401,6 +401,8 @@ class _SiegeScreenState extends State<SiegeScreen> {
                                 SiegeAnswer(text: s.content, bible: bible, onGo: _go),
                                 for (final p in s.proposals) _KeepCard(siege: siege, said: s, proposal: p),
                                 if (s.credits.isNotEmpty) Text(s.credits.join(' · '), style: theme.textTheme.bodySmall),
+                                if (s.next.isNotEmpty && i == c.said.length - 1 && !siege.busy)
+                                  NextQuestions(key: ValueKey(s.at), questions: s.next, onAsk: (q) => _send(q)),
                                 Wrap(
                                   spacing: 8,
                                   children: [
@@ -950,6 +952,105 @@ class _SiegeSettingsScreenState extends State<SiegeSettingsScreen> {
                   : t('What you ask is sent to answer it and is not stored on the server. Only a count of questions is kept, for fair use.'),
               style: theme.textTheme.bodySmall,
             ),
+          ],
+        ),
+      ),
+    );
+  }
+}
+
+/// The questions Siege suggests asking next: gold-edged buttons that rise in
+/// one after another when the answer lands, and ask the question when tapped.
+class NextQuestions extends StatefulWidget {
+  const NextQuestions({super.key, required this.questions, required this.onAsk});
+
+  final List<String> questions;
+  final void Function(String question) onAsk;
+
+  @override
+  State<NextQuestions> createState() => _NextQuestionsState();
+}
+
+class _NextQuestionsState extends State<NextQuestions> with SingleTickerProviderStateMixin {
+  late final AnimationController _in = AnimationController(vsync: this, duration: const Duration(milliseconds: 560));
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    if (MediaQuery.maybeDisableAnimationsOf(context) ?? false) {
+      _in.value = 1;
+    } else if (!_in.isAnimating && _in.value == 0) {
+      _in.forward();
+    }
+  }
+
+  @override
+  void dispose() {
+    _in.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final gold = theme.colorScheme.primary;
+    // Steps that shrink as the group goes on, so it reads as one wave.
+    const starts = [0.0, 0.14, 0.24];
+    return Semantics(
+      container: true,
+      label: t('Ask next'),
+      child: Padding(
+        padding: const EdgeInsets.only(top: 8, bottom: 12),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            for (final (k, q) in widget.questions.indexed)
+              Padding(
+                padding: const EdgeInsets.only(bottom: 8),
+                child: AnimatedBuilder(
+                  animation: _in,
+                  builder: (context, child) {
+                    final v = Curves.easeOutQuint.transform(
+                      ((_in.value - starts[k.clamp(0, 2)]) / 0.75).clamp(0.0, 1.0),
+                    );
+                    return Opacity(
+                      opacity: v,
+                      child: Transform.translate(
+                        offset: Offset(0, 10 * (1 - v)),
+                        child: Transform.scale(scale: 0.96 + 0.04 * v, alignment: Alignment.centerLeft, child: child),
+                      ),
+                    );
+                  },
+                  child: Material(
+                    color: Colors.transparent,
+                    child: Ink(
+                      decoration: BoxDecoration(
+                        borderRadius: BorderRadius.circular(22),
+                        border: Border.all(color: gold.withValues(alpha: k == 0 ? 1 : 0.55)),
+                        gradient: LinearGradient(colors: [gold.withValues(alpha: 0.16), gold.withValues(alpha: 0.04)]),
+                      ),
+                      child: InkWell(
+                        borderRadius: BorderRadius.circular(22),
+                        onTap: () => widget.onAsk(q),
+                        child: ConstrainedBox(
+                          constraints: const BoxConstraints(minHeight: 44),
+                          child: Padding(
+                            padding: const EdgeInsets.fromLTRB(16, 10, 12, 10),
+                            child: Row(
+                              mainAxisSize: MainAxisSize.min,
+                              children: [
+                                Flexible(child: Text(q, style: theme.textTheme.bodyMedium)),
+                                const SizedBox(width: 10),
+                                Icon(Icons.arrow_forward, size: 16, color: gold),
+                              ],
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+                ),
+              ),
           ],
         ),
       ),
