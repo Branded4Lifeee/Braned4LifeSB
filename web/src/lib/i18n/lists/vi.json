@@ -1028,7 +1028,6 @@
  "Your account was deleted.": "Tài khoản của bạn đã bị xóa.",
  "Delete my account": "Xóa tài khoản của tôi",
  "Accounts are not ready yet.": "Tài khoản chưa sẵn sàng.",
- "Optional. Everything on this site works without one. An account gives you a name to use with other readers, for groups and messages. Your notes are never part of it.": "Không bắt buộc. Mọi thứ trên trang này đều dùng được mà không cần tài khoản. Tài khoản cho bạn một cái tên để dùng với những người đọc khác, trong nhóm và tin nhắn. Ghi chú của bạn không bao giờ thuộc về tài khoản.",
  "This browser cannot use passkeys, so it cannot sign in.": "Trình duyệt này không dùng được khóa truy cập nên không thể đăng nhập.",
  "Shown to people in the same groups. It can be a first name or a nickname.": "Hiển thị cho những người trong cùng nhóm. Có thể là tên gọi hoặc biệt danh.",
  "I am 13 or older": "Tôi từ 13 tuổi trở lên",
@@ -1056,5 +1055,15 @@
  "That is not a study link, code or file. Check it was copied whole.": "Đây không phải là liên kết, mã hay tệp bài học. Hãy kiểm tra đã sao chép đủ chưa.",
  "Paste a branded4life.net link, or an older study code or file, from the app or this site: a reading list, notes or a plan.": "Dán một liên kết branded4life.net, hoặc mã hay tệp bài học cũ hơn, từ ứng dụng hoặc trang này: một danh sách đọc, ghi chú hoặc một kế hoạch.",
  "Link or study code": "Liên kết hoặc mã bài học",
- "Open it in the Android app": "Mở trong ứng dụng Android"
+ "Open it in the Android app": "Mở trong ứng dụng Android",
+ "Sync": "Đồng bộ",
+ "Checking sync…": "Đang kiểm tra đồng bộ…",
+ "Your notes sync by themselves on every device where you sign in. They are locked so only your devices can read them.": "Ghi chú của bạn tự đồng bộ trên mọi thiết bị bạn đăng nhập. Chúng được mã hóa để chỉ thiết bị của bạn đọc được.",
+ "Sync your notes with this account, and they follow you to every device where you sign in. They are locked so only your devices can read them.": "Đồng bộ ghi chú với tài khoản này, và chúng sẽ theo bạn đến mọi thiết bị bạn đăng nhập. Chúng được mã hóa để chỉ thiết bị của bạn đọc được.",
+ "Sync is on for this account.": "Đồng bộ đã bật cho tài khoản này.",
+ "Sync my notes with this account": "Đồng bộ ghi chú của tôi với tài khoản này",
+ "This account already syncs from another device. Open it here with your passkey, or type the sync code from that device once.": "Tài khoản này đã đồng bộ từ một thiết bị khác. Hãy mở ở đây bằng khóa truy cập, hoặc nhập mã đồng bộ của thiết bị đó một lần.",
+ "Open with my passkey": "Mở bằng khóa truy cập của tôi",
+ "This passkey cannot carry sync. Type the sync code on each device instead, or add a passkey from another phone or computer.": "Khóa truy cập này không mang được đồng bộ. Hãy nhập mã đồng bộ trên từng thiết bị, hoặc thêm khóa truy cập từ điện thoại hoặc máy tính khác.",
+ "Optional. Everything on this site works without one. An account keeps your notes in sync on every device where you sign in, locked so only your devices can read them, and gives you a name to use with other readers.": "Không bắt buộc. Mọi thứ trên trang này đều dùng được mà không cần tài khoản. Tài khoản giữ ghi chú của bạn đồng bộ trên mọi thiết bị bạn đăng nhập, được mã hóa để chỉ thiết bị của bạn đọc được, và cho bạn một cái tên để dùng với những người đọc khác."
 }
