@@ -5,6 +5,7 @@ import '../data/bible_repository.dart';
 import '../data/user_data.dart';
 import '../device/device.dart';
 import '../lists/lists_screen.dart';
+import '../siege/siege_screen.dart';
 import 'verse_picture.dart';
 import '../i18n/i18n.dart';
 
@@ -182,6 +183,15 @@ class MarkBar extends StatelessWidget {
                   }
                 },
               ),
+              if (SiegeHooks.bible case final bible?)
+                AskSiegeButton(
+                  from: (
+                    ref:
+                        '${bible.book(passage.book).code}.${passage.chapter}'
+                        '${passage.verse == null ? '' : '.${passage.verse}'}',
+                    name: quote.split('\n— ').last,
+                  ),
+                ),
               if (device != null)
                 IconButton(
                   tooltip: t('Copy verse'),
