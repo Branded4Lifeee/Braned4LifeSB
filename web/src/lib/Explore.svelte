@@ -94,11 +94,64 @@
     },
   ];
 
+  // A line icon for each page a room opens to (24 by 24, drawn with strokes).
+  const ICON: Record<string, string> = {
+    guides: 'M4 5h7a2 2 0 0 1 2 2v12a2 2 0 0 0-2-2H4z M20 5h-7 M20 5v12h-7',
+    compare: 'M4 5h6v14H4z M14 5h6v14h-6z',
+    retold: 'M4 12a8 8 0 0 1 14-5.3 M20 4v4h-4 M20 12a8 8 0 0 1-14 5.3 M4 20v-4h4',
+    quotes: 'M7 7h4v4c0 3-1.5 5-4 6 M15 7h4v4c0 3-1.5 5-4 6',
+    variants: 'M6 4h9l4 4v12H6z M9 12h7 M9 16h4 M15 4v4h4',
+    dictionary: 'M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z M5 18a2 2 0 0 1 2-2h12 M9 8h6',
+    topics: 'M4 7h16 M4 12h16 M4 17h10',
+    articles: 'M5 4h14v16H5z M8 8h8 M8 12h8 M8 16h5',
+    kinds: 'M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M13 13h7v7h-7z',
+    connect: 'M6 6a2 2 0 1 0 0 .1 M18 18a2 2 0 1 0 0 .1 M18 6a2 2 0 1 0 0 .1 M7.5 7.5l9 9 M8 6h8',
+    packs: 'M4 8l8-4 8 4-8 4z M4 12l8 4 8-4 M4 16l8 4 8-4',
+    plans: 'M5 5h14v15H5z M5 9h14 M9 3v4 M15 3v4 M8 13h3 M8 16h6',
+    paths: 'M5 19c4 0 3-6 7-6s3-6 7-6 M5 19a1.5 1.5 0 1 0 0 .1 M19 7a1.5 1.5 0 1 0 0 .1',
+    memory: 'M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z',
+    learn: 'M3 9l9-5 9 5-9 5z M7 11v5c3 2 7 2 10 0v-5',
+    aramaic: 'M4 6h16 M4 12h10 M4 18h16 M18 9l2 3-2 3',
+    maps: 'M3 6l6-2 6 2 6-2v14l-6 2-6-2-6 2z M9 4v14 M15 6v14',
+    timeline: 'M4 12h16 M7 8v8 M12 6v12 M17 9v6',
+    charts: 'M12 4v4 M12 8l-6 5 M12 8l6 5 M6 13v4 M18 13v4 M4 17h4 M16 17h4',
+    connections: 'M3 18c3-10 15-10 18 0 M7 18c2-5 8-5 10 0',
+    glance: 'M4 4h4v4H4z M10 4h4v4h-4z M16 4h4v4h-4z M4 10h4v4H4z M10 10h4v4h-4z M4 16h4v4H4z',
+    prayer: 'M12 3v6 M9 6h6 M6 21V11l6-3 6 3v10',
+    prayerbook: 'M6 3h11a1 1 0 0 1 1 1v16a1 1 0 0 1-1 1H6a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2z M11 7v6 M9 9h4',
+    light: 'M12 3v3 M12 18v3 M3 12h3 M18 12h3 M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z',
+    feasts: 'M5 5h14v15H5z M5 9h14 M12 12l1.2 2.4 2.6.4-1.9 1.8.5 2.6-2.4-1.3-2.4 1.3.5-2.6-1.9-1.8 2.6-.4z',
+    guide: 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M8.5 14.5c1.8 2 5.2 2 7 0 M9 10h.01 M15 10h.01',
+    radio: 'M4 9h16v11H4z M7 9l10-5 M15 14a2 2 0 1 0 0 .1 M7 13h4 M7 16h4',
+  };
+
   const shown = (v: string) => !(v === 'radio' && uk) && !(v === 'light' && held.includes('kjv'));
   const room = $derived(ROOMS.find((r) => r.key === opened && r.groups));
 </script>
 
-{#if room}
+{#if room && newLook}
+  <div class="pg room">
+    <header class="banner" style="--art: url({at(`data/art/hero/${room.art}.webp`)})">
+      <button class="back" onclick={() => onopen(null)}>
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{t('Explore')}
+      </button>
+      <h1>{t(room.title)}</h1>
+      <p>{t(room.under)}</p>
+    </header>
+    {#each room.groups ?? [] as [label, items], g (g)}
+      {#if label}<h2 class="group">{t(label)}</h2>{/if}
+      <nav class="cards" aria-label={t(label || room.title)}>
+        {#each items.filter(([v]) => shown(v)) as [view, title, under], i (view)}
+          <button class="card" style="--i: {i + g * 3}" onclick={() => open(view)}>
+            <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d={ICON[view] ?? 'M12 5v14 M5 12h14'} /></svg></span>
+            <strong>{t(title)}</strong>
+            <span class="under">{t(under)}</span>
+          </button>
+        {/each}
+      </nav>
+    {/each}
+  </div>
+{:else if room}
   <div class="pg">
     <button class="back" onclick={() => onopen(null)}>
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{t('Explore')}
@@ -379,6 +432,117 @@
     :global(html[data-look='new']) .tile::after,
     :global(html[data-look='new']) .tile img,
     :global(html[data-look='new']) .pg > h1 {
+      animation: none;
+    }
+  }
+  /* New look: a room opens under its own picture, and its pages are cards
+     with an icon each, two to a row, instead of a plain list. */
+  .room .banner {
+    position: relative;
+    display: grid;
+    align-content: end;
+    gap: var(--space-1);
+    min-height: 260px;
+    margin: calc(-1 * var(--space-5)) calc(-1 * var(--space-5)) var(--space-4);
+    padding: var(--space-5);
+    background:
+      linear-gradient(to top, var(--base) 6%, color-mix(in srgb, var(--base) 55%, transparent) 55%, color-mix(in srgb, var(--base) 25%, transparent)),
+      var(--art) 50% 30% / cover;
+  }
+  .room .banner .back {
+    position: absolute;
+    top: var(--space-3);
+    left: var(--space-4);
+    padding: 0 var(--space-3);
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--base) 70%, transparent);
+    color: var(--text);
+  }
+  .room .banner h1 {
+    margin: 0;
+  }
+  .room .banner p {
+    margin: 0;
+    color: color-mix(in srgb, var(--text) 78%, var(--muted));
+  }
+  .room .group {
+    margin-top: var(--space-6);
+  }
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-3);
+    margin-top: var(--space-3);
+  }
+  .card {
+    display: grid;
+    align-content: start;
+    gap: 6px;
+    min-height: 150px;
+    padding: var(--space-4);
+    border-radius: var(--radius-lg);
+    border: 1px solid color-mix(in srgb, var(--accent) 16%, var(--line));
+    background: linear-gradient(180deg, color-mix(in srgb, var(--accent) 6%, var(--surface)), var(--surface));
+    box-shadow: var(--elev-1);
+    color: var(--text);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition:
+      border-color 200ms ease,
+      transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+    animation: card-in 420ms cubic-bezier(0.23, 1, 0.32, 1) backwards;
+    animation-delay: calc(min(var(--i), 8) * 40ms);
+  }
+  .card:active {
+    transform: scale(0.97);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .card:hover {
+      border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+    }
+  }
+  .card .ico {
+    display: grid;
+    place-items: center;
+    width: 42px;
+    height: 42px;
+    margin-bottom: var(--space-2);
+    border-radius: 12px;
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
+    color: var(--accent);
+  }
+  .card .ico svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.6;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .card strong {
+    font-family: var(--reading-font);
+    font-weight: 500;
+    font-size: 1.08rem;
+    line-height: 1.2;
+  }
+  .card .under {
+    color: var(--muted);
+    font-size: 0.86rem;
+    line-height: 1.35;
+  }
+  @keyframes card-in {
+    from {
+      opacity: 0;
+      transform: translateY(12px);
+    }
+  }
+  @media (min-width: 720px) {
+    .cards {
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .card {
       animation: none;
     }
   }

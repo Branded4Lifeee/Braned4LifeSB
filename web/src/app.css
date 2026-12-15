@@ -168,6 +168,12 @@ html[data-look='new'] .pg h1::before { content: ''; position: absolute; left: -1
 @keyframes title-in { from { opacity: 0; transform: translateY(0.35em); } }
 @media (prefers-reduced-motion: reduce) { html[data-look='new'] .pg h1 { animation: none; } }
 
+/* New look: plain lists of pages become one rounded card each, with hairlines
+   between rows, like the grouped menus of a phone's settings. */
+html[data-look='new'] .pg nav:has(> .row) { border-radius: var(--radius-lg); border: 1px solid color-mix(in srgb, var(--accent) 14%, var(--line)); background: var(--surface); box-shadow: var(--elev-1); overflow: hidden; margin-top: var(--space-2); }
+html[data-look='new'] .pg nav > .row { margin-inline: 0; width: 100%; border-radius: 0; padding-inline: var(--space-4); }
+html[data-look='new'] .pg nav > .row:last-child { border-bottom: none; }
+
 @media print {
   header.bar, nav.dock, .dock-fade, .skip, .listenbar { display: none !important; }
   body, html { background: #fff !important; color: #000 !important; }

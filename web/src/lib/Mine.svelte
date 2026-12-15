@@ -1079,4 +1079,26 @@
     font-variant-numeric: tabular-nums;
     color: var(--accent);
   }
+  /* New look: the menus here are grouped cards, not bare lists. */
+  :global(html[data-look='new']) .more {
+    border-radius: var(--radius-lg);
+    border: 1px solid color-mix(in srgb, var(--accent) 14%, var(--line));
+    background: var(--surface);
+    box-shadow: var(--elev-1);
+    overflow: hidden;
+    margin-top: var(--space-3);
+  }
+  :global(html[data-look='new']) .more button {
+    padding: var(--space-4) 40px var(--space-4) var(--space-4);
+    transition: background-color 200ms ease;
+  }
+  :global(html[data-look='new']) .more button:last-child {
+    border-bottom: none;
+  }
+  :global(html[data-look='new']) .more button::after {
+    right: 18px;
+  }
+  :global(html[data-look='new']) .more button:active {
+    background: color-mix(in srgb, var(--accent) 10%, transparent);
+  }
 </style>

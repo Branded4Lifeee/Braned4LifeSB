@@ -2292,15 +2292,15 @@
     "semantic_hash": ""
   },
   "web/src/App.svelte": {
-    "mtime": 1797372027.4274032,
-    "seen": 1797372080.3509924,
-    "ast_hash": "81167af31ed9136df701429202cd2bc0",
+    "mtime": 1797372626.722388,
+    "seen": 1797372821.1642816,
+    "ast_hash": "a5437266e6ae5663cca612dc47b12290",
     "semantic_hash": ""
   },
   "web/src/app.css": {
-    "mtime": 1797371862.6240728,
-    "seen": 1797372080.3509948,
-    "ast_hash": "4ef97f7907d7db08785fae9c01a53cea",
+    "mtime": 1797372755.3458414,
+    "seen": 1797372821.1642845,
+    "ast_hash": "9877d1729d95ecdf0af83437f4b45eab",
     "semantic_hash": ""
   },
   "web/src/lib/About.svelte": {
@@ -2328,9 +2328,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/Aurora.svelte": {
-    "mtime": 1797368942.1330428,
-    "seen": 1797369154.0373752,
-    "ast_hash": "7d33b3ff362265a96c04cb11d828f606",
+    "mtime": 1797372609.0964203,
+    "seen": 1797372821.1644158,
+    "ast_hash": "f2756eff8f9bcbc70ac06deac577ae7b",
     "semantic_hash": ""
   },
   "web/src/lib/BackupNudge.svelte": {
@@ -2358,9 +2358,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/Explore.svelte": {
-    "mtime": 1797369010.8364487,
-    "seen": 1797369154.037487,
-    "ast_hash": "f69353987cc4d4027ff7b18f4fe8020f",
+    "mtime": 1797372755.3450804,
+    "seen": 1797372821.1645122,
+    "ast_hash": "db6a67687f8dc159c23d5e2337553d4c",
     "semantic_hash": ""
   },
   "web/src/lib/Feasts.svelte": {
@@ -2412,9 +2412,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/Mine.svelte": {
-    "mtime": 1797372027.4306135,
-    "seen": 1797372080.3513823,
-    "ast_hash": "392769844d6eeb0481d38321691771c7",
+    "mtime": 1797372755.3471143,
+    "seen": 1797372821.164747,
+    "ast_hash": "11c6b6d3efab23713e87bf3397039a41",
     "semantic_hash": ""
   },
   "web/src/lib/Notebook.svelte": {
@@ -2478,9 +2478,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/Reader.svelte": {
-    "mtime": 1797372027.4298098,
-    "seen": 1797372080.3515844,
-    "ast_hash": "aaaf8df98d959abf2c24f51713ea5397",
+    "mtime": 1797372609.1005008,
+    "seen": 1797372821.164961,
+    "ast_hash": "398f10b096993dfc469efd3eddcb2c46",
     "semantic_hash": ""
   },
   "web/src/lib/Recap.svelte": {
@@ -2514,9 +2514,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/Sheet.svelte": {
-    "mtime": 1797372027.4302018,
-    "seen": 1797372080.3516817,
-    "ast_hash": "79da6279de6c4ed12df1df25370a08f8",
+    "mtime": 1797372609.098312,
+    "seen": 1797372821.1650667,
+    "ast_hash": "60ac722dec7e6d942b2aa7db03dc762a",
     "semantic_hash": ""
   },
   "web/src/lib/Studies.svelte": {
@@ -2538,9 +2538,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/Today.svelte": {
-    "mtime": 1797372027.4289768,
-    "seen": 1797372080.3517382,
-    "ast_hash": "f4efe35de471bbaf85b2f44b57c7dda3",
+    "mtime": 1797372609.0974538,
+    "seen": 1797372821.165133,
+    "ast_hash": "542dc6dacff887281c5ac0ba9d9fa011",
     "semantic_hash": ""
   },
   "web/src/lib/Together.svelte": {
@@ -3918,9 +3918,9 @@
     "semantic_hash": ""
   },
   "web/landing/index.html": {
-    "mtime": 1797371983.5596094,
-    "seen": 1797372080.3595755,
-    "ast_hash": "eeae70afb47351c9e0ffb395f397da27",
+    "mtime": 1797372632.3759615,
+    "seen": 1797372821.1742518,
+    "ast_hash": "d1af1b86194427ae269b0c155ca6a51a",
     "semantic_hash": ""
   },
   "web/landing/verse-widget.html": {
@@ -5802,9 +5802,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/Command.svelte": {
-    "mtime": 1797371862.6213117,
-    "seen": 1797372080.3511386,
-    "ast_hash": "48c7aa5902d87a6dfe67263c455d0c45",
+    "mtime": 1797372609.0988052,
+    "seen": 1797372821.1644628,
+    "ast_hash": "391174f84d89c675b0ce0676bbf78528",
     "semantic_hash": ""
   },
   "web/src/lib/menu.ts": {
@@ -5820,9 +5820,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/Embers.svelte": {
-    "mtime": 1797369087.9878767,
-    "seen": 1797369154.0374842,
-    "ast_hash": "a4776f208765c08707ae4b5536accf50",
+    "mtime": 1797372609.0960665,
+    "seen": 1797372821.1645105,
+    "ast_hash": "f305d28915fe8006df7ceba1acce0616",
     "semantic_hash": ""
   },
   "lib/ui/embers.dart": {
