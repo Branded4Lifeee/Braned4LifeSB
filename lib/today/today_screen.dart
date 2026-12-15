@@ -17,6 +17,8 @@ import '../memory/memory_screen.dart';
 import '../plans_screen.dart';
 import '../prayer/daily_prayer_screen.dart';
 import '../search_screen.dart';
+import '../siege/siege_screen.dart';
+import '../siege/siege_service.dart';
 import '../study/calendar_screen.dart';
 import '../settings.dart';
 import '../stories/picture_store.dart';
@@ -393,6 +395,12 @@ class TodayScreen extends StatelessWidget {
                       ),
                     ),
                   ),
+                  AskSiegeButton(
+                    from: (
+                      ref: '${repository.book(at.book).code}.${at.chapter}.${at.verse}',
+                      name: ref,
+                    ),
+                  ),
                   if (DeviceScope.of(context) case final device?)
                     IconButton(
                       tooltip: t('Share'),
@@ -440,6 +448,22 @@ class TodayScreen extends StatelessWidget {
           }),
           under: t('Where you left off'),
           onTap: onResume,
+        ),
+      );
+    }
+
+    if (Siege.current case final siege?) {
+      rows.add(
+        ListenableBuilder(
+          listenable: siege,
+          builder: (context, _) => !siege.on
+              ? const SizedBox.shrink()
+              : GalleryRow(
+                  leading: const Icon(Icons.forum_outlined),
+                  title: t('Ask Siege'),
+                  under: t('Questions about the Bible, and sermon plans'),
+                  onTap: () => askSiege(context),
+                ),
         ),
       );
     }

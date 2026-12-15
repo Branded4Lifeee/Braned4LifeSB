@@ -47,6 +47,8 @@ import 'update/update_views.dart';
 import 'update/updates.dart';
 import 'voice/audio.dart';
 import 'voice/car.dart';
+import 'siege/siege_screen.dart';
+import 'siege/siege_service.dart';
 import 'voice/listen_screen.dart';
 import 'voice/mini_player.dart';
 import 'voice/player.dart';
@@ -70,6 +72,7 @@ class Shell extends StatefulWidget {
     this.webPage,
     this.sync,
     this.account,
+    this.siege,
     this.showTour = false,
   });
 
@@ -101,6 +104,9 @@ class Shell extends StatefulWidget {
   /// The optional account; made here when null.
   final Account? account;
 
+  /// Siege, the Bible teacher; made here when null.
+  final Siege? siege;
+
   /// Whether to walk a newcomer through the app.
   final bool showTour;
 
@@ -127,6 +133,9 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
   /// The optional account; it asks nothing of the server until someone signs in.
   late final account =
       widget.account ?? Account(settings: widget.settings, sync: sync);
+
+  /// Siege asks the server only whether it is on until someone uses it.
+  late final siege = widget.siege ?? Siege(settings: widget.settings);
 
   /// Reading aloud carries on wherever the reader goes in the app.
   late final player = ReadingPlayer(
@@ -240,6 +249,9 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
   void initState() {
     super.initState();
     if (widget.showTour && !widget.settings.tourSeen) _tour = 0;
+    Siege.current = siege;
+    SiegeHooks.bible = widget.repository;
+    SiegeHooks.go = _read;
     WidgetsBinding.instance.addObserver(this);
     widget.settings.addListener(_syncWidgets);
     widget.userData.addListener(_syncWidgets);
@@ -256,6 +268,7 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
       _lookForUpdate();
       sync.start();
       account.load();
+      siege.loadStatus().catchError((_) {});
     });
   }
 
@@ -283,6 +296,12 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
     radio?.dispose();
     player.dispose();
     if (widget.account == null) account.dispose();
+    if (Siege.current == siege) {
+      Siege.current = null;
+      SiegeHooks.bible = null;
+      SiegeHooks.go = null;
+    }
+    if (widget.siege == null) siege.dispose();
     if (widget.sync == null) sync.dispose();
     super.dispose();
   }

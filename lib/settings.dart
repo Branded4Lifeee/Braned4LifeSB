@@ -149,6 +149,15 @@ class Settings extends ChangeNotifier {
 
   set sermons(String value) => _save(_store.setString('sermons', value));
 
+  /// Siege's conversations on this phone, as written by Siege.save
+  /// (lib/siege/siege_service.dart), and its settings.
+  String get siegeConversations => _store.getString('siege.conversations') ?? '';
+  set siegeConversations(String value) =>
+      _store.setString('siege.conversations', value);
+
+  String get siegeSettings => _store.getString('siege.settings') ?? '';
+  set siegeSettings(String value) => _store.setString('siege.settings', value);
+
   /// The edit key of a share link this phone made (lib/share/share_links.dart).
   String? shareKey(String id) => _store.getString('shareKey.$id');
 

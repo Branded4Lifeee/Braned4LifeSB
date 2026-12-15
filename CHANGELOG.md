@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.6.0 (2026-12-15)
+- Siege, the Bible teacher, as on the website: ask a question about the Bible and Siege answers with the verses it uses, each shown from the app's own Bible (tap one to read it in context). Open it from Ask Siege on Today, from the verse of the day, or from the Ask Siege button in any verse's bar, which starts with that verse. Go deeper asks for a longer answer.
+- Conversations: History lists your past conversations. Without an account they stay on your phone; signed in, they are kept in your account and open on the website and every phone where you sign in. Without an account you get 3 questions a day; signed in, 10.
+- Plan a sermon (signed in): give a topic or a passage, who will hear it and how long, and Siege drafts a full plan, with the passage, points, a gospel section, a closing prayer and small group questions. Save to sermon notes keeps it with your other sermon notes. Richer plan studies longer when the website offers it.
+- Siege can remember (signed in): it may ask to keep a short fact, such as your church role or what you are studying. Nothing is kept unless you tap Keep, and Siege settings shows and forgets what it remembers. Settings also hold your church tradition and how long answers should be.
 ## 1.5.0 (2026-12-15)
 - A cleaner layout, the same as the website: five places along the foot, Today, Bible, Explore, Together and You, with simple line icons.
 - Together: a new place for reading with others. Start or join reading with a friend, see the group plans you follow and how many are reading, start a group plan, and open the studies friends shared with you.
