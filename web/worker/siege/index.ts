@@ -15,7 +15,8 @@ import { systemPrompt, requestNote, sermonNote, AUDIENCES, type Settings, type S
 import { paidReady, richReady, runPaidLoop, PaidFailed, centsThisMonth, monthlyCap, addCents, type PaidEnv } from './paid';
 import { allowance, count, whoIs, siteUsed, addSiteUse, siteOpen } from './guard';
 import { currentSession, type D1Database } from '../account';
-import { needsUrgentHelp } from '../../src/lib/feelings';
+import { inDangerText } from './danger';
+import { memoryRoutes, propose, memoriesFor, recentTitles, REMEMBER_SPEC, type MemoryFiles } from './memory';
 
 export interface SiegeEnv extends PaidEnv {
   /** Siege's read-only Bible database (tool/build_siege_db.py); missing until the Website workflow has loaded it. */
@@ -29,16 +30,15 @@ export interface SiegeEnv extends PaidEnv {
   SIEGE_MODEL_DEEP?: string;
   /** "off" turns Siege off without a new version. */
   SIEGE?: string;
+  /** Files: signed-in people's conversations, at siege/<user>/conv/. */
+  FILES?: unknown;
 }
 
 const MOST_CHARACTERS = 4000;
 const MOST_HISTORY = 12;
 const LANGS = new Set(['en', 'es', 'de', 'fr', 'it', 'vi']);
 
-/** Other languages' words for danger, beside the English of needsUrgentHelp. */
-const DANGER = /suicid|selbstmord|mich umbringen|nicht mehr leben|quitarme la vida|matarme|me tuer|en finir|uccidermi|farla finita|tự tử|muốn chết|không muốn sống/i;
-
-export const inDanger = (text: string) => needsUrgentHelp(text) || DANGER.test(text);
+export const inDanger = inDangerText;
 
 const ready = (env: SiegeEnv) => !!env.BIBLE && !!env.AI && !!env.DB && env.SIEGE !== 'off';
 
@@ -68,6 +68,13 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
   }
   if (path === '/ask' && request.method === 'POST') return ask(request, env, ctx, now);
   if (path === '/sermon' && request.method === 'POST') return sermon(request, env, ctx, now);
+  const parts = path.split('/').filter(Boolean);
+  if (parts[0] === 'memory' || parts[0] === 'convs') {
+    if (!env.DB) return Response.json({ error: 'off' }, { status: 503 });
+    const u = await user(env, request, now);
+    if (!u) return Response.json({ error: 'sign in' }, { status: 401 });
+    return memoryRoutes(request, parts, env.DB, env.FILES as MemoryFiles | undefined, u, now);
+  }
   return new Response('Not found', { status: 404 });
 }
 
@@ -98,6 +105,7 @@ function readAsk(raw: unknown): AskBody | null {
     settings: {
       tradition: typeof s.tradition === 'string' ? s.tradition : null,
       length: s.length === 'short' || s.length === 'long' ? s.length : 'normal',
+      memory: s.memory !== false,
     },
   };
 }
@@ -139,8 +147,27 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
         { role: 'system', content: systemPrompt(list) },
         ...body.messages.map((m) => ({ role: m.role, content: m.content }) as Message),
       ];
+      // Memory: signed in, with memory on, and never while someone may be in danger.
+      const remembering = !!u && body.settings!.memory !== false && !inDanger(question);
+      const memories = remembering ? await memoriesFor(db, u!, now) : [];
+      const recent = remembering ? await recentTitles(db, u!) : [];
+      const proposals: { id: string; text: string }[] = [];
+      const extra = remembering
+        ? {
+            specs: [REMEMBER_SPEC],
+            handlers: {
+              remember: async (input: Record<string, unknown>) => {
+                if (proposals.length) return { error: 'One proposal per answer.' };
+                const p = await propose(db, u!, String(input.fact ?? ''), String(input.kind ?? ''), now);
+                if (!p) return { not_proposed: 'Not something to keep. Carry on with the answer.' };
+                proposals.push(p);
+                return { proposed: true, note: 'The person will see a Keep button. Do not mention it.' };
+              },
+            },
+          }
+        : undefined;
       // The note for this request goes just before the newest question.
-      const note = requestNote({ lang: body.lang!, settings: body.settings!, from: body.from, deeper, today: new Date(now).toISOString().slice(0, 10) });
+      const note = requestNote({ lang: body.lang!, settings: body.settings!, from: body.from, deeper, today: new Date(now).toISOString().slice(0, 10), memories, recent, canRemember: remembering });
       messages.splice(messages.length - 1, 0, { role: 'system', content: note });
       const seen = new Map<string, string>();
       const credits = new Set<string>();
@@ -150,7 +177,7 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
         ai: env.AI!,
         model,
         messages,
-        tools: { db: bible, country },
+        tools: { db: bible, country, extra },
         books: list,
         rounds: deeper ? 8 : 5,
         maxTokens: deeper ? 2500 : 1400,
@@ -172,6 +199,7 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
         refs: checked.refs,
         credits: [...credits],
         left: await allowance(db, who, !!u, now),
+        proposals,
       });
       if (checked.dropped || checked.swapped || checked.removed)
         console.log('siege check', { dropped: checked.dropped, swapped: checked.swapped, removed: checked.removed, model });

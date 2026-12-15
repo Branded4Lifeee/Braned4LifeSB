@@ -39,3 +39,10 @@ The Website workflow loads it into a D1 database named `branded-4-life-bible-<fi
 - Model: the paid service when its secrets are set and this month's spend is under the cap (`worker/siege/paid.ts`), otherwise the free models (the deeper one, then the everyday one). If the paid service fails or declines, the free models take over.
 - Secrets (GitHub > Settings > Secrets and variables > Actions; web.yml passes them to the Worker): `SIEGE_API_URL` (the service's messages endpoint), `SIEGE_API_KEY`, `SIEGE_API_HEADERS` (JSON of any other headers the service needs), `SIEGE_MODEL_SERMON`, `SIEGE_PRICE_SERMON` ("in,out" dollars per million tokens), `SIEGE_MONTHLY_CENTS` (cap; default 1000). Optional richer plans: `SIEGE_MODEL_SERMON_RICH` and `SIEGE_PRICE_SERMON_RICH`; when set, the planner offers a "Richer plan" box. Spend is counted per day in `siege_day.cents`.
 - Page: "Plan a sermon" in the Siege panel (`SermonPlanner.svelte`). "Save to sermon notes" saves it as an ordinary sermon note (plain text, verses written as references), so backups and sync carry it.
+
+## Step 4: memory
+
+- Signed in only, and only with "Let Siege remember things" on (Siege settings). Siege may call the `remember` tool once per answer; the fact is stored as pending (`siege_memory`, migration 0006) and the answer shows "Siege would like to remember: … Keep / No thanks". Nothing is kept without Keep. A server filter drops private topics, and nothing is proposed from a message where someone may be in danger. Pending facts are cleared after a week.
+- The 15 most recently used kept facts and the titles of the last 3 conversations go into the request note.
+- Conversations are saved to the account (`siege_conv` list, files at `siege/<user>/conv/<id>.json`, newest 100 kept) and pulled onto other devices; ones made before signing in are moved in.
+- Routes: `/api/siege/memory`, `/memory/<id>/keep|drop`, `/convs`, `/convs/<id>`. The account download includes Siege's data; deleting the account removes it.

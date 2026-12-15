@@ -1,7 +1,7 @@
 // Asking a model, with Siege's lookups as tools, until it answers. The models
 // run on Cloudflare Workers AI (the AI binding), in the shape of chat
 // completions: messages, tools as functions, tool_calls back.
-import { TOOL_SPECS, runTool, statusLine, type Book, type ToolContext } from './tools';
+import { specsFor, runTool, statusLine, type Book, type ToolContext } from './tools';
 
 export interface AiBinding {
   run(model: string, input: Record<string, unknown>): Promise<unknown>;
@@ -42,7 +42,6 @@ export const neurons = (model: string, tokensIn: number, tokensOut: number) => {
 /** The daily allowance is used up, or the service is unavailable: Siege rests. */
 export class Resting extends Error {}
 
-const FUNCTIONS = TOOL_SPECS.map((t) => ({ type: 'function', function: { name: t.name, description: t.description, parameters: t.input_schema } }));
 
 function parseArgs(raw: unknown): Record<string, unknown> {
   if (raw && typeof raw === 'object' && !Array.isArray(raw)) return raw as Record<string, unknown>;
@@ -106,6 +105,7 @@ export async function runLoop(o: {
   events: LoopEvents;
 }): Promise<LoopResult> {
   const messages = [...o.messages];
+  const functions = specsFor(o.tools).map((t) => ({ type: 'function', function: { name: t.name, description: t.description, parameters: t.input_schema } }));
   let used = 0;
   for (let round = 1; ; round++) {
     const last = round > o.rounds;
@@ -113,7 +113,7 @@ export async function runLoop(o: {
     try {
       out = await o.ai.run(o.model, {
         messages,
-        ...(last ? {} : { tools: FUNCTIONS }),
+        ...(last ? {} : { tools: functions }),
         max_tokens: o.maxTokens,
       });
     } catch (e) {
@@ -136,7 +136,7 @@ export async function runLoop(o: {
     });
     const results = await Promise.all(
       calls.map(async (c) => {
-        o.events.status(statusLine(c.name, c.input, o.books));
+        if (c.name !== 'remember') o.events.status(statusLine(c.name, c.input, o.books));
         const r = await runTool(o.tools, c.name, c.input);
         o.events.looked(c.name, r.result);
         return { id: c.id, content: JSON.stringify(r.result) };

@@ -8,7 +8,7 @@
 // The service speaks the messages shape: a system text, messages whose content
 // is a list of blocks, tools with an input_schema, and answers with text and
 // tool_use blocks; lookups go back as tool_result blocks.
-import { TOOL_SPECS, runTool, statusLine, type Book, type ToolContext } from './tools';
+import { specsFor, runTool, statusLine, type Book, type ToolContext } from './tools';
 import type { LoopEvents } from './model';
 import { today } from './guard';
 import type { D1Database } from '../account';
@@ -63,7 +63,6 @@ export class PaidFailed extends Error {}
 type Block = { type: string; [k: string]: unknown };
 type Msg = { role: 'user' | 'assistant'; content: string | Block[] };
 
-const TOOLS = TOOL_SPECS.map((t) => ({ name: t.name, description: t.description, input_schema: t.input_schema }));
 
 function headers(env: PaidEnv): Record<string, string> {
   let extra: Record<string, string> = {};
@@ -99,6 +98,7 @@ export async function runPaidLoop(o: {
   const rich = !!o.rich && richReady(o.env);
   const p = price(o.env, rich);
   const messages: Msg[] = o.messages.map((m) => ({ role: m.role, content: m.content }));
+  const tools = specsFor(o.tools).map((t) => ({ name: t.name, description: t.description, input_schema: t.input_schema }));
   let spent = 0;
   for (let round = 1; ; round++) {
     const last = round > o.rounds;
@@ -112,7 +112,7 @@ export async function runPaidLoop(o: {
           max_tokens: o.maxTokens,
           system: o.system,
           messages,
-          ...(last ? {} : { tools: TOOLS }),
+          ...(last ? {} : { tools }),
         }),
       });
     } catch (e) {
