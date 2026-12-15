@@ -35,7 +35,10 @@
   let pickBook = $state(false);
   let display = $state(false);
   let failed = $state(false);
-  let touring = $state((() => { try { return localStorage.getItem('b4l.tour') === 'again' || (!localStorage.getItem('b4l.toured') && !localStorage.getItem('b4l.settings')); } catch { return false; } })());
+  // The welcome tour waits while someone is reading the privacy notice, the
+  // terms or the credits, so a first visit to those pages shows the page.
+  const READING_ONLY = /^\/(privacy|terms|about)\/?$/;
+  let touring = $state((() => { try { return localStorage.getItem('b4l.tour') === 'again' || (!READING_ONLY.test(local(location.pathname)) && !localStorage.getItem('b4l.toured') && !localStorage.getItem('b4l.settings')); } catch { return false; } })());
   // A study sent as an old link: /mine#gecko-study:... (or any address with
   // that hash). A /s/ link to a list, notes or a plan comes here as #s=<id>.
   const sent = decodeURIComponent(location.hash.slice(1));
@@ -44,10 +47,10 @@
   const syncCode = sent.startsWith('sync=') ? sent.slice(5) : '';
   if (incoming) history.replaceState(null, '', at('settings'));
   if (syncCode) history.replaceState(null, '', at('settings/account'));
-  type View = 'today' | 'read' | 'search' | 'mine' | 'plans' | 'guide' | 'prayer' | 'feasts' | 'light' | 'paths' | 'memory' | 'connections' | 'glance' | 'maps' | 'timeline' | 'charts' | 'about' | 'privacy' | 'study' | 'kinds' | 'compare' | 'retold' | 'variants' | 'quotes' | 'guides' | 'topics' | 'dictionary' | 'articles' | 'connect' | 'learn' | 'aramaic' | 'library' | 'shelf' | 'stories' | 'prayerbook' | 'group' | 'sermons' | 'journal' | 'recap' | 'notebook' | 'radio' | 'shared' | 'explore' | 'settings' | 'packs' | 'studies';
+  type View = 'today' | 'read' | 'search' | 'mine' | 'plans' | 'guide' | 'prayer' | 'feasts' | 'light' | 'paths' | 'memory' | 'connections' | 'glance' | 'maps' | 'timeline' | 'charts' | 'about' | 'privacy' | 'terms' | 'study' | 'kinds' | 'compare' | 'retold' | 'variants' | 'quotes' | 'guides' | 'topics' | 'dictionary' | 'articles' | 'connect' | 'learn' | 'aramaic' | 'library' | 'shelf' | 'stories' | 'prayerbook' | 'group' | 'sermons' | 'journal' | 'recap' | 'notebook' | 'radio' | 'shared' | 'explore' | 'settings' | 'packs' | 'studies';
   function viewAt(path: string): View {
     const p = local(path);
-    for (const v of ['read', 'search', 'mine', 'plans', 'guide', 'prayer', 'feasts', 'light', 'paths', 'memory', 'connections', 'glance', 'maps', 'timeline', 'charts', 'about', 'privacy', 'study', 'kinds', 'compare', 'retold', 'variants', 'quotes', 'guides', 'topics', 'dictionary', 'articles', 'connect', 'learn', 'aramaic', 'library', 'shelf', 'stories', 'prayerbook', 'group', 'sermons', 'journal', 'recap', 'notebook', 'radio', 'shared', 'explore', 'settings', 'packs', 'studies'] as const) if (p === `/${v}` || p.startsWith(`/${v}/`)) return v;
+    for (const v of ['read', 'search', 'mine', 'plans', 'guide', 'prayer', 'feasts', 'light', 'paths', 'memory', 'connections', 'glance', 'maps', 'timeline', 'charts', 'about', 'privacy', 'terms', 'study', 'kinds', 'compare', 'retold', 'variants', 'quotes', 'guides', 'topics', 'dictionary', 'articles', 'connect', 'learn', 'aramaic', 'library', 'shelf', 'stories', 'prayerbook', 'group', 'sermons', 'journal', 'recap', 'notebook', 'radio', 'shared', 'explore', 'settings', 'packs', 'studies'] as const) if (p === `/${v}` || p.startsWith(`/${v}/`)) return v;
     return 'today';
   }
   const planAt = (path: string) => /^\/plans\/([^/]+)/.exec(local(path))?.[1] ?? null;
@@ -77,7 +80,7 @@
     else swap();
     history.pushState(null, '', at(key ? `${v}/${encodeURIComponent(key)}` : v));
   }
-  const TITLES: Record<View, string> = { today: msg('Today'), read: '', search: msg('Search'), mine: msg('Yours'), plans: msg('Reading plans'), guide: msg('How are you?'), prayer: msg('Daily prayer'), feasts: msg('Feasts and seasons'), light: msg('Daily Light'), paths: msg('Study paths'), memory: msg('Learn by heart'), connections: msg('Every connection'), glance: msg('Your Bible at a glance'), maps: msg('Maps'), timeline: msg('Timeline'), charts: msg('Charts and family trees'), about: msg('Sources and credits'), privacy: msg('Privacy'), study: msg('Study'), kinds: msg('Browse by kind'), compare: msg('Side by side'), retold: msg('Told again'), variants: msg('Where the copies differ'), quotes: msg('The Old Testament in the New'), guides: msg('Book guides'), topics: msg('Topics'), dictionary: msg('Dictionary'), articles: msg('Themes and people'), connect: msg('Connections'), learn: msg('Learn Hebrew and Greek'), aramaic: msg('Aramaic'), library: msg('Library'), shelf: msg('Your bookshelf'), stories: msg('Story books'), prayerbook: msg('Prayer book'), group: msg('Reading plan'), sermons: msg('Sermon notes'), journal: msg('Prayer journal'), recap: msg('Your year'), notebook: msg('Your notes as a book'), radio: msg('Christian radio'), shared: msg('Shared with you'), explore: msg('Explore'), settings: msg('Settings'), packs: msg('Study packs'), studies: msg('Your studies') };
+  const TITLES: Record<View, string> = { today: msg('Today'), read: '', search: msg('Search'), mine: msg('Yours'), plans: msg('Reading plans'), guide: msg('How are you?'), prayer: msg('Daily prayer'), feasts: msg('Feasts and seasons'), light: msg('Daily Light'), paths: msg('Study paths'), memory: msg('Learn by heart'), connections: msg('Every connection'), glance: msg('Your Bible at a glance'), maps: msg('Maps'), timeline: msg('Timeline'), charts: msg('Charts and family trees'), about: msg('Sources and credits'), privacy: msg('Privacy'), terms: msg('Terms of use'), study: msg('Study'), kinds: msg('Browse by kind'), compare: msg('Side by side'), retold: msg('Told again'), variants: msg('Where the copies differ'), quotes: msg('The Old Testament in the New'), guides: msg('Book guides'), topics: msg('Topics'), dictionary: msg('Dictionary'), articles: msg('Themes and people'), connect: msg('Connections'), learn: msg('Learn Hebrew and Greek'), aramaic: msg('Aramaic'), library: msg('Library'), shelf: msg('Your bookshelf'), stories: msg('Story books'), prayerbook: msg('Prayer book'), group: msg('Reading plan'), sermons: msg('Sermon notes'), journal: msg('Prayer journal'), recap: msg('Your year'), notebook: msg('Your notes as a book'), radio: msg('Christian radio'), shared: msg('Shared with you'), explore: msg('Explore'), settings: msg('Settings'), packs: msg('Study packs'), studies: msg('Your studies') };
   const addressOf = (v: View) => (v === 'read' ? href(place, books) : v === 'today' ? at('') : at(v));
 
   // A copy of everything once a day, kept in the browser (see Yours).
@@ -282,7 +285,7 @@
       {#await import('./lib/Paths.svelte') then { default: Paths }}<Paths {books} go={(p) => go(p, 'pick')} opened={pathRoute.id} step={pathRoute.step} onopen={openPath} />{/await}
     {:else if view === 'feasts'}
       {#await import('./lib/Feasts.svelte') then { default: Feasts }}<Feasts {books} go={(p) => go(p, 'pick')} />{/await}
-    {:else if view === 'about' || view === 'privacy'}
+    {:else if view === 'about' || view === 'privacy' || view === 'terms'}
       {#await import('./lib/About.svelte') then { default: About }}<About page={view} open={(p) => show(p)} />{/await}
     {:else if view === 'light' && !held.includes('kjv')}
       {#await import('./lib/DailyLight.svelte') then { default: DailyLight }}<DailyLight go={(p) => go(p, 'pick')} />{/await}
@@ -364,7 +367,7 @@
   <button class:on={['explore', 'study', 'library', 'shelf', 'stories', 'kinds', 'compare', 'retold', 'variants', 'quotes', 'guides', 'topics', 'dictionary', 'articles', 'connect', 'learn', 'aramaic', 'prayerbook', 'radio', 'packs', 'paths', 'memory', 'connections', 'feasts', 'charts', 'prayer', 'maps', 'timeline', 'guide', 'glance', 'light', 'plans', 'search'].includes(view)} aria-current={view === 'explore' ? 'page' : undefined} onclick={() => show('explore')}>
     <span class="icos" aria-hidden="true"><img class="ico" src={at('brand/nav/study.png')} alt="" width="28" height="28" /><img class="ico lit" src={at('brand/nav/study-on.png')} alt="" width="28" height="28" /></span>{tr('Explore')}
   </button>
-  <button class:on={['mine', 'settings', 'studies', 'sermons', 'journal', 'recap', 'notebook', 'about', 'privacy'].includes(view)} aria-current={view === 'mine' ? 'page' : undefined} onclick={() => show('mine')}>
+  <button class:on={['mine', 'settings', 'studies', 'sermons', 'journal', 'recap', 'notebook', 'about', 'privacy', 'terms'].includes(view)} aria-current={view === 'mine' ? 'page' : undefined} onclick={() => show('mine')}>
     <span class="icos" aria-hidden="true"><img class="ico" src={at('brand/nav/yours.png')} alt="" width="28" height="28" /><img class="ico lit" src={at('brand/nav/yours-on.png')} alt="" width="28" height="28" /></span>{tr('Yours')}
   </button>
   {#key status.saves}

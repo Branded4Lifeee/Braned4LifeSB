@@ -93,6 +93,26 @@ class AppInfoScreen extends StatelessWidget {
               MaterialPageRoute<void>(builder: (_) => const AboutScreen()),
             ),
           ),
+          ListTile(
+            title: const Text('Privacy'),
+            subtitle: const Text('What is kept, and where'),
+            trailing: const Icon(Icons.open_in_new),
+            onTap: () => launchUrl(
+              Uri.parse('https://branded4life.net/StudyBible/privacy'),
+              mode: LaunchMode.externalApplication,
+            ),
+          ),
+          ListTile(
+            title: const Text('Terms of use'),
+            subtitle: const Text(
+              'Plain rules for the app, the site and accounts',
+            ),
+            trailing: const Icon(Icons.open_in_new),
+            onTap: () => launchUrl(
+              Uri.parse('https://branded4life.net/StudyBible/terms'),
+              mode: LaunchMode.externalApplication,
+            ),
+          ),
         ],
       ),
     );
