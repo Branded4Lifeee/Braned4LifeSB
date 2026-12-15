@@ -133,8 +133,8 @@ async function overLimit(db: D1Database, action: string, request: Request, now: 
 const UNUSED_DAYS = 730;
 
 /**
- * What every device asks each passkey for (the PRF extension's input), so the
- * same passkey gives the same secret on the site and in the app. Base64url of
+ * What app 1.3.0 asks each passkey for (the PRF extension's input), from when
+ * passkeys carried the old locked sync. Base64url of
  * SHA-256("branded4life account sync v1").
  */
 export const PRF_SALT = '9j0bqxWq19L6PkcHBVqlk9dD9ExPgd5661KxcxPgkKk';
@@ -284,7 +284,6 @@ export async function account(request: Request, rest: string, env: Env, now = Da
       attestationType: 'none',
       excludeCredentials: exclude,
       authenticatorSelection: { residentKey: 'required', userVerification: 'preferred' },
-      extensions: { prf: { eval: { first: PRF_SALT } } } as never,
     });
     const id = random(12);
     await db
@@ -334,7 +333,7 @@ export async function account(request: Request, rest: string, env: Env, now = Da
   if (parts[0] === 'login' && parts[1] === 'options' && method === 'POST') {
     if (await overLimit(db, 'login', request, now)) return fail('Too many tries. Wait an hour and try again.', 429);
     await tidy(db, now);
-    const options = await generateAuthenticationOptions({ rpID: rp, userVerification: 'preferred', extensions: { prf: { eval: { first: PRF_SALT } } } as never });
+    const options = await generateAuthenticationOptions({ rpID: rp, userVerification: 'preferred' });
     const id = random(12);
     await db.prepare('INSERT INTO challenges (id, challenge, kind, expires) VALUES (?, ?, ?, ?)').bind(id, options.challenge, 'login', now + CHALLENGE_MS).run();
     return json({ id, options });

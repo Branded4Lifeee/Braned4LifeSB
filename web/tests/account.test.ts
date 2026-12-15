@@ -268,11 +268,10 @@ describe('accounts', () => {
     expect((s.DB.raw.prepare('SELECT COUNT(*) AS n FROM passkeys').get() as { n: number }).n).toBe(0);
   });
 
-  it('asks every passkey for the same sync secret', async () => {
+  it('no longer asks passkeys for a sync secret', async () => {
     expect(PRF_SALT).toBe(createHash('sha256').update('branded4life account sync v1').digest('base64url'));
     const s = setup();
-    expect((await s.call('POST', '/login/options', {})).body.options.extensions.prf.eval.first).toBe(PRF_SALT);
-    expect((await s.call('POST', '/register/options', { name: 'Ruth', adult: true })).body.options.extensions.prf.eval.first).toBe(PRF_SALT);
+    expect((await s.call('POST', '/login/options', {})).body.options.extensions?.prf).toBeUndefined();
   });
 
   it('keeps one locked sync code per passkey, for one code at a time', async () => {

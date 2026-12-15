@@ -1,9 +1,8 @@
 /// The optional account, the same one as on the website
-/// (notes/ACCOUNTS_DESIGN.md): a name, the passkeys that sign in to it and an
-/// optional email address for sign-in codes.
-/// It holds nothing about the reader's notes; everything in the app works
-/// without it. Signed in, sync turns on by itself and follows the reader to
-/// every device where they sign in, locked with the passkey (sync_wrap.dart).
+/// (notes/ACCOUNTS_DESIGN.md): a name, the ways in (passkeys, an email address
+/// for sign-in codes) and, unless turned off on this phone, the reader's notes,
+/// kept in the account so every device where they sign in has the same.
+/// Everything in the app works without it.
 library;
 
 import 'dart:convert';
@@ -15,7 +14,7 @@ import 'package:flutter/services.dart';
 import '../i18n/i18n.dart';
 import '../settings.dart';
 import '../sync/sync_service.dart';
-import 'sync_wrap.dart';
+import 'sync_wrap.dart' show codeCheck;
 
 // What the server can answer (web/worker/account.ts), so it is shown in the
 // reader's language.
@@ -219,11 +218,6 @@ class AccountInfo {
 
 enum AccountStatus { unknown, signedOut, signedIn, unavailable }
 
-/// Where sync stands for this phone and account: [linked] (this phone syncs
-/// with the account's code), [needCode] (the account has a code this passkey
-/// cannot open: type it once), [off] (the account carries no sync yet).
-enum AccountSync { unknown, linked, needCode, off }
-
 class Account extends ChangeNotifier {
   Account({
     required this.settings,
@@ -232,10 +226,7 @@ class Account extends ChangeNotifier {
     PasskeyDevice? passkeys,
   }) : server = server ?? const HttpAccountServer(),
        passkeys = passkeys ?? const ChannelPasskeys() {
-    // Turning sync off everywhere also stops the account carrying it; turning
-    // it on while signed in links it.
-    sync.onTurnedOffEverywhere = syncTurnedOffEverywhere;
-    sync.onTurnedOn = () => syncAfterSignIn().catchError((_) {});
+    sync.onSignedOut = _signedOutHere;
   }
 
   final Settings settings;
@@ -245,11 +236,10 @@ class Account extends ChangeNotifier {
 
   AccountStatus status = AccountStatus.unknown;
   AccountInfo? info;
-  AccountSync syncState = AccountSync.unknown;
   bool busy = false;
 
-  /// The passkey's sync secret from this sign-in, kept only in memory.
-  ({String passkey, Uint8List value})? _secret;
+  /// Whether this phone keeps its notes in the account.
+  bool get notesOn => !settings.accountNotesOff;
 
   bool get signedIn => status == AccountStatus.signedIn;
 
@@ -301,10 +291,9 @@ class Account extends ChangeNotifier {
   void _signedOutHere() {
     settings.accountToken = '';
     settings.accountName = '';
-    _secret = null;
+    sync.stopAccountNotes();
     info = null;
     status = AccountStatus.signedOut;
-    syncState = AccountSync.unknown;
     notifyListeners();
   }
 
@@ -317,7 +306,7 @@ class Account extends ChangeNotifier {
     }
     try {
       _signedIn(await _call('GET', ''));
-      await syncAfterSignIn();
+      await notesAfterSignIn();
     } on AccountException {
       if (status == AccountStatus.unknown) {
         status = AccountStatus.signedOut;
@@ -326,38 +315,10 @@ class Account extends ChangeNotifier {
     }
   }
 
-  /// The request for the phone, with the sync secret asked for too.
-  String _request(Map<String, dynamic> options) {
-    final o = Map<String, dynamic>.from(options);
-    final extensions = Map<String, dynamic>.from(
-      (o['extensions'] as Map?) ?? const {},
-    );
-    extensions['prf'] = {
-      'eval': {'first': prfSalt},
-    };
-    o['extensions'] = extensions;
-    return jsonEncode(o);
-  }
-
-  /// Reads the phone's answer and takes the sync secret out of it, so it is
-  /// never sent anywhere.
-  Map<String, dynamic> _answer(String json) {
-    final response = Map<String, dynamic>.from(jsonDecode(json) as Map);
-    final extensions = Map<String, dynamic>.from(
-      (response['clientExtensionResults'] as Map?) ?? const {},
-    );
-    final prf = extensions.remove('prf');
-    if (prf is Map &&
-        prf['results'] is Map &&
-        (prf['results'] as Map)['first'] is String) {
-      _secret = (
-        passkey: response['id'] as String,
-        value: fromB64url((prf['results'] as Map)['first'] as String),
-      );
-    }
-    response['clientExtensionResults'] = extensions;
-    return response;
-  }
+  /// The request for the phone, and its answer, as WebAuthn JSON.
+  String _request(Map<String, dynamic> options) => jsonEncode(options);
+  Map<String, dynamic> _answer(String json) =>
+      Map<String, dynamic>.from(jsonDecode(json) as Map);
 
   Future<void> _work(Future<void> Function() fn) async {
     busy = true;
@@ -385,7 +346,7 @@ class Account extends ChangeNotifier {
         'label': 'Android app',
       }),
     );
-    await syncAfterSignIn();
+    await notesAfterSignIn();
   });
 
   Future<void> signIn() => _work(() async {
@@ -400,7 +361,7 @@ class Account extends ChangeNotifier {
         'label': 'Android app',
       }),
     );
-    await syncAfterSignIn();
+    await notesAfterSignIn();
   });
 
   Future<void> addPasskey() => _work(() async {
@@ -415,7 +376,6 @@ class Account extends ChangeNotifier {
         'label': 'Android app',
       }),
     );
-    if (syncState == AccountSync.linked) await _saveLink();
   });
 
   Future<void> rename(String name) =>
@@ -459,140 +419,47 @@ class Account extends ChangeNotifier {
     _signedOutHere();
   });
 
-  // Sync carried by the account, as on the website (account.svelte.ts).
+  // Notes kept in the account, as on the website (account.svelte.ts).
 
-  Future<void> _askSecret() async {
-    final o = await _call('POST', '/login/options', {});
-    _answer(await passkeys.get(_request(o['options'] as Map<String, dynamic>)));
-    if (_secret == null) {
-      throw AccountException(
-        msg(
-          'This passkey cannot carry sync. Type the sync code on each device instead, or add a passkey from another phone or computer.',
-        ),
-      );
-    }
-  }
-
-  Future<void> _saveLink() async {
-    final secret = _secret;
-    if (secret == null || !sync.on) return;
-    await _call('PUT', '/sync', {
-      'passkey': secret.passkey,
-      'locked': lockCode(secret.value, secret.passkey, sync.code),
-      'check': codeCheck(sync.code),
-    });
-    syncState = AccountSync.linked;
-    notifyListeners();
-  }
-
-  bool _joining = false;
-
-  /// Works out where sync stands for this phone and account, and joins up what
-  /// it can by itself.
-  Future<void> syncAfterSignIn() async {
-    if (!signedIn || _joining) return;
-    _joining = true;
-    try {
-      final body = await _call('GET', '/sync');
-      final wraps = [
-        for (final w in (body['wraps'] as List?) ?? const [])
-          (
-            passkey: w['passkey'] as String,
-            locked: w['locked'] as String,
-            check: w['check'] as String,
-          ),
-      ];
-      final here = sync.on ? codeCheck(sync.code) : null;
-      final secret = _secret;
-      if (wraps.isEmpty) {
-        // The account carries no sync yet: this phone's sync becomes the
-        // account's, turned on here first if need be.
-        if (secret != null) {
-          if (!sync.on) await sync.turnOn();
-          await _saveLink();
-        } else {
-          syncState = AccountSync.off;
-        }
-        return;
-      }
-      if (here != null && wraps.any((w) => w.check == here)) {
-        syncState = AccountSync.linked;
-        if (secret != null && !wraps.any((w) => w.passkey == secret.passkey)) {
-          await _saveLink();
-        }
-        return;
-      }
-      final mine = secret == null
-          ? null
-          : wraps.where((w) => w.passkey == secret.passkey).firstOrNull;
-      final code = mine == null
-          ? null
-          : unlockCode(secret!.value, secret.passkey, mine.locked);
-      if (code != null) {
-        // Join the account's sync; everything on this phone is kept and joined in.
-        await sync.turnOn(code);
-        syncState = AccountSync.linked;
-      } else {
-        syncState = AccountSync.needCode;
-      }
-    } finally {
-      _joining = false;
-      notifyListeners();
-    }
-  }
-
-  /// Turns sync on for the account from this phone.
-  Future<void> linkSync() => _work(() async {
-    if (_secret == null) await _askSecret();
-    _joining = true;
-    try {
-      if (!sync.on) await sync.turnOn();
-    } finally {
-      _joining = false;
-    }
-    await _saveLink();
-  });
-
-  /// Joins the account's sync with a code typed once, and lets this passkey
-  /// open it next time.
-  Future<void> joinAccountSync(String typed) => _work(() async {
-    _joining = true;
-    try {
-      await sync.turnOn(typed);
-    } finally {
-      _joining = false;
-    }
-    if (_secret == null) {
+  /// Keeps this phone's notes in the account, unless turned off here. A sync
+  /// code this account carried before (the old locked sync) is synced one
+  /// last time and retired, since the account now keeps the notes itself.
+  Future<void> notesAfterSignIn() async {
+    final account = info;
+    if (!signedIn || account == null || !notesOn) return;
+    if (sync.on && account.syncLinked) {
       try {
-        await _askSecret();
-      } on AccountException {
-        // Fine: this phone syncs; next time the code is typed again.
+        final body = await _call('GET', '/sync');
+        final here = codeCheck(sync.code);
+        final linked = [
+          for (final w in (body['wraps'] as List?) ?? const [])
+            w['check'] as String,
+        ].contains(here);
+        if (linked) {
+          await sync.syncNow();
+          if (sync.state == SyncState.done) {
+            await sync.turnOffEverywhere();
+            await _call('DELETE', '/sync');
+          }
+        }
+      } on Object {
+        // The code keeps going until the next sign-in; nothing is lost.
       }
     }
-    if (_secret != null) {
-      await _saveLink();
-    } else {
-      syncState = AccountSync.linked;
-    }
-  });
-
-  /// Opens the account's sync with a passkey, when the sign-in was from before.
-  Future<void> unlockWithPasskey() => _work(() async {
-    await _askSecret();
-    await syncAfterSignIn();
-  });
-
-  /// Sync was turned off on every device: the account stops carrying it.
-  Future<void> syncTurnedOffEverywhere() async {
-    if (!signedIn) return;
-    try {
-      await _call('DELETE', '/sync');
-    } on AccountException {
-      // The copy is gone anyway; the locked code opens nothing.
-    }
-    syncState = AccountSync.off;
+    await sync.startAccountNotes(account.id);
     notifyListeners();
   }
+
+  /// Turns keeping notes in the account on or off for this phone. The notes
+  /// here stay either way.
+  Future<void> setNotes(bool on) => _work(() async {
+    settings.accountNotesOff = !on;
+    if (on) {
+      await notesAfterSignIn();
+    } else {
+      sync.stopAccountNotes();
+    }
+  });
 
   // Email codes: for people without a passkey on this phone, or to get back in
   // after losing one. The address is kept only to send codes.
@@ -644,7 +511,7 @@ class Account extends ChangeNotifier {
       if (body['needName'] == true) return;
       _signedIn(body);
       done = true;
-      await syncAfterSignIn();
+      await notesAfterSignIn();
     });
     return done;
   }

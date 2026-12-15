@@ -1,10 +1,12 @@
 import 'dart:convert';
+import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gecko_bible/account/account_service.dart';
 import 'package:gecko_bible/account/sync_wrap.dart';
+import 'package:gecko_bible/data/bible_repository.dart';
 import 'package:gecko_bible/data/user_data.dart';
 import 'package:gecko_bible/settings.dart';
 import 'package:gecko_bible/sync/sync_service.dart';
@@ -196,6 +198,44 @@ class FakePasskeys implements PasskeyDevice {
   }
 }
 
+/// The notes kept in the account (web/worker/account.ts, /notes), for the
+/// sessions [accounts] knows.
+class FakeNotes implements SyncServer {
+  FakeNotes(this.accounts);
+
+  final FakeAccounts accounts;
+  (List<int>, String)? copy;
+  var _etags = 0;
+
+  String? get text => copy == null ? null : utf8.decode(gzip.decode(copy!.$1));
+
+  @override
+  Future<SyncReply> call(
+    String method,
+    String path, {
+    required String auth,
+    Map<String, String> headers = const {},
+    List<int>? body,
+  }) async {
+    if (!accounts.sessions.contains(auth)) {
+      return (status: 401, body: <int>[], etag: null);
+    }
+    switch (method) {
+      case 'GET':
+        if (copy == null) return (status: 404, body: <int>[], etag: null);
+        return (status: 200, body: copy!.$1, etag: copy!.$2);
+      case 'PUT':
+        final ok = copy == null
+            ? headers['if-none-match'] == '*'
+            : headers['if-match'] == copy!.$2;
+        if (!ok) return (status: 412, body: <int>[], etag: null);
+        copy = (body!, '"n${++_etags}"');
+        return (status: 200, body: <int>[], etag: copy!.$2);
+    }
+    return (status: 405, body: <int>[], etag: null);
+  }
+}
+
 void main() {
   group('sync carried by the account', () {
     final secret = Uint8List.fromList(List.generate(32, (i) => i + 1));
@@ -237,6 +277,7 @@ void main() {
     late Settings settings;
     late Sync sync;
     late FakeAccounts accounts;
+    late FakeNotes notes;
     late FakePasskeys keys;
     late Account account;
 
@@ -244,8 +285,14 @@ void main() {
       SharedPreferences.setMockInitialValues({});
       settings = Settings(await SharedPreferences.getInstance());
       userData = UserData(sqlite3.openInMemory());
-      sync = Sync(userData: userData, settings: settings, server: FakeServer());
       accounts = FakeAccounts();
+      notes = FakeNotes(accounts);
+      sync = Sync(
+        userData: userData,
+        settings: settings,
+        server: FakeServer(),
+        notesServer: notes,
+      );
       keys = FakePasskeys();
       account = Account(
         settings: settings,
@@ -260,73 +307,91 @@ void main() {
       userData.close();
     });
 
-    test('making an account turns sync on and keeps the code locked', () async {
+    test('making an account keeps the notes here in it', () async {
+      userData.save(const Passage(1, 1, 1), const Mark(note: 'In the start'));
       await account.signUp('Ruth');
       expect(account.signedIn, isTrue);
       expect(settings.accountToken, isNotEmpty);
-      expect(sync.on, isTrue);
-      expect(account.syncState, AccountSync.linked);
-      final wrap = accounts.wraps['key0']!;
-      expect(wrap.locked, isNot(contains(sync.code.substring(0, 5))));
-      expect(unlockCode(keys.secrets['key0']!, 'key0', wrap.locked), sync.code);
-      // The passkey was asked for its secret, and the secret was never sent.
-      expect(
-        keys.requests.first['extensions']['prf']['eval']['first'],
-        prfSalt,
+      expect(sync.mode, SyncMode.account);
+      expect(sync.state, SyncState.done);
+      expect(notes.text, contains('In the start'));
+    });
+
+    test('another phone gets the notes by signing in', () async {
+      await account.signUp('Ruth');
+      userData.save(const Passage(1, 1, 1), const Mark(note: 'From phone one'));
+      await sync.syncNow();
+      // Phone two, with a note of its own.
+      SharedPreferences.setMockInitialValues({});
+      final settings2 = Settings(await SharedPreferences.getInstance());
+      final data2 = UserData(sqlite3.openInMemory());
+      final sync2 = Sync(
+        userData: data2,
+        settings: settings2,
+        server: FakeServer(),
+        notesServer: notes,
       );
-      expect(
-        jsonEncode(accounts.sent),
-        isNot(contains(b64url(keys.secrets['key0']!))),
+      final account2 = Account(
+        settings: settings2,
+        sync: sync2,
+        server: accounts,
+        passkeys: keys,
       );
+      data2.save(const Passage(43, 3, 16), const Mark(note: 'From phone two'));
+      await account2.signIn();
+      expect(data2.mark(const Passage(1, 1, 1)).note, 'From phone one');
+      await sync.syncNow();
+      expect(userData.mark(const Passage(43, 3, 16)).note, 'From phone two');
+      account2.dispose();
+      sync2.dispose();
+      data2.close();
     });
 
-    test('signing in again brings sync back by itself', () async {
+    test('moves the old locked sync over and retires its code', () async {
       await account.signUp('Ruth');
+      account.sync.stopAccountNotes();
+      await sync.turnOn();
       final code = sync.code;
+      userData.save(const Passage(1, 1, 1), const Mark(note: 'Synced by code'));
+      await sync.syncNow();
+      accounts.wraps['key0'] = (locked: 'x', check: codeCheck(code));
       await account.signOut();
-      sync.turnOffHere();
+      await account.signIn();
+      expect(sync.mode, SyncMode.account);
       expect(sync.on, isFalse);
-      await account.signIn();
-      expect(sync.on, isTrue);
-      expect(sync.code, code);
-      expect(account.syncState, AccountSync.linked);
-    });
-
-    test('a passkey that cannot open the code asks for it once', () async {
-      await account.signUp('Ruth');
-      final code = sync.code;
-      await account.signOut();
-      sync.turnOffHere();
-      // Another passkey on the account, with a secret of its own.
-      keys.secrets['other'] = Uint8List(32)..fillRange(0, 32, 9);
-      accounts.passkeys.add('other');
-      keys.use = 'other';
-      await account.signIn();
-      expect(account.syncState, AccountSync.needCode);
-      expect(sync.on, isFalse);
-      await account.joinAccountSync(code);
-      expect(sync.code, code);
-      expect(account.syncState, AccountSync.linked);
-      expect(accounts.wraps.keys, containsAll(['key0', 'other']));
-      // Next time it opens by itself.
-      await account.signOut();
-      sync.turnOffHere();
-      await account.signIn();
-      expect(sync.code, code);
-    });
-
-    test('turning sync off everywhere stops the account carrying it', () async {
-      await account.signUp('Ruth');
-      await sync.turnOffEverywhere();
       expect(accounts.wraps, isEmpty);
-      expect(account.syncState, AccountSync.off);
+      expect(notes.text, contains('Synced by code'));
     });
 
-    test('with no passkey secret, sync waits to be asked', () async {
-      keys.prf = false;
+    test('a code not carried by the account just gives way', () async {
+      await sync.turnOn();
       await account.signUp('Ruth');
+      expect(sync.mode, SyncMode.account);
       expect(sync.on, isFalse);
-      expect(account.syncState, AccountSync.off);
+    });
+
+    test('turning it off here keeps the notes on this phone', () async {
+      userData.save(const Passage(1, 1, 1), const Mark(note: 'Mine'));
+      await account.signUp('Ruth');
+      await account.setNotes(false);
+      expect(sync.mode, SyncMode.off);
+      expect(settings.accountNotesOff, isTrue);
+      expect(userData.mark(const Passage(1, 1, 1)).note, 'Mine');
+      await account.signOut();
+      await account.signIn();
+      expect(sync.mode, SyncMode.off);
+      await account.setNotes(true);
+      expect(sync.mode, SyncMode.account);
+    });
+
+    test('signed out elsewhere: syncing stops and the notes stay', () async {
+      await account.signUp('Ruth');
+      accounts.sessions.clear();
+      userData.save(const Passage(1, 1, 1), const Mark(note: 'Kept'));
+      await sync.syncNow();
+      expect(sync.mode, SyncMode.off);
+      expect(account.signedIn, isFalse);
+      expect(userData.mark(const Passage(1, 1, 1)).note, 'Kept');
     });
 
     test('says nothing to the server until someone signs in', () async {
@@ -347,8 +412,13 @@ void main() {
       SharedPreferences.setMockInitialValues({});
       settings = Settings(await SharedPreferences.getInstance());
       userData = UserData(sqlite3.openInMemory());
-      sync = Sync(userData: userData, settings: settings, server: FakeServer());
       accounts = FakeAccounts();
+      sync = Sync(
+        userData: userData,
+        settings: settings,
+        server: FakeServer(),
+        notesServer: FakeNotes(accounts),
+      );
       account = Account(
         settings: settings,
         sync: sync,
@@ -388,9 +458,8 @@ void main() {
         expect(account.signedIn, isTrue);
         expect(account.info!.email, 'ruth@example.com');
         expect(settings.accountToken, isNotEmpty);
-        // No passkey secret, so sync waits for the reader.
-        expect(sync.on, isFalse);
-        expect(account.syncState, AccountSync.off);
+        // The notes are kept in the account straight away.
+        expect(sync.mode, SyncMode.account);
 
         await account.signOut();
         final again = await account.sendEmailCode('ruth@example.com');
