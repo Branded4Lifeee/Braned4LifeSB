@@ -592,7 +592,7 @@
   .intro {
     text-align: center;
     max-width: 30em;
-    margin: calc(-1 * var(--space-4)) auto var(--space-6);
+    margin: 0 auto var(--space-6);
     font-family: var(--reading);
     font-style: italic;
     font-size: 1.05rem;

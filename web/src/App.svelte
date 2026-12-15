@@ -507,7 +507,10 @@
     top: 0;
     z-index: 10;
     display: grid;
-    grid-template-columns: 44px 1fr 44px 44px;
+    /* The mark, the place, then one 44px column for each tool, however many show. */
+    grid-template-columns: 44px 1fr;
+    grid-auto-flow: column;
+    grid-auto-columns: 44px;
     align-items: center;
     gap: var(--space-1);
     padding: max(var(--space-2), env(safe-area-inset-top)) var(--space-3) var(--space-2);
