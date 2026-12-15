@@ -372,8 +372,6 @@
     from {
       opacity: 0;
       transform: translateY(0.4em);
-      filter: blur(10px);
-      letter-spacing: 0.08em;
     }
   }
   @media (prefers-reduced-motion: reduce) {

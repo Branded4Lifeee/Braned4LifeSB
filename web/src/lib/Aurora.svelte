@@ -73,7 +73,7 @@
     const uReach = gl.getUniformLocation(prog, 'uReach');
 
     // The bands are soft, so half resolution looks the same and costs a quarter.
-    const scale = 0.5;
+    const scale = newLook ? 0.3 : 0.5;
     const resize = () => {
       const w = Math.max(1, Math.round(canvas.clientWidth * scale));
       const h = Math.max(1, Math.round(canvas.clientHeight * scale));
@@ -100,8 +100,13 @@
       gl.uniform1f(uReach, newLook ? 1.1 : 0.75);
       gl.drawArrays(gl.TRIANGLES, 0, 3);
     };
+    let drawn = 0;
     const loop = (now: number) => {
-      draw(now);
+      // Slow light needs only thirty frames a second.
+      if (!newLook || now - drawn >= 32) {
+        drawn = now;
+        draw(now);
+      }
       frame = reduce.matches || document.hidden ? 0 : requestAnimationFrame(loop);
     };
     const wake = () => {

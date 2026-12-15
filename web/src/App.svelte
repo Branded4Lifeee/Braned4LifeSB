@@ -788,6 +788,18 @@
       height 460ms var(--ease-spring),
       opacity var(--dur-1);
   }
+  /* New look: solid bars instead of live blur. Blurring the moving embers and
+     scrolling page under them every frame is what made phones stutter. */
+  :global(html[data-look='new']) .bar {
+    background: color-mix(in srgb, var(--base) 96%, transparent);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
+  :global(html[data-look='new']) .dock {
+    background: var(--raised);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+  }
   /* New look: the open tab's icon comes alive, and the light pours between tabs. */
   :global(html[data-look='new']) .ember.ready {
     transition:
@@ -828,7 +840,6 @@
     border-radius: 50%;
     pointer-events: none;
     background: radial-gradient(circle, color-mix(in srgb, var(--accent) 45%, transparent) 0%, color-mix(in srgb, var(--glow) 18%, transparent) 40%, transparent 70%);
-    mix-blend-mode: screen;
     animation: touchlight 650ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
   }
   @keyframes touchlight {

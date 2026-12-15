@@ -1027,9 +1027,8 @@
   }
   @keyframes spread {
     from {
-      letter-spacing: 0.9em;
       opacity: 0;
-      filter: blur(6px);
+      transform: translateY(6px);
     }
   }
   :global(html[data-look='new']) h1 .number {
@@ -1043,8 +1042,7 @@
   @keyframes emerge {
     from {
       opacity: 0;
-      transform: scale(1.25) translateY(10px);
-      filter: blur(18px);
+      transform: scale(1.2) translateY(10px);
     }
   }
   :global(html[data-look='new']) h1::after {
@@ -1089,20 +1087,6 @@
   :global(html[data-look='new']) .num {
     color: color-mix(in srgb, var(--accent) 80%, transparent);
     font-weight: 600;
-  }
-  @supports (animation-timeline: view()) {
-    :global(html[data-look='new']) .verse,
-    :global(html[data-look='new']) .heading {
-      animation: verse-in linear both;
-      animation-timeline: view();
-      animation-range: entry 0% entry 35%;
-    }
-  }
-  @keyframes verse-in {
-    from {
-      opacity: 0.35;
-      transform: translateY(8px);
-    }
   }
   @media (prefers-reduced-motion: reduce) {
     :global(html[data-look='new']) h1::before,

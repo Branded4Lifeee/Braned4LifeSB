@@ -73,9 +73,9 @@ html[data-move='prev']::view-transition-new(chapter) { animation-name: in-left; 
 html[data-move='pick']::view-transition-old(chapter) { animation-name: sink; }
 html[data-move='pick']::view-transition-new(chapter) { animation-name: lift; }
 
-@keyframes out-left { to { transform: translateX(-28%) scale(0.96); opacity: 0; filter: blur(4px); } }
+@keyframes out-left { to { transform: translateX(-28%) scale(0.96); opacity: 0; } }
 @keyframes in-right { from { transform: translateX(28%) scale(0.98); opacity: 0; } }
-@keyframes out-right { to { transform: translateX(28%) scale(0.96); opacity: 0; filter: blur(4px); } }
+@keyframes out-right { to { transform: translateX(28%) scale(0.96); opacity: 0; } }
 @keyframes in-left { from { transform: translateX(-28%) scale(0.98); opacity: 0; } }
 /* New look: whole pages move like cards in a deck. Tabs slide toward the
    side you tapped, with depth and blur; anything opened rises out of a haze. */
@@ -92,14 +92,14 @@ html[data-look='new'][data-move='tab-prev']::view-transition-old(root) { animati
 html[data-look='new'][data-move='tab-prev']::view-transition-new(root) { animation-name: deck-in-left; }
 html[data-look='new'][data-move='pick']::view-transition-old(root) { animation-name: haze-out; animation-duration: 200ms; }
 html[data-look='new'][data-move='pick']::view-transition-new(root) { animation-name: haze-in; }
-@keyframes deck-out-left { to { transform: translateX(-10%) scale(0.96); opacity: 0; filter: blur(4px) brightness(0.7); } }
-@keyframes deck-in-right { from { transform: translateX(16%) scale(1.02); opacity: 0; filter: blur(6px); } }
-@keyframes deck-out-right { to { transform: translateX(10%) scale(0.96); opacity: 0; filter: blur(4px) brightness(0.7); } }
-@keyframes deck-in-left { from { transform: translateX(-16%) scale(1.02); opacity: 0; filter: blur(6px); } }
-@keyframes haze-out { to { transform: scale(0.97); opacity: 0; filter: blur(4px) brightness(0.7); } }
-@keyframes haze-in { from { transform: translateY(24px) scale(1.01); opacity: 0; filter: blur(8px); } }
+@keyframes deck-out-left { to { transform: translateX(-10%) scale(0.97); opacity: 0; } }
+@keyframes deck-in-right { from { transform: translateX(14%); opacity: 0; } }
+@keyframes deck-out-right { to { transform: translateX(10%) scale(0.97); opacity: 0; } }
+@keyframes deck-in-left { from { transform: translateX(-14%); opacity: 0; } }
+@keyframes haze-out { to { transform: scale(0.98); opacity: 0; } }
+@keyframes haze-in { from { transform: translateY(20px); opacity: 0; } }
 
-@keyframes sink { to { transform: scale(0.94); opacity: 0; filter: blur(6px); } }
+@keyframes sink { to { transform: scale(0.94); opacity: 0; } }
 @keyframes lift { from { transform: translateY(40px); opacity: 0; } }
 
 /* Pages of lists (Study, Library): one look for all of them. Quiet type, hairlines and room to breathe. */
@@ -155,7 +155,7 @@ html[data-look='new'] a:active { scale: 0.97; }
     animation-range: entry 0% entry 70%;
   }
 }
-@keyframes surface-in { from { opacity: 0; transform: translateY(32px) scale(0.97); filter: blur(5px); } }
+@keyframes surface-in { from { opacity: 0; transform: translateY(24px); } }
 @media (prefers-reduced-motion: reduce) {
   html[data-look='new'] .pg .row, html[data-look='new'] .pg h2 { animation: none; }
   html[data-look='new'] button:active, html[data-look='new'] a:active { scale: none; }
@@ -165,7 +165,7 @@ html[data-look='new'] a:active { scale: 0.97; }
    candle glow behind it. */
 html[data-look='new'] .pg h1 { position: relative; isolation: isolate; animation: title-in 1s cubic-bezier(0.22, 1, 0.36, 1) both; }
 html[data-look='new'] .pg h1::before { content: ''; position: absolute; left: -10%; top: 50%; width: 70%; height: 180%; translate: 0 -50%; z-index: -1; background: radial-gradient(closest-side, color-mix(in srgb, var(--glow) 22%, transparent), transparent); pointer-events: none; }
-@keyframes title-in { from { opacity: 0; transform: translateY(0.35em); filter: blur(12px); letter-spacing: 0.06em; } }
+@keyframes title-in { from { opacity: 0; transform: translateY(0.35em); } }
 @media (prefers-reduced-motion: reduce) { html[data-look='new'] .pg h1 { animation: none; } }
 
 @media print {

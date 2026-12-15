@@ -356,9 +356,9 @@
   .menu::backdrop {
     background:
       radial-gradient(70% 45% at 50% 10%, color-mix(in srgb, var(--glow) 24%, transparent), transparent 70%),
-      color-mix(in srgb, var(--base) 70%, transparent);
-    backdrop-filter: blur(14px) saturate(1.1);
-    -webkit-backdrop-filter: blur(14px) saturate(1.1);
+      color-mix(in srgb, var(--base) 86%, transparent);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
   }
   .panel {
     background:
@@ -380,7 +380,6 @@
     from {
       opacity: 0;
       transform: scale(0.97) translateY(-6px);
-      filter: blur(2px);
     }
   }
   @keyframes fade {

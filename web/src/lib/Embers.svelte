@@ -18,7 +18,8 @@
     let h = 0;
     let dpr = 1;
     const resize = () => {
-      dpr = Math.min(devicePixelRatio || 1, 2);
+      // One canvas pixel per CSS pixel: soft sparks need no more, and it is a quarter of the work on a phone.
+      dpr = 1;
       w = canvas.clientWidth;
       h = canvas.clientHeight;
       canvas.width = Math.round(w * dpr);
@@ -27,7 +28,7 @@
     };
     resize();
 
-    const count = () => Math.round(Math.min(90, Math.max(40, (w * h) / 9000)));
+    const count = () => Math.round(Math.min(48, Math.max(24, (w * h) / 14000)));
     const spawn = (anywhere: boolean): Spark => ({
       x: Math.random() * w,
       y: anywhere ? Math.random() * h : h + 10,
@@ -60,6 +61,11 @@
     let frame = 0;
     let last = performance.now();
     const loop = (now: number) => {
+      // Thirty frames a second is plenty for drifting sparks and halves the cost.
+      if (now - last < 30) {
+        frame = document.hidden || reduce.matches ? 0 : requestAnimationFrame(loop);
+        return;
+      }
       const dt = Math.min(0.05, (now - last) / 1000);
       last = now;
       ctx.clearRect(0, 0, w, h);
@@ -118,6 +124,5 @@
     z-index: -1;
     pointer-events: none;
     display: block;
-    mix-blend-mode: screen;
   }
 </style>

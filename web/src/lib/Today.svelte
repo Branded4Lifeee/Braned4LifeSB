@@ -868,8 +868,7 @@
   @keyframes letter {
     from {
       opacity: 0;
-      transform: translateY(0.45em) rotate(4deg);
-      filter: blur(8px);
+      transform: translateY(0.45em);
     }
   }
   :global(html[data-look='new']) .hero {
@@ -884,6 +883,7 @@
   }
   :global(html[data-look='new']) .ready .art {
     animation: drift 28s ease-in-out 1s infinite alternate;
+    will-change: transform;
     filter: sepia(0.35) saturate(1.1) contrast(1.08) brightness(0.92);
   }
   @keyframes drift {
@@ -906,9 +906,7 @@
     );
     -webkit-mask-image: radial-gradient(circle at 50% 18%, black 0, transparent 55%);
     mask-image: radial-gradient(circle at 50% 18%, black 0, transparent 55%);
-    mix-blend-mode: screen;
-    opacity: 0.55;
-    animation: turn 60s linear infinite;
+    opacity: 0.4;
   }
   @keyframes turn {
     to {
@@ -933,7 +931,6 @@
     from {
       opacity: 0;
       transform: translateY(0.6em);
-      filter: blur(10px);
     }
   }
   :global(html[data-look='new']) .words h2 {
@@ -959,8 +956,7 @@
   @keyframes surface {
     from {
       opacity: 0;
-      transform: translateY(40px) scale(0.96);
-      filter: blur(6px);
+      transform: translateY(32px);
     }
   }
   @media (prefers-reduced-motion: reduce) {

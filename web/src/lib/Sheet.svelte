@@ -230,9 +230,9 @@
   dialog.fresh::backdrop {
     background:
       radial-gradient(90% 50% at 50% 100%, color-mix(in srgb, var(--glow) 22%, transparent), transparent 70%),
-      rgb(0 0 0 / 0.58);
-    backdrop-filter: blur(10px) saturate(1.2);
-    -webkit-backdrop-filter: blur(10px) saturate(1.2);
+      rgb(0 0 0 / 0.66);
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
   }
   dialog.fresh .body {
     background:
