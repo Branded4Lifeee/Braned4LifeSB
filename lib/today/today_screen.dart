@@ -12,6 +12,7 @@ import '../data/calendar.dart';
 import '../data/reading_plan.dart';
 import '../data/user_data.dart';
 import '../device/device.dart';
+import '../home_widgets/home_widgets.dart';
 import '../memory/memory_screen.dart';
 import '../plans_screen.dart';
 import '../prayer/daily_prayer_screen.dart';
@@ -257,6 +258,17 @@ class TodayScreen extends StatelessWidget {
                       height: 1.45,
                     ),
                   ),
+                  if (today case (final plan, final day, _)) ...[
+                    const SizedBox(height: 10),
+                    ClipRRect(
+                      borderRadius: BorderRadius.circular(3),
+                      child: LinearProgressIndicator(
+                        value: day / plan.days,
+                        minHeight: 5,
+                        backgroundColor: scheme.outlineVariant,
+                      ),
+                    ),
+                  ],
                   if (pictures) ...[
                     const SizedBox(height: 4),
                     Text(
@@ -315,6 +327,87 @@ class TodayScreen extends StatelessWidget {
     );
   }
 
+  /// The day's verse: the same one the home screen widget shows.
+  static final _verses = Expando<List<Map<String, Object>>>();
+
+  Widget _verseOfDay(BuildContext context, int day) {
+    final verses = _verses[repository] ??= verseCards(repository);
+    if (verses.isEmpty) return const SizedBox.shrink();
+    final verse = verses[day % verses.length];
+    final scheme = Theme.of(context).colorScheme;
+    final ref = verse['ref'] as String;
+    final text = verse['text'] as String;
+    final at = Passage(
+      verse['book'] as int,
+      verse['chapter'] as int,
+      verse['verse'] as int,
+    );
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          color: scheme.surfaceContainerLow,
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(color: scheme.outlineVariant),
+        ),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(20, 16, 12, 8),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                t('Verse of the day').toUpperCase(),
+                style: TextStyle(
+                  fontSize: 12,
+                  letterSpacing: 1.6,
+                  fontWeight: FontWeight.w600,
+                  color: scheme.primary,
+                ),
+              ),
+              const SizedBox(height: 10),
+              Padding(
+                padding: const EdgeInsets.only(right: 8),
+                child: Text(
+                  text,
+                  style: const TextStyle(
+                    fontFamily: 'Spectral',
+                    fontSize: 19,
+                    height: 1.5,
+                  ),
+                ),
+              ),
+              const SizedBox(height: 6),
+              Text(ref, style: TextStyle(color: scheme.onSurfaceVariant)),
+              Row(
+                children: [
+                  Expanded(
+                    child: Align(
+                      alignment: Alignment.centerLeft,
+                      child: TextButton(
+                        onPressed: () => onGo(at),
+                        child: Text(
+                          t('Read in context'),
+                          maxLines: 1,
+                          overflow: TextOverflow.ellipsis,
+                        ),
+                      ),
+                    ),
+                  ),
+                  if (DeviceScope.of(context) case final device?)
+                    IconButton(
+                      tooltip: t('Share'),
+                      icon: const Icon(Icons.ios_share),
+                      onPressed: () => device.share('“$text” $ref'),
+                    ),
+                ],
+              ),
+            ],
+          ),
+        ),
+      ),
+    );
+  }
+
   List<Widget> _rows(
     BuildContext context,
     DateTime time,
@@ -335,6 +428,8 @@ class TodayScreen extends StatelessWidget {
         ),
       );
     }
+
+    rows.add(_verseOfDay(context, day));
 
     final last = settings.lastPassage;
     if (today != null) {

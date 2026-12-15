@@ -18,7 +18,8 @@ class TourTab {
   static const today = 0;
   static const read = 1;
   static const explore = 2;
-  static const mine = 3;
+  static const together = 3;
+  static const mine = 4;
 }
 
 class TourStep {
@@ -170,17 +171,26 @@ List<TourStep> tourSteps({
     target: 'explore-rooms',
   ),
   const TourStep(
-    'Yours',
-    'What you have made your own.',
+    'Together',
+    'Read with a friend, follow a plan with your group, and open studies '
+        'others shared.',
     tab: TourTab.explore,
-    target: 'nav-yours',
+    target: 'nav-together',
     action: TourAction.tap,
-    hint: 'Tap Yours.',
+    hint: 'Tap Together.',
   ),
   const TourStep(
-    'Notes, lists and plans',
+    'You',
+    'What you have made your own.',
+    tab: TourTab.together,
+    target: 'nav-yours',
+    action: TourAction.tap,
+    hint: 'Tap You.',
+  ),
+  const TourStep(
+    'Notes, plans, prayer and studies',
     'Your highlights and notes, your own lists of verses, reading plans with '
-        'a daily reminder, and sermon notes.',
+        'a daily reminder, your prayer journal and sermon notes.',
     tab: TourTab.mine,
     target: 'mine',
   ),

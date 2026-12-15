@@ -4,20 +4,21 @@ import 'package:flutter/services.dart';
 import '../i18n/i18n.dart';
 import '../tour/tour_target.dart';
 
-/// The bar along the foot with the four places of the app.
+/// The bar along the foot with the five places of the app.
 class GalleryNav extends StatelessWidget {
   const GalleryNav({super.key, required this.index, required this.onChanged});
 
   final int index;
   final ValueChanged<int> onChanged;
 
-  /// Each place: its gold icon in assets/brand/nav/ and its name. The open
-  /// place shows the icon's glowing version.
+  /// Each place: the id the tour points at, its name, and its line icon,
+  /// drawn filled while the place is open.
   static final tabs = [
-    ('today', msg('Today')),
-    ('read', msg('Read')),
-    ('study', msg('Explore')),
-    ('yours', msg('Yours')),
+    ('today', msg('Today'), Icons.wb_sunny_outlined, Icons.wb_sunny),
+    ('read', msg('Bible'), Icons.menu_book_outlined, Icons.menu_book),
+    ('explore', msg('Explore'), Icons.explore_outlined, Icons.explore),
+    ('together', msg('Together'), Icons.group_outlined, Icons.group),
+    ('yours', msg('You'), Icons.person_outline, Icons.person),
   ];
 
   @override
@@ -37,10 +38,10 @@ class GalleryNav extends StatelessWidget {
             height: 64,
             child: Row(
               children: [
-                for (final (i, (icon, label)) in tabs.indexed)
+                for (final (i, (id, label, icon, lit)) in tabs.indexed)
                   Expanded(
                     child: TourTarget(
-                      id: 'nav-${label.toLowerCase()}',
+                      id: 'nav-$id',
                       child: Semantics(
                         selected: i == index,
                         button: true,
@@ -52,7 +53,7 @@ class GalleryNav extends StatelessWidget {
                             onChanged(i);
                           },
                           child: _Place(
-                            icon: icon,
+                            icon: i == index ? lit : icon,
                             lit: i == index,
                             label: t(label),
                             colour: i == index
@@ -80,7 +81,7 @@ class _Place extends StatelessWidget {
     required this.colour,
   });
 
-  final String icon;
+  final IconData icon;
   final bool lit;
   final String label;
   final Color colour;
@@ -91,13 +92,7 @@ class _Place extends StatelessWidget {
     children: [
       AnimatedSwitcher(
         duration: const Duration(milliseconds: 220),
-        child: Image.asset(
-          'assets/brand/nav/$icon${lit ? '-on' : ''}.png',
-          key: ValueKey(lit),
-          width: lit ? 32 : 28,
-          height: lit ? 32 : 28,
-          filterQuality: FilterQuality.medium,
-        ),
+        child: Icon(icon, key: ValueKey(lit), size: 26, color: colour),
       ),
       const SizedBox(height: 2),
       // The bar keeps its height, so its words grow only so far.

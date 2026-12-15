@@ -88,7 +88,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.text('Hoy'), findsOneWidget);
     expect(find.text('Explorar'), findsWidgets);
-    expect(find.text('Lo tuyo'), findsOneWidget);
+    expect(find.text('Tú'), findsOneWidget);
     Menus.debugUse('en', const {});
   });
 }

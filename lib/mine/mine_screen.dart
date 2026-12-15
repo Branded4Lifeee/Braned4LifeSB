@@ -94,7 +94,7 @@ class MineScreen extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             TabHeader(
-              title: t('Yours'),
+              title: t('You'),
               art: heroArt(75),
               trailing: TourTarget(
                 id: 'settings',
@@ -112,113 +112,132 @@ class MineScreen extends StatelessWidget {
             _stats(context),
             TourTarget(
               id: 'mine',
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.stretch,
-                children: [
-                  GalleryRow(
-                    leading: const Icon(Icons.bookmark_border),
-                    title: t('Notes and highlights'),
-                    under: t('What you marked and wrote'),
-                    onTap: () => _open(
-                      context,
-                      (_) => MarksScreen(
-                        repository: repository,
-                        userData: userData,
-                        settings: settings,
+              child: YouTabs(
+                sections: [
+                  (
+                    msg('Notes'),
+                    [
+                      GalleryRow(
+                        leading: const Icon(Icons.bookmark_border),
+                        title: t('Notes and highlights'),
+                        under: t('What you marked and wrote'),
+                        onTap: () => _open(
+                          context,
+                          (_) => MarksScreen(
+                            repository: repository,
+                            userData: userData,
+                            settings: settings,
+                          ),
+                        ),
                       ),
-                    ),
+                      GalleryRow(
+                        leading: const Icon(Icons.playlist_play),
+                        title: t('Reading lists'),
+                        under: t('Your own verses and books'),
+                        onTap: () => _open(
+                          context,
+                          (_) => ListsScreen(
+                            repository: repository,
+                            userData: userData,
+                            settings: settings,
+                            onListen: onListen,
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
-                  GalleryRow(
-                    leading: const Icon(Icons.school_outlined),
-                    title: t('Your studies'),
-                    under: t('Your notes or a theme as a study to share'),
-                    onTap: () => _open(
-                      context,
-                      (_) => StudiesScreen(
-                        repository: repository,
-                        settings: settings,
-                        userData: userData,
+                  (
+                    msg('Plans'),
+                    [
+                      GalleryRow(
+                        leading: const Icon(Icons.calendar_month_outlined),
+                        title: t('Reading plans'),
+                        under: t('Plans, your own plan and a daily reminder'),
+                        onTap: () => _open(
+                          context,
+                          (_) => PlansScreen(
+                            repository: repository,
+                            settings: settings,
+                            userData: userData,
+                          ),
+                        ),
                       ),
-                    ),
+                      GalleryRow(
+                        leading: const Icon(Icons.grid_view_outlined),
+                        title: t('Your Bible at a glance'),
+                        under: t('Every chapter, lit as you read it'),
+                        onTap: () => _open(
+                          context,
+                          (_) => ReadingMapScreen(
+                            repository: repository,
+                            settings: settings,
+                            userData: userData,
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
-                  GalleryRow(
-                    leading: const Icon(Icons.playlist_play),
-                    title: t('Reading lists'),
-                    under: t('Your own verses and books'),
-                    onTap: () => _open(
-                      context,
-                      (_) => ListsScreen(
-                        repository: repository,
-                        userData: userData,
-                        settings: settings,
-                        onListen: onListen,
+                  (
+                    msg('Prayer'),
+                    [
+                      GalleryRow(
+                        leading: const Icon(Icons.volunteer_activism_outlined),
+                        title: t('Prayer journal'),
+                        under: t(
+                          'What you pray for, with verses and answered days',
+                        ),
+                        onTap: () => _open(
+                          context,
+                          (_) => PrayerJournalScreen(
+                            repository: repository,
+                            settings: settings,
+                          ),
+                        ),
                       ),
-                    ),
+                      GalleryRow(
+                        leading: const Icon(Icons.edit_note),
+                        title: t('Sermon notes'),
+                        under: t('Notes for a sermon or study'),
+                        onTap: () => _open(
+                          context,
+                          (_) => SermonsScreen(
+                            repository: repository,
+                            settings: settings,
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
-                  GalleryRow(
-                    leading: const Icon(Icons.grid_view_outlined),
-                    title: t('Your Bible at a glance'),
-                    under: t('Every chapter, lit as you read it'),
-                    onTap: () => _open(
-                      context,
-                      (_) => ReadingMapScreen(
-                        repository: repository,
-                        settings: settings,
-                        userData: userData,
+                  (
+                    msg('Studies'),
+                    [
+                      GalleryRow(
+                        leading: const Icon(Icons.school_outlined),
+                        title: t('Your studies'),
+                        under: t('Your notes or a theme as a study to share'),
+                        onTap: () => _open(
+                          context,
+                          (_) => StudiesScreen(
+                            repository: repository,
+                            settings: settings,
+                            userData: userData,
+                          ),
+                        ),
                       ),
-                    ),
-                  ),
-                  GalleryRow(
-                    leading: const Icon(Icons.calendar_month_outlined),
-                    title: t('Reading plans'),
-                    under: t('Plans, your own plan and a daily reminder'),
-                    onTap: () => _open(
-                      context,
-                      (_) => PlansScreen(
-                        repository: repository,
-                        settings: settings,
-                        userData: userData,
+                      GalleryRow(
+                        leading: const Icon(Icons.insights_outlined),
+                        title: t('Your year'),
+                        under: t('What you read, learned and wrote this year'),
+                        onTap: () => _open(
+                          context,
+                          (_) => YourYearScreen(
+                            repository: repository,
+                            userData: userData,
+                            settings: settings,
+                          ),
+                        ),
                       ),
-                    ),
-                  ),
-                  GalleryRow(
-                    leading: const Icon(Icons.volunteer_activism_outlined),
-                    title: t('Prayer journal'),
-                    under: t(
-                      'What you pray for, with verses and answered days',
-                    ),
-                    onTap: () => _open(
-                      context,
-                      (_) => PrayerJournalScreen(
-                        repository: repository,
-                        settings: settings,
-                      ),
-                    ),
-                  ),
-                  GalleryRow(
-                    leading: const Icon(Icons.insights_outlined),
-                    title: t('Your year'),
-                    under: t('What you read, learned and wrote this year'),
-                    onTap: () => _open(
-                      context,
-                      (_) => YourYearScreen(
-                        repository: repository,
-                        userData: userData,
-                        settings: settings,
-                      ),
-                    ),
-                  ),
-                  GalleryRow(
-                    leading: const Icon(Icons.edit_note),
-                    title: t('Sermon notes'),
-                    under: t('Notes for a sermon or study'),
-                    onTap: () => _open(
-                      context,
-                      (_) => SermonsScreen(
-                        repository: repository,
-                        settings: settings,
-                      ),
-                    ),
+                    ],
                   ),
                 ],
               ),
@@ -526,6 +545,84 @@ class MineScreen extends StatelessWidget {
         if (how == null) return;
         await runBackup(messenger, how, userData, settings, device);
       },
+    );
+  }
+}
+
+/// The four parts of You, as tabs, so the page is short: notes, plans,
+/// prayer and studies. The last one picked stays picked while the app runs.
+class YouTabs extends StatefulWidget {
+  const YouTabs({super.key, required this.sections});
+
+  /// Each tab's name (a message key) and its rows.
+  final List<(String, List<Widget>)> sections;
+
+  static var _last = 0;
+
+  @override
+  State<YouTabs> createState() => _YouTabsState();
+}
+
+class _YouTabsState extends State<YouTabs> {
+  var _at = YouTabs._last;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final at = _at.clamp(0, widget.sections.length - 1);
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Padding(
+          padding: const EdgeInsets.fromLTRB(16, 8, 16, 8),
+          child: DecoratedBox(
+            decoration: BoxDecoration(
+              borderRadius: BorderRadius.circular(28),
+              border: Border.all(color: scheme.outlineVariant),
+              color: scheme.surfaceContainerLow,
+            ),
+            child: Padding(
+              padding: const EdgeInsets.all(4),
+              child: Row(
+                children: [
+                  for (final (i, (name, _)) in widget.sections.indexed)
+                    Expanded(
+                      child: Semantics(
+                        selected: i == at,
+                        button: true,
+                        child: InkWell(
+                          borderRadius: BorderRadius.circular(24),
+                          onTap: () => setState(() => _at = YouTabs._last = i),
+                          child: AnimatedContainer(
+                            duration: const Duration(milliseconds: 180),
+                            height: 44,
+                            alignment: Alignment.center,
+                            decoration: BoxDecoration(
+                              borderRadius: BorderRadius.circular(24),
+                              color: i == at ? scheme.primary : null,
+                            ),
+                            child: Text(
+                              t(name),
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: TextStyle(
+                                fontWeight: FontWeight.w600,
+                                color: i == at
+                                    ? scheme.onPrimary
+                                    : scheme.onSurfaceVariant,
+                              ),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ),
+                ],
+              ),
+            ),
+          ),
+        ),
+        ...widget.sections[at].$2,
+      ],
     );
   }
 }
