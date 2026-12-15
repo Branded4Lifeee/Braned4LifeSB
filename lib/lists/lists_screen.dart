@@ -338,6 +338,7 @@ class ListScreen extends StatelessWidget {
         'Share': () => showShareStudy(
           context,
           repository: repository,
+          settings: settings,
           study: Study.fromList(name, items),
         ),
       if (chapters.isNotEmpty)

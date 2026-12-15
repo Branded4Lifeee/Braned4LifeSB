@@ -152,9 +152,9 @@ describe('accounts', () => {
     const origin = androidOrigin(CERT)!;
     expect(origin).toBe(`android:apk-key-hash:${Buffer.from(CERT.replace(/:/g, ''), 'hex').toString('base64url')}`);
     expect(androidOrigin('nonsense')).toBeNull();
-    const links = await assetLinks({ ANDROID_CERT_SHA256: CERT.toLowerCase() }).json();
+    const links = await assetLinks(CERT.toLowerCase()).json();
     expect(links).toEqual([{ relation: ['delegate_permission/common.handle_all_urls', 'delegate_permission/common.get_login_creds'], target: { namespace: 'android_app', package_name: 'io.github.ghostkrampus.gecko_bible', sha256_cert_fingerprints: [CERT] } }]);
-    expect(await assetLinks({}).json()).toEqual([]);
+    expect(await assetLinks('').json()).toEqual([]);
 
     const s = setup();
     const key = await makePasskey();
