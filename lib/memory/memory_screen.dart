@@ -37,6 +37,39 @@ List<RegExpMatch> gapsIn(String text) {
 String initials(String text) =>
     text.replaceAllMapped(_word, (match) => match[0]!.substring(0, 1));
 
+/// One word of a verse typed from memory.
+enum Typed { right, wrong, todo }
+
+String _bare(String w) => w.toLowerCase().replaceAll('’', "'");
+
+/// Checks a verse typed from memory, word by word, as web/src/lib/memory.ts.
+/// With [firstLetters], only the first letter of each word is typed.
+({List<(String, Typed)> words, int right, int total}) checkTyped(
+  String text,
+  String typed, {
+  bool firstLetters = false,
+}) {
+  final verse = [for (final m in _word.allMatches(text)) m[0]!];
+  final given = firstLetters
+      ? _bare(typed).replaceAll(RegExp(r'[^\p{L}]', unicode: true), '').split('')
+      : [for (final m in _word.allMatches(typed)) _bare(m[0]!)];
+  var right = 0;
+  final words = <(String, Typed)>[];
+  for (final (i, word) in verse.indexed) {
+    if (i >= given.length || given[i].isEmpty) {
+      words.add((word, Typed.todo));
+      continue;
+    }
+    final ok = firstLetters ? _bare(word)[0] == given[i] : _bare(word) == given[i];
+    if (ok) right++;
+    words.add((word, ok ? Typed.right : Typed.wrong));
+  }
+  return (words: words, right: right, total: verse.length);
+}
+
+/// How well a verse is known, from 0 to 1, by its box.
+double mastery(int box) => (box / 6).clamp(0.0, 1.0);
+
 String _reference(BibleRepository repository, Passage passage) =>
     '${repository.book(passage.book).name} '
     '${passage.chapter}:${passage.verse}';
@@ -91,6 +124,12 @@ class MemoryScreen extends StatelessWidget {
           children: all.isEmpty
               ? _start(context)
               : [
+                  _Stats(
+                    learning: all.length,
+                    known: all.where((m) => m.box >= 5).length,
+                    due: due.length,
+                  ),
+                  const SizedBox(height: 12),
                   Panel(
                     children: [
                       Padding(
@@ -170,6 +209,24 @@ class MemoryScreen extends StatelessWidget {
     return Material(
       type: MaterialType.transparency,
       child: ListTile(
+        leading: Semantics(
+          label: '${(mastery(memory.box) * 100).round()}% known',
+          child: SizedBox(
+            width: 32,
+            height: 32,
+            child: TweenAnimationBuilder<double>(
+              tween: Tween(begin: 0, end: mastery(memory.box)),
+              duration: const Duration(milliseconds: 600),
+              curve: Curves.easeOutQuint,
+              builder: (context, v, _) => CircularProgressIndicator(
+                value: v,
+                strokeWidth: 3.5,
+                strokeCap: StrokeCap.round,
+                backgroundColor: Theme.of(context).colorScheme.outlineVariant,
+              ),
+            ),
+          ),
+        ),
         title: Text(_reference(repository, memory.passage)),
         subtitle: Text(
           '${days <= 0
@@ -201,7 +258,7 @@ class MemoryScreen extends StatelessWidget {
   }
 }
 
-enum _Stage { read, gaps, recall }
+enum _Stage { read, gaps, recall, type }
 
 /// Goes through verses one at a time: read it, fill the gaps, then say it from
 /// memory. A verse already part known starts further on.
@@ -237,6 +294,14 @@ class _PracticeScreenState extends State<PracticeScreen> {
   var wrong = false;
   var letters = false;
   var checked = false;
+  final _typed = TextEditingController();
+  var _firstOnly = false;
+
+  @override
+  void dispose() {
+    _typed.dispose();
+    super.dispose();
+  }
 
   @override
   void initState() {
@@ -268,6 +333,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
     wrong = false;
     letters = false;
     checked = false;
+    _typed.clear();
   }
 
   void _choose(String word) => setState(() {
@@ -316,6 +382,7 @@ class _PracticeScreenState extends State<PracticeScreen> {
                       _Stage.read => _read(),
                       _Stage.gaps => _gaps(context),
                       _Stage.recall => _recall(),
+                      _Stage.type => _type(context),
                     },
                   ],
           ),
@@ -410,6 +477,11 @@ class _PracticeScreenState extends State<PracticeScreen> {
         child: const Text('Check'),
       ),
       const SizedBox(height: 8),
+      OutlinedButton(
+        onPressed: () => setState(() => stage = _Stage.type),
+        child: const Text('Type it from memory'),
+      ),
+      const SizedBox(height: 8),
       TextButton(
         onPressed: () => setState(() => letters = !letters),
         child: Text(letters ? 'Hide first letters' : 'Show first letters'),
@@ -423,6 +495,120 @@ class _PracticeScreenState extends State<PracticeScreen> {
       ),
     ],
   ];
+
+  List<Widget> _type(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final check = checkTyped(text, _typed.text, firstLetters: _firstOnly);
+    final done = check.total > 0 && check.words.every((w) => w.$2 != Typed.todo);
+    final score = check.total == 0 ? 0.0 : check.right / check.total;
+    final good = score >= 0.9;
+    return [
+      Wrap(
+        spacing: 8,
+        children: [
+          ChoiceChip(
+            label: const Text('Whole words'),
+            selected: !_firstOnly,
+            onSelected: (_) => setState(() {
+              _firstOnly = false;
+              _typed.clear();
+            }),
+          ),
+          ChoiceChip(
+            label: const Text('First letters only'),
+            selected: _firstOnly,
+            onSelected: (_) => setState(() {
+              _firstOnly = true;
+              _typed.clear();
+            }),
+          ),
+        ],
+      ),
+      const SizedBox(height: 12),
+      ExcludeSemantics(
+        child: Text.rich(
+          TextSpan(
+            children: [
+              for (final (word, state) in check.words) ...[
+                TextSpan(
+                  text: state == Typed.todo ? '·' * min(6, word.length) : word,
+                  style: switch (state) {
+                    Typed.right => TextStyle(color: scheme.primary, fontWeight: FontWeight.w600),
+                    Typed.wrong => const TextStyle(
+                      color: Color(0xFFFF8A7A),
+                      decoration: TextDecoration.lineThrough,
+                      decorationThickness: 2,
+                    ),
+                    Typed.todo => TextStyle(color: scheme.onSurfaceVariant.withValues(alpha: 0.6), letterSpacing: 1.5),
+                  },
+                ),
+                const TextSpan(text: ' '),
+              ],
+            ],
+          ),
+          style: _verse,
+        ),
+      ),
+      const SizedBox(height: 12),
+      TextField(
+        controller: _typed,
+        autofocus: true,
+        minLines: 2,
+        maxLines: 5,
+        autocorrect: false,
+        enableSuggestions: false,
+        onChanged: (_) => setState(() {}),
+        decoration: InputDecoration(
+          labelText: 'Type the verse',
+          hintText: _firstOnly ? 'One letter for each word…' : 'Type the verse…',
+          border: const OutlineInputBorder(),
+        ),
+      ),
+      const SizedBox(height: 12),
+      ClipRRect(
+        borderRadius: BorderRadius.circular(99),
+        child: Stack(
+          alignment: Alignment.center,
+          children: [
+            LinearProgressIndicator(
+              value: score,
+              minHeight: 26,
+              backgroundColor: scheme.surfaceContainerHighest,
+            ),
+            Text(
+              '${check.right} of ${check.total} words',
+              style: Theme.of(context).textTheme.labelLarge,
+            ),
+          ],
+        ),
+      ),
+      const SizedBox(height: 16),
+      if (done) ...[
+        Text(
+          good ? 'You know it.' : 'Nearly. Look at the words in red.',
+          style: TextStyle(
+            fontFamily: 'Spectral',
+            fontSize: 22,
+            color: good ? scheme.primary : null,
+          ),
+        ),
+        const SizedBox(height: 12),
+        if (good) ...[
+          FilledButton(onPressed: () => _grade(true), child: const Text('Got it')),
+          const SizedBox(height: 8),
+          OutlinedButton(onPressed: () => _grade(false), child: const Text('Not yet')),
+        ] else ...[
+          FilledButton(onPressed: () => _grade(false), child: const Text('Not yet')),
+          const SizedBox(height: 8),
+          OutlinedButton(onPressed: () => _grade(true), child: const Text('Got it')),
+        ],
+      ] else
+        TextButton(
+          onPressed: () => setState(() => stage = _Stage.recall),
+          child: const Text('Back'),
+        ),
+    ];
+  }
 
   List<Widget> _end(BuildContext context) => [
     const SizedBox(height: 24),
@@ -444,4 +630,58 @@ class _PracticeScreenState extends State<PracticeScreen> {
       child: const Text('Back'),
     ),
   ];
+}
+
+/// How many verses are being learned, known by heart and due today.
+class _Stats extends StatelessWidget {
+  const _Stats({required this.learning, required this.known, required this.due});
+
+  final int learning;
+  final int known;
+  final int due;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final gold = theme.colorScheme.primary;
+    Widget box(int n, String label, {bool lit = false}) => Expanded(
+      child: Container(
+        margin: const EdgeInsets.symmetric(horizontal: 4),
+        padding: const EdgeInsets.fromLTRB(14, 12, 14, 12),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(18),
+          border: Border.all(color: gold.withValues(alpha: 0.25)),
+          gradient: RadialGradient(
+            center: Alignment.topLeft,
+            radius: 1.6,
+            colors: [gold.withValues(alpha: 0.12), theme.colorScheme.surfaceContainer],
+            stops: const [0, 0.6],
+          ),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Text(
+              '$n',
+              style: theme.textTheme.headlineMedium?.copyWith(
+                fontFamily: 'Spectral',
+                fontWeight: FontWeight.w600,
+                color: lit ? gold : null,
+                height: 1,
+              ),
+            ),
+            const SizedBox(height: 4),
+            Text(label, style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+          ],
+        ),
+      ),
+    );
+    return Row(
+      children: [
+        box(learning, 'learning'),
+        box(known, 'known by heart', lit: true),
+        box(due, 'due today'),
+      ],
+    );
+  }
 }

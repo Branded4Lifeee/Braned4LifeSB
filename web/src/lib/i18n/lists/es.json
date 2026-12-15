@@ -1297,5 +1297,19 @@
  "Most time in {book}": "Más tiempo en {book}",
  "Play your {year}": "Reproduce tu {year}",
  "Your year as a story, with a picture to share at the end.": "Tu año como una historia, con una imagen para compartir al final.",
- "Watch again": "Ver otra vez"
+ "Watch again": "Ver otra vez",
+ "Type it from memory": "Escríbelo de memoria",
+ "How to type it": "Cómo escribirlo",
+ "Whole words": "Palabras completas",
+ "First letters only": "Solo las primeras letras",
+ "Type the verse": "Escribe el versículo",
+ "One letter for each word…": "Una letra por palabra…",
+ "Type the verse…": "Escribe el versículo…",
+ "{n} of {all} words": "{n} de {all} palabras",
+ "You know it.": "Te lo sabes.",
+ "Nearly. Look at the words in red.": "Casi. Mira las palabras en rojo.",
+ "learning": "aprendiendo",
+ "known by heart": "de memoria",
+ "due today": "para hoy",
+ "{n}% known": "{n} % aprendido"
 }

@@ -1297,5 +1297,19 @@
  "Most time in {book}": "Le plus de temps dans {book}",
  "Play your {year}": "Revivez votre {year}",
  "Your year as a story, with a picture to share at the end.": "Votre année en histoire, avec une image à partager à la fin.",
- "Watch again": "Revoir"
+ "Watch again": "Revoir",
+ "Type it from memory": "Tapez-le de mémoire",
+ "How to type it": "Comment le taper",
+ "Whole words": "Mots entiers",
+ "First letters only": "Premières lettres seulement",
+ "Type the verse": "Tapez le verset",
+ "One letter for each word…": "Une lettre par mot…",
+ "Type the verse…": "Tapez le verset…",
+ "{n} of {all} words": "{n} mots sur {all}",
+ "You know it.": "Vous le savez.",
+ "Nearly. Look at the words in red.": "Presque. Regardez les mots en rouge.",
+ "learning": "en cours",
+ "known by heart": "sus par cœur",
+ "due today": "à revoir aujourd’hui",
+ "{n}% known": "{n} % su"
 }

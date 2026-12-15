@@ -48,3 +48,34 @@ export function wordsOf(text: string): string[] {
   const w = text.split(/\s+/).filter(Boolean);
   return w.length >= 3 && w.length <= 30 ? w : [];
 }
+
+export interface Typed {
+  /** Each word of the verse: right, wrong, or not reached yet. */
+  words: { word: string; state: 'right' | 'wrong' | 'todo' }[];
+  right: number;
+  total: number;
+}
+
+const bare = (w: string) => w.toLocaleLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[’]/g, "'");
+
+/**
+ * Checks a verse typed from memory, word by word. With [firstLetters], only
+ * the first letter of each word is typed, run together or with spaces.
+ */
+export function checkTyped(text: string, typed: string, firstLetters = false): Typed {
+  const verse = [...text.matchAll(WORD)].map((m) => m[0]);
+  const given = firstLetters
+    ? [...bare(typed).replace(/[^\p{L}]/gu, '')]
+    : [...typed.matchAll(WORD)].map((m) => bare(m[0]));
+  let right = 0;
+  const words = verse.map((word, i) => {
+    if (i >= given.length) return { word, state: 'todo' as const };
+    const ok = firstLetters ? bare(word)[0] === given[i] : bare(word) === given[i];
+    if (ok) right++;
+    return { word, state: ok ? ('right' as const) : ('wrong' as const) };
+  });
+  return { words, right, total: verse.length };
+}
+
+/** How well a verse is known, from 0 to 1, by its box (MEMORY_GAPS has 7). */
+export const mastery = (box: number) => Math.max(0, Math.min(1, box / 6));

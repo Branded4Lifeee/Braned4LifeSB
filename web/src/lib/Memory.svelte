@@ -8,7 +8,7 @@
   import { dayNumber } from './user/backup';
   import { forget, learn, memories, onChange, practised, type MemoryRow } from './user/store';
   import { saving } from './user/status.svelte';
-  import { STARTER_VERSES, gapsIn, initials, shuffled, wordsOf, type Gap } from './memory';
+  import { STARTER_VERSES, checkTyped, gapsIn, initials, mastery, shuffled, wordsOf, type Gap } from './memory';
 
   let { books, go }: { books: Book[]; go: (p: Place) => void } = $props();
 
@@ -38,7 +38,10 @@
   }
 
   // Practice.
-  type Stage = 'read' | 'order' | 'gaps' | 'recall';
+  type Stage = 'read' | 'order' | 'gaps' | 'recall' | 'type';
+  // Typing it from memory, whole words or first letters.
+  let typed = $state('');
+  let firstOnly = $state(false);
   let queue: MemoryRow[] | null = $state(null);
   let index = $state(0);
   let known = $state(0);
@@ -77,6 +80,9 @@
     return m ? (texts.get(key(m)) ?? '') : '';
   });
   const words = $derived(wordsOf(text));
+  const typedCheck = $derived(checkTyped(text, typed, firstOnly));
+  const typedDone = $derived(typedCheck.total > 0 && typedCheck.words.every((w) => w.state !== 'todo'));
+  const typedScore = $derived(typedCheck.total ? typedCheck.right / typedCheck.total : 0);
   const finished = $derived.by(() => {
     const q = current();
     return !!q && index >= q.length;
@@ -94,6 +100,7 @@
     wrong = false;
     letters = false;
     checked = false;
+    typed = '';
   }
 
   function practise(q: MemoryRow[]) {
@@ -172,7 +179,7 @@
             {:else}
               <button class="primary" onclick={() => (stage = 'recall')}>{tr('Say it from memory')}</button>
             {/if}
-          {:else}
+          {:else if stage === 'recall'}
             {#if checked}
               <p class="verse">{text}</p>
               <button class="primary" onclick={() => grade(true)}>{tr('Got it')}</button>
@@ -181,7 +188,30 @@
               <p>{tr('Say the verse aloud, then check.')}</p>
               {#if letters}<p class="verse initials">{initials(text)}</p>{/if}
               <button class="primary" onclick={() => (checked = true)}>{tr('Check')}</button>
+              <button class="secondary" onclick={() => (stage = 'type')}>{tr('Type it from memory')}</button>
               <button class="link" onclick={() => (letters = !letters)}>{letters ? tr('Hide first letters') : tr('Show first letters')}</button>
+            {/if}
+          {:else if stage === 'type'}
+            <div class="chips" role="group" aria-label={tr('How to type it')}>
+              <button aria-pressed={!firstOnly} onclick={() => { firstOnly = false; typed = ''; }}>{tr('Whole words')}</button>
+              <button aria-pressed={firstOnly} onclick={() => { firstOnly = true; typed = ''; }}>{tr('First letters only')}</button>
+            </div>
+            <p class="verse typed" aria-hidden="true">
+              {#each typedCheck.words as w, i (i)}<span class="w {w.state}">{w.state === 'todo' ? '·'.repeat(Math.min(6, w.word.length)) : w.word}</span>{' '}{/each}
+            </p>
+            <label class="sr" for="typeit">{tr('Type the verse')}</label>
+            <!-- svelte-ignore a11y_autofocus -->
+            <textarea id="typeit" class="typebox" bind:value={typed} rows="3" autofocus autocapitalize="off" autocomplete="off" spellcheck="false" placeholder={firstOnly ? tr('One letter for each word…') : tr('Type the verse…')}></textarea>
+            <div class="meter" aria-live="polite">
+              <span style="width:{typedScore * 100}%"></span>
+              <small>{tr('{n} of {all} words', { n: typedCheck.right, all: typedCheck.total })}</small>
+            </div>
+            {#if typedDone}
+              <p class="score" class:good={typedScore >= 0.9}>{typedScore >= 0.9 ? tr('You know it.') : tr('Nearly. Look at the words in red.')}</p>
+              <button class={typedScore >= 0.9 ? 'primary' : 'secondary'} onclick={() => grade(true)}>{tr('Got it')}</button>
+              <button class={typedScore >= 0.9 ? 'secondary' : 'primary'} onclick={() => grade(false)}>{tr('Not yet')}</button>
+            {:else}
+              <button class="link" onclick={() => (stage = 'recall')}>{tr('Back')}</button>
             {/if}
           {/if}
         </div>
@@ -195,6 +225,11 @@
         {#each STARTER_VERSES as ref}<button onclick={() => startWith(ref)}>+ {ref}</button>{/each}
       </div>
     {:else if ready}
+      <div class="stats">
+        <div><strong>{all.length}</strong><span>{tr('learning')}</span></div>
+        <div><strong>{all.filter((m) => m.box >= 5).length}</strong><span>{tr('known by heart')}</span></div>
+        <div><strong>{due.length}</strong><span>{tr('due today')}</span></div>
+      </div>
       <div class="panel">
         <strong>{due.length === 0 ? tr('Nothing is due today') : due.length === 1 ? tr('1 verse to practice') : tr('{n} verses to practice', { n: due.length })}</strong>
         <p>{tr('A verse comes round less often the better you know it.')}</p>
@@ -209,6 +244,7 @@
         {@const days = m.due - today}
         <div class="row">
           <button class="main" onclick={() => practise([m])}>
+            <span class="ring" style="--p:{mastery(m.box)}" aria-label={tr('{n}% known', { n: Math.round(mastery(m.box) * 100) })}><svg viewBox="0 0 36 36" width="36" height="36" aria-hidden="true"><circle cx="18" cy="18" r="15" /><circle class="on" cx="18" cy="18" r="15" pathLength="100" /></svg></span>
             <strong>{refOf(m)}</strong>
             <span>{days <= 0 ? tr('Due now') : days === 1 ? tr('Tomorrow') : tr('In {n} days', { n: days })} · {texts.get(key(m))}</span>
           </button>
@@ -227,6 +263,32 @@
 </div>
 
 <style>
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-2); margin: 0 0 var(--space-3); }
+  .stats div { display: grid; gap: 2px; padding: var(--space-3) var(--space-4); border-radius: 18px; border: 1px solid color-mix(in srgb, var(--accent) 25%, var(--line)); background: radial-gradient(120% 160% at 0% 0%, color-mix(in srgb, var(--accent) 12%, transparent), transparent 60%), var(--surface); }
+  .stats strong { font-family: var(--heading-font, var(--reading-font)); font-size: 2rem; line-height: 1; font-variant-numeric: tabular-nums; }
+  .stats div:nth-child(2) strong { color: var(--accent); }
+  .stats span { color: var(--muted); font-size: 0.8rem; font-family: var(--ui-font); }
+  .main { grid-template-columns: auto minmax(0, 1fr); column-gap: var(--space-3); }
+  .main > :not(.ring) { grid-column: 2; }
+  .main .ring { grid-row: 1 / span 2; align-self: center; display: block; overflow: visible; color: inherit; -webkit-line-clamp: none; line-clamp: none; }
+  .ring circle { fill: none; stroke: color-mix(in srgb, var(--line) 90%, transparent); stroke-width: 3.5; }
+  .ring .on { stroke: var(--accent); stroke-linecap: round; stroke-dasharray: calc(var(--p) * 100) 100; transform: rotate(-90deg); transform-origin: center; transition: stroke-dasharray 600ms cubic-bezier(0.23, 1, 0.32, 1); }
+  .typed { min-height: 4.5em; }
+  .typed .w { transition: color 160ms; }
+  .typed .todo { color: color-mix(in srgb, var(--muted) 60%, transparent); letter-spacing: 0.1em; }
+  .typed .right { color: var(--accent); animation: typedPop 260ms cubic-bezier(0.23, 1, 0.32, 1); display: inline-block; }
+  .typed .wrong { color: #ff8a7a; text-decoration: line-through; text-decoration-thickness: 2px; }
+  @keyframes typedPop { from { transform: translateY(4px); opacity: 0.3; } }
+  .chips button[aria-pressed="true"] { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); }
+  .typebox { width: 100%; padding: var(--space-3) var(--space-4); border-radius: 16px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; font-size: 1.05rem; resize: vertical; }
+  .typebox:focus { outline: none; border-color: var(--accent); }
+  .meter { position: relative; height: 26px; margin: var(--space-2) 0; border-radius: 999px; background: color-mix(in srgb, var(--line) 50%, transparent); overflow: hidden; }
+  .meter span { position: absolute; inset: 0 auto 0 0; border-radius: 999px; background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 60%, transparent), var(--accent)); transition: width 300ms cubic-bezier(0.23, 1, 0.32, 1); }
+  .meter small { position: relative; display: block; text-align: center; line-height: 26px; font-family: var(--ui-font); font-weight: 600; color: var(--text); }
+  .score { font-family: var(--heading-font, var(--reading-font)); font-size: 1.4rem; margin: var(--space-3) 0 0; }
+  .score.good { color: var(--accent); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  @media (prefers-reduced-motion: reduce) { .typed .right { animation: none; } }
   .memory {
     max-width: 720px;
     margin: 0 auto;

@@ -1297,5 +1297,19 @@
  "Most time in {book}": "Am meisten Zeit in {book}",
  "Play your {year}": "Dein {year} abspielen",
  "Your year as a story, with a picture to share at the end.": "Dein Jahr als Geschichte, am Ende mit einem Bild zum Teilen.",
- "Watch again": "Noch einmal ansehen"
+ "Watch again": "Noch einmal ansehen",
+ "Type it from memory": "Aus dem Gedächtnis tippen",
+ "How to type it": "Wie du tippst",
+ "Whole words": "Ganze Wörter",
+ "First letters only": "Nur Anfangsbuchstaben",
+ "Type the verse": "Tippe den Vers",
+ "One letter for each word…": "Ein Buchstabe pro Wort …",
+ "Type the verse…": "Tippe den Vers …",
+ "{n} of {all} words": "{n} von {all} Wörtern",
+ "You know it.": "Du kannst ihn.",
+ "Nearly. Look at the words in red.": "Fast. Sieh dir die roten Wörter an.",
+ "learning": "im Lernen",
+ "known by heart": "auswendig",
+ "due today": "heute fällig",
+ "{n}% known": "{n} % gelernt"
 }

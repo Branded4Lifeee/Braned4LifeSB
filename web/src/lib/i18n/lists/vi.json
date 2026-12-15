@@ -1297,5 +1297,19 @@
  "Most time in {book}": "Nhiều thời gian nhất ở {book}",
  "Play your {year}": "Xem lại năm {year}",
  "Your year as a story, with a picture to share at the end.": "Năm của bạn như một câu chuyện, kèm hình để chia sẻ ở cuối.",
- "Watch again": "Xem lại"
+ "Watch again": "Xem lại",
+ "Type it from memory": "Gõ lại theo trí nhớ",
+ "How to type it": "Cách gõ",
+ "Whole words": "Cả từ",
+ "First letters only": "Chỉ chữ cái đầu",
+ "Type the verse": "Gõ câu Kinh Thánh",
+ "One letter for each word…": "Mỗi từ một chữ cái…",
+ "Type the verse…": "Gõ câu Kinh Thánh…",
+ "{n} of {all} words": "{n}/{all} từ",
+ "You know it.": "Bạn đã thuộc.",
+ "Nearly. Look at the words in red.": "Gần đúng. Xem các từ màu đỏ.",
+ "learning": "đang học",
+ "known by heart": "đã thuộc lòng",
+ "due today": "cần ôn hôm nay",
+ "{n}% known": "đã thuộc {n}%"
 }

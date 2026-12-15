@@ -24,8 +24,8 @@ Status: todo, doing, done (with commit), blocked (with why).
 | 2 | Reading streaks | done | Logic web/src/lib/streak.ts and lib/data/streak.dart (same rules, tested both sides); cards web/src/lib/Streak.svelte (Today, under the reading) and lib/today/streak_card.dart (Today, first row). A day counts after ~20 s on a chapter, marking a chapter or plan day read; the days chapters were first read count too. Reading days are kept on the device only (web kv 'readingDays', app Settings.readingDays); add them to backup and sync in step 20. | |
 | 3 | Prayer list and answered archive | done | Tally (answered, waiting, this year, longest wait), "Praying for N days", answered archive by month with "Answered after N days", a moment of thanks on marking answered, and "Pray through the list" (one prayer at a time, dark candlelit page). Web: PrayerJournal.svelte + prayers.ts; app: prayer_journal_screen.dart + pray_through_screen.dart (app journal strings are plain English, as before). |
 | 4 | Yearly recap | done | "Play your year": a full-screen story (progress bars, tap/hold, count-up numbers, busiest-month chart, top book, books finished, marks, answered prayer, closing verse) and a 1080x1350 share picture. Web: RecapStory.svelte + Recap.svelte; app: lib/mine/year_story.dart + your_year_screen.dart. Old page stays below the play card. | Exists: web/src/lib/Recap.svelte, lib/mine/your_year_screen.dart; make it a cinematic year in review |
-| 5 | Memory verse trainer | doing | Exists: lib/memory/memory_screen.dart, web/src/lib/Memory.svelte |
-| 6 | Sermon notes editor | todo | Exists: lib/study/sermons_screen.dart, web/src/lib/Sermons.svelte |
+| 5 | Memory verse trainer | done | Added "Type it from memory" (whole words or first letters only, live word-by-word check, score meter, suggested grade), stats (learning, known by heart, due today) and a mastery ring per verse. Web: Memory.svelte + memory.ts checkTyped; app: memory_screen.dart checkTyped, _Stats. | Exists: lib/memory/memory_screen.dart, web/src/lib/Memory.svelte |
+| 6 | Sermon notes editor | doing | Exists: lib/study/sermons_screen.dart, web/src/lib/Sermons.svelte |
 | 7 | Sharable sermons | todo | Share store: web/worker/shares.ts |
 | 8 | Daily devotionals (our own, ODB link only) | todo | |
 | 9 | Character profiles | todo | |
@@ -43,7 +43,7 @@ Status: todo, doing, done (with commit), blocked (with why).
 | 21 | Animated map | todo | Owner said "Astra" is GPT Astra 6.3 (another AI); we cannot run it, so build the map in our own code; owner may send visuals made there. Atlas in motion exists in the app (lib/study/atlas_screen.dart) |
 
 ## Current step
-Doing 5, memory verse trainer: Memory.svelte / lib/memory/memory_screen.dart already have gaps and review boxes; add levels (read, gaps, first letters, type it all), a daily review session and progress (website and app).
+Doing 6, sermon notes editor: upgrade web/src/lib/Sermons.svelte and lib/study/sermons_screen.dart with a formatting toolbar (heading, bold, list, quote, insert verse), outline view, word count and focus mode.
 
 ## Pushing
 The Android build thread asked (2026-12-15) to batch pushes about 20 minutes apart: Build cancels in-progress runs on each push to main, so frequent pushes stop the APK being built. Commit locally and push in batches.
