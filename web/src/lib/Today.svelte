@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { siege, openSiege } from './siege/siege.svelte';
   import { t, lang, locale } from './i18n/index.svelte';
   // Where the site opens, as lib/today/today_screen.dart: today's reading over
   // its picture, and under it only what is waiting for the reader.
@@ -335,6 +336,13 @@
           <small>{eveningAt(now) ? t('Evening') : t('Morning')}</small>
           <strong>{t('Daily Light')}</strong>
           <span>{t('A short reading made of verses')}</span>
+        </button>
+      {/if}
+      {#if siege.on}
+        <button class="card" onclick={() => openSiege()}>
+          <small>{t('Ask anything')}</small>
+          <strong>{t('Siege')}</strong>
+          <span>{t('A Bible teacher who opens the verses with you')}</span>
         </button>
       {/if}
       <button class="card" onclick={openGuide}>

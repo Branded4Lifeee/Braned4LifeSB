@@ -1,0 +1,253 @@
+// Siege on the page: whether it is on, the conversation (kept on this device
+// only), and asking. The server is worker/siege; it answers as a stream of
+// events: crisis, status, delta, done, error.
+import { at } from '../base';
+import { lang } from '../i18n/index.svelte';
+import { msg } from '../i18n/msg';
+
+export interface Said {
+  role: 'user' | 'assistant';
+  content: string;
+  /** Passages the answer cites, as tokens. */
+  refs?: string[];
+  credits?: string[];
+  /** The answer came with the helpline card. */
+  crisis?: boolean;
+  at: number;
+}
+
+export interface Conversation {
+  id: string;
+  title: string;
+  said: Said[];
+  at: number;
+}
+
+export interface SiegeSettings {
+  tradition: string | null;
+  length: 'short' | 'normal' | 'long';
+}
+
+export const TRADITION_NAMES: [string, string][] = [
+  ['catholic', msg('Catholic')],
+  ['orthodox', msg('Orthodox')],
+  ['lutheran', msg('Lutheran')],
+  ['reformed', msg('Reformed')],
+  ['wesleyan', msg('Methodist or Wesleyan')],
+  ['baptist', msg('Baptist')],
+  ['pentecostal', msg('Pentecostal')],
+  ['anglican', msg('Anglican')],
+  ['nondenominational', msg('Non-denominational')],
+];
+
+/** Lines the server shows while Siege looks things up (worker/siege/tools.ts statusLine), here so they are translated. */
+export const STATUS_LINES = [
+  msg('Reading {ref}…'),
+  msg('Searching the Bible for “{words}”…'),
+  msg('Looking up the topic “{words}”…'),
+  msg('Checking cross-references for {ref}…'),
+  msg('Looking at the Greek of {ref}…'),
+  msg('Looking at the Hebrew of {ref}…'),
+  msg('Studying the word {words}…'),
+  msg('Reading study notes on {ref}…'),
+  msg('Reading the introduction to {words}…'),
+  msg('Looking up “{words}”…'),
+  msg('Looking up {words}…'),
+  msg('Looking things up…'),
+];
+
+const KEY = 'b4l.siege';
+const SETTINGS_KEY = 'b4l.siege.settings';
+const MOST_KEPT = 30;
+
+function read<T>(key: string, fallback: T): T {
+  try {
+    const v = localStorage.getItem(key);
+    return v ? { ...fallback, ...JSON.parse(v) } : fallback;
+  } catch {
+    return fallback;
+  }
+}
+
+function readList(): Conversation[] {
+  try {
+    const v = JSON.parse(localStorage.getItem(KEY) ?? '[]');
+    return Array.isArray(v) ? v.filter((c) => c && Array.isArray(c.said)) : [];
+  } catch {
+    return [];
+  }
+}
+
+export const siege = $state({
+  /** The server has Siege on. */
+  on: false,
+  signedIn: false,
+  left: null as { asks: number; sermons: number; resets: number } | null,
+  resting: false,
+  open: false,
+  /** The passage Siege was opened from, as a token, and its name. */
+  from: null as { ref: string; name: string } | null,
+  conversations: readList(),
+  current: null as string | null,
+  busy: false,
+  /** What Siege is doing now: a line with {placeholders}, and their values. */
+  status: null as { text: string; values: Record<string, string> } | null,
+  /** The answer as it arrives. */
+  partial: '',
+  crisis: false,
+  error: null as null | 'limit' | 'resting' | 'offline' | 'server' | 'empty',
+  settings: read<SiegeSettings>(SETTINGS_KEY, { tradition: null, length: 'normal' }),
+});
+
+export function saveSettings() {
+  try {
+    localStorage.setItem(SETTINGS_KEY, JSON.stringify(siege.settings));
+  } catch {}
+}
+
+function keep() {
+  siege.conversations = siege.conversations.slice(0, MOST_KEPT);
+  try {
+    localStorage.setItem(KEY, JSON.stringify(siege.conversations));
+  } catch {}
+}
+
+export const currentConversation = () => siege.conversations.find((c) => c.id === siege.current) ?? null;
+
+export async function loadStatus() {
+  try {
+    const r = await fetch(at('api/siege/status'), { credentials: 'same-origin' });
+    if (!r.ok) return;
+    const s = await r.json();
+    siege.on = !!s.on;
+    siege.signedIn = !!s.signedIn;
+    siege.left = s.left ?? null;
+    siege.resting = !!s.resting;
+  } catch {}
+}
+
+export function openSiege(from: { ref: string; name: string } | null = null) {
+  siege.from = from;
+  siege.error = null;
+  // Coming from a verse starts a new conversation about it.
+  if (from) siege.current = null;
+  siege.open = true;
+}
+
+export function newConversation() {
+  siege.current = null;
+  siege.from = null;
+  siege.error = null;
+  siege.crisis = false;
+}
+
+export function deleteConversation(id: string) {
+  siege.conversations = siege.conversations.filter((c) => c.id !== id);
+  if (siege.current === id) siege.current = null;
+  keep();
+}
+
+export function deleteAll() {
+  siege.conversations = [];
+  siege.current = null;
+  keep();
+}
+
+const newId = () => Array.from(crypto.getRandomValues(new Uint8Array(6)), (b) => (b % 36).toString(36)).join('');
+
+/** Reads a stream of server-sent events, one JSON object each. */
+async function* events(body: ReadableStream<Uint8Array>): AsyncGenerator<Record<string, any>> {
+  const reader = body.getReader();
+  const decoder = new TextDecoder();
+  let buf = '';
+  for (;;) {
+    const { value, done } = await reader.read();
+    if (done) break;
+    buf += decoder.decode(value, { stream: true });
+    let i: number;
+    while ((i = buf.indexOf('\n\n')) >= 0) {
+      const chunk = buf.slice(0, i);
+      buf = buf.slice(i + 2);
+      if (!chunk.startsWith('data: ')) continue;
+      try {
+        yield JSON.parse(chunk.slice(6));
+      } catch {}
+    }
+  }
+}
+
+export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
+  const text = question.trim();
+  if (!text || siege.busy) return;
+  if (!navigator.onLine) {
+    siege.error = 'offline';
+    return;
+  }
+  let c = currentConversation();
+  if (!c) {
+    c = { id: newId(), title: text.slice(0, 80), said: [], at: Date.now() };
+    siege.conversations = [c, ...siege.conversations];
+    siege.current = c.id;
+    c = currentConversation()!;
+  }
+  c.said.push({ role: 'user', content: text, at: Date.now() });
+  c.at = Date.now();
+  keep();
+  siege.busy = true;
+  siege.status = null;
+  siege.partial = '';
+  siege.crisis = false;
+  siege.error = null;
+  let crisis = false;
+  try {
+    const r = await fetch(at('api/siege/ask'), {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({
+        messages: c.said.map((s) => ({ role: s.role, content: s.content })),
+        mode,
+        from: siege.from?.ref ?? null,
+        lang: lang.code,
+        settings: siege.settings,
+      }),
+    });
+    if (!r.ok || !r.body) {
+      const e = await r.json().catch(() => ({}));
+      siege.error = e.error === 'limit' ? 'limit' : e.error === 'resting' ? 'resting' : 'server';
+      if (e.left) siege.left = e.left;
+      // The question stays, so it can be sent again.
+      return;
+    }
+    for await (const ev of events(r.body)) {
+      if (ev.type === 'crisis') siege.crisis = crisis = true;
+      else if (ev.type === 'status') siege.status = { text: String(ev.text ?? ''), values: ev.values ?? {} };
+      else if (ev.type === 'delta') {
+        siege.status = null;
+        siege.partial += String(ev.text ?? '');
+      } else if (ev.type === 'done') {
+        c.said.push({ role: 'assistant', content: String(ev.text ?? siege.partial), refs: ev.refs ?? [], credits: ev.credits ?? [], crisis, at: Date.now() });
+        if (ev.left) siege.left = ev.left;
+        keep();
+      } else if (ev.type === 'error') {
+        siege.error = ev.code === 'resting' ? 'resting' : ev.code === 'empty' ? 'empty' : 'server';
+        if (ev.code === 'resting') siege.resting = true;
+      }
+    }
+  } catch {
+    siege.error = navigator.onLine ? 'server' : 'offline';
+  } finally {
+    siege.busy = false;
+    siege.status = null;
+    siege.partial = '';
+  }
+}
+
+/** The last question again, after an error. */
+export function retry() {
+  const c = currentConversation();
+  const last = c?.said.at(-1);
+  if (!c || !last || last.role !== 'user') return;
+  c.said.pop();
+  void ask(last.content);
+}

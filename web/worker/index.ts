@@ -22,6 +22,11 @@ interface Env {
   ROOMS?: DurableObjectNamespace;
   /** Siege's Bible database (worker/siege). Missing until the Website workflow has loaded it. */
   BIBLE?: D1Database;
+  /** Cloudflare Workers AI, for Siege. */
+  AI?: Ai;
+  SIEGE_MODEL?: string;
+  SIEGE_MODEL_DEEP?: string;
+  SIEGE?: string;
 }
 
 // The Android app in R2, kept current by .github/workflows/apk-to-r2.yml.
@@ -111,7 +116,7 @@ export default {
       if (!env.ROOMS) return new Response('Reading together is not on this copy of the site yet.', { status: 503 });
       return env.ROOMS.get(env.ROOMS.idFromName(id)).fetch(request);
     }
-    if (path.startsWith(`${APP}api/siege/`)) return siege(request, path.slice(`${APP}api/siege`.length), env);
+    if (path.startsWith(`${APP}api/siege/`)) return siege(request, path.slice(`${APP}api/siege`.length), env as never, ctx);
     if (path.startsWith(`${APP}api/sync/`)) return sync(request, path.slice(`${APP}api/sync`.length), env as unknown as SyncEnv);
     if (path.startsWith(`${APP}api/`)) return new Response('Not found', { status: 404 });
 

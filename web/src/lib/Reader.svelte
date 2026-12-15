@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { siege, openSiege } from './siege/siege.svelte';
   import { t as tr } from './i18n/index.svelte';
   import { flushSync } from 'svelte';
   import { chapter as loadChapter, translated, warm, direction, engravings, skipped as loadSkipped, TRANSLATIONS, TRANSLATION_LANG, HeldError, type Book, type Verse, type Engraving, type Skipped } from './data';
@@ -492,6 +493,7 @@
         title="{b?.name} {shown.chapter}:{v.label}"
         text={v.english}
         onclose={() => (selected = null)}
+        onask={siege.on && b ? () => { openSiege({ ref: `${b.code}.${shown!.chapter}.${number(v)}`, name: `${b.name} ${shown!.chapter}:${v.label}` }); selected = null; } : undefined}
         onstudy={() => {
           studied = { verse: number(v), label: v.label, lang: v.lang, text: v.english };
           studying = true;
