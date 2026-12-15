@@ -1220,5 +1220,19 @@
  "Children": "Niños",
  "Outreach, people new to faith": "Evangelización, personas nuevas en la fe",
  "Richer plan": "Plan más completo",
- "A stronger model studies longer and writes in more depth. Takes a few minutes.": "Un modelo más potente estudia más tiempo y escribe con más profundidad. Tarda unos minutos."
+ "A stronger model studies longer and writes in more depth. Takes a few minutes.": "Un modelo más potente estudia más tiempo y escribe con más profundidad. Tarda unos minutos.",
+ "Conversations are kept in your account, so they open on every device where you sign in.": "Las conversaciones se guardan en tu cuenta, así se abren en cada dispositivo donde inicies sesión.",
+ "Let Siege remember things": "Dejar que Siege recuerde cosas",
+ "Siege may ask to keep short facts, like your church role or what you are studying. Nothing is kept unless you tap Keep.": "Siege puede pedir guardar datos breves, como tu papel en la iglesia o lo que estás estudiando. No se guarda nada salvo que toques Guardar.",
+ "What Siege remembers": "Lo que Siege recuerda",
+ "Forget “{title}”": "Olvidar «{title}»",
+ "Forget everything": "Olvidarlo todo",
+ "Nothing yet.": "Nada todavía.",
+ "Your conversations and the facts you keep are stored in your account until you delete them. Deleting your account removes them.": "Tus conversaciones y los datos que guardas se conservan en tu cuenta hasta que los borres. Al borrar tu cuenta se eliminan.",
+ "Siege would like to remember": "Siege quiere recordar",
+ "Siege would like to remember:": "Siege quiere recordar:",
+ "Kept. You can see it in Siege settings.": "Guardado. Puedes verlo en los ajustes de Siege.",
+ "Not kept.": "No guardado.",
+ "Keep": "Guardar",
+ "No thanks": "No, gracias"
 }

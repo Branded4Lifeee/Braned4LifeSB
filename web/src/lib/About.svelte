@@ -77,6 +77,14 @@
         <li><strong>Share links.</strong> Something you share by a branded4life.net/s/ link (a study, or an invitation to read together) is saved on this site under a random address, so anyone with the link can open it. Your device keeps a key that lets you change or delete it; only a scrambled form of that key is kept on the server. An invitation to read together holds only the chapter, never the room code.</li>
       </ul>
 
+      <h2>Siege, the Bible teacher</h2>
+      <p>When you ask Siege something, your question and the conversation so far are sent to answer it. Questions are answered by AI models that run on Cloudflare (Workers AI). Sermon plans may be written by an AI service the site pays for, which does not use what is sent to it to train its models. Neither keeps what you ask for this site.</p>
+      <ul>
+        <li>Without an account, your conversations stay in your browser. The server keeps only a count of questions per day, linked to a scrambled form of your internet address, for a week, so everyone gets a fair share.</li>
+        <li>With an account, your conversations and any short facts you chose to keep (you tap Keep each time) are stored in your account until you delete them, in Siege's settings or by deleting the account. They are in your account download too.</li>
+        <li>Siege is never asked to keep anything about health, relationships, money or other private matters, and nothing at all from a message where you may be in danger.</li>
+      </ul>
+
       <h2>The server</h2>
       <p>The site is served by Cloudflare. Like any web host, Cloudflare sees your internet address when your browser asks for a page; its own privacy policy covers what it keeps. The site's own request logs are turned off, and it keeps no record of who visits or what they read.</p>
 
@@ -117,6 +125,7 @@
       <p>The Bible texts, notes, maps and pictures come from the people and projects listed under <a href="/StudyBible/about">Sources and credits</a>, each under its own license. Many are in the public domain. If you copy them elsewhere, follow the license given there. The site's own code is open on <a href="https://github.com/GhostKrampus/Gecko-Bible" rel="noopener">GitHub</a>.</p>
 
       <h2>The Guide and study helps</h2>
+      <p>Siege is an AI study helper. It can be wrong, even though every verse it shows comes from this site's own Bible text. It is not a pastor, a counsellor or a prophet; check what it says against Scripture and talk with your church. Use it for Bible study and faith, not to harm anyone. Daily limits keep it free for everyone.</p>
       <p>Notes, summaries and answers in the study helps and the Guide are aids to reading the Bible, not a replacement for it, for your church, or for a pastor. Check what you read against Scripture.</p>
 
       <h2>No promises</h2>

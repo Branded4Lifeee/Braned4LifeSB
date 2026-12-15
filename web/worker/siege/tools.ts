@@ -21,7 +21,12 @@ export interface ToolContext {
   db: Db;
   /** Two-letter country of the visit: the King James is held back in the UK (worker/region.ts). */
   country?: string | null;
+  /** More tools for this request only, such as remember for signed-in people. */
+  extra?: { specs: ToolSpec[]; handlers: Record<string, (input: Record<string, unknown>) => Promise<unknown>> };
 }
+
+/** Every tool this request may use. */
+export const specsFor = (ctx: ToolContext): ToolSpec[] => [...TOOL_SPECS, ...(ctx.extra?.specs ?? [])];
 
 export interface Book {
   id: number;
@@ -651,7 +656,8 @@ const MOST_CHARACTERS = 8000;
  * input) comes back as {error} for the model to read and correct.
  */
 export async function runTool(ctx: ToolContext, name: string, input: unknown): Promise<{ result: unknown; isError: boolean }> {
-  const handler = HANDLERS[name];
+  const own = ctx.extra?.handlers[name];
+  const handler: Handler | undefined = own ? (_c, input) => own(input as Record<string, unknown>) : HANDLERS[name];
   if (!handler) return { result: { error: `No tool named ${name}.` }, isError: true };
   if (!input || typeof input !== 'object' || Array.isArray(input)) return { result: { error: 'The input must be a JSON object.' }, isError: true };
   try {

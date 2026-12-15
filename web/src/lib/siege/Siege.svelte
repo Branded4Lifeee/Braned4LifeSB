@@ -7,7 +7,7 @@
   import type { Book } from '../data';
   import type { Place } from '../settings.svelte';
   import UrgentHelp from '../UrgentHelp.svelte';
-  import { siege, ask, retry, newConversation, deleteConversation, deleteAll, saveSettings, TRADITION_NAMES, type Said } from './siege.svelte';
+  import { siege, ask, retry, newConversation, deleteConversation, deleteAll, saveSettings, loadMemories, forgetMemory, forgetAllMemories, answerProposal, TRADITION_NAMES, type Said } from './siege.svelte';
   import { blocks, plainText, parseToken } from './answer';
   import Answer from './Answer.svelte';
   import SermonPlanner from './SermonPlanner.svelte';
@@ -127,7 +127,7 @@
         {:else}
           <p class="quiet">{t('No conversations yet.')}</p>
         {/if}
-        <p class="quiet small">{t('Conversations are kept on this device only.')}</p>
+        <p class="quiet small">{siege.signedIn ? t('Conversations are kept in your account, so they open on every device where you sign in.') : t('Conversations are kept on this device only.')}</p>
       </div>
     {:else if view === 'settings'}
       <div class="scroll">
@@ -147,8 +147,31 @@
             <option value="long">{t('Long')}</option>
           </select>
         </label>
+        {#if siege.signedIn}
+          <label class="toggle">
+            <input type="checkbox" bind:checked={siege.settings.memory} onchange={saveSettings} />
+            <span>{t('Let Siege remember things')}<small>{t('Siege may ask to keep short facts, like your church role or what you are studying. Nothing is kept unless you tap Keep.')}</small></span>
+          </label>
+          <section class="memories" aria-label={t('What Siege remembers')}>
+            <h3>{t('What Siege remembers')}</h3>
+            {#await siege.memories ?? loadMemories()}
+              <p class="quiet small">{t('Loading…')}</p>
+            {:then}
+              {#if siege.memories?.length}
+                <ul>
+                  {#each siege.memories as m (m.id)}
+                    <li><span>{m.text}</span><button class="del" onclick={() => forgetMemory(m.id)} aria-label={t('Forget “{title}”', { title: m.text })}>×</button></li>
+                  {/each}
+                </ul>
+                <button class="link" onclick={forgetAllMemories}>{t('Forget everything')}</button>
+              {:else}
+                <p class="quiet small">{t('Nothing yet.')}</p>
+              {/if}
+            {/await}
+          </section>
+        {/if}
         <p class="quiet small">{t('Siege is an AI study helper and can make mistakes. Check the verses, and talk with your pastor.')}</p>
-        <p class="quiet small">{t('What you ask is sent to answer it and is not stored on the server. Only a count of questions is kept, for fair use.')}</p>
+        <p class="quiet small">{siege.signedIn ? t('Your conversations and the facts you keep are stored in your account until you delete them. Deleting your account removes them.') : t('What you ask is sent to answer it and is not stored on the server. Only a count of questions is kept, for fair use.')}</p>
       </div>
     {:else}
       <div class="scroll" bind:this={list} aria-live="polite">
@@ -172,6 +195,16 @@
               {#if s.crisis}<UrgentHelp {country} />{/if}
               <article class="answer">
                 <Answer text={s.content} {nameOf} {byCode} open={openInReader} />
+                {#each s.proposals ?? [] as p (p.id)}
+                  <div class="keep" role="group" aria-label={t('Siege would like to remember')}>
+                    <span>{t('Siege would like to remember:')} <em>{p.text}</em></span>
+                    {#if p.state === 'kept'}<small>{t('Kept. You can see it in Siege settings.')}</small>
+                    {:else if p.state === 'dropped'}<small>{t('Not kept.')}</small>
+                    {:else}
+                      <div><button class="yes" onclick={() => answerProposal(s, p.id, true)}>{t('Keep')}</button><button onclick={() => answerProposal(s, p.id, false)}>{t('No thanks')}</button></div>
+                    {/if}
+                  </div>
+                {/each}
                 {#if s.credits?.length}<p class="credits">{s.credits.join(' · ')}</p>{/if}
                 <div class="after">
                   <button onclick={() => copy(s, i)}>{copied === i ? t('Copied') : t('Copy')}</button>
@@ -287,6 +320,19 @@
   .history .open span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .history small { color: var(--muted); }
   .history .del { width: 44px; border: none; background: none; color: var(--muted); font-size: 1.2rem; cursor: pointer; }
+  .keep { display: grid; gap: var(--space-2); margin: 0 0 0.8em; padding: var(--space-3); border-radius: var(--radius); border: 1px dashed color-mix(in srgb, var(--accent) 50%, transparent); font-family: var(--ui-font); font-size: 0.9rem; }
+  .keep div { display: flex; gap: var(--space-2); }
+  .keep button { min-height: 36px; padding: 0 var(--space-4); border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--text); font: inherit; cursor: pointer; }
+  .keep .yes { background: var(--accent); border-color: var(--accent); color: var(--base, #000); font-weight: 600; }
+  .keep small { color: var(--muted); }
+  .toggle { display: flex; gap: var(--space-3); align-items: flex-start; cursor: pointer; }
+  .toggle input { width: 22px; height: 22px; margin-top: 2px; accent-color: var(--accent); }
+  .toggle span { display: grid; gap: 2px; font-weight: 600; }
+  .toggle small { font-weight: 400; color: var(--muted); }
+  .memories h3 { margin: 0 0 var(--space-2); font-size: 0.95rem; }
+  .memories ul { list-style: none; margin: 0 0 var(--space-2); padding: 0; }
+  .memories li { display: flex; align-items: center; justify-content: space-between; gap: var(--space-2); min-height: 44px; border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent); }
+  .memories .del { width: 44px; height: 44px; border: none; background: none; color: var(--muted); font-size: 1.2rem; cursor: pointer; }
   .field { display: grid; gap: var(--space-1); }
   .field span { font-weight: 600; }
   .field small { color: var(--muted); }

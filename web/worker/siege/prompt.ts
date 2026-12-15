@@ -56,10 +56,22 @@ About 120 to 250 words unless the request says to go deeper, then up to about 60
 export interface Settings {
   tradition?: string | null;
   length?: 'short' | 'normal' | 'long' | null;
+  /** Signed-in people can turn memory off. */
+  memory?: boolean;
 }
 
 /** The note sent with each request, after the system prompt. */
-export function requestNote(o: { lang: string; settings: Settings; from?: string | null; deeper: boolean; today: string }): string {
+export function requestNote(o: {
+  lang: string;
+  settings: Settings;
+  from?: string | null;
+  deeper: boolean;
+  today: string;
+  /** Facts the person chose to keep, and their latest conversation titles. */
+  memories?: string[];
+  recent?: string[];
+  canRemember?: boolean;
+}): string {
   const lines = [`Answer in ${LANGUAGE_NAMES[o.lang] ?? 'English'}. Today is ${o.today}.`];
   const t = o.settings.tradition;
   if (t && (TRADITIONS as readonly string[]).includes(t)) lines.push(`The person's own tradition: ${t}.`);
@@ -67,6 +79,10 @@ export function requestNote(o: { lang: string; settings: Settings; from?: string
   else if (o.settings.length === 'short') lines.push('The person prefers short answers: about 100 words.');
   else if (o.settings.length === 'long') lines.push('The person prefers fuller answers: up to about 400 words.');
   if (o.from) lines.push(`The person opened Siege from ${o.from}; questions are probably about it.`);
+  if (o.memories?.length) lines.push(`What the person asked you to remember (use it naturally, do not list it back): ${o.memories.map((m) => `"${m}"`).join('; ')}.`);
+  if (o.recent?.length) lines.push(`Their latest conversations with you: ${o.recent.map((m) => `"${m}"`).join('; ')}.`);
+  if (o.canRemember)
+    lines.push('If they tell you something lasting about their church role, tradition, studies or goals, you may call remember once to propose keeping it; never anything private or sensitive.');
   return lines.join(' ');
 }
 

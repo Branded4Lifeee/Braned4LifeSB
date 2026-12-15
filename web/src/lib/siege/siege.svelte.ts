@@ -13,6 +13,8 @@ export interface Said {
   credits?: string[];
   /** The answer came with the helpline card. */
   crisis?: boolean;
+  /** Facts Siege asked to remember: kept only if the person taps Keep. */
+  proposals?: { id: string; text: string; state?: 'kept' | 'dropped' }[];
   at: number;
 }
 
@@ -26,6 +28,8 @@ export interface Conversation {
 export interface SiegeSettings {
   tradition: string | null;
   length: 'short' | 'normal' | 'long';
+  /** Signed in: let Siege propose facts to remember, and use the kept ones. */
+  memory: boolean;
 }
 
 export const TRADITION_NAMES: [string, string][] = [
@@ -98,7 +102,9 @@ export const siege = $state({
   partial: '',
   crisis: false,
   error: null as null | 'limit' | 'resting' | 'offline' | 'server' | 'empty',
-  settings: read<SiegeSettings>(SETTINGS_KEY, { tradition: null, length: 'normal' }),
+  settings: read<SiegeSettings>(SETTINGS_KEY, { tradition: null, length: 'normal', memory: true }),
+  /** Signed in: what Siege remembers, once loaded. */
+  memories: null as { id: string; text: string }[] | null,
 });
 
 export function saveSettings() {
@@ -126,6 +132,7 @@ export async function loadStatus() {
     siege.left = s.left ?? null;
     siege.resting = !!s.resting;
     siege.rich = !!s.rich;
+    if (siege.signedIn) void pullConversations();
   } catch {}
 }
 
@@ -148,12 +155,85 @@ export function deleteConversation(id: string) {
   siege.conversations = siege.conversations.filter((c) => c.id !== id);
   if (siege.current === id) siege.current = null;
   keep();
+  if (siege.signedIn) void call(`convs/${id}`, 'DELETE');
 }
 
 export function deleteAll() {
   siege.conversations = [];
   siege.current = null;
   keep();
+  if (siege.signedIn) void call('convs', 'DELETE');
+}
+
+/** A call to Siege's account routes; null when it fails. */
+async function call(path: string, method = 'GET', body?: unknown): Promise<any> {
+  try {
+    const r = await fetch(at(`api/siege/${path}`), {
+      method,
+      credentials: 'same-origin',
+      headers: body === undefined ? undefined : { 'content-type': 'application/json' },
+      body: body === undefined ? undefined : JSON.stringify(body),
+    });
+    return r.ok ? await r.json() : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Signed in: the conversation is kept in the account too. */
+function pushConversation(c: Conversation) {
+  if (siege.signedIn) void call(`convs/${c.id}`, 'PUT', { title: c.title, at: c.at, said: c.said });
+}
+
+/** Signed in: brings in conversations from the account that this device lacks or has older. */
+export async function pullConversations() {
+  const list = (await call('convs'))?.conversations as { id: string; title: string; at: number }[] | undefined;
+  if (!list) return;
+  const here = new Map(siege.conversations.map((c) => [c.id, c]));
+  let changed = false;
+  for (const item of list.slice(0, MOST_KEPT)) {
+    const mine = here.get(item.id);
+    if (mine && mine.at >= item.at) continue;
+    const c = await call(`convs/${item.id}`);
+    if (!c || !Array.isArray(c.said)) continue;
+    here.set(item.id, { id: item.id, title: c.title, at: c.at, said: c.said });
+    changed = true;
+  }
+  // Conversations made here before signing in go into the account.
+  const known = new Set(list.map((c) => c.id));
+  for (const c of siege.conversations) if (!known.has(c.id)) pushConversation(c);
+  if (changed) {
+    siege.conversations = [...here.values()].sort((a, b) => b.at - a.at);
+    keep();
+  }
+}
+
+export async function loadMemories() {
+  const r = await call('memory');
+  siege.memories = r?.memories ?? siege.memories;
+}
+
+export async function forgetMemory(id: string) {
+  siege.memories = (siege.memories ?? []).filter((m) => m.id !== id);
+  await call(`memory/${id}`, 'DELETE');
+}
+
+export async function forgetAllMemories() {
+  siege.memories = [];
+  await call('memory', 'DELETE');
+}
+
+/** Keep or No thanks, under an answer. */
+export async function answerProposal(s: Said, id: string, yes: boolean) {
+  const p = s.proposals?.find((x) => x.id === id);
+  if (!p || p.state) return;
+  p.state = yes ? 'kept' : 'dropped';
+  const ok = await call(`memory/${id}/${yes ? 'keep' : 'drop'}`, 'POST');
+  if (!ok && yes) p.state = undefined;
+  keep();
+  const c = siege.conversations.find((x) => x.said.includes(s));
+  if (c) pushConversation(c);
+  if (yes && ok) siege.memories = null;
 }
 
 const newId = () => Array.from(crypto.getRandomValues(new Uint8Array(6)), (b) => (b % 36).toString(36)).join('');
@@ -229,9 +309,10 @@ export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
         siege.status = null;
         siege.partial += String(ev.text ?? '');
       } else if (ev.type === 'done') {
-        c.said.push({ role: 'assistant', content: String(ev.text ?? siege.partial), refs: ev.refs ?? [], credits: ev.credits ?? [], crisis, at: Date.now() });
+        c.said.push({ role: 'assistant', content: String(ev.text ?? siege.partial), refs: ev.refs ?? [], credits: ev.credits ?? [], crisis, proposals: ev.proposals?.length ? ev.proposals : undefined, at: Date.now() });
         if (ev.left) siege.left = ev.left;
         keep();
+        pushConversation(c);
       } else if (ev.type === 'error') {
         siege.error = ev.code === 'resting' ? 'resting' : ev.code === 'empty' ? 'empty' : 'server';
         if (ev.code === 'resting') siege.resting = true;

@@ -1220,5 +1220,19 @@
  "Children": "Enfants",
  "Outreach, people new to faith": "Évangélisation, personnes nouvelles dans la foi",
  "Richer plan": "Plan plus riche",
- "A stronger model studies longer and writes in more depth. Takes a few minutes.": "Un modèle plus puissant étudie plus longtemps et écrit plus en profondeur. Prend quelques minutes."
+ "A stronger model studies longer and writes in more depth. Takes a few minutes.": "Un modèle plus puissant étudie plus longtemps et écrit plus en profondeur. Prend quelques minutes.",
+ "Conversations are kept in your account, so they open on every device where you sign in.": "Les conversations sont gardées dans ton compte, pour s’ouvrir sur chaque appareil où tu te connectes.",
+ "Let Siege remember things": "Laisser Siege se souvenir",
+ "Siege may ask to keep short facts, like your church role or what you are studying. Nothing is kept unless you tap Keep.": "Siege peut demander à garder de courts faits, comme ton rôle dans l’Église ou ce que tu étudies. Rien n’est gardé si tu ne touches pas Garder.",
+ "What Siege remembers": "Ce dont Siege se souvient",
+ "Forget “{title}”": "Oublier « {title} »",
+ "Forget everything": "Tout oublier",
+ "Nothing yet.": "Rien pour l’instant.",
+ "Your conversations and the facts you keep are stored in your account until you delete them. Deleting your account removes them.": "Tes conversations et les faits que tu gardes restent dans ton compte jusqu’à ce que tu les supprimes. Supprimer ton compte les efface.",
+ "Siege would like to remember": "Siege aimerait se souvenir",
+ "Siege would like to remember:": "Siege aimerait se souvenir :",
+ "Kept. You can see it in Siege settings.": "Gardé. Tu le retrouves dans les réglages de Siege.",
+ "Not kept.": "Pas gardé.",
+ "Keep": "Garder",
+ "No thanks": "Non merci"
 }
