@@ -32,6 +32,8 @@ export const SHARE_ID = /^[a-z0-9]{10}$/;
 /** A study of 5,000 noted verses fits; anything larger is not a share. */
 export const MAX_SHARE = 512 * 1024;
 const MAX_TITLE = 120;
+/** Sermon notes far longer than an hour's preaching. */
+const MAX_SERMON = 100_000;
 
 export interface Stored {
   v: 1;
@@ -72,6 +74,12 @@ export function checkedShare(raw: unknown): { kind: Kind; title: string; body: u
     const b = body as Record<string, unknown>;
     const int = (n: unknown) => typeof n === 'number' && Number.isInteger(n) && n > 0 && n < 1000;
     if (!int(b.book) || !int(b.chapter) || Object.keys(b).some((k) => k !== 'book' && k !== 'chapter')) return 'A friend share holds only a place.';
+  }
+  if (kind === 'sermon') {
+    // Sermon notes: their date and text (web/src/lib/sermons.ts, lib/study/sermons_screen.dart).
+    const b = body as Record<string, unknown>;
+    if (typeof b.text !== 'string' || !b.text.trim() || b.text.length > MAX_SERMON || typeof b.date !== 'string' || b.date.length > 20) return 'Sermon notes need their text.';
+    return { kind: 'sermon', title: title.trim(), body: { date: b.date, text: b.text } };
   }
   return { kind: kind as Kind, title: title.trim(), body };
 }

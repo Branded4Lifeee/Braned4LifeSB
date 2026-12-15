@@ -167,6 +167,12 @@ class Settings extends ChangeNotifier {
         : _store.setString('shareKey.$id', key),
   );
 
+  /// The /s/ link a set of sermon notes was shared under, so sharing again
+  /// updates it.
+  String? sermonShare(String id) => _store.getString('sermonShare.$id');
+  void setSermonShare(String id, String share) =>
+      _save(_store.setString('sermonShare.$id', share));
+
   /// Studies made here or followed from a share link, as JSON in the website's
   /// shape (lib/study/my_studies.dart).
   String get studies => _store.getString('studies') ?? '';

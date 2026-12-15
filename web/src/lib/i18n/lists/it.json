@@ -647,7 +647,6 @@
  "Sermon or study title": "Titolo della predica o dello studio",
  "Date": "Data",
  "Type your notes. Type a verse such as John 3:16 or Rom 8:28-30 and it opens out in Read with verses.": "Scrivi i tuoi appunti. Digita un versetto come Giovanni 3:16 o Rm 8:28-30 e si apre in Leggi con i versetti.",
- "Share or copy": "Condividi o copia",
  "The text could not be loaded.": "Non è stato possibile caricare il testo.",
  "These notes could not be found.": "Questi appunti non sono stati trovati.",
  "Notes for a sermon, a Bible study or a class. Type a verse, such as John 3:16, and it opens out under its paragraph. They stay on this device and go into your backup.": "Appunti per una predica, uno studio biblico o una lezione. Digita un versetto, come Giovanni 3:16, e si apre sotto il suo paragrafo. Restano su questo dispositivo e finiscono nel tuo backup.",
@@ -1324,5 +1323,11 @@
  "1 word": "1 parola",
  "{n} words": "{n} parole",
  "about {n} min to preach": "circa {n} min di predica",
- "bold": "grassetto"
+ "bold": "grassetto",
+ "Open in your sermon notes": "Apri nei tuoi appunti di predica",
+ "Save to my sermon notes": "Salva nei miei appunti di predica",
+ "Saving keeps your own copy on this device. Nothing about you is sent to the person who shared it.": "Salvando tieni una tua copia su questo dispositivo. Nulla su di te viene inviato a chi l’ha condiviso.",
+ "Anyone with the link can read these notes with the verses written out. Share again after changes to update it.": "Chiunque abbia il link può leggere questi appunti con i versetti per intero. Condividi di nuovo dopo le modifiche per aggiornarlo.",
+ "Share as a link": "Condividi come link",
+ "Copy the text": "Copia il testo"
 }

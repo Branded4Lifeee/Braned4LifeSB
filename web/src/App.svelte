@@ -434,7 +434,7 @@
     {:else if view === 'sermons'}
       {#await import('./lib/Sermons.svelte') then { default: Sermons }}<Sermons {books} go={(p) => go(p, 'pick')} opened={subKey} onopen={(k) => openSub('sermons', k)} />{/await}
     {:else if view === 'shared'}
-      {#await import('./lib/Shared.svelte') then { default: Shared }}<Shared id={subKey ?? ''} {books} openStudy={(k) => openSub('studies', k)} />{/await}
+      {#await import('./lib/Shared.svelte') then { default: Shared }}<Shared id={subKey ?? ''} {books} openStudy={(k) => openSub('studies', k)} go={(p) => go(p, 'pick')} openSermon={(k) => openSub('sermons', k)} />{/await}
     {:else if view === 'studies'}
       {#await import('./lib/Studies.svelte') then { default: Studies }}<Studies {books} go={(p) => go(p, 'pick')} opened={subKey} onopen={(k) => openSub('studies', k)} />{/await}
     {:else if view === 'group'}

@@ -17,6 +17,7 @@ import '../reading_font.dart';
 import '../settings.dart';
 import '../share/share_links.dart';
 import 'my_studies.dart';
+import 'sermons_screen.dart' show SharedSermonView;
 import 'share_study.dart' show openSharedLink;
 
 class StudiesScreen extends StatelessWidget {
@@ -996,6 +997,17 @@ class _SharedLinkScreenState extends State<SharedLinkScreen> {
       );
     } else if (s == null) {
       body = const Center(child: CircularProgressIndicator());
+    } else if (s.kind == 'sermon' &&
+        s.body is Map &&
+        (s.body as Map)['text'] is String) {
+      final sermon = s.body as Map;
+      body = SharedSermonView(
+        repository: widget.repository,
+        settings: widget.settings,
+        title: s.title,
+        date: sermon['date'] is String ? sermon['date'] as String : '',
+        text: sermon['text'] as String,
+      );
     } else if (s.kind != 'study') {
       body = Padding(
         padding: const EdgeInsets.all(24),

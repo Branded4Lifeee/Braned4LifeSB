@@ -6,6 +6,8 @@
   import type { Place } from './settings.svelte';
   import { placeName } from './refs';
   import { saving } from './user/status.svelte';
+  import { getValue, setValue } from './user/store';
+  import { makeShare, updateShare, canEdit } from './shares';
   import { sermons as loadAll, saveSermon, deleteSermon, newId, findRefs, versesOf, paragraphs, sermonSlides, prayFor, outline, length, noteBlock, type Sermon, type Found, type Slide } from './sermons';
 
   let { books, go, opened = null, onopen }: { books: Book[]; go: (p: Place) => void; opened?: string | null; onopen: (k: string | null) => void } = $props();
@@ -178,6 +180,47 @@
     else if (e.key === 'k') { e.preventDefault(); askVerse(); }
   }
 
+  // Sharing by link: the notes go up under a /s/ link anyone can open; sharing
+  // again updates the same link.
+  let link = $state('');
+  let linking = $state(false);
+  let linkProblem = $state('');
+  let linkCopied = $state(false);
+  async function shareLink() {
+    const s = cur();
+    if (!s || !s.text.trim()) return;
+    clearTimeout(timer);
+    await save();
+    linking = true;
+    linkProblem = '';
+    try {
+      const made = (await getValue<Record<string, string>>('sermonShares')) ?? {};
+      const title = s.title.trim() || tr('Untitled');
+      const body = { date: s.date, text: s.text };
+      const have = made[s.id];
+      if (have && (await canEdit(have))) {
+        await updateShare(have, 'sermon', title, body);
+        link = `${location.origin}/s/${have}`;
+      } else {
+        const m = await makeShare('sermon', title, body);
+        await setValue('sermonShares', { ...made, [s.id]: m.id });
+        link = m.url;
+      }
+    } catch (e) {
+      linkProblem = e instanceof Error ? tr(e.message) : tr('Could not make the link. Check the connection and try again.');
+    }
+    linking = false;
+  }
+  async function sendLink() {
+    const s = cur();
+    if (navigator.share) await navigator.share({ title: s?.title, url: link }).catch(() => {});
+    else {
+      await navigator.clipboard?.writeText(link);
+      linkCopied = true;
+      setTimeout(() => (linkCopied = false), 1800);
+    }
+  }
+
   async function share() {
     const s = cur();
     if (!s) return;
@@ -228,8 +271,20 @@
         <textarea id="sn" bind:this={area} bind:value={current.text} oninput={changed} onkeydown={keys} rows="16" placeholder={tr('Type your notes. Type a verse such as John 3:16 or Rom 8:28-30 and it opens out in Read with verses.')}></textarea>
         <p class="meta" aria-live="polite"><span>{size.words === 1 ? tr('1 word') : tr('{n} words', { n: size.words })} · {tr('about {n} min to preach', { n: size.minutes })}</span><span>{state_}</span></p>
       </div>
+      {#if link || linkProblem}
+        <div class="linked" role="status">
+          {#if link}
+            <span class="url">{link.replace(/^https?:\/\//, '')}</span>
+            <button class="go" onclick={sendLink}>{linkCopied ? tr('Copied') : tr('Send the link')}</button>
+            <small>{tr('Anyone with the link can read these notes with the verses written out. Share again after changes to update it.')}</small>
+          {:else}
+            <small>{linkProblem}</small>
+          {/if}
+        </div>
+      {/if}
       <div class="chips">
-        <button onclick={share}>{tr('Share or copy')}</button>
+        <button class="on" onclick={shareLink} disabled={linking || !current.text.trim()}>{linking ? tr('Making the link…') : tr('Share as a link')}</button>
+        <button onclick={share}>{tr('Copy the text')}</button>
         <button onclick={remove}>{tr('Delete')}</button>
       </div>
     {:else}
@@ -271,6 +326,10 @@
   .lab { display: block; margin-top: var(--space-3); font-weight: 600; color: var(--accent); }
   textarea { width: 100%; padding: var(--space-3); border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); color: var(--text); font-family: var(--reading-font); font-size: 1.05rem; line-height: 1.55; resize: vertical; }
   .small { font-size: 0.85rem; min-height: 1.2em; }
+  .linked { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: var(--space-2) var(--space-3); margin: var(--space-3) 0; padding: var(--space-3) var(--space-4); border-radius: 18px; border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); background: radial-gradient(120% 160% at 0% 0%, color-mix(in srgb, var(--accent) 16%, transparent), transparent 60%), var(--surface); animation: askIn 260ms cubic-bezier(0.23, 1, 0.32, 1); }
+  .linked .url { font-family: var(--ui-font); font-weight: 600; color: var(--accent); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .linked .go { min-height: 44px; padding: 0 var(--space-4); border-radius: 999px; border: none; background: var(--accent); color: var(--base); font: inherit; font-weight: 600; cursor: pointer; }
+  .linked small { grid-column: 1 / -1; color: var(--muted); }
   .editor { position: relative; border-radius: calc(var(--radius) + 4px); border: 1px solid var(--line); background: var(--surface); overflow: hidden; transition: border-color 160ms; }
   .editor:focus-within { border-color: color-mix(in srgb, var(--accent) 70%, transparent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 12%, transparent); }
   .editor textarea { display: block; border: none; border-radius: 0; background: none; padding: var(--space-4); min-height: 50vh; }

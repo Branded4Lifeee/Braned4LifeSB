@@ -647,7 +647,6 @@
  "Sermon or study title": "Título del sermón o estudio",
  "Date": "Fecha",
  "Type your notes. Type a verse such as John 3:16 or Rom 8:28-30 and it opens out in Read with verses.": "Escribe tus apuntes. Escribe un versículo como Juan 3:16 o Rom 8:28-30 y se abre en Leer con versículos.",
- "Share or copy": "Compartir o copiar",
  "The text could not be loaded.": "No se pudo cargar el texto.",
  "These notes could not be found.": "No se encontraron estos apuntes.",
  "Notes for a sermon, a Bible study or a class. Type a verse, such as John 3:16, and it opens out under its paragraph. They stay on this device and go into your backup.": "Apuntes para un sermón, un estudio bíblico o una clase. Escribe un versículo, como Juan 3:16, y se abre debajo de su párrafo. Se quedan en este dispositivo y entran en tu copia de seguridad.",
@@ -1324,5 +1323,11 @@
  "1 word": "1 palabra",
  "{n} words": "{n} palabras",
  "about {n} min to preach": "unos {n} min de predicación",
- "bold": "negrita"
+ "bold": "negrita",
+ "Open in your sermon notes": "Abrir en tus notas de sermón",
+ "Save to my sermon notes": "Guardar en mis notas de sermón",
+ "Saving keeps your own copy on this device. Nothing about you is sent to the person who shared it.": "Al guardar tienes tu propia copia en este dispositivo. No se envía nada sobre ti a quien lo compartió.",
+ "Anyone with the link can read these notes with the verses written out. Share again after changes to update it.": "Cualquiera con el enlace puede leer estas notas con los versículos completos. Vuelve a compartir tras cambiarlas para actualizarlo.",
+ "Share as a link": "Compartir como enlace",
+ "Copy the text": "Copiar el texto"
 }

@@ -519,7 +519,7 @@
  "Group": "Gruppe",
  "Link copied": "Link kopiert",
  "Send the link": "Link senden",
- "Making the link…": "Link wird erstellt…",
+ "Making the link…": "Link wird erstellt …",
  "Share with a group": "Mit einer Gruppe teilen",
  "Done for now": "Für heute fertig",
  "You knew {n} of {all}.": "Du wusstest {n} von {all}.",
@@ -647,7 +647,6 @@
  "Sermon or study title": "Titel der Predigt oder Bibelarbeit",
  "Date": "Datum",
  "Type your notes. Type a verse such as John 3:16 or Rom 8:28-30 and it opens out in Read with verses.": "Schreib deine Notizen. Gib einen Vers wie Joh 3,16 oder Röm 8,28-30 ein, und er öffnet sich unter Mit Versen lesen.",
- "Share or copy": "Teilen oder kopieren",
  "The text could not be loaded.": "Der Text konnte nicht geladen werden.",
  "These notes could not be found.": "Diese Notizen wurden nicht gefunden.",
  "Notes for a sermon, a Bible study or a class. Type a verse, such as John 3:16, and it opens out under its paragraph. They stay on this device and go into your backup.": "Notizen für eine Predigt, eine Bibelarbeit oder einen Kurs. Gib einen Vers ein, etwa Joh 3,16, und er öffnet sich unter seinem Absatz. Sie bleiben auf diesem Gerät und kommen in deine Sicherung.",
@@ -1324,5 +1323,11 @@
  "1 word": "1 Wort",
  "{n} words": "{n} Wörter",
  "about {n} min to preach": "etwa {n} Min. Predigt",
- "bold": "fett"
+ "bold": "fett",
+ "Open in your sermon notes": "In deinen Predigtnotizen öffnen",
+ "Save to my sermon notes": "In meinen Predigtnotizen speichern",
+ "Saving keeps your own copy on this device. Nothing about you is sent to the person who shared it.": "Beim Speichern behältst du eine eigene Kopie auf diesem Gerät. Nichts über dich wird an die Person gesendet, die es geteilt hat.",
+ "Anyone with the link can read these notes with the verses written out. Share again after changes to update it.": "Wer den Link hat, kann diese Notizen mit ausgeschriebenen Versen lesen. Nach Änderungen erneut teilen, um ihn zu aktualisieren.",
+ "Share as a link": "Als Link teilen",
+ "Copy the text": "Text kopieren"
 }

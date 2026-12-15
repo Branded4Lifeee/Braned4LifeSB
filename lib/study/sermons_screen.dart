@@ -3,6 +3,7 @@
 library;
 
 import 'dart:convert';
+import 'dart:io';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -11,7 +12,9 @@ import '../device/note_lock.dart';
 import '../data/bible_repository.dart';
 import '../i18n/i18n.dart';
 import '../prayer/prayer_journal_screen.dart';
+import '../device/device.dart';
 import '../settings.dart';
+import '../share/share_links.dart';
 import '../ui/gallery.dart';
 import 'sermon_presenter.dart';
 
@@ -286,6 +289,40 @@ class _SermonEditorState extends State<SermonEditor> {
       }),
     );
     setState(() => _prayed.add(paragraph));
+  }
+
+  var _linking = false;
+
+  Future<void> _shareLink() async {
+    _save();
+    if (_text.text.trim().isEmpty) return;
+    final messenger = ScaffoldMessenger.of(context);
+    final device = DeviceScope.of(context);
+    setState(() => _linking = true);
+    try {
+      final title = _title.text.trim().isEmpty ? 'Untitled' : _title.text.trim();
+      final body = {'date': _date.text.trim(), 'text': _text.text};
+      final had = widget.settings.sermonShare(widget.sermon.id);
+      String id;
+      if (had != null && widget.settings.shareKey(had) != null) {
+        await updateShare(widget.settings, had, 'sermon', title, body);
+        id = had;
+      } else {
+        id = await makeShare(widget.settings, 'sermon', title, body);
+        widget.settings.setSermonShare(widget.sermon.id, id);
+      }
+      await device.share('$title\n${shareLink(id)}');
+    } on Object catch (e) {
+      messenger.showSnackBar(
+        SnackBar(
+          content: Text(
+            e is HttpException ? e.message : 'Could not make the link. Check the connection and try again.',
+          ),
+        ),
+      );
+    } finally {
+      if (mounted) setState(() => _linking = false);
+    }
   }
 
   void _present() {
@@ -593,49 +630,6 @@ class _SermonEditorState extends State<SermonEditor> {
     ],
   );
 
-  Widget _block(BuildContext context, String paragraph) {
-    final theme = Theme.of(context);
-    final gold = theme.colorScheme.primary;
-    final b = noteBlock(paragraph);
-    final base = switch (b.kind) {
-      'h' => TextStyle(fontFamily: 'Spectral', fontSize: 24, height: 1.3, color: gold, fontWeight: FontWeight.w600),
-      'quote' => const TextStyle(fontFamily: 'Spectral', fontSize: 17, height: 1.55, fontStyle: FontStyle.italic),
-      _ => const TextStyle(fontFamily: 'Spectral', fontSize: 17, height: 1.55),
-    };
-    final words = Text.rich(
-      TextSpan(
-        children: [
-          for (final (s, bold) in b.parts)
-            TextSpan(text: s, style: bold ? const TextStyle(fontWeight: FontWeight.w700) : null),
-        ],
-      ),
-      style: base,
-    );
-    return Padding(
-      padding: EdgeInsets.only(top: b.kind == 'h' ? 24 : 16, bottom: 6),
-      child: switch (b.kind) {
-        'li' => Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Container(
-              width: 6,
-              height: 6,
-              margin: const EdgeInsets.only(top: 11, right: 12, left: 4),
-              decoration: BoxDecoration(shape: BoxShape.circle, color: gold),
-            ),
-            Expanded(child: words),
-          ],
-        ),
-        'quote' => Container(
-          padding: const EdgeInsets.only(left: 12),
-          decoration: BoxDecoration(border: Border(left: BorderSide(color: gold.withValues(alpha: 0.6), width: 3))),
-          child: words,
-        ),
-        _ => words,
-      },
-    );
-  }
-
   Widget _readingView(BuildContext context) {
     final theme = Theme.of(context);
     final paragraphs = sermonParagraphs(_text.text);
@@ -654,7 +648,7 @@ class _SermonEditorState extends State<SermonEditor> {
           ),
           Text(_date.text, style: theme.textTheme.bodySmall),
           for (final paragraph in paragraphs) ...[
-            _block(context, paragraph),
+            _SermonBlock(paragraph: paragraph),
             Align(
               alignment: Alignment.centerLeft,
               child: TextButton(
@@ -691,6 +685,13 @@ class _SermonEditorState extends State<SermonEditor> {
       plain: true,
       title: 'Sermon notes',
       actions: [
+        IconButton(
+          tooltip: 'Share as a link',
+          icon: _linking
+              ? const SizedBox(width: 20, height: 20, child: CircularProgressIndicator(strokeWidth: 2))
+              : const Icon(Icons.ios_share),
+          onPressed: _linking ? null : _shareLink,
+        ),
         IconButton(
           tooltip: t('Present on a screen'),
           icon: const Icon(Icons.cast),
@@ -829,4 +830,177 @@ class _VerseAskState extends State<_VerseAsk> {
       ),
     ],
   );
+}
+
+/// Sermon notes someone shared by link: read with every verse written out,
+/// kept as your own notes, or put on a screen.
+class SharedSermonView extends StatefulWidget {
+  const SharedSermonView({
+    super.key,
+    required this.repository,
+    required this.settings,
+    required this.title,
+    required this.date,
+    required this.text,
+  });
+
+  final BibleRepository repository;
+  final Settings settings;
+  final String title;
+  final String date;
+  final String text;
+
+  @override
+  State<SharedSermonView> createState() => _SharedSermonViewState();
+}
+
+class _SharedSermonViewState extends State<SharedSermonView> {
+  String? _kept;
+
+  void _keep() {
+    final id = newNoteId();
+    saveSermons(widget.settings, [
+      ...sermonsOf(widget.settings),
+      Sermon(
+        id: id,
+        title: widget.title,
+        date: widget.date,
+        text: widget.text,
+        at: DateTime.now().millisecondsSinceEpoch,
+      ),
+    ]);
+    setState(() => _kept = id);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final gold = theme.colorScheme.primary;
+    final size = sermonLength(widget.text);
+    return ListView(
+      padding: EdgeInsets.only(bottom: MediaQuery.paddingOf(context).bottom + 32),
+      children: [
+        Container(
+          padding: const EdgeInsets.fromLTRB(20, 28, 20, 20),
+          decoration: BoxDecoration(
+            gradient: RadialGradient(
+              center: Alignment.topLeft,
+              radius: 1.4,
+              colors: [const Color(0x38FF8C32), theme.scaffoldBackgroundColor.withValues(alpha: 0)],
+            ),
+            border: Border(bottom: BorderSide(color: gold.withValues(alpha: 0.3))),
+          ),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('SERMON NOTES', style: theme.textTheme.labelMedium?.copyWith(color: gold, letterSpacing: 3)),
+              const SizedBox(height: 8),
+              Text(
+                widget.title,
+                style: const TextStyle(fontFamily: 'Spectral', fontSize: 38, height: 1.05, fontWeight: FontWeight.w600),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                '${widget.date}${widget.date.isEmpty ? '' : ' · '}about ${size.minutes} min to preach',
+                style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant),
+              ),
+              const SizedBox(height: 16),
+              Wrap(
+                spacing: 8,
+                runSpacing: 8,
+                children: [
+                  FilledButton(
+                    onPressed: _kept == null ? _keep : null,
+                    child: Text(_kept == null ? 'Save to my sermon notes' : '✓ Saved to your sermon notes'),
+                  ),
+                  OutlinedButton.icon(
+                    icon: const Icon(Icons.cast),
+                    label: Text(t('Present on a screen')),
+                    onPressed: () => Navigator.of(context).push(
+                      MaterialPageRoute<void>(
+                        builder: (_) => SermonPresenterScreen(
+                          slides: sermonSlides(widget.repository, widget.title, widget.text),
+                        ),
+                      ),
+                    ),
+                  ),
+                ],
+              ),
+            ],
+          ),
+        ),
+        Padding(
+          padding: const EdgeInsets.symmetric(horizontal: 20),
+          child: SelectionArea(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                for (final paragraph in sermonParagraphs(widget.text)) ...[
+                  _SermonBlock(paragraph: paragraph),
+                  for (final ref in findRefs(widget.repository, paragraph))
+                    VerseQuote(repository: widget.repository, ref: ref),
+                ],
+                const SizedBox(height: 24),
+                Text(
+                  'Saving keeps your own copy on this phone. Nothing about you is sent to the person who shared it.',
+                  style: theme.textTheme.bodySmall,
+                ),
+              ],
+            ),
+          ),
+        ),
+      ],
+    );
+  }
+}
+
+/// One paragraph of sermon notes: a heading, a point, a quote or plain, with
+/// **bold** runs.
+class _SermonBlock extends StatelessWidget {
+  const _SermonBlock({required this.paragraph});
+
+  final String paragraph;
+
+  @override
+  Widget build(BuildContext context) {
+    final gold = Theme.of(context).colorScheme.primary;
+    final b = noteBlock(paragraph);
+    final base = switch (b.kind) {
+      'h' => TextStyle(fontFamily: 'Spectral', fontSize: 24, height: 1.3, color: gold, fontWeight: FontWeight.w600),
+      'quote' => const TextStyle(fontFamily: 'Spectral', fontSize: 17, height: 1.55, fontStyle: FontStyle.italic),
+      _ => const TextStyle(fontFamily: 'Spectral', fontSize: 17, height: 1.55),
+    };
+    final words = Text.rich(
+      TextSpan(
+        children: [
+          for (final (s, bold) in b.parts)
+            TextSpan(text: s, style: bold ? const TextStyle(fontWeight: FontWeight.w700) : null),
+        ],
+      ),
+      style: base,
+    );
+    return Padding(
+      padding: EdgeInsets.only(top: b.kind == 'h' ? 24 : 16, bottom: 6),
+      child: switch (b.kind) {
+        'li' => Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Container(
+              width: 6,
+              height: 6,
+              margin: const EdgeInsets.only(top: 11, right: 12, left: 4),
+              decoration: BoxDecoration(shape: BoxShape.circle, color: gold),
+            ),
+            Expanded(child: words),
+          ],
+        ),
+        'quote' => Container(
+          padding: const EdgeInsets.only(left: 12),
+          decoration: BoxDecoration(border: Border(left: BorderSide(color: gold.withValues(alpha: 0.6), width: 3))),
+          child: words,
+        ),
+        _ => words,
+      },
+    );
+  }
 }

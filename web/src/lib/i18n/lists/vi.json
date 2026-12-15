@@ -647,7 +647,6 @@
  "Sermon or study title": "Tiêu đề bài giảng hoặc bài học",
  "Date": "Ngày",
  "Type your notes. Type a verse such as John 3:16 or Rom 8:28-30 and it opens out in Read with verses.": "Gõ ghi chú của bạn. Gõ một câu như Giăng 3:16 hoặc Rô 8:28-30 và câu đó sẽ hiện ra trong Đọc kèm các câu.",
- "Share or copy": "Chia sẻ hoặc sao chép",
  "The text could not be loaded.": "Không tải được văn bản.",
  "These notes could not be found.": "Không tìm thấy các ghi chú này.",
  "Notes for a sermon, a Bible study or a class. Type a verse, such as John 3:16, and it opens out under its paragraph. They stay on this device and go into your backup.": "Ghi chú cho một bài giảng, một buổi học Kinh Thánh hay một lớp học. Gõ một câu, như Giăng 3:16, và câu đó sẽ hiện ra dưới đoạn văn. Chúng ở lại trên thiết bị này và được đưa vào bản sao lưu.",
@@ -1324,5 +1323,11 @@
  "1 word": "1 từ",
  "{n} words": "{n} từ",
  "about {n} min to preach": "khoảng {n} phút giảng",
- "bold": "đậm"
+ "bold": "đậm",
+ "Open in your sermon notes": "Mở trong ghi chú bài giảng",
+ "Save to my sermon notes": "Lưu vào ghi chú bài giảng của tôi",
+ "Saving keeps your own copy on this device. Nothing about you is sent to the person who shared it.": "Lưu sẽ giữ bản của bạn trên thiết bị này. Không có gì về bạn được gửi cho người đã chia sẻ.",
+ "Anyone with the link can read these notes with the verses written out. Share again after changes to update it.": "Ai có liên kết đều đọc được ghi chú này cùng các câu Kinh Thánh. Chia sẻ lại sau khi sửa để cập nhật.",
+ "Share as a link": "Chia sẻ bằng liên kết",
+ "Copy the text": "Sao chép văn bản"
 }

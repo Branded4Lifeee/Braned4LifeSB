@@ -32,6 +32,9 @@ describe('share links', () => {
     for (const kind of ['list', 'notes', 'plan']) expect(typeof checkedShare({ kind, title: 'Comfort', body: { b4lStudy: 1, kind, title: 'Comfort', entries: [['PSA', 23, 0]] } })).toBe('object');
     // A reading code must never be sent with a friend share.
     expect(checkedShare({ kind: 'friend', title: 'Read with me', body: { book: 43, chapter: 3, code: 'ABCD-EFGH-JKMN' } })).toBe('A friend share holds only a place.');
+    // Sermon notes keep only their date and text.
+    expect(checkedShare({ kind: 'sermon', title: 'Grace', body: { date: '2026-12-15', text: '# Grace\nJohn 3:16', extra: 1 } })).toEqual({ kind: 'sermon', title: 'Grace', body: { date: '2026-12-15', text: '# Grace\nJohn 3:16' } });
+    expect(checkedShare({ kind: 'sermon', title: 'Grace', body: { date: '', text: ' ' } })).toBe('Sermon notes need their text.');
   });
 
   it('makes, opens, changes and deletes, and keeps only a hash of the key', async () => {

@@ -9,7 +9,10 @@
   import { fetchShare, type Share } from './shares';
   import { follow, readBody, getStudy, stepName } from './studies';
 
-  let { id, books, openStudy }: { id: string; books: Book[]; openStudy: (id: string) => void } = $props();
+  import SharedSermon from './SharedSermon.svelte';
+  import type { Place } from './settings.svelte';
+
+  let { id, books, openStudy, go, openSermon }: { id: string; books: Book[]; openStudy: (id: string) => void; go: (p: Place) => void; openSermon: (id: string) => void } = $props();
   let following = $state(false);
   let busy = $state(false);
   const preview = $derived.by(() => {
@@ -69,6 +72,8 @@
     <button class="go" disabled={busy || !preview.steps.length} onclick={take}>{following ? t('Open the study') : t('Follow this study')}</button>
     <p class="quiet small">{t('Following keeps a copy on this device, with your place in it. Nothing about you is sent to the person who shared it.')}</p>
     <OpenInApp path={`/s/${id}`} />
+  {:else if share && share.kind === 'sermon' && typeof (share.body as { text?: unknown })?.text === 'string'}
+    <SharedSermon {id} title={share.title} body={share.body as { date: string; text: string }} {books} {go} {openSermon} />
   {:else if share && share.kind !== 'friend'}
     <h1>{share.title}</h1>
     <p class="quiet">{t('This version of the site cannot open this kind of link yet. Reload the page to get the newest version.')}</p>
