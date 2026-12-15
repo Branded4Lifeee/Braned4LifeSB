@@ -58,6 +58,27 @@ jobs:
       - name: Build
         run: npm run build
 
+      - name: Let Android open branded4life.net links in the app
+        # The SHA-256 of the app's signing key (notes/SIGNING.md), served at
+        # /.well-known/assetlinks.json. Without the key's secrets nothing changes.
+        if: github.event_name != 'pull_request'
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE" ]; then
+            echo "::notice::No Android signing key set, so links open on the website only."
+            exit 0
+          fi
+          echo "$KEYSTORE" | base64 --decode > "$RUNNER_TEMP/app.keystore"
+          fp=$(keytool -list -v -keystore "$RUNNER_TEMP/app.keystore" -alias gecko -storepass:env KEYSTORE_PASSWORD | sed -n 's/^[[:space:]]*SHA256: *//p' | head -1)
+          rm "$RUNNER_TEMP/app.keystore"
+          if ! echo "$fp" | grep -qE '^([0-9A-F]{2}:){31}[0-9A-F]{2}$'; then
+            echo "::warning::Could not read the signing key's fingerprint."
+            exit 0
+          fi
+          echo "export const APP_CERTS: string[] = ['$fp'];" > worker/app-cert.ts
+
       - name: Publish
         if: github.event_name != 'pull_request'
         env:

@@ -35,9 +35,10 @@
   let display = $state(false);
   let failed = $state(false);
   let touring = $state((() => { try { return localStorage.getItem('b4l.tour') === 'again' || (!localStorage.getItem('b4l.toured') && !localStorage.getItem('b4l.settings')); } catch { return false; } })());
-  // A study sent as a link: /mine#gecko-study:... (or any address with that hash).
+  // A study sent as an old link: /mine#gecko-study:... (or any address with
+  // that hash). A /s/ link to a list, notes or a plan comes here as #s=<id>.
   const sent = decodeURIComponent(location.hash.slice(1));
-  const incoming = sent.startsWith('gecko-study:') ? sent : '';
+  const incoming = sent.startsWith('gecko-study:') ? sent : /^s=[a-z0-9]{10}$/.test(sent) ? `/s/${sent.slice(2)}` : '';
   // A sync link from another device: /mine#sync=CODE. The code stays after #, so it is never sent to the server.
   const syncCode = sent.startsWith('sync=') ? sent.slice(5) : '';
   if (incoming || syncCode) history.replaceState(null, '', at('settings'));
