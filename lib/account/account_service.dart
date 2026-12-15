@@ -293,12 +293,14 @@ class Account extends ChangeNotifier {
   void _signedIn(Map<String, dynamic> body) {
     if (body['token'] case final String token) settings.accountToken = token;
     info = AccountInfo.fromJson(body);
+    settings.accountName = info!.name;
     status = AccountStatus.signedIn;
     notifyListeners();
   }
 
   void _signedOutHere() {
     settings.accountToken = '';
+    settings.accountName = '';
     _secret = null;
     info = null;
     status = AccountStatus.signedOut;

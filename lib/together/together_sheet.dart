@@ -43,6 +43,8 @@ Future<void> showTogether(
   required ValueChanged<Passage> onGo,
 }) {
   if (together.name.isEmpty) together.name = settings.togetherName;
+  // Signed in, the account's name is offered; it can be changed or cleared.
+  if (together.name.isEmpty) together.name = settings.accountName;
   return showModalBottomSheet<void>(
     context: context,
     isScrollControlled: true,
@@ -169,7 +171,7 @@ class _TogetherSheetState extends State<TogetherSheet> {
                   if (!together.inRoom) ...[
                     Text(
                       t(
-                        'Open the same chapter together and see each other’s highlights as you make them. No account needed. What you send is locked with the code, so only those with it can read it, and nothing is kept once you leave.',
+                        'Open the same chapter together and see each other’s highlights as you make them. What you send is locked with the code, so only those with it can read it, and nothing is kept once you leave.',
                       ),
                       style: quiet,
                     ),

@@ -79,7 +79,13 @@ class MineScreen extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => ListenableBuilder(
-    listenable: Listenable.merge([settings, userData, NoteLock.open]),
+    listenable: Listenable.merge([
+      settings,
+      userData,
+      NoteLock.open,
+      ?account,
+      ?sync,
+    ]),
     builder: (context, _) {
       final marks = userData.recent(3);
       final hide = NoteLock.hides(settings, DeviceScope.of(context));
@@ -103,6 +109,7 @@ class MineScreen extends StatelessWidget {
                 ),
               ),
             ),
+            if (account case final account?) _profile(context, account),
             _stats(context),
             TourTarget(
               id: 'mine',
@@ -295,30 +302,13 @@ class MineScreen extends StatelessWidget {
                 if (account case final account?)
                   GalleryRow(
                     leading: const Icon(Icons.account_circle_outlined),
-                    title: t('Account'),
+                    title: t('Account and sync'),
                     under: account.signedIn
-                        ? (account.info?.name ?? '')
-                        : t(
-                            'Optional: your notes on every device where you sign in',
-                          ),
-                    onTap: () => Navigator.of(context).push<void>(
-                      MaterialPageRoute(
-                        builder: (_) => AccountScreen(account: account),
-                      ),
-                    ),
-                  ),
-                if (sync case final sync?)
-                  GalleryRow(
-                    leading: const Icon(Icons.sync),
-                    title: t('Sync between devices'),
-                    under: sync.on
-                        ? t('On: this phone, your other devices and the website')
-                        : t(
-                            'Your notes on every device, locked, no account needed',
-                          ),
-                    onTap: () => Navigator.of(context).push<void>(
-                      MaterialPageRoute(builder: (_) => SyncScreen(sync: sync)),
-                    ),
+                        ? '${account.info?.name ?? ''} · ${sync?.on == true ? t('in sync') : t('sync off')}'
+                        : sync?.on == true
+                        ? t('Synced with a code')
+                        : t('Not signed in'),
+                    onTap: () => _openAccount(context, account),
                   ),
                 if (onTour case final tour?)
                   GalleryRow(
@@ -346,6 +336,82 @@ class MineScreen extends StatelessWidget {
   );
 
   /// How far the reader has come, in a line.
+  void _openAccount(BuildContext context, Account account) =>
+      Navigator.of(context).push<void>(
+        MaterialPageRoute(builder: (_) => AccountScreen(account: account)),
+      );
+
+  /// Who is signed in, at the top of Yours; signed out, what an account is for.
+  Widget _profile(BuildContext context, Account account) {
+    final theme = Theme.of(context);
+    final info = account.signedIn ? account.info : null;
+    final syncing = sync?.on == true;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
+      child: Material(
+        color: theme.colorScheme.surfaceContainer,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(18),
+          side: BorderSide(color: theme.colorScheme.outlineVariant),
+        ),
+        clipBehavior: Clip.antiAlias,
+        child: InkWell(
+          onTap: () => _openAccount(context, account),
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(16, 12, 8, 12),
+            child: Row(
+              children: [
+                AccountAvatar(info: info, radius: 23),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        info?.name ?? t('Your notes, on every device'),
+                        style: theme.textTheme.titleMedium,
+                      ),
+                      const SizedBox(height: 2),
+                      Row(
+                        children: [
+                          if (info != null) ...[
+                            Icon(
+                              Icons.circle,
+                              size: 8,
+                              color: syncing
+                                  ? theme.colorScheme.primary
+                                  : theme.colorScheme.outline,
+                            ),
+                            const SizedBox(width: 6),
+                          ],
+                          Expanded(
+                            child: Text(
+                              info != null
+                                  ? (syncing
+                                        ? t('Notes in sync')
+                                        : t('Sync is off on this device'))
+                                  : syncing
+                                  ? t('Synced with a code')
+                                  : t(
+                                      'Optional account · Saved on this device',
+                                    ),
+                              style: theme.textTheme.bodySmall,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+                const Icon(Icons.chevron_right),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+
   Widget _stats(BuildContext context) {
     final theme = Theme.of(context);
     final read = userData.chaptersRead().length;

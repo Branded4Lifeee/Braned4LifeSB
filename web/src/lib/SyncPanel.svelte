@@ -1,14 +1,15 @@
 <script lang="ts">
   import { t, lang, locale } from './i18n/index.svelte';
-  // Sync between devices, on the Yours page: turn it on, join with a code
+  // Sync with a code, on the Account page: turn it on, join with a code
   // from another device, see when it last ran, bring back an earlier copy,
-  // and turn it off.
+  // and turn it off. [embedded] when it sits inside the account's Sync card,
+  // which says what sync is.
   import { onMount } from 'svelte';
   import { syncState, turnOn, turnOffHere, turnOffEverywhere, syncNow, syncLink, earlierCopies, bringBack } from './user/sync.svelte';
   import { saving } from './user/status.svelte';
   import { syncAfterSignIn, syncTurnedOffEverywhere } from './user/account.svelte';
 
-  let { joinCode = '' }: { joinCode?: string } = $props();
+  let { joinCode = '', embedded = false }: { joinCode?: string; embedded?: boolean } = $props();
 
   let typed = $state('');
   let joining = $state(false);
@@ -84,13 +85,14 @@
     });
 </script>
 
-<section aria-labelledby="sync-title">
-  <h2 id="sync-title">{t('Sync between devices')}</h2>
-
+<section class:embedded aria-label={t('Sync with a code')}>
   {#if !syncState.code}
-    <p class="quiet">
-      {t('Keep your notes, highlights, lists, plans and answers the same on your phone and computer. No account is needed: your devices share a code, and everything is locked with it before it leaves the device, so nobody else can read it, not even this site.')}
-    </p>
+    {#if !embedded}
+      <p class="title">{t('Sync with a code')}</p>
+      <p class="quiet">
+        {t('Keep your notes, highlights, lists, plans and answers the same on your phone and computer by sharing a code between them. Everything is locked with the code before it leaves the device, so nobody else can read it, not even this site.')}
+      </p>
+    {/if}
     {#if syncState.message}<p class="message" role="status">{t(syncState.message)}</p>{/if}
     <div class="buttons">
       <button class="primary" disabled={busy} onclick={start}>{t('Turn on sync')}</button>
@@ -105,6 +107,7 @@
       <p class="quiet">{t('What is on this device is kept and joined with what is already synced.')}</p>
     {/if}
   {:else}
+    {#if !embedded}<p class="title">{t('Sync with a code')}</p>{/if}
     <p class="state" class:warn={syncState.state === 'failed'}>
       {#if syncState.state === 'syncing'}
         {t('Syncing…')}
@@ -129,7 +132,7 @@
 
     {#if showCode}
       <div class="pair">
-        <p class="quiet">{t('On your other device, open Yours, choose “I have a code from another device”, and type this code:')}</p>
+        <p class="quiet">{t('On your other device, open Settings, then Account and sync, choose “I have a code from another device”, and type this code:')}</p>
         <p class="code" aria-label={t('Sync code')}>{syncState.code}</p>
         <div class="buttons">
           <button onclick={copyCode}>{t('Copy the code')}</button>
@@ -173,16 +176,7 @@
 </section>
 
 <style>
-  /* As on the rest of the Yours page. */
-  h2 {
-    font-family: var(--ui-font);
-    font-size: 0.74rem;
-    font-weight: 600;
-    letter-spacing: 0.16em;
-    text-transform: uppercase;
-    color: var(--accent);
-    margin: 0 0 var(--space-3);
-  }
+  .title { font-weight: 600; margin: 0; }
   .quiet { color: var(--muted); margin: var(--space-2) 0; }
   .nudge { color: var(--accent); margin: var(--space-2) 0; }
   .state { display: flex; align-items: center; gap: var(--space-2); margin: var(--space-3) 0 0; }
