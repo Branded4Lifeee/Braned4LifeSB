@@ -1,6 +1,8 @@
-/// Sync between devices, with no account, joining the website's sync (see
-/// notes/WEB_NOTES.md, "Sync between devices"). Each device keeps its own work
-/// as always; sync fetches the locked copy on the server, joins it with the
+/// Sync between devices, as on the website (see notes/WEB_NOTES.md, "Sync
+/// between devices"). The copy on the server is kept in the reader's account
+/// when they are signed in, or, without an account, locked with a sync code
+/// typed on each device. Each device keeps its own work as always; sync
+/// fetches the copy on the server, joins it with the
 /// work here (sync_merge.dart), sends the joined copy back if it differs, and
 /// saves the joined copy here. It runs when the app opens, a few seconds after
 /// a change, when the app comes back to the front and every few minutes while
@@ -38,11 +40,17 @@ abstract class SyncServer {
   });
 }
 
-/// The website's sync, at branded4life.net/StudyBible/api/sync.
+/// The website's sync, at branded4life.net/StudyBible/api/sync, or (with
+/// [prefix] '/StudyBible/api/account/notes') the notes kept in the account,
+/// where [auth] is the account's token.
 class HttpSyncServer implements SyncServer {
-  const HttpSyncServer({this.host = 'branded4life.net'});
+  const HttpSyncServer({
+    this.host = 'branded4life.net',
+    this.prefix = '/StudyBible/api/sync/',
+  });
 
   final String host;
+  final String prefix;
 
   @override
   Future<SyncReply> call(
@@ -58,9 +66,11 @@ class HttpSyncServer implements SyncServer {
     try {
       final request = await client.openUrl(
         method,
-        Uri.https(host, '/StudyBible/api/sync/$path'),
+        Uri.https(host, '$prefix$path'),
       );
-      request.headers.set('authorization', 'Bearer $auth');
+      request.headers
+        ..set('authorization', 'Bearer $auth')
+        ..set('x-b4l', '1');
       headers.forEach(request.headers.set);
       if (body != null) {
         request.headers.contentType = ContentType.binary;
@@ -97,6 +107,12 @@ class SyncException implements Exception {
 
 class _Gone implements Exception {}
 
+/// The account's session ended elsewhere while syncing.
+class _SignedOut implements Exception {}
+
+/// Where the copy on the server is kept.
+enum SyncMode { off, code, account }
+
 const _notAccepted =
     'This sync code is not accepted any more. Sync may have been turned off '
     'on another device.';
@@ -108,13 +124,20 @@ class Sync extends ChangeNotifier {
     required this.userData,
     required this.settings,
     SyncServer? server,
+    SyncServer? notesServer,
     this.afterChange = const Duration(seconds: 4),
     this.every = const Duration(minutes: 5),
-  }) : server = server ?? const HttpSyncServer();
+  }) : server = server ?? const HttpSyncServer(),
+       notesServer =
+           notesServer ??
+           const HttpSyncServer(prefix: '/StudyBible/api/account/notes');
 
   final UserData userData;
   final Settings settings;
   final SyncServer server;
+
+  /// Where notes kept in the account go.
+  final SyncServer notesServer;
   final Duration afterChange;
   final Duration every;
 
@@ -127,6 +150,7 @@ class Sync extends ChangeNotifier {
   int joined = 0;
 
   SyncKeys? _keys;
+  SyncMode mode = SyncMode.off;
   Timer? _timer;
   Timer? _periodic;
   Future<void>? _running;
@@ -134,13 +158,16 @@ class Sync extends ChangeNotifier {
   var _applying = false;
   var _listening = false;
 
-  /// Told when sync is turned on here, and when it is turned off on every
-  /// device (the optional account links and unlinks it, lib/account/).
-  void Function()? onTurnedOn;
-  Future<void> Function()? onTurnedOffEverywhere;
+  /// Told when the account's session turns out to have ended (lib/account/).
+  void Function()? onSignedOut;
 
   String get code => _keys?.code ?? '';
+
+  /// Whether this phone syncs with a code.
   bool get on => _keys != null;
+
+  /// Whether this phone syncs at all, with a code or the account.
+  bool get _active => mode != SyncMode.off;
   int get last => settings.syncLast;
 
   /// The link that opens sync on another device; the code is after the #,
@@ -163,15 +190,15 @@ class Sync extends ChangeNotifier {
     } on SyncCodeException {
       return;
     }
+    mode = SyncMode.code;
     _listen();
     notifyListeners();
     await syncNow();
-    onTurnedOn?.call();
   }
 
   /// When the app comes back to the front.
   void resumed() {
-    if (_keys == null) return;
+    if (!_active) return;
     final since = DateTime.now().millisecondsSinceEpoch - settings.syncLast;
     if (since > 30000) unawaited(syncNow());
   }
@@ -185,7 +212,7 @@ class Sync extends ChangeNotifier {
   }
 
   void _changed() {
-    if (_applying || _keys == null) return;
+    if (_applying || !_active) return;
     if (_running != null) {
       _again = true;
     } else {
@@ -195,7 +222,7 @@ class Sync extends ChangeNotifier {
 
   void _schedule(Duration after) {
     _timer?.cancel();
-    if (_keys == null) return;
+    if (!_active) return;
     _timer = Timer(after, () {
       // Most changes to the settings (the text size, say) are not synced.
       if (!_unchanged()) unawaited(syncNow());
@@ -327,39 +354,83 @@ class Sync extends ChangeNotifier {
     }
   }
 
+  /// Fetches the copy on the server: its text (null when there is none yet)
+  /// and its etag.
+  Future<({String? text, String? etag})> _fetch() async {
+    if (mode == SyncMode.account) {
+      final reply = await _notes('GET');
+      if (reply.status == 404) return (text: null, etag: null);
+      if (reply.status != 200) throw const SyncException(_unreachable);
+      return (text: utf8.decode(gzip.decode(reply.body)), etag: reply.etag);
+    }
+    final keys = _keys!;
+    final reply = await _call(keys, 'GET');
+    if (reply.status == 404) return (text: null, etag: null);
+    if (reply.status != 200) throw const SyncException(_unreachable);
+    return (text: unlock(keys, reply.body).backup, etag: reply.etag);
+  }
+
+  /// Sends [text]; false when another device saved first.
+  Future<bool> _send(String text, String? etag) async {
+    final headers = etag == null
+        ? const {'if-none-match': '*'}
+        : {'if-match': etag};
+    final SyncReply sent;
+    if (mode == SyncMode.account) {
+      sent = await _notes(
+        'PUT',
+        headers: headers,
+        body: gzip.encode(utf8.encode(text)),
+      );
+    } else {
+      final keys = _keys!;
+      sent = await _call(keys, 'PUT', headers: headers, body: lock(keys, text));
+    }
+    if (sent.status == 412) return false;
+    if (sent.status == 413) {
+      throw const SyncException(
+        'There is too much to sync. Save a backup file instead.',
+      );
+    }
+    if (sent.status >= 300) throw const SyncException(_unreachable);
+    return true;
+  }
+
+  Future<SyncReply> _notes(
+    String method, {
+    String sub = '',
+    Map<String, String> headers = const {},
+    List<int>? body,
+  }) async {
+    final reply = await notesServer.call(
+      method,
+      sub,
+      auth: settings.accountToken,
+      headers: headers,
+      body: body,
+    );
+    if (reply.status == 401) throw _SignedOut();
+    return reply;
+  }
+
   /// One full sync: fetch, join, send, save here. Tries again if another
   /// device got in first.
-  Future<int> _once(SyncKeys keys) async {
+  Future<int> _once() async {
     for (var attempt = 0; attempt < 6; attempt++) {
       final local = _local();
       final base = settings.syncBase.isEmpty
           ? BackupData()
           : readBackup(settings.syncBase);
-      final reply = await _call(keys, 'GET');
-      if (reply.status != 200 && reply.status != 404) {
-        throw const SyncException(_unreachable);
-      }
-      final theirs = reply.status == 404
+      final remote = await _fetch();
+      final theirs = remote.text == null
           ? BackupData()
-          : readBackup(unlock(keys, reply.body).backup);
+          : readBackup(remote.text!);
       final (:data, :conflicts) = mergeSync(base, local, theirs);
       final text = writeBackup(data);
-      if (reply.status == 404 || !sameWork(data, theirs)) {
-        final sent = await _call(
-          keys,
-          'PUT',
-          headers: reply.etag == null || reply.status == 404
-              ? const {'if-none-match': '*'}
-              : {'if-match': reply.etag!},
-          body: lock(keys, text),
-        );
-        if (sent.status == 412) continue;
-        if (sent.status == 413) {
-          throw const SyncException(
-            'There is too much to sync. Save a backup file instead.',
-          );
+      if (remote.text == null || !sameWork(data, theirs)) {
+        if (!await _send(text, remote.text == null ? null : remote.etag)) {
+          continue;
         }
-        if (sent.status >= 300) throw const SyncException(_unreachable);
       }
       if (!sameWork(data, local)) _apply(data);
       settings.syncBase = text;
@@ -370,7 +441,7 @@ class Sync extends ChangeNotifier {
 
   /// Syncs now, or right after the sync already running.
   Future<void> syncNow() {
-    if (_keys == null) return Future.value();
+    if (!_active) return Future.value();
     if (_running case final running?) {
       _again = true;
       return running;
@@ -384,13 +455,20 @@ class Sync extends ChangeNotifier {
     try {
       do {
         _again = false;
-        final keys = _keys;
-        if (keys == null) break;
+        if (!_active) break;
         _set(SyncState.syncing);
         try {
-          joined += await _once(keys);
+          joined += await _once();
           settings.syncLast = DateTime.now().millisecondsSinceEpoch;
           _set(SyncState.done);
+        } on _SignedOut {
+          stopAccountNotes();
+          _set(
+            SyncState.off,
+            'Sign in again to keep your notes in your account.',
+          );
+          onSignedOut?.call();
+          break;
         } on _Gone {
           _off();
           _set(
@@ -419,7 +497,7 @@ class Sync extends ChangeNotifier {
         } on FormatException {
           _set(SyncState.failed, 'The synced copy could not be read.');
         }
-      } while (_again && _keys != null);
+      } while (_again && _active);
     } finally {
       _running = null;
     }
@@ -457,7 +535,9 @@ class Sync extends ChangeNotifier {
     // A new pairing starts from nothing agreed, so nothing here is lost.
     settings.syncBase = '';
     settings.syncCode = keys.code;
+    settings.syncAccount = '';
     _keys = keys;
+    mode = SyncMode.code;
     joined = 0;
     _listen();
     notifyListeners();
@@ -466,6 +546,7 @@ class Sync extends ChangeNotifier {
 
   void _off() {
     _keys = null;
+    mode = SyncMode.off;
     _timer?.cancel();
     _periodic?.cancel();
     _periodic = null;
@@ -476,7 +557,39 @@ class Sync extends ChangeNotifier {
   /// Stops syncing on this phone. The work here and on the other devices
   /// stays.
   void turnOffHere() {
+    if (mode != SyncMode.code) return;
     _off();
+    _set(SyncState.off);
+  }
+
+  /// Keeps this phone's notes in the signed-in account [user]. A sync code in
+  /// use here is synced one last time first, so everything it brought is
+  /// joined in, then stops here. Nothing on the phone is lost: the first sync
+  /// joins the phone's work with the account's.
+  Future<void> startAccountNotes(String user) async {
+    if (mode == SyncMode.account) return syncNow();
+    if (mode == SyncMode.code) {
+      await syncNow();
+      turnOffHere();
+    }
+    // A different account (or none before) starts from nothing agreed.
+    if (settings.syncAccount != user) {
+      settings.syncBase = '';
+      settings.syncAccount = user;
+    }
+    mode = SyncMode.account;
+    joined = 0;
+    _listen();
+    _set(SyncState.syncing);
+    await syncNow();
+  }
+
+  /// Stops keeping notes in the account on this phone (signed out, or turned
+  /// off here). The notes here stay.
+  void stopAccountNotes() {
+    if (mode != SyncMode.account) return;
+    _off();
+    settings.syncAccount = '';
     _set(SyncState.off);
   }
 
@@ -496,7 +609,6 @@ class Sync extends ChangeNotifier {
       }
     }
     turnOffHere();
-    await onTurnedOffEverywhere?.call();
   }
 
   @override

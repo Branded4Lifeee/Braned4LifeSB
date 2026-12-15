@@ -245,17 +245,32 @@ class Settings extends ChangeNotifier {
   // Sync between devices (lib/sync). These are written without telling
   // listeners, so that keeping track of a sync does not start another.
 
-  /// The sync code, or empty when sync is off.
   /// The optional account's session (lib/account/). Kept only on this phone.
   String get accountToken => _store.getString('account.token') ?? '';
   set accountToken(String value) => value.isEmpty
       ? _store.remove('account.token')
       : _store.setString('account.token', value);
 
+  /// The signed-in account's name, offered for group plans and reading with
+  /// a friend; empty when signed out.
+  String get accountName => _store.getString('account.name') ?? '';
+  set accountName(String value) => value.isEmpty
+      ? _store.remove('account.name')
+      : _store.setString('account.name', value);
+
+  /// The sync code, or empty when sync is off.
   String get syncCode => _store.getString('sync.code') ?? '';
   set syncCode(String value) => _store.setString('sync.code', value);
 
   /// The copy both sides last agreed on, as backup text; empty for none.
+  /// The account whose notes this phone keeps (empty when it keeps none).
+  String get syncAccount => _store.getString('sync.account') ?? '';
+  set syncAccount(String value) => _store.setString('sync.account', value);
+
+  /// Whether keeping notes in the account was turned off on this phone.
+  bool get accountNotesOff => _store.getBool('account.notesOff') ?? false;
+  set accountNotesOff(bool value) => _store.setBool('account.notesOff', value);
+
   String get syncBase => _store.getString('sync.base') ?? '';
   set syncBase(String value) => _store.setString('sync.base', value);
 

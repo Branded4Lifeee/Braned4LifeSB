@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { accountState } from './user/account.svelte';
   // Under any plan: share it with a group by link, see who has finished the
   // group's day, and catch up on days missed.
   import { t } from './i18n/index.svelte';
@@ -26,7 +27,9 @@
     if (id !== g) return;
     tally = c;
     group = p;
-    name = savedName = n;
+    savedName = n;
+    // Signed in, the account's name is offered; nothing is shown to the group until Save.
+    name = n || (accountState.info?.account.name ?? '');
   }
   $effect(() => {
     const key = planKey;
@@ -178,7 +181,7 @@
     </form>
     <p class="quiet small">{t('Without a name, the group sees only how many have read each day, never who.')}</p>
   {:else}
-    <p class="quiet">{t('Share this plan by link so a church or a small group reads the same passages together. No account is needed.')}</p>
+    <p class="quiet">{t('Share this plan by link so a church or a small group reads the same passages together.')}</p>
     <label class="start">
       <span>{t('Start together on')}</span>
       <input type="date" bind:value={start} />

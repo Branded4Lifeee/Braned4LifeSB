@@ -2,6 +2,7 @@
 // whole devices syncing through the server. The rule above all: nothing typed
 // on either device may be lost.
 import 'fake-indexeddb/auto';
+import { bucket } from './bucket';
 import { IDBFactory } from 'fake-indexeddb';
 import { describe, expect, it, vi } from 'vitest';
 import { formatCode, newCode, parseCode, deriveKeys, lock, unlock, SyncCodeError } from '../src/lib/user/synccode';
@@ -182,30 +183,6 @@ describe('many devices, many orders', () => {
   });
 });
 
-// A bucket in memory that keeps etags and conditions as R2 does.
-function bucket() {
-  const m = new Map<string, { bytes: Uint8Array; etag: string; uploaded: Date; meta?: Record<string, string> }>();
-  let n = 0;
-  const obj = (k: string) => {
-    const o = m.get(k)!;
-    return { etag: o.etag, httpEtag: `"${o.etag}"`, uploaded: o.uploaded, size: o.bytes.length, customMetadata: o.meta, arrayBuffer: async () => o.bytes.slice().buffer };
-  };
-  const files: Env['FILES'] = {
-    head: async (k) => (m.has(k) ? obj(k) : null),
-    get: async (k) => (m.has(k) ? obj(k) : null),
-    put: async (k, v, o) => {
-      const have = m.get(k);
-      if (o?.onlyIf?.etagMatches && have?.etag !== o.onlyIf.etagMatches) return null;
-      if (o?.onlyIf?.etagDoesNotMatch === '*' && have) return null;
-      m.set(k, { bytes: new Uint8Array(v instanceof Uint8Array ? v : new Uint8Array(v)), etag: `e${++n}`, uploaded: new Date(), meta: o?.customMetadata });
-      return obj(k);
-    },
-    delete: async (keys) => void [keys].flat().forEach((k) => m.delete(k)),
-    list: async ({ prefix }) => ({ objects: [...m.keys()].filter((k) => k.startsWith(prefix)).map((key) => ({ key, uploaded: m.get(key)!.uploaded, size: m.get(key)!.bytes.length })), truncated: false }),
-  };
-  return { files, m };
-}
-
 describe('the sync server', () => {
   const body = (s: string) => new Uint8Array([...new TextEncoder().encode('B4L1'), ...new TextEncoder().encode(s.padEnd(40, '.'))]);
   const call = (env: { FILES: Env['FILES'] }, k: { id: string; auth: string }, method: string, extra: Record<string, string> = {}, b?: Uint8Array, sub = '') =>
@@ -337,6 +314,73 @@ describe('two devices', () => {
     expect(d.sync.syncState.message).toContain('turned off on another device');
     expect((await fetch('/StudyBible/api/sync/x')).status).toBe(404);
     expect(await noteOf(16)).toBe('Computer: gave his Son\n\nPhone: loved');
+    vi.unstubAllGlobals();
+  });
+});
+
+// Two devices keeping notes in one account, through the account server code,
+// one of them moving over from a sync code.
+describe('notes kept in an account', () => {
+  it('joins what each device had, then stays in step', async () => {
+    const { files } = bucket();
+    const { account } = await import('../worker/account');
+    const { fakeD1 } = await import('./d1');
+    const DB = fakeD1();
+    const now = Date.now();
+    DB.raw.prepare('INSERT INTO users (id, name, colour, created, seen) VALUES (?, ?, 0, ?, ?)').run('u1', 'Ruth', now, now);
+    const { createHash } = await import('node:crypto');
+    DB.raw.prepare('INSERT INTO sessions (id, hash, user, label, created, seen) VALUES (?, ?, ?, ?, ?, ?)').run('s1', createHash('sha256').update('t'.repeat(40)).digest('hex'), 'u1', 'Phone', now, now);
+    let signedIn = true;
+    vi.stubGlobal('fetch', async (input: RequestInfo | URL, init?: RequestInit) => {
+      const r = new Request(new URL(String(input), 'https://b4l.test'), init);
+      const path = new URL(r.url).pathname;
+      if (path.includes('/api/sync')) return sync(r, path.slice(path.indexOf('/api/sync') + '/api/sync'.length), { FILES: files });
+      const headers = new Headers(r.headers);
+      if (signedIn) headers.set('cookie', `b4l_session=${'t'.repeat(40)}`);
+      const rest = path.slice(path.indexOf('/api/account') + '/api/account'.length);
+      return account(new Request(r, { headers }), rest, { DB, FILES: files } as never);
+    });
+    const dbs = { phone: new IDBFactory(), computer: new IDBFactory() };
+    let current: { store: typeof import('../src/lib/user/store'); sync: typeof import('../src/lib/user/sync.svelte') } | null = null;
+    async function on(device: keyof typeof dbs) {
+      if (current) await current.store.closeForTests();
+      vi.stubGlobal('indexedDB', dbs[device]);
+      vi.resetModules();
+      current = { store: await import('../src/lib/user/store'), sync: await import('../src/lib/user/sync.svelte') };
+      await current.sync.startSync();
+      return current;
+    }
+    const noteOf = async (v: number) => (await current!.store.getMark(43, 3, v)).note;
+
+    // The phone synced with a code before; signing in moves it to the account.
+    let d = await on('phone');
+    await d.store.saveMark(43, 3, 16, mark('Phone: loved'));
+    await d.sync.turnOn();
+    expect(d.sync.syncState.mode).toBe('code');
+    await d.sync.startAccountNotes('u1');
+    expect(d.sync.syncState.mode).toBe('account');
+    expect(d.sync.syncState.code).toBe('');
+    expect(d.sync.syncState.state).toBe('done');
+
+    // The computer had notes of its own; signing in joins them.
+    d = await on('computer');
+    await d.store.saveMark(43, 3, 17, mark('Computer: not to condemn'));
+    await d.sync.startAccountNotes('u1');
+    expect(await noteOf(16)).toBe('Phone: loved');
+    expect(await noteOf(17)).toBe('Computer: not to condemn');
+
+    // Back on the phone, the account brings the computer's note.
+    d = await on('phone');
+    await d.sync.startAccountNotes('u1');
+    expect(await noteOf(17)).toBe('Computer: not to condemn');
+    expect((await d.sync.earlierCopies()).length).toBeGreaterThan(0);
+
+    // Signed out elsewhere: sync stops here, and the notes stay.
+    signedIn = false;
+    await d.store.saveMark(43, 3, 18, mark('Phone: believes'));
+    await d.sync.syncNow();
+    expect(d.sync.syncState.mode).toBe('off');
+    expect(await noteOf(18)).toBe('Phone: believes');
     vi.unstubAllGlobals();
   });
 });

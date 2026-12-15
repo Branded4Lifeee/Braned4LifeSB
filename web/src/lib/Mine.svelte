@@ -2,8 +2,9 @@
   import { t, msg, lang, locale } from './i18n/index.svelte';
   import LanguagePicker from './i18n/LanguagePicker.svelte';
   import Reminder from './Reminder.svelte';
-  import SyncPanel from './SyncPanel.svelte';
   import AccountPanel from './AccountPanel.svelte';
+  import { accountState, COLOURS } from './user/account.svelte';
+  import { syncState } from './user/sync.svelte';
   import { pwa, install, packFiles, packKept, downloadPack } from './pwa.svelte';
   // What the reader has made, and keeping it safe: backups in the Android
   // app's format, automatic snapshots, and asking the browser to keep it all.
@@ -40,6 +41,8 @@
     openPlans,
     openView,
     part = 'yours',
+    sub = null,
+    openSettings,
   }: {
     books: Book[];
     go: (p: Place) => void;
@@ -51,7 +54,12 @@
     openView?: (v: 'mine' | 'settings' | 'journal' | 'sermons' | 'studies' | 'recap' | 'notebook' | 'about' | 'privacy') => void;
     /** Yours shows what you have made; Settings holds saving, backups, sync and the rest. */
     part?: 'yours' | 'settings';
+    /** A page inside Settings: 'account'. */
+    sub?: string | null;
+    openSettings?: (sub: string | null) => void;
   } = $props();
+
+  const initial = (n: string) => [...n.trim()][0]?.toUpperCase() ?? '?';
 
   type Row = Awaited<ReturnType<typeof allMarks>>[number];
   let marks: Row[] = $state([]);
@@ -264,12 +272,45 @@
   }
 </script>
 
+{#snippet accountCard()}
+  <button class="profile" onclick={() => openSettings?.('account')}>
+    {#if accountState.status === 'in' && accountState.info}
+      <span class="avatar" style="background: {COLOURS[accountState.info.account.colour] ?? COLOURS[0]}" aria-hidden="true">{initial(accountState.info.account.name)}</span>
+      <span class="grow">
+        <strong>{accountState.info.account.name}</strong>
+        <span><span class="dot" class:off={syncState.mode !== 'account'} aria-hidden="true"></span>{syncState.mode === 'account' ? t('Notes saved in your account') : t('Notes on this device only')}</span>
+      </span>
+    {:else}
+      <span class="avatar empty" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="22" height="22"><circle cx="12" cy="9" r="4" /><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6" /></svg>
+      </span>
+      <span class="grow">
+        <strong>{t('Your notes, on every device')}</strong>
+        <span>{syncState.code ? t('Synced with a code') : t('Optional account · Saved on this device')}</span>
+      </span>
+    {/if}
+  </button>
+{/snippet}
+
 <div class="mine">
-  {#if part === 'settings'}
+  {#if part === 'settings' && sub === 'account'}
+    <button class="back" onclick={() => openSettings?.(null)}>
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{t('Settings')}
+    </button>
+    <h1>{t('Account')}</h1>
+    <AccountPanel joinCode={syncCode} />
+  {:else if part === 'settings'}
     <button class="back" onclick={() => openView?.('mine')}>
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{t('Yours')}
     </button>
     <h1>{t('Settings')}</h1>
+
+    <nav class="more" aria-label={t('Account and sync')}>
+      <button onclick={() => openSettings?.('account')}>
+        <strong>{t('Account and sync')}</strong>
+        <span>{accountState.status === 'in' && accountState.info ? `${accountState.info.account.name} · ${syncState.mode === 'account' ? t('notes saved') : t('notes on this device')}` : syncState.code ? t('Synced with a code') : t('Not signed in')}</span>
+      </button>
+    </nav>
 
   <section class="safe" aria-labelledby="safe-title">
     <h2 id="safe-title">{t('Kept on this device')}</h2>
@@ -331,10 +372,6 @@
       {/if}
     {/if}
   </section>
-
-  <AccountPanel />
-
-  <SyncPanel joinCode={syncCode} />
 
   <section aria-labelledby="backup-title">
     <h2 id="backup-title">{t('Backups')}</h2>
@@ -441,6 +478,8 @@
       </button>
     </div>
 
+    {@render accountCard()}
+
     <div class="stats">
       <div><b>{read}</b><span>{t('chapters read')}</span></div>
       <div><b>{marks.filter((m) => m.note).length}</b><span>{t('notes')}</span></div>
@@ -516,10 +555,12 @@
   </section>
 
 
-    <button class="kept" class:warn={status.state === 'failed'} onclick={() => openView?.('settings')}>
-      <span class="dot" aria-hidden="true"></span>
-      {status.state === 'failed' ? t('The last change could not be saved. Save a backup file now.') : t('Saved on this device. Backups and sync are in Settings.')}
-    </button>
+    {#if status.state === 'failed'}
+      <button class="kept warn" onclick={() => openView?.('settings')}>
+        <span class="dot" aria-hidden="true"></span>
+        {t('The last change could not be saved. Save a backup file now.')}
+      </button>
+    {/if}
   {/if}
 </div>
 
@@ -914,5 +955,43 @@
     color: var(--muted);
     font-size: 0.95rem;
   }
+  .profile {
+    position: relative;
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    margin-top: var(--space-4);
+    padding: var(--space-3) 40px var(--space-3) var(--space-4);
+    border: 1px solid var(--line);
+    border-radius: 18px;
+    background: var(--surface);
+    color: var(--text);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  .profile::after {
+    content: '';
+    position: absolute;
+    right: 18px;
+    top: 50%;
+    width: 7px;
+    height: 7px;
+    border: solid var(--muted);
+    border-width: 1.5px 1.5px 0 0;
+    transform: translateY(-50%) rotate(45deg);
+    opacity: 0.6;
+  }
+  .profile .grow { display: grid; gap: 2px; flex: 1; min-width: 0; }
+  .profile strong { font-family: var(--reading-font); font-size: 1.2rem; font-weight: 500; }
+  .profile .grow > span { color: var(--muted); font-size: 0.92rem; display: flex; align-items: center; gap: var(--space-2); }
+  .profile .dot { width: 8px; height: 8px; animation: none; }
+  .profile .dot.off { background: var(--muted); }
+  .avatar {
+    width: 46px; height: 46px; border-radius: 50%; flex: none;
+    display: grid; place-items: center; font-weight: 700; color: #1b1712; font-size: 1.2rem;
+  }
+  .avatar.empty { background: var(--raised); color: var(--muted); border: 1px solid var(--line); }
+  .avatar.empty svg { fill: none; stroke: currentColor; stroke-width: 1.6; }
   .tourbtn { min-height: 44px; padding: 0 var(--space-4); border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--text); font: inherit; cursor: pointer; }
 </style>

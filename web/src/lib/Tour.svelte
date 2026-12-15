@@ -11,7 +11,7 @@
     [msg('Study any verse'), msg('Tap a verse to highlight it, bookmark it, write a note, add it to a list, share it as a picture, or open its study: the original words, links to other passages, people and places, and notes.')],
     [msg('Study'), msg('The Study tab holds side-by-side accounts, study paths, learning by heart, connections, a dictionary, maps, a timeline, sermon notes and a prayer journal.')],
     [msg('Library'), msg('The Library has every book with its details, your bookshelf, and picture story books to read or have read to you.')],
-    [msg('Yours'), msg('Everything you make stays on this device. Back it up from Yours, and your backup opens in the Android app too. Plans can be shared with a group by a link, with no account needed.')],
+    [msg('Yours'), msg('Everything you make is saved on this device. Make an optional account from the card at the top of Yours, and your notes follow you to every device where you sign in, the Android app too.')],
   ];
   let i = $state(0);
   let box: HTMLDivElement | undefined = $state();

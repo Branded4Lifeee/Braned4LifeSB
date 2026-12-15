@@ -2,6 +2,7 @@
   // Reading with a friend: start a room or join one by code, see who is in it.
   import Sheet from './Sheet.svelte';
   import { t } from './i18n/index.svelte';
+  import { accountState } from './user/account.svelte';
   import type { Book } from './data';
   import type { Place } from './settings.svelte';
   import { href } from './route.svelte';
@@ -11,7 +12,8 @@
 
   let { open = $bindable(false), place, books, go }: { open: boolean; place: Place; books: Book[]; go: (p: Place) => void } = $props();
 
-  let name = $state(myName());
+  // Signed in, the account's name is offered; it can be changed or cleared.
+  let name = $state(myName() || (accountState.info?.account.name ?? ''));
   let typed = $state('');
   let problem = $state('');
   let copied = $state('');
@@ -75,7 +77,7 @@
 <Sheet bind:open label={t('Read with a friend')}>
   <h2>{t('Read with a friend')}</h2>
   {#if !together.code}
-    <p class="quiet">{t('Open the same chapter together and see each other’s highlights as you make them. No account needed. What you send is locked with the code, so only those with it can read it, and nothing is kept once you leave.')}</p>
+    <p class="quiet">{t('Open the same chapter together and see each other’s highlights as you make them. What you send is locked with the code, so only those with it can read it, and nothing is kept once you leave.')}</p>
     <label class="field">
       <span>{t('Your name (shown to your friend)')}</span>
       <input bind:value={name} maxlength="30" autocomplete="given-name" placeholder={t('Optional')} />

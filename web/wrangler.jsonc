@@ -64,6 +64,7 @@
       "/StudyBible/notebook",
       "/StudyBible/radio",
       "/StudyBible/settings",
+      "/StudyBible/settings/*",
       "/StudyBible/explore",
       "/StudyBible/studies",
       "/StudyBible/mine/*",
