@@ -86,10 +86,10 @@ void main() {
     await tester.pumpAndSettle();
     await goTo(tester, 'Yours');
     expect(find.text('Sermon notes'), findsOneWidget);
-    expect(find.text('Sync between devices'), findsNothing);
+    expect(find.text('Account and sync'), findsNothing);
     await tester.tap(find.byTooltip('Settings'));
     await tester.pumpAndSettle();
-    expect(find.text('Sync between devices'), findsOneWidget);
+    expect(find.text('Account and sync'), findsOneWidget);
     expect(find.text('Back up and restore'), findsOneWidget);
   });
 

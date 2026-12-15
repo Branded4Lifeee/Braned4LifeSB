@@ -4,6 +4,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { account, cleanName, cleanEmail, rpId, PRF_SALT, androidOrigin, assetLinks, type Env } from '../worker/account';
 import { createHash } from 'node:crypto';
 import { fakeD1 } from './d1';
+import { bucket } from './bucket';
 
 const ORIGIN = 'https://branded4life.net';
 const b64url = (b: Uint8Array) => Buffer.from(b).toString('base64url');
@@ -76,7 +77,8 @@ const CERT = 'AB:'.repeat(31) + 'CD';
 
 function setup() {
   const DB = fakeD1();
-  const env = { DB, ANDROID_CERT_SHA256: CERT } as unknown as Env;
+  const files = bucket();
+  const env = { DB, FILES: files.files, ANDROID_CERT_SHA256: CERT } as unknown as Env;
   let now = Date.UTC(2026, 11, 12);
   let cookie = '';
   const call = async (method: string, path: string, body?: unknown, headers: Record<string, string> = {}) => {
@@ -94,7 +96,9 @@ function setup() {
     if (set) cookie = set.split(';')[0].endsWith('=') ? '' : set.split(';')[0];
     return { status: r.status, body: (await r.json()) as any, set };
   };
-  return { DB, env, call, later: (ms: number) => (now += ms), signOutLocally: () => (cookie = ''), cookie: () => cookie };
+  const raw = (method: string, path: string, body?: Uint8Array, headers: Record<string, string> = {}) =>
+    account(new Request(`${ORIGIN}/StudyBible/api/account${path}`, { method, headers: { 'x-b4l': '1', 'cf-connecting-ip': '1.2.3.4', ...(cookie ? { cookie } : {}), ...headers }, body: body as BodyInit | undefined }), path, env, now);
+  return { DB, env, call, raw, bucket: files.m, later: (ms: number) => (now += ms), signOutLocally: () => (cookie = ''), cookie: () => cookie };
 }
 
 async function signUp(s: ReturnType<typeof setup>, key: Awaited<ReturnType<typeof makePasskey>>, name = 'Ruth') {
@@ -245,10 +249,10 @@ describe('accounts', () => {
     expect(r.status).toBe(401);
   });
 
-  it('forgets sessions not used for 180 days', async () => {
+  it('forgets sessions not used for 90 days', async () => {
     const s = setup();
     await signUp(s, await makePasskey());
-    s.later(181 * 86_400_000);
+    s.later(91 * 86_400_000);
     expect((await s.call('GET', '')).status).toBe(401);
   });
 
@@ -264,11 +268,10 @@ describe('accounts', () => {
     expect((s.DB.raw.prepare('SELECT COUNT(*) AS n FROM passkeys').get() as { n: number }).n).toBe(0);
   });
 
-  it('asks every passkey for the same sync secret', async () => {
+  it('no longer asks passkeys for a sync secret', async () => {
     expect(PRF_SALT).toBe(createHash('sha256').update('branded4life account sync v1').digest('base64url'));
     const s = setup();
-    expect((await s.call('POST', '/login/options', {})).body.options.extensions.prf.eval.first).toBe(PRF_SALT);
-    expect((await s.call('POST', '/register/options', { name: 'Ruth', adult: true })).body.options.extensions.prf.eval.first).toBe(PRF_SALT);
+    expect((await s.call('POST', '/login/options', {})).body.options.extensions?.prf).toBeUndefined();
   });
 
   it('keeps one locked sync code per passkey, for one code at a time', async () => {
@@ -298,6 +301,44 @@ describe('accounts', () => {
     await s.call('PUT', '/sync', { passkey: a.id, locked, check: 'cd'.repeat(16) });
     await s.call('DELETE', '', { confirm: 'delete' });
     expect((s.DB.raw.prepare('SELECT COUNT(*) AS n FROM sync_wraps').get() as { n: number }).n).toBe(0);
+  });
+
+  it('keeps notes in the account, guarded like sync, and only for that account', async () => {
+    const s = setup();
+    await signUp(s, await makePasskey());
+    const gz = async (text: string) => new Uint8Array(await new Response(new Blob([text]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer());
+    const one = await gz(JSON.stringify({ app: 'gecko-bible', notes: ['first'] }));
+    expect((await s.raw('GET', '/notes')).status).toBe(404);
+    expect((await s.raw('PUT', '/notes', new TextEncoder().encode('not gzip at all, plain'), { 'if-none-match': '*' })).status).toBe(400);
+    expect((await s.raw('PUT', '/notes', one)).status).toBe(412);
+    const made = await s.raw('PUT', '/notes', one, { 'if-none-match': '*' });
+    expect(made.status).toBe(201);
+    const etag = made.headers.get('etag')!;
+    const got = await s.raw('GET', '/notes');
+    expect(got.headers.get('etag')).toBe(etag);
+    expect(new Uint8Array(await got.arrayBuffer())).toEqual(one);
+    // A device that joined an older copy is told to fetch again.
+    expect((await s.raw('PUT', '/notes', one, { 'if-match': '"old"' })).status).toBe(412);
+    expect((await s.raw('PUT', '/notes', await gz('{"notes":["second"]}'), { 'if-match': etag })).status).toBe(200);
+    // Download my data has them; without the header nothing changes.
+    expect((await s.call('GET', '/export')).body.notes).toEqual({ notes: ['second'] });
+    expect((await s.raw('DELETE', '/notes', undefined, { 'x-b4l': '' })).status).toBe(403);
+    // Another account sees none of it.
+    s.signOutLocally();
+    expect((await s.raw('GET', '/notes')).status).toBe(401);
+    await signUp(s, await makePasskey(), 'Naomi');
+    expect((await s.raw('GET', '/notes')).status).toBe(404);
+    expect([...s.bucket.keys()].every((k) => !k.includes('undefined'))).toBe(true);
+  });
+
+  it('deletes the notes with the account', async () => {
+    const s = setup();
+    await signUp(s, await makePasskey());
+    const gz = new Uint8Array(await new Response(new Blob(['{}']).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer());
+    await s.raw('PUT', '/notes', gz, { 'if-none-match': '*' });
+    expect(s.bucket.size).toBe(1);
+    await s.call('DELETE', '', { confirm: 'delete' });
+    expect(s.bucket.size).toBe(0);
   });
 
   it('exports the account and deletes everything about it', async () => {

@@ -785,7 +785,10 @@ class _PlanScreenState extends State<_PlanScreen> {
   }
 
   Future<void> _askName(String id, String now) async {
-    final field = TextEditingController(text: now);
+    // Signed in, the account's name is offered; nothing shows until Save.
+    final field = TextEditingController(
+      text: now.isEmpty ? widget.settings.accountName : now,
+    );
     final messenger = ScaffoldMessenger.of(context);
     final chosen = await showDialog<String>(
       context: context,
