@@ -26,7 +26,7 @@
   {#if page === 'privacy'}
     <article>
       <h1>Privacy</h1>
-      <p class="lead">Branded 4 Life Study Bible needs no account, and has no ads and no tracking. Nothing about you is collected unless you choose to make an account. Your notes, highlights, searches and anything you type in the Guide are never sent anywhere, unless you turn on sync, and then only in a locked form that nobody else can read.</p>
+      <p class="lead">Branded 4 Life Study Bible works fully without an account, and has no ads and no tracking. An account is optional, signed in with a passkey, and nothing about you is collected unless you choose to make one. Your notes, highlights, searches and anything you type in the Guide are never sent anywhere, unless you turn on sync, and then only in a locked form that nobody else can read.</p>
 
       <h2>What stays in your browser</h2>
       <ul>
@@ -39,7 +39,7 @@
       <h2>Sync between devices</h2>
       <p>Sync is off unless you turn it on, on the Yours page. When it is on:</p>
       <ul>
-        <li>Your device makes a random sync code. Your other devices join by typing that code or opening a link that holds it. There is no account, name or email.</li>
+        <li>Your device makes a random sync code. Your other devices join by typing that code or opening a link that holds it. It needs no account, name or email.</li>
         <li>Before anything leaves your device, it is locked (encrypted with AES-256) with a key made from the code. The key never leaves your devices, so this site's server cannot read your notes, and neither can Cloudflare or anyone else who gets hold of the stored copy.</li>
         <li>The server keeps the locked copy, and earlier locked copies for a while so a mistake can be undone. It also keeps a check value made from the code, so that only devices with the code can change or delete the copy. It does not record which devices use it or where they are.</li>
         <li>What is synced: notes, highlights, bookmarks, folders, reading lists, chapters read, reading plans and your progress, study answers, verses you are learning, word cards, sermon notes and the prayer journal. Settings such as the look and text size stay on each device.</li>

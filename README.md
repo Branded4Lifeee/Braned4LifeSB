@@ -10,7 +10,7 @@
 
 <p align="center"><a href="https://branded4life.net/StudyBible/"><strong>Or read it in your browser</strong></a>, on any phone or computer.</p>
 
-<p align="center"><strong>232 books. Hebrew, Aramaic and Greek underneath. Study notes, dictionaries, maps, story books, Doré engravings and voices.<br>No price, no ads, no account. Works offline.</strong></p>
+<p align="center"><strong>232 books. Hebrew, Aramaic and Greek underneath. Study notes, dictionaries, maps, story books, Doré engravings and voices.<br>No price, no ads, accounts optional. Works offline.</strong></p>
 
 <p align="center">
   <a href="#why-i-made-this">Why</a> &nbsp;&nbsp;
@@ -32,7 +32,7 @@ Every time I wanted to go deeper, there seemed to be another price in the way.
 
 Yet so much of what helps you understand the Bible already belongs to everyone: free translations, the Hebrew and Greek texts, dictionaries and commentaries written long ago, and old books most people have never been shown.
 
-So I put them together in one place and I am giving it away. No price, no ads, no account. Just you and the words.
+So I put them together in one place and I am giving it away. No price, no ads, and an account only if you want one. Just you and the words.
 
 If you know someone who has wanted to learn more and hit a price, send them here.
 
@@ -145,7 +145,7 @@ All 216,365 cross-references, drawn at once: the line is the Bible from Genesis 
 
 Added in versions 0.30 to 0.33. The [website](https://branded4life.net/features.html) describes every feature, and ### In your browser
 
-Open [**branded4life.net/StudyBible**](https://branded4life.net/StudyBible/) on any phone, tablet or computer. Nothing to install and no account: your notes, highlights and plans are kept in that browser, and backup files work with the Android app both ways. To keep it on your home screen and read with no connection, use the browser's Install or Add to Home Screen, then Yours, Use it offline.
+Open [**branded4life.net/StudyBible**](https://branded4life.net/StudyBible/) on any phone, tablet or computer. Nothing to install and no account needed: your notes, highlights and plans are kept in that browser, and backup files work with the Android app both ways. To keep it on your home screen and read with no connection, use the browser's Install or Add to Home Screen, then Yours, Use it offline.
 
 [What's new](CHANGELOG.md) lists every version.
 
@@ -232,7 +232,7 @@ For Android 7.0 or newer. About 85 MB. Not on the Google Play store.
 <details>
 <summary><strong>Is it really free?</strong></summary>
 <br>
-Yes. There is no price, no ads, no account and nothing to unlock.
+Yes. There is no price, no ads and nothing to unlock. An account is optional: everything works without one.
 </details>
 
 <details>
@@ -244,7 +244,7 @@ Yes. Reading, the study tools, maps, your notes and your phone's own voice all w
 <details>
 <summary><strong>What about my privacy?</strong></summary>
 <br>
-There are no ads and there is no account, and your notes are never sent to me. The app goes online only to look for a new version, which you can turn off, to fetch a voice or pictures you ask for, to play radio and to open links you tap. The <a href="https://branded4life.net/privacy.html">privacy page</a> says what each of those can see.
+There are no ads, you don't need an account, and your notes are never sent to me. The app goes online only to look for a new version, which you can turn off, to fetch a voice or pictures you ask for, to play radio and to open links you tap. The <a href="https://branded4life.net/privacy.html">privacy page</a> says what each of those can see.
 </details>
 
 <details>
