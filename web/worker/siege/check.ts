@@ -32,7 +32,11 @@ const PROPHECY =
  * @param verses the verses the lookups returned in this answer, token to text,
  *   to recognise a quotation the model typed.
  */
-export function check(text: string, books: Book[], verses: Map<string, string>, lastVerse?: Map<string, number>): Checked {
+/**
+ * words: the Strong's numbers the tools returned. A word token for any other
+ * number is taken out, so Siege cannot point to a word it never looked up.
+ */
+export function check(text: string, books: Book[], verses: Map<string, string>, lastVerse?: Map<string, number>, words?: Set<string>): Checked {
   const refs: string[] = [];
   let dropped = 0;
   let swapped = 0;
@@ -52,7 +56,7 @@ export function check(text: string, books: Book[], verses: Map<string, string>, 
   out = out.replace(TOKEN, (_all, kind: string | undefined, body: string) => {
     if (kind === 'w:') {
       const s = strongNumber(body);
-      if (s) return `[[w:${s.plain}]]`;
+      if (s && (!words || words.has(s.plain))) return `[[w:${s.plain}]]`;
       dropped++;
       return '';
     }
