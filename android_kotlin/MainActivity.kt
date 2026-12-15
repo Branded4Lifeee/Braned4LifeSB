@@ -20,8 +20,8 @@ import kotlin.concurrent.thread
  * same key as this app); passing words and taps between the app and its home
  * screen widgets (Widgets.kt), its long-press shortcuts, the quick settings
  * tile (VerseTile.kt) and words shared from other apps; sharing, files and the daily reminder
- * (DeviceChannel.kt); and playing recordings and radio
- * (Playback.kt).
+ * (DeviceChannel.kt); playing recordings and radio (Playback.kt); and
+ * passkeys for the optional account (Passkeys.kt).
  */
 class MainActivity : FlutterActivity() {
     private var widgets: MethodChannel? = null
@@ -142,6 +142,8 @@ class MainActivity : FlutterActivity() {
         connectAudio(flutterEngine)
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "gecko/device")
             .setMethodCallHandler(device)
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "gecko/passkeys")
+            .setMethodCallHandler(Passkeys(this))
         val channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "gecko/update")
         InstallReceiver.onFailure = { status -> channel.invokeMethod("failed", status) }
         channel.setMethodCallHandler { call, result ->

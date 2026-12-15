@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.3.0 (2026-12-15)
+- Accounts, as on the website: in Yours, Settings, Account, make an optional account with a passkey (your fingerprint, face or screen lock; no password). The same account works on the app and on branded4life.net. Pick a name and colour, see your passkeys and the devices signed in, sign out, download everything the account holds or delete it. Everything still works without one.
+- Sync by itself when signed in: making an account turns sync between devices on and the account carries it. Sign in on another phone or on the website and your notes come along by themselves, with no code to type. The code is locked with your passkey on the device, so the server still cannot read your notes. A passkey that cannot carry sync asks for the code once.
 ## 1.2.0 (2026-12-14)
 - Study packs: in Explore, Learn, Study packs, ready-made courses such as Romans a chapter a day, Psalms for hard times and Meet Jesus in John. One tap on Start this pack adds its reading plan to Today, its verses to Learn by heart and gives you its theme to follow through the Bible. The pack page shows where you are in each. The website has the same packs, and a pack's plan goes along with backups and sync.
 - Sermon mode: in Sermon notes, tap the cast button to put your notes on a TV or projector (cast your phone's screen or use a cable). It steps through the title, each point and then every verse you typed under it, one verse at a time in large letters. Tap the right side or use a keyboard's arrows to go on; Verses only leaves your own notes off the screen. The website has the same, from Present on a screen.
