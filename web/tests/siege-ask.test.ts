@@ -65,10 +65,11 @@ describe('the loop', () => {
       books: list,
       rounds: 5,
       maxTokens: 500,
-      events: { status: (l) => lines.push(l.values.ref ?? ''), looked: (_n, x) => looked.push(x) },
+      events: { status: (l) => lines.push(l.values.ref ?? l.text), looked: (_n, x) => looked.push(x) },
     });
     expect(r.text).toMatch(/JHN\.3\.16/);
-    expect(lines).toEqual(['John 3:16']);
+    // Thinking, then the lookup, then thinking again with what it found.
+    expect(lines).toEqual(['Thinking…', 'John 3:16', 'Thinking…']);
     expect(JSON.stringify(looked)).toMatch(/For God so loved/);
     // The second request carries the tool's answer.
     expect(ai.sent[1].messages.at(-1)).toMatchObject({ role: 'tool', tool_call_id: 'c1' });
@@ -236,5 +237,18 @@ describe('the routes', () => {
     const e = env(fakeAi([]));
     const r = await siege(new Request('https://x', { method: 'POST', body: '{"messages":[]}' }), '/ask', e);
     expect(r.status).toBe(400);
+  });
+});
+
+describe('the brain follows what Siege is doing', () => {
+  it('maps every line the server sends to a part of the brain', async () => {
+    const { stageOf } = await import('../src/lib/siege/brain');
+    expect(stageOf('Thinking…')).toBe('deciding');
+    expect(stageOf('Reading John 3:16…')).toBe('reading');
+    expect(stageOf('Searching the Bible for “love”…')).toBe('searching');
+    expect(stageOf('Looking at the Greek of John 3:16…')).toBe('words');
+    expect(stageOf('Checking cross-references for John 3:16…')).toBe('checking');
+    expect(stageOf('Checking every verse…')).toBe('checking');
+    expect(stageOf('Writing the answer…')).toBe('writing');
   });
 });

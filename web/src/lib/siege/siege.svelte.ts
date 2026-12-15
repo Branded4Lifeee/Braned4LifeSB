@@ -58,6 +58,8 @@ export const STATUS_LINES = [
   msg('Looking up “{words}”…'),
   msg('Looking up {words}…'),
   msg('Looking things up…'),
+  msg('Writing the answer…'),
+  msg('Checking every verse…'),
 ];
 
 const KEY = 'b4l.siege';

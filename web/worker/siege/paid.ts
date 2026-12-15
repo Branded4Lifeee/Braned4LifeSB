@@ -9,7 +9,7 @@
 // is a list of blocks, tools with an input_schema, and answers with text and
 // tool_use blocks; lookups go back as tool_result blocks.
 import { specsFor, type Book, type ToolContext } from './tools';
-import { runThreads } from './threads';
+import { phase, runThreads } from './threads';
 import type { LoopEvents } from './model';
 import { today } from './guard';
 import type { D1Database } from '../account';
@@ -103,6 +103,7 @@ export async function runPaidLoop(o: {
   let spent = 0;
   for (let round = 1; ; round++) {
     const last = round > o.rounds;
+    o.events.status(phase(last));
     let r: Response;
     try {
       r = await call(o.env.SIEGE_API_URL!, {

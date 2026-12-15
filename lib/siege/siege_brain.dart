@@ -70,6 +70,7 @@ String? brainLabel(BrainStage stage) => switch (stage) {
 BrainStage brainStageOf(String? status, {bool writing = false}) {
   if (writing) return BrainStage.writing;
   if (status == null || status.isEmpty) return BrainStage.deciding;
+  if (status.startsWith('Writing')) return BrainStage.writing;
   if (status.startsWith('Checking')) return BrainStage.checking;
   if (status.startsWith('Looking at the') || status.startsWith('Studying the word')) return BrainStage.words;
   if (status.startsWith('Reading')) return BrainStage.reading;

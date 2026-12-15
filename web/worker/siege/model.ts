@@ -2,7 +2,7 @@
 // run on Cloudflare Workers AI (the AI binding), in the shape of chat
 // completions: messages, tools as functions, tool_calls back.
 import { specsFor, type Book, type ToolContext } from './tools';
-import { runThreads, type ThreadEvents } from './threads';
+import { phase, runThreads, type ThreadEvents } from './threads';
 
 export interface AiBinding {
   run(model: string, input: Record<string, unknown>): Promise<unknown>;
@@ -107,6 +107,7 @@ export async function runLoop(o: {
   let used = 0;
   for (let round = 1; ; round++) {
     const last = round > o.rounds;
+    o.events.status(phase(last));
     let out: unknown;
     try {
       out = await o.ai.run(o.model, {

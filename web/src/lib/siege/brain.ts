@@ -55,6 +55,7 @@ export const REST: [number, number, number] = [176, 146, 104];
 export function stageOf(status: string | null | undefined, writing = false): Stage {
   if (writing) return 'writing';
   if (!status) return 'deciding';
+  if (status.startsWith('Writing')) return 'writing';
   if (status.startsWith('Checking')) return 'checking';
   if (status.startsWith('Looking at the') || status.startsWith('Studying the word')) return 'words';
   if (status.startsWith('Reading')) return 'reading';

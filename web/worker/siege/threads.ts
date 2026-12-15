@@ -73,6 +73,15 @@ export function plan(question: string, from: string | null | undefined, list: Bo
   return calls.slice(0, deeper ? 8 : 6);
 }
 
+/**
+ * The line shown while the model itself works, so the page (and Siege's brain)
+ * show thinking rather than the last lookup. The last round has no tools, so
+ * all it can do is write the answer.
+ */
+export function phase(last: boolean): { text: string; values: Record<string, string> } {
+  return { text: last ? 'Writing the answer…' : 'Thinking…', values: {} };
+}
+
 let next = 0;
 
 /** Runs lookups side by side, telling the page as each thread starts and ends. */

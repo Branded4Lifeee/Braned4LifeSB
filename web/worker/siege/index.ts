@@ -227,6 +227,7 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
         await send('error', { code: 'empty' });
         return;
       }
+      await send('status', { text: 'Checking every verse…', values: {} });
       const checked = check(result.text, list, seen, await lastVerses(result.text, list, bible), words);
       // The answer goes out in pieces, so it appears as it is read.
       for (const piece of checked.text.match(/[\s\S]{1,160}(?:\s|$)/g) ?? [checked.text]) await send('delta', { text: piece });
@@ -357,6 +358,7 @@ async function sermon(request: Request, env: SiegeEnv, ctx: Waits | undefined, n
         await send('error', { code: 'empty' });
         return;
       }
+      await send('status', { text: 'Checking every verse…', values: {} });
       const checked = check(text, list, seen, await lastVerses(text, list, bible), words);
       for (const piece of checked.text.match(/[\s\S]{1,160}(?:\s|$)/g) ?? [checked.text]) await send('delta', { text: piece });
       await send('done', { text: checked.text, refs: checked.refs, credits: [...credits], left: await allowance(db, who, true, now) });

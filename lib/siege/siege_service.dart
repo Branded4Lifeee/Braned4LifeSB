@@ -145,6 +145,8 @@ final statusLines = [
   msg('Looking up “{words}”…'),
   msg('Looking up {words}…'),
   msg('Looking things up…'),
+  msg('Writing the answer…'),
+  msg('Checking every verse…'),
 ];
 
 /// The server: branded4life.net, or a stand-in in tests.
