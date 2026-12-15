@@ -1031,7 +1031,6 @@
  "Your account was deleted.": "Votre compte a été supprimé.",
  "Delete my account": "Supprimer mon compte",
  "Accounts are not ready yet.": "Les comptes ne sont pas encore prêts.",
- "Optional. Everything on this site works without one. An account gives you a name to use with other readers, for groups and messages. Your notes are never part of it.": "Facultatif. Tout sur ce site fonctionne sans. Un compte vous donne un nom à utiliser avec d'autres lecteurs, pour les groupes et les messages. Vos notes n'en font jamais partie.",
  "This browser cannot use passkeys, so it cannot sign in.": "Ce navigateur ne peut pas utiliser de clés d'accès, il ne peut donc pas se connecter.",
  "Shown to people in the same groups. It can be a first name or a nickname.": "Visible par les personnes de vos groupes. Ce peut être un prénom ou un surnom.",
  "I am 13 or older": "J'ai 13 ans ou plus",
@@ -1055,5 +1054,15 @@
  "Not signed in.": "Non connecté.",
  "Cancelled.": "Annulé.",
  "This device already has a passkey for this account.": "Cet appareil a déjà une clé d'accès pour ce compte.",
- "The passkey did not work here. Try again, or try another device.": "La clé d'accès n'a pas fonctionné ici. Réessayez, ou essayez un autre appareil."
+ "The passkey did not work here. Try again, or try another device.": "La clé d'accès n'a pas fonctionné ici. Réessayez, ou essayez un autre appareil.",
+ "Sync": "Synchronisation",
+ "Checking sync…": "Vérification de la synchronisation…",
+ "Your notes sync by themselves on every device where you sign in. They are locked so only your devices can read them.": "Vos notes se synchronisent toutes seules sur chaque appareil où vous vous connectez. Elles sont chiffrées pour que seuls vos appareils puissent les lire.",
+ "Sync your notes with this account, and they follow you to every device where you sign in. They are locked so only your devices can read them.": "Synchronisez vos notes avec ce compte et elles vous suivront sur chaque appareil où vous vous connectez. Elles sont chiffrées pour que seuls vos appareils puissent les lire.",
+ "Sync is on for this account.": "La synchronisation est activée pour ce compte.",
+ "Sync my notes with this account": "Synchroniser mes notes avec ce compte",
+ "This account already syncs from another device. Open it here with your passkey, or type the sync code from that device once.": "Ce compte se synchronise déjà depuis un autre appareil. Ouvrez-le ici avec votre clé d'accès, ou tapez une fois le code de synchronisation de cet appareil.",
+ "Open with my passkey": "Ouvrir avec ma clé d'accès",
+ "This passkey cannot carry sync. Type the sync code on each device instead, or add a passkey from another phone or computer.": "Cette clé d'accès ne peut pas porter la synchronisation. Tapez le code de synchronisation sur chaque appareil, ou ajoutez une clé d'accès depuis un autre téléphone ou ordinateur.",
+ "Optional. Everything on this site works without one. An account keeps your notes in sync on every device where you sign in, locked so only your devices can read them, and gives you a name to use with other readers.": "Facultatif. Tout sur ce site fonctionne sans. Un compte garde vos notes synchronisées sur chaque appareil où vous vous connectez, chiffrées pour que seuls vos appareils puissent les lire, et vous donne un nom à utiliser avec d'autres lecteurs."
 }
