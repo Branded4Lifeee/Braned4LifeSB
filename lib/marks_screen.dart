@@ -72,6 +72,7 @@ class _MarksScreenState extends State<MarksScreen> {
               showShareStudy(
                 context,
                 repository: widget.repository,
+                settings: widget.settings,
                 study: Study.fromMarks(folder ?? 'My notes', marks),
               );
             } else {

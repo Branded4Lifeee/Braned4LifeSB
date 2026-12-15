@@ -35,7 +35,7 @@ class MainActivity : FlutterActivity() {
         val fromHistory = intent.flags and Intent.FLAG_ACTIVITY_LAUNCHED_FROM_HISTORY
         if (savedInstanceState != null || fromHistory != 0) {
             intent.removeExtra(Widgets.EXTRA_OPEN)
-            if (intent.action == Intent.ACTION_SEND) intent.action = null
+            if (intent.action == Intent.ACTION_SEND || intent.action == Intent.ACTION_VIEW) intent.action = null
         }
         super.onCreate(savedInstanceState)
     }
@@ -51,8 +51,9 @@ class MainActivity : FlutterActivity() {
     }
 
     /**
-     * Where a widget, a shortcut or the quick tile asked to go, or the words
-     * another app shared, read only once.
+     * Where a widget, a shortcut or the quick tile asked to go, the words
+     * another app shared, or a branded4life.net link that was tapped, read
+     * only once.
      */
     private fun takeTarget(intent: Intent): Map<String, Any>? {
         if (intent.action == Intent.ACTION_SEND) {
@@ -62,6 +63,15 @@ class MainActivity : FlutterActivity() {
             if (text.isNullOrBlank()) return null
             // Long pastes are cut: a reference is near the start.
             return mapOf("open" to "shared", "text" to text.take(4000))
+        }
+        // A branded4life.net link tapped in a message or a browser (/s/…, a
+        // group plan): the app opens it as if the link had been shared in.
+        if (intent.action == Intent.ACTION_VIEW) {
+            val link = intent.dataString
+            intent.action = null
+            intent.data = null
+            if (link.isNullOrBlank() || !link.startsWith("https://")) return null
+            return mapOf("open" to "shared", "text" to link.take(4000))
         }
         val open = intent.getStringExtra(Widgets.EXTRA_OPEN) ?: return null
         intent.removeExtra(Widgets.EXTRA_OPEN)

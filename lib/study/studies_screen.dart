@@ -17,6 +17,7 @@ import '../reading_font.dart';
 import '../settings.dart';
 import '../share/share_links.dart';
 import 'my_studies.dart';
+import 'share_study.dart' show openSharedLink;
 
 class StudiesScreen extends StatelessWidget {
   const StudiesScreen({
@@ -163,14 +164,12 @@ class StudiesScreen extends StatelessWidget {
       );
       return;
     }
-    final picked = await Navigator.of(context).push<Passage>(
-      MaterialPageRoute(
-        builder: (_) => SharedLinkScreen(
-          repository: repository,
-          settings: settings,
-          id: id,
-        ),
-      ),
+    final picked = await openSharedLink(
+      context,
+      repository: repository,
+      userData: userData,
+      settings: settings,
+      id: id,
     );
     if (picked != null && context.mounted) Navigator.of(context).pop(picked);
   }
@@ -903,11 +902,15 @@ class SharedLinkScreen extends StatefulWidget {
     required this.repository,
     required this.settings,
     required this.id,
+    this.share,
   });
 
   final BibleRepository repository;
   final Settings settings;
   final String id;
+
+  /// The share, when it was already fetched.
+  final Share? share;
 
   @override
   State<SharedLinkScreen> createState() => _SharedLinkScreenState();
@@ -920,7 +923,8 @@ class _SharedLinkScreenState extends State<SharedLinkScreen> {
   @override
   void initState() {
     super.initState();
-    fetchShare(widget.id).then(
+    final known = widget.share;
+    (known != null ? Future.value(known) : fetchShare(widget.id)).then(
       (s) {
         if (!mounted) return;
         if (s.kind == 'friend' &&

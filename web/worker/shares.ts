@@ -24,7 +24,9 @@ export interface Env {
   };
 }
 
-export const KINDS = ['study', 'plan', 'verse', 'pack', 'sermon', 'friend'] as const;
+// list, notes and plan bodies are the study file of web/src/lib/user/share.ts
+// (book codes), the same as the app's lib/data/study_share.dart.
+export const KINDS = ['study', 'plan', 'verse', 'pack', 'sermon', 'friend', 'list', 'notes'] as const;
 export type Kind = (typeof KINDS)[number];
 export const SHARE_ID = /^[a-z0-9]{10}$/;
 /** A study of 5,000 noted verses fits; anything larger is not a share. */
@@ -151,6 +153,8 @@ const WHAT: Record<Kind, string> = {
   pack: 'A study pack',
   sermon: 'Sermon notes',
   friend: 'Read the Bible with me',
+  list: 'A reading list',
+  notes: 'Notes and highlights',
 };
 
 /**
