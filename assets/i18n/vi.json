@@ -630,7 +630,6 @@
  "Short": "Ngắn",
  "Siege": "Siege",
  "Siege could not put an answer together. Try asking another way.": "Siege không soạn được câu trả lời. Hãy thử hỏi cách khác.",
- "Siege is an AI study helper and can make mistakes. Check the verses, and talk with your pastor.": "Siege là trợ lý học Kinh Thánh bằng AI và có thể sai. Hãy kiểm tra các câu Kinh Thánh và nói chuyện với mục sư của bạn.",
  "Siege is resting until tomorrow; everyone has used today’s free questions. The rest of the app works as usual.": "Siege nghỉ đến ngày mai; mọi người đã dùng hết câu hỏi miễn phí hôm nay. Phần còn lại của ứng dụng vẫn hoạt động như thường.",
  "Siege may ask to keep short facts, like your church role or what you are studying. Nothing is kept unless you tap Keep.": "Siege có thể xin giữ vài điều ngắn, như vai trò của bạn trong hội thánh hay điều bạn đang học. Không có gì được giữ nếu bạn không nhấn Giữ.",
  "Siege needs a connection. Your saved answers still open, and the Bible works offline.": "Siege cần kết nối mạng. Các câu trả lời đã lưu vẫn mở được, và Kinh Thánh vẫn dùng được khi không có mạng.",
@@ -668,5 +667,7 @@
  "brain|Searching": "Đang tìm",
  "brain|Original words": "Từ nguyên văn",
  "brain|Checking": "Đang kiểm tra",
- "brain|Writing": "Đang viết"
+ "brain|Writing": "Đang viết",
+ "Siege is a 1/1 custom-built Bible super intelligence, made only for this app. It runs on AI models and can still make mistakes, so check the verses and talk with your pastor.": "Siege là siêu trí tuệ Kinh Thánh độc nhất, được xây dựng riêng chỉ cho ứng dụng này. Siege chạy trên các mô hình AI và vẫn có thể sai, vì vậy hãy kiểm tra các câu Kinh Thánh và trò chuyện với mục sư của bạn.",
+ "A 1/1 custom-built Bible super intelligence, made only for Branded 4 Life.": "Siêu trí tuệ Kinh Thánh độc nhất, được xây dựng riêng chỉ cho Branded 4 Life."
 }

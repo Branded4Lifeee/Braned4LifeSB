@@ -125,7 +125,7 @@
       <p>The Bible texts, notes, maps and pictures come from the people and projects listed under <a href="/StudyBible/about">Sources and credits</a>, each under its own license. Many are in the public domain. If you copy them elsewhere, follow the license given there. The site's own code is open on <a href="https://github.com/GhostKrampus/Gecko-Bible" rel="noopener">GitHub</a>.</p>
 
       <h2>The Guide and study helps</h2>
-      <p>Siege is an AI study helper. It can be wrong, even though every verse it shows comes from this site's own Bible text. It is not a pastor, a counsellor or a prophet; check what it says against Scripture and talk with your church. Use it for Bible study and faith, not to harm anyone. Daily limits keep it free for everyone.</p>
+      <p>Siege is a 1/1 custom-built Bible super intelligence, made only for this site and app. It runs on AI models, so it can be wrong, even though every verse it shows comes from this site's own Bible text. Siege is not a pastor, a counsellor or a prophet; check what it says against Scripture and talk with your church. Use it for Bible study and faith, not to harm anyone. Daily limits keep it free for everyone.</p>
       <p>Notes, summaries and answers in the study helps and the Guide are aids to reading the Bible, not a replacement for it, for your church, or for a pastor. Check what you read against Scripture.</p>
 
       <h2>No promises</h2>

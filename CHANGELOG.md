@@ -1,5 +1,7 @@
 # Changelog
 
+## 1.7.1 (2026-12-15)
+- Siege introduces itself as a 1/1 custom-built Bible super intelligence, made only for Branded 4 Life. The note under its answers still says it runs on AI models and can make mistakes.
 ## 1.7.0 (2026-12-15)
 - Siege's brain: while Siege works, a glowing 3D brain of thousands of points turns above the conversation, with a web of neurons and pulses running between them. Every part has its own colour for its own job: violet for thinking, blue for reading, teal for searching, orange for the original words, gold for checking and ember for writing. Several parts glow at once, because Siege now does several lookups at the same time, and the names of the jobs running show under the brain. It flashes all over when an answer is finished, and stands still if your phone asks for less motion.
 - Siege works faster and goes deeper: the passage you ask about, its study notes, its cross-references and its original words are all looked up at the same time before Siege starts writing.
