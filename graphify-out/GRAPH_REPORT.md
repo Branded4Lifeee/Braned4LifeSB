@@ -1,4 +1,4 @@
-# Graph Report - Gecko-Bible  (2026-12-15)
+# Graph Report - B4LStudyBible  (2026-12-15)
 
 ## Corpus Check
 - 615 files · ~784,733 words
@@ -12,7 +12,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `3ff8ca0f`
+- Built from commit: `0ecfa5c5`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
