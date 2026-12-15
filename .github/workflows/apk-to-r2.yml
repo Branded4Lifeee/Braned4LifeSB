@@ -45,12 +45,14 @@ jobs:
           npm install --no-save --silent wrangler@4
           tag=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
           asset=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '[.assets[] | select(.name | endswith(".apk"))][0].name')
+          assetid=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '[.assets[] | select(.name | endswith(".apk"))][0].id')
           if [ -z "$asset" ] || [ "$asset" = "null" ]; then
             echo "::notice::Release $tag has no APK."
             exit 0
           fi
-          have=$(npx wrangler r2 object get "$BUCKET/android/latest.json" --remote --pipe 2>/dev/null | jq -r .tag 2>/dev/null || true)
-          if [ "$have" = "$tag" ]; then
+          have=$(npx wrangler r2 object get "$BUCKET/android/latest.json" --remote --pipe 2>/dev/null | jq -r '.tag + ":" + (.assetid | tostring)' 2>/dev/null || true)
+          # The tag alone is not enough: a rebuilt release can reuse a version number.
+          if [ "$have" = "$tag:$assetid" ]; then
             echo "The website already has $tag."
             exit 0
           fi
@@ -59,6 +61,6 @@ jobs:
           size=$(stat -c %s app.apk)
           npx wrangler r2 object put "$BUCKET/android/branded-4-life.apk" --remote --file app.apk \
             --content-type application/vnd.android.package-archive
-          printf '{"tag":"%s","asset":"%s","size":%s,"copied":"%s"}' "$tag" "$asset" "$size" "$(date -u +%FT%TZ)" > latest.json
+          printf '{"tag":"%s","asset":"%s","assetid":%s,"size":%s,"copied":"%s"}' "$tag" "$asset" "$assetid" "$size" "$(date -u +%FT%TZ)" > latest.json
           npx wrangler r2 object put "$BUCKET/android/latest.json" --remote --file latest.json --content-type application/json
           echo "### Copied $tag ($asset, $size bytes) to the website" >> "$GITHUB_STEP_SUMMARY"
