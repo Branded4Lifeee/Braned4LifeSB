@@ -11,12 +11,14 @@ on:
     paths:
       - 'web/**'
       - 'tool/build_web_data.py'
+      - 'tool/build_siege_db.py'
       - 'assets/**'
       - '.github/workflows/web.yml'
   pull_request:
     paths:
       - 'web/**'
       - 'tool/build_web_data.py'
+      - 'tool/build_siege_db.py'
       - '.github/workflows/web.yml'
   workflow_dispatch:
 
@@ -110,6 +112,36 @@ jobs:
             tail -n 8 d1-list.log
             echo "::notice::The accounts database could not be made. Give the Cloudflare API token the permission D1: Edit (see notes/WEB_NOTES.md), then run this again."
           fi
+          # Siege's Bible database: the app's text, notes, lexicon and topics,
+          # read-only (tool/build_siege_db.py). A new one is made only when that
+          # data changes; its name carries a fingerprint of the files it is made
+          # from, and a table "ready" is written last, so a half-loaded copy is
+          # never used.
+          bible="branded-4-life-bible-$(cat ../tool/build_siege_db.py worker/siege/fts.sql ../assets/bible.db.gz ../assets/study.db.gz ../assets/topics.db.gz ../assets/tyndale.db.gz ../assets/translations.db.gz ../assets/writings.db.gz | sha256sum | cut -c1-10)"
+          d1id() { npx wrangler d1 list --json 2>/dev/null | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{const d=JSON.parse(s).find(x=>x.name===process.argv[1]);process.stdout.write(d?d.uuid:"")}catch{}})' "$1"; }
+          bid=""
+          if [ -n "$db" ]; then
+            bid=$(d1id "$bible")
+            if [ -n "$bid" ] && ! npx wrangler d1 execute "$bible" --remote --command "SELECT 1 FROM ready" >/dev/null 2>&1; then
+              echo "Removing a half-loaded $bible."
+              npx wrangler d1 delete "$bible" -y >/dev/null 2>&1 || true
+              bid=""
+            fi
+            if [ -z "$bid" ]; then
+              python3 ../tool/build_siege_db.py "$RUNNER_TEMP/siege.db" --sql "$RUNNER_TEMP/siege.sql"
+              if npx wrangler d1 create "$bible" > bible.log 2>&1 \
+                && npx wrangler d1 execute "$bible" --remote --file "$RUNNER_TEMP/siege.sql" -y >> bible.log 2>&1 \
+                && npx wrangler d1 execute "$bible" --remote --file worker/siege/fts.sql -y >> bible.log 2>&1 \
+                && npx wrangler d1 execute "$bible" --remote --command "CREATE TABLE ready(at TEXT); INSERT INTO ready VALUES (datetime('now'))" -y >> bible.log 2>&1; then
+                bid=$(d1id "$bible")
+              else
+                tail -n 20 bible.log
+                echo "::warning::Siege's Bible database could not be loaded, so Siege stays off. The rest of the site is published as usual."
+              fi
+              rm -f "$RUNNER_TEMP/siege.db" "$RUNNER_TEMP/siege.sql"
+            fi
+          fi
+          node scripts/bible-binding.mjs "$bible" "$bid"
           vars=()
           # Worker secrets, each optional: the key for sending email sign-in
           # codes (resend.com) and the Google and Facebook sign-in apps. Without one, that
@@ -132,6 +164,12 @@ jobs:
             fi
           fi
           rm -f "$RUNNER_TEMP/secrets.json"
+          # The live site now reads the newest Bible database; older copies go.
+          if [ "$BRANCH" = "main" ] && [ -n "$bid" ]; then
+            for old in $(npx wrangler d1 list --json 2>/dev/null | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{for(const d of JSON.parse(s))if(d.name.startsWith("branded-4-life-bible-")&&d.name!==process.argv[1])console.log(d.name)}catch{}})' "$bible"); do
+              npx wrangler d1 delete "$old" -y >/dev/null 2>&1 && echo "Removed the old $old." || true
+            done
+          fi
           # Cloudflare gives no preview address to a worker with a Durable
           # Object, so there may be none to show.
           url=$(grep -oE 'https://[a-zA-Z0-9.-]+\.workers\.dev' publish.log | tail -1 || true)
