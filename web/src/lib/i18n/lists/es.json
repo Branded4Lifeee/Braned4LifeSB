@@ -1234,5 +1234,11 @@
  "Kept. You can see it in Siege settings.": "Guardado. Puedes verlo en los ajustes de Siege.",
  "Not kept.": "No guardado.",
  "Keep": "Guardar",
- "No thanks": "No, gracias"
+ "No thanks": "No, gracias",
+ "brain|Thinking": "Pensando",
+ "brain|Reading": "Leyendo",
+ "brain|Searching": "Buscando",
+ "brain|Original words": "Palabras originales",
+ "brain|Checking": "Comprobando",
+ "brain|Writing": "Escribiendo"
 }

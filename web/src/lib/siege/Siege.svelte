@@ -11,6 +11,8 @@
   import { blocks, plainText, parseToken } from './answer';
   import Answer from './Answer.svelte';
   import SermonPlanner from './SermonPlanner.svelte';
+  import Brain from './Brain.svelte';
+  import { stageOf, type Stage } from './brain';
 
   let { books, country = null, go, openAccount, openSermon }: { books: Book[]; country?: string | null; go: (p: Place) => void; openAccount: () => void; openSermon: (id: string) => void } = $props();
 
@@ -22,6 +24,21 @@
 
   const byCode = $derived(new Map(books.map((b) => [b.code, b])));
   const conversation = $derived(siege.conversations.find((c) => c.id === siege.current) ?? null);
+
+  // The brain lights by what Siege is doing, and glows all over for a moment
+  // when an answer is finished.
+  let flash = $state(false);
+  let wasBusy = false;
+  $effect(() => {
+    const busy = siege.busy;
+    if (wasBusy && !busy && !siege.error) {
+      flash = true;
+      setTimeout(() => (flash = false), 1400);
+    }
+    wasBusy = busy;
+  });
+  const stage: Stage = $derived(siege.busy ? stageOf(siege.status?.text, !!siege.partial) : flash ? 'done' : 'idle');
+  const brainSize = $derived(!conversation || (siege.busy && !siege.partial) ? 'large' : siege.busy ? 'medium' : 'small');
 
   function nameOf(tok: string): string {
     const p = parseToken(tok);
@@ -174,6 +191,7 @@
         <p class="quiet small">{siege.signedIn ? t('Your conversations and the facts you keep are stored in your account until you delete them. Deleting your account removes them.') : t('What you ask is sent to answer it and is not stored on the server. Only a count of questions is kept, for fair use.')}</p>
       </div>
     {:else}
+      <Brain {stage} size={brainSize} />
       <div class="scroll" bind:this={list} aria-live="polite">
         {#if !conversation}
           <div class="welcome">
