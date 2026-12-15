@@ -1,7 +1,7 @@
 # Graph Report - Gecko-Bible  (2026-12-15)
 
 ## Corpus Check
-- 623 files · ~793,249 words
+- 623 files · ~793,476 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 250 file(s) not represented in the graph (top: .xml 204, .gz 18, .ttf 13)
 - WARNING: 250 of 1228 files seen (20%) have no supported extractor and are missing from this graph entirely. It may look complete while representing only part of the codebase.
@@ -12,7 +12,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `6b3b6633`
+- Built from commit: `a7b07924`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -362,10 +362,10 @@
   notes/SIEGE.md → web/src/lib/i18n/index.svelte.ts
 - `Step 1: the Bible database` --references--> `topic()`  [INFERRED]
   notes/SIEGE.md → web/worker/siege/tools.ts
-- `Open decisions` --references--> `VerseTileService`  [INFERRED]
-  notes/HANDOFF.md → android_kotlin/VerseTile.kt
 - `Listen in the car, Android Auto (1.1.0)` --references--> `CarService`  [INFERRED]
   notes/HANDOFF.md → android_kotlin/Car.kt
+- `New in 0.36.0 (the rebrand)` --references--> `B4LWidget`  [INFERRED]
+  notes/HANDOFF.md → android_kotlin/Widgets.kt
 
 ## Import Cycles
 - 2-file cycle: `web/worker/account.ts -> web/worker/oauth.ts -> web/worker/account.ts`
@@ -1616,7 +1616,7 @@ Nodes (5): Kind, MEMORY, PLAN, RESUME, VERSE
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `New in 0.33.0` connect `ShareProvider` to `meaning.ts`, `Branded 4 Life Study Bible handoff`?**
-  _High betweenness centrality (0.139) - this node is a cross-community bridge._
+  _High betweenness centrality (0.159) - this node is a cross-community bridge._
 - **Are the 2 inferred relationships involving `t()` (e.g. with `Rules every step keeps` and `Putting the add-on in the stores (owner, on a phone)`) actually correct?**
   _`t()` has 2 INFERRED edges - model-reasoned connections that need verification._
 - **What connects `_base`, `_call`, `chapters` to the rest of the system?**
@@ -1624,8 +1624,8 @@ _Questions this graph is uniquely positioned to answer:_
 - **Should `saving` be split into smaller, more focused modules?**
   _Cohesion score 0.056261343012704176 - nodes in this community are weakly interconnected._
 - **Why does `ShareProvider` connect `ShareProvider` to `DeviceChannel.kt`?**
-  _High betweenness centrality (0.137) - this node is a cross-community bridge._
+  _High betweenness centrality (0.158) - this node is a cross-community bridge._
 - **Should `Today.svelte` be split into smaller, more focused modules?**
   _Cohesion score 0.031421838177533384 - nodes in this community are weakly interconnected._
-- **Why does `Study` connect `ShareProvider` to `t`, `store.ts`?**
-  _High betweenness centrality (0.120) - this node is a cross-community bridge._
+- **Why does `Open decisions` connect `Place` to `Today.svelte`, `Car.kt`, `Widgets.kt`, `Topics.svelte`, `VerseTile.kt`, `Studies.svelte`, `data.ts`, `Branded 4 Life Study Bible handoff`, `MainActivity`?**
+  _High betweenness centrality (0.145) - this node is a cross-community bridge._

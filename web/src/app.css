@@ -106,6 +106,21 @@ html[data-move='pick']::view-transition-new(chapter) { animation-name: lift; }
 .pg .credit { font-size: 0.8rem; color: var(--muted); margin-top: var(--space-6); }
 @keyframes pg-rise { from { opacity: 0; transform: translateY(8px); } }
 
+/* New look (html[data-look='new']): every list page shares these. Serif
+   section titles, rows that warm under the finger, gold for what is chosen. */
+html[data-look='new'] .pg h1 { font-family: var(--reading-font); }
+html[data-look='new'] .pg h2 { font-family: var(--reading-font); font-size: 1.3rem; font-weight: 400; letter-spacing: 0; text-transform: none; color: var(--text); margin-top: var(--space-6); padding-bottom: var(--space-2); border-bottom: 1px solid color-mix(in srgb, var(--accent) 22%, transparent); }
+html[data-look='new'] .pg .row { border-radius: 12px; padding-inline: var(--space-3); margin-inline: calc(-1 * var(--space-3)); width: calc(100% + 2 * var(--space-3)); border-bottom-color: color-mix(in srgb, var(--line) 40%, transparent); transition: background-color var(--dur-2) var(--ease-out), opacity var(--dur-quick); }
+html[data-look='new'] .pg button.row, html[data-look='new'] .pg a.row { padding-right: 36px; }
+html[data-look='new'] .pg button.row::after, html[data-look='new'] .pg a.row::after { right: 16px; }
+@media (hover: hover) { html[data-look='new'] .pg .row:hover { background: color-mix(in srgb, var(--accent) 7%, transparent); } }
+html[data-look='new'] .pg .row:active { opacity: 1; background: color-mix(in srgb, var(--accent) 12%, transparent); }
+html[data-look='new'] .pg .search { border-radius: var(--radius-lg); min-height: 54px; background: var(--raised); box-shadow: var(--elev-1); border-color: color-mix(in srgb, var(--accent) 18%, var(--line)); }
+html[data-look='new'] .pg .search:focus { border-color: var(--accent); box-shadow: var(--elev-1), 0 0 0 3px color-mix(in srgb, var(--accent) 22%, transparent); }
+html[data-look='new'] .pg .chips button { transition: background-color var(--dur-2) var(--ease-out), border-color var(--dur-2), color var(--dur-2); }
+html[data-look='new'] .pg .chips button:hover { border-color: color-mix(in srgb, var(--accent) 50%, var(--line)); }
+html[data-look='new'] .pg .chips button.on, html[data-look='new'] .pg .chips button[aria-pressed='true'] { background: color-mix(in srgb, var(--accent) 16%, transparent); border-color: color-mix(in srgb, var(--accent) 70%, transparent); color: var(--accent); }
+
 @media print {
   header.bar, nav.dock, .dock-fade, .skip, .listenbar { display: none !important; }
   body, html { background: #fff !important; color: #000 !important; }

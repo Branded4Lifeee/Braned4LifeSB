@@ -2298,9 +2298,9 @@
     "semantic_hash": ""
   },
   "web/src/app.css": {
-    "mtime": 1797366684.9345841,
-    "seen": 1797367489.1137364,
-    "ast_hash": "10c42bd290e303aa3888466009274b98",
+    "mtime": 1797367509.1771908,
+    "seen": 1797367543.405587,
+    "ast_hash": "b643f812f99bb5722fc6b844cd545729",
     "semantic_hash": ""
   },
   "web/src/lib/About.svelte": {
