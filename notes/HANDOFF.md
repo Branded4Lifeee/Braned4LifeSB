@@ -4,6 +4,7 @@
 
 ## Work in progress
 
+- Android build moved to a committed android/ folder: tracker with steps and status in notes/ANDROID_BUILD.md. Until it is done, do not edit .github/workflows/build.yml, android_kotlin/ or android_res/.
 - Feature list build (owner's list of 21 features, easiest to hardest): live tracker with status, current step and open questions in notes/FEATURE_LIST.md. Read it first.
 
 ## Where things stand (1.7.1, 2026-12-15)
