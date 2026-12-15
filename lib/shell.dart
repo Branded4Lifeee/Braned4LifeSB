@@ -38,6 +38,7 @@ import 'stories/story_data.dart';
 import 'memory/memory_screen.dart';
 import 'sync/sync_service.dart';
 import 'today/today_screen.dart';
+import 'together/together_hub.dart';
 import 'tour/tour_overlay.dart';
 import 'tour/tour_steps.dart';
 import 'tour/tour_target.dart';
@@ -111,7 +112,8 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
   static const _today = 0;
   static const _reader = 1;
   static const _explore = 2;
-  static const _mine = 3;
+  static const _together = 3;
+  static const _mine = 4;
 
   final reader = GlobalKey<ReaderScreenState>();
   var tab = _today;
@@ -602,6 +604,21 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
               verse: () => reader.currentState!.focus,
               storyBook: _storyBook,
               onUrgent: _endTour,
+            ),
+          ),
+          when(
+            _together,
+            () => TogetherHub(
+              repository: widget.repository,
+              settings: widget.settings,
+              userData: widget.userData,
+              onGo: _read,
+              onFriend: () {
+                _show(_reader);
+                WidgetsBinding.instance.addPostFrameCallback(
+                  (_) => reader.currentState?.openTogether(),
+                );
+              },
             ),
           ),
           when(

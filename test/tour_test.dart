@@ -101,7 +101,13 @@ void main() {
     final settings = await open(tester, widgets: true);
     // Nothing can be downloaded here, so that step is left out.
     final steps = tourSteps(widgets: true, downloads: false);
-    final tabs = ['Today', 'Read', 'Explore', 'Yours'];
+    final tabs = {
+      'nav-today': 'Today',
+      'nav-read': 'Bible',
+      'nav-explore': 'Explore',
+      'nav-together': 'Together',
+      'nav-yours': 'You',
+    };
     await press(tester, 'Start the tour');
     for (var i = 1; i < steps.length - 1; i++) {
       final step = steps[i];
@@ -126,9 +132,7 @@ void main() {
             // The card names the place too, so look only along the bar.
             final nav => find.descendant(
               of: find.byType(GalleryNav),
-              matching: find.text(
-                tabs.firstWhere((tab) => nav == 'nav-${tab.toLowerCase()}'),
-              ),
+              matching: find.text(tabs[nav]!),
             ),
           };
           await tester.tap(target.last);
@@ -188,9 +192,9 @@ void main() {
     expect(settings.tourSeen, isTrue);
   });
 
-  testWidgets('it can be taken again from Settings on Yours', (tester) async {
+  testWidgets('it can be taken again from Settings on You', (tester) async {
     await open(tester, seen: true);
-    await tester.tap(find.text('Yours'));
+    await tester.tap(find.text('You'));
     await tester.pumpAndSettle();
     await tester.tap(find.byTooltip('Settings'));
     await tester.pumpAndSettle();

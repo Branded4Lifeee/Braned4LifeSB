@@ -2,10 +2,16 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:gecko_bible/ui/gallery_nav.dart';
 
+/// The bar's names before the redesign, still used by older tests.
+const _renamed = {'Read': 'Bible', 'Yours': 'You'};
+
 /// Taps a place in the bar at the foot.
 Future<void> goTo(WidgetTester tester, String tab) async {
   await tester.tap(
-    find.descendant(of: find.byType(GalleryNav), matching: find.text(tab)),
+    find.descendant(
+      of: find.byType(GalleryNav),
+      matching: find.text(_renamed[tab] ?? tab),
+    ),
   );
   await tester.pumpAndSettle();
 }
@@ -55,12 +61,32 @@ const _behindGear = {
   'About',
 };
 
-/// Opens one of the pages listed on Yours, or behind its gear.
+/// The tab of You that lists each page.
+const _youTabs = {
+  'Notes and highlights': 'Notes',
+  'Reading lists': 'Notes',
+  'Reading plans': 'Plans',
+  'Your Bible at a glance': 'Plans',
+  'Prayer journal': 'Prayer',
+  'Sermon notes': 'Prayer',
+  'Your studies': 'Studies',
+  'Your year': 'Studies',
+};
+
+/// Opens one of the pages listed on You, or behind its gear.
 Future<void> openMine(WidgetTester tester, String row) async {
-  await goTo(tester, 'Yours');
+  await goTo(tester, 'You');
   if (_behindGear.contains(row)) {
     await tester.tap(find.byTooltip('Settings'));
     await tester.pumpAndSettle();
+  } else if (_youTabs[row] case final tab?) {
+    await youTab(tester, tab);
   }
   await reach(tester, find.text(row));
+}
+
+/// Picks one of the tabs on You.
+Future<void> youTab(WidgetTester tester, String tab) async {
+  await tester.tap(find.text(tab).first);
+  await tester.pumpAndSettle();
 }
