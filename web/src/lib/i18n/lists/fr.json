@@ -96,11 +96,7 @@
  "Stays on this device. Not saved.": "Reste sur cet appareil. Rien n’est enregistré.",
  "Feelings": "Sentiments",
  "Choose the closest feeling above.": "Choisissez ci-dessus le sentiment le plus proche.",
- "Go to a verse": "Aller à un verset",
  "Go to": "Aller à",
- "Press Enter for {place}": "Appuyez sur Entrée pour {place}",
- "Type a book, chapter and verse": "Tapez un livre, un chapitre et un verset",
- "A book, a chapter and a verse": "Un livre, un chapitre et un verset",
  "Reading aloud": "Lecture à voix haute",
  "Who reads": "Qui lit",
  "Speed": "Vitesse",
@@ -1243,5 +1239,15 @@
  "Siege is a 1/1 custom-built Bible super intelligence, made only for this app. It runs on AI models and can still make mistakes, so check the verses and talk with your pastor.": "Siege est une super-intelligence biblique unique, conçue sur mesure uniquement pour cette app. Elle fonctionne avec des modèles d’IA et peut quand même se tromper : vérifiez les versets et parlez-en à votre pasteur.",
  "A 1/1 custom-built Bible super intelligence, made only for Branded 4 Life.": "Une super-intelligence biblique unique, conçue sur mesure uniquement pour Branded 4 Life.",
  "Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.": "Les plans de sermon et « Approfondir » sont réservés aux soutiens. Tout le monde peut toujours poser des questions à Siege.",
- "Already a supporter? Sign in to use them.": "Vous êtes déjà un soutien ? Connectez-vous pour les utiliser."
+ "Already a supporter? Sign in to use them.": "Vous êtes déjà un soutien ? Connectez-vous pour les utiliser.",
+ "Look: {name}": "Apparence : {name}",
+ "Actions": "Actions",
+ "Recent": "Récents",
+ "Search the Bible for “{words}”": "Chercher « {words} » dans la Bible",
+ "Type a verse, a page or a book": "Tapez un verset, une page ou un livre",
+ "Move": "Se déplacer",
+ "Go to a verse": "Aller à un verset",
+ "Press Enter for {place}": "Appuyez sur Entrée pour {place}",
+ "Type a book, chapter and verse": "Tapez un livre, un chapitre et un verset",
+ "A book, a chapter and a verse": "Un livre, un chapitre et un verset"
 }

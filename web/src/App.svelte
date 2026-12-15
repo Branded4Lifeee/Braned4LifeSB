@@ -11,7 +11,10 @@
   import Mine from './lib/Mine.svelte';
   import Explore from './lib/Explore.svelte';
   import Search from './lib/Search.svelte';
+  import Command from './lib/Command.svelte';
   import Jump from './lib/Jump.svelte';
+  import { newLook } from './lib/preview';
+  import { tick } from 'svelte';
   import Tour from './lib/Tour.svelte';
   import Today from './lib/Today.svelte';
   import Siege from './lib/siege/Siege.svelte';
@@ -36,6 +39,9 @@
   let country: string | null = $state(null);
   let pickBook = $state(false);
   let display = $state(false);
+  /** The jump-to-anything menu, and words it sent to the Search page. */
+  let menu = $state(false);
+  let searchFor = $state('');
   let failed = $state(false);
   // The welcome tour waits while someone is reading the privacy notice, the
   // terms or the credits, so a first visit to those pages shows the page.
@@ -188,6 +194,22 @@
     history.pushState(null, '', at(key ? `plans/${encodeURIComponent(key)}` : 'plans'));
   }
 
+  // The light behind the open section glides from the last one to it.
+  let dockEl: HTMLElement | undefined = $state();
+  let ember = $state({ x: 0, y: 0, w: 0, h: 0, on: false, ready: false });
+  function placeEmber() {
+    const b = dockEl?.querySelector<HTMLElement>('button.on');
+    if (!b) return void (ember.on = false);
+    const first = !ember.on;
+    ember = { x: b.offsetLeft, y: b.offsetTop, w: b.offsetWidth, h: b.offsetHeight, on: true, ready: ember.ready && !first };
+    if (!ember.ready) requestAnimationFrame(() => requestAnimationFrame(() => (ember.ready = true)));
+  }
+  $effect(() => {
+    void view;
+    void tr('Today');
+    void tick().then(placeEmber);
+  });
+
   // Siege, the Bible teacher, shows its button once the server says it is on.
   void loadSiege();
 
@@ -206,6 +228,7 @@
 </script>
 
 <svelte:window
+  onresize={placeEmber}
   onpopstate={() => {
     view = viewAt(location.pathname);
     planKey = planAt(location.pathname);
@@ -222,7 +245,25 @@
 {#if touring}
   <Tour done={() => { touring = false; try { localStorage.setItem('b4l.toured', '1'); localStorage.removeItem('b4l.tour'); } catch {} }} />
 {/if}
+{#if newLook}
+<Command
+  bind:open={menu}
+  {books}
+  go={(p) => go(p, 'pick')}
+  show={(v) => (v === 'paths' ? openPath(null) : v === 'plans' ? openPlan(null) : show(v as View))}
+  search={(words) => {
+    searchFor = words;
+    show('search');
+  }}
+  actions={[
+    ...(siege.on ? [{ id: 'siege', title: tr('Ask Siege'), run: () => openSiege() }] : []),
+    { id: 'display', title: tr('Reading display'), run: () => (display = true) },
+    ...(Object.keys(themes) as (keyof typeof themes)[]).map((name) => ({ id: `look-${name}`, title: tr('Look: {name}', { name: tr(themes[name].label) }), hint: settings.theme === name ? '✓' : undefined, run: () => (settings.theme = name) })),
+  ]}
+/>
+{:else}
 <Jump {books} go={(p) => go(p, 'pick')} />
+{/if}
 <Aurora base={t.base} glow={t.glow} />
 
 <a class="skip" href="#main">{tr('Skip to the page')}</a>
@@ -238,9 +279,15 @@
     {/if}
     <svg class="caret" viewBox="0 0 12 12" width="10" height="10" aria-hidden="true"><path d="M2.5 4.5 6 8l3.5-3.5" /></svg>
   </button>
+  {#if newLook}
+  <button class="tool" class:on={menu} onclick={() => (menu = true)} aria-label={tr('Search everything')} aria-haspopup="dialog" title={`${tr('Search everything')} (Ctrl K)`}>
+    <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
+  </button>
+  {:else}
   <button class="tool" class:on={view === 'search'} onclick={() => show('search')} aria-label={tr('Search')} aria-current={view === 'search' ? 'page' : undefined}>
     <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
   </button>
+  {/if}
   {#if siege.on}
     <button class="tool" class:on={siege.open} onclick={() => (siege.open ? (siege.open = false) : openSiege())} aria-label={tr('Ask Siege')} aria-expanded={siege.open}>
       <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" /><path d="M12 7.5v6M9.5 9.5h5" /></svg>
@@ -355,7 +402,7 @@
     {:else if view === 'plans'}
       <Plans {books} go={(p) => go(p, 'pick')} opened={planKey} onopen={openPlan} />
     {:else if view === 'search'}
-      <Search {books} go={(p) => go(p, 'pick')} {country} />
+      {#key searchFor}<Search {books} go={(p) => go(p, 'pick')} {country} initial={searchFor} />{/key}
     {:else}
       <Reader {books} {place} {go} {held} />
     {/if}
@@ -370,7 +417,8 @@
 {/if}
 
 <div class="dock-fade" aria-hidden="true"></div>
-<nav class="dock" aria-label={tr('Sections')}>
+<nav class="dock" aria-label={tr('Sections')} bind:this={dockEl}>
+  <span class="ember" class:on={newLook && ember.on} class:ready={ember.ready} style:translate={`${ember.x}px ${ember.y}px`} style:width={`${ember.w}px`} style:height={`${ember.h}px`} aria-hidden="true"></span>
   <a class="home" href={at('')} onclick={(e) => { e.preventDefault(); show('today'); }} aria-hidden="true" tabindex="-1"><img src={at('brand/mark.webp')} alt="" width="34" height="34" /><span>Branded 4 Life</span></a>
   <button class:on={view === 'today'} aria-current={view === 'today' ? 'page' : undefined} onclick={() => show('today')}>
     <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>{tr('Today')}
@@ -658,8 +706,48 @@
     }
   }
   .dock button.on {
-    background: color-mix(in srgb, var(--accent) 11%, transparent);
     color: var(--accent);
+  }
+  :global(html:not([data-look='new'])) .dock button.on {
+    background: color-mix(in srgb, var(--accent) 11%, transparent);
+  }
+  .dock button {
+    position: relative;
+    z-index: 1;
+  }
+  .dock button:not(.on):hover {
+    color: var(--text);
+  }
+  /* One light sits behind the open section and glides to the next one. */
+  .ember {
+    position: absolute;
+    left: 0;
+    top: 0;
+    border-radius: 999px;
+    background: color-mix(in srgb, var(--accent) 13%, transparent);
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 18%, transparent), 0 6px 18px -8px color-mix(in srgb, var(--glow) 55%, transparent);
+    opacity: 0;
+    pointer-events: none;
+  }
+  .ember.on {
+    opacity: 1;
+  }
+  .ember.ready {
+    transition:
+      translate 460ms var(--ease-spring),
+      width 460ms var(--ease-spring),
+      height 460ms var(--ease-spring),
+      opacity var(--dur-1);
+  }
+  @media (min-width: 1100px) {
+    .ember {
+      border-radius: 14px;
+    }
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ember.ready {
+      transition: opacity var(--dur-1);
+    }
   }
   .saved {
     position: absolute;

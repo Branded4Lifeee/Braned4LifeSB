@@ -96,11 +96,7 @@
  "Stays on this device. Not saved.": "Se queda en este dispositivo. No se guarda.",
  "Feelings": "Sentimientos",
  "Choose the closest feeling above.": "Elige arriba el sentimiento más parecido.",
- "Go to a verse": "Ir a un versículo",
  "Go to": "Ir a",
- "Press Enter for {place}": "Pulsa Intro para {place}",
- "Type a book, chapter and verse": "Escribe un libro, capítulo y versículo",
- "A book, a chapter and a verse": "Un libro, un capítulo y un versículo",
  "Reading aloud": "Lectura en voz alta",
  "Who reads": "Quién lee",
  "Speed": "Velocidad",
@@ -1243,5 +1239,15 @@
  "Siege is a 1/1 custom-built Bible super intelligence, made only for this app. It runs on AI models and can still make mistakes, so check the verses and talk with your pastor.": "Siege es una superinteligencia bíblica única, construida a medida solo para esta app. Funciona con modelos de IA y aun así puede equivocarse, así que revisa los versículos y habla con tu pastor.",
  "A 1/1 custom-built Bible super intelligence, made only for Branded 4 Life.": "Una superinteligencia bíblica única, construida a medida solo para Branded 4 Life.",
  "Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.": "Los planes de sermón e «Ir más a fondo» son para quienes apoyan. Todos pueden seguir haciendo preguntas a Siege.",
- "Already a supporter? Sign in to use them.": "¿Ya apoyas? Inicia sesión para usarlos."
+ "Already a supporter? Sign in to use them.": "¿Ya apoyas? Inicia sesión para usarlos.",
+ "Look: {name}": "Aspecto: {name}",
+ "Actions": "Acciones",
+ "Recent": "Recientes",
+ "Search the Bible for “{words}”": "Buscar «{words}» en la Biblia",
+ "Type a verse, a page or a book": "Escribe un versículo, una página o un libro",
+ "Move": "Moverse",
+ "Go to a verse": "Ir a un versículo",
+ "Press Enter for {place}": "Pulsa Intro para {place}",
+ "Type a book, chapter and verse": "Escribe un libro, capítulo y versículo",
+ "A book, a chapter and a verse": "Un libro, un capítulo y un versículo"
 }

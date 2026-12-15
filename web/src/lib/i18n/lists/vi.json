@@ -96,11 +96,7 @@
  "Stays on this device. Not saved.": "Chỉ ở trên thiết bị này. Không được lưu.",
  "Feelings": "Cảm xúc",
  "Choose the closest feeling above.": "Hãy chọn cảm xúc gần nhất ở trên.",
- "Go to a verse": "Đi tới một câu",
  "Go to": "Đi tới",
- "Press Enter for {place}": "Nhấn Enter để tới {place}",
- "Type a book, chapter and verse": "Gõ tên sách, chương và câu",
- "A book, a chapter and a verse": "Một sách, một chương và một câu",
  "Reading aloud": "Đọc to",
  "Who reads": "Ai đọc",
  "Speed": "Tốc độ",
@@ -1243,5 +1239,15 @@
  "Siege is a 1/1 custom-built Bible super intelligence, made only for this app. It runs on AI models and can still make mistakes, so check the verses and talk with your pastor.": "Siege là siêu trí tuệ Kinh Thánh độc nhất, được xây dựng riêng chỉ cho ứng dụng này. Siege chạy trên các mô hình AI và vẫn có thể sai, vì vậy hãy kiểm tra các câu Kinh Thánh và trò chuyện với mục sư của bạn.",
  "A 1/1 custom-built Bible super intelligence, made only for Branded 4 Life.": "Siêu trí tuệ Kinh Thánh độc nhất, được xây dựng riêng chỉ cho Branded 4 Life.",
  "Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.": "Dàn ý bài giảng và “Đi sâu hơn” dành cho người ủng hộ. Mọi người vẫn có thể hỏi Siege.",
- "Already a supporter? Sign in to use them.": "Đã là người ủng hộ? Hãy đăng nhập để dùng."
+ "Already a supporter? Sign in to use them.": "Đã là người ủng hộ? Hãy đăng nhập để dùng.",
+ "Look: {name}": "Giao diện: {name}",
+ "Actions": "Thao tác",
+ "Recent": "Gần đây",
+ "Search the Bible for “{words}”": "Tìm “{words}” trong Kinh Thánh",
+ "Type a verse, a page or a book": "Gõ một câu, một trang hoặc một sách",
+ "Move": "Di chuyển",
+ "Go to a verse": "Đi tới một câu",
+ "Press Enter for {place}": "Nhấn Enter để tới {place}",
+ "Type a book, chapter and verse": "Gõ tên sách, chương và câu",
+ "A book, a chapter and a verse": "Một sách, một chương và một câu"
 }

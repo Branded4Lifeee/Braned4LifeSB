@@ -10,7 +10,7 @@
   import { matchFeelings, needsUrgentHelp, feelings, type Feeling } from './feelings';
   import UrgentHelp from './UrgentHelp.svelte';
 
-  let { books, go, country = null }: { books: Book[]; go: (p: Place) => void; country?: string | null } = $props();
+  let { books, go, country = null, initial = '' }: { books: Book[]; go: (p: Place) => void; country?: string | null; /** Words to search for at once, from the menu. */ initial?: string } = $props();
 
   const LIMIT = 200;
   const PAGE = 25;
@@ -52,7 +52,10 @@
   let asked = 0;
 
 
-  onMount(() => field?.focus());
+  onMount(() => {
+    field?.focus();
+    if (initial) pick(initial);
+  });
 
   const bookName = (id: number) => books.find((b) => b.id === id)?.name ?? '';
   const refName = (p: Place) => `${bookName(p.book)} ${p.chapter}${p.verse ? ':' + p.verse : ''}`;

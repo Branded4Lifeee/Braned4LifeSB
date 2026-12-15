@@ -16,8 +16,15 @@
   --space-6: 40px;
   --space-7: 64px;
   --radius: 14px;
+  --radius-lg: 20px;
+  /* Depth: every shadow falls down and away from a light above, never a halo. */
+  --elev-1: 0 1px 2px rgb(0 0 0 / 0.18), 0 2px 8px -2px rgb(0 0 0 / 0.22);
+  --elev-2: 0 2px 4px rgb(0 0 0 / 0.16), 0 12px 28px -10px rgb(0 0 0 / 0.45);
+  --elev-3: 0 4px 10px rgb(0 0 0 / 0.18), 0 28px 64px -18px rgb(0 0 0 / 0.6);
   --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --ease-spring: linear(0, 0.009, 0.035 2.1%, 0.141, 0.281 6.7%, 0.723 12.9%, 0.938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, 0.991, 0.977 51%, 0.974 53.8%, 0.975 57.1%, 0.997 69.8%, 1.003 76.9%, 1);
+  --dur-1: 150ms;
+  --dur-2: 220ms;
   --dur-quick: 180ms;
   --dur-calm: 520ms;
   --reading-font: 'Spectral', Georgia, serif;
@@ -25,7 +32,7 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
-  :root { --dur-quick: 0ms; --dur-calm: 0ms; }
+  :root { --dur-1: 0ms; --dur-2: 0ms; --dur-quick: 0ms; --dur-calm: 0ms; }
 }
 
 *, *::before, *::after { box-sizing: border-box; }
