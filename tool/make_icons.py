@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Build the app and website icons from assets/brand/icon-source.png (the gold
 cross in a ring of fire; needs Pillow). Writes the Android launch resources into
-android_res/ (the build copies them over the generated Android project), the
+android/app/src/main/res/, the
 website icons into assets/brand/web/ and the round mark used inside the app
 and the site into assets/brand/mark.webp.
 """
@@ -11,7 +11,7 @@ from pathlib import Path
 from PIL import Image, ImageDraw, ImageFilter
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "android_res"
+OUT = ROOT / "android/app/src/main/res"
 SOURCE = ROOT / "assets/brand/icon-source.png"
 WEB = ROOT / "assets/brand/web"
 DEEP = (10, 6, 4)  # the near black behind the fire

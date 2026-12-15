@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 /// What only the phone itself can do: share, keep files and remind.
-/// Talks to android_kotlin/DeviceChannel.kt.
+/// Talks to android/app/src/main/kotlin/net/branded4life/studybible/DeviceChannel.kt.
 class Device {
   const Device();
 

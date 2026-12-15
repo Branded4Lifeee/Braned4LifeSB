@@ -29,82 +29,37 @@ jobs:
           distribution: temurin
           # Android's code checker stops on the web view package under 17.
           java-version: '21'
+          # Keeps Gradle's downloads and wrapper between runs.
+          cache: gradle
       - uses: subosito/flutter-action@v2
         with:
           channel: stable
           flutter-version: '3.50.1'
-      # Generates the android/ folder; existing source files are kept.
-      - run: flutter create --platforms=android --project-name b4l_study_bible --org io.github.ghostkrampus .
-      # Moves the generated app to the package net.branded4life.studybible.
-      - run: |
-          src=android/app/src/main/kotlin
-          mkdir -p "$src/net/branded4life/studybible"
-          mv "$src/io/github/ghostkrampus/b4l_study_bible/MainActivity.kt" "$src/net/branded4life/studybible/"
-          rm -rf "$src/io"
-          sed -i 's/^package .*/package net.branded4life.studybible/' "$src/net/branded4life/studybible/MainActivity.kt"
-          sed -i 's/io\.github\.ghostkrampus\.b4l_study_bible/net.branded4life.studybible/g' android/app/build.gradle.kts
-      - run: grep -q 'namespace = "net.branded4life.studybible"' android/app/build.gradle.kts
-      - run: grep -q 'applicationId = "net.branded4life.studybible"' android/app/build.gradle.kts
-      - run: sed -i 's/android:label="b4l_study_bible"/android:label="Branded 4 Life"/' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'android:label="Branded 4 Life"' android/app/src/main/AndroidManifest.xml
-      # Lets read-aloud find the phone's voice and links open the browser.
-      - run: sed -i 's#<queries>#<queries><intent><action android:name="android.intent.action.TTS_SERVICE"/></intent><intent><action android:name="android.intent.action.VIEW"/><data android:scheme="https"/></intent>#' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'TTS_SERVICE' android/app/src/main/AndroidManifest.xml
-      # Updates, downloaded voices and radio use the internet; the rest is
-      # offline. A newer version is downloaded when asked and handed to
-      # Android's installer.
-      - run: sed -i 's#<application#<uses-permission android:name="android.permission.INTERNET"/>\n    <uses-permission android:name="android.permission.REQUEST_INSTALL_PACKAGES"/>\n    <application#' android/app/src/main/AndroidManifest.xml
-      - run: sed -i 's#</application>#    <receiver android:name=".InstallReceiver" android:exported="false"/>\n    </application>#' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'android.permission.INTERNET' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'REQUEST_INSTALL_PACKAGES' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'InstallReceiver' android/app/src/main/AndroidManifest.xml
-      # The optional daily reminder: showing it, and setting it again after a
-      # restart.
-      - run: sed -i 's#<application#<uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>\n    <uses-permission android:name="android.permission.RECEIVE_BOOT_COMPLETED"/>\n    <application#' android/app/src/main/AndroidManifest.xml
-      - run: sed -i 's#</application>#    <receiver android:name=".ReminderReceiver" android:exported="false"><intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/></intent-filter></receiver>\n    </application>#' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'android.permission.POST_NOTIFICATIONS' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'android.permission.RECEIVE_BOOT_COMPLETED' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'ReminderReceiver' android/app/src/main/AndroidManifest.xml
-      # Reading aloud with the screen off, with controls among the
-      # notifications.
-      - run: sed -i 's#<application#<uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>\n    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"/>\n    <uses-permission android:name="android.permission.WAKE_LOCK"/>\n    <application#' android/app/src/main/AndroidManifest.xml
-      - run: sed -i 's#</application>#    <service android:name=".PlaybackService" android:exported="false" android:foregroundServiceType="mediaPlayback"/>\n    </application>#' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'FOREGROUND_SERVICE_MEDIA_PLAYBACK' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'android.permission.WAKE_LOCK' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'PlaybackService' android/app/src/main/AndroidManifest.xml
-      # Sending a verse as a picture: only the app it is sent to may read it.
-      - run: sed -i 's#</application>#    <provider android:name=".ShareProvider" android:authorities="net.branded4life.studybible.share" android:exported="false" android:grantUriPermissions="true"/>\n    </application>#' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'ShareProvider' android/app/src/main/AndroidManifest.xml
-      # Words shared from another app open at the verse they name; a long
-      # press on the icon offers Continue reading, Today and Search. Tapped
-      # branded4life.net links (/s/…, group plans) open in the app; the site's
-      # /.well-known/assetlinks.json lets Android do that without asking.
-      - run: sed -i 's#</activity>#    <intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/></intent-filter>\n            <intent-filter android:autoVerify="true"><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="https"/><data android:host="branded4life.net"/><data android:host="www.branded4life.net"/><data android:pathPrefix="/s/"/><data android:pathPrefix="/StudyBible/group/"/></intent-filter>\n            <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="b4l" android:host="signin"/></intent-filter>\n            <meta-data android:name="flutter_deeplinking_enabled" android:value="false"/>\n            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>\n        </activity>#' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'android.intent.action.SEND' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'android:pathPrefix="/s/"' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'android.app.shortcuts' android/app/src/main/AndroidManifest.xml
-      # Lock my notes asks for the phone's fingerprint, face or screen lock.
-      - run: sed -i 's#<application#<uses-permission android:name="android.permission.USE_BIOMETRIC"/>\n    <application#' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'android.permission.USE_BIOMETRIC' android/app/src/main/AndroidManifest.xml
-      # Today's verse as a quick settings tile.
-      - run: sed -i 's#</application>#    <service android:name=".VerseTileService" android:exported="true" android:label="@string/tile_label" android:icon="@drawable/ic_reminder" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"><intent-filter><action android:name="android.service.quicksettings.action.QS_TILE"/></intent-filter></service>\n    </application>#' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'VerseTileService' android/app/src/main/AndroidManifest.xml
-      # Reading aloud and radio in the car, through Android Auto.
-      - run: sed -i 's#</application>#    <service android:name=".CarService" android:exported="true"><intent-filter><action android:name="android.media.browse.MediaBrowserService"/></intent-filter></service>\n        <meta-data android:name="com.google.android.gms.car.application" android:resource="@xml/automotive_app_desc"/>\n    </application>#' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'CarService' android/app/src/main/AndroidManifest.xml
-      - run: grep -q 'automotive_app_desc' android/app/src/main/AndroidManifest.xml
-      - run: |
-          activity=android/app/src/main/kotlin/net/branded4life/studybible
-          test -f "$activity/MainActivity.kt"
-          cp android_kotlin/*.kt "$activity/"
-      # App icon, opening screen and home screen widgets.
-      - run: cp -r android_res/. android/app/src/main/res/
-      - run: python3 tool/make_widgets.py manifest android/app/src/main/AndroidManifest.xml
-      - run: grep -c 'android.appwidget.provider' android/app/src/main/AndroidManifest.xml | grep -qx 4
-      # Phones are ARM. Leaving out the x86 copy makes the download much smaller.
-      # Passkeys for the optional account (android_kotlin/Passkeys.kt).
-      - run: printf '\ndependencies {\n    implementation("androidx.credentials:credentials:1.5.0")\n    implementation("androidx.credentials:credentials-play-services-auth:1.5.0")\n}\n' >> android/app/build.gradle.kts
-      - run: printf '\nandroid {\n    packaging {\n        jniLibs {\n            excludes += "lib/x86_64/**"\n        }\n    }\n}\n' >> android/app/build.gradle.kts
+          # Keeps the Flutter SDK and pub packages between runs.
+          cache: true
+      # The Android project is committed in android/ (notes/ANDROID_BUILD.md).
+      # These checks stop a change that would keep a phone from updating or
+      # drop something the app needs.
+      - name: Check the Android project
+        run: |
+          gradle=android/app/build.gradle.kts
+          manifest=android/app/src/main/AndroidManifest.xml
+          test -f android/app/src/main/kotlin/net/branded4life/studybible/MainActivity.kt
+          grep -q 'namespace = "net.branded4life.studybible"' "$gradle"
+          grep -q 'applicationId = "net.branded4life.studybible"' "$gradle"
+          grep -q 'lib/x86_64' "$gradle"
+          grep -q 'androidx.credentials:credentials:' "$gradle"
+          grep -q 'android:label="Branded 4 Life"' "$manifest"
+          for want in TTS_SERVICE android.permission.INTERNET REQUEST_INSTALL_PACKAGES \
+              InstallReceiver android.permission.POST_NOTIFICATIONS \
+              android.permission.RECEIVE_BOOT_COMPLETED ReminderReceiver \
+              FOREGROUND_SERVICE_MEDIA_PLAYBACK android.permission.WAKE_LOCK PlaybackService \
+              ShareProvider android.intent.action.SEND 'android:pathPrefix="/s/"' \
+              android.app.shortcuts android.permission.USE_BIOMETRIC VerseTileService \
+              CarService automotive_app_desc; do
+            grep -q "$want" "$manifest" || { echo "::error::$manifest lacks $want"; exit 1; }
+          done
+          grep -c 'android.appwidget.provider' "$manifest" | grep -qx 4
       - run: flutter pub get
       - uses: actions/upload-artifact@v7
         with:

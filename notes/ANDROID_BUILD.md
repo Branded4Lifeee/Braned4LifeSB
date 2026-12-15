@@ -1,26 +1,44 @@
-# Android build: committed android/ folder (started 2026-12-15)
+# Android build: committed android/ folder (2026-12-15)
 
 Goal (owner's ask, "make the build sturdier"): stop regenerating the Android
 project on every build. Until now .github/workflows/build.yml ran
 `flutter create`, moved MainActivity, copied android_kotlin/ and android_res/
 in, and patched build.gradle.kts and AndroidManifest.xml with about 20 sed
-steps. The plan is to commit one complete android/ folder with all of that
-already applied, drop those steps from the workflow, and cache Gradle.
+steps. Now android/ is committed with all of that applied, the workflow builds
+it as it is, and Gradle and Flutter are cached between runs.
 
 Must not change for phones: application id `net.branded4life.studybible`,
 label "Branded 4 Life", every permission, receiver, service, provider and
 intent filter, the widgets, and signing (apksigner with alias b4l after the
 build, from the ANDROID_KEYSTORE_* secrets), so the APK installs over v1.7.1.
+The "Check the Android project" step in build.yml fails if any of these go.
+
+## Where things are now
+- Kotlin: android/app/src/main/kotlin/net/branded4life/studybible/ (was android_kotlin/).
+- Resources: android/app/src/main/res/ (was android_res/; one folder, the generated styles and
+  launch files included).
+- Manifest: android/app/src/main/AndroidManifest.xml holds every line the old
+  sed steps added and the four widget receivers. Edit it directly.
+- Gradle: android/app/build.gradle.kts (passkey libraries, ARM-only
+  packaging). Not committed, on purpose (android/.gitignore): local.properties,
+  gradlew, gradle-wrapper.jar and GeneratedPluginRegistrant.java, which
+  `flutter build` writes itself.
+- Tools write to the new places: tool/make_widgets.py (now deletes only gw_*
+  files, so it no longer wipes shortcuts.xml and automotive_app_desc.xml),
+  make_icons.py, make_widget_art.py, render_widget_looks.py. Running
+  make_widgets.py gives the committed files back unchanged.
+- How it was made: Flutter 3.50.1 `flutter create --platforms=android
+  --project-name b4l_study_bible --org io.github.ghostkrampus .`, then every
+  old workflow step run once in order. The manifest is the same bytes the old
+  workflow produced.
 
 ## Steps and status
-1. doing: generate android/ with Flutter 3.50.1 (same command as the old
-   workflow) and apply every old workflow patch once.
-2. todo: move android_kotlin/*.kt and android_res/ into android/app/src/main/
-   (one copy only) and point tools, tests and notes at the new places.
-3. todo: remove the regenerate and patch steps from build.yml, keep the
-   checks (four widget providers, ARM-only libraries, signing), add Gradle
-   caching.
-4. todo: push and confirm Build (analyze, test, APK) is green on main.
+1. done: generate android/ and apply every old workflow patch once.
+2. done: move android_kotlin/ and android_res/ into android/app/src/main/ and
+   point tools, tests, code comments and notes at the new places.
+3. done: drop the regenerate and patch steps from build.yml, keep the checks
+   (as one step), cache Gradle (setup-java) and Flutter (flutter-action).
+4. doing: confirm Build (analyze, test, APK, signing) is green on main.
 
 ## Open questions
-- None yet. No release is made here; v1.7.2 stays the owner's call.
+- None. No release is made here; v1.7.2 stays the owner's call.

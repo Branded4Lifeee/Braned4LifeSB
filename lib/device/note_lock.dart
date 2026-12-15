@@ -7,7 +7,7 @@ import 'device.dart';
 
 /// Lock my notes: notes and highlights, the prayer journal and sermon notes
 /// are shown only after the phone's own fingerprint, face or screen lock
-/// (android_kotlin/NoteLock.kt). Once given, they stay open until the app
+/// (android/app/src/main/kotlin/net/branded4life/studybible/NoteLock.kt). Once given, they stay open until the app
 /// leaves the screen.
 abstract final class NoteLock {
   /// Whether the notes have been unlocked since the app last came to the front.

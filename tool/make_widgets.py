@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Home screen widget resources, in the app's own colours and fonts.
 
-    python3 tool/make_widgets.py                  # rewrites android_res/
-    python3 tool/make_widgets.py manifest <path>  # adds the receivers (CI)
+    python3 tool/make_widgets.py                  # rewrites the gw_ resources
+    python3 tool/make_widgets.py manifest <path>  # adds missing receivers
 
 There are four widgets, each in four looks and five themes:
 
@@ -14,8 +14,8 @@ There are four widgets, each in four looks and five themes:
 The pictures for "art" and "engraving" come from tool/make_widget_art.py.
 
 The colours mirror lib/theme.dart; test/home_widgets_test.dart fails if they
-drift apart. The Kotlin that fills the layouts is android_kotlin/Widgets.kt.
-This also writes android_kotlin/WidgetLayouts.kt.
+drift apart. The Kotlin that fills the layouts is android/app/src/main/kotlin/net/branded4life/studybible/Widgets.kt.
+This also writes android/app/src/main/kotlin/net/branded4life/studybible/WidgetLayouts.kt.
 """
 
 import gzip
@@ -27,8 +27,8 @@ from pathlib import Path
 from xml.sax.saxutils import escape
 
 ROOT = Path(__file__).resolve().parent.parent
-RES = ROOT / "android_res"
-KOTLIN = ROOT / "android_kotlin/WidgetLayouts.kt"
+RES = ROOT / "android/app/src/main/res"
+KOTLIN = ROOT / "android/app/src/main/kotlin/net/branded4life/studybible/WidgetLayouts.kt"
 ANDROID = 'xmlns:android="http://schemas.android.com/apk/res/android"'
 HEADER = '<?xml version="1.0" encoding="utf-8"?>\n<!-- Written by tool/make_widgets.py -->\n'
 
@@ -902,10 +902,10 @@ internal fun widgetLayout(kind: String, look: String, theme: String): Int =
 
 def resources():
     # Start clean, so that nothing from an earlier design is left behind.
-    for folder in ("layout", "xml"):
-        shutil.rmtree(RES / folder, ignore_errors=True)
-    for old in (RES / "drawable").glob("gw_*.xml"):
-        old.unlink()
+    # Only the widget files (gw_*) go: the folders also hold the app's own.
+    for folder in ("layout", "xml", "drawable"):
+        for old in (RES / folder).glob("gw_*.xml"):
+            old.unlink()
 
     day = {"dark": DARK, "light": LIGHT, "sepia": SEPIA, "system": LIGHT, "woodsy": WOODSY}
     write("values/gw_colors.xml", colours(day))

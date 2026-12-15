@@ -1,4 +1,4 @@
-/// The home screen widgets. [id] is what android_kotlin/Widgets.kt calls each.
+/// The home screen widgets. [id] is what android/app/src/main/kotlin/net/branded4life/studybible/Widgets.kt calls each.
 enum WidgetKind {
   verse('verse', 'Verse of the day'),
   resume('continue', 'Continue reading'),

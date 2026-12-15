@@ -135,7 +135,7 @@ class HttpAccountServer implements AccountServer {
 }
 
 /// Making and using passkeys: Android's Credential Manager
-/// (android_kotlin/Passkeys.kt), or a stand-in in tests. Both take and give the
+/// (android/app/src/main/kotlin/net/branded4life/studybible/Passkeys.kt), or a stand-in in tests. Both take and give the
 /// WebAuthn JSON the website uses.
 abstract class PasskeyDevice {
   Future<bool> supported();

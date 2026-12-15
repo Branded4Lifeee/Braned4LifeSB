@@ -77,7 +77,7 @@ class CarItem {
   };
 }
 
-/// Talks to android_kotlin/Playback.kt.
+/// Talks to android/app/src/main/kotlin/net/branded4life/studybible/Playback.kt.
 class AndroidAudio implements AudioOut {
   static const _channel = MethodChannel('b4l/audio');
 

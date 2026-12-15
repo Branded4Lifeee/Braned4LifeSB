@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """The pictures on the home screen widgets.
 
-    python3 tool/make_widget_art.py      # rewrites android_res/drawable-nodpi/
+    python3 tool/make_widget_art.py      # rewrites android/app/src/main/res/drawable-nodpi/
                                          # and assets/widget_looks/piece_*.webp
 
 The "art" look is cut from the app's icon artwork; the "engraving" look from
@@ -15,7 +15,7 @@ import numpy as np
 from PIL import Image, ImageDraw
 
 ROOT = Path(__file__).resolve().parent.parent
-OUT = ROOT / "android_res/drawable-nodpi"
+OUT = ROOT / "android/app/src/main/res/drawable-nodpi"
 # The few pictures that the shared verse picture draws again in the app itself.
 PIECES = ROOT / "assets/widget_looks"
 SHARED = {"art_cross": "cross", "engraving_verse": "engraving", "initial": "initial"}

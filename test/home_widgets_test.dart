@@ -433,9 +433,9 @@ void main() {
   group('Android resources', () {
     final files = {
       for (final file in Directory(
-        'android_res',
+        'android/app/src/main/res',
       ).listSync(recursive: true).whereType<File>())
-        file.path.substring('android_res/'.length): file,
+        file.path.substring('android/app/src/main/res/'.length): file,
     };
     String xml(String path) => files[path]!.readAsStringSync();
 
@@ -563,7 +563,7 @@ void main() {
       }
       final kotlin = [
         for (final file in Directory(
-          'android_kotlin',
+          'android/app/src/main/kotlin/net/branded4life/studybible',
         ).listSync().whereType<File>())
           file.readAsStringSync(),
       ].join();

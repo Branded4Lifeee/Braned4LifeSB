@@ -1,5 +1,5 @@
 /// Reading aloud and radio in the car, through Android Auto
-/// (android_kotlin/Car.kt). The car lists Continue reading, the day's plan
+/// (android/app/src/main/kotlin/net/branded4life/studybible/Car.kt). The car lists Continue reading, the day's plan
 /// reading and the stations kept in the radio; choosing one plays it here.
 library;
 

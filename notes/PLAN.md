@@ -182,7 +182,7 @@ Versions are the latest on pub.dev on 2026-12-04. Confirm each package's license
 - Done when: a backup restores on a fresh install.
 
 ### 17. Audio
-- Work: download by chapter or book, verify, play in background, follow letter by letter. Built in 0.17.0 with Android's own player (android_kotlin/Playback.kt) instead of just_audio, audio_service and http.
+- Work: download by chapter or book, verify, play in background, follow letter by letter. Built in 0.17.0 with Android's own player (android/app/src/main/kotlin/net/branded4life/studybible/Playback.kt) instead of just_audio, audio_service and http.
 - Needs: D8, D10, D11; crypto; tool/voices (run by the Voices workflow).
 - Done when: audio plays with the screen off. Left: make the voices and try it on a phone.
 

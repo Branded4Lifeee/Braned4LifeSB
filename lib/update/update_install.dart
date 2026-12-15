@@ -17,7 +17,7 @@ abstract class Installer {
   set onFailed(void Function(int status) listener);
 }
 
-/// Talks to android_kotlin/MainActivity.kt.
+/// Talks to android/app/src/main/kotlin/net/branded4life/studybible/MainActivity.kt.
 class AndroidInstaller implements Installer {
   static const _channel = MethodChannel('b4l/update');
 

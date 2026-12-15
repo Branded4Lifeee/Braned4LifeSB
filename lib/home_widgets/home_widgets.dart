@@ -278,7 +278,7 @@ Map<String, Object> _dayCard(
 
 /// Hands the home screen widgets their words and hears taps on them. The
 /// widgets never read the database; they show what was last handed over.
-/// Talks to android_kotlin/MainActivity.kt and Widgets.kt.
+/// Talks to android/app/src/main/kotlin/net/branded4life/studybible/MainActivity.kt and Widgets.kt.
 class HomeWidgets {
   HomeWidgets(this.repository, this.settings, {this.userData});
 

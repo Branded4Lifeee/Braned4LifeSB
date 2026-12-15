@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- Words the daily reminder shows (android_kotlin/Reminder.kt). -->
+<!-- Words the daily reminder shows (android/app/src/main/kotlin/net/branded4life/studybible/Reminder.kt). -->
 <resources>
     <string name="reminder_name">Daily reminder</string>
     <string name="reminder_reading">Today\'s reading: %1$s</string>

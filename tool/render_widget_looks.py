@@ -5,7 +5,7 @@
 
 These are the pictures on the app's "Home screen widgets" page. It reads the layout,
 drawable and colour files written by tool/make_widgets.py and fills them the
-way android_kotlin/Widgets.kt does, so run it again after changing a layout.
+way android/app/src/main/kotlin/net/branded4life/studybible/Widgets.kt does, so run it again after changing a layout.
 Needs Playwright and Pillow. The results are committed, so builds do not run it.
 """
 
@@ -16,7 +16,7 @@ from pathlib import Path
 from xml.dom import minidom
 
 ROOT = Path(__file__).resolve().parent.parent
-RES = ROOT / "android_res"
+RES = ROOT / "android/app/src/main/res"
 OUT = ROOT / "assets/widget_looks"
 KINDS = ("verse", "continue", "plan")
 LOOKS = ("art", "page", "words", "engraving")
