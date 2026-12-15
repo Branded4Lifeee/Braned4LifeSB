@@ -25,6 +25,10 @@ const MAX_LISTED = 5000;
 const MAX_NAME = 30;
 /** Names looked up for one day; the rest are counted. */
 const MAX_NAMED = 40;
+/** Book numbers run past 66: the deuterocanon sits between the testaments and
+ * the early writings follow Revelation (public/data/books.json, 232 now). */
+const MAX_BOOK = 400;
+const MAX_CHAPTER = 200;
 const DATE = /^\d{4}-\d{2}-\d{2}$/;
 
 const json = (body: unknown, status = 200, extra: Record<string, string> = {}) =>
@@ -48,7 +52,7 @@ export function checkedPlan(raw: unknown): { title: string; note: string; days: 
   if (!Array.isArray(chapters) || chapters.length < 1 || chapters.length > MAX_CHAPTERS) return null;
   const list: [number, number][] = [];
   for (const c of chapters) {
-    if (!Array.isArray(c) || c.length !== 2 || !isInt(c[0]) || !isInt(c[1]) || c[0] < 1 || c[0] > 66 || c[1] < 1 || c[1] > 150) return null;
+    if (!Array.isArray(c) || c.length !== 2 || !isInt(c[0]) || !isInt(c[1]) || c[0] < 1 || c[0] > MAX_BOOK || c[1] < 1 || c[1] > MAX_CHAPTER) return null;
     list.push([c[0], c[1]]);
   }
   return { title: title.trim(), note: ((note as string | undefined) ?? '').trim(), days, chapters: list, ...(start ? { start: start as string } : {}) };
