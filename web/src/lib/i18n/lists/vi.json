@@ -1311,5 +1311,18 @@
  "learning": "đang học",
  "known by heart": "đã thuộc lòng",
  "due today": "cần ôn hôm nay",
- "{n}% known": "đã thuộc {n}%"
+ "{n}% known": "đã thuộc {n}%",
+ "Heading": "Tiêu đề",
+ "Bold": "Đậm",
+ "Quote": "Trích dẫn",
+ "Verse": "Câu",
+ "Leave focus": "Thoát chế độ tập trung",
+ "Focus": "Tập trung",
+ "Formatting": "Định dạng",
+ "Such as John 3:16 or Rom 8:28-30": "Ví dụ Giăng 3:16 hoặc Rô-ma 8:28-30",
+ "Verse to add": "Câu cần thêm",
+ "1 word": "1 từ",
+ "{n} words": "{n} từ",
+ "about {n} min to preach": "khoảng {n} phút giảng",
+ "bold": "đậm"
 }

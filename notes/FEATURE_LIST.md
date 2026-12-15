@@ -25,8 +25,8 @@ Status: todo, doing, done (with commit), blocked (with why).
 | 3 | Prayer list and answered archive | done | Tally (answered, waiting, this year, longest wait), "Praying for N days", answered archive by month with "Answered after N days", a moment of thanks on marking answered, and "Pray through the list" (one prayer at a time, dark candlelit page). Web: PrayerJournal.svelte + prayers.ts; app: prayer_journal_screen.dart + pray_through_screen.dart (app journal strings are plain English, as before). |
 | 4 | Yearly recap | done | "Play your year": a full-screen story (progress bars, tap/hold, count-up numbers, busiest-month chart, top book, books finished, marks, answered prayer, closing verse) and a 1080x1350 share picture. Web: RecapStory.svelte + Recap.svelte; app: lib/mine/year_story.dart + your_year_screen.dart. Old page stays below the play card. | Exists: web/src/lib/Recap.svelte, lib/mine/your_year_screen.dart; make it a cinematic year in review |
 | 5 | Memory verse trainer | done | Added "Type it from memory" (whole words or first letters only, live word-by-word check, score meter, suggested grade), stats (learning, known by heart, due today) and a mastery ring per verse. Web: Memory.svelte + memory.ts checkTyped; app: memory_screen.dart checkTyped, _Stats. | Exists: lib/memory/memory_screen.dart, web/src/lib/Memory.svelte |
-| 6 | Sermon notes editor | doing | Exists: lib/study/sermons_screen.dart, web/src/lib/Sermons.svelte |
-| 7 | Sharable sermons | todo | Share store: web/worker/shares.ts |
+| 6 | Sermon notes editor | done | Toolbar (heading, bold, list, quote, add a verse with a check that it exists), outline chips that jump to each heading, word count and minutes to preach, focus mode (dark full-screen writing), Read with verses now shows headings, lists, quotes and bold. Ctrl/Cmd+B and +K on the website. Web: Sermons.svelte + sermons.ts (outline, length, noteBlock); app: sermons_screen.dart + sermon_presenter.dart. | Exists: lib/study/sermons_screen.dart, web/src/lib/Sermons.svelte |
+| 7 | Sharable sermons | doing | Share store: web/worker/shares.ts |
 | 8 | Daily devotionals (our own, ODB link only) | todo | |
 | 9 | Character profiles | todo | |
 | 10 | Siege lite (offline Siege) | todo | Owner: "an offline version of Siege". Two parts: (a) lite, no extra download: answer from on-device data (meaning search lib/data/meaning.dart, topics, study notes, word studies) and keep past answers and sermon plans readable offline; (b) owner WANTS the optional "Download offline Siege" (a small on-device model, about 0.4 to 2 GB, opt-in, app only; verses still looked up on the phone). |
@@ -43,7 +43,7 @@ Status: todo, doing, done (with commit), blocked (with why).
 | 21 | Animated map | todo | Owner said "Astra" is GPT Astra 6.3 (another AI); we cannot run it, so build the map in our own code; owner may send visuals made there. Atlas in motion exists in the app (lib/study/atlas_screen.dart) |
 
 ## Current step
-Doing 6, sermon notes editor: upgrade web/src/lib/Sermons.svelte and lib/study/sermons_screen.dart with a formatting toolbar (heading, bold, list, quote, insert verse), outline view, word count and focus mode.
+Doing 7, sharable sermons: share a set of sermon notes by link (stored in the share store, web/worker/shares.ts), opened as a beautiful public page with the verses written out, and "Save to my notes" (website and app).
 
 ## Pushing
 The Android build thread asked (2026-12-15) to batch pushes about 20 minutes apart: Build cancels in-progress runs on each push to main, so frequent pushes stop the APK being built. Commit locally and push in batches.

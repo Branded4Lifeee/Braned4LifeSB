@@ -266,6 +266,8 @@ class _SermonEditorState extends State<SermonEditor> {
   late final _date = TextEditingController(text: widget.sermon.date);
   late final _text = TextEditingController(text: widget.sermon.text);
   bool _reading = false;
+  bool _focus = false;
+  final _textFocus = FocusNode();
 
   /// Lines turned into prayers while the page is open.
   final _prayed = <String>{};
@@ -303,7 +305,191 @@ class _SermonEditorState extends State<SermonEditor> {
     _title.dispose();
     _date.dispose();
     _text.dispose();
+    _textFocus.dispose();
     super.dispose();
+  }
+
+  /// Puts [mark] at the start of each line in the selection, or takes it off
+  /// if every line has it.
+  void _lineMark(String mark) {
+    final text = _text.text;
+    final sel = _text.selection.isValid ? _text.selection : TextSelection.collapsed(offset: text.length);
+    final from = text.lastIndexOf('\n', max(0, sel.start - 1)) + 1;
+    final nl = text.indexOf('\n', sel.end);
+    final to = nl < 0 ? text.length : nl;
+    final fromFixed = sel.start == 0 ? 0 : from;
+    final lines = text.substring(fromFixed, to).split('\n');
+    String strip(String l) => l.replaceFirst(RegExp(r'^(#{1,3}|-|>)\s+'), '');
+    final all = lines.every((l) => l.startsWith(mark));
+    final next = lines.map((l) => all ? strip(l) : '$mark${strip(l)}').join('\n');
+    _text.value = TextEditingValue(
+      text: text.replaceRange(fromFixed, to, next),
+      selection: TextSelection(baseOffset: fromFixed, extentOffset: fromFixed + next.length),
+    );
+    _textFocus.requestFocus();
+  }
+
+  void _bold() {
+    final text = _text.text;
+    final sel = _text.selection.isValid ? _text.selection : TextSelection.collapsed(offset: text.length);
+    final chosen = sel.textInside(text);
+    if (chosen.length >= 4 && chosen.startsWith('**') && chosen.endsWith('**')) {
+      _text.value = TextEditingValue(
+        text: text.replaceRange(sel.start, sel.end, chosen.substring(2, chosen.length - 2)),
+        selection: TextSelection(baseOffset: sel.start, extentOffset: sel.end - 4),
+      );
+    } else {
+      final word = chosen.isEmpty ? 'bold' : chosen;
+      _text.value = TextEditingValue(
+        text: text.replaceRange(sel.start, sel.end, '**$word**'),
+        selection: TextSelection(baseOffset: sel.start + 2, extentOffset: sel.start + 2 + word.length),
+      );
+    }
+    _textFocus.requestFocus();
+  }
+
+  Future<void> _verse() async {
+    final at = _text.selection.isValid ? _text.selection : TextSelection.collapsed(offset: _text.text.length);
+    final ref = await showDialog<String>(
+      context: context,
+      builder: (_) => _VerseAsk(repository: widget.repository),
+    );
+    if (ref == null || ref.isEmpty) return;
+    final text = _text.text;
+    final before = at.start > 0 && !RegExp(r'\s$').hasMatch(text.substring(0, at.start)) ? ' ' : '';
+    final put = '$before$ref ';
+    _text.value = TextEditingValue(
+      text: text.replaceRange(at.start, at.end, put),
+      selection: TextSelection.collapsed(offset: at.start + put.length),
+    );
+    _textFocus.requestFocus();
+  }
+
+  Widget _toolbar(BuildContext context) {
+    final theme = Theme.of(context);
+    final gold = theme.colorScheme.primary;
+    Widget tool(String tip, Widget icon, VoidCallback onTap) => IconButton(
+      tooltip: tip,
+      onPressed: onTap,
+      icon: icon,
+      style: IconButton.styleFrom(minimumSize: const Size(44, 44)),
+    );
+    return Container(
+      padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 2),
+      decoration: BoxDecoration(
+        color: Color.alphaBlend(gold.withValues(alpha: 0.06), theme.colorScheme.surfaceContainer),
+        border: Border(bottom: BorderSide(color: theme.colorScheme.outlineVariant)),
+      ),
+      child: Row(
+        children: [
+          tool('Heading', const Text('H', style: TextStyle(fontWeight: FontWeight.w800, fontSize: 18)), () => _lineMark('## ')),
+          tool('Bold', const Icon(Icons.format_bold), _bold),
+          tool('List', const Icon(Icons.format_list_bulleted), () => _lineMark('- ')),
+          tool('Quote', const Icon(Icons.format_quote), () => _lineMark('> ')),
+          const SizedBox(width: 4),
+          OutlinedButton.icon(
+            style: OutlinedButton.styleFrom(
+              foregroundColor: gold,
+              side: BorderSide(color: gold.withValues(alpha: 0.45)),
+              minimumSize: const Size(0, 40),
+              shape: const StadiumBorder(),
+            ),
+            onPressed: _verse,
+            icon: const Icon(Icons.menu_book_outlined, size: 18),
+            label: const Text('Verse'),
+          ),
+          const Spacer(),
+          tool(_focus ? 'Leave focus' : 'Focus', Icon(_focus ? Icons.fullscreen_exit : Icons.fullscreen), () => setState(() => _focus = !_focus)),
+        ],
+      ),
+    );
+  }
+
+  Widget _meta(BuildContext context) => ListenableBuilder(
+    listenable: _text,
+    builder: (context, _) {
+      final size = sermonLength(_text.text);
+      return Padding(
+        padding: const EdgeInsets.fromLTRB(4, 6, 4, 0),
+        child: Text(
+          '${size.words == 1 ? '1 word' : '${size.words} words'} · about ${size.minutes} min to preach',
+          style: Theme.of(context).textTheme.bodySmall?.copyWith(
+            color: Theme.of(context).colorScheme.onSurfaceVariant,
+          ),
+        ),
+      );
+    },
+  );
+
+  Widget _outline(BuildContext context) => ListenableBuilder(
+    listenable: _text,
+    builder: (context, _) {
+      final heads = sermonOutline(_text.text);
+      if (heads.isEmpty) return const SizedBox.shrink();
+      final theme = Theme.of(context);
+      return SizedBox(
+        height: 44,
+        child: ListView(
+          scrollDirection: Axis.horizontal,
+          children: [
+            for (final h in heads)
+              Padding(
+                padding: const EdgeInsets.only(right: 6),
+                child: ActionChip(
+                  label: Text(
+                    h.title,
+                    style: TextStyle(
+                      color: h.level == 1 ? theme.colorScheme.primary : null,
+                      fontWeight: h.level == 1 ? FontWeight.w600 : null,
+                    ),
+                  ),
+                  onPressed: () {
+                    _textFocus.requestFocus();
+                    _text.selection = TextSelection.collapsed(offset: h.at);
+                  },
+                ),
+              ),
+          ],
+        ),
+      );
+    },
+  );
+
+  Widget _focused(BuildContext context) {
+    const ink = Color(0xFF0B0806);
+    const paper = Color(0xFFF3E9D8);
+    return Container(
+      color: ink,
+      child: SafeArea(
+        child: Column(
+          children: [
+            _toolbar(context),
+            Expanded(
+              child: Center(
+                child: ConstrainedBox(
+                  constraints: const BoxConstraints(maxWidth: 720),
+                  child: TextField(
+                    controller: _text,
+                    focusNode: _textFocus,
+                    autofocus: true,
+                    expands: true,
+                    maxLines: null,
+                    textAlignVertical: TextAlignVertical.top,
+                    textCapitalization: TextCapitalization.sentences,
+                    style: const TextStyle(fontFamily: 'Spectral', fontSize: 20, height: 1.7, color: paper),
+                    decoration: const InputDecoration(
+                      border: InputBorder.none,
+                      contentPadding: EdgeInsets.fromLTRB(24, 28, 24, 28),
+                    ),
+                  ),
+                ),
+              ),
+            ),
+            Padding(padding: const EdgeInsets.fromLTRB(20, 0, 20, 8), child: _meta(context)),
+          ],
+        ),
+      ),
+    );
   }
 
   void _save() {
@@ -370,24 +556,85 @@ class _SermonEditorState extends State<SermonEditor> {
         decoration: const InputDecoration(labelText: 'Date (year-month-day)'),
         keyboardType: TextInputType.datetime,
       ),
-      const SizedBox(height: 12),
-      TextField(
-        controller: _text,
-        decoration: const InputDecoration(
-          labelText: 'Notes',
-          alignLabelWithHint: true,
-          hintText:
-              'Type your notes. A verse such as John 3:16 opens out '
-              'in Read with verses.',
+      const SizedBox(height: 16),
+      _outline(context),
+      const SizedBox(height: 4),
+      Container(
+        clipBehavior: Clip.antiAlias,
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(16),
+          border: Border.all(color: Theme.of(context).colorScheme.outlineVariant),
         ),
-        minLines: 12,
-        maxLines: null,
-        textCapitalization: TextCapitalization.sentences,
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            _toolbar(context),
+            TextField(
+              controller: _text,
+              focusNode: _textFocus,
+              decoration: const InputDecoration(
+                border: InputBorder.none,
+                contentPadding: EdgeInsets.all(16),
+                hintText:
+                    'Type your notes. A verse such as John 3:16 opens out '
+                    'in Read with verses.',
+              ),
+              style: const TextStyle(fontFamily: 'Spectral', fontSize: 17, height: 1.55),
+              minLines: 12,
+              maxLines: null,
+              textCapitalization: TextCapitalization.sentences,
+            ),
+          ],
+        ),
       ),
+      _meta(context),
       const SizedBox(height: 16),
       OutlinedButton(onPressed: _delete, child: const Text('Delete')),
     ],
   );
+
+  Widget _block(BuildContext context, String paragraph) {
+    final theme = Theme.of(context);
+    final gold = theme.colorScheme.primary;
+    final b = noteBlock(paragraph);
+    final base = switch (b.kind) {
+      'h' => TextStyle(fontFamily: 'Spectral', fontSize: 24, height: 1.3, color: gold, fontWeight: FontWeight.w600),
+      'quote' => const TextStyle(fontFamily: 'Spectral', fontSize: 17, height: 1.55, fontStyle: FontStyle.italic),
+      _ => const TextStyle(fontFamily: 'Spectral', fontSize: 17, height: 1.55),
+    };
+    final words = Text.rich(
+      TextSpan(
+        children: [
+          for (final (s, bold) in b.parts)
+            TextSpan(text: s, style: bold ? const TextStyle(fontWeight: FontWeight.w700) : null),
+        ],
+      ),
+      style: base,
+    );
+    return Padding(
+      padding: EdgeInsets.only(top: b.kind == 'h' ? 24 : 16, bottom: 6),
+      child: switch (b.kind) {
+        'li' => Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Container(
+              width: 6,
+              height: 6,
+              margin: const EdgeInsets.only(top: 11, right: 12, left: 4),
+              decoration: BoxDecoration(shape: BoxShape.circle, color: gold),
+            ),
+            Expanded(child: words),
+          ],
+        ),
+        'quote' => Container(
+          padding: const EdgeInsets.only(left: 12),
+          decoration: BoxDecoration(border: Border(left: BorderSide(color: gold.withValues(alpha: 0.6), width: 3))),
+          child: words,
+        ),
+        _ => words,
+      },
+    );
+  }
 
   Widget _readingView(BuildContext context) {
     final theme = Theme.of(context);
@@ -407,17 +654,7 @@ class _SermonEditorState extends State<SermonEditor> {
           ),
           Text(_date.text, style: theme.textTheme.bodySmall),
           for (final paragraph in paragraphs) ...[
-            Padding(
-              padding: const EdgeInsets.only(top: 16, bottom: 6),
-              child: Text(
-                paragraph,
-                style: const TextStyle(
-                  fontFamily: 'Spectral',
-                  fontSize: 17,
-                  height: 1.55,
-                ),
-              ),
-            ),
+            _block(context, paragraph),
             Align(
               alignment: Alignment.centerLeft,
               child: TextButton(
@@ -441,6 +678,15 @@ class _SermonEditorState extends State<SermonEditor> {
 
   @override
   Widget build(BuildContext context) {
+    if (_focus && !_reading) {
+      return PopScope(
+        canPop: false,
+        onPopInvokedWithResult: (popped, _) {
+          if (!popped) setState(() => _focus = false);
+        },
+        child: Scaffold(body: _focused(context)),
+      );
+    }
     return GalleryScaffold(
       plain: true,
       title: 'Sermon notes',
@@ -536,4 +782,51 @@ class VerseQuote extends StatelessWidget {
       ),
     );
   }
+}
+
+/// Asks for a verse to put in the notes; pops with it once it is one the
+/// Bible has.
+class _VerseAsk extends StatefulWidget {
+  const _VerseAsk({required this.repository});
+
+  final BibleRepository repository;
+
+  @override
+  State<_VerseAsk> createState() => _VerseAskState();
+}
+
+class _VerseAskState extends State<_VerseAsk> {
+  final _ref = TextEditingController();
+
+  @override
+  void dispose() {
+    _ref.dispose();
+    super.dispose();
+  }
+
+  bool get _ok => findRefs(widget.repository, _ref.text).isNotEmpty;
+
+  @override
+  Widget build(BuildContext context) => AlertDialog(
+    title: const Text('Add a verse'),
+    content: TextField(
+      controller: _ref,
+      autofocus: true,
+      onChanged: (_) => setState(() {}),
+      onSubmitted: (_) {
+        if (_ok) Navigator.pop(context, _ref.text.trim());
+      },
+      decoration: const InputDecoration(
+        hintText: 'Such as John 3:16 or Rom 8:28-30',
+        border: OutlineInputBorder(),
+      ),
+    ),
+    actions: [
+      TextButton(onPressed: () => Navigator.pop(context), child: const Text('Cancel')),
+      FilledButton(
+        onPressed: _ok ? () => Navigator.pop(context, _ref.text.trim()) : null,
+        child: const Text('Add'),
+      ),
+    ],
+  );
 }

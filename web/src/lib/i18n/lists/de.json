@@ -1311,5 +1311,18 @@
  "learning": "im Lernen",
  "known by heart": "auswendig",
  "due today": "heute fällig",
- "{n}% known": "{n} % gelernt"
+ "{n}% known": "{n} % gelernt",
+ "Heading": "Überschrift",
+ "Bold": "Fett",
+ "Quote": "Zitat",
+ "Verse": "Vers",
+ "Leave focus": "Fokus verlassen",
+ "Focus": "Fokus",
+ "Formatting": "Formatierung",
+ "Such as John 3:16 or Rom 8:28-30": "Etwa Johannes 3:16 oder Röm 8:28-30",
+ "Verse to add": "Vers zum Einfügen",
+ "1 word": "1 Wort",
+ "{n} words": "{n} Wörter",
+ "about {n} min to preach": "etwa {n} Min. Predigt",
+ "bold": "fett"
 }

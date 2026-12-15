@@ -34,9 +34,51 @@ class SermonSlide {
 /// The paragraphs of a set of notes, as Read with verses shows them: parted
 /// by an empty line, or by a line that starts a heading (#) or a point (- ).
 List<String> sermonParagraphs(String text) => [
-  for (final p in text.split(RegExp(r'\n{2,}|\n(?=#|- )')))
+  for (final p in text.split(RegExp(r'\n{2,}|\n(?=#|- |> )')))
     if (p.trim().isNotEmpty) p.trim(),
 ];
+
+/// The headings of a set of notes (lines starting with #), with where each
+/// starts, as web/src/lib/sermons.ts outline.
+List<({String title, int level, int at})> sermonOutline(String text) {
+  final out = <({String title, int level, int at})>[];
+  var at = 0;
+  for (final line in text.split('\n')) {
+    final m = RegExp(r'^(#{1,3})\s+(.+)$').firstMatch(line.trim());
+    if (m != null) {
+      out.add((title: m[2]!.replaceAll('**', '').trim(), level: m[1]!.length, at: at));
+    }
+    at += line.length + 1;
+  }
+  return out;
+}
+
+/// Words in the notes, and about how many minutes they take to preach at 130
+/// a minute.
+({int words, int minutes}) sermonLength(String text) {
+  final words = RegExp(r'\S+')
+      .allMatches(text)
+      .where((m) => !RegExp(r'^(#+|-|>)$').hasMatch(m[0]!))
+      .length;
+  return (words: words, minutes: words == 0 ? 0 : (words / 130).round().clamp(1, 1 << 30));
+}
+
+/// A paragraph as Read with verses shows it: a heading, a list item, a quote
+/// or plain, with **bold** runs.
+({String kind, List<(String, bool)> parts}) noteBlock(String para) {
+  final m = RegExp(r'^(#+|-|>)\s*').firstMatch(para);
+  final kind = m == null ? 'p' : m[1]!.startsWith('#') ? 'h' : m[1] == '-' ? 'li' : 'quote';
+  final body = m == null ? para : para.substring(m.end);
+  final parts = <(String, bool)>[];
+  var at = 0;
+  for (final b in RegExp(r'\*\*([^*]+)\*\*').allMatches(body)) {
+    if (b.start > at) parts.add((body.substring(at, b.start), false));
+    parts.add((b[1]!, true));
+    at = b.end;
+  }
+  if (at < body.length) parts.add((body.substring(at), false));
+  return (kind: kind, parts: parts);
+}
 
 /// A sermon as screens to step through, as the website makes them: the title,
 /// then each paragraph followed by every verse typed in it, one verse a screen.
@@ -52,7 +94,9 @@ List<SermonSlide> sermonSlides(
     out.add(
       SermonSlide(
         SlideKind.note,
-        paragraph.replaceFirst(RegExp(r'^(#+|-)\s*'), ''),
+        paragraph
+            .replaceFirst(RegExp(r'^(#+|-|>)\s*'), '')
+            .replaceAllMapped(RegExp(r'\*\*([^*]+)\*\*'), (m) => m[1]!),
       ),
     );
     final seen = <String>{};

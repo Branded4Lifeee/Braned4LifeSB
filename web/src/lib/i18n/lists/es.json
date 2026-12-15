@@ -1311,5 +1311,18 @@
  "learning": "aprendiendo",
  "known by heart": "de memoria",
  "due today": "para hoy",
- "{n}% known": "{n} % aprendido"
+ "{n}% known": "{n} % aprendido",
+ "Heading": "Título",
+ "Bold": "Negrita",
+ "Quote": "Cita",
+ "Verse": "Versículo",
+ "Leave focus": "Salir del modo enfoque",
+ "Focus": "Modo enfoque",
+ "Formatting": "Formato",
+ "Such as John 3:16 or Rom 8:28-30": "Como Juan 3:16 o Rom 8:28-30",
+ "Verse to add": "Versículo para añadir",
+ "1 word": "1 palabra",
+ "{n} words": "{n} palabras",
+ "about {n} min to preach": "unos {n} min de predicación",
+ "bold": "negrita"
 }

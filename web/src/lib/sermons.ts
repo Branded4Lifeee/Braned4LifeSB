@@ -84,7 +84,7 @@ export async function versesOf(f: Found): Promise<{ n: string; text: string }[]>
 /** The paragraphs of a set of notes, as Read with verses shows them. */
 export const paragraphs = (text: string) =>
   text
-    .split(/\n{2,}|\n(?=#|- )/)
+    .split(/\n{2,}|\n(?=#|- |> )/)
     .map((t) => t.trim())
     .filter(Boolean);
 
@@ -105,7 +105,7 @@ export async function sermonSlides(
   const out: Slide[] = [];
   if (s.title.trim()) out.push({ kind: 'title', text: s.title.trim() });
   for (const para of paragraphs(s.text)) {
-    out.push({ kind: 'note', text: para.replace(/^(#+|-)\s*/, '') });
+    out.push({ kind: 'note', text: para.replace(/^(#+|-|>)\s*/, '').replace(/\*\*([^*]+)\*\*/g, '$1') });
     const seen = new Set<string>();
     for (const f of findRefs(para, books)) {
       const k = `${f.book}.${f.chapter}.${f.first}.${f.last}`;
@@ -127,4 +127,38 @@ export async function prayFor(text: string, note: string, now = new Date()): Pro
   const date = `${now.getFullYear()}-${String(now.getMonth() + 1).padStart(2, '0')}-${String(now.getDate()).padStart(2, '0')}`;
   await setValue('prayers', [...mine, { id, text: text.replace(/^(#+|-)\s*/, '').trim(), date, answered: '', note, at: now.getTime() }]);
   return id;
+}
+
+/** The headings of a set of notes (lines starting with #), with where each starts. */
+export function outline(text: string): { title: string; level: number; at: number }[] {
+  const out: { title: string; level: number; at: number }[] = [];
+  let at = 0;
+  for (const line of text.split('\n')) {
+    const m = /^(#{1,3})\s+(.+)$/.exec(line.trim());
+    if (m) out.push({ title: m[2].replace(/\*\*/g, '').trim(), level: m[1].length, at });
+    at += line.length + 1;
+  }
+  return out;
+}
+
+/** Words in the notes, and about how many minutes they take to preach at 130 a minute. */
+export function length(text: string): { words: number; minutes: number } {
+  const words = (text.match(/\S+/g) ?? []).filter((w) => !/^(#+|-|>)$/.test(w)).length;
+  return { words, minutes: Math.max(words ? 1 : 0, Math.round(words / 130)) };
+}
+
+/** A paragraph as Read with verses shows it: a heading, a list item, a quote or plain, with **bold** runs. */
+export function noteBlock(para: string): { kind: 'h' | 'li' | 'quote' | 'p'; parts: { s: string; b: boolean }[] } {
+  const m = /^(#+|-|>)\s*/.exec(para);
+  const kind = !m ? 'p' : m[1].startsWith('#') ? 'h' : m[1] === '-' ? 'li' : 'quote';
+  const body = m ? para.slice(m[0].length) : para;
+  const parts: { s: string; b: boolean }[] = [];
+  let at = 0;
+  for (const b of body.matchAll(/\*\*([^*]+)\*\*/g)) {
+    if (b.index! > at) parts.push({ s: body.slice(at, b.index), b: false });
+    parts.push({ s: b[1], b: true });
+    at = b.index! + b[0].length;
+  }
+  if (at < body.length) parts.push({ s: body.slice(at), b: false });
+  return { kind, parts };
 }

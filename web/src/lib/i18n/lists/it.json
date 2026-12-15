@@ -1311,5 +1311,18 @@
  "learning": "in studio",
  "known by heart": "a memoria",
  "due today": "da ripassare oggi",
- "{n}% known": "{n}% imparato"
+ "{n}% known": "{n}% imparato",
+ "Heading": "Titolo",
+ "Bold": "Grassetto",
+ "Quote": "Citazione",
+ "Verse": "Versetto",
+ "Leave focus": "Esci dalla concentrazione",
+ "Focus": "Concentrazione",
+ "Formatting": "Formattazione",
+ "Such as John 3:16 or Rom 8:28-30": "Come Giovanni 3:16 o Rom 8:28-30",
+ "Verse to add": "Versetto da aggiungere",
+ "1 word": "1 parola",
+ "{n} words": "{n} parole",
+ "about {n} min to preach": "circa {n} min di predica",
+ "bold": "grassetto"
 }

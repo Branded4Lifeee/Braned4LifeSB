@@ -1311,5 +1311,18 @@
  "learning": "en cours",
  "known by heart": "sus par cœur",
  "due today": "à revoir aujourd’hui",
- "{n}% known": "{n} % su"
+ "{n}% known": "{n} % su",
+ "Heading": "Titre",
+ "Bold": "Gras",
+ "Quote": "Citation",
+ "Verse": "Verset",
+ "Leave focus": "Quitter le mode concentration",
+ "Focus": "Concentration",
+ "Formatting": "Mise en forme",
+ "Such as John 3:16 or Rom 8:28-30": "Par exemple Jean 3:16 ou Rom 8:28-30",
+ "Verse to add": "Verset à ajouter",
+ "1 word": "1 mot",
+ "{n} words": "{n} mots",
+ "about {n} min to preach": "environ {n} min de prédication",
+ "bold": "gras"
 }

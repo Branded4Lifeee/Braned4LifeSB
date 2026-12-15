@@ -6,7 +6,7 @@
   import type { Place } from './settings.svelte';
   import { placeName } from './refs';
   import { saving } from './user/status.svelte';
-  import { sermons as loadAll, saveSermon, deleteSermon, newId, findRefs, versesOf, paragraphs, sermonSlides, prayFor, type Sermon, type Found, type Slide } from './sermons';
+  import { sermons as loadAll, saveSermon, deleteSermon, newId, findRefs, versesOf, paragraphs, sermonSlides, prayFor, outline, length, noteBlock, type Sermon, type Found, type Slide } from './sermons';
 
   let { books, go, opened = null, onopen }: { books: Book[]; go: (p: Place) => void; opened?: string | null; onopen: (k: string | null) => void } = $props();
 
@@ -104,6 +104,80 @@
     prayed = new Set([...prayed, text]);
   }
 
+  // The editor: a toolbar that writes the simple marks the notes use
+  // (# heading, **bold**, - list, > quote), an outline, and a focus mode.
+  let area: HTMLTextAreaElement | undefined = $state();
+  let focus = $state(false);
+  let verseAsk: string | null = $state(null);
+  let verseInput: HTMLInputElement | undefined = $state();
+  const heads = $derived(current ? outline((current as Sermon).text) : []);
+  const size = $derived(current ? length((current as Sermon).text) : { words: 0, minutes: 0 });
+
+  function edit(fn: (text: string, start: number, end: number) => { text: string; start: number; end: number }) {
+    const s = cur();
+    if (!s || !area) return;
+    const r = fn(s.text, area.selectionStart, area.selectionEnd);
+    s.text = r.text;
+    changed();
+    requestAnimationFrame(() => {
+      area?.focus();
+      area?.setSelectionRange(r.start, r.end);
+    });
+  }
+  /** Puts [mark] at the start of each line in the selection, or takes it off if every line has it. */
+  function lineMark(mark: string) {
+    edit((text, start, end) => {
+      const from = text.lastIndexOf('\n', start - 1) + 1;
+      const toNl = text.indexOf('\n', end);
+      const to = toNl < 0 ? text.length : toNl;
+      const lines = text.slice(from, to).split('\n');
+      const strip = (l: string) => l.replace(/^(#{1,3}|-|>)\s+/, '');
+      const all = lines.every((l) => l.startsWith(mark));
+      const next = lines.map((l) => (all ? strip(l) : mark + strip(l))).join('\n');
+      return { text: text.slice(0, from) + next + text.slice(to), start: from, end: from + next.length };
+    });
+  }
+  function bold() {
+    edit((text, start, end) => {
+      const sel = text.slice(start, end);
+      if (sel.startsWith('**') && sel.endsWith('**') && sel.length >= 4) return { text: text.slice(0, start) + sel.slice(2, -2) + text.slice(end), start, end: end - 4 };
+      const put = `**${sel || tr('bold')}**`;
+      return { text: text.slice(0, start) + put + text.slice(end), start: start + 2, end: start + put.length - 2 };
+    });
+  }
+  function askVerse() {
+    verseAsk = '';
+    requestAnimationFrame(() => verseInput?.focus());
+  }
+  const verseOk = $derived(!!verseAsk && findRefs(verseAsk, books).length > 0);
+  function putVerse(e: Event) {
+    e.preventDefault();
+    const ref = (verseAsk ?? '').trim();
+    if (!ref || !verseOk) return;
+    verseAsk = null;
+    edit((text, start, end) => {
+      const before = start > 0 && !/\s$/.test(text.slice(0, start)) ? ' ' : '';
+      const put = before + ref + ' ';
+      return { text: text.slice(0, start) + put + text.slice(end), start: start + put.length, end: start + put.length };
+    });
+  }
+  function jump(at: number) {
+    if (!area) return;
+    area.focus();
+    area.setSelectionRange(at, at);
+    const lineHeight = parseFloat(getComputedStyle(area).lineHeight) || 24;
+    const lines = (cur()?.text ?? '').slice(0, at).split('\n').length - 1;
+    area.scrollTop = Math.max(0, lines * lineHeight - 40);
+  }
+  function keys(e: KeyboardEvent) {
+    if (!(e.metaKey || e.ctrlKey)) {
+      if (e.key === 'Escape' && focus) focus = false;
+      return;
+    }
+    if (e.key === 'b') { e.preventDefault(); bold(); }
+    else if (e.key === 'k') { e.preventDefault(); askVerse(); }
+  }
+
   async function share() {
     const s = cur();
     if (!s) return;
@@ -127,8 +201,33 @@
       <label class="lab" for="sd">{tr('Date')}</label>
       <input id="sd" class="search" type="date" bind:value={current.date} oninput={changed} />
       <label class="lab" for="sn">{tr('Notes')}</label>
-      <textarea id="sn" bind:value={current.text} oninput={changed} rows="16" placeholder={tr('Type your notes. Type a verse such as John 3:16 or Rom 8:28-30 and it opens out in Read with verses.')}></textarea>
-      <p class="quiet small" aria-live="polite">{state_}</p>
+      {#if heads.length}
+        <nav class="outline" aria-label={tr('Outline')}>
+          {#each heads as h}<button class="l{h.level}" onclick={() => jump(h.at)}>{h.title}</button>{/each}
+        </nav>
+      {/if}
+      <div class="editor" class:focus>
+        <div class="tools" role="toolbar" aria-label={tr('Formatting')}>
+          <button onclick={() => lineMark('## ')} title={tr('Heading')} aria-label={tr('Heading')}><b>H</b></button>
+          <button onclick={bold} title={tr('Bold')} aria-label={tr('Bold')}><b>B</b></button>
+          <button onclick={() => lineMark('- ')} title={tr('List')} aria-label={tr('List')}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11" /><circle cx="4.5" cy="6" r="1.3" /><circle cx="4.5" cy="12" r="1.3" /><circle cx="4.5" cy="18" r="1.3" /></svg></button>
+          <button onclick={() => lineMark('> ')} title={tr('Quote')} aria-label={tr('Quote')}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M5 7v10M10 9h9M10 15h6" /></svg></button>
+          <button class="verse" onclick={askVerse}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z" /><path d="M12 7v6M9 10h6" /></svg>{tr('Verse')}</button>
+          <span class="grow"></span>
+          <button onclick={() => (focus = !focus)} aria-pressed={focus} title={focus ? tr('Leave focus') : tr('Focus')} aria-label={focus ? tr('Leave focus') : tr('Focus')}>
+            <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">{#if focus}<path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" />{:else}<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" />{/if}</svg>
+          </button>
+        </div>
+        {#if verseAsk !== null}
+          <form class="ask" onsubmit={putVerse}>
+            <input bind:this={verseInput} bind:value={verseAsk} placeholder={tr('Such as John 3:16 or Rom 8:28-30')} aria-label={tr('Verse to add')} onkeydown={(e) => e.key === 'Escape' && (verseAsk = null)} />
+            <button disabled={!verseOk}>{tr('Add')}</button>
+            <button type="button" onclick={() => (verseAsk = null)}>{tr('Cancel')}</button>
+          </form>
+        {/if}
+        <textarea id="sn" bind:this={area} bind:value={current.text} oninput={changed} onkeydown={keys} rows="16" placeholder={tr('Type your notes. Type a verse such as John 3:16 or Rom 8:28-30 and it opens out in Read with verses.')}></textarea>
+        <p class="meta" aria-live="polite"><span>{size.words === 1 ? tr('1 word') : tr('{n} words', { n: size.words })} · {tr('about {n} min to preach', { n: size.minutes })}</span><span>{state_}</span></p>
+      </div>
       <div class="chips">
         <button onclick={share}>{tr('Share or copy')}</button>
         <button onclick={remove}>{tr('Delete')}</button>
@@ -137,7 +236,8 @@
       <h1>{current.title}</h1>
       <p class="quiet">{current.date}</p>
       {#each paras as p}
-        <p class="note">{p.text}</p>
+        {@const nb = noteBlock(p.text)}
+        <p class="note {nb.kind}">{#each nb.parts as part}{#if part.b}<strong>{part.s}</strong>{:else}{part.s}{/if}{/each}</p>
         <button class="link pray" disabled={prayed.has(p.text)} onclick={() => pray(p.text)}>{prayed.has(p.text) ? `✓ ${tr('In your prayer journal')}` : tr('Pray for this')}</button>
         {#each p.refs as r}
           <blockquote>
@@ -171,6 +271,40 @@
   .lab { display: block; margin-top: var(--space-3); font-weight: 600; color: var(--accent); }
   textarea { width: 100%; padding: var(--space-3); border-radius: var(--radius); border: 1px solid var(--line); background: var(--surface); color: var(--text); font-family: var(--reading-font); font-size: 1.05rem; line-height: 1.55; resize: vertical; }
   .small { font-size: 0.85rem; min-height: 1.2em; }
+  .editor { position: relative; border-radius: calc(var(--radius) + 4px); border: 1px solid var(--line); background: var(--surface); overflow: hidden; transition: border-color 160ms; }
+  .editor:focus-within { border-color: color-mix(in srgb, var(--accent) 70%, transparent); box-shadow: 0 0 0 4px color-mix(in srgb, var(--accent) 12%, transparent); }
+  .editor textarea { display: block; border: none; border-radius: 0; background: none; padding: var(--space-4); min-height: 50vh; }
+  .editor textarea:focus { outline: none; }
+  .tools { position: sticky; top: 0; z-index: 1; display: flex; align-items: center; gap: 2px; padding: 6px; border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, transparent); background: color-mix(in srgb, var(--surface) 92%, var(--accent)); }
+  .tools button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-width: 44px; min-height: 44px; padding: 0 10px; border-radius: 12px; border: none; background: none; color: var(--text); font: inherit; font-size: 1rem; cursor: pointer; transition: background-color 140ms, transform 140ms cubic-bezier(0.23, 1, 0.32, 1); }
+  .tools button:hover { background: color-mix(in srgb, var(--accent) 14%, transparent); }
+  .tools button:active { transform: scale(0.94); }
+  .tools button[aria-pressed='true'] { color: var(--accent); }
+  .tools svg { fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+  .tools svg circle { fill: currentColor; stroke: none; }
+  .tools .verse { color: var(--accent); font-family: var(--ui-font); font-size: 0.9rem; font-weight: 600; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); }
+  .tools .grow { flex: 1; }
+  .ask { display: flex; gap: var(--space-2); padding: var(--space-2); border-bottom: 1px solid color-mix(in srgb, var(--line) 70%, transparent); animation: askIn 220ms cubic-bezier(0.23, 1, 0.32, 1); }
+  .ask input { flex: 1; min-height: 44px; padding: 0 var(--space-3); border-radius: 12px; border: 1px solid var(--line); background: var(--base, transparent); color: var(--text); font: inherit; font-size: 16px; }
+  .ask button { min-height: 44px; padding: 0 var(--space-3); border-radius: 12px; border: 1px solid var(--line); background: none; color: var(--text); font: inherit; cursor: pointer; }
+  .ask button:first-of-type { background: var(--accent); border-color: var(--accent); color: var(--base); font-weight: 600; }
+  .ask button:disabled { opacity: 0.45; }
+  @keyframes askIn { from { opacity: 0; transform: translateY(-6px); } }
+  .meta { display: flex; justify-content: space-between; gap: var(--space-2); margin: 0; padding: var(--space-2) var(--space-4); border-top: 1px solid color-mix(in srgb, var(--line) 60%, transparent); color: var(--muted); font-family: var(--ui-font); font-size: 0.82rem; }
+  .outline { display: flex; gap: 6px; overflow-x: auto; padding: 2px 0 var(--space-2); scrollbar-width: none; }
+  .outline button { flex: none; min-height: 36px; padding: 0 12px; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--accent) 35%, var(--line)); background: none; color: var(--text); font: inherit; font-size: 0.85rem; cursor: pointer; }
+  .outline .l1 { color: var(--accent); font-weight: 600; }
+  .outline .l3 { color: var(--muted); }
+  .editor.focus { position: fixed; inset: 0; z-index: 75; border: none; border-radius: 0; background: #0b0806; display: flex; flex-direction: column; animation: focusIn 320ms cubic-bezier(0.23, 1, 0.32, 1); }
+  .editor.focus .tools { padding-top: max(6px, env(safe-area-inset-top)); background: #120d09; }
+  .editor.focus textarea { flex: 1; max-width: 720px; width: 100%; margin: 0 auto; padding: var(--space-6) var(--space-5); font-size: 1.2rem; line-height: 1.75; color: #f3e9d8; resize: none; }
+  .editor.focus .meta { padding-bottom: max(var(--space-2), env(safe-area-inset-bottom)); }
+  @keyframes focusIn { from { opacity: 0; transform: scale(0.985); } }
+  .note.h { font-family: var(--heading-font, var(--reading-font)); font-size: 1.5rem; color: var(--accent); margin-top: var(--space-5); }
+  .note.li { padding-left: 1.2em; position: relative; margin-top: var(--space-2); }
+  .note.li::before { content: ''; position: absolute; left: 0.2em; top: 0.75em; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); }
+  .note.quote { padding-left: var(--space-3); border-left: 3px solid color-mix(in srgb, var(--accent) 60%, transparent); font-style: italic; }
+  @media (prefers-reduced-motion: reduce) { .ask, .editor.focus { animation: none; } }
   .chips-new { min-height: 48px; padding: 0 var(--space-5); border-radius: 999px; border: none; background: var(--accent); color: var(--base); font: inherit; font-weight: 600; cursor: pointer; margin: var(--space-2) 0 var(--space-3); }
   .note { font-family: var(--reading-font); font-size: 1.1rem; line-height: 1.6; white-space: pre-wrap; margin: var(--space-4) 0 var(--space-2); }
   blockquote { margin: 0 0 var(--space-3); padding: var(--space-2) var(--space-3); border-left: 2px solid var(--accent); background: color-mix(in srgb, var(--surface) 70%, transparent); border-radius: 0 var(--radius) var(--radius) 0; }
