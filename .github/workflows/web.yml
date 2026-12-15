@@ -89,6 +89,8 @@ jobs:
           EMAIL_API_KEY: ${{ secrets.EMAIL_API_KEY }}
           GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
           GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          FACEBOOK_APP_ID: ${{ secrets.FACEBOOK_APP_ID }}
+          FACEBOOK_APP_SECRET: ${{ secrets.FACEBOOK_APP_SECRET }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
             echo "::notice::Cloudflare secrets are not set yet, so nothing was published. See notes/WEB_NOTES.md."
@@ -110,9 +112,9 @@ jobs:
           fi
           vars=()
           # Worker secrets, each optional: the key for sending email sign-in
-          # codes (resend.com) and the Google sign-in client. Without one, that
+          # codes (resend.com) and the Google and Facebook sign-in apps. Without one, that
           # way of signing in says it is not ready; everything else works.
-          node -e 'const k=["EMAIL_API_KEY","GOOGLE_CLIENT_ID","GOOGLE_CLIENT_SECRET"];const o={};for(const n of k)if(process.env[n])o[n]=process.env[n];else console.log(`::notice::The secret ${n} is not set, so what needs it is off. See notes/WEB_NOTES.md.`);if(Object.keys(o).length)require("fs").writeFileSync(process.env.RUNNER_TEMP+"/secrets.json",JSON.stringify(o))'
+          node -e 'const k=["EMAIL_API_KEY","GOOGLE_CLIENT_ID","GOOGLE_CLIENT_SECRET","FACEBOOK_APP_ID","FACEBOOK_APP_SECRET"];const o={};for(const n of k)if(process.env[n])o[n]=process.env[n];else console.log(`::notice::The secret ${n} is not set, so what needs it is off. See notes/WEB_NOTES.md.`);if(Object.keys(o).length)require("fs").writeFileSync(process.env.RUNNER_TEMP+"/secrets.json",JSON.stringify(o))'
           if [ -f "$RUNNER_TEMP/secrets.json" ]; then vars+=(--secrets-file "$RUNNER_TEMP/secrets.json"); fi
           if [ "$BRANCH" = "main" ] || ! npx wrangler deployments list >/dev/null 2>&1; then
             # main, or the very first publish (a preview needs the site to exist).
