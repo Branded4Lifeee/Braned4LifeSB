@@ -69,7 +69,7 @@ If you know someone who has wanted to learn more and hit a price, send them here
   <img src="archive/website/site/img/screen-offline.webp" width="170" alt="Offline downloads: pictures and voices kept on your phone">
 </p>
 
-Five tabs along the bottom: **Today**, **Read**, **Study**, **Library** and **Mine**.
+Five places along the bottom: **Today**, **Bible**, **Explore**, **Together** and **You**. The pictures above show earlier versions.
 
 ## What you get
 
@@ -136,60 +136,35 @@ Five tabs along the bottom: **Today**, **Read**, **Study**, **Library** and **Mi
 ## Every connection
 
 <p align="center">
-  <a href="https://branded4life.net/connections.html"><img src="archive/website/site/img/arcs.webp" width="100%" alt="Arcs joining every pair of verses that refer to one another, from Genesis on the left to Revelation on the right"></a>
+  <a href="https://branded4life.net/StudyBible/connections"><img src="archive/website/site/img/arcs.webp" width="100%" alt="Arcs joining every pair of verses that refer to one another, from Genesis on the left to Revelation on the right"></a>
 </p>
 
-All 216,365 cross-references, drawn at once: the line is the Bible from Genesis to Revelation, and each arc joins two verses that refer to one another. The farther apart they are, the higher the arc; where many cross, the picture glows. [The website](https://branded4life.net/connections.html) has it live, with a way to go through any book and chapter.
+All 216,365 cross-references, drawn at once: the line is the Bible from Genesis to Revelation, and each arc joins two verses that refer to one another. The farther apart they are, the higher the arc; where many cross, the picture glows. [The website](https://branded4life.net/StudyBible/connections) has it live, with a way to go through any book and chapter.
 
 ## Recently added
 
-Added in versions 0.30 to 0.33. The [website](https://branded4life.net/features.html) describes every feature, and ### In your browser
+Added in versions 1.0 to 1.7. [What's new](CHANGELOG.md) lists every change in every version.
 
-Open [**branded4life.net/StudyBible**](https://branded4life.net/StudyBible/) on any phone, tablet or computer. Nothing to install and no account needed: your notes, highlights and plans are kept in that browser, and backup files work with the Android app both ways. To keep it on your home screen and read with no connection, use the browser's Install or Add to Home Screen, then Yours, Use it offline.
+- **Siege, the Bible teacher**: ask a question about the Bible and Siege answers with the verses it uses, shown from the app's own Bible. Plan a sermon, keep past conversations, and let it remember what you choose (signed in)
+- **Together**: read with a friend, follow group reading plans with your church or small group, and open studies friends shared
+- **Optional account**: sign in with a passkey, an email code, Google or Facebook, and your notes, highlights, plans, prayers and sermon notes follow you to every phone and the website
+- **Sync between devices**: with or without an account, locked so only your devices can read it
+- **Share links**: plans, reading lists, notes and studies shared as branded4life.net links that open in the app or on the website
+- **Prayer journal, sermon notes and Your year**: write prayers and mark them answered, take notes as you listen, put them on a TV in sermon mode, and look back on your year
+- **Study packs**: ready-made courses that add a plan, verses to learn and a theme in one tap
+- **Learn the letters**: Hebrew and Greek alphabets one letter at a time, traced with your finger
+- **Lock my notes**: your fingerprint, face or screen lock before your notes open
+- **Android Auto, a quick settings tile and long-press shortcuts**
+- **Menus in Spanish, German, French, Italian and Vietnamese**
+- **Offline everything**: one tap keeps the pictures and a whole voice on your phone
 
-[What's new](CHANGELOG.md) lists every version.
+## In your browser
 
-- **Book guides**: all 232 books, each with who wrote it, an outline you can tap, verses to know and one thing to look for
-- **The Old Testament in the New**: 274 quotations and 146 echoes, found by comparing the texts word for word
-- **Charts and family trees**: kings, judges, tribes, feasts, Paul's journeys, weights and measures, the Gospels side by side, and seven family trees
-- **Where the copies differ**: the end of Mark, the woman caught in adultery and the other places the oldest manuscripts differ
-- **Every word**: a strip across the whole Bible on each Hebrew and Greek word page, lit where the word is used
-- **Your Bible at a glance**: every chapter as a square, lit as you read it
-- **Learn Hebrew and Greek**: both alphabets, and flashcards for the 120 words each language uses most
-- **Josephus**: his Antiquities, Jewish War, Against Apion and Life, in 32 books numbered as he numbered them, with the translator's notes linked to the Bible passages they name
-- **Share a study**: a reading list or your notes as text, a file, a PDF or a one-line code, and a way to open one someone sent
-- **Find by meaning**: search that finds verses close in meaning to what you type, on your phone
-- **Bibles in other languages**: Spanish, German, French, Italian and Vietnamese, public domain, beside the main text
-- **Pictures like your widget**: a verse shared as a picture comes out in the look you chose for the verse widget
-- **Two panes on a tablet**: a verse's study panel opens beside the chapter on a wide screen
-
-## In the next update
-
-Nineteen things are finished and waiting to be published. The [website](https://branded4life.net/features.html) marks them "Next update", and [What's new](CHANGELOG.md) lists every version.
-
-- **Feasts and seasons**: the coming church and Jewish feasts, with the date, a few plain sentences and readings
-- **Told again**: 30 stories told more than once, in the Bible, in other books and by Josephus, opened beside each other
-- **Browse by kind**: every parable, miracle, prayer, promise and more as one list
-- **Read in the order written**: the timeline's books, oldest first, kept as a reading list
-- **Words you know**: the Hebrew and Greek words you have learned are marked under a verse
-- **Where translations differ**: the words that differ from the main text are highlighted
-- **Reflect**: three questions under a verse, with the answers added to your note
-- **Reading comfort**: an easier typeface (Atkinson Hyperlegible) and line spacing
-- **Find books by meaning**: search suggests books close in meaning to what you type
-- **Ready-made studies**: ten studies on the website, to add with a code
-- **Booklet**: a study as half-size pages to print and fold
-- **57 reading plans**: every Gospel, the letters, the prophets, the books left out, and The Birth, Death and Resurrection of Jesus (Luke, a chapter a day)
-- **Send a plan**: share a reading plan as words, a file or a one-line code, and open one someone sent
-- **New name and icon**: the Branded 4 Life Study Bible, with a tree of life icon
-- **Woodsy**: a rustic look in bark brown and birch cream, with a slab typeface; widgets and shared pictures follow it
-- **Reading focus**: a switch that shows just the words
-- **Atlas in motion**: the Bible's places appearing on a map, in the order they are first named
-- **Verse to learn widget**: a fourth home screen widget for the verse you are learning by heart
-- **Find people, places and words by meaning**: search suggests names and dictionary entries close in meaning
+Open [**branded4life.net/StudyBible**](https://branded4life.net/StudyBible/) on any phone, tablet or computer. Nothing to install and no account needed: your notes, highlights and plans are kept in that browser, and backup files work with the Android app both ways. To keep it on your home screen and read with no connection, use the browser's Install or Add to Home Screen.
 
 ## The books
 
-232 in the download, and you can [browse every one on the website](https://branded4life.net/library.html). Some old books survive in more than one version, and those are listed separately.
+232 in the download, and you can [browse every one on the website](https://branded4life.net/StudyBible/library). Some old books survive in more than one version, and those are listed separately.
 
 | Shelf | Books |
 |---|---:|
@@ -244,7 +219,7 @@ Yes. Reading, the study tools, maps, your notes and your phone's own voice all w
 <details>
 <summary><strong>What about my privacy?</strong></summary>
 <br>
-There are no ads, you don't need an account, and your notes are never sent to me. The app goes online only to look for a new version, which you can turn off, to fetch a voice or pictures you ask for, to play radio and to open links you tap. The <a href="https://branded4life.net/privacy.html">privacy page</a> says what each of those can see.
+There are no ads, you don't need an account, and your notes are never sent to me. The app goes online only to look for a new version, which you can turn off, to fetch a voice or pictures you ask for, to play radio and to open links you tap. The <a href="https://branded4life.net/StudyBible/privacy">privacy page</a> says what each of those can see.
 </details>
 
 <details>
