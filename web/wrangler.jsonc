@@ -63,6 +63,8 @@
       "/StudyBible/recap",
       "/StudyBible/notebook",
       "/StudyBible/radio",
+      "/StudyBible/settings",
+      "/StudyBible/explore",
       "/StudyBible/studies",
       "/StudyBible/mine/*",
       "/StudyBible/plans/*",
@@ -90,6 +92,7 @@
       "/s/*",
       "/StudyBible/sitemap.xml",
       "/robots.txt",
+      "/.well-known/assetlinks.json",
       "/embed/verse",
       "/download/*"
     ]

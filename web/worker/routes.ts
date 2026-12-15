@@ -1,5 +1,5 @@
 // The app's own addresses. Each opens the app's page, which shows the right view.
-const PAGES = ['mine', 'search', 'plans', 'guide', 'prayer', 'feasts', 'light', 'paths', 'memory', 'connections', 'glance', 'maps', 'timeline', 'charts', 'about', 'privacy', 'study', 'kinds', 'compare', 'retold', 'variants', 'quotes', 'guides', 'topics', 'dictionary', 'articles', 'connect', 'learn', 'aramaic', 'library', 'shelf', 'stories', 'prayerbook', 'group', 'sermons', 'journal', 'recap', 'notebook', 'radio', 'packs', 'studies'];
+const PAGES = ['mine', 'search', 'plans', 'guide', 'prayer', 'feasts', 'light', 'paths', 'memory', 'connections', 'glance', 'maps', 'timeline', 'charts', 'about', 'privacy', 'study', 'kinds', 'compare', 'retold', 'variants', 'quotes', 'guides', 'topics', 'dictionary', 'articles', 'connect', 'learn', 'aramaic', 'library', 'shelf', 'stories', 'prayerbook', 'group', 'sermons', 'journal', 'recap', 'notebook', 'radio', 'packs', 'studies', 'settings', 'explore'];
 const NESTED = ['read', 'mine', 'plans', 'paths', 'maps', 'charts', 'kinds', 'compare', 'retold', 'guides', 'topics', 'articles', 'learn', 'aramaic', 'stories', 'prayerbook', 'group', 'sermons', 'journal', 'recap', 'notebook', 'radio', 'shared', 'packs', 'studies'];
 export function isAppPage(path: string): boolean {
   const APP = '/StudyBible/';
