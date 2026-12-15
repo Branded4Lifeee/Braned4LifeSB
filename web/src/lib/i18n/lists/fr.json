@@ -1103,5 +1103,7 @@
  "That way of signing in is not ready yet.": "Ce moyen de connexion n'est pas encore prêt.",
  "Signing in was cancelled.": "La connexion a été annulée.",
  "Signing in did not work. Try again.": "La connexion n'a pas marché. Réessaie.",
- "That account is already used to sign in to another account here.": "Ce compte sert déjà à se connecter à un autre compte ici."
+ "That account is already used to sign in to another account here.": "Ce compte sert déjà à se connecter à un autre compte ici.",
+ "Terms of use": "Conditions d'utilisation",
+ "Plain rules for the site, the app and accounts": "Des règles simples pour le site, l'application et les comptes"
 }
