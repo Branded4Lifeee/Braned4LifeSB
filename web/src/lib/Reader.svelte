@@ -9,6 +9,7 @@
   import MarkBar from './MarkBar.svelte';
   import StudyPanel from './StudyPanel.svelte';
   import { chapterRead } from './plans';
+  import { noteReadingDay } from './streak';
   import { chapterMarks, onChange, markRead, markUnread, isRead, type Mark } from './user/store';
   import { saving } from './user/status.svelte';
   import { onMount } from 'svelte';
@@ -150,6 +151,7 @@
     atEnd = false;
     const t = setTimeout(() => {
       lingered = true;
+      void noteReadingDay();
       maybeRead(at);
     }, 20000);
     return () => clearTimeout(t);
@@ -174,6 +176,7 @@
     if (!shown) return;
     read = !read;
     const { book, chapter } = shown;
+    if (read) void noteReadingDay();
     void saving(read ? markRead(book, chapter).then(() => chapterRead(book, chapter, books).catch(() => {})) : markUnread(book, chapter));
   }
 

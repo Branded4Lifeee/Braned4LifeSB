@@ -1252,5 +1252,14 @@
  "Press Enter for {place}": "Nhấn Enter để tới {place}",
  "Type a book, chapter and verse": "Gõ tên sách, chương và câu",
  "A book, a chapter and a verse": "Một sách, một chương và một câu",
- "Ask next": "Hỏi tiếp"
+ "Ask next": "Hỏi tiếp",
+ "Reading streak": "Chuỗi ngày đọc",
+ "day in a row": "ngày liên tiếp",
+ "days in a row": "ngày liên tiếp",
+ "Today’s reading is done.": "Đã đọc xong hôm nay.",
+ "Read today to keep it going.": "Hãy đọc hôm nay để giữ chuỗi.",
+ "Read today to start a new streak.": "Hãy đọc hôm nay để bắt đầu chuỗi mới.",
+ "Best: {n}": "Cao nhất: {n}",
+ "The last seven days": "Bảy ngày qua",
+ "not read": "chưa đọc"
 }

@@ -296,6 +296,11 @@ class Settings extends ChangeNotifier {
   int get syncLast => _store.getInt('sync.last') ?? 0;
   set syncLast(int value) => _store.setInt('sync.last', value);
 
+  /// Days with reading, as YYYY-MM-DD, oldest first (lib/data/streak.dart).
+  List<String> get readingDays => _store.getStringList('readingDays') ?? const [];
+  set readingDays(List<String> value) =>
+      _save(_store.setStringList('readingDays', value));
+
   /// The prayer journal, as JSON: a list of {id, text, date, answered, note,
   /// at}, the shape the website keeps.
   String get prayers => _store.getString('prayers') ?? '';

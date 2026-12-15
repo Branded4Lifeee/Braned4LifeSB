@@ -674,5 +674,15 @@
  "An AI trained on the Bible, made only for Branded 4 Life.": "Eine KI, auf der Bibel trainiert, nur für Branded 4 Life.",
  "Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.": "Predigtpläne und „Tiefer gehen“ sind für Unterstützer. Fragen an Siege kann weiterhin jeder stellen.",
  "Already a supporter? Sign in to use them.": "Schon Unterstützer? Melde dich an, um sie zu nutzen.",
- "Ask next": "Als Nächstes fragen"
+ "Ask next": "Als Nächstes fragen",
+ "Reading streak": "Leseserie",
+ "day in a row": "Tag in Folge",
+ "days in a row": "Tage in Folge",
+ "Today’s reading is done.": "Die heutige Lesung ist erledigt.",
+ "Read today to keep it going.": "Lies heute, damit sie weitergeht.",
+ "Read today to start a new streak.": "Lies heute, um eine neue Serie zu beginnen.",
+ "Best: {n}": "Bestwert: {n}",
+ "The last seven days": "Die letzten sieben Tage",
+ "read": "gelesen",
+ "not read": "nicht gelesen"
 }

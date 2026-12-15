@@ -674,5 +674,15 @@
  "An AI trained on the Bible, made only for Branded 4 Life.": "Một AI được huấn luyện trên Kinh Thánh, chỉ dành cho Branded 4 Life.",
  "Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.": "Dàn ý bài giảng và “Đi sâu hơn” dành cho người ủng hộ. Mọi người vẫn có thể hỏi Siege.",
  "Already a supporter? Sign in to use them.": "Đã là người ủng hộ? Hãy đăng nhập để dùng.",
- "Ask next": "Hỏi tiếp"
+ "Ask next": "Hỏi tiếp",
+ "Reading streak": "Chuỗi ngày đọc",
+ "day in a row": "ngày liên tiếp",
+ "days in a row": "ngày liên tiếp",
+ "Today’s reading is done.": "Đã đọc xong hôm nay.",
+ "Read today to keep it going.": "Hãy đọc hôm nay để giữ chuỗi.",
+ "Read today to start a new streak.": "Hãy đọc hôm nay để bắt đầu chuỗi mới.",
+ "Best: {n}": "Cao nhất: {n}",
+ "The last seven days": "Bảy ngày qua",
+ "read": "đã đọc",
+ "not read": "chưa đọc"
 }

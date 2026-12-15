@@ -1,5 +1,6 @@
 import '../settings.dart';
 import 'bible_repository.dart';
+import 'streak.dart';
 import 'user_data.dart';
 
 /// Notes that a chapter has been read, and ticks any day of a followed plan
@@ -13,6 +14,7 @@ void markChapterRead(
   DateTime? now,
 }) {
   userData.markRead(book, chapter, at: now);
+  noteReadingDay(settings, now: now);
   final read = userData.chaptersRead();
   for (final plan in settings.followed) {
     final since = settings.planStart(plan.key);

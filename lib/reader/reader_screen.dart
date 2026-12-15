@@ -13,6 +13,7 @@ import '../compare/compare_screen.dart';
 import '../data/bible_repository.dart';
 import '../data/layout.dart';
 import '../data/progress.dart';
+import '../data/streak.dart';
 import '../data/user_data.dart';
 import '../lists/lists_screen.dart';
 import '../marks_screen.dart';
@@ -139,6 +140,7 @@ class ReaderScreenState extends State<ReaderScreen> {
         Duration(seconds: (size ~/ 60).clamp(glance + 1, 60) - glance),
         () {
           _lingered = true;
+          noteReadingDay(widget.settings);
           _noteIfRead();
         },
       );

@@ -11,6 +11,7 @@ import '../data/backup_actions.dart';
 import '../data/bible_repository.dart';
 import '../data/calendar.dart';
 import '../data/reading_plan.dart';
+import '../data/streak.dart';
 import '../data/user_data.dart';
 import '../device/device.dart';
 import '../home_widgets/home_widgets.dart';
@@ -27,6 +28,7 @@ import '../study/paths_content.dart';
 import '../study/paths_screen.dart';
 import '../tour/tour_target.dart';
 import 'daily_light_screen.dart';
+import 'streak_card.dart';
 import '../ui/gallery.dart';
 import '../update/update_views.dart';
 import '../update/updates.dart';
@@ -462,6 +464,11 @@ class TodayScreen extends StatelessWidget {
           onTap: () => showUpdate(context, updates!, update),
         ),
       );
+    }
+
+    final streak = streakOf(readingDays(settings, userData), time);
+    if (streak.current > 0 || streak.best > 0) {
+      rows.add(StreakCard(streak: streak, now: time));
     }
 
     rows.add(_verseOfDay(context, day));

@@ -21,8 +21,8 @@ Status: todo, doing, done (with commit), blocked (with why).
 | # | Feature | Status | Notes |
 |---|---------|--------|-------|
 | 1 | Follow-up chips (tap-to-ask next questions under Siege answers) | done | notes/SIEGE.md "Follow-up chips". App part reaches phones only with the next release. | |
-| 2 | Reading streaks | doing | |
-| 3 | Prayer list and answered archive | todo | Journal with `answered` exists (lib/prayer/prayer_journal_screen.dart, web/src/lib/PrayerJournal.svelte) |
+| 2 | Reading streaks | done | Logic web/src/lib/streak.ts and lib/data/streak.dart (same rules, tested both sides); cards web/src/lib/Streak.svelte (Today, under the reading) and lib/today/streak_card.dart (Today, first row). A day counts after ~20 s on a chapter, marking a chapter or plan day read; the days chapters were first read count too. Reading days are kept on the device only (web kv 'readingDays', app Settings.readingDays); add them to backup and sync in step 20. | |
+| 3 | Prayer list and answered archive | doing | Journal with `answered` exists (lib/prayer/prayer_journal_screen.dart, web/src/lib/PrayerJournal.svelte) |
 | 4 | Yearly recap | todo | Exists: web/src/lib/Recap.svelte, lib/mine/your_year_screen.dart; make it a cinematic year in review |
 | 5 | Memory verse trainer | todo | Exists: lib/memory/memory_screen.dart, web/src/lib/Memory.svelte |
 | 6 | Sermon notes editor | todo | Exists: lib/study/sermons_screen.dart, web/src/lib/Sermons.svelte |
@@ -43,7 +43,7 @@ Status: todo, doing, done (with commit), blocked (with why).
 | 21 | Animated map | todo | Owner said "Astra" is GPT Astra 6.3 (another AI); we cannot run it, so build the map in our own code; owner may send visuals made there. Atlas in motion exists in the app (lib/study/atlas_screen.dart) |
 
 ## Current step
-Doing 2, reading streaks: days in a row with reading, shown on Today and You (website and app), with a best streak.
+Doing 3, prayer list and answered archive: an "Answered" archive view with dates and how God answered, a count, and a moment when a prayer is marked answered (website and app).
 
 ## Open questions for the owner
 - Which donation service?

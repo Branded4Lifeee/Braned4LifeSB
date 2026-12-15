@@ -1252,5 +1252,14 @@
  "Press Enter for {place}": "Eingabetaste für {place}",
  "Type a book, chapter and verse": "Gib Buch, Kapitel und Vers ein",
  "A book, a chapter and a verse": "Ein Buch, ein Kapitel und ein Vers",
- "Ask next": "Als Nächstes fragen"
+ "Ask next": "Als Nächstes fragen",
+ "Reading streak": "Leseserie",
+ "day in a row": "Tag in Folge",
+ "days in a row": "Tage in Folge",
+ "Today’s reading is done.": "Die heutige Lesung ist erledigt.",
+ "Read today to keep it going.": "Lies heute, damit sie weitergeht.",
+ "Read today to start a new streak.": "Lies heute, um eine neue Serie zu beginnen.",
+ "Best: {n}": "Bestwert: {n}",
+ "The last seven days": "Die letzten sieben Tage",
+ "not read": "nicht gelesen"
 }

@@ -11,6 +11,8 @@
   import { onChange, memories } from './user/store';
   import { saving } from './user/status.svelte';
   import BackupNudge from './BackupNudge.svelte';
+  import Streak from './Streak.svelte';
+  import { noteReadingDay } from './streak';
   import { allFeasts, upcomingFeasts, feastDate, daysUntil, todayCount, type FeastDay } from './feasts';
   import { studyPaths, findPath, progress, activePath, pathSteps } from './paths';
   import { lectionary, churchDay, appointment, officeSummary, eveningAt } from './prayer';
@@ -189,6 +191,7 @@
   function markDay() {
     if (!today) return;
     const { plan, day } = today;
+    void noteReadingDay();
     void saving(setActive(plan.key).then(() => setDayRead(plan.key, day, true)));
   }
 
@@ -270,6 +273,8 @@
     {/if}
     {#if pictured && art}<p class="pictured">{t('Pictured: {title}', { title: art.title })}</p>{/if}
   </section>
+
+  <Streak />
 
   {#if inGroup}
     <button class="group" onclick={openTogether}>
