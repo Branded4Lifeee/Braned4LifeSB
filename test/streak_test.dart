@@ -24,4 +24,8 @@ void main() {
     expect(streakOf({'2026-11-30', '2026-12-01'}, DateTime(2026, 12, 1)).current, 2);
     expect(dayKey(DateTime(2026, 1, 5)), '2026-01-05');
   });
+
+  test('the best run counts only days inside the year', () {
+    expect(bestRunIn({'2025-12-30', '2025-12-31', '2026-01-01', '2026-01-02', '2026-05-01'}, 2026), 2);
+  });
 }

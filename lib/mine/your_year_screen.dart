@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 
 import '../data/bible_repository.dart';
+import '../data/streak.dart';
 import '../data/user_data.dart';
 import '../device/device.dart';
 import '../i18n/i18n.dart';
@@ -8,6 +9,7 @@ import '../prayer/prayer_journal_screen.dart';
 import '../settings.dart';
 import '../study/sermons_screen.dart';
 import '../ui/gallery.dart';
+import 'year_story.dart';
 
 const _months = [
   'January',
@@ -181,6 +183,24 @@ class _YourYearScreenState extends State<YourYearScreen> {
             )
           else ...[
             const SizedBox(height: 16),
+            _PlayYear(
+              year: year,
+              onPlay: () => Navigator.of(context).push(
+                PageRouteBuilder<void>(
+                  transitionDuration: const Duration(milliseconds: 320),
+                  pageBuilder: (_, _, _) => YearStory(
+                    slides: _slides(y),
+                    picture: _picture(y),
+                    device: device,
+                  ),
+                  transitionsBuilder: (_, a, _, child) => FadeTransition(
+                    opacity: CurvedAnimation(parent: a, curve: Curves.easeOut),
+                    child: child,
+                  ),
+                ),
+              ),
+            ),
+            const SizedBox(height: 16),
             Text(
               '${y.chapters}',
               style: theme.textTheme.displayLarge?.copyWith(
@@ -337,6 +357,189 @@ class _YourYearScreenState extends State<YourYearScreen> {
             ),
           ),
         ],
+      ),
+    );
+  }
+
+  int _run(int year) => bestRunIn(readingDays(widget.settings, widget.userData), year);
+
+  List<(String, int)> _topBooks(YearInBible y) =>
+      (y.byBook.entries.toList()..sort((a, b) => b.value.compareTo(a.value)))
+          .take(3)
+          .map((e) => (widget.repository.book(e.key).name, e.value))
+          .toList();
+
+  List<StorySlide> _slides(YearInBible y) {
+    final run = _run(y.year);
+    final top = _topBooks(y);
+    final days = y.days.length;
+    return [
+      StorySlide(eyebrow: 'Your ${y.year}', line: 'A year in the Bible', sub: 'Tap to go on. Hold to pause.'),
+      StorySlide(eyebrow: 'Chapters read', number: y.chapters, line: 'chapters read, on $days ${days == 1 ? 'day' : 'days'}'),
+      if (run > 1) StorySlide(eyebrow: 'Your longest streak', number: run, line: 'days in a row with the Bible open'),
+      StorySlide(
+        eyebrow: 'Your busiest month',
+        word: _months[y.busiest],
+        line: '${y.perMonth[y.busiest]} chapters that month',
+        bars: y.perMonth,
+        best: y.busiest,
+      ),
+      if (top.isNotEmpty)
+        StorySlide(
+          eyebrow: 'Where you spent the most time',
+          word: top.first.$1,
+          line: '${top.first.$2} chapters',
+          list: [for (final (name, n) in top.skip(1)) '$name ($n)'],
+        ),
+      if (y.finished.isNotEmpty)
+        StorySlide(
+          eyebrow: 'Books finished',
+          number: y.finished.length,
+          line: y.finished.length == 1 ? 'book read from start to end' : 'books read from start to end',
+          list: y.finished.take(6).toList(),
+        ),
+      if (y.notes + y.highlights > 0)
+        StorySlide(
+          eyebrow: 'What you marked',
+          number: y.notes + y.highlights,
+          line: 'notes and highlights',
+          sub: [
+            if (y.notes > 0) '${y.notes} verse ${y.notes == 1 ? 'note' : 'notes'}',
+            if (y.highlights > 0) '${y.highlights} ${y.highlights == 1 ? 'verse' : 'verses'} highlighted',
+          ].join(' · '),
+        ),
+      if (y.answered > 0)
+        StorySlide(
+          eyebrow: 'Answered prayers',
+          number: y.answered,
+          line: y.answered == 1 ? 'prayer answered' : 'prayers answered',
+          quote: y.answeredPrayers.last.text,
+          quoteSub: 'Answered ${y.answeredPrayers.last.answered}',
+        ),
+      if (y.sermons > 0)
+        StorySlide(eyebrow: 'Sermon notes', number: y.sermons, line: 'sets of sermon notes kept'),
+      StorySlide(
+        eyebrow: 'Your ${y.year}',
+        line: 'Your word is a lamp to my feet and a light to my path.',
+        sub: 'Psalm 119:105',
+        end: true,
+      ),
+    ];
+  }
+
+  YearPicture _picture(YearInBible y) {
+    final run = _run(y.year);
+    final top = _topBooks(y);
+    return (
+      year: y.year,
+      chapters: y.chapters,
+      days: y.days.length,
+      rows: [
+        if (run > 1) ('$run', 'days in a row, my longest streak'),
+        if (y.finished.isNotEmpty)
+          ('${y.finished.length}', y.finished.length == 1 ? 'book read from start to end' : 'books read from start to end'),
+        if (top.isNotEmpty) ('★', 'Most time in ${top.first.$1}'),
+        if (y.answered > 0) ('${y.answered}', y.answered == 1 ? 'prayer answered' : 'prayers answered'),
+        if (y.notes + y.highlights > 0) ('${y.notes + y.highlights}', 'notes and highlights'),
+      ],
+    );
+  }
+}
+
+/// The way into the year as a story: a glowing card with a pulsing play mark.
+class _PlayYear extends StatefulWidget {
+  const _PlayYear({required this.year, required this.onPlay});
+
+  final int year;
+  final VoidCallback onPlay;
+
+  @override
+  State<_PlayYear> createState() => _PlayYearState();
+}
+
+class _PlayYearState extends State<_PlayYear> with SingleTickerProviderStateMixin {
+  late final _pulse = AnimationController(vsync: this, duration: const Duration(milliseconds: 2400));
+
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final still = (MediaQuery.maybeDisableAnimationsOf(context) ?? false) ||
+        const bool.fromEnvironment('FLUTTER_TEST');
+    if (!still && !_pulse.isAnimating) _pulse.repeat();
+  }
+
+  @override
+  void dispose() {
+    _pulse.dispose();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final gold = theme.colorScheme.primary;
+    const fire = Color(0xFFFF7A2F);
+    return Material(
+      color: Colors.transparent,
+      child: Ink(
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(22),
+          border: Border.all(color: gold.withValues(alpha: 0.6)),
+          gradient: RadialGradient(
+            center: Alignment.bottomLeft,
+            radius: 2,
+            colors: [fire.withValues(alpha: 0.32), theme.colorScheme.surfaceContainer],
+            stops: const [0, 0.6],
+          ),
+          boxShadow: [BoxShadow(color: fire.withValues(alpha: 0.35), blurRadius: 50, spreadRadius: -24, offset: const Offset(0, 20))],
+        ),
+        child: InkWell(
+          borderRadius: BorderRadius.circular(22),
+          onTap: widget.onPlay,
+          child: Padding(
+            padding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
+            child: Row(
+              children: [
+                AnimatedBuilder(
+                  animation: _pulse,
+                  builder: (context, child) {
+                    final v = Curves.easeOutQuint.transform((_pulse.value / 0.7).clamp(0.0, 1.0));
+                    return Container(
+                      width: 56,
+                      height: 56,
+                      decoration: BoxDecoration(
+                        shape: BoxShape.circle,
+                        color: gold,
+                        boxShadow: [
+                          BoxShadow(color: gold.withValues(alpha: 0.6 * (1 - v)), spreadRadius: 18 * v),
+                        ],
+                      ),
+                      child: child,
+                    );
+                  },
+                  child: Icon(Icons.play_arrow_rounded, size: 30, color: theme.colorScheme.onPrimary),
+                ),
+                const SizedBox(width: 16),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        'Play your ${widget.year}',
+                        style: theme.textTheme.titleLarge?.copyWith(fontFamily: 'Spectral', fontWeight: FontWeight.w600),
+                      ),
+                      const SizedBox(height: 2),
+                      Text(
+                        'Your year as a story, with a picture to share at the end.',
+                        style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
       ),
     );
   }

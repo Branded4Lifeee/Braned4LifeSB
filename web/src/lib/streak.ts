@@ -59,3 +59,9 @@ export function streakOf(days: Set<string>, now = new Date()): Streak {
   const week = Array.from({ length: 7 }, (_, i) => days.has(shift(today, i - 6)));
   return { current, best: Math.max(best, current), readToday, week };
 }
+
+/** The longest run of days in a row within one year. */
+export function bestRunIn(days: Set<string>, year: number): number {
+  const inYear = new Set([...days].filter((d) => d.startsWith(`${year}-`)));
+  return streakOf(inYear, new Date(year, 0, 1)).best;
+}

@@ -72,3 +72,9 @@ Streak streakOf(Set<String> days, DateTime now) {
     week: [for (var i = 0; i < 7; i++) days.contains(_shift(today, i - 6))],
   );
 }
+
+/// The longest run of days in a row within one year.
+int bestRunIn(Set<String> days, int year) => streakOf(
+  {for (final d in days) if (d.startsWith('$year-')) d},
+  DateTime(year),
+).best;

@@ -21,3 +21,10 @@ describe('streakOf', () => {
     expect(dayOf(new Date(2026, 0, 5))).toBe('2026-01-05');
   });
 });
+
+import { bestRunIn } from '../src/lib/streak';
+describe('bestRunIn', () => {
+  it('counts only days inside the year', () => {
+    expect(bestRunIn(new Set(['2025-12-30', '2025-12-31', '2026-01-01', '2026-01-02', '2026-05-01']), 2026)).toBe(2);
+  });
+});

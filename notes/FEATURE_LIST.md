@@ -23,8 +23,8 @@ Status: todo, doing, done (with commit), blocked (with why).
 | 1 | Follow-up chips (tap-to-ask next questions under Siege answers) | done | notes/SIEGE.md "Follow-up chips". App part reaches phones only with the next release. | |
 | 2 | Reading streaks | done | Logic web/src/lib/streak.ts and lib/data/streak.dart (same rules, tested both sides); cards web/src/lib/Streak.svelte (Today, under the reading) and lib/today/streak_card.dart (Today, first row). A day counts after ~20 s on a chapter, marking a chapter or plan day read; the days chapters were first read count too. Reading days are kept on the device only (web kv 'readingDays', app Settings.readingDays); add them to backup and sync in step 20. | |
 | 3 | Prayer list and answered archive | done | Tally (answered, waiting, this year, longest wait), "Praying for N days", answered archive by month with "Answered after N days", a moment of thanks on marking answered, and "Pray through the list" (one prayer at a time, dark candlelit page). Web: PrayerJournal.svelte + prayers.ts; app: prayer_journal_screen.dart + pray_through_screen.dart (app journal strings are plain English, as before). |
-| 4 | Yearly recap | doing | Exists: web/src/lib/Recap.svelte, lib/mine/your_year_screen.dart; make it a cinematic year in review |
-| 5 | Memory verse trainer | todo | Exists: lib/memory/memory_screen.dart, web/src/lib/Memory.svelte |
+| 4 | Yearly recap | done | "Play your year": a full-screen story (progress bars, tap/hold, count-up numbers, busiest-month chart, top book, books finished, marks, answered prayer, closing verse) and a 1080x1350 share picture. Web: RecapStory.svelte + Recap.svelte; app: lib/mine/year_story.dart + your_year_screen.dart. Old page stays below the play card. | Exists: web/src/lib/Recap.svelte, lib/mine/your_year_screen.dart; make it a cinematic year in review |
+| 5 | Memory verse trainer | doing | Exists: lib/memory/memory_screen.dart, web/src/lib/Memory.svelte |
 | 6 | Sermon notes editor | todo | Exists: lib/study/sermons_screen.dart, web/src/lib/Sermons.svelte |
 | 7 | Sharable sermons | todo | Share store: web/worker/shares.ts |
 | 8 | Daily devotionals (our own, ODB link only) | todo | |
@@ -34,7 +34,7 @@ Status: todo, doing, done (with commit), blocked (with why).
 | 12 | Small group guide generator | todo | Siege sermon planner already has a "small group" audience |
 | 13 | Accessibility mode (dyslexic, screen reader) | todo | Atkinson Hyperlegible already in assets/fonts |
 | 14 | Verse art studio | todo | Exists: lib/study/verse_picture.dart |
-| 15 | Donations built in | blocked | Asked owner which service (Ko-fi, Stripe, PayPal); donors could auto-unlock Siege (web/worker/siege/access.ts) |
+| 15 | Donations built in | todo | Owner chose Ko-fi (2026-12-15). Plan: Ko-fi webhook to the Worker, verified with the Ko-fi verification token (a secret the owner adds), auto-unlocks Siege for the donor's email (web/worker/siege/access.ts). Need the owner's Ko-fi page link. |
 | 16 | Kids mode | todo | |
 | 17 | Church mode | todo | Presenter exists (web/src/lib/Presenter.svelte, lib/study/sermon_presenter.dart) |
 | 18 | Public study | todo | |
@@ -43,7 +43,9 @@ Status: todo, doing, done (with commit), blocked (with why).
 | 21 | Animated map | todo | Owner said "Astra" is GPT Astra 6.3 (another AI); we cannot run it, so build the map in our own code; owner may send visuals made there. Atlas in motion exists in the app (lib/study/atlas_screen.dart) |
 
 ## Current step
-Doing 4, yearly recap: turn "Your year" (web/src/lib/Recap.svelte, lib/mine/your_year_screen.dart) into a cinematic year in review, a story of full-screen cards (chapters, days, streak, top book, highlights, prayers answered, sermons) with a share card.
+Doing 5, memory verse trainer: Memory.svelte / lib/memory/memory_screen.dart already have gaps and review boxes; add levels (read, gaps, first letters, type it all), a daily review session and progress (website and app).
+
+## Pushing
+The Android build thread asked (2026-12-15) to batch pushes about 20 minutes apart: Build cancels in-progress runs on each push to main, so frequent pushes stop the APK being built. Commit locally and push in batches.
 
 ## Open questions for the owner
-- Which donation service?
