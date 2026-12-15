@@ -32,3 +32,10 @@ The Website workflow loads it into a D1 database named `branded-4-life-bible-<fi
 - Limits: signed out 3 questions a day, signed in 10. The whole site stops at 9,500 of the 10,000 free neurons a day; signed-out questions stop at 85% of that. Counts are in D1 (`siege_use`, `siege_day`, migration 0005); questions themselves are not stored.
 - Page: `web/src/lib/siege/` (`Siege.svelte` panel, `answer.ts` turns tokens into chips, never HTML). Conversations stay in the browser (`b4l.siege`).
 - Owner step: if the deploy fails on the AI binding, add **Workers AI: Read** (and Edit) to the Cloudflare API token, then re-run the workflow.
+
+## Step 3: sermon plans
+
+- `POST /api/siege/sermon` (signed in only, 3 a day): topic and/or main passage, who will hear it, minutes. Siege studies first (passage, notes, cross-references, original words), then writes a plan with fixed sections: title and big idea, introduction, context, two to four points (text, meaning, supporting passage, illustration to adapt, application), gospel, conclusion, closing prayer, small-group questions, notes for the preacher.
+- Model: the paid service when its secrets are set and this month's spend is under the cap (`worker/siege/paid.ts`), otherwise the free models (the deeper one, then the everyday one). If the paid service fails or declines, the free models take over.
+- Secrets (GitHub > Settings > Secrets and variables > Actions; web.yml passes them to the Worker): `SIEGE_API_URL` (the service's messages endpoint), `SIEGE_API_KEY`, `SIEGE_API_HEADERS` (JSON of any other headers the service needs), `SIEGE_MODEL_SERMON`, `SIEGE_PRICE_SERMON` ("in,out" dollars per million tokens), `SIEGE_MONTHLY_CENTS` (cap; default 1000). Optional richer plans: `SIEGE_MODEL_SERMON_RICH` and `SIEGE_PRICE_SERMON_RICH`; when set, the planner offers a "Richer plan" box. Spend is counted per day in `siege_day.cents`.
+- Page: "Plan a sermon" in the Siege panel (`SermonPlanner.svelte`). "Save to sermon notes" saves it as an ordinary sermon note (plain text, verses written as references), so backups and sync carry it.

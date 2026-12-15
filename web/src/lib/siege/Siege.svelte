@@ -9,17 +9,16 @@
   import UrgentHelp from '../UrgentHelp.svelte';
   import { siege, ask, retry, newConversation, deleteConversation, deleteAll, saveSettings, TRADITION_NAMES, type Said } from './siege.svelte';
   import { blocks, plainText, parseToken } from './answer';
-  import Verse from './Verse.svelte';
-  import Word from './Word.svelte';
+  import Answer from './Answer.svelte';
+  import SermonPlanner from './SermonPlanner.svelte';
 
-  let { books, country = null, go }: { books: Book[]; country?: string | null; go: (p: Place) => void } = $props();
+  let { books, country = null, go, openAccount, openSermon }: { books: Book[]; country?: string | null; go: (p: Place) => void; openAccount: () => void; openSermon: (id: string) => void } = $props();
 
-  let view: 'chat' | 'history' | 'settings' = $state('chat');
+  let view: 'chat' | 'history' | 'settings' | 'sermon' = $state('chat');
   let draft = $state('');
   let list: HTMLElement | undefined = $state();
   let input: HTMLTextAreaElement | undefined = $state();
   let copied: number | null = $state(null);
-  let openRef: string | null = $state(null);
 
   const byCode = $derived(new Map(books.map((b) => [b.code, b])));
   const conversation = $derived(siege.conversations.find((c) => c.id === siege.current) ?? null);
@@ -107,9 +106,12 @@
       <button class="tool" onclick={() => (siege.open = false)} aria-label={t('Close')}>×</button>
     </header>
 
-    {#if view === 'history'}
+    {#if view === 'sermon'}
+      <SermonPlanner {nameOf} {byCode} open={openInReader} {openAccount} {openSermon} close={() => (siege.open = false)} />
+    {:else if view === 'history'}
       <div class="scroll">
         <button class="newchat" onclick={() => { newConversation(); view = 'chat'; }}>{t('New conversation')}</button>
+        <button class="newchat" onclick={() => (view = 'sermon')}>{t('Plan a sermon')}</button>
         {#if siege.conversations.length}
           <ul class="history">
             {#each siege.conversations as c (c.id)}
@@ -157,6 +159,10 @@
             <div class="starters">
               {#each starters as s}<button onclick={() => send(s)}>{s}</button>{/each}
             </div>
+            <button class="plan" onclick={() => (view = 'sermon')}>
+              <strong>{t('Plan a sermon')}</strong>
+              <span>{t('Siege studies the passage and drafts a full plan you can save to your sermon notes.')}</span>
+            </button>
           </div>
         {:else}
           {#each conversation.said as s, i (s.at + s.role)}
@@ -165,20 +171,7 @@
             {:else}
               {#if s.crisis}<UrgentHelp {country} />{/if}
               <article class="answer">
-                {#each blocks(s.content) as b}
-                  {#if b.kind === 'quote'}
-                    <Verse ref={b.ref} name={nameOf(b.ref)} {byCode} quote open={() => openInReader(b.ref)} />
-                  {:else}
-                    <svelte:element this={b.kind === 'h' ? 'h3' : 'p'} class:li={b.kind === 'li'}>
-                      {#each b.parts as p}
-                        {#if p.t === 'text'}{#if p.b}<strong>{p.s}</strong>{:else if p.i}<em>{p.s}</em>{:else}{p.s}{/if}{:else if p.t === 'ref'}<button class="chip" aria-expanded={openRef === `${i}:${p.ref}`} onclick={() => (openRef = openRef === `${i}:${p.ref}` ? null : `${i}:${p.ref}`)}>{nameOf(p.ref)}</button>{:else}<Word strong={p.strong} />{/if}
-                      {/each}
-                    </svelte:element>
-                    {#each b.parts as p}
-                      {#if p.t === 'ref' && openRef === `${i}:${p.ref}`}<Verse ref={p.ref} name={nameOf(p.ref)} {byCode} open={() => openInReader(p.ref)} />{/if}
-                    {/each}
-                  {/if}
-                {/each}
+                <Answer text={s.content} {nameOf} {byCode} open={openInReader} />
                 {#if s.credits?.length}<p class="credits">{s.credits.join(' · ')}</p>{/if}
                 <div class="after">
                   <button onclick={() => copy(s, i)}>{copied === i ? t('Copied') : t('Copy')}</button>
@@ -260,15 +253,14 @@
   .starters { display: flex; flex-direction: column; gap: var(--space-2); margin-top: var(--space-3); }
   .starters button { text-align: left; min-height: 44px; padding: var(--space-2) var(--space-4); border-radius: var(--radius); border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 60%, transparent); color: var(--text); font: inherit; cursor: pointer; }
   .starters button:hover { border-color: var(--accent); }
+  .plan { display: grid; gap: 4px; margin-top: var(--space-4); padding: var(--space-3) var(--space-4); text-align: left; border-radius: var(--radius); border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); background: color-mix(in srgb, var(--accent) 10%, transparent); color: var(--text); font: inherit; cursor: pointer; }
+  .plan strong { color: var(--accent); }
+  .plan span { color: var(--muted); font-size: 0.9rem; }
   .me { align-self: flex-end; max-width: 85%; margin: 0; padding: var(--space-2) var(--space-3); border-radius: 16px 16px 4px 16px; background: color-mix(in srgb, var(--accent) 22%, var(--surface)); white-space: pre-wrap; }
   .answer { font-family: var(--reading-font); font-size: 1.02rem; line-height: 1.65; }
-  .answer p { margin: 0 0 0.7em; }
-  .answer p.li { padding-left: 1.1em; position: relative; }
-  .answer p.li::before { content: ''; position: absolute; left: 0.25em; top: 0.75em; width: 5px; height: 5px; border-radius: 50%; background: var(--accent); }
-  .answer h3 { font-family: var(--ui-font); font-size: 0.95rem; margin: 0.8em 0 0.3em; }
   .partial { opacity: 0.85; }
+  .partial p { margin: 0 0 0.7em; }
   .chip { display: inline; padding: 0 0.45em; margin: 0 0.05em; border-radius: 999px; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); background: color-mix(in srgb, var(--accent) 12%, transparent); color: var(--accent); font-family: var(--ui-font); font-size: 0.85em; line-height: 1.5; white-space: nowrap; cursor: pointer; }
-  button.chip:hover, button.chip[aria-expanded='true'] { background: color-mix(in srgb, var(--accent) 25%, transparent); }
   .credits { font-family: var(--ui-font); font-size: 0.78rem; color: var(--muted); }
   .after { display: flex; gap: var(--space-2); }
   .after button { min-height: 36px; padding: 0 var(--space-3); border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--muted); font: inherit; font-family: var(--ui-font); font-size: 0.85rem; cursor: pointer; }
