@@ -23,6 +23,7 @@
   import { status } from './lib/user/status.svelte';
   import { startAutoFile } from './lib/user/autofile.svelte';
   import { startSync } from './lib/user/sync.svelte';
+  import { loadAccount } from './lib/user/account.svelte';
   import { t as tr, msg } from './lib/i18n/index.svelte';
 
   persistSettings();
@@ -41,7 +42,8 @@
   const incoming = sent.startsWith('gecko-study:') ? sent : /^s=[a-z0-9]{10}$/.test(sent) ? `/s/${sent.slice(2)}` : '';
   // A sync link from another device: /mine#sync=CODE. The code stays after #, so it is never sent to the server.
   const syncCode = sent.startsWith('sync=') ? sent.slice(5) : '';
-  if (incoming || syncCode) history.replaceState(null, '', at('settings'));
+  if (incoming) history.replaceState(null, '', at('settings'));
+  if (syncCode) history.replaceState(null, '', at('settings/account'));
   type View = 'today' | 'read' | 'search' | 'mine' | 'plans' | 'guide' | 'prayer' | 'feasts' | 'light' | 'paths' | 'memory' | 'connections' | 'glance' | 'maps' | 'timeline' | 'charts' | 'about' | 'privacy' | 'study' | 'kinds' | 'compare' | 'retold' | 'variants' | 'quotes' | 'guides' | 'topics' | 'dictionary' | 'articles' | 'connect' | 'learn' | 'aramaic' | 'library' | 'shelf' | 'stories' | 'prayerbook' | 'group' | 'sermons' | 'journal' | 'recap' | 'notebook' | 'radio' | 'shared' | 'explore' | 'settings' | 'packs' | 'studies';
   function viewAt(path: string): View {
     const p = local(path);
@@ -58,7 +60,7 @@
   let pathRoute = $state(pathAt(location.pathname));
   /** The item open in a view that has one: a place on the map, a chart. */
   const subAt = (path: string) => {
-    const m = /^\/(?:explore|maps|charts|kinds|compare|retold|guides|topics|articles|learn|aramaic|stories|prayerbook|group|sermons|shared|packs|studies)\/([^/]+)/.exec(local(path))?.[1];
+    const m = /^\/(?:settings|explore|maps|charts|kinds|compare|retold|guides|topics|articles|learn|aramaic|stories|prayerbook|group|sermons|shared|packs|studies)\/([^/]+)/.exec(local(path))?.[1];
     return m ? decodeURIComponent(m) : null;
   };
   let subKey: string | null = $state(subAt(location.pathname));
@@ -82,6 +84,8 @@
   void snapshot().catch(() => {});
   void startAutoFile();
   void startSync().catch(() => {});
+  // Asks who is signed in only if this browser signed in before.
+  void loadAccount();
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) void snapshot().catch(() => {});
   });
@@ -241,7 +245,7 @@
     </div>
   {:else if books.length}
     {#if view === 'mine' || view === 'settings'}
-      <Mine part={view === 'settings' ? 'settings' : 'yours'} {books} go={(p) => go(p, 'pick')} {incoming} {syncCode} openMemory={() => show('memory')} openPaths={() => openPath(null)} openPlans={() => openPlan(null)} openView={(v) => (v === 'studies' ? openSub('studies', null) : show(v))} />
+      <Mine part={view === 'settings' ? 'settings' : 'yours'} sub={view === 'settings' ? subKey : null} openSettings={(k) => openSub('settings', k)} {books} go={(p) => go(p, 'pick')} {incoming} {syncCode} openMemory={() => show('memory')} openPaths={() => openPath(null)} openPlans={() => openPlan(null)} openView={(v) => (v === 'studies' ? openSub('studies', null) : show(v))} />
     {:else if view === 'explore' || view === 'study'}
       <Explore {country} {held} opened={view === 'study' ? 'study' : subKey} onopen={(k) => openSub('explore', k)} open={(v, k) => (v === 'paths' ? openPath(null) : v === 'plans' ? openPlan(null) : k ? openSub(v as View, k) : show(v as View))} />
     {:else if view === 'today'}

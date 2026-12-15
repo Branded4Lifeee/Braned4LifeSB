@@ -15,6 +15,9 @@ export interface AccountInfo {
   sessions: { id: string; label: string; created: number; seen: number; current: boolean }[];
 }
 
+/** The colours of the circle behind an account's initial. */
+export const COLOURS = ['#c8a24a', '#7fa7c9', '#9cc08a', '#d48a7b', '#b49bd1', '#e0b872', '#7cc4b8', '#c98fae'];
+
 /** Remembers only that this browser signed in, so the next visit asks the server. */
 const FLAG = 'b4l.account';
 

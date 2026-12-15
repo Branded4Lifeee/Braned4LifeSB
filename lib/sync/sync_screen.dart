@@ -108,7 +108,7 @@ class _SyncScreenState extends State<SyncScreen> {
 
   @override
   Widget build(BuildContext context) => GalleryScaffold(
-    title: t('Sync between devices'),
+    title: t('Sync with a code'),
     plain: true,
     body: ListenableBuilder(
       listenable: sync,
@@ -120,7 +120,7 @@ class _SyncScreenState extends State<SyncScreen> {
           children: [
             Text(
               t(
-                'Keep your notes, highlights, lists, plans, sermon notes and prayers the same on this phone, other phones and the website. No account is needed. Everything is locked on the device with your sync code before it is sent, so nobody else can read it, not even the server that keeps it.',
+                'Keep your notes, highlights, lists, plans, sermon notes and prayers the same on this phone, other phones and the website by sharing a code between them. Everything is locked on the device with your sync code before it is sent, so nobody else can read it, not even the server that keeps it.',
               ),
               style: theme.textTheme.bodyMedium,
             ),

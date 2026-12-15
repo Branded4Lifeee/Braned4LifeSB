@@ -245,13 +245,20 @@ class Settings extends ChangeNotifier {
   // Sync between devices (lib/sync). These are written without telling
   // listeners, so that keeping track of a sync does not start another.
 
-  /// The sync code, or empty when sync is off.
   /// The optional account's session (lib/account/). Kept only on this phone.
   String get accountToken => _store.getString('account.token') ?? '';
   set accountToken(String value) => value.isEmpty
       ? _store.remove('account.token')
       : _store.setString('account.token', value);
 
+  /// The signed-in account's name, offered for group plans and reading with
+  /// a friend; empty when signed out.
+  String get accountName => _store.getString('account.name') ?? '';
+  set accountName(String value) => value.isEmpty
+      ? _store.remove('account.name')
+      : _store.setString('account.name', value);
+
+  /// The sync code, or empty when sync is off.
   String get syncCode => _store.getString('sync.code') ?? '';
   set syncCode(String value) => _store.setString('sync.code', value);
 
