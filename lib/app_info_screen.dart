@@ -7,7 +7,7 @@ import 'ui/gallery.dart';
 import 'update/update_views.dart';
 import 'update/updates.dart';
 
-const sourceAddress = 'https://github.com/Branded4Lifeee/B4LStudyBible';
+const sourceAddress = 'https://github.com/Branded4Lifeee/Braned4LifeSB';
 
 /// Keep both in step with the version in pubspec.yaml.
 const appVersion = '1.7.1';

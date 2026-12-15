@@ -2,7 +2,7 @@
 
 A checklist to send to anyone trying the app. It takes about half an hour. Tick what works, and for anything that doesn't, say what you did, what happened, your phone's name and your Android version.
 
-Install: https://branded4life.net/ and tap Download. Report problems at https://github.com/GhostKrampus/issues (they are public, so leave private details out) or send them to whoever asked you to test.
+Install: https://branded4life.net/ and tap Download. Report problems at https://github.com/Branded4Lifeee/Braned4LifeSB/issues (they are public, so leave private details out) or send them to whoever asked you to test.
 
 ## First
 - [ ] It installs and opens, and the short tour makes sense

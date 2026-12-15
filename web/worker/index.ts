@@ -31,7 +31,7 @@ interface Env {
 
 // The Android app in R2, kept current by .github/workflows/apk-to-r2.yml.
 const APK_KEY = 'android/branded-4-life.apk';
-const RELEASES = 'https://github.com/GhostKrampus/releases/latest';
+const RELEASES = 'https://github.com/Branded4Lifeee/Braned4LifeSB/releases/latest';
 
 async function apk(request: Request, env: Env): Promise<Response> {
   if (request.method !== 'GET' && request.method !== 'HEAD') return new Response(null, { status: 405 });

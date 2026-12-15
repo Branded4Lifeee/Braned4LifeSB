@@ -50,7 +50,7 @@ Books and reference
 ## Contact and links
 - Website: https://branded4life.net/
 - Privacy: https://branded4life.net/privacy.html
-- Problems: https://github.com/GhostKrampus/issues
+- Problems: https://github.com/Branded4Lifeee/Braned4LifeSB/issues
 
 ## Screenshots to use
 From docs/site/img, in this order: screen-today, screen-read, screen-verse, screen-listen, screen-map, screen-library, screen-storybooks, screen-art. Stores may ask for screenshots taken on a real phone.

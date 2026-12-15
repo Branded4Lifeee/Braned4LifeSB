@@ -95,7 +95,7 @@
       <p>There are no ads, and nothing is collected from anyone who has not made an account, so the site can be used by people of any age. Making an account is for people aged 13 and over.</p>
 
       <h2>Questions</h2>
-      <p>Open an issue on <a href="https://github.com/GhostKrampus/issues" rel="noopener">GitHub</a>. Issues are public, so leave private details out.</p>
+      <p>Open an issue on <a href="https://github.com/Branded4Lifeee/Braned4LifeSB/issues" rel="noopener">GitHub</a>. Issues are public, so leave private details out.</p>
       <p class="quiet">Last changed December 15, 2026, to describe notes kept in your account and signing in with Google and Facebook.</p>
     </article>
   {:else if page === 'terms'}
@@ -122,7 +122,7 @@
       </ul>
 
       <h2>Bible texts and other sources</h2>
-      <p>The Bible texts, notes, maps and pictures come from the people and projects listed under <a href="/StudyBible/about">Sources and credits</a>, each under its own license. Many are in the public domain. If you copy them elsewhere, follow the license given there. The site's own code is open on <a href="https://github.com/Branded4Lifeee/B4LStudyBible" rel="noopener">GitHub</a>.</p>
+      <p>The Bible texts, notes, maps and pictures come from the people and projects listed under <a href="/StudyBible/about">Sources and credits</a>, each under its own license. Many are in the public domain. If you copy them elsewhere, follow the license given there. The site's own code is open on <a href="https://github.com/Branded4Lifeee/Braned4LifeSB" rel="noopener">GitHub</a>.</p>
 
       <h2>The Guide and study helps</h2>
       <p>Siege is a 1/1 custom-built Bible super intelligence, made only for this site and app. It runs on AI models, so it can be wrong, even though every verse it shows comes from this site's own Bible text. Siege is not a pastor, a counsellor or a prophet; check what it says against Scripture and talk with your church. Use it for Bible study and faith, not to harm anyone. Daily limits keep it free for everyone.</p>
@@ -135,7 +135,7 @@
       <p>These terms may change as the site grows. The date below shows the last change. If a change matters for accounts, the site will say so before it applies.</p>
 
       <h2>Questions</h2>
-      <p>Open an issue on <a href="https://github.com/GhostKrampus/issues" rel="noopener">GitHub</a>. Issues are public, so leave private details out.</p>
+      <p>Open an issue on <a href="https://github.com/Branded4Lifeee/Braned4LifeSB/issues" rel="noopener">GitHub</a>. Issues are public, so leave private details out.</p>
       <p class="quiet">Last changed December 15, 2026.</p>
     </article>
   {:else}
@@ -151,7 +151,7 @@
             <dd>{detail}</dd>
           {/each}
         </dl>
-        <p class="quiet">The source of this site and the app is on <a href="https://github.com/Branded4Lifeee/B4LStudyBible" rel="noopener">GitHub</a>.</p>
+        <p class="quiet">The source of this site and the app is on <a href="https://github.com/Branded4Lifeee/Braned4LifeSB" rel="noopener">GitHub</a>.</p>
       {:else}
         <p class="quiet" aria-live="polite">Opening…</p>
       {/if}

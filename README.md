@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GhostKrampus/releases/latest/download/branded-4-life.apk"><img src="archive/website/site/img/button-download.svg" height="48" alt="Download for Android"></a>
+  <a href="https://github.com/Branded4Lifeee/Braned4LifeSB/releases/latest/download/branded-4-life.apk"><img src="archive/website/site/img/button-download.svg" height="48" alt="Download for Android"></a>
   &nbsp;
   <a href="https://branded4life.net/"><img src="archive/website/site/img/button-website.svg" height="48" alt="Visit the website"></a>
 </p>
@@ -220,12 +220,12 @@ The rest are old writings that are not in any of these five Bibles. They are her
 
 For Android 7.0 or newer. About 85 MB. Not on the Google Play store.
 
-1. On your phone, tap [**Download Branded 4 Life**](https://github.com/GhostKrampus/releases/latest/download/branded-4-life.apk).
+1. On your phone, tap [**Download Branded 4 Life**](https://github.com/Branded4Lifeee/Braned4LifeSB/releases/latest/download/branded-4-life.apk).
 2. Open the file when it finishes.
 3. If Android asks, allow installs from your browser.
 4. Open Branded 4 Life. A short tour shows you around.
 
-[What's new](CHANGELOG.md) &nbsp;&nbsp; [All versions](https://github.com/GhostKrampus/releases)
+[What's new](CHANGELOG.md) &nbsp;&nbsp; [All versions](https://github.com/Branded4Lifeee/Braned4LifeSB/releases)
 
 ## Questions
 
@@ -268,7 +268,7 @@ No. Branded 4 Life Study Bible is for Android.
 <details>
 <summary><strong>I found a mistake. Where do I report it?</strong></summary>
 <br>
-<a href="https://github.com/GhostKrampus/issues">Open an issue</a> and say which book and verse, or which screen.
+<a href="https://github.com/Branded4Lifeee/Braned4LifeSB/issues">Open an issue</a> and say which book and verse, or which screen.
 </details>
 
 ## Where the texts come from
