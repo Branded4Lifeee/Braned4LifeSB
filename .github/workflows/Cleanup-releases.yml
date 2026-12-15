@@ -1,17 +1,39 @@
 name: Delete All Releases
+
+# Deletes app releases (v1.2.3) and their tags. The story pictures (pictures-1)
+# and the voices (audio-*) are kept unless "Also delete pictures and voices" is
+# ticked: the app and the website download from them, and the voices take many
+# hours to make again. Nothing happens unless DELETE is typed to confirm.
 on:
   workflow_dispatch:
+    inputs:
+      confirm:
+        description: Type DELETE to confirm
+        required: true
+        type: string
+      everything:
+        description: Also delete pictures and voices (pictures-1, audio-*)
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 jobs:
   cleanup:
+    if: inputs.confirm == 'DELETE'
     runs-on: ubuntu-latest
     steps:
       - name: Delete releases and tags
         env:
           GH_TOKEN: ${{ github.token }}
+          EVERYTHING: ${{ inputs.everything }}
         run: |
-          gh release list --repo ${{ github.repository }} --limit 500 --json tagName -q '.[].tagName' | \
-          xargs -I {} gh release delete {} --repo ${{ github.repository }} --cleanup-tag -y
+          gh release list --repo "$GITHUB_REPOSITORY" --limit 500 --json tagName -q '.[].tagName' | while read -r tag; do
+            if [ "$EVERYTHING" != true ] && { [[ "$tag" == pictures-* ]] || [[ "$tag" == audio-* ]]; }; then
+              echo "Kept $tag"
+              continue
+            fi
+            gh release delete "$tag" --repo "$GITHUB_REPOSITORY" --cleanup-tag -y
+            echo "Deleted $tag"
+          done
