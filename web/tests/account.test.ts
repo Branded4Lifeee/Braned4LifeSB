@@ -1,7 +1,7 @@
 // Optional accounts: sign up and sign in with a passkey (a real P-256 key made
 // here, signing as a phone would), sessions, names, export and delete.
-import { describe, expect, it } from 'vitest';
-import { account, cleanName, rpId, PRF_SALT, androidOrigin, assetLinks, type Env } from '../worker/account';
+import { afterEach, describe, expect, it, vi } from 'vitest';
+import { account, cleanName, cleanEmail, rpId, PRF_SALT, androidOrigin, assetLinks, type Env } from '../worker/account';
 import { createHash } from 'node:crypto';
 import { fakeD1 } from './d1';
 
@@ -315,5 +315,153 @@ describe('accounts', () => {
     }
     const l = await s.call('POST', '/login/options', {});
     expect((await s.call('POST', '/login/verify', { id: l.body.id, response: await key.get(l.body.options) })).status).toBe(404);
+  });
+});
+
+describe('email codes', () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  /** Catches what would go to Resend, and answers as it would. */
+  function mailbox(ok = true) {
+    const sent: { to: string[]; subject: string; text: string; from: string; auth: string }[] = [];
+    vi.stubGlobal('fetch', async (url: string, init: RequestInit) => {
+      expect(url).toBe('https://api.resend.com/emails');
+      sent.push({ ...JSON.parse(init.body as string), auth: (init.headers as Record<string, string>).authorization });
+      return new Response('{}', { status: ok ? 200 : 422 });
+    });
+    const code = () => sent.at(-1)!.text.match(/(\d{3}) (\d{3})/)!.slice(1).join('');
+    return { sent, code };
+  }
+  const withMail = (s: ReturnType<typeof setup>) => Object.assign(s.env, { EMAIL_API_KEY: 're_test' });
+
+  it('tidies addresses and refuses what is not one', () => {
+    expect(cleanEmail('  Ruth@Example.COM ')).toBe('ruth@example.com');
+    expect(cleanEmail('ruth')).toBeNull();
+    expect(cleanEmail('ruth@example')).toBeNull();
+    expect(cleanEmail('a b@example.com')).toBeNull();
+    expect(cleanEmail('<x>@example.com')).toBeNull();
+    expect(cleanEmail(7)).toBeNull();
+  });
+
+  it('says it is not ready without the email key', async () => {
+    const s = setup();
+    expect((await s.call('GET', '/email')).body).toEqual({ ready: false });
+    expect((await s.call('POST', '/email/start', { email: 'ruth@example.com' })).status).toBe(503);
+    withMail(s);
+    expect((await s.call('GET', '/email')).body).toEqual({ ready: true });
+  });
+
+  it('makes an account with a code, then signs in with a new one', async () => {
+    const s = setup();
+    withMail(s);
+    const mail = mailbox();
+    const start = await s.call('POST', '/email/start', { email: 'Ruth@Example.com', lang: 'es' });
+    expect(start.status).toBe(200);
+    expect(mail.sent[0].to).toEqual(['ruth@example.com']);
+    expect(mail.sent[0].from).toBe('Branded 4 Life <no-reply@branded4life.net>');
+    expect(mail.sent[0].auth).toBe('Bearer re_test');
+    expect(mail.sent[0].subject).toContain('Tu código');
+    // Only a hash of the code is kept.
+    const row = s.DB.prepare('SELECT hash FROM email_codes').first<{ hash: string }>();
+    expect(JSON.stringify(await row)).not.toContain(mail.code());
+
+    const first = await s.call('POST', '/email/verify', { id: start.body.id, code: mail.code() });
+    expect(first.body).toEqual({ needName: true });
+    expect(s.cookie()).toBe('');
+    const made = await s.call('POST', '/email/verify', { id: start.body.id, code: mail.code(), name: 'Ruth', adult: true, label: 'Firefox' });
+    expect(made.status).toBe(200);
+    expect(made.body.account.name).toBe('Ruth');
+    expect(made.body.account.email).toBe('ruth@example.com');
+    expect(made.body.passkeys).toEqual([]);
+    expect(s.cookie()).toMatch(/^b4l_session=/);
+    // The code is used up.
+    expect((await s.call('POST', '/email/verify', { id: start.body.id, code: mail.code() })).status).toBe(400);
+
+    s.signOutLocally();
+    const again = await s.call('POST', '/email/start', { email: 'ruth@example.com' });
+    const back = await s.call('POST', '/email/verify', { id: again.body.id, code: ` ${mail.code().slice(0, 3)} ${mail.code().slice(3)} `, label: 'Phone' });
+    expect(back.status).toBe(200);
+    expect(back.body.account.id).toBe(made.body.account.id);
+  });
+
+  it('gives the app its token', async () => {
+    const s = setup();
+    withMail(s);
+    const mail = mailbox();
+    const start = await s.call('POST', '/email/start', { email: 'ruth@example.com' });
+    const made = await s.call('POST', '/email/verify', { id: start.body.id, code: mail.code(), name: 'Ruth', adult: true }, { 'x-b4l-client': 'app' });
+    expect(made.body.token).toMatch(/^[A-Za-z0-9_-]{40,}$/);
+    expect(made.set).toBeNull();
+  });
+
+  it('ends a code after 5 wrong tries or 10 minutes', async () => {
+    const s = setup();
+    withMail(s);
+    const mail = mailbox();
+    const start = await s.call('POST', '/email/start', { email: 'ruth@example.com' });
+    const wrong = mail.code() === '000000' ? '111111' : '000000';
+    for (let i = 0; i < 4; i++) expect((await s.call('POST', '/email/verify', { id: start.body.id, code: wrong })).body.error).toMatch(/not right/);
+    expect((await s.call('POST', '/email/verify', { id: start.body.id, code: wrong })).body.error).toMatch(/Too many/);
+    expect((await s.call('POST', '/email/verify', { id: start.body.id, code: mail.code() })).body.error).toMatch(/run out/);
+
+    const late = await s.call('POST', '/email/start', { email: 'ruth@example.com' });
+    s.later(11 * 60_000);
+    expect((await s.call('POST', '/email/verify', { id: late.body.id, code: mail.code(), name: 'Ruth', adult: true })).body.error).toMatch(/run out/);
+  });
+
+  it('sends at most 5 codes an hour to one address', async () => {
+    const s = setup();
+    withMail(s);
+    const mail = mailbox();
+    for (let i = 0; i < 5; i++) expect((await s.call('POST', '/email/start', { email: 'ruth@example.com' })).status).toBe(200);
+    expect((await s.call('POST', '/email/start', { email: 'ruth@example.com' })).status).toBe(429);
+    expect(mail.sent).toHaveLength(5);
+    s.later(61 * 60_000);
+    expect((await s.call('POST', '/email/start', { email: 'ruth@example.com' })).status).toBe(200);
+  });
+
+  it('says so when the email cannot be sent', async () => {
+    const s = setup();
+    withMail(s);
+    mailbox(false);
+    const r = await s.call('POST', '/email/start', { email: 'ruth@example.com' });
+    expect(r.status).toBe(502);
+    expect(await s.DB.prepare('SELECT COUNT(*) AS n FROM email_codes').first()).toEqual({ n: 0 });
+  });
+
+  it('adds an address to a passkey account, and keeps one way in', async () => {
+    const s = setup();
+    withMail(s);
+    const mail = mailbox();
+    const key = await makePasskey();
+    await signUp(s, key);
+    const start = await s.call('POST', '/email/start', { email: 'ruth@example.com' });
+    const added = await s.call('POST', '/email/verify', { id: start.body.id, code: mail.code() });
+    expect(added.body.account.email).toBe('ruth@example.com');
+    // With an address, the only passkey can go; then the address cannot.
+    const removed = await s.call('DELETE', `/passkeys/${key.id}`);
+    expect(removed.status).toBe(200);
+    expect(removed.body.passkeys).toEqual([]);
+    expect((await s.call('DELETE', '/email')).status).toBe(400);
+
+    // Another account cannot take the same address.
+    s.signOutLocally();
+    await signUp(s, await makePasskey(), 'Naomi');
+    const other = await s.call('POST', '/email/start', { email: 'ruth@example.com' });
+    expect((await s.call('POST', '/email/verify', { id: other.body.id, code: mail.code() })).status).toBe(409);
+  });
+
+  it('forgets the address when the account is deleted', async () => {
+    const s = setup();
+    withMail(s);
+    const mail = mailbox();
+    const start = await s.call('POST', '/email/start', { email: 'ruth@example.com' });
+    await s.call('POST', '/email/verify', { id: start.body.id, code: mail.code(), name: 'Ruth', adult: true });
+    expect((await s.call('GET', '/export')).body.account.email).toBe('ruth@example.com');
+    expect((await s.call('DELETE', '', { confirm: 'delete' })).status).toBe(200);
+    expect(await s.DB.prepare("SELECT COUNT(*) AS n FROM users WHERE email = 'ruth@example.com'").first()).toEqual({ n: 0 });
+    // The address can make a new account.
+    const again = await s.call('POST', '/email/start', { email: 'ruth@example.com' });
+    expect((await s.call('POST', '/email/verify', { id: again.body.id, code: mail.code() })).body).toEqual({ needName: true });
   });
 });

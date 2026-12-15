@@ -8,6 +8,7 @@
     accountState, loadAccount, passkeysWork, signUp, signIn, addPasskey, rename, setColour,
     removePasskey, signOutDevice, signOut, downloadAccount, deleteAccount,
     accountSync, linkSync, joinAccountSync, unlockWithPasskey,
+    emailState, loadEmailReady, sendEmailCode, signInWithCode, addEmail, removeEmail,
   } from './user/account.svelte';
 
   const COLOURS = ['#c8a24a', '#7fa7c9', '#9cc08a', '#d48a7b', '#b49bd1', '#e0b872', '#7cc4b8', '#c98fae'];
@@ -23,10 +24,49 @@
   let error = $state('');
   let note = $state('');
   const works = passkeysWork();
+  // Signing in or adding an address with an email code: the address, then the
+  // code, then (for a new account) a name.
+  let emailStep = $state<'' | 'address' | 'code' | 'name'>('');
+  let email = $state('');
+  let codeId = $state('');
+  let code = $state('');
 
   onMount(() => {
     loadAccount();
+    loadEmailReady();
   });
+
+  const closeEmail = () => {
+    emailStep = '';
+    code = '';
+    codeId = '';
+  };
+  const sendCode = () =>
+    run(async () => {
+      codeId = await sendEmailCode(email, lang.code);
+      code = '';
+      emailStep = 'code';
+    }, t('A code is on its way to {email}. Check your spam folder if it does not come.', { email: email.trim() }));
+  const useCode = () =>
+    run(async () => {
+      if (accountState.status === 'in') {
+        await addEmail(codeId, code);
+        closeEmail();
+        return;
+      }
+      if ((await signInWithCode(codeId, code)) === 'needName') {
+        emailStep = 'name';
+        return;
+      }
+      closeEmail();
+    });
+  const makeWithCode = () =>
+    run(async () => {
+      await signInWithCode(codeId, code, name, adult);
+      closeEmail();
+      name = '';
+      adult = false;
+    });
 
   const when = (ms: number) => new Date(ms).toLocaleDateString(lang.code === 'en' ? undefined : locale(), { dateStyle: 'medium' });
 
@@ -46,6 +86,44 @@
 
   const initial = (n: string) => [...n.trim()][0]?.toUpperCase() ?? '?';
 </script>
+
+{#snippet emailForm(signingIn: boolean)}
+  {#if emailStep === 'address'}
+    <label class="field">
+      <span>{t('Email')}</span>
+      <input type="email" bind:value={email} autocomplete="email" inputmode="email" maxlength="254" />
+    </label>
+    <div class="buttons">
+      <button class="primary" disabled={busy || !email.includes('@')} onclick={sendCode}>{t('Send me a code')}</button>
+      <button onclick={closeEmail}>{t('Cancel')}</button>
+    </div>
+  {:else if emailStep === 'code'}
+    <label class="field">
+      <span>{t('The 6-digit code from the email')}</span>
+      <input bind:value={code} autocomplete="one-time-code" inputmode="numeric" maxlength="7" />
+    </label>
+    <div class="buttons">
+      <button class="primary" disabled={busy || code.replace(/\D/g, '').length !== 6} onclick={useCode}>{signingIn ? t('Sign in') : t('Add this email')}</button>
+      <button disabled={busy} onclick={sendCode}>{t('Send a new code')}</button>
+      <button onclick={closeEmail}>{t('Cancel')}</button>
+    </div>
+  {:else if emailStep === 'name'}
+    <p class="quiet">{t('No account uses this email yet. Choose a name to make one.')}</p>
+    <label class="field">
+      <span>{t('Your name')}</span>
+      <input bind:value={name} maxlength="40" autocomplete="nickname" />
+    </label>
+    <p class="quiet small">{t('Shown to people in the same groups. It can be a first name or a nickname.')}</p>
+    <label class="tick">
+      <input type="checkbox" bind:checked={adult} />
+      <span>{t('I am 13 or older')}</span>
+    </label>
+    <div class="buttons">
+      <button class="primary" disabled={busy || name.trim().length < 2 || !adult} onclick={makeWithCode}>{t('Make the account')}</button>
+      <button onclick={closeEmail}>{t('Cancel')}</button>
+    </div>
+  {/if}
+{/snippet}
 
 <section aria-labelledby="account-title">
   <h2 id="account-title">{t('Account')}</h2>
@@ -87,6 +165,13 @@
         <p class="quiet">{t('Checking sync…')}</p>
       {:else if accountSync.state === 'linked'}
         <p><span class="dot" aria-hidden="true"></span> {t('Your notes sync by themselves on every device where you sign in. They are locked so only your devices can read them.')}</p>
+      {:else if accountSync.state === 'off' && info.passkeys.length === 0}
+        <p class="quiet">{t('Add a passkey to this account and your notes follow you to every device where you sign in, locked so only your devices can read them. Without one, turn on Sync between devices below and type its code on each device.')}</p>
+        {#if works}
+          <div class="buttons">
+            <button class="primary" disabled={busy} onclick={() => run(addPasskey, t('Passkey added.'))}>{t('Add a passkey')}</button>
+          </div>
+        {/if}
       {:else if accountSync.state === 'off'}
         <p class="quiet">{t('Sync your notes with this account, and they follow you to every device where you sign in. They are locked so only your devices can read them.')}</p>
         <div class="buttons">
@@ -94,9 +179,11 @@
         </div>
       {:else}
         <p class="quiet">{t('This account already syncs from another device. Open it here with your passkey, or type the sync code from that device once.')}</p>
-        <div class="buttons">
-          <button class="primary" disabled={busy} onclick={() => run(unlockWithPasskey)}>{t('Open with my passkey')}</button>
-        </div>
+        {#if info.passkeys.length > 0 && works}
+          <div class="buttons">
+            <button class="primary" disabled={busy} onclick={() => run(unlockWithPasskey)}>{t('Open with my passkey')}</button>
+          </div>
+        {/if}
         <label class="field">
           <span>{t('Sync code')}</span>
           <input bind:value={syncCode} autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX-XXXXX-XXXXX-XXXXX" />
@@ -113,13 +200,31 @@
         {#each info.passkeys as k (k.id)}
           <li>
             <span>{k.label}<br /><span class="quiet small">{t('Last used {when}', { when: when(k.used) })}</span></span>
-            {#if info.passkeys.length > 1}<button disabled={busy} onclick={() => run(() => removePasskey(k.id))}>{t('Remove')}</button>{/if}
+            {#if info.passkeys.length > 1 || info.account.email}<button disabled={busy} onclick={() => run(() => removePasskey(k.id))}>{t('Remove')}</button>{/if}
           </li>
         {/each}
       </ul>
       <button disabled={busy || !works} onclick={() => run(addPasskey, t('Passkey added.'))}>{t('Add a passkey')}</button>
       <p class="quiet small">{t('Add one on each phone or computer you use, so losing one does not lock you out.')}</p>
     </details>
+
+    {#if info.account.email || emailState.ready}
+      <details open={emailStep !== ''}>
+        <summary>{t('Email')}</summary>
+        {#if info.account.email}
+          <p>{info.account.email}</p>
+          <p class="quiet small">{t('Used only to send you sign-in codes, never for newsletters.')}</p>
+          {#if info.passkeys.length > 0}
+            <div class="buttons"><button disabled={busy} onclick={() => run(removeEmail)}>{t('Remove')}</button></div>
+          {/if}
+        {:else if emailStep}
+          {@render emailForm(false)}
+        {:else}
+          <p class="quiet small">{t('Add an email to sign in with a code when you do not have your passkey with you. It is used only for sign-in codes.')}</p>
+          <div class="buttons"><button disabled={busy} onclick={() => (emailStep = 'address')}>{t('Add an email')}</button></div>
+        {/if}
+      </details>
+    {/if}
 
     <details>
       <summary>{t('Signed-in devices')}</summary>
@@ -147,9 +252,11 @@
     <p class="quiet">{t('Accounts are not ready yet.')}</p>
   {:else}
     <p class="quiet">{t('Optional. Everything on this site works without one. An account keeps your notes in sync on every device where you sign in, locked so only your devices can read them, and gives you a name to use with other readers.')}</p>
-    {#if !works}
+    {#if emailStep}
+      {@render emailForm(true)}
+    {:else if !works && !emailState.ready}
       <p class="quiet">{t('This browser cannot use passkeys, so it cannot sign in.')}</p>
-    {:else if making}
+    {:else if making && works}
       <label class="field">
         <span>{t('Your name')}</span>
         <input bind:value={name} maxlength="40" autocomplete="nickname" />
@@ -166,9 +273,17 @@
       <p class="quiet small">{t('Your phone or computer will ask for its screen lock (fingerprint, face or PIN) to make a passkey. There is no password.')}</p>
     {:else}
       <div class="buttons">
-        <button class="primary" disabled={busy} onclick={() => run(signIn)}>{t('Sign in with a passkey')}</button>
-        <button disabled={busy} onclick={() => (making = true)}>{t('Make an account')}</button>
+        {#if works}
+          <button class="primary" disabled={busy} onclick={() => run(signIn)}>{t('Sign in with a passkey')}</button>
+          <button disabled={busy} onclick={() => (making = true)}>{t('Make an account')}</button>
+        {/if}
+        {#if emailState.ready}
+          <button disabled={busy} onclick={() => (emailStep = 'address')}>{t('Use an email code')}</button>
+        {/if}
       </div>
+      {#if emailState.ready}
+        <p class="quiet small">{t('No passkey? We email you a 6-digit code to sign in or make an account.')}</p>
+      {/if}
     {/if}
     <p class="quiet small">{t('Signing in needs a connection.')}</p>
   {/if}

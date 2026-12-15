@@ -1,5 +1,6 @@
-// Optional accounts (notes/ACCOUNTS_DESIGN.md). An account is a name and the
-// passkeys that sign in to it; it holds nothing about a reader's own notes.
+// Optional accounts (notes/ACCOUNTS_DESIGN.md). An account is a name, the
+// passkeys that sign in to it and an optional email address for sign-in
+// codes; it holds nothing about a reader's own notes.
 // Everything on the site works without one.
 //
 // Sign-in sets one cookie on the site (HttpOnly, only sent to /StudyBible/api/).
@@ -13,6 +14,7 @@ import {
   verifyAuthenticationResponse,
 } from '@simplewebauthn/server';
 import type { RegistrationResponseJSON, AuthenticationResponseJSON } from '@simplewebauthn/server';
+import { mailReady, sendCode, type MailEnv } from './email';
 
 /** The little of D1 used here (the tests run it on SQLite). */
 interface D1Statement {
@@ -26,7 +28,7 @@ export interface D1Database {
   batch(statements: D1Statement[]): Promise<unknown>;
 }
 
-export interface Env {
+export interface Env extends MailEnv {
   DB?: D1Database;
   /** SHA-256 of the Android app's signing certificate, as keytool prints it (set by the Website workflow). */
   ANDROID_CERT_SHA256?: string;
@@ -65,7 +67,9 @@ const MAX_PASSKEYS = 10;
 const MAX_SESSIONS = 20;
 
 /** Requests per hour from one address, by action. */
-export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120 };
+export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5 };
+const CODE_MS = 10 * 60_000;
+const CODE_TRIES = 5;
 
 const json = (body: unknown, status = 200, headers: Record<string, string> = {}) =>
   Response.json(body, { status, headers: { 'cache-control': 'private, no-store', ...headers } });
@@ -94,8 +98,15 @@ export function rpId(hostname: string): string {
   return hostname === 'branded4life.net' || hostname.endsWith('.branded4life.net') ? 'branded4life.net' : hostname;
 }
 
-async function overLimit(db: D1Database, action: string, request: Request, now: number): Promise<boolean> {
-  const who = request.headers.get('cf-connecting-ip') ?? 'unknown';
+/** One address per account, kept in lower case; null when it does not look like one. */
+export function cleanEmail(raw: unknown): string | null {
+  if (typeof raw !== 'string') return null;
+  const email = raw.trim().toLowerCase();
+  return email.length <= 254 && /^[^\s@<>()",;:]+@[^\s@<>()",;:]+\.[a-z0-9-]{2,}$/.test(email) ? email : null;
+}
+
+async function overLimit(db: D1Database, action: string, request: Request, now: number, about?: string): Promise<boolean> {
+  const who = about ?? request.headers.get('cf-connecting-ip') ?? 'unknown';
   const key = `${action}:${(await sha256(`b4l limit ${who}`)).slice(0, 24)}`;
   const row = await db.prepare('SELECT count, reset FROM limits WHERE key = ?').bind(key).first<{ count: number; reset: number }>();
   if (!row || row.reset <= now) {
@@ -122,6 +133,7 @@ export async function tidy(db: D1Database, now: number) {
   await db.batch([
     db.prepare('DELETE FROM challenges WHERE expires < ?').bind(now),
     db.prepare('DELETE FROM limits WHERE reset < ?').bind(now),
+    db.prepare('DELETE FROM email_codes WHERE expires < ?').bind(now),
     db.prepare('DELETE FROM sessions WHERE seen < ?').bind(now - SESSION_DAYS * DAY),
     db.prepare('DELETE FROM sessions WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
     db.prepare('DELETE FROM sync_wraps WHERE user IN (SELECT id FROM users WHERE seen < ?)').bind(gone),
@@ -181,7 +193,7 @@ async function signedIn(db: D1Database, request: Request, user: string, label: s
 }
 
 async function me(db: D1Database, user: string, sessionId: string) {
-  const u = await db.prepare('SELECT id, name, colour, created FROM users WHERE id = ?').bind(user).first<{ id: string; name: string; colour: number; created: number }>();
+  const u = await db.prepare('SELECT id, name, colour, created, email FROM users WHERE id = ?').bind(user).first<{ id: string; name: string; colour: number; created: number; email: string | null }>();
   const keys = await db.prepare('SELECT id, label, created, used FROM passkeys WHERE user = ? ORDER BY created').bind(user).all<{ id: string; label: string; created: number; used: number }>();
   const sessions = await db.prepare('SELECT id, label, created, seen FROM sessions WHERE user = ? ORDER BY seen DESC').bind(user).all<{ id: string; label: string; created: number; seen: number }>();
   const linked = await db.prepare('SELECT COUNT(*) AS n FROM sync_wraps WHERE user = ?').bind(user).first<{ n: number }>();
@@ -342,6 +354,73 @@ export async function account(request: Request, rest: string, env: Env, now = Da
     return signedIn(db, request, key.user, cleanLabel(body.label), now);
   }
 
+  // Email codes: sign in or sign up with a 6-digit code, or add an address to
+  // the account you are signed in to.
+  if (parts[0] === 'email' && parts.length === 1 && method === 'GET') return json({ ready: mailReady(env) });
+
+  if (parts[0] === 'email' && parts[1] === 'start' && method === 'POST') {
+    if (!mailReady(env)) return fail('Email codes are not ready yet. Use a passkey for now.', 503);
+    const body = await readBody(request);
+    const email = cleanEmail(body?.email);
+    if (!body || !email) return fail('Type a whole email address, such as name@example.com.', 400);
+    if ((await overLimit(db, 'email', request, now)) || (await overLimit(db, 'emailTo', request, now, email))) {
+      return fail('Too many codes. Wait an hour and try again.', 429);
+    }
+    await tidy(db, now);
+    const code = String(crypto.getRandomValues(new Uint32Array(1))[0] % 1_000_000).padStart(6, '0');
+    const id = random(12);
+    await db
+      .prepare('INSERT INTO email_codes (id, email, hash, user, tries, expires) VALUES (?, ?, ?, ?, 0, ?)')
+      .bind(id, email, await sha256(`b4l email ${id} ${code}`), session?.user ?? null, now + CODE_MS)
+      .run();
+    if (!(await sendCode(env, email, code, body.lang))) {
+      await db.prepare('DELETE FROM email_codes WHERE id = ?').bind(id).run();
+      return fail('The email could not be sent. Check the address and try again.', 502);
+    }
+    return json({ id });
+  }
+
+  if (parts[0] === 'email' && parts[1] === 'verify' && method === 'POST') {
+    const body = await readBody(request);
+    if (!body || typeof body.id !== 'string' || body.id.length > 40) return fail('That did not work. Try again.', 400);
+    const c = await db.prepare('SELECT id, email, hash, user, tries, expires FROM email_codes WHERE id = ?').bind(body.id).first<{ id: string; email: string; hash: string; user: string | null; tries: number; expires: number }>();
+    if (!c || c.expires < now) return fail('That code has run out. Ask for a new one.', 400);
+    const typed = typeof body.code === 'string' ? body.code.replace(/\D/g, '') : '';
+    if ((await sha256(`b4l email ${c.id} ${typed}`)) !== c.hash) {
+      if (c.tries + 1 >= CODE_TRIES) {
+        await db.prepare('DELETE FROM email_codes WHERE id = ?').bind(c.id).run();
+        return fail('Too many wrong codes. Ask for a new one.', 400);
+      }
+      await db.prepare('UPDATE email_codes SET tries = tries + 1 WHERE id = ?').bind(c.id).run();
+      return fail('That code is not right. Check it and try again.', 400);
+    }
+    const used = db.prepare('DELETE FROM email_codes WHERE id = ?').bind(c.id);
+    const owner = await db.prepare('SELECT id FROM users WHERE email = ?').bind(c.email).first<{ id: string }>();
+    if (c.user) {
+      // Adding an address to the account that asked for the code.
+      if (!session || session.user !== c.user) return fail('Sign in again first.', 401);
+      await used.run();
+      if (owner && owner.id !== c.user) return fail('That email is already used by another account.', 409);
+      await db.prepare('UPDATE users SET email = ? WHERE id = ?').bind(c.email, c.user).run();
+      return json(await me(db, session.user, session.id));
+    }
+    if (owner) {
+      await used.run();
+      return signedIn(db, request, owner.id, cleanLabel(body.label), now);
+    }
+    // No account with this address yet: the same code makes one, once a name is chosen.
+    if (body.name === undefined) return json({ needName: true });
+    const name = cleanName(body.name);
+    if (!name) return fail('Choose a name of 2 to 40 letters.', 400);
+    if (body.adult !== true) return fail('Accounts are for people aged 13 and over.', 400);
+    const user = random(12);
+    await db.batch([
+      used,
+      db.prepare('INSERT INTO users (id, name, colour, created, seen, email) VALUES (?, ?, ?, ?, ?, ?)').bind(user, name, crypto.getRandomValues(new Uint8Array(1))[0] % COLOURS, now, now, c.email),
+    ]);
+    return signedIn(db, request, user, cleanLabel(body.label), now);
+  }
+
   // Everything below needs a signed-in session.
   if (!session) return fail('Not signed in.', 401);
 
@@ -374,9 +453,17 @@ export async function account(request: Request, rest: string, env: Env, now = Da
     return json(await me(db, session.user, session.id), 200, headers);
   }
 
+  if (parts[0] === 'email' && parts.length === 1 && method === 'DELETE') {
+    const count = await db.prepare('SELECT COUNT(*) AS n FROM passkeys WHERE user = ?').bind(session.user).first<{ n: number }>();
+    if ((count?.n ?? 0) < 1) return fail('This is the only way into your account, so it cannot be removed. Add a passkey first, or delete the account.', 400);
+    await db.prepare('UPDATE users SET email = NULL WHERE id = ?').bind(session.user).run();
+    return json(await me(db, session.user, session.id));
+  }
+
   if (parts[0] === 'passkeys' && parts[1] && method === 'DELETE') {
     const count = await db.prepare('SELECT COUNT(*) AS n FROM passkeys WHERE user = ?').bind(session.user).first<{ n: number }>();
-    if ((count?.n ?? 0) <= 1) return fail('This is the only way into your account, so it cannot be removed. Delete the account instead.', 400);
+    const email = await db.prepare('SELECT email FROM users WHERE id = ?').bind(session.user).first<{ email: string | null }>();
+    if ((count?.n ?? 0) <= 1 && !email?.email) return fail('This is the only way into your account, so it cannot be removed. Delete the account instead.', 400);
     const id = decodeURIComponent(parts[1]);
     await db.batch([
       db.prepare('DELETE FROM sync_wraps WHERE passkey = ? AND user = ?').bind(id, session.user),
@@ -427,6 +514,7 @@ export async function account(request: Request, rest: string, env: Env, now = Da
       db.prepare('DELETE FROM sync_wraps WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM passkeys WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM challenges WHERE user = ?').bind(session.user),
+      db.prepare('DELETE FROM email_codes WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM users WHERE id = ?').bind(session.user),
     ]);
     return json({ ok: true }, 200, { 'set-cookie': cookieHeader('', 0) });
