@@ -1,0 +1,204 @@
+name: Website
+
+# Builds, tests and publishes the browser version (web/) to Cloudflare.
+# Pushes to main publish the live site. Pushes to other branches publish a
+# preview address and leave the live site alone.
+# Needs two repository secrets: CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID
+# (see notes/WEB_NOTES.md). Without them it builds and tests, and skips publishing.
+
+on:
+  push:
+    paths:
+      - 'web/**'
+      - 'tool/build_web_data.py'
+      - 'tool/build_siege_db.py'
+      - 'assets/**'
+      - '.github/workflows/web.yml'
+  pull_request:
+    paths:
+      - 'web/**'
+      - 'tool/build_web_data.py'
+      - 'tool/build_siege_db.py'
+      - '.github/workflows/web.yml'
+  workflow_dispatch:
+    inputs:
+      load_bible:
+        description: "Load Siege's Bible data again (about 3.5 million D1 rows written; the free plan allows 100,000 a day)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: web-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  web:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: web
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - run: npm ci
+      - name: Fetch the story book pictures and engravings
+        # The same files the app downloads; the site serves them itself.
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh release download pictures-1 -R "$GITHUB_REPOSITORY" -D "$RUNNER_TEMP/pictures" -p 'stories.*' -p 'art.*'
+      - name: Export the data from the app's databases
+        env:
+          PICTURES: ${{ runner.temp }}/pictures
+        run: python3 ../tool/build_web_data.py
+      - name: Check types
+        run: npm run check && npx tsc -p worker/tsconfig.json
+      - name: Test
+        run: npm test
+      - name: Build
+        run: npm run build
+
+      - name: Let Android open branded4life.net links in the app
+        # The SHA-256 of the app's signing key (notes/SIGNING.md), served at
+        # /.well-known/assetlinks.json and used as the app's passkey origin.
+        # Without the key's secrets nothing changes.
+        if: github.event_name != 'pull_request'
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE" ]; then
+            echo "::notice::No Android signing key set, so links open on the website only."
+            exit 0
+          fi
+          echo "$KEYSTORE" | base64 --decode > "$RUNNER_TEMP/app.keystore"
+          fp=$(keytool -list -v -keystore "$RUNNER_TEMP/app.keystore" -alias b4l -storepass:env KEYSTORE_PASSWORD | sed -n 's/^[[:space:]]*SHA256: *//p' | head -1)
+          rm "$RUNNER_TEMP/app.keystore"
+          if ! echo "$fp" | grep -qE '^([0-9A-F]{2}:){31}[0-9A-F]{2}$'; then
+            echo "::warning::Could not read the signing key's fingerprint."
+            exit 0
+          fi
+          echo "export const APP_CERTS: string[] = ['$fp'];" > worker/app-cert.ts
+
+      - name: Publish
+        if: github.event_name != 'pull_request'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          BRANCH: ${{ github.ref_name }}
+          LOAD_BIBLE: ${{ inputs.load_bible }}
+          EMAIL_API_KEY: ${{ secrets.EMAIL_API_KEY }}
+          GOOGLE_CLIENT_ID: ${{ secrets.GOOGLE_CLIENT_ID }}
+          GOOGLE_CLIENT_SECRET: ${{ secrets.GOOGLE_CLIENT_SECRET }}
+          FACEBOOK_APP_ID: ${{ secrets.FACEBOOK_APP_ID }}
+          FACEBOOK_APP_SECRET: ${{ secrets.FACEBOOK_APP_SECRET }}
+          SIEGE_API_URL: ${{ secrets.SIEGE_API_URL }}
+          SIEGE_API_KEY: ${{ secrets.SIEGE_API_KEY }}
+          SIEGE_API_HEADERS: ${{ secrets.SIEGE_API_HEADERS }}
+          SIEGE_MODEL_SERMON: ${{ secrets.SIEGE_MODEL_SERMON }}
+          SIEGE_PRICE_SERMON: ${{ secrets.SIEGE_PRICE_SERMON }}
+          SIEGE_MONTHLY_CENTS: ${{ secrets.SIEGE_MONTHLY_CENTS }}
+          SIEGE_MODEL_SERMON_RICH: ${{ secrets.SIEGE_MODEL_SERMON_RICH }}
+          SIEGE_PRICE_SERMON_RICH: ${{ secrets.SIEGE_PRICE_SERMON_RICH }}
+        run: |
+          if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo "::notice::Cloudflare secrets are not set yet, so nothing was published. See notes/WEB_NOTES.md."
+            exit 0
+          fi
+          # The bucket for large files (web/wrangler.jsonc) must exist before publishing.
+          npx wrangler r2 bucket create branded-4-life-files >/dev/null 2>&1 || true
+          # The accounts database (optional sign-in). Made once, its tables kept
+          # up to date from worker/migrations. If the token cannot use D1, the
+          # site is published without it and sign-in says it is not ready yet.
+          npx wrangler d1 create branded-4-life-accounts > d1.log 2>&1 || grep -qi 'already exists' d1.log || tail -n 8 d1.log
+          db=$(npx wrangler d1 list --json 2>d1-list.log | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{const d=JSON.parse(s).find(x=>x.name==="branded-4-life-accounts");process.stdout.write(d?d.uuid:"")}catch{}})')
+          if [ -n "$db" ]; then
+            node scripts/d1-binding.mjs "$db"
+            npx wrangler d1 migrations apply branded-4-life-accounts --remote
+          else
+            tail -n 8 d1-list.log
+            echo "::notice::The accounts database could not be made. Give the Cloudflare API token the permission D1: Edit (see notes/WEB_NOTES.md), then run this again."
+          fi
+          # Siege's Bible database: the app's text, notes, lexicon and topics,
+          # read-only (tool/build_siege_db.py). Loading it writes about 3.5
+          # million D1 rows (tables, their indexes and the search index), and
+          # the free plan allows 100,000 a day: going over stops every D1 query
+          # (sign-in and Siege) until 00:00 UTC. So it is never loaded on its
+          # own: only when this workflow is run by hand on main with "Load
+          # Siege's Bible data" ticked. Otherwise the newest copy already in
+          # Cloudflare is used, even if the data has changed since. Its name
+          # carries a fingerprint of the files it is made from; a table "ready"
+          # is written last, and a copy whose load fails is deleted at once.
+          bible="branded-4-life-bible-$(cat ../tool/build_siege_db.py worker/siege/fts.sql ../assets/bible.db.gz ../assets/study.db.gz ../assets/topics.db.gz ../assets/tyndale.db.gz ../assets/translations.db.gz ../assets/writings.db.gz | sha256sum | cut -c1-10)"
+          d1json() { npx wrangler d1 list --json 2>/dev/null; }
+          d1id() { d1json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{const d=JSON.parse(s).find(x=>x.name===process.argv[1]);process.stdout.write(d?d.uuid:"")}catch{}})' "$1"; }
+          # The newest Bible database there is, as "name uuid".
+          newest() { d1json | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{const l=JSON.parse(s).filter(x=>x.name.startsWith("branded-4-life-bible-")).sort((a,b)=>String(b.created_at).localeCompare(String(a.created_at)));if(l.length)process.stdout.write(l[0].name+" "+l[0].uuid)}catch{}})'; }
+          bid=""
+          loaded=""
+          if [ -n "$db" ]; then
+            bid=$(d1id "$bible")
+            if [ -z "$bid" ] && [ "$BRANCH" = "main" ] && [ "$LOAD_BIBLE" = "true" ]; then
+              python3 ../tool/build_siege_db.py "$RUNNER_TEMP/siege.db" --sql "$RUNNER_TEMP/siege.sql"
+              if npx wrangler d1 create "$bible" > bible.log 2>&1 \
+                && npx wrangler d1 execute "$bible" --remote --file "$RUNNER_TEMP/siege.sql" -y >> bible.log 2>&1 \
+                && npx wrangler d1 execute "$bible" --remote --file worker/siege/fts.sql -y >> bible.log 2>&1 \
+                && npx wrangler d1 execute "$bible" --remote --command "CREATE TABLE ready(at TEXT); INSERT INTO ready VALUES (datetime('now'))" -y >> bible.log 2>&1; then
+                bid=$(d1id "$bible")
+                loaded=1
+              else
+                tail -n 20 bible.log
+                echo "::warning::Siege's Bible database could not be loaded. The half-loaded copy was deleted and the one before it is kept. Do not run the load again today: the rows it wrote count against today's limit."
+                npx wrangler d1 delete "$bible" -y >/dev/null 2>&1 || true
+              fi
+              rm -f "$RUNNER_TEMP/siege.db" "$RUNNER_TEMP/siege.sql"
+            fi
+            if [ -z "$bid" ]; then
+              read -r oldname oldid <<< "$(newest)" || true
+              if [ -n "$oldid" ]; then
+                echo "::notice::Siege's Bible data has changed since it was last loaded, so Siege keeps using $oldname. To load the new data (about 3.5 million D1 rows written, over the free plan's daily 100,000), run this workflow by hand on main with \"Load Siege's Bible data\" ticked."
+                bible="$oldname"
+                bid="$oldid"
+              fi
+            fi
+          fi
+          node scripts/bible-binding.mjs "$bible" "$bid"
+          vars=()
+          # Worker secrets, each optional: the key for sending email sign-in
+          # codes (resend.com) and the Google and Facebook sign-in apps. Without one, that
+          # way of signing in says it is not ready; everything else works.
+          node -e 'const k=["EMAIL_API_KEY","GOOGLE_CLIENT_ID","GOOGLE_CLIENT_SECRET","FACEBOOK_APP_ID","FACEBOOK_APP_SECRET","SIEGE_API_URL","SIEGE_API_KEY","SIEGE_API_HEADERS","SIEGE_MODEL_SERMON","SIEGE_PRICE_SERMON","SIEGE_MONTHLY_CENTS","SIEGE_MODEL_SERMON_RICH","SIEGE_PRICE_SERMON_RICH"];const o={};for(const n of k)if(process.env[n])o[n]=process.env[n];else console.log(`::notice::The secret ${n} is not set, so what needs it is off. See notes/WEB_NOTES.md.`);if(Object.keys(o).length)require("fs").writeFileSync(process.env.RUNNER_TEMP+"/secrets.json",JSON.stringify(o))'
+          if [ -f "$RUNNER_TEMP/secrets.json" ]; then vars+=(--secrets-file "$RUNNER_TEMP/secrets.json"); fi
+          if [ "$BRANCH" = "main" ] || ! npx wrangler deployments list >/dev/null 2>&1; then
+            # main, or the very first publish (a preview needs the site to exist).
+            npx wrangler deploy "${vars[@]}" | tee publish.log
+          else
+            alias=$(echo "$BRANCH" | tr -c 'a-zA-Z0-9\n' '-' | tr 'A-Z' 'a-z' | cut -c1-40 | sed 's/-*$//')
+            set -o pipefail
+            if ! npx wrangler versions upload "${vars[@]}" --preview-alias "$alias" 2>&1 | tee publish.log; then
+              # A preview cannot add a new Durable Object (that needs the live
+              # publish). Publish the preview without it; reading together then
+              # says it is not on this copy yet.
+              grep -q -i -E 'migration|durable' publish.log || exit 1
+              grep -v -E '"(durable_objects|migrations)"' wrangler.jsonc > wrangler.preview.jsonc
+              npx wrangler versions upload "${vars[@]}" -c wrangler.preview.jsonc --preview-alias "$alias" | tee publish.log
+            fi
+          fi
+          rm -f "$RUNNER_TEMP/secrets.json"
+          # The live site now reads the newest Bible database; older copies go.
+          if [ "$BRANCH" = "main" ] && [ -n "$loaded" ]; then
+            for old in $(npx wrangler d1 list --json 2>/dev/null | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{for(const d of JSON.parse(s))if(d.name.startsWith("branded-4-life-bible-")&&d.name!==process.argv[1])console.log(d.name)}catch{}})' "$bible"); do
+              npx wrangler d1 delete "$old" -y >/dev/null 2>&1 && echo "Removed the old $old." || true
+            done
+          fi
+          # Cloudflare gives no preview address to a worker with a Durable
+          # Object, so there may be none to show.
+          url=$(grep -oE 'https://[a-zA-Z0-9.-]+\.workers\.dev' publish.log | tail -1 || true)
+          echo "### Published: ${url:-uploaded (no preview address for this worker)}" >> "$GITHUB_STEP_SUMMARY"

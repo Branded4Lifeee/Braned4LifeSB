@@ -1,0 +1,57 @@
+# Siege
+
+Siege is the Bible teacher built into the website and the Android app: it answers questions from the app's own Bible data, plans sermons, and (signed in, with permission) remembers what matters. The owner approved the design on 2026-12-15. It is built in steps, each its own pull request:
+
+1. Bible data on the server and the lookup tools (this step).
+2. Ask Siege on the website: chat, tappable verses, limits, free models on Cloudflare Workers AI.
+3. Sermon planner, with a paid model and the free models as fallback.
+4. Memory and conversations in the account.
+5. Siege in the Android app.
+
+## Rules every step keeps
+
+- Siege never types Scripture itself. It writes reference tokens such as `ROM.8.28-30` and the app shows the real text from its own data. The server checks every token.
+- Everything it looks up is read-only and public Bible data. Tools never take a user id from the model.
+- New interface text goes through `t()` with all five translations.
+- Model names, the paid service's address and its key live in GitHub secrets and Worker variables, not in the code.
+
+## Step 1: the Bible database
+
+`tool/build_siege_db.py` builds one SQLite database from `assets/*.db.gz` (main text, other translations, cross-references, original words, lexicon, Matthew Henry, Jamieson-Fausset-Brown, Easton, Smith, Tyndale notes and introductions, Nave's topics, people and places). About 140 MB with the search index. `web/worker/siege/fts.sql` adds the full-text index of the main text.
+
+The Website workflow loads it into a D1 database named `branded-4-life-bible-<fingerprint>` (the fingerprint changes only when the data or the script changes), writes a `ready` table last, binds it as `BIBLE` (`web/scripts/bible-binding.mjs`) and deletes older copies.
+
+Loading costs D1 rows written: about 1.2 million rows plus their indexes and the search index, roughly 3.5 million. The free plan allows 100,000 a day, and going over stops every D1 query on the account (sign-in, groups, Siege) until 00:00 UTC. On 2026-12-15 one full load and three failed half loads (each retried by the next deploy) went far over. So the workflow never loads it by itself: it happens only when the Website workflow is run by hand on main with "Load Siege's Bible data" ticked. Every other run binds the copy whose fingerprint matches, or else the newest copy there is (with a notice that the data has changed). A failed load deletes its half-loaded copy at once and keeps the one before. Before ticking it on the free plan, expect sign-in and Siege to stop for the rest of that UTC day; on Workers Paid it costs nothing extra (50 million rows written a month are included).
+
+`web/worker/siege/tools.ts` has the ten lookups the model can call: `get_passage`, `search_bible`, `topic`, `cross_references`, `original_words`, `word_study`, `study_notes`, `book_intro`, `dictionary`, `person_place`. The King James stays held back in the United Kingdom, as everywhere else. `web/tests/siege-tools.test.ts` builds a small copy with sixteen books and checks each tool.
+
+`GET /StudyBible/api/siege/status` answers `{"bible": true, "books": 83}` once the database is in place.
+
+## Step 2: asking Siege on the website
+
+- Server: `web/worker/siege/` (`index.ts` routes `/api/siege/status` and `/api/siege/ask`, `model.ts` the look-up loop, `check.ts` checks every verse token and swaps typed quotes for real text, `guard.ts` limits, `prompt.ts` the instructions).
+- Models are set in `web/wrangler.jsonc` vars: `SIEGE_MODEL` for questions, `SIEGE_MODEL_DEEP` for "Go deeper". Set the var `SIEGE` to `off` to turn Siege off without a deploy of code.
+- Limits: signed out 3 questions a day, signed in 10. The whole site stops at 9,500 of the 10,000 free neurons a day; signed-out questions stop at 85% of that. Counts are in D1 (`siege_use`, `siege_day`, migration 0005); questions themselves are not stored.
+- Page: `web/src/lib/siege/` (`Siege.svelte` panel, `answer.ts` turns tokens into chips, never HTML). Conversations stay in the browser (`b4l.siege`).
+- Owner step: if the deploy fails on the AI binding, add **Workers AI: Read** (and Edit) to the Cloudflare API token, then re-run the workflow.
+
+## Step 3: sermon plans
+
+- `POST /api/siege/sermon` (signed in only, 3 a day): topic and/or main passage, who will hear it, minutes. Siege studies first (passage, notes, cross-references, original words), then writes a plan with fixed sections: title and big idea, introduction, context, two to four points (text, meaning, supporting passage, illustration to adapt, application), gospel, conclusion, closing prayer, small-group questions, notes for the preacher.
+- Model: the paid service when its secrets are set and this month's spend is under the cap (`worker/siege/paid.ts`), otherwise the free models (the deeper one, then the everyday one). If the paid service fails or declines, the free models take over.
+- Secrets (GitHub > Settings > Secrets and variables > Actions; web.yml passes them to the Worker): `SIEGE_API_URL` (the service's messages endpoint), `SIEGE_API_KEY`, `SIEGE_API_HEADERS` (JSON of any other headers the service needs), `SIEGE_MODEL_SERMON`, `SIEGE_PRICE_SERMON` ("in,out" dollars per million tokens), `SIEGE_MONTHLY_CENTS` (cap; default 1000). Optional richer plans: `SIEGE_MODEL_SERMON_RICH` and `SIEGE_PRICE_SERMON_RICH`; when set, the planner offers a "Richer plan" box. Spend is counted per day in `siege_day.cents`.
+- Page: "Plan a sermon" in the Siege panel (`SermonPlanner.svelte`). "Save to sermon notes" saves it as an ordinary sermon note (plain text, verses written as references), so backups and sync carry it.
+
+## Step 4: memory
+
+- Signed in only, and only with "Let Siege remember things" on (Siege settings). Siege may call the `remember` tool once per answer; the fact is stored as pending (`siege_memory`, migration 0006) and the answer shows "Siege would like to remember: … Keep / No thanks". Nothing is kept without Keep. A server filter drops private topics, and nothing is proposed from a message where someone may be in danger. Pending facts are cleared after a week.
+- The 15 most recently used kept facts and the titles of the last 3 conversations go into the request note.
+- Conversations are saved to the account (`siege_conv` list, files at `siege/<user>/conv/<id>.json`, newest 100 kept) and pulled onto other devices; ones made before signing in are moved in.
+- Routes: `/api/siege/memory`, `/memory/<id>/keep|drop`, `/convs`, `/convs/<id>`. The account download includes Siege's data; deleting the account removes it.
+
+## Threads and the brain
+
+- `worker/siege/threads.ts`: before the model's first turn, `plan()` picks the lookups a question plainly needs (for each passage it names or the verse it was opened from: get_passage, study_notes, cross_references, original_words when words matter or going deeper; a search_bible for its key words) and `runThreads()` runs them side by side. Their results go to the model as a system note (`researchNote`). Every lookup the model asks for in one turn also runs through `runThreads`, so they run at the same time too. Sermons always get the deep set first.
+- Each thread sends `thread` events (`id`, `state` start|end, `text`, `values`); the page keeps the running ones (`siege.threads`, `sermonPlan.threads`; app `Siege.threads`, `planThreads`).
+- The brain: `web/src/lib/siege/brain.ts` (shape, regions, colours, `stageOf`), `brainGL.ts` (WebGL renderer: points, neurons, links, pulses; quality high/medium/low from the device, drops a level when frames run slow; stops off screen or in a hidden tab; still for reduced motion), `Brain.svelte`. App: `lib/siege/siege_brain.dart` (same generator and colours, drawn with drawRawAtlas; still when the phone asks for less motion, which tests use so pages settle).
+- Each part has its own colour: frontal violet (thinking), occipital blue (reading), right temporal teal (searching), left temporal orange (original words), parietal gold (checking), cerebellum and stem ember (writing). While Siege works every part glows a little, the parts of running threads burn bright, and random parts flare as other threads run.

@@ -1,0 +1,15 @@
+.dart_tool/
+build/
+android/
+.metadata
+*.iml
+.idea/
+.flutter-plugins
+.flutter-plugins-dependencies
+.desloppify/
+__pycache__/
+
+# graphify: keep the graph, drop local caches
+graphify-out/cache/
+graphify-out/graph.html
+graphify-out/.graphify_*

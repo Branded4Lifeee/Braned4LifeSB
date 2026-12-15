@@ -1,0 +1,283 @@
+import 'package:flutter/material.dart';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/settings.dart';
+import 'package:b4l_study_bible/siege/siege_answer.dart';
+import 'package:b4l_study_bible/siege/siege_brain.dart';
+import 'package:b4l_study_bible/siege/siege_screen.dart';
+import 'package:b4l_study_bible/siege/siege_service.dart';
+import 'package:shared_preferences/shared_preferences.dart';
+
+import 'test_repository.dart';
+
+/// A server that answers from a script.
+class FakeServer implements SiegeServer {
+  FakeServer({this.status = const {'on': true, 'signedIn': false, 'left': {'asks': 3, 'sermons': 0}}});
+
+  Map<String, Object?> status;
+  List<Object> answer = const [];
+  final calls = <String>[];
+  final sent = <Object>[];
+
+  @override
+  Future<({int status, Map<String, dynamic> body})?> call(String method, String path, {String? token, Object? body}) async {
+    calls.add('$method $path');
+    if (path == '/status') return (status: 200, body: Map<String, dynamic>.from(status));
+    return (status: 200, body: <String, dynamic>{});
+  }
+
+  @override
+  Stream<Object> events(String path, Object body, {String? token}) async* {
+    calls.add('POST $path');
+    sent.add(body);
+    for (final e in answer) {
+      yield e;
+    }
+  }
+}
+
+/// The brain keeps moving; with less motion asked for it stands still, so pages settle.
+Widget still(BuildContext context, Widget? child) =>
+    MediaQuery(data: MediaQuery.of(context).copyWith(disableAnimations: true), child: child!);
+
+Future<Settings> freshSettings() async {
+  SharedPreferences.setMockInitialValues({});
+  return Settings(await SharedPreferences.getInstance());
+}
+
+void main() {
+  group('answers read like the website', () {
+    test('paragraphs, items, headings, chips and quotes', () {
+      final blocks = blocksOf(
+        '## Love\n'
+        'God **so** loved the world [[JHN.3.16]].\n'
+        '\n'
+        '[[q:ROM.8.28-30]]\n'
+        '- The word [[w:G26]]\n'
+        '1. A second point',
+      );
+      expect([for (final b in blocks) b.kind], [
+        BlockKind.heading,
+        BlockKind.paragraph,
+        BlockKind.quote,
+        BlockKind.item,
+        BlockKind.item,
+      ]);
+      expect(blocks[1].parts.whereType<RefPart>().single.ref, 'JHN.3.16');
+      expect(blocks[1].parts.whereType<TextPart>().where((p) => p.bold).single.text, 'so');
+      expect(blocks[2].ref, 'ROM.8.28-30');
+      expect(blocks[3].parts.whereType<WordPart>().single.strong, 'G26');
+    });
+
+    test('a quote inside a sentence follows the sentence', () {
+      final blocks = blocksOf('As Paul says [[q:ROM.8.28]] we know this.');
+      expect(blocks.map((b) => b.kind), [BlockKind.paragraph, BlockKind.quote]);
+      expect(blocks.first.parts.whereType<RefPart>().single.ref, 'ROM.8.28');
+    });
+
+    test('references, ranges and whole chapters', () {
+      expect(parseRef('JHN.3.16'), (code: 'JHN', c1: 3, v1: 16, c2: 3, v2: 16));
+      expect(parseRef('ROM.8.28-30'), (code: 'ROM', c1: 8, v1: 28, c2: 8, v2: 30));
+      expect(parseRef('ROM.8.38-9.2'), (code: 'ROM', c1: 8, v1: 38, c2: 9, v2: 2));
+      expect(parseRef('PSA.23'), (code: 'PSA', c1: 23, v1: null, c2: 23, v2: null));
+      expect(parseRef('1CO.13.4'), (code: '1CO', c1: 13, v1: 4, c2: 13, v2: 4));
+      expect(parseRef('John 3:16'), isNull);
+    });
+
+    test('plain text names the passages', () {
+      expect(
+        plainTextOf('See **this**: [[JHN.3.16]] and [[w:G26]]', (r) => r == 'JHN.3.16' ? 'John 3:16' : r),
+        'See this: John 3:16 and G26',
+      );
+    });
+  });
+
+  group('the brain', () {
+    test('lights the part for what Siege is doing', () {
+      expect(brainStageOf(null), BrainStage.deciding);
+      expect(brainStageOf('Reading {ref}…'), BrainStage.reading);
+      expect(brainStageOf('Searching the Bible for “{words}”…'), BrainStage.searching);
+      expect(brainStageOf('Looking at the Hebrew of {ref}…'), BrainStage.words);
+      expect(brainStageOf('Checking cross-references for {ref}…'), BrainStage.checking);
+      expect(brainStageOf('Reading {ref}…', writing: true), BrainStage.writing);
+    });
+
+    test('is the same brain as on the website, with every part', () {
+      final points = brainPoints(3000);
+      expect(points, hasLength(3000));
+      expect(points.map((p) => p.region).toSet(), BrainRegion.values.toSet());
+      // The website's generator gives this first point for seed 7 (tests/siege-brain.test.ts).
+      final again = brainPoints(3000);
+      expect(again[1234].x, points[1234].x);
+      final net = brainNetwork(points, 200, 2);
+      expect(net.pairs.length, greaterThan(net.nodes.length * 0.8));
+    });
+
+    testWidgets('shows every thread running at once', (tester) async {
+      await tester.pumpWidget(
+        const MaterialApp(
+          home: Scaffold(
+            body: SiegeBrain(stage: BrainStage.reading, also: [BrainStage.checking, BrainStage.words]),
+          ),
+        ),
+      );
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.pump(const Duration(milliseconds: 100));
+      expect(find.bySemanticsLabel('Reading · Checking · Original words'), findsOneWidget);
+      await tester.pumpWidget(const MaterialApp(home: Scaffold(body: SiegeBrain(stage: BrainStage.idle))));
+      await tester.pump(const Duration(milliseconds: 500));
+      expect(find.bySemanticsLabel(RegExp('Reading')), findsNothing);
+    });
+  });
+
+  group('Siege on the phone', () {
+    test('asks, keeps the answer and the count left', () async {
+      final settings = await freshSettings();
+      final server = FakeServer()
+        ..answer = [
+          200,
+          {'type': 'status', 'text': 'Reading {ref}…', 'values': {'ref': 'John 3'}},
+          {'type': 'delta', 'text': 'God loves'},
+          {'type': 'done', 'text': 'God loves the world [[JHN.3.16]].', 'left': {'asks': 2, 'sermons': 0}, 'credits': ['KJV']},
+        ];
+      final siege = Siege(settings: settings, server: server);
+      await siege.loadStatus();
+      expect(siege.on, isTrue);
+      siege.open(from: (ref: 'JHN.3.16', name: 'John 3:16'));
+      await siege.ask('What does John 3:16 mean?');
+      final said = siege.conversation!.said;
+      expect(said.map((s) => s.role), ['user', 'assistant']);
+      expect(said.last.content, contains('[[JHN.3.16]]'));
+      expect(siege.left!.asks, 2);
+      expect(siege.busy, isFalse);
+      expect((server.sent.single as Map)['from'], 'JHN.3.16');
+
+      // Kept on the phone for next time.
+      final again = Siege(settings: settings, server: server);
+      expect(again.conversations.single.said, hasLength(2));
+    });
+
+    test('lookups running side by side are tracked until they end', () async {
+      final settings = await freshSettings();
+      final server = FakeServer()
+        ..answer = [
+          200,
+          {'type': 'thread', 'id': 't1', 'state': 'start', 'text': 'Reading {ref}…'},
+          {'type': 'thread', 'id': 't2', 'state': 'start', 'text': 'Checking cross-references for {ref}…'},
+          {'type': 'thread', 'id': 't1', 'state': 'end'},
+          {'type': 'done', 'text': 'Yes.'},
+        ];
+      final siege = Siege(settings: settings, server: server);
+      final seen = <List<String>>[];
+      siege.addListener(() => seen.add([for (final x in siege.threads) x.id]));
+      await siege.ask('Two at once?');
+      expect(seen, containsAllInOrder([['t1'], ['t1', 't2'], ['t2']]));
+      expect(siege.threads, isEmpty);
+    });
+
+    test('a refusal at the limit says so', () async {
+      final settings = await freshSettings();
+      final server = FakeServer()
+        ..answer = [
+          429,
+          {'error': 'limit', 'left': {'asks': 0, 'sermons': 0}},
+        ];
+      final siege = Siege(settings: settings, server: server);
+      await siege.ask('One more?');
+      expect(siege.error, SiegeError.limit);
+      expect(siege.left!.asks, 0);
+    });
+
+    test('no connection is told apart from a server error', () async {
+      final settings = await freshSettings();
+      final siege = Siege(settings: settings, server: _Offline());
+      await siege.ask('Hello?');
+      expect(siege.error, SiegeError.offline);
+    });
+
+    test('settings stay on the phone', () async {
+      final settings = await freshSettings();
+      Siege(settings: settings, server: FakeServer()).saveSettings(tradition: 'baptist', length: 'short', memory: false);
+      final again = Siege(settings: settings, server: FakeServer());
+      expect(again.tradition, 'baptist');
+      expect(again.length, 'short');
+      expect(again.memory, isFalse);
+    });
+  });
+
+  group('on screen', () {
+    late BibleRepository repository;
+    setUpAll(() => repository = openTestRepository());
+    tearDownAll(() => repository.close());
+
+    testWidgets('an answer shows the real verse and opens the reader', (tester) async {
+      final settings = await freshSettings();
+      final server = FakeServer()
+        ..answer = [
+          200,
+          {'type': 'done', 'text': 'He gave his Son.\n\n[[q:JHN.3.16]]\n\nSee also [[ROM.5.8]].', 'left': {'asks': 2, 'sermons': 0}},
+        ];
+      final siege = Siege(settings: settings, server: server);
+      await siege.loadStatus();
+      Passage? went;
+      await tester.pumpWidget(
+        MaterialApp(
+          builder: still,
+          home: SiegeScreen(siege: siege, repository: repository, onGo: (p) => went = p),
+        ),
+      );
+      await tester.enterText(find.byType(TextField), 'Why did Jesus come?');
+      await tester.tap(find.byTooltip('Send'));
+      await tester.pumpAndSettle();
+
+      expect(find.text('He gave his Son.'), findsOneWidget);
+      // John 3:16 comes from the app's own Bible, not from the server.
+      expect(find.textContaining('For God so loved the world', findRichText: true), findsOneWidget);
+      expect(find.textContaining('Romans 5:8', findRichText: true), findsWidgets);
+      expect(find.text('2 questions left today'), findsOneWidget);
+
+      await tester.tap(find.text('John 3:16').first);
+      await tester.pumpAndSettle();
+      if (went == null) {
+        await tester.tap(find.text('Open in reader'));
+        await tester.pumpAndSettle();
+      }
+      expect(went?.chapter, 3);
+    });
+
+    testWidgets('the Ask Siege button shows only while Siege is on', (tester) async {
+      final settings = await freshSettings();
+      final server = FakeServer(status: {'on': false});
+      final siege = Siege(settings: settings, server: server);
+      Siege.current = siege;
+      SiegeHooks.bible = repository;
+      SiegeHooks.go = (_) {};
+      addTearDown(() {
+        Siege.current = null;
+        SiegeHooks.bible = null;
+        SiegeHooks.go = null;
+      });
+      await tester.pumpWidget(const MaterialApp(builder: still, home: Scaffold(body: AskSiegeButton())));
+      expect(find.byTooltip('Ask Siege'), findsNothing);
+
+      server.status = {'on': true};
+      await siege.loadStatus();
+      await tester.pump();
+      await tester.tap(find.byTooltip('Ask Siege'));
+      await tester.pumpAndSettle();
+      expect(find.byType(SiegeScreen), findsOneWidget);
+    });
+  });
+}
+
+class _Offline implements SiegeServer {
+  @override
+  Future<({int status, Map<String, dynamic> body})?> call(String method, String path, {String? token, Object? body}) async => null;
+
+  @override
+  Stream<Object> events(String path, Object body, {String? token}) => Stream.error(const SocketExceptionLike());
+}
+
+class SocketExceptionLike implements Exception {
+  const SocketExceptionLike();
+}

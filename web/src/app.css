@@ -1,0 +1,115 @@
+@font-face { font-family: 'Spectral'; src: url('/StudyBible/fonts/Spectral-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Spectral'; src: url('/StudyBible/fonts/Spectral-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Zilla Slab'; src: url('/StudyBible/fonts/ZillaSlab-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Zilla Slab'; src: url('/StudyBible/fonts/ZillaSlab-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
+@font-face { font-family: 'Atkinson Hyperlegible'; src: url('/StudyBible/fonts/AtkinsonHyperlegible-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+@font-face { font-family: 'Noto Serif Hebrew'; src: url('/StudyBible/fonts/NotoSerifHebrew.ttf') format('truetype'); font-display: swap; }
+@font-face { font-family: 'Noto Sans Syriac'; src: url('/StudyBible/fonts/NotoSansSyriac.ttf') format('truetype'); font-display: swap; }
+
+:root {
+  /* Spacing and motion tokens; colours are set from themes.ts. */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 40px;
+  --space-7: 64px;
+  --radius: 14px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-spring: linear(0, 0.009, 0.035 2.1%, 0.141, 0.281 6.7%, 0.723 12.9%, 0.938 16.7%, 1.017, 1.077, 1.121, 1.149 24.3%, 1.159, 1.163, 1.161, 1.154 29.9%, 1.129 32.8%, 1.051 39.6%, 1.017 43.1%, 0.991, 0.977 51%, 0.974 53.8%, 0.975 57.1%, 0.997 69.8%, 1.003 76.9%, 1);
+  --dur-quick: 180ms;
+  --dur-calm: 520ms;
+  --reading-font: 'Spectral', Georgia, serif;
+  --ui-font: 'Atkinson Hyperlegible', system-ui, sans-serif;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root { --dur-quick: 0ms; --dur-calm: 0ms; }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  min-height: 100dvh;
+  background: var(--base);
+  color: var(--text);
+  font-family: var(--ui-font);
+  line-height: 1.5;
+  transition: background-color var(--dur-calm) var(--ease-out), color var(--dur-calm) var(--ease-out);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+
+::selection { background: color-mix(in srgb, var(--accent) 35%, transparent); }
+
+/* Turning the page: the old chapter slides away, the new one comes in from
+   the side it was pulled from. Picking from the list cross-fades and rises. */
+::view-transition-old(chapter),
+::view-transition-new(chapter) {
+  animation-duration: 420ms;
+  animation-timing-function: var(--ease-out);
+}
+html[data-move='next']::view-transition-old(chapter) { animation-name: out-left; }
+html[data-move='next']::view-transition-new(chapter) { animation-name: in-right; }
+html[data-move='prev']::view-transition-old(chapter) { animation-name: out-right; }
+html[data-move='prev']::view-transition-new(chapter) { animation-name: in-left; }
+html[data-move='pick']::view-transition-old(chapter) { animation-name: sink; }
+html[data-move='pick']::view-transition-new(chapter) { animation-name: lift; }
+
+@keyframes out-left { to { transform: translateX(-28%) scale(0.96); opacity: 0; filter: blur(4px); } }
+@keyframes in-right { from { transform: translateX(28%) scale(0.98); opacity: 0; } }
+@keyframes out-right { to { transform: translateX(28%) scale(0.96); opacity: 0; filter: blur(4px); } }
+@keyframes in-left { from { transform: translateX(-28%) scale(0.98); opacity: 0; } }
+@keyframes sink { to { transform: scale(0.94); opacity: 0; filter: blur(6px); } }
+@keyframes lift { from { transform: translateY(40px); opacity: 0; } }
+
+/* Pages of lists (Study, Library): one look for all of them. Quiet type, hairlines and room to breathe. */
+.pg { max-width: 680px; margin: 0 auto; padding: var(--space-5) var(--space-5) 150px; }
+.pg h1 { font-family: var(--heading-font), serif; font-weight: 400; font-size: clamp(2.2rem, 9vw, 3.2rem); letter-spacing: -0.01em; margin: var(--space-4) 0 var(--space-3); line-height: 1.05; }
+.pg h2 { font-family: var(--ui-font); font-size: 0.74rem; font-weight: 600; letter-spacing: 0.16em; text-transform: uppercase; margin: var(--space-7) 0 var(--space-2); color: var(--accent); }
+.pg .intro { font-family: var(--reading-font); font-size: 1.1rem; line-height: 1.6; color: color-mix(in srgb, var(--text) 82%, var(--muted)); }
+.pg .quiet { color: var(--muted); }
+.pg .back { display: inline-flex; align-items: center; gap: 0.4em; min-height: 44px; padding: 0; border: none; background: none; color: var(--muted); font: inherit; font-size: 0.92rem; cursor: pointer; transition: color var(--dur-quick); }
+.pg .back:hover { color: var(--accent); }
+.pg .row { position: relative; display: grid; gap: 3px; width: 100%; padding: var(--space-4) 0; border: none; border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent); background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer; transition: opacity var(--dur-quick); animation: pg-rise var(--dur-calm) var(--ease-out) both; animation-delay: calc(min(var(--i, 0), 12) * 30ms); }
+.pg button.row, .pg a.row { padding-right: 28px; }
+.pg button.row::after, .pg a.row::after { content: ''; position: absolute; right: 6px; top: 50%; width: 7px; height: 7px; border: solid var(--muted); border-width: 1.5px 1.5px 0 0; transform: translateY(-50%) rotate(45deg); opacity: 0.6; transition: transform var(--dur-quick) var(--ease-out), opacity var(--dur-quick); }
+.pg button.row:hover::after, .pg a.row:hover::after { opacity: 1; transform: translate(3px, -50%) rotate(45deg); border-color: var(--accent); }
+.pg .row:active { opacity: 0.7; }
+.pg .row strong { font-family: var(--reading-font); font-size: 1.16rem; font-weight: 500; }
+.pg .row span { color: var(--muted); font-size: 0.95rem; }
+.pg .search { width: 100%; min-height: 50px; padding: 0 var(--space-5); border-radius: 999px; border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 70%, transparent); color: var(--text); font: inherit; margin: var(--space-2) 0 var(--space-3); transition: border-color var(--dur-quick); }
+.pg .search:focus { border-color: var(--accent); outline: none; }
+.pg .chips { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-2) 0; }
+.pg .chips button { min-height: 40px; padding: 0 var(--space-4); border-radius: 999px; border: 1px solid color-mix(in srgb, var(--line) 85%, transparent); background: none; color: var(--text); font: inherit; font-size: 0.92rem; cursor: pointer; transition: background-color var(--dur-quick), border-color var(--dur-quick); }
+.pg .chips button:hover { border-color: var(--muted); }
+.pg .chips button.on, .pg .chips button[aria-pressed='true'] { background: var(--text); border-color: var(--text); color: var(--base); font-weight: 600; }
+.pg .text { font-family: var(--reading-font); font-size: 1.07rem; line-height: 1.65; }
+.pg .link { padding: 0; border: none; background: none; color: var(--accent); font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; text-decoration-color: color-mix(in srgb, var(--accent) 40%, transparent); }
+.pg .credit { font-size: 0.8rem; color: var(--muted); margin-top: var(--space-6); }
+@keyframes pg-rise { from { opacity: 0; transform: translateY(8px); } }
+
+@media print {
+  header.bar, nav.dock, .dock-fade, .skip, .listenbar { display: none !important; }
+  body, html { background: #fff !important; color: #000 !important; }
+  main { padding: 0 !important; }
+  .pg { max-width: none; padding: 0; color: #000; }
+  .pg h1, .pg h2 { color: #000; }
+  .pg .chips, .pg .back, .pg .go, .pg .link { display: none !important; }
+  .pg blockquote { break-inside: avoid; }
+}
+
+/* The study desk: with the study panel open on a wide screen, the text moves aside to make room. */
+@media (min-width: 1200px) {
+  html[data-desk] .chapter { margin-right: 520px; margin-left: auto; max-width: calc(100vw - 560px); }
+}

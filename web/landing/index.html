@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0a0604" />
+    <meta name="description" content="Branded 4 Life: a free study Bible, in your browser and on Android. Nobody should have to pay to learn about God." />
+    <title>Branded 4 Life</title>
+    <meta property="og:title" content="Branded 4 Life Study Bible" />
+    <meta property="og:description" content="Nobody should have to pay to learn about God. A free study Bible in your browser and on Android." />
+    <meta property="og:image" content="https://branded4life.net/StudyBible/icons/social.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/StudyBible/icons/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/StudyBible/icons/apple-touch-icon.png" />
+    <style>
+      @font-face { font-family: 'Spectral'; src: url('/StudyBible/fonts/Spectral-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
+      @font-face { font-family: 'Spectral'; src: url('/StudyBible/fonts/Spectral-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
+      @font-face { font-family: 'Atkinson Hyperlegible'; src: url('/StudyBible/fonts/AtkinsonHyperlegible-Regular.ttf') format('truetype'); font-display: swap; }
+      :root { --base: #0a0604; --gold: #f3c46a; --flame: #ff7a1a; --ivory: #f6ecdc; --mist: #d9c6ab; --line: #4a2a16; }
+      * { box-sizing: border-box; }
+      html, body { margin: 0; min-height: 100%; }
+      body {
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        background: var(--base);
+        color: var(--ivory);
+        font-family: 'Atkinson Hyperlegible', system-ui, sans-serif;
+        overflow-x: hidden;
+      }
+      /* Firelight: two warm glows that breathe and drift. */
+      body::before, body::after {
+        content: '';
+        position: fixed;
+        inset: -30%;
+        z-index: -2;
+        pointer-events: none;
+      }
+      body::before {
+        background:
+          radial-gradient(38% 28% at 50% 30%, rgb(255 122 26 / 0.30), transparent 70%),
+          radial-gradient(30% 22% at 30% 60%, rgb(243 196 106 / 0.10), transparent 70%),
+          radial-gradient(30% 22% at 72% 70%, rgb(255 90 20 / 0.10), transparent 70%);
+        animation: drift 30s ease-in-out infinite alternate;
+      }
+      body::after {
+        background: radial-gradient(26% 20% at 50% 32%, rgb(255 170 60 / 0.22), transparent 70%);
+        animation: breathe 4.5s ease-in-out infinite alternate;
+      }
+      @keyframes drift { to { transform: translate(4%, 3%) rotate(4deg); } }
+      @keyframes breathe { from { opacity: 0.55; transform: scale(0.97); } to { opacity: 1; transform: scale(1.04); } }
+      canvas { position: fixed; inset: 0; width: 100%; height: 100%; z-index: -1; pointer-events: none; }
+      body { display: block; place-items: initial; }
+      a { color: var(--gold); text-decoration: none; }
+      a:focus-visible, button:focus-visible { outline: 2px solid var(--gold); outline-offset: 3px; }
+      .wrap { width: 100%; max-width: 1200px; margin: 0 auto; padding-inline: 28px; }
+      nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; padding-top: 20px; padding-bottom: 20px; }
+      .brand { display: flex; align-items: center; gap: 12px; color: var(--ivory); font-family: Spectral, Georgia, serif; font-size: 1.35rem; }
+      .brand img { width: 42px; height: 42px; border-radius: 50%; box-shadow: 0 0 24px rgb(255 122 26 / 0.4); }
+      .menu { display: flex; flex-wrap: wrap; align-items: center; gap: 22px; font-size: 0.98rem; }
+      .menu a { color: var(--mist); }
+      .menu a:hover { color: var(--ivory); }
+      .btn { display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; border-radius: 999px; border: 1px solid rgb(246 236 220 / 0.3); color: var(--ivory); font-size: 1.02rem; font-weight: 600; transition: transform 180ms, box-shadow 180ms, border-color 180ms; }
+      .btn:hover { border-color: var(--gold); }
+      .btn:active { transform: scale(0.97); }
+      .btn.main { background: linear-gradient(180deg, #ffd88a, #f0a840); border-color: #f0a840; color: #1a0c04; box-shadow: 0 0 30px rgb(255 122 26 / 0.35); }
+      .btn.main:hover { box-shadow: 0 0 44px rgb(255 140 40 / 0.55); }
+      .menu .btn { min-height: 44px; padding: 0 20px; color: #1a0c04; }
+      .hero { display: flex; flex-wrap: wrap; align-items: center; gap: 56px; padding-top: 48px; padding-bottom: 88px; }
+      .hero .text { flex: 1 1 480px; display: grid; gap: 22px; animation: rise 900ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+      .label { font-size: 0.78rem; font-weight: 600; letter-spacing: 0.18em; text-transform: uppercase; color: var(--gold); }
+      h1 { margin: 0; font-family: Spectral, Georgia, serif; font-weight: 400; font-size: clamp(2.6rem, 6vw, 4.6rem); line-height: 1.04; text-shadow: 0 0 40px rgb(255 122 26 / 0.25); }
+      .lead { margin: 0; color: var(--mist); font-size: 1.18rem; line-height: 1.6; max-width: 34em; }
+      .buttons { display: flex; flex-wrap: wrap; gap: 12px; }
+      .card { flex: 1 1 360px; display: flex; justify-content: center; animation: rise 900ms 120ms cubic-bezier(0.22, 1, 0.36, 1) both; }
+      .verse { position: relative; width: 100%; max-width: 440px; min-height: 420px; display: flex; flex-direction: column; justify-content: flex-end; gap: 8px; padding: 28px; border-radius: 28px; border: 1px solid rgb(243 196 106 / 0.25); background: linear-gradient(180deg, rgb(10 6 4 / 0.1) 20%, rgb(10 6 4 / 0.95)), url('/StudyBible/data/art/hero/006.webp') center 30% / cover; box-shadow: 0 30px 80px rgb(0 0 0 / 0.6), 0 0 80px rgb(255 122 26 / 0.18); }
+      .verse q { quotes: none; font-family: Spectral, Georgia, serif; font-size: 1.8rem; line-height: 1.25; color: var(--ivory); }
+      .verse span { color: var(--mist); font-size: 0.95rem; }
+      section { padding-bottom: 88px; }
+      .three { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px; }
+      .feat { padding: 26px; border-radius: 22px; border: 1px solid rgb(243 196 106 / 0.14); background: rgb(23 14 9 / 0.7); }
+      .feat h2 { margin: 12px 0 8px; font-family: Spectral, Georgia, serif; font-weight: 400; font-size: 1.7rem; }
+      .feat p { margin: 0; color: var(--mist); line-height: 1.6; }
+      .feat svg { width: 28px; height: 28px; fill: none; stroke: var(--gold); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+      .head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; margin-bottom: 22px; }
+      .head h2, .band h2 { margin: 0; font-family: Spectral, Georgia, serif; font-weight: 400; font-size: clamp(2rem, 4vw, 2.8rem); }
+      .rooms { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 14px; }
+      .rooms a { position: relative; height: 220px; display: flex; align-items: flex-end; padding: 16px; border-radius: 20px; border: 1px solid rgb(243 196 106 / 0.16); color: var(--ivory); font-family: Spectral, Georgia, serif; font-size: 1.35rem; overflow: hidden; background-size: cover; background-position: center; transition: transform 300ms cubic-bezier(0.22, 1, 0.36, 1); }
+      .rooms a::before { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 35%, rgb(10 6 4 / 0.92)); }
+      .rooms a span { position: relative; }
+      .rooms a:hover { transform: translateY(-3px); }
+      .band { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 32px; padding: 44px; border-radius: 28px; border: 1px solid rgb(255 122 26 / 0.3); background: linear-gradient(135deg, rgb(255 122 26 / 0.18), rgb(243 196 106 / 0.04)); }
+      .band > div:first-child { flex: 1 1 420px; display: grid; gap: 12px; }
+      .band p { margin: 0; color: var(--mist); font-size: 1.08rem; line-height: 1.6; }
+      .band .note { font-size: 0.9rem; }
+      footer { border-top: 1px solid rgb(243 196 106 / 0.12); }
+      footer .wrap { display: flex; align-items: center; flex-wrap: wrap; justify-content: space-between; gap: 16px; padding-top: 26px; padding-bottom: 36px; color: #a89a85; font-size: 0.92rem; }
+      footer .links { display: flex; flex-wrap: wrap; gap: 20px; }
+      footer a { color: var(--mist); }
+      @media (max-width: 640px) { .menu a:not(.btn) { display: none; } .band { padding: 28px; } .verse { min-height: 340px; } }
+      @keyframes rise { from { opacity: 0; transform: translateY(16px); } }
+      @media (prefers-reduced-motion: reduce) { *, body::before, body::after { animation: none !important; } canvas { display: none; } }
+    </style>
+  </head>
+  <body>
+    <canvas id="embers" aria-hidden="true"></canvas>
+    <nav class="wrap" aria-label="Site">
+      <a class="brand" href="/"><img src="/StudyBible/brand/mark.webp" alt="" width="42" height="42" />Branded 4 Life</a>
+      <div class="menu">
+        <a href="/StudyBible/">Study Bible</a>
+        <a href="/download/android" download="branded-4-life.apk">Android app</a>
+        <a href="/verse-widget">Verse widget</a>
+        <a href="/browser-addon">Browser add-on</a>
+        <a class="btn main" href="/StudyBible/">Open the Study Bible</a>
+      </div>
+    </nav>
+    <main>
+      <div class="wrap hero">
+        <div class="text">
+          <span class="label">Free for everyone, always</span>
+          <h1>Nobody should have to pay to learn about God.</h1>
+          <p class="lead">A study Bible for your browser and your Android phone. 232 books, notes, maps, a timeline and the Hebrew, Aramaic and Greek under every verse. No price, no ads, nothing locked, and an account only if you want one.</p>
+          <div class="buttons">
+            <a class="btn main" href="/StudyBible/">Open the Study Bible</a>
+            <a class="btn" href="/download/android" download="branded-4-life.apk">Download the Android app</a>
+          </div>
+        </div>
+        <div class="card">
+          <a class="verse" id="verse" href="/StudyBible/">
+            <span class="label">Verse of the day</span>
+            <q id="verse-text">Jesus Christ is the same yesterday and today and forever.</q>
+            <span id="verse-ref">Hebrews 13:8</span>
+          </a>
+        </div>
+      </div>
+
+      <section class="wrap three" aria-label="What it does">
+        <div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 5c3-1.5 7-1.5 10 1 3-2.5 7-2.5 10-1v14c-3-1.5-7-1.5-10 1-3-2.5-7-2.5-10-1z" /><path d="M12 6v14" /></svg><h2>Read</h2><p>Only the words, on a quiet page. Listen aloud, present on a screen, or follow a plan that never makes you fall behind.</p></div>
+        <div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m15.5 8.5-2 5-5 2 2-5z" /></svg><h2>Study</h2><p>Tap any verse for its notes, cross references and original words. Guides for every book, a dictionary, maps and a timeline.</p></div>
+        <div class="feat"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.2" /><circle cx="17" cy="9" r="2.5" /><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15 14.2c3 0 5.5 1.8 5.5 4.8" /></svg><h2>Together</h2><p>Read the same chapter with a friend, follow a plan as a church, and share a study by one link.</p></div>
+      </section>
+
+      <section class="wrap" aria-labelledby="rooms-title">
+        <div class="head"><h2 id="rooms-title">Room to explore</h2><a href="/StudyBible/explore">Open Explore</a></div>
+        <div class="rooms">
+          <a href="/StudyBible/library" style="background-image: url('/StudyBible/data/art/hero/063.webp')"><span>Every book</span></a>
+          <a href="/StudyBible/stories" style="background-image: url('/StudyBible/data/art/hero/057.webp')"><span>Stories</span></a>
+          <a href="/StudyBible/study" style="background-image: url('/StudyBible/data/art/hero/036.webp')"><span>Study</span></a>
+          <a href="/StudyBible/explore/learn" style="background-image: url('/StudyBible/data/art/hero/061.webp')"><span>Learn</span></a>
+          <a href="/StudyBible/explore/see" style="background-image: url('/StudyBible/data/art/hero/059.webp')"><span>Maps and time</span></a>
+          <a href="/StudyBible/explore/pray" style="background-image: url('/StudyBible/data/art/hero/084.webp')"><span>Pray</span></a>
+        </div>
+      </section>
+
+      <section class="wrap">
+        <div class="band">
+          <div>
+            <h2>The same Bible on your phone</h2>
+            <p>The Android app works with no connection, puts a verse on your home screen and reads aloud in the car. Sign in if you like, and your notes follow you between the app and this site.</p>
+            <p class="note">The app installs from the file; your phone may ask you to allow installs from your browser.</p>
+          </div>
+          <div class="buttons">
+            <a class="btn main" href="/download/android" download="branded-4-life.apk">Download for Android</a>
+            <a class="btn" href="/verse-widget">Verse box for your website</a>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <span>Branded 4 Life · free, with no ads</span>
+        <div class="links"><a href="/StudyBible/privacy">Privacy</a><a href="/StudyBible/terms">Terms</a><a href="/StudyBible/about">Sources and credits</a><a href="https://github.com/Branded4Lifeee/B4LStudyBible">Source</a></div>
+      </div>
+    </footer>
+    <script>
+      // Today's verse, the same one the verse box shows.
+      fetch('/StudyBible/api/today?day=' + Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000))
+        .then((r) => (r.ok ? r.json() : null))
+        .then((v) => {
+          if (!v || !v.text) return;
+          document.getElementById('verse-text').textContent = v.text;
+          document.getElementById('verse-ref').textContent = v.reference;
+          if (v.link) document.getElementById('verse').href = new URL(v.link).pathname;
+        })
+        .catch(() => {});
+    </script>
+    <script>
+      // Embers rising from below and fading out. Stops when the page is hidden
+      // and is left out entirely for people who ask for less motion.
+      (() => {
+        if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+        const c = document.getElementById('embers');
+        const g = c.getContext('2d');
+        let w = 0, h = 0, dpr = 1;
+        const size = () => { dpr = Math.min(devicePixelRatio || 1, 2); w = c.width = innerWidth * dpr; h = c.height = innerHeight * dpr; };
+        size(); addEventListener('resize', size);
+        const n = Math.round(Math.min(70, innerWidth / 8));
+        const make = (start) => ({ x: Math.random() * w, y: start ? Math.random() * h : h + 10 * dpr, r: (0.6 + Math.random() * 1.8) * dpr,
+          vy: (0.25 + Math.random() * 0.7) * dpr, sway: Math.random() * 6.28, life: 0.4 + Math.random() * 0.6 });
+        const sparks = Array.from({ length: n }, () => make(true));
+        let last = performance.now();
+        const frame = (now) => {
+          const dt = Math.min(50, now - last) / 16.7; last = now;
+          g.clearRect(0, 0, w, h);
+          g.globalCompositeOperation = 'lighter';
+          for (const s of sparks) {
+            s.y -= s.vy * dt; s.sway += 0.02 * dt; s.x += Math.sin(s.sway) * 0.3 * dpr * dt;
+            const fade = Math.max(0, Math.min(1, s.y / h)) * s.life;
+            if (s.y < -10) Object.assign(s, make(false));
+            const grad = g.createRadialGradient(s.x, s.y, 0, s.x, s.y, s.r * 4);
+            grad.addColorStop(0, `rgba(255,200,120,${fade})`);
+            grad.addColorStop(0.4, `rgba(255,120,30,${fade * 0.5})`);
+            grad.addColorStop(1, 'rgba(255,80,0,0)');
+            g.fillStyle = grad; g.beginPath(); g.arc(s.x, s.y, s.r * 4, 0, 6.29); g.fill();
+          }
+          if (!document.hidden) requestAnimationFrame(frame);
+        };
+        document.addEventListener('visibilitychange', () => { if (!document.hidden) { last = performance.now(); requestAnimationFrame(frame); } });
+        requestAnimationFrame(frame);
+      })();
+    </script>
+  </body>
+</html>

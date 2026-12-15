@@ -1,0 +1,110 @@
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+
+import '../i18n/i18n.dart';
+import '../tour/tour_target.dart';
+
+/// The bar along the foot with the five places of the app.
+class GalleryNav extends StatelessWidget {
+  const GalleryNav({super.key, required this.index, required this.onChanged});
+
+  final int index;
+  final ValueChanged<int> onChanged;
+
+  /// Each place: the id the tour points at, its name, and its line icon,
+  /// drawn filled while the place is open.
+  static final tabs = [
+    ('today', msg('Today'), Icons.wb_sunny_outlined, Icons.wb_sunny),
+    ('read', msg('Bible'), Icons.menu_book_outlined, Icons.menu_book),
+    ('explore', msg('Explore'), Icons.explore_outlined, Icons.explore),
+    ('together', msg('Together'), Icons.group_outlined, Icons.group),
+    ('yours', msg('You'), Icons.person_outline, Icons.person),
+  ];
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Material(
+      color: scheme.surfaceContainerLowest,
+      child: DecoratedBox(
+        decoration: BoxDecoration(
+          border: Border(
+            top: BorderSide(color: scheme.outlineVariant, width: 0.8),
+          ),
+        ),
+        child: SafeArea(
+          top: false,
+          child: SizedBox(
+            height: 64,
+            child: Row(
+              children: [
+                for (final (i, (id, label, icon, lit)) in tabs.indexed)
+                  Expanded(
+                    child: TourTarget(
+                      id: 'nav-$id',
+                      child: Semantics(
+                        selected: i == index,
+                        button: true,
+                        child: InkResponse(
+                          containedInkWell: true,
+                          highlightShape: BoxShape.rectangle,
+                          onTap: () {
+                            HapticFeedback.selectionClick();
+                            onChanged(i);
+                          },
+                          child: _Place(
+                            icon: i == index ? lit : icon,
+                            lit: i == index,
+                            label: t(label),
+                            colour: i == index
+                                ? scheme.primary
+                                : scheme.onSurfaceVariant,
+                          ),
+                        ),
+                      ),
+                    ),
+                  ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+class _Place extends StatelessWidget {
+  const _Place({
+    required this.icon,
+    required this.lit,
+    required this.label,
+    required this.colour,
+  });
+
+  final IconData icon;
+  final bool lit;
+  final String label;
+  final Color colour;
+
+  @override
+  Widget build(BuildContext context) => Column(
+    mainAxisAlignment: MainAxisAlignment.center,
+    children: [
+      AnimatedSwitcher(
+        duration: const Duration(milliseconds: 220),
+        child: Icon(icon, key: ValueKey(lit), size: 26, color: colour),
+      ),
+      const SizedBox(height: 2),
+      // The bar keeps its height, so its words grow only so far.
+      MediaQuery.withClampedTextScaling(
+        maxScaleFactor: 1.3,
+        child: Text(
+          label,
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          style: TextStyle(fontSize: 11.5, color: colour),
+        ),
+      ),
+    ],
+  );
+}

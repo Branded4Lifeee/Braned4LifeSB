@@ -1,0 +1,630 @@
+/// Siege, the Bible teacher, in the app: the same server as the website
+/// (branded4life.net/StudyBible/api/siege, web/worker/siege). Questions and
+/// sermon plans come back as a stream of events; conversations are kept on
+/// the phone, and in the account when signed in.
+library;
+
+import 'dart:async';
+import 'dart:convert';
+import 'dart:io';
+import 'dart:math';
+
+import 'package:flutter/foundation.dart';
+
+import '../i18n/i18n.dart';
+import '../settings.dart';
+
+/// One thing said in a conversation.
+class Said {
+  Said({
+    required this.role,
+    required this.content,
+    required this.at,
+    this.credits = const [],
+    this.crisis = false,
+    List<Proposal>? proposals,
+  }) : proposals = proposals ?? [];
+
+  final String role;
+  final String content;
+  final int at;
+  final List<String> credits;
+
+  /// The answer came with the helpline card.
+  final bool crisis;
+
+  /// Facts Siege asked to remember: kept only if the person taps Keep.
+  final List<Proposal> proposals;
+
+  bool get mine => role == 'user';
+
+  Map<String, Object?> toJson() => {
+    'role': role,
+    'content': content,
+    'at': at,
+    if (credits.isNotEmpty) 'credits': credits,
+    if (crisis) 'crisis': true,
+    if (proposals.isNotEmpty) 'proposals': [for (final p in proposals) p.toJson()],
+  };
+
+  static Said? fromJson(Object? json) {
+    if (json is! Map) return null;
+    final role = json['role'];
+    final content = json['content'];
+    if ((role != 'user' && role != 'assistant') || content is! String) return null;
+    final at = json['at'];
+    return Said(
+      role: role as String,
+      content: content,
+      at: at is int ? at : 0,
+      credits: [for (final c in json['credits'] is List ? json['credits'] as List : const []) if (c is String) c],
+      crisis: json['crisis'] == true,
+      proposals: [for (final p in json['proposals'] is List ? json['proposals'] as List : const []) ?Proposal.fromJson(p)],
+    );
+  }
+}
+
+class Proposal {
+  Proposal(this.id, this.text, [this.state]);
+  final String id;
+  final String text;
+
+  /// 'kept' or 'dropped' once answered.
+  String? state;
+
+  Map<String, Object?> toJson() => {'id': id, 'text': text, 'state': ?state};
+
+  static Proposal? fromJson(Object? json) {
+    if (json is! Map || json['id'] is! String || json['text'] is! String) return null;
+    final state = json['state'];
+    return Proposal(json['id'] as String, json['text'] as String, state is String ? state : null);
+  }
+}
+
+class Conversation {
+  Conversation({required this.id, required this.title, required this.at, List<Said>? said}) : said = said ?? [];
+  final String id;
+  String title;
+  int at;
+  final List<Said> said;
+
+  Map<String, Object?> toJson() => {'id': id, 'title': title, 'at': at, 'said': [for (final s in said) s.toJson()]};
+
+  static Conversation? fromJson(Object? json) {
+    if (json is! Map || json['id'] is! String || json['title'] is! String || json['said'] is! List) return null;
+    final at = json['at'];
+    return Conversation(
+      id: json['id'] as String,
+      title: json['title'] as String,
+      at: at is int ? at : 0,
+      said: [for (final s in json['said'] as List) ?Said.fromJson(s)],
+    );
+  }
+}
+
+/// What is left today.
+typedef Allowance = ({int asks, int sermons});
+
+/// Why a question got no answer.
+enum SiegeError { limit, resting, offline, server, empty, signIn }
+
+/// The church traditions Siege can keep in mind, with their names.
+final traditions = [
+  ('catholic', msg('Catholic')),
+  ('orthodox', msg('Orthodox')),
+  ('lutheran', msg('Lutheran')),
+  ('reformed', msg('Reformed')),
+  ('wesleyan', msg('Methodist or Wesleyan')),
+  ('baptist', msg('Baptist')),
+  ('pentecostal', msg('Pentecostal')),
+  ('anglican', msg('Anglican')),
+  ('nondenominational', msg('Non-denominational')),
+];
+
+/// Who a sermon is for, with their names.
+final audiences = [
+  ('church', msg('Sunday church')),
+  ('youth', msg('Youth group')),
+  ('small group', msg('Small group')),
+  ('children', msg('Children')),
+  ('outreach', msg('Outreach, people new to faith')),
+];
+
+/// Lines the server shows while Siege looks things up
+/// (web/worker/siege/tools.ts statusLine), here so they are translated.
+final statusLines = [
+  msg('Reading {ref}…'),
+  msg('Searching the Bible for “{words}”…'),
+  msg('Looking up the topic “{words}”…'),
+  msg('Checking cross-references for {ref}…'),
+  msg('Looking at the Greek of {ref}…'),
+  msg('Looking at the Hebrew of {ref}…'),
+  msg('Studying the word {words}…'),
+  msg('Reading study notes on {ref}…'),
+  msg('Reading the introduction to {words}…'),
+  msg('Looking up “{words}”…'),
+  msg('Looking up {words}…'),
+  msg('Looking things up…'),
+];
+
+/// The server: branded4life.net, or a stand-in in tests.
+abstract class SiegeServer {
+  /// A plain call; null when it failed.
+  Future<({int status, Map<String, dynamic> body})?> call(String method, String path, {String? token, Object? body});
+
+  /// A call that answers as events; the first item is the status code.
+  Stream<Object> events(String path, Object body, {String? token});
+}
+
+class HttpSiegeServer implements SiegeServer {
+  const HttpSiegeServer({this.host = 'branded4life.net'});
+  final String host;
+
+  Future<HttpClientRequest> _open(HttpClient client, String method, String path, String? token, Object? body) async {
+    final request = await client.openUrl(method, Uri.https(host, '/StudyBible/api/siege$path'));
+    request.headers.set('x-b4l-client', 'app');
+    if (token != null && token.isNotEmpty) request.headers.set('authorization', 'Bearer $token');
+    if (body != null) {
+      final bytes = utf8.encode(jsonEncode(body));
+      request.headers.contentType = ContentType.json;
+      request.contentLength = bytes.length;
+      request.add(bytes);
+    }
+    return request;
+  }
+
+  @override
+  Future<({int status, Map<String, dynamic> body})?> call(String method, String path, {String? token, Object? body}) async {
+    final client = HttpClient()
+      ..userAgent = 'Branded4Life'
+      ..connectionTimeout = const Duration(seconds: 10);
+    try {
+      final response = await (await _open(client, method, path, token, body)).close().timeout(const Duration(seconds: 30));
+      final text = await response.transform(utf8.decoder).join();
+      Object? decoded;
+      try {
+        decoded = jsonDecode(text);
+      } on FormatException {
+        decoded = null;
+      }
+      return (status: response.statusCode, body: decoded is Map<String, dynamic> ? decoded : <String, dynamic>{});
+    } on Exception {
+      return null;
+    } finally {
+      client.close(force: true);
+    }
+  }
+
+  @override
+  Stream<Object> events(String path, Object body, {String? token}) async* {
+    final client = HttpClient()
+      ..userAgent = 'Branded4Life'
+      ..connectionTimeout = const Duration(seconds: 10);
+    try {
+      final response = await (await _open(client, 'POST', path, token, body)).close().timeout(const Duration(seconds: 60));
+      yield response.statusCode;
+      if (response.statusCode != 200) {
+        final text = await response.transform(utf8.decoder).join();
+        try {
+          final decoded = jsonDecode(text);
+          if (decoded is Map) yield decoded;
+        } on FormatException {
+          // Nothing to read.
+        }
+        return;
+      }
+      var buffer = '';
+      await for (final piece in response.transform(utf8.decoder).timeout(const Duration(minutes: 5))) {
+        buffer += piece;
+        int i;
+        while ((i = buffer.indexOf('\n\n')) >= 0) {
+          final chunk = buffer.substring(0, i);
+          buffer = buffer.substring(i + 2);
+          if (!chunk.startsWith('data: ')) continue;
+          try {
+            final event = jsonDecode(chunk.substring(6));
+            if (event is Map) yield event;
+          } on FormatException {
+            // A broken event is skipped.
+          }
+        }
+      }
+    } finally {
+      client.close(force: true);
+    }
+  }
+}
+
+class Siege extends ChangeNotifier {
+  Siege({required this.settings, this.server = const HttpSiegeServer()}) {
+    _load();
+  }
+
+  /// The one Siege of the running app, so the verse bar on any page can open it.
+  static Siege? current;
+
+  final Settings settings;
+  final SiegeServer server;
+
+  static const _mostKept = 30;
+  static const _mostHistory = 12;
+
+  /// The server has Siege on.
+  bool on = false;
+  bool signedIn = false;
+  bool rich = false;
+  bool resting = false;
+  Allowance? left;
+
+  List<Conversation> conversations = [];
+  String? currentId;
+
+  /// The passage Siege was opened from: a token such as "JHN.3.16", and its name.
+  ({String ref, String name})? from;
+
+  bool busy = false;
+
+  /// What Siege is doing now: a line with {placeholders}, and their values.
+  ({String text, Map<String, String> values})? status;
+  String partial = '';
+
+  /// The lookups running side by side right now: each lights its own part of Siege's brain.
+  List<({String id, String text})> threads = const [];
+
+  /// The same for a sermon being planned.
+  List<({String id, String text})> planThreads = const [];
+  bool crisis = false;
+  SiegeError? error;
+
+  // Settings, kept on the phone.
+  String? tradition;
+  String length = 'normal';
+  bool memory = true;
+
+  /// Signed in: what Siege remembers, once loaded.
+  List<({String id, String text})>? memories;
+
+  String? get _token => settings.accountToken.isEmpty ? null : settings.accountToken;
+
+  Conversation? get conversation => conversations.where((c) => c.id == currentId).firstOrNull;
+
+  void _load() {
+    try {
+      final list = jsonDecode(settings.siegeConversations.isEmpty ? '[]' : settings.siegeConversations);
+      if (list is List) conversations = [for (final c in list) ?Conversation.fromJson(c)];
+    } on FormatException {
+      conversations = [];
+    }
+    try {
+      final s = jsonDecode(settings.siegeSettings.isEmpty ? '{}' : settings.siegeSettings);
+      if (s is Map) {
+        tradition = s['tradition'] is String ? s['tradition'] as String : null;
+        length = s['length'] is String ? s['length'] as String : 'normal';
+        memory = s['memory'] != false;
+      }
+    } on FormatException {
+      // Defaults.
+    }
+  }
+
+  void _keep() {
+    conversations.sort((a, b) => b.at.compareTo(a.at));
+    if (conversations.length > _mostKept) conversations = conversations.sublist(0, _mostKept);
+    settings.siegeConversations = jsonEncode([for (final c in conversations) c.toJson()]);
+  }
+
+  void saveSettings({String? tradition, bool clearTradition = false, String? length, bool? memory}) {
+    if (clearTradition) this.tradition = null;
+    if (tradition != null) this.tradition = tradition;
+    if (length != null) this.length = length;
+    if (memory != null) this.memory = memory;
+    settings.siegeSettings = jsonEncode({'tradition': this.tradition, 'length': this.length, 'memory': this.memory});
+    notifyListeners();
+  }
+
+  Map<String, Object?> get _settingsJson => {'tradition': tradition, 'length': length, 'memory': memory};
+
+  Future<void> loadStatus() async {
+    final r = await server.call('GET', '/status', token: _token);
+    if (r == null || r.status != 200) return;
+    final b = r.body;
+    on = b['on'] == true;
+    signedIn = b['signedIn'] == true;
+    rich = b['rich'] == true;
+    resting = b['resting'] == true;
+    left = _allowance(b['left']) ?? left;
+    notifyListeners();
+    if (signedIn) unawaited(pullConversations());
+  }
+
+  /// A lookup thread starts or ends.
+  static List<({String id, String text})> _thread(List<({String id, String text})> list, Map e) {
+    final id = '${e['id'] ?? ''}';
+    final rest = [for (final x in list) if (x.id != id) x];
+    return e['state'] == 'start' ? [...rest, (id: id, text: '${e['text'] ?? ''}')] : rest;
+  }
+
+  static Allowance? _allowance(Object? json) {
+    if (json is! Map) return null;
+    final a = json['asks'];
+    final s = json['sermons'];
+    return (asks: a is int ? a : 0, sermons: s is int ? s : 0);
+  }
+
+  void open({({String ref, String name})? from}) {
+    this.from = from;
+    error = null;
+    if (from != null) currentId = null;
+    notifyListeners();
+  }
+
+  void newConversation() {
+    currentId = null;
+    from = null;
+    error = null;
+    crisis = false;
+    notifyListeners();
+  }
+
+  void choose(String id) {
+    currentId = id;
+    from = null;
+    error = null;
+    notifyListeners();
+  }
+
+  void deleteConversation(String id) {
+    conversations.removeWhere((c) => c.id == id);
+    if (currentId == id) currentId = null;
+    _keep();
+    notifyListeners();
+    if (signedIn) unawaited(server.call('DELETE', '/convs/$id', token: _token));
+  }
+
+  void deleteAll() {
+    conversations = [];
+    currentId = null;
+    _keep();
+    notifyListeners();
+    if (signedIn) unawaited(server.call('DELETE', '/convs', token: _token));
+  }
+
+  static final _random = Random.secure();
+  static String newId() => List.generate(12, (_) => '0123456789abcdefghijklmnopqrstuvwxyz'[_random.nextInt(36)]).join();
+
+  Future<void> ask(String question, {bool deeper = false}) async {
+    final text = question.trim();
+    if (text.isEmpty || busy) return;
+    var c = conversation;
+    if (c == null) {
+      c = Conversation(id: newId(), title: text.length > 80 ? text.substring(0, 80) : text, at: DateTime.now().millisecondsSinceEpoch);
+      conversations.insert(0, c);
+      currentId = c.id;
+    }
+    c.said.add(Said(role: 'user', content: text, at: DateTime.now().millisecondsSinceEpoch));
+    c.at = DateTime.now().millisecondsSinceEpoch;
+    _keep();
+    busy = true;
+    status = null;
+    partial = '';
+    crisis = false;
+    error = null;
+    notifyListeners();
+    var gotCrisis = false;
+    try {
+      final history = c.said.length > _mostHistory ? c.said.sublist(c.said.length - _mostHistory) : c.said;
+      await for (final event in server.events(
+        '/ask',
+        {
+          'messages': [for (final s in history) {'role': s.role, 'content': s.content}],
+          'mode': deeper ? 'deeper' : 'ask',
+          'from': from?.ref,
+          'lang': Menus.code,
+          'settings': _settingsJson,
+        },
+        token: _token,
+      )) {
+        if (event is int) {
+          if (event != 200) error = SiegeError.server;
+          continue;
+        }
+        final e = event as Map;
+        if (error != null) {
+          // The refusal's reason.
+          error = e['error'] == 'limit' ? SiegeError.limit : e['error'] == 'resting' ? SiegeError.resting : SiegeError.server;
+          left = _allowance(e['left']) ?? left;
+          continue;
+        }
+        switch (e['type']) {
+          case 'thread':
+            threads = _thread(threads, e);
+          case 'crisis':
+            crisis = gotCrisis = true;
+          case 'status':
+            status = (text: '${e['text'] ?? ''}', values: {for (final MapEntry(:key, :value) in ((e['values'] as Map?) ?? {}).entries) '$key': '$value'});
+          case 'delta':
+            status = null;
+            partial += '${e['text'] ?? ''}';
+          case 'done':
+            c.said.add(Said(
+              role: 'assistant',
+              content: '${e['text'] ?? partial}',
+              at: DateTime.now().millisecondsSinceEpoch,
+              credits: [for (final x in (e['credits'] as List?) ?? const []) if (x is String) x],
+              crisis: gotCrisis,
+              proposals: [for (final p in (e['proposals'] as List?) ?? const []) ?Proposal.fromJson(p)],
+            ));
+            left = _allowance(e['left']) ?? left;
+            _keep();
+            _push(c);
+          case 'error':
+            error = e['code'] == 'resting' ? SiegeError.resting : e['code'] == 'empty' ? SiegeError.empty : SiegeError.server;
+            if (e['code'] == 'resting') resting = true;
+        }
+        notifyListeners();
+      }
+    } on Exception {
+      error = SiegeError.offline;
+    } finally {
+      busy = false;
+      status = null;
+      threads = const [];
+      partial = '';
+      notifyListeners();
+    }
+  }
+
+  /// The last question again, after an error.
+  Future<void> retry() async {
+    final c = conversation;
+    final last = c?.said.lastOrNull;
+    if (c == null || last == null || !last.mine) return;
+    c.said.removeLast();
+    await ask(last.content);
+  }
+
+  void _push(Conversation c) {
+    if (!signedIn) return;
+    unawaited(server.call('PUT', '/convs/${c.id}', token: _token, body: {'title': c.title, 'at': c.at, 'said': [for (final s in c.said) s.toJson()]}));
+  }
+
+  /// Signed in: brings in conversations from the account that this phone
+  /// lacks or has older, and sends up the ones only this phone has.
+  Future<void> pullConversations() async {
+    final r = await server.call('GET', '/convs', token: _token);
+    final list = r?.body['conversations'];
+    if (list is! List) return;
+    final here = {for (final c in conversations) c.id: c};
+    var changed = false;
+    for (final item in list.take(_mostKept)) {
+      if (item is! Map || item['id'] is! String) continue;
+      final id = item['id'] as String;
+      final at = item['at'] is int ? item['at'] as int : 0;
+      if ((here[id]?.at ?? -1) >= at) continue;
+      final one = await server.call('GET', '/convs/$id', token: _token);
+      final c = one == null ? null : Conversation.fromJson({...one.body, 'id': id});
+      if (c == null) continue;
+      here[id] = c;
+      changed = true;
+    }
+    final known = {for (final item in list) if (item is Map) item['id']};
+    for (final c in conversations) {
+      if (!known.contains(c.id)) _push(c);
+    }
+    if (changed) {
+      conversations = here.values.toList();
+      _keep();
+      notifyListeners();
+    }
+  }
+
+  Future<void> loadMemories() async {
+    final r = await server.call('GET', '/memory', token: _token);
+    final list = r?.body['memories'];
+    if (list is List) {
+      memories = [
+        for (final m in list)
+          if (m is Map && m['id'] is String && m['text'] is String) (id: m['id'] as String, text: m['text'] as String),
+      ];
+      notifyListeners();
+    }
+  }
+
+  Future<void> forgetMemory(String id) async {
+    memories = [...?memories?.where((m) => m.id != id)];
+    notifyListeners();
+    await server.call('DELETE', '/memory/$id', token: _token);
+  }
+
+  Future<void> forgetAll() async {
+    memories = [];
+    notifyListeners();
+    await server.call('DELETE', '/memory', token: _token);
+  }
+
+  /// Keep or No thanks, under an answer.
+  Future<void> answerProposal(Said said, Proposal p, bool yes) async {
+    if (p.state != null) return;
+    p.state = yes ? 'kept' : 'dropped';
+    notifyListeners();
+    final r = await server.call('POST', '/memory/${p.id}/${yes ? 'keep' : 'drop'}', token: _token);
+    if ((r == null || r.status != 200) && yes) p.state = null;
+    if (yes) memories = null;
+    _keep();
+    final c = conversations.where((c) => c.said.contains(said)).firstOrNull;
+    if (c != null) _push(c);
+    notifyListeners();
+  }
+
+  // Sermon plans.
+
+  bool planning = false;
+  String plan = '';
+  List<String> planCredits = const [];
+  SiegeError? planError;
+  ({String text, Map<String, String> values})? planStatus;
+
+  Future<void> planSermon({required String topic, required String passage, required String audience, required int minutes, bool richer = false}) async {
+    if (planning || (topic.trim().isEmpty && passage.trim().isEmpty)) return;
+    planning = true;
+    plan = '';
+    planCredits = const [];
+    planError = null;
+    planStatus = null;
+    planThreads = const [];
+    notifyListeners();
+    var refused = false;
+    var partialPlan = '';
+    try {
+      await for (final event in server.events(
+        '/sermon',
+        {'topic': topic, 'passage': passage, 'audience': audience, 'minutes': minutes, 'rich': richer, 'lang': Menus.code, 'settings': _settingsJson},
+        token: _token,
+      )) {
+        if (event is int) {
+          if (event == 401) planError = SiegeError.signIn;
+          refused = event != 200;
+          if (refused) planError ??= SiegeError.server;
+          continue;
+        }
+        final e = event as Map;
+        if (refused) {
+          if (planError != SiegeError.signIn) {
+            planError = e['error'] == 'limit' ? SiegeError.limit : e['error'] == 'resting' ? SiegeError.resting : SiegeError.server;
+          }
+          left = _allowance(e['left']) ?? left;
+          continue;
+        }
+        switch (e['type']) {
+          case 'thread':
+            planThreads = _thread(planThreads, e);
+          case 'status':
+            planStatus = (text: '${e['text'] ?? ''}', values: {for (final MapEntry(:key, :value) in ((e['values'] as Map?) ?? {}).entries) '$key': '$value'});
+          case 'delta':
+            planStatus = null;
+            partialPlan += '${e['text'] ?? ''}';
+          case 'done':
+            plan = '${e['text'] ?? partialPlan}';
+            planCredits = [for (final x in (e['credits'] as List?) ?? const []) if (x is String) x];
+            left = _allowance(e['left']) ?? left;
+          case 'error':
+            planError = e['code'] == 'resting' ? SiegeError.resting : e['code'] == 'empty' ? SiegeError.empty : SiegeError.server;
+        }
+        notifyListeners();
+      }
+    } on Exception {
+      planError = SiegeError.offline;
+    } finally {
+      planning = false;
+      planStatus = null;
+      planThreads = const [];
+      notifyListeners();
+    }
+  }
+
+  void clearPlan() {
+    plan = '';
+    planError = null;
+    notifyListeners();
+  }
+}
