@@ -1,4 +1,4 @@
-// Sermon plans: signed in only, the paid service first (when its secrets are
+// Sermon plans: unlocked accounts only, the paid service first (when its secrets are
 // set and the month is under its cap), the free models when it fails.
 import { describe, it, expect, beforeAll } from 'vitest';
 import { siegeDb } from './siegedb';
@@ -18,9 +18,10 @@ beforeAll(async () => {
 }, 120_000);
 
 const TOKEN = 'abcdefghijklmnopqrstuvwxyz0123456789';
-async function signedIn(db: any) {
+async function signedIn(db: any, unlocked = true) {
   await db.prepare("INSERT INTO users (id, name, colour, created, seen) VALUES ('u1', 'A', 0, 0, 0)").run();
   await db.prepare('INSERT INTO sessions (id, hash, user, label, created, seen) VALUES (?, ?, ?, ?, ?, ?)').bind('s1', await sha256(TOKEN), 'u1', 'test', Date.now(), Date.now()).run();
+  if (unlocked) await db.prepare("INSERT INTO siege_access (user, note, granted) VALUES ('u1', '', 0)").run();
 }
 
 const PLAN = '## Hope that holds\n\n**Big idea:** God works in all things.\n\n[[q:ROM.8.28]]\n\n## Introduction\nWe all wait.';
@@ -90,6 +91,14 @@ describe('the sermon route', () => {
   it('needs an account', async () => {
     const e = { BIBLE: bible as never, DB: fakeD1() as never, AI: freeAi(), SIEGE_MODEL: 'free' };
     expect((await plan(e, false)).status).toBe(401);
+  });
+
+  it('needs the account unlocked', async () => {
+    const db = fakeD1();
+    await signedIn(db, false);
+    const r = await plan({ BIBLE: bible as never, DB: db as never, AI: freeAi(), SIEGE_MODEL: 'free' });
+    expect(r.status).toBe(403);
+    expect(await r.json()).toMatchObject({ error: 'locked' });
   });
 
   it('plans on the free models without the paid secrets', async () => {

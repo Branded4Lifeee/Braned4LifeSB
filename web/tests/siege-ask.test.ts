@@ -10,6 +10,7 @@ import { readTurn, runLoop, neurons, Resting, type AiBinding } from '../worker/s
 import { siege, inDanger } from '../worker/siege/index';
 import { LIMITS } from '../worker/siege/guard';
 import { systemPrompt, requestNote } from '../worker/siege/prompt';
+import { sha256 } from '../worker/account';
 
 let bible: Db;
 let list: Book[];
@@ -176,7 +177,7 @@ describe('the routes', () => {
     expect(done.left.asks).toBe(LIMITS.signedOut.asks - 1);
   });
 
-  it('answers with the everyday model when the deeper one fails', async () => {
+  it('answers with the everyday model when the heavy one fails, for an unlocked account', async () => {
     const models: string[] = [];
     const ai = {
       async run(model: string) {
@@ -186,10 +187,15 @@ describe('the routes', () => {
       },
     };
     const e = { ...env(ai), SIEGE_MODEL_DEEP: '@cf/openai/gpt-oss-120b' };
+    const db = e.DB as any;
+    const token = 'abcdefghijklmnopqrstuvwxyz0123456789';
+    await db.prepare("INSERT INTO users (id, name, colour, created, seen) VALUES ('u1', 'A', 0, 0, 0)").run();
+    await db.prepare('INSERT INTO sessions (id, hash, user, label, created, seen) VALUES (?, ?, ?, ?, ?, ?)').bind('s1', await sha256(token), 'u1', 'test', Date.now(), Date.now()).run();
+    await db.prepare("INSERT INTO siege_access (user, note, granted) VALUES ('u1', '', 0)").run();
     const r = await siege(
       new Request('https://x/StudyBible/api/siege/ask', {
         method: 'POST',
-        headers: { 'content-type': 'application/json', 'cf-connecting-ip': '9.9.9.9' },
+        headers: { 'content-type': 'application/json', 'cf-connecting-ip': '9.9.9.9', cookie: `b4l_session=${token}` },
         body: JSON.stringify({ mode: 'deeper', lang: 'en', messages: [{ role: 'user', content: 'What does Romans 8:28 mean?' }, { role: 'assistant', content: 'God works for good [[ROM.8.28]].' }, { role: 'user', content: 'Please go deeper.' }] }),
       }),
       '/ask',

@@ -86,6 +86,8 @@ export const siege = $state({
   /** The server has Siege on. */
   on: false,
   signedIn: false,
+  /** The owner unlocked Siege for this account: the heavy model, "go deeper" and sermon plans. */
+  unlocked: false,
   left: null as { asks: number; sermons: number; resets: number } | null,
   resting: false,
   /** Richer sermon plans are offered here. */
@@ -103,7 +105,7 @@ export const siege = $state({
   /** The answer as it arrives. */
   partial: '',
   crisis: false,
-  error: null as null | 'limit' | 'resting' | 'offline' | 'server' | 'empty',
+  error: null as null | 'limit' | 'locked' | 'resting' | 'offline' | 'server' | 'empty',
   settings: read<SiegeSettings>(SETTINGS_KEY, { tradition: null, length: 'normal', memory: true }),
   /** Signed in: what Siege remembers, once loaded. */
   memories: null as { id: string; text: string }[] | null,
@@ -131,6 +133,7 @@ export async function loadStatus() {
     const s = await r.json();
     siege.on = !!s.on;
     siege.signedIn = !!s.signedIn;
+    siege.unlocked = !!s.unlocked;
     siege.left = s.left ?? null;
     siege.resting = !!s.resting;
     siege.rich = !!s.rich;
@@ -300,7 +303,7 @@ export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
     });
     if (!r.ok || !r.body) {
       const e = await r.json().catch(() => ({}));
-      siege.error = e.error === 'limit' ? 'limit' : e.error === 'resting' ? 'resting' : 'server';
+      siege.error = e.error === 'limit' ? 'limit' : e.error === 'locked' ? 'locked' : e.error === 'resting' ? 'resting' : 'server';
       if (e.left) siege.left = e.left;
       // The question stays, so it can be sent again.
       return;
@@ -370,7 +373,7 @@ export const sermonPlan = $state({
   threads: [] as { id: string; text: string }[],
   text: '',
   credits: [] as string[],
-  error: null as null | 'limit' | 'resting' | 'offline' | 'server' | 'empty' | 'sign in',
+  error: null as null | 'limit' | 'locked' | 'resting' | 'offline' | 'server' | 'empty' | 'sign in',
   saved: null as string | null,
 });
 
@@ -390,7 +393,7 @@ export async function planSermon(a: SermonPlanAsk) {
     });
     if (!r.ok || !r.body) {
       const e = await r.json().catch(() => ({}));
-      sermonPlan.error = r.status === 401 ? 'sign in' : e.error === 'limit' ? 'limit' : e.error === 'resting' ? 'resting' : 'server';
+      sermonPlan.error = r.status === 401 ? 'sign in' : e.error === 'locked' ? 'locked' : e.error === 'limit' ? 'limit' : e.error === 'resting' ? 'resting' : 'server';
       if (e.left) siege.left = e.left;
       return;
     }

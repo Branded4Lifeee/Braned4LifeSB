@@ -223,6 +223,7 @@ class _SiegeScreenState extends State<SiegeScreen> {
     SiegeError.resting => t('Siege is resting until tomorrow; everyone has used today’s free questions. The rest of the app works as usual.'),
     SiegeError.offline => t('Siege needs a connection. Your saved answers still open, and the Bible works offline.'),
     SiegeError.empty => t('Siege could not put an answer together. Try asking another way.'),
+    SiegeError.locked => t('Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.'),
     SiegeError.server || SiegeError.signIn => t('Something went wrong. Try again in a moment.'),
   };
 
@@ -403,7 +404,7 @@ class _SiegeScreenState extends State<SiegeScreen> {
                                         ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(t('Copied'))));
                                       },
                                     ),
-                                    if (i == c.said.length - 1 && !siege.busy)
+                                    if (i == c.said.length - 1 && !siege.busy && siege.unlocked)
                                       TextButton.icon(
                                         icon: const Icon(Icons.travel_explore, size: 18),
                                         label: Text(t('Go deeper')),
@@ -733,6 +734,7 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
 
   String _error(SiegeError e) => switch (e) {
     SiegeError.signIn => t('Sermon plans need an account, so they can be shared out fairly.'),
+    SiegeError.locked => t('Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.'),
     SiegeError.limit => t('That is all the sermon plans for today. Siege is back tomorrow.'),
     SiegeError.resting => t('Siege is resting until tomorrow; everyone has used today’s free questions. The rest of the app works as usual.'),
     SiegeError.offline => t('Siege needs a connection. Your saved answers still open, and the Bible works offline.'),
@@ -750,12 +752,16 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
         body: ListView(
           padding: const EdgeInsets.all(16),
           children: [
-            if (!siege.signedIn) ...[
+            if (!siege.unlocked) ...[
               Text(t('Siege studies the passage and drafts a full plan you can save to your sermon notes.')),
               const SizedBox(height: 12),
-              Text(t('Sermon plans need an account, so they can be shared out fairly.'), style: theme.textTheme.bodySmall),
-              const SizedBox(height: 8),
-              Text(t('Sign in from You, Settings, Account and sync.'), style: theme.textTheme.bodySmall),
+              Text(t('Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.'), style: theme.textTheme.bodySmall),
+              if (!siege.signedIn) ...[
+                const SizedBox(height: 8),
+                Text(t('Already a supporter? Sign in to use them.'), style: theme.textTheme.bodySmall),
+                const SizedBox(height: 8),
+                Text(t('Sign in from You, Settings, Account and sync.'), style: theme.textTheme.bodySmall),
+              ],
             ] else if (siege.plan.isNotEmpty) ...[
               SiegeAnswer(text: siege.plan, bible: widget.bible, onGo: widget.onGo),
               if (siege.planCredits.isNotEmpty) Text(siege.planCredits.join(' · '), style: theme.textTheme.bodySmall),

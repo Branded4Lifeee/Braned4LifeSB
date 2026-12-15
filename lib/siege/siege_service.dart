@@ -106,7 +106,7 @@ class Conversation {
 typedef Allowance = ({int asks, int sermons});
 
 /// Why a question got no answer.
-enum SiegeError { limit, resting, offline, server, empty, signIn }
+enum SiegeError { limit, resting, offline, server, empty, signIn, locked }
 
 /// The church traditions Siege can keep in mind, with their names.
 final traditions = [
@@ -252,6 +252,9 @@ class Siege extends ChangeNotifier {
   /// The server has Siege on.
   bool on = false;
   bool signedIn = false;
+
+  /// The owner unlocked Siege for this account: the heavy model, "go deeper" and sermon plans.
+  bool unlocked = false;
   bool rich = false;
   bool resting = false;
   Allowance? left;
@@ -330,6 +333,7 @@ class Siege extends ChangeNotifier {
     final b = r.body;
     on = b['on'] == true;
     signedIn = b['signedIn'] == true;
+    unlocked = b['unlocked'] == true;
     rich = b['rich'] == true;
     resting = b['resting'] == true;
     left = _allowance(b['left']) ?? left;
@@ -431,7 +435,7 @@ class Siege extends ChangeNotifier {
         final e = event as Map;
         if (error != null) {
           // The refusal's reason.
-          error = e['error'] == 'limit' ? SiegeError.limit : e['error'] == 'resting' ? SiegeError.resting : SiegeError.server;
+          error = e['error'] == 'limit' ? SiegeError.limit : e['error'] == 'locked' ? SiegeError.locked : e['error'] == 'resting' ? SiegeError.resting : SiegeError.server;
           left = _allowance(e['left']) ?? left;
           continue;
         }
@@ -590,7 +594,7 @@ class Siege extends ChangeNotifier {
         final e = event as Map;
         if (refused) {
           if (planError != SiegeError.signIn) {
-            planError = e['error'] == 'limit' ? SiegeError.limit : e['error'] == 'resting' ? SiegeError.resting : SiegeError.server;
+            planError = e['error'] == 'limit' ? SiegeError.limit : e['error'] == 'locked' ? SiegeError.locked : e['error'] == 'resting' ? SiegeError.resting : SiegeError.server;
           }
           left = _allowance(e['left']) ?? left;
           continue;

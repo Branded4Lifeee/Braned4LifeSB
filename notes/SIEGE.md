@@ -37,7 +37,7 @@ Loading costs D1 rows written: about 1.2 million rows plus their indexes and the
 
 ## Step 3: sermon plans
 
-- `POST /api/siege/sermon` (signed in only, 3 a day): topic and/or main passage, who will hear it, minutes. Siege studies first (passage, notes, cross-references, original words), then writes a plan with fixed sections: title and big idea, introduction, context, two to four points (text, meaning, supporting passage, illustration to adapt, application), gospel, conclusion, closing prayer, small-group questions, notes for the preacher.
+- `POST /api/siege/sermon` (unlocked accounts only, 3 a day): topic and/or main passage, who will hear it, minutes. Siege studies first (passage, notes, cross-references, original words), then writes a plan with fixed sections: title and big idea, introduction, context, two to four points (text, meaning, supporting passage, illustration to adapt, application), gospel, conclusion, closing prayer, small-group questions, notes for the preacher.
 - Model: the paid service when its secrets are set and this month's spend is under the cap (`worker/siege/paid.ts`), otherwise the free models (the deeper one, then the everyday one). If the paid service fails or declines, the free models take over.
 - Secrets (GitHub > Settings > Secrets and variables > Actions; web.yml passes them to the Worker): `SIEGE_API_URL` (the service's messages endpoint), `SIEGE_API_KEY`, `SIEGE_API_HEADERS` (JSON of any other headers the service needs), `SIEGE_MODEL_SERMON`, `SIEGE_PRICE_SERMON` ("in,out" dollars per million tokens), `SIEGE_MONTHLY_CENTS` (cap; default 1000). Optional richer plans: `SIEGE_MODEL_SERMON_RICH` and `SIEGE_PRICE_SERMON_RICH`; when set, the planner offers a "Richer plan" box. Spend is counted per day in `siege_day.cents`.
 - Page: "Plan a sermon" in the Siege panel (`SermonPlanner.svelte`). "Save to sermon notes" saves it as an ordinary sermon note (plain text, verses written as references), so backups and sync carry it.
@@ -48,6 +48,12 @@ Loading costs D1 rows written: about 1.2 million rows plus their indexes and the
 - The 15 most recently used kept facts and the titles of the last 3 conversations go into the request note.
 - Conversations are saved to the account (`siege_conv` list, files at `siege/<user>/conv/<id>.json`, newest 100 kept) and pulled onto other devices; ones made before signing in are moved in.
 - Routes: `/api/siege/memory`, `/memory/<id>/keep|drop`, `/convs`, `/convs/<id>`. The account download includes Siege's data; deleting the account removes it.
+
+## Unlocking (supporters)
+
+Everyone can ask Siege on the quick model (`SIEGE_MODEL`). Accounts the owner unlocks, for example after a donation, get the heavy model (`SIEGE_MODEL_DEEP`) for every question, "Go deeper" and sermon plans. The list is the `siege_access` table (migration 0007); the code is `web/worker/siege/access.ts`.
+
+The owner unlocks and locks accounts at `/StudyBible/admin` (`web/public/admin.html`): search by name, email or account id. Who is admin is `SIEGE_ADMINS` in `web/wrangler.jsonc`: account ids or `sha256:` hashes of `b4l admin <email>` (lower case), so the addresses are not readable in the code. An email counts when it is the account's checked email or the email of its Google sign-in. Admins are always unlocked.
 
 ## Threads and the brain
 

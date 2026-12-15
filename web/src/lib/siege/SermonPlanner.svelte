@@ -41,6 +41,8 @@
   const errorText = $derived(
     sermonPlan.error === 'sign in'
       ? t('Sermon plans need an account, so they can be shared out fairly.')
+      : sermonPlan.error === 'locked'
+        ? t('Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.')
       : sermonPlan.error === 'limit'
         ? t('That is all the sermon plans for today. Siege is back tomorrow.')
         : sermonPlan.error === 'resting'
@@ -56,11 +58,14 @@
 </script>
 
 <div class="scroll">
-  {#if !siege.signedIn}
+  {#if !siege.unlocked}
     <h3>{t('Plan a sermon')}</h3>
     <p>{t('Siege studies the passage and drafts a full plan you can save to your sermon notes.')}</p>
-    <p class="quiet">{t('Sermon plans need an account, so they can be shared out fairly.')}</p>
-    <button class="go" onclick={() => { openAccount(); close(); }}>{t('Sign in')}</button>
+    <p class="quiet">{t('Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.')}</p>
+    {#if !siege.signedIn}
+      <p class="quiet">{t('Already a supporter? Sign in to use them.')}</p>
+      <button class="go" onclick={() => { openAccount(); close(); }}>{t('Sign in')}</button>
+    {/if}
   {:else if sermonPlan.text}
     <article class="answer"><Answer text={sermonPlan.text} {nameOf} {byCode} {open} /></article>
     {#if sermonPlan.credits.length}<p class="credits">{sermonPlan.credits.join(' · ')}</p>{/if}

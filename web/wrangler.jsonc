@@ -109,8 +109,12 @@
   "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }],
   // Siege's models on Cloudflare Workers AI (notes/SIEGE.md). Change them here
-  // without touching code; "SIEGE": "off" turns Siege off.
+  // without touching code; "SIEGE": "off" turns Siege off. SIEGE_MODEL is the
+  // quick model everyone gets; SIEGE_MODEL_DEEP the heavy one for unlocked
+  // accounts. SIEGE_ADMINS: who can open /StudyBible/admin and unlock Siege
+  // for accounts: account ids, or "sha256:" hashes of their emails, comma
+  // separated (worker/siege/access.ts, adminHash).
   "ai": { "binding": "AI" },
-  "vars": { "SIEGE_MODEL": "@cf/google/gemma-4-26b-a4b-it", "SIEGE_MODEL_DEEP": "@cf/openai/gpt-oss-120b" },
+  "vars": { "SIEGE_MODEL": "@cf/google/gemma-4-26b-a4b-it", "SIEGE_MODEL_DEEP": "@cf/openai/gpt-oss-120b", "SIEGE_ADMINS": "sha256:9dda02f2e1fc63e0e3d7645a3ac5fc03e5188be7a61ed5a14d8c0caad0176ecc,sha256:50873170c0f419134f7772bc2f32c9140b49f9d7c156ddfc8c201bee27fc7b13" },
   "observability": { "enabled": false }
 }

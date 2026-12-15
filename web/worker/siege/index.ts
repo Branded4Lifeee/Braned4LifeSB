@@ -4,7 +4,11 @@
 //   GET  /status      whether Siege is on here, and what is left today
 //   POST /ask         a question; answers as a stream of server-sent events:
 //                     crisis, status, delta, done, error (see notes/SIEGE.md)
-//   POST /sermon      a sermon plan, signed in only; the same stream
+//   POST /sermon      a sermon plan, unlocked accounts only; the same stream
+//   /admin/...        the owner's list of unlocked accounts (access.ts)
+//
+// Everyone asks on the quick model. Accounts the owner has unlocked get the
+// heavy model for every question, "go deeper" and sermon plans.
 //
 // Nothing a person asks is stored: the conversation is kept on their device
 // and sent with each question. Only daily counts are kept, for fair use.
@@ -17,9 +21,10 @@ import { paidReady, richReady, runPaidLoop, PaidFailed, centsThisMonth, monthlyC
 import { allowance, count, whoIs, siteUsed, addSiteUse, siteOpen } from './guard';
 import { currentSession, type D1Database } from '../account';
 import { inDangerText } from './danger';
+import { adminRoutes, isUnlocked, type AccessEnv } from './access';
 import { memoryRoutes, propose, memoriesFor, recentTitles, REMEMBER_SPEC, type MemoryFiles } from './memory';
 
-export interface SiegeEnv extends PaidEnv {
+export interface SiegeEnv extends PaidEnv, AccessEnv {
   /** Siege's read-only Bible database (tool/build_siege_db.py); missing until the Website workflow has loaded it. */
   BIBLE?: D1Database;
   /** Accounts, and Siege's daily counts. */
@@ -61,7 +66,8 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
       const who = await whoIs(request, u);
       const left = await allowance(env.DB!, who, !!u, now);
       const open = siteOpen(await siteUsed(env.DB!, now), !!u);
-      return Response.json({ on: list.length > 0, bible: true, signedIn: !!u, left, resting: !open, rich: richReady(env) }, { headers: { 'cache-control': 'no-store' } });
+      const unlocked = await isUnlocked(env.DB!, env, u);
+      return Response.json({ on: list.length > 0, bible: true, signedIn: !!u, unlocked, left, resting: !open, rich: unlocked && richReady(env) }, { headers: { 'cache-control': 'no-store' } });
     } catch (e) {
       console.error('siege status', e);
       return Response.json({ on: false, bible: false });
@@ -70,6 +76,10 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
   if (path === '/ask' && request.method === 'POST') return ask(request, env, ctx, now);
   if (path === '/sermon' && request.method === 'POST') return sermon(request, env, ctx, now);
   const parts = path.split('/').filter(Boolean);
+  if (parts[0] === 'admin') {
+    if (!env.DB) return Response.json({ error: 'off' }, { status: 503 });
+    return adminRoutes(request, parts, env.DB, env, await user(env, request, now), now);
+  }
   if (parts[0] === 'memory' || parts[0] === 'convs') {
     if (!env.DB) return Response.json({ error: 'off' }, { status: 503 });
     const u = await user(env, request, now);
@@ -124,6 +134,8 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
   if (!body) return Response.json({ error: 'bad request' }, { status: 400 });
   const db = env.DB!;
   const u = await user(env, request, now);
+  const unlocked = await isUnlocked(db, env, u);
+  if (body.mode === 'deeper' && !unlocked) return Response.json({ error: 'locked', signedIn: !!u }, { status: 403 });
   const who = await whoIs(request, u);
   const left = await allowance(db, who, !!u, now);
   if (left.asks <= 0) return Response.json({ error: 'limit', signedIn: !!u, left }, { status: 429 });
@@ -134,9 +146,10 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
   const bible = env.BIBLE as unknown as Db;
   const list = await books(bible);
   const deeper = body.mode === 'deeper';
-  // The model for this kind of question first; if it fails, the other one answers instead.
+  // Unlocked accounts get the heavy model first, and the quick one if it
+  // fails. Everyone else asks on the quick model only.
   const everyday = env.SIEGE_MODEL ?? '@cf/google/gemma-4-26b-a4b-it';
-  const models = [...new Set((deeper ? [env.SIEGE_MODEL_DEEP, everyday] : [everyday, env.SIEGE_MODEL_DEEP]).filter((m): m is string => !!m))];
+  const models = [...new Set((unlocked ? [env.SIEGE_MODEL_DEEP, everyday] : [everyday]).filter((m): m is string => !!m))];
 
   const { readable, writable } = new TransformStream<Uint8Array, Uint8Array>();
   const writer = writable.getWriter();
@@ -273,6 +286,7 @@ async function sermon(request: Request, env: SiegeEnv, ctx: Waits | undefined, n
   const db = env.DB!;
   const u = await user(env, request, now);
   if (!u) return Response.json({ error: 'sign in' }, { status: 401 });
+  if (!(await isUnlocked(db, env, u))) return Response.json({ error: 'locked', signedIn: true }, { status: 403 });
   const who = await whoIs(request, u);
   const left = await allowance(db, who, true, now);
   if (left.sermons <= 0) return Response.json({ error: 'limit', signedIn: true, left }, { status: 429 });

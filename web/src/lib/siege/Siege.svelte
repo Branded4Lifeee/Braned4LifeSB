@@ -91,7 +91,9 @@
       ? siege.signedIn
         ? t('That is all the questions for today. Siege is back tomorrow.')
         : t('That is all the questions for today without an account. Sign in for more, or come back tomorrow.')
-      : siege.error === 'resting'
+      : siege.error === 'locked'
+        ? t('Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.')
+        : siege.error === 'resting'
         ? t('Siege is resting until tomorrow; everyone has used today’s free questions. The rest of the app works as usual.')
         : siege.error === 'offline'
           ? t('Siege needs a connection. Your saved answers still open, and the Bible works offline.')
@@ -227,7 +229,7 @@
                 {#if s.credits?.length}<p class="credits">{s.credits.join(' · ')}</p>{/if}
                 <div class="after">
                   <button onclick={() => copy(s, i)}>{copied === i ? t('Copied') : t('Copy')}</button>
-                  {#if i === conversation.said.length - 1 && !siege.busy}<button onclick={() => send(t('Please go deeper.'), 'deeper')}>{t('Go deeper')}</button>{/if}
+                  {#if i === conversation.said.length - 1 && !siege.busy && siege.unlocked}<button onclick={() => send(t('Please go deeper.'), 'deeper')}>{t('Go deeper')}</button>{/if}
                 </div>
               </article>
             {/if}
