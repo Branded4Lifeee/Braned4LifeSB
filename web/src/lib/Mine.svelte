@@ -278,7 +278,7 @@
       <span class="avatar" style="background: {COLOURS[accountState.info.account.colour] ?? COLOURS[0]}" aria-hidden="true">{initial(accountState.info.account.name)}</span>
       <span class="grow">
         <strong>{accountState.info.account.name}</strong>
-        <span><span class="dot" class:off={!syncState.code} aria-hidden="true"></span>{syncState.code ? t('Notes in sync') : t('Sync is off on this device')}</span>
+        <span><span class="dot" class:off={syncState.mode !== 'account'} aria-hidden="true"></span>{syncState.mode === 'account' ? t('Notes saved in your account') : t('Notes on this device only')}</span>
       </span>
     {:else}
       <span class="avatar empty" aria-hidden="true">
@@ -308,7 +308,7 @@
     <nav class="more" aria-label={t('Account and sync')}>
       <button onclick={() => openSettings?.('account')}>
         <strong>{t('Account and sync')}</strong>
-        <span>{accountState.status === 'in' && accountState.info ? `${accountState.info.account.name} · ${syncState.code ? t('in sync') : t('sync off')}` : syncState.code ? t('Synced with a code') : t('Not signed in')}</span>
+        <span>{accountState.status === 'in' && accountState.info ? `${accountState.info.account.name} · ${syncState.mode === 'account' ? t('notes saved') : t('notes on this device')}` : syncState.code ? t('Synced with a code') : t('Not signed in')}</span>
       </button>
     </nav>
 

@@ -1,7 +1,8 @@
 // Optional accounts (notes/ACCOUNTS_DESIGN.md). An account is a name, the
-// passkeys that sign in to it and an optional email address for sign-in
-// codes; it holds nothing about a reader's own notes.
-// Everything on the site works without one.
+// ways in (passkeys, an email address for sign-in codes) and, when the reader
+// keeps them there, their notes: one copy in the R2 bucket under
+// notes/<account>/, in the backup format, so every device where they sign in
+// has the same. Everything on the site works without an account.
 //
 // Sign-in sets one cookie on the site (HttpOnly, only sent to /StudyBible/api/).
 // The Android app asks for the token in the answer instead and sends it as
@@ -16,6 +17,7 @@ import {
 import type { RegistrationResponseJSON, AuthenticationResponseJSON } from '@simplewebauthn/server';
 import { mailReady, sendCode, type MailEnv } from './email';
 import { APP_CERTS } from './app-cert';
+import { serveCopy, deleteAll, type Env as FilesEnv } from './sync';
 
 /** The little of D1 used here (the tests run it on SQLite). */
 interface D1Statement {
@@ -31,6 +33,8 @@ export interface D1Database {
 
 export interface Env extends MailEnv {
   DB?: D1Database;
+  /** Where notes kept in an account are stored. */
+  FILES?: FilesEnv['FILES'];
   /** SHA-256 of the Android app's signing certificate, as keytool prints it; by default worker/app-cert.ts (filled in by the Website workflow). */
   ANDROID_CERT_SHA256?: string;
 }
@@ -62,7 +66,8 @@ export function assetLinks(cert: string | undefined = APP_CERTS[0]): Response {
 
 const COOKIE = 'b4l_session';
 const COOKIE_PATH = '/StudyBible/api/';
-const SESSION_DAYS = 180;
+/** A session that goes unused this long ends. */
+const SESSION_DAYS = 90;
 const DAY = 86_400_000;
 const CHALLENGE_MS = 5 * 60_000;
 const MAX_BODY = 20_000;
@@ -71,7 +76,10 @@ const MAX_PASSKEYS = 10;
 const MAX_SESSIONS = 20;
 
 /** Requests per hour from one address, by action. */
-export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5 };
+export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600 };
+
+/** Where an account's notes are kept in the R2 bucket. */
+const notesAt = (user: string) => `notes/${user}/`;
 const CODE_MS = 10 * 60_000;
 const CODE_TRIES = 5;
 
@@ -203,6 +211,7 @@ async function me(db: D1Database, user: string, sessionId: string) {
   const linked = await db.prepare('SELECT COUNT(*) AS n FROM sync_wraps WHERE user = ?').bind(user).first<{ n: number }>();
   return {
     account: u,
+    /** Only for app 1.3.0, which still carries the old locked sync. */
     syncLinked: (linked?.n ?? 0) > 0,
     passkeys: keys.results,
     sessions: sessions.results.map((s) => ({ ...s, current: s.id === sessionId })),
@@ -501,10 +510,33 @@ export async function account(request: Request, rest: string, env: Env, now = Da
     }
   }
 
+  // Notes kept in the account: the device sends its backup, gzipped, and
+  // fetches what other devices sent (same rules as sync with a code).
+  if (parts[0] === 'notes' && parts.length <= 3) {
+    if (!env.FILES) return fail('Accounts are not ready yet.', 503);
+    if (parts.length === 1 && method === 'DELETE') {
+      await deleteAll({ FILES: env.FILES }, notesAt(session.user));
+      return json({ ok: true });
+    }
+    if (method === 'PUT' && (await overLimit(db, 'notes', request, now, session.user))) return fail('Too many changes. Wait an hour and try again.', 429);
+    const meta = { customMetadata: { user: session.user }, httpMetadata: { contentType: 'application/gzip' } };
+    return serveCopy(request, { FILES: env.FILES }, notesAt(session.user), parts[1], parts[2], (b) => b.length >= 18 && b[0] === 0x1f && b[1] === 0x8b, meta);
+  }
+
   if (parts[0] === 'export' && method === 'GET') {
     const data = await me(db, session.user, session.id);
+    const kept = env.FILES ? await env.FILES.get(`${notesAt(session.user)}now`) : null;
+    let notes: unknown = 'No notes are kept in this account. Notes on your devices are in your backup file.';
+    if (kept) {
+      try {
+        const text = await new Response(new Blob([await kept.arrayBuffer()]).stream().pipeThrough(new DecompressionStream('gzip'))).text();
+        notes = JSON.parse(text);
+      } catch {
+        notes = 'Your notes could not be read for this file. Save a backup file from Settings instead.';
+      }
+    }
     return json(
-      { what: 'Your Branded 4 Life account', made: new Date(now).toISOString(), ...data, notes: 'Your notes, highlights and journal are not part of an account. They are in your backup file.' },
+      { what: 'Your Branded 4 Life account', made: new Date(now).toISOString(), ...data, notes },
       200,
       { 'content-disposition': 'attachment; filename="branded-4-life-account.json"' },
     );
@@ -513,6 +545,7 @@ export async function account(request: Request, rest: string, env: Env, now = Da
   if (parts.length === 0 && method === 'DELETE') {
     const body = await readBody(request);
     if (body?.confirm !== 'delete') return fail('That did not work. Try again.', 400);
+    if (env.FILES) await deleteAll({ FILES: env.FILES }, notesAt(session.user));
     await db.batch([
       db.prepare('DELETE FROM sessions WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM sync_wraps WHERE user = ?').bind(session.user),
