@@ -22,6 +22,7 @@ class Said {
     required this.at,
     this.credits = const [],
     this.crisis = false,
+    this.sermon = false,
     List<Proposal>? proposals,
   }) : proposals = proposals ?? [];
 
@@ -32,6 +33,9 @@ class Said {
 
   /// The answer came with the helpline card.
   final bool crisis;
+
+  /// This exchange is a sermon plan (the user line holds the passage and topic).
+  final bool sermon;
 
   /// Facts Siege asked to remember: kept only if the person taps Keep.
   final List<Proposal> proposals;
@@ -44,6 +48,7 @@ class Said {
     'at': at,
     if (credits.isNotEmpty) 'credits': credits,
     if (crisis) 'crisis': true,
+    if (sermon) 'sermon': true,
     if (proposals.isNotEmpty) 'proposals': [for (final p in proposals) p.toJson()],
   };
 
@@ -59,6 +64,7 @@ class Said {
       at: at is int ? at : 0,
       credits: [for (final c in json['credits'] is List ? json['credits'] as List : const []) if (c is String) c],
       crisis: json['crisis'] == true,
+      sermon: json['sermon'] == true,
       proposals: [for (final p in json['proposals'] is List ? json['proposals'] as List : const []) ?Proposal.fromJson(p)],
     );
   }
@@ -615,6 +621,20 @@ class Siege extends ChangeNotifier {
   SiegeError? planError;
   ({String text, Map<String, String> values})? planStatus;
 
+  /// A finished sermon plan goes into Siege's history, so it opens again like any conversation.
+  void _rememberPlan(String topic, String passage, String text, List<String> credits) {
+    final what = [passage.trim(), topic.trim()].where((x) => x.isNotEmpty).join(' · ');
+    final heading = RegExp(r'^##\s*(.+)$', multiLine: true).firstMatch(text)?.group(1)?.replaceAll('**', '').trim();
+    final title = heading == null || heading.isEmpty ? what : heading;
+    final now = DateTime.now().millisecondsSinceEpoch;
+    final c = Conversation(id: newId(), title: title.length > 80 ? title.substring(0, 80) : title, at: now);
+    c.said.add(Said(role: 'user', content: what, at: now, sermon: true));
+    c.said.add(Said(role: 'assistant', content: text, at: now + 1, credits: credits, sermon: true));
+    conversations.insert(0, c);
+    _keep();
+    _push(c);
+  }
+
   Future<void> planSermon({required String topic, required String passage, required String audience, required int minutes, bool richer = false}) async {
     if (planning || (topic.trim().isEmpty && passage.trim().isEmpty)) return;
     planning = true;
@@ -658,6 +678,7 @@ class Siege extends ChangeNotifier {
             plan = '${e['text'] ?? partialPlan}';
             planCredits = [for (final x in (e['credits'] as List?) ?? const []) if (x is String) x];
             left = _allowance(e['left']) ?? left;
+            _rememberPlan(topic, passage, plan, planCredits);
           case 'error':
             planError = e['code'] == 'resting' ? SiegeError.resting : e['code'] == 'empty' ? SiegeError.empty : SiegeError.server;
         }

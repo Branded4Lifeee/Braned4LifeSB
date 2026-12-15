@@ -136,7 +136,7 @@
             {#each siege.conversations as c (c.id)}
               <li>
                 <button class="open" onclick={() => { siege.current = c.id; siege.from = null; view = 'chat'; }}>
-                  <span>{c.title}</span><small>{when(c.at)}</small>
+                  <span>{c.title}</span><small>{#if c.said[0]?.sermon}<b class="kind">{t('Plan a sermon')}</b> · {/if}{when(c.at)}</small>
                 </button>
                 <button class="del" onclick={() => deleteConversation(c.id)} aria-label={t('Delete “{title}”', { title: c.title })}>×</button>
               </li>
@@ -211,7 +211,7 @@
         {:else}
           {#each conversation.said as s, i (s.at + s.role)}
             {#if s.role === 'user'}
-              <p class="me">{s.content}</p>
+              <p class="me">{#if s.sermon}<b class="kind">{t('Plan a sermon')}</b><br />{/if}{s.content}</p>
             {:else}
               {#if s.crisis}<UrgentHelp {country} />{/if}
               <article class="answer">
@@ -341,6 +341,7 @@
   .history .open { flex: 1; display: grid; gap: 2px; min-height: 52px; padding: var(--space-2) 0; border: none; background: none; color: var(--text); font: inherit; text-align: left; cursor: pointer; }
   .history .open span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
   .history small { color: var(--muted); }
+  .kind { color: var(--accent); font-weight: 600; }
   .history .del { width: 44px; border: none; background: none; color: var(--muted); font-size: 1.2rem; cursor: pointer; }
   .keep { display: grid; gap: var(--space-2); margin: 0 0 0.8em; padding: var(--space-3); border-radius: var(--radius); border: 1px dashed color-mix(in srgb, var(--accent) 50%, transparent); font-family: var(--ui-font); font-size: 0.9rem; }
   .keep div { display: flex; gap: var(--space-2); }

@@ -11,6 +11,8 @@ export interface Said {
   /** Passages the answer cites, as tokens. */
   refs?: string[];
   credits?: string[];
+  /** This exchange is a sermon plan (the user line holds the passage and topic). */
+  sermon?: boolean;
   /** The answer came with the helpline card. */
   crisis?: boolean;
   /** Facts Siege asked to remember: kept only if the person taps Keep. */
@@ -425,6 +427,25 @@ export const sermonPlan = $state({
   saved: null as string | null,
 });
 
+/** A finished sermon plan goes into Siege's history, so it opens again like any conversation. */
+function rememberPlan(a: SermonPlanAsk, text: string, refs: string[], credits: string[]) {
+  const what = [a.passage.trim(), a.topic.trim()].filter(Boolean).join(' · ');
+  const title = /^##\s*(.+)$/m.exec(text)?.[1]?.replace(/\*\*/g, '').trim() || what;
+  const now = Date.now();
+  const c: Conversation = {
+    id: newId(),
+    title: title.slice(0, 80),
+    said: [
+      { role: 'user', content: what, sermon: true, at: now },
+      { role: 'assistant', content: text, refs, credits, sermon: true, at: now + 1 },
+    ],
+    at: now,
+  };
+  siege.conversations = [c, ...siege.conversations];
+  keep();
+  pushConversation(c);
+}
+
 export async function planSermon(a: SermonPlanAsk) {
   if (sermonPlan.busy || (!a.topic.trim() && !a.passage.trim())) return;
   if (!navigator.onLine) {
@@ -457,6 +478,7 @@ export async function planSermon(a: SermonPlanAsk) {
         sermonPlan.text = String(ev.text ?? partial);
         sermonPlan.credits = ev.credits ?? [];
         if (ev.left) siege.left = ev.left;
+        rememberPlan(a, sermonPlan.text, ev.refs ?? [], sermonPlan.credits);
       } else if (ev.type === 'error') sermonPlan.error = ev.code === 'resting' ? 'resting' : ev.code === 'empty' ? 'empty' : 'server';
     }
   } catch {

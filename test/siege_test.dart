@@ -157,6 +157,26 @@ void main() {
       expect(again.conversations.single.said, hasLength(2));
     });
 
+    test('a finished sermon plan is kept in the history', () async {
+      final settings = await freshSettings();
+      final server = FakeServer()
+        ..answer = [
+          200,
+          {'type': 'delta', 'text': '## Love that '},
+          {'type': 'done', 'text': '## Love that gives\nGod so loved the world [[JHN.3.16]].', 'credits': ['KJV']},
+        ];
+      final siege = Siege(settings: settings, server: server);
+      await siege.planSermon(topic: 'Love', passage: 'John 3', audience: 'church', minutes: 25);
+      final c = siege.conversations.single;
+      expect(c.title, 'Love that gives');
+      expect(c.said.map((s) => s.sermon), [true, true]);
+      expect(c.said.first.content, 'John 3 · Love');
+
+      // Kept on the phone for next time.
+      final again = Siege(settings: settings, server: server);
+      expect(again.conversations.single.said.first.sermon, isTrue);
+    });
+
     test('lookups running side by side are tracked until they end', () async {
       final settings = await freshSettings();
       final server = FakeServer()

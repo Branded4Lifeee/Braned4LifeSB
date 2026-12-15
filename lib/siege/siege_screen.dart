@@ -246,7 +246,12 @@ class _SiegeScreenState extends State<SiegeScreen> {
           for (final c in siege.conversations)
             ListTile(
               title: Text(c.title, maxLines: 1, overflow: TextOverflow.ellipsis),
-              subtitle: Text(MaterialLocalizations.of(context).formatMediumDate(DateTime.fromMillisecondsSinceEpoch(c.at))),
+              subtitle: Text(
+                [
+                  if (c.said.isNotEmpty && c.said.first.sermon) t('Plan a sermon'),
+                  MaterialLocalizations.of(context).formatMediumDate(DateTime.fromMillisecondsSinceEpoch(c.at)),
+                ].join(' · '),
+              ),
               trailing: IconButton(
                 tooltip: fill(t('Delete “{title}”'), {'title': c.title}),
                 icon: const Icon(Icons.close),
@@ -380,7 +385,10 @@ class _SiegeScreenState extends State<SiegeScreen> {
                                   bottomRight: Radius.circular(4),
                                 ),
                               ),
-                              child: Text(s.content, style: TextStyle(color: theme.colorScheme.onPrimaryContainer)),
+                              child: Text(
+                                s.sermon ? '${t('Plan a sermon')}\n${s.content}' : s.content,
+                                style: TextStyle(color: theme.colorScheme.onPrimaryContainer),
+                              ),
                             ),
                           )
                         else
