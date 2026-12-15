@@ -8,7 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'changelog.dart';
 import 'update_install.dart';
 
-const releasesAddress = 'https://github.com/GhostKrampus/releases';
+const releasesAddress = 'https://github.com/Branded4Lifeee/Braned4LifeSB/releases';
 
 /// Published beside every release; the address always leads to the latest.
 final updateAddress = Uri.parse('$releasesAddress/latest/download/update.json');
