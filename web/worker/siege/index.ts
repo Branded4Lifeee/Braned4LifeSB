@@ -9,6 +9,7 @@
 // Nothing a person asks is stored: the conversation is kept on their device
 // and sent with each question. Only daily counts are kept, for fair use.
 import { books, type Book, type Db } from './tools';
+import { plan, researchNote, runThreads } from './threads';
 import { runLoop, Resting, type AiBinding, type Message } from './model';
 import { check, lastVerses } from './check';
 import { systemPrompt, requestNote, sermonNote, AUDIENCES, type Settings, type SermonAsk, type Audience } from './prompt';
@@ -173,18 +174,24 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
       const credits = new Set<string>();
       const words = new Set<string>();
       await count(db, who, 'asks', now);
+      const events = {
+        status: (line: { text: string; values: Record<string, string> }) => void send('status', line),
+        thread: (id: string, state: 'start' | 'end', line: { text: string; values: Record<string, string> }) => void send('thread', { id, state, ...line }),
+        looked: (_name: string, r: unknown) => collect(r, seen, credits, words),
+      };
+      const tools = { db: bible, country, extra };
+      // The lookups the question plainly needs run side by side first.
+      const research = researchNote(await runThreads(plan(question, body.from, list, deeper), tools, list, events));
+      if (research) messages.splice(messages.length - 1, 0, { role: 'system', content: research });
       const result = await runLoop({
         ai: env.AI!,
         model,
         messages,
-        tools: { db: bible, country, extra },
+        tools,
         books: list,
         rounds: deeper ? 8 : 5,
         maxTokens: deeper ? 2500 : 1400,
-        events: {
-          status: (line) => void send('status', line),
-          looked: (_name, r) => collect(r, seen, credits, words),
-        },
+        events,
       });
       ctx?.waitUntil(addSiteUse(db, result.neurons, now));
       if (!result.text.trim()) {
@@ -270,13 +277,17 @@ async function sermon(request: Request, env: SiegeEnv, ctx: Waits | undefined, n
     const words = new Set<string>();
     const events = {
       status: (line: { text: string; values: Record<string, string> }) => void send('status', line),
+      thread: (id: string, state: 'start' | 'end', line: { text: string; values: Record<string, string> }) => void send('thread', { id, state, ...line }),
       looked: (_name: string, r: unknown) => collect(r, seen, credits, words),
     };
     const system = systemPrompt(list);
-    const note = sermonNote({ lang: body.lang, settings: body.settings, ask: body.ask, today: new Date(now).toISOString().slice(0, 10) });
+    let note = sermonNote({ lang: body.lang, settings: body.settings, ask: body.ask, today: new Date(now).toISOString().slice(0, 10) });
     const tools = { db: bible, country };
     try {
       await count(db, who, 'sermons', now);
+      // A sermon always gets the deep set of lookups, side by side, first.
+      const research = researchNote(await runThreads(plan(`${body.ask.passage ?? ''} ${body.ask.topic}`, null, list, true), tools, list, events));
+      if (research) note = `${note}\n\n${research}`;
       let text = '';
       if (paid) {
         try {

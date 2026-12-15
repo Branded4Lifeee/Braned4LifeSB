@@ -104,7 +104,7 @@
       <button class="go" type="submit" disabled={sermonPlan.busy || (!ask.topic.trim() && !ask.passage.trim())}>{sermonPlan.busy ? t('Planning…') : t('Plan the sermon')}</button>
     </form>
     {#if sermonPlan.busy}
-      <Brain stage={stageOf(sermonPlan.status?.text)} size="medium" />
+      <Brain stage={stageOf(sermonPlan.status?.text)} also={sermonPlan.threads.map((x) => stageOf(x.text))} size="medium" />
       <p class="status"><i></i>{sermonPlan.status ? t(sermonPlan.status.text, sermonPlan.status.values) : t('Studying the passage. A full plan takes about a minute.')}</p>
     {/if}
     {#if siege.left}<p class="quiet small">{t('{n} sermon plans left today', { n: siege.left.sermons })}</p>{/if}

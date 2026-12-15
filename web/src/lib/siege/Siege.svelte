@@ -191,7 +191,7 @@
         <p class="quiet small">{siege.signedIn ? t('Your conversations and the facts you keep are stored in your account until you delete them. Deleting your account removes them.') : t('What you ask is sent to answer it and is not stored on the server. Only a count of questions is kept, for fair use.')}</p>
       </div>
     {:else}
-      <Brain {stage} size={brainSize} />
+      <Brain {stage} also={siege.threads.map((x) => stageOf(x.text))} size={brainSize} />
       <div class="scroll" bind:this={list} aria-live="polite">
         {#if !conversation}
           <div class="welcome">

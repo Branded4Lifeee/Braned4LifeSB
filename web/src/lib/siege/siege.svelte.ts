@@ -98,6 +98,8 @@ export const siege = $state({
   busy: false,
   /** What Siege is doing now: a line with {placeholders}, and their values. */
   status: null as { text: string; values: Record<string, string> } | null,
+  /** The lookups running side by side right now: each lights its own part of Siege's brain. */
+  threads: [] as { id: string; text: string }[],
   /** The answer as it arrives. */
   partial: '',
   crisis: false,
@@ -278,6 +280,7 @@ export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
   keep();
   siege.busy = true;
   siege.status = null;
+  siege.threads = [];
   siege.partial = '';
   siege.crisis = false;
   siege.error = null;
@@ -304,6 +307,7 @@ export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
     }
     for await (const ev of events(r.body)) {
       if (ev.type === 'crisis') siege.crisis = crisis = true;
+      else if (ev.type === 'thread') siege.threads = thread(siege.threads, ev);
       else if (ev.type === 'status') siege.status = { text: String(ev.text ?? ''), values: ev.values ?? {} };
       else if (ev.type === 'delta') {
         siege.status = null;
@@ -323,6 +327,7 @@ export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
   } finally {
     siege.busy = false;
     siege.status = null;
+    siege.threads = [];
     siege.partial = '';
   }
 }
@@ -352,10 +357,17 @@ export const AUDIENCE_NAMES: [SermonPlanAsk['audience'], string][] = [
   ['outreach', msg('Outreach, people new to faith')],
 ];
 
+/** A lookup thread starts or ends. */
+function thread(list: { id: string; text: string }[], ev: { id?: unknown; state?: unknown; text?: unknown }) {
+  const id = String(ev.id ?? '');
+  return ev.state === 'start' ? [...list.filter((x) => x.id !== id), { id, text: String(ev.text ?? '') }] : list.filter((x) => x.id !== id);
+}
+
 /** The sermon being planned: kept on the page until saved to Sermon notes or planned again. */
 export const sermonPlan = $state({
   busy: false,
   status: null as { text: string; values: Record<string, string> } | null,
+  threads: [] as { id: string; text: string }[],
   text: '',
   credits: [] as string[],
   error: null as null | 'limit' | 'resting' | 'offline' | 'server' | 'empty' | 'sign in',
@@ -368,7 +380,7 @@ export async function planSermon(a: SermonPlanAsk) {
     sermonPlan.error = 'offline';
     return;
   }
-  Object.assign(sermonPlan, { busy: true, status: null, text: '', credits: [], error: null, saved: null });
+  Object.assign(sermonPlan, { busy: true, status: null, threads: [], text: '', credits: [], error: null, saved: null });
   try {
     const r = await fetch(at('api/siege/sermon'), {
       method: 'POST',
@@ -384,7 +396,8 @@ export async function planSermon(a: SermonPlanAsk) {
     }
     let partial = '';
     for await (const ev of events(r.body)) {
-      if (ev.type === 'status') sermonPlan.status = { text: String(ev.text ?? ''), values: ev.values ?? {} };
+      if (ev.type === 'thread') sermonPlan.threads = thread(sermonPlan.threads, ev);
+      else if (ev.type === 'status') sermonPlan.status = { text: String(ev.text ?? ''), values: ev.values ?? {} };
       else if (ev.type === 'delta') {
         sermonPlan.status = null;
         partial += String(ev.text ?? '');
@@ -399,5 +412,6 @@ export async function planSermon(a: SermonPlanAsk) {
   } finally {
     sermonPlan.busy = false;
     sermonPlan.status = null;
+    sermonPlan.threads = [];
   }
 }

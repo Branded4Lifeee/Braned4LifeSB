@@ -9,7 +9,7 @@
   import { COLOURS, type Stage } from './brain';
   import { BrainRenderer, guessQuality } from './brainGL';
 
-  let { stage = 'idle', size = 'large' }: { stage?: Stage; size?: 'large' | 'medium' | 'small' } = $props();
+  let { stage = 'idle', also = [], size = 'large' }: { stage?: Stage; also?: Stage[]; size?: 'large' | 'medium' | 'small' } = $props();
 
   let canvas: HTMLCanvasElement | undefined = $state();
   let renderer: BrainRenderer | null = null;
@@ -35,7 +35,7 @@
       failed = true;
       return;
     }
-    renderer.setStage(stage);
+    renderer.setStage(stage, also);
     let seen = true;
     const run = () => (seen && !document.hidden ? renderer?.start() : renderer?.stop());
     const watch = new IntersectionObserver(([e]) => { seen = e.isIntersecting; run(); });
@@ -51,16 +51,21 @@
   });
 
   $effect(() => {
-    renderer?.setStage(stage);
+    renderer?.setStage(stage, [...also]);
   });
 
-  const label = $derived(LABELS[stage]);
-  const colour = $derived(`rgb(${COLOURS[stage].join(',')})`);
+  // Every step running at once, each named in its own colour.
+  const running = $derived([...new Set([stage, ...also])].filter((s) => LABELS[s]).slice(0, 3));
+  const label = $derived(running.length > 0);
 </script>
 
 <div class="brain {size}" class:failed aria-hidden={!label} role={label ? 'status' : undefined}>
   <canvas bind:this={canvas}></canvas>
-  {#if label}<span class="label" style:color={colour}>{t(label)}</span>{/if}
+  {#if label}
+    <span class="label">
+      {#each running as s, i (s)}{#if i > 0}<b>·</b>{/if}<span style:color={`rgb(${COLOURS[s].join(',')})`}>{t(LABELS[s])}</span>{/each}
+    </span>
+  {/if}
 </div>
 
 <style>
@@ -86,8 +91,10 @@
     font-size: 0.72rem;
     letter-spacing: 0.18em;
     text-transform: uppercase;
-    text-shadow: 0 0 12px currentColor;
+    white-space: nowrap;
   }
+  .label span { text-shadow: 0 0 12px currentColor; }
+  .label b { margin: 0 0.6em; color: var(--muted); font-weight: 400; }
   .small .label { display: none; }
   @media (prefers-reduced-motion: reduce) { .brain { transition: none; } }
 </style>

@@ -22,7 +22,7 @@ describe('Siege brain', () => {
     expect(a).toHaveLength(3000);
     expect(a[1234]).toEqual(b[1234]);
     const parts = new Set(a.map((p) => p.region));
-    expect([...parts].sort()).toEqual(['cerebellum', 'frontal', 'occipital', 'parietal', 'stem', 'temporal']);
+    expect([...parts].sort()).toEqual(['cerebellum', 'frontal', 'language', 'occipital', 'parietal', 'stem', 'temporal']);
     for (const p of a) expect(Math.abs(p.x) < 1.4 && Math.abs(p.y) < 1.3 && Math.abs(p.z) < 1).toBe(true);
   });
 
@@ -31,5 +31,26 @@ describe('Siege brain', () => {
     expect(nodes.length).toBeGreaterThan(100);
     expect(pairs.length).toBeGreaterThan(nodes.length * 0.8);
     for (const [i, j] of pairs) expect(i !== j && nodes[i] && nodes[j]).toBeTruthy();
+  });
+});
+
+describe('Siege threads', async () => {
+  const { refsIn, keyWords, plan } = await import('../worker/siege/threads');
+  const list = [
+    { id: 43, code: 'JHN', name: 'John', chapters: 21, section: 'New Testament' },
+    { id: 46, code: '1CO', name: '1 Corinthians', chapters: 16, section: 'New Testament' },
+    { id: 19, code: 'PSA', name: 'Psalms', chapters: 150, section: 'Old Testament' },
+  ] as never;
+  it('finds the passages a question names', async () => {
+    const tools = await import('../worker/siege/tools');
+    const found = refsIn('Compare John 3:16 with Psalm 23 please', list).map(tools.token);
+    expect(found[0]).toBe('JHN.3.16');
+  });
+  it('plans lookups that run side by side', () => {
+    const calls = plan('What does John 3:16 mean?', null, list, false);
+    expect(calls.map((c) => c.name)).toEqual(['get_passage', 'study_notes', 'cross_references', 'original_words']);
+    const deep = plan('What does the Bible say about grace and forgiveness?', null, list, true);
+    expect(deep.map((c) => c.name)).toEqual(['search_bible']);
+    expect(keyWords('What does the Bible say about grace and forgiveness?')).toBe('grace forgiveness');
   });
 });

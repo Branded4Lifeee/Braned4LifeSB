@@ -3,31 +3,50 @@
 // are in the app (lib/siege/siege_brain.dart).
 
 export type Stage = 'idle' | 'deciding' | 'reading' | 'searching' | 'words' | 'checking' | 'writing' | 'done';
-export type Region = 'frontal' | 'parietal' | 'temporal' | 'occipital' | 'cerebellum' | 'stem';
+export type Region = 'frontal' | 'parietal' | 'temporal' | 'language' | 'occipital' | 'cerebellum' | 'stem';
+export const REGIONS: Region[] = ['frontal', 'parietal', 'temporal', 'language', 'occipital', 'cerebellum', 'stem'];
 
-/** Which part of the brain lights for each stage. */
+/**
+ * Which parts work hardest at each stage. Siege does several things at once,
+ * so while it works every part keeps glowing in its own colour, and these
+ * burn brightest.
+ */
 export const LIT: Record<Stage, Region[]> = {
   idle: [],
   deciding: ['frontal'],
   reading: ['occipital'],
   searching: ['temporal'],
-  words: ['temporal', 'parietal'],
+  words: ['language'],
   checking: ['parietal'],
-  writing: ['frontal', 'cerebellum'],
-  done: ['frontal', 'parietal', 'temporal', 'occipital', 'cerebellum', 'stem'],
+  writing: ['cerebellum', 'stem', 'language'],
+  done: ['frontal', 'parietal', 'temporal', 'language', 'occipital', 'cerebellum', 'stem'],
 };
 
-/** Each stage's colour, as [r, g, b]. */
+/** Each part's own colour, as [r, g, b], and what it stands for. */
+export const REGION_COLOURS: Record<Region, [number, number, number]> = {
+  frontal: [168, 120, 255], // thinking: violet
+  occipital: [80, 170, 255], // reading: blue
+  temporal: [40, 220, 190], // searching, memory: teal
+  language: [255, 160, 50], // the original words: orange
+  parietal: [255, 215, 90], // checking: gold
+  cerebellum: [255, 90, 60], // writing: ember
+  stem: [255, 120, 80],
+};
+
+/** The colour of each stage's label: the colour of the part it lights. */
 export const COLOURS: Record<Stage, [number, number, number]> = {
   idle: [220, 179, 106],
-  deciding: [168, 120, 255],
-  reading: [80, 170, 255],
-  searching: [40, 220, 190],
-  words: [255, 170, 60],
-  checking: [255, 215, 90],
-  writing: [255, 96, 60],
+  deciding: REGION_COLOURS.frontal,
+  reading: REGION_COLOURS.occipital,
+  searching: REGION_COLOURS.temporal,
+  words: REGION_COLOURS.language,
+  checking: REGION_COLOURS.parietal,
+  writing: REGION_COLOURS.cerebellum,
   done: [220, 179, 106],
 };
+
+/** The calm gold of the brain at rest. */
+export const IDLE: [number, number, number] = [220, 179, 106];
 
 /** The resting glow of an unlit part. */
 export const REST: [number, number, number] = [176, 146, 104];
@@ -90,8 +109,9 @@ export function brainPoints(count: number, seed = 7): Point[] {
     y *= fold * inside;
     z *= fold * inside;
     y += 0.12;
+    // The left temporal lobe holds language; the right, memory.
     const region: Region =
-      y < 0.02 && Math.abs(z) > 0.28 && x > -0.6 && x < 0.6 ? 'temporal'
+      y < 0.02 && Math.abs(z) > 0.28 && x > -0.6 && x < 0.6 ? (z > 0 ? 'language' : 'temporal')
       : x > 0.3 ? 'frontal'
       : x < -0.6 ? 'occipital'
       : 'parietal';

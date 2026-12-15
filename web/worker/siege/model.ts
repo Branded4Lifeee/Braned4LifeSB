@@ -1,7 +1,8 @@
 // Asking a model, with Siege's lookups as tools, until it answers. The models
 // run on Cloudflare Workers AI (the AI binding), in the shape of chat
 // completions: messages, tools as functions, tool_calls back.
-import { specsFor, runTool, statusLine, type Book, type ToolContext } from './tools';
+import { specsFor, type Book, type ToolContext } from './tools';
+import { runThreads, type ThreadEvents } from './threads';
 
 export interface AiBinding {
   run(model: string, input: Record<string, unknown>): Promise<unknown>;
@@ -78,11 +79,8 @@ export function readTurn(out: unknown): Turn {
   return { text: typeof o.response === 'string' ? o.response : '', calls, tokensIn, tokensOut };
 }
 
-export interface LoopEvents {
-  status(line: { text: string; values: Record<string, string> }): void;
-  /** A lookup's answer, kept to check the verses quoted. */
-  looked(name: string, result: unknown): void;
-}
+/** status: the line to show; looked: a lookup's answer, kept to check the verses quoted; thread: a lookup starts or ends. */
+export type LoopEvents = ThreadEvents;
 
 export interface LoopResult {
   text: string;
@@ -134,14 +132,8 @@ export async function runLoop(o: {
       content: turn.text || null,
       tool_calls: calls.map((c) => ({ id: c.id, type: 'function', function: { name: c.name, arguments: JSON.stringify(c.input) } })),
     });
-    const results = await Promise.all(
-      calls.map(async (c) => {
-        if (c.name !== 'remember') o.events.status(statusLine(c.name, c.input, o.books));
-        const r = await runTool(o.tools, c.name, c.input);
-        o.events.looked(c.name, r.result);
-        return { id: c.id, content: JSON.stringify(r.result) };
-      }),
-    );
-    for (const r of results) messages.push({ role: 'tool', tool_call_id: r.id, content: r.content });
+    // Every lookup asked for in this turn runs at the same time.
+    const results = await runThreads(calls, o.tools, o.books, o.events);
+    results.forEach((r, i) => messages.push({ role: 'tool', tool_call_id: calls[i].id, content: JSON.stringify(r.result) }));
   }
 }

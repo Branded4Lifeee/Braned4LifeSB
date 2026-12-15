@@ -4,11 +4,11 @@
 // is doing (brain.ts). Everything runs on the graphics chip; the page only
 // sends the time, the turn and how lit each part is.
 
-import { brainPoints, COLOURS, LIT, REST, type Region, type Stage } from './brain';
+import { brainPoints, IDLE, LIT, REGIONS, REGION_COLOURS, REST, type Stage } from './brain';
 
 export type Quality = 'high' | 'medium' | 'low';
 
-const REGIONS: Region[] = ['frontal', 'parietal', 'temporal', 'occipital', 'cerebellum', 'stem'];
+const N = REGIONS.length;
 
 const SIZES: Record<Quality, { points: number; neurons: number; links: number }> = {
   high: { points: 14000, neurons: 700, links: 3 },
@@ -33,8 +33,8 @@ uniform float uTime;
 uniform mat3 uTurn;
 uniform float uAspect;
 uniform float uScale;
-uniform float uLit[6];
-uniform vec3 uColour[6];
+uniform float uLit[${N}];
+uniform vec3 uColour[${N}];
 const vec3 REST = vec3(${REST.map((c) => (c / 255).toFixed(3)).join(', ')});
 vec3 swirl(vec3 p, float seed) {
   // Each point drifts on its own small loop, and the whole cloud flows
@@ -54,13 +54,13 @@ vec4 project(vec3 p, out float depth) {
 float lit(float region) {
   int r = int(region + 0.5);
   float l = 0.0;
-  for (int i = 0; i < 6; i++) if (i == r) l = uLit[i];
+  for (int i = 0; i < ${N}; i++) if (i == r) l = uLit[i];
   return l;
 }
 vec3 colour(float region) {
   int r = int(region + 0.5);
   vec3 c = REST;
-  for (int i = 0; i < 6; i++) if (i == r) c = uColour[i];
+  for (int i = 0; i < ${N}; i++) if (i == r) c = uColour[i];
   return c;
 }
 `;
@@ -82,7 +82,7 @@ void main() {
   // A wave runs across a lit part, as if it were working something out.
   float wave = 0.5 + 0.5 * sin(p.x * 9.0 + p.y * 5.0 - uTime * 5.0);
   float twinkle = 0.75 + 0.25 * sin(uTime * 3.0 + aSeed * 60.0);
-  vColour = mix(REST, colour(aRegion), l);
+  vColour = mix(colour(aRegion) * 0.5 + REST * 0.5, colour(aRegion), l);
   vAlpha = (0.32 + 0.68 * l * (0.55 + 0.45 * wave)) * twinkle * (0.55 + 0.45 * (depth + 1.2) / 2.4);
   gl_PointSize = uSize * (0.8 + 0.7 * l * wave) * (3.4 / (3.4 - depth));
 }
@@ -113,7 +113,7 @@ void main() {
   float depth;
   gl_Position = project(p, depth);
   float l = lit(aRegion);
-  vColour = mix(REST * vec3(0.8, 0.9, 1.1), colour(aRegion), l);
+  vColour = mix(colour(aRegion) * 0.4 + REST * 0.6, colour(aRegion), l);
   vAlpha = (0.09 + 0.45 * l) * (0.5 + 0.5 * (depth + 1.2) / 2.4);
 }
 `;
@@ -203,11 +203,12 @@ export function network(points: ReturnType<typeof brainPoints>, neurons: number,
 export class BrainRenderer {
   private gl: WebGLRenderingContext;
   private layers: { points: Layer; neurons: Layer; links: Layer; pulses: Layer } | null = null;
-  private lit = new Float32Array(6);
-  private target = new Float32Array(6);
-  private colour = new Float32Array(18);
-  private targetColour = new Float32Array(18);
+  private lit = new Float32Array(N);
+  private colour = new Float32Array(N * 3);
+  private targetColour = new Float32Array(N * 3);
   private stage: Stage = 'idle';
+  private on: Set<string> = new Set();
+  private sparkAt = 0;
   private frame = 0;
   private started = performance.now();
   private last = 0;
@@ -220,8 +221,9 @@ export class BrainRenderer {
     if (!gl) throw new Error('no webgl');
     this.gl = gl;
     this.quality = quality;
-    for (let i = 0; i < 6; i++) this.colour.set(COLOURS.idle.map((c) => c / 255), i * 3);
+    for (let i = 0; i < N; i++) this.colour.set(IDLE.map((c) => c / 255), i * 3);
     this.targetColour.set(this.colour);
+    this.lit.fill(0.28);
     this.build();
     this.setStage('idle');
   }
@@ -230,7 +232,7 @@ export class BrainRenderer {
     const gl = this.gl;
     const size = SIZES[this.quality];
     const points = brainPoints(size.points);
-    const regionIndex = (r: Region) => REGIONS.indexOf(r);
+    const regionIndex = (r: (typeof REGIONS)[number]) => REGIONS.indexOf(r);
 
     const pd = new Float32Array(points.length * 5);
     points.forEach((p, i) => pd.set([p.x, p.y, p.z, regionIndex(p.region), p.seed], i * 5));
@@ -258,14 +260,42 @@ export class BrainRenderer {
     };
   }
 
-  setStage(stage: Stage) {
+  /**
+   * Siege works on several things at once: while it works, every part glows
+   * in its own colour, the parts for the current step burn brightest, and
+   * other parts flare up now and then as their own threads run.
+   */
+  setStage(stage: Stage, also: Stage[] = []) {
     this.stage = stage;
-    const on = LIT[stage];
+    this.on = new Set([stage, ...also].flatMap((s) => LIT[s]));
     REGIONS.forEach((r, i) => {
-      this.target[i] = stage === 'idle' ? 0.28 : on.includes(r) ? 1 : 0.08;
-      if (on.includes(r) || stage === 'idle') this.targetColour.set(COLOURS[stage].map((c) => c / 255), i * 3);
+      this.targetColour.set((stage === 'idle' ? IDLE : REGION_COLOURS[r]).map((c) => c / 255), i * 3);
+      if (this.on.has(r)) this.lit[i] = Math.max(this.lit[i], 0.9);
     });
-    if (this.still) this.draw(performance.now(), true);
+    if (this.still) {
+      this.step(1, performance.now());
+      this.draw(performance.now(), true);
+    }
+  }
+
+  /** Moves each part's glow on by one frame. */
+  private step(ease: number, now: number) {
+    const stage = this.stage;
+    const working = stage !== 'idle' && stage !== 'done';
+    const on = this.on;
+    if (working && !this.still && now > this.sparkAt) {
+      // Another thread starts somewhere else in the brain.
+      const i = Math.floor(Math.random() * N);
+      this.lit[i] = Math.max(this.lit[i], 0.55 + Math.random() * 0.35);
+      this.sparkAt = now + 350 + Math.random() * 500;
+    }
+    REGIONS.forEach((r, i) => {
+      const goal = stage === 'idle' ? 0.28 : on.has(r) ? 1 : working ? 0.38 : 0.3;
+      // Up quickly, down slowly, so threads overlap.
+      const rate = goal > this.lit[i] ? ease * 2.5 : ease * 0.45;
+      this.lit[i] += (goal - this.lit[i]) * Math.min(1, rate);
+    });
+    for (let i = 0; i < N * 3; i++) this.colour[i] += (this.targetColour[i] - this.colour[i]) * Math.min(1, ease * 1.2);
   }
 
   start() {
@@ -312,9 +342,7 @@ export class BrainRenderer {
       this.canvas.width = w;
       this.canvas.height = h;
     }
-    const ease = settle ? 1 : 0.06;
-    for (let i = 0; i < 6; i++) this.lit[i] += (this.target[i] - this.lit[i]) * ease;
-    for (let i = 0; i < 18; i++) this.colour[i] += (this.targetColour[i] - this.colour[i]) * ease;
+    if (!settle) this.step(0.06, now);
 
     const time = this.still ? 2 : (now - this.started) / 1000;
     // A slow turn, tilted a little so the top of the brain shows.
