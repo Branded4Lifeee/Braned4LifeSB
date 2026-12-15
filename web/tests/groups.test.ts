@@ -19,7 +19,11 @@ describe('group plans', () => {
   it('checks a plan', () => {
     expect(checkedPlan(plan)?.days).toBe(7);
     expect(checkedPlan({ ...plan, days: 0 })).toBeNull();
-    expect(checkedPlan({ ...plan, chapters: [[99, 1]] })).toBeNull();
+    // Book numbers go past 66 (Hebrews is 73, the early writings follow Revelation).
+    expect(checkedPlan({ ...plan, chapters: [[73, 1], [81, 22], [232, 1]] })?.chapters.length).toBe(3);
+    expect(checkedPlan({ ...plan, chapters: [[0, 1]] })).toBeNull();
+    expect(checkedPlan({ ...plan, chapters: [[401, 1]] })).toBeNull();
+    expect(checkedPlan({ ...plan, chapters: [[73, 0]] })).toBeNull();
     expect(checkedPlan({ ...plan, title: '' })).toBeNull();
     expect(checkedPlan('x')).toBeNull();
   });
