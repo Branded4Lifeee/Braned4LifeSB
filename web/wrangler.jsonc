@@ -67,6 +67,8 @@
       "/StudyBible/settings",
       "/StudyBible/settings/*",
       "/StudyBible/explore",
+      "/StudyBible/together",
+      "/StudyBible/explore/*",
       "/StudyBible/studies",
       "/StudyBible/mine/*",
       "/StudyBible/plans/*",

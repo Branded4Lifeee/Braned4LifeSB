@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { at } from './base';
   // The Account page (Settings > Account and sync, or the card on Yours): the
   // optional account in one place. Signed out it offers to make an account or
   // sign in, and sync with a code for those who want no account. Signed in it
@@ -318,7 +319,11 @@
     <h2>{t('Without an account')}</h2>
     <SyncPanel {joinCode} />
   {:else}
-    <p class="lead">{t('Keep your notes on every device, and use one name in groups. Everything works without an account.')}</p>
+    <div class="welcome">
+      <img src={at('brand/mark.webp')} alt="" width="72" height="72" />
+      <p class="headline">{t('Your notes on every device')}</p>
+      <p class="lead">{t('Keep your notes on every device, and use one name in groups. Everything works without an account.')}</p>
+    </div>
     {#if emailStep}
       {@render emailForm(true)}
     {:else if step === 'create'}
@@ -339,7 +344,10 @@
       {#if otherSites.ready.length}
         <div class="stack">
           {#each otherSites.ready as p (p)}
-            <button class="site-button" disabled={busy} onclick={() => run(() => signInWith(p))}>{t('Continue with {site}', { site: SITE_NAMES[p] ?? p })}</button>
+            <button class="site-button" disabled={busy} onclick={() => run(() => signInWith(p))}>
+              {#if p === 'google'}<svg viewBox="0 0 48 48" width="20" height="20" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.5 0 6.6 1.2 9.1 3.6l6.8-6.8C35.8 2.4 30.3 0 24 0 14.6 0 6.6 5.4 2.6 13.3l7.9 6.1C12.4 13.6 17.7 9.5 24 9.5z" /><path fill="#4285F4" d="M46.1 24.5c0-1.6-.1-3.1-.4-4.5H24v9h12.4c-.5 2.9-2.2 5.3-4.6 6.9l7.4 5.8c4.3-4 6.9-9.9 6.9-17.2z" /><path fill="#FBBC05" d="M10.5 28.6c-.5-1.4-.8-3-.8-4.6s.3-3.2.8-4.6l-7.9-6.1C.9 16.6 0 20.2 0 24s.9 7.4 2.6 10.7l7.9-6.1z" /><path fill="#34A853" d="M24 48c6.5 0 11.9-2.1 15.9-5.8l-7.4-5.8c-2.1 1.4-4.8 2.3-8.5 2.3-6.3 0-11.6-4.1-13.5-9.8l-7.9 6.1C6.6 42.6 14.6 48 24 48z" /></svg>{/if}
+              {t('Continue with {site}', { site: SITE_NAMES[p] ?? p })}
+            </button>
           {/each}
         </div>
       {/if}
@@ -369,6 +377,9 @@
   {#if error}<p class="message warn" role="alert">{error}</p>{/if}
   {#if note}<p class="message" role="status">{note}</p>{/if}
   <p class="quiet small">{t('Signing in and sync need a connection.')}</p>
+  {#if accountState.status !== 'in'}
+    <p class="quiet small fine">{t('Accounts are for ages 13 and over. Free, no ads, nothing sold.')} <a href={at('privacy')}>{t('Privacy')}</a> · <a href={at('terms')}>{t('Terms of use')}</a></p>
+  {/if}
 </div>
 
 <style>
@@ -389,7 +400,11 @@
   .warn { color: #ff8a80; }
   .nudge { color: var(--accent); margin: var(--space-2) 0; }
   .icon.site { font-weight: 700; font-size: 1.05rem; color: var(--accent); text-align: center; }
-  .site-button { background: var(--text); color: var(--base); border-color: var(--text); font-weight: 600; }
+  .site-button { display: inline-flex; align-items: center; justify-content: center; gap: var(--space-3); background: var(--text); color: var(--base); border-color: var(--text); font-weight: 600; }
+  .welcome { display: grid; justify-items: center; text-align: center; gap: var(--space-2); margin: var(--space-3) 0 var(--space-4); }
+  .welcome img { border-radius: 50%; filter: drop-shadow(0 0 18px color-mix(in srgb, var(--glow) 55%, transparent)); }
+  .headline { margin: 0; font-family: var(--heading-font), serif; font-size: 1.8rem; line-height: 1.15; }
+  .fine a { color: var(--accent); }
   .grow { flex: 1; min-width: 0; }
   .who { display: flex; align-items: center; gap: var(--space-3); }
   .name { font-family: var(--heading-font, 'Spectral'), serif; font-size: 1.4rem; }

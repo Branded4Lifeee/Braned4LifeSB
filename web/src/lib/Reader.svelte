@@ -116,6 +116,13 @@
       go({ book: m.book, chapter: m.chapter }, 'pick');
     }
   });
+  // The Together page asks for the sheet once it has started or joined a room.
+  $effect(() => {
+    if (together.ask) {
+      together.ask = false;
+      withFriend = true;
+    }
+  });
   const friendsHere = $derived(shown ? here((shown as Place).book, (shown as Place).chapter) : []);
   const friendsAway = $derived(together.friends.filter((f) => !friendsHere.includes(f)));
   /** Each verse a friend here has highlighted or picked: the colour and their first letter. */
@@ -365,9 +372,9 @@
         {#if (books.find((b) => b.id === shown!.book)?.chapters ?? 1) > 1}<span class="number">{shown.chapter}</span>{/if}
       </h1>
       <div class="hears">
-      <button class="hear" onclick={() => shown && play(shown)}><span aria-hidden="true">▶</span> {tr('Listen')}</button>
-      <button class="hear" onclick={() => (presenting = true)}><span aria-hidden="true">▢</span> {tr('Present')}</button>
-      <button class="hear" class:on={!!together.code} onclick={() => (withFriend = true)}><span aria-hidden="true">◎</span> {tr('With a friend')}</button>
+      <button class="hear" onclick={() => shown && play(shown)}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2" /><rect x="3" y="14" width="4" height="6" rx="1.5" /><rect x="17" y="14" width="4" height="6" rx="1.5" /></svg>{tr('Listen')}</button>
+      <button class="hear" onclick={() => (presenting = true)}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /></svg>{tr('Present')}</button>
+      <button class="hear" class:on={!!together.code} onclick={() => (withFriend = true)}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="9" cy="8" r="3.2" /><circle cx="17" cy="9" r="2.5" /><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15 14.2c3 0 5.5 1.8 5.5 4.8" /></svg>{tr('With a friend')}</button>
       </div>
       {#if together.code}
         <button class="together" onclick={() => (withFriend = true)}>
@@ -708,15 +715,16 @@
     margin: 0;
     padding: 0 var(--space-4);
     border-radius: 999px;
-    border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
-    background: none;
-    color: var(--muted);
+    border: none;
+    background: color-mix(in srgb, var(--text) 6%, transparent);
+    color: color-mix(in srgb, var(--text) 75%, var(--muted));
     font: inherit;
     font-size: 0.88rem;
     letter-spacing: 0.02em;
     cursor: pointer;
     transition: color var(--dur-quick), border-color var(--dur-quick);
   }
+  .hear svg { fill: none; stroke: currentColor; stroke-width: 1.7; stroke-linecap: round; stroke-linejoin: round; }
   .hear.on { color: var(--accent); border-color: color-mix(in srgb, var(--accent) 50%, transparent); }
   .hear:hover {
     color: var(--accent);
