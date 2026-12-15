@@ -60,9 +60,12 @@ jobs:
       - run: sed -i 's#</application>#    <provider android:name=".ShareProvider" android:authorities="io.github.ghostkrampus.gecko_bible.share" android:exported="false" android:grantUriPermissions="true"/>\n    </application>#' android/app/src/main/AndroidManifest.xml
       - run: grep -q 'ShareProvider' android/app/src/main/AndroidManifest.xml
       # Words shared from another app open at the verse they name; a long
-      # press on the icon offers Continue reading, Today and Search.
-      - run: sed -i 's#</activity>#    <intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/></intent-filter>\n            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>\n        </activity>#' android/app/src/main/AndroidManifest.xml
+      # press on the icon offers Continue reading, Today and Search. Tapped
+      # branded4life.net links (/s/…, group plans) open in the app; the site's
+      # /.well-known/assetlinks.json lets Android do that without asking.
+      - run: sed -i 's#</activity>#    <intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/></intent-filter>\n            <intent-filter android:autoVerify="true"><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="https"/><data android:host="branded4life.net"/><data android:host="www.branded4life.net"/><data android:pathPrefix="/s/"/><data android:pathPrefix="/StudyBible/group/"/></intent-filter>\n            <meta-data android:name="flutter_deeplinking_enabled" android:value="false"/>\n            <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>\n        </activity>#' android/app/src/main/AndroidManifest.xml
       - run: grep -q 'android.intent.action.SEND' android/app/src/main/AndroidManifest.xml
+      - run: grep -q 'android:pathPrefix="/s/"' android/app/src/main/AndroidManifest.xml
       - run: grep -q 'android.app.shortcuts' android/app/src/main/AndroidManifest.xml
       # Lock my notes asks for the phone's fingerprint, face or screen lock.
       - run: sed -i 's#<application#<uses-permission android:name="android.permission.USE_BIOMETRIC"/>\n    <application#' android/app/src/main/AndroidManifest.xml

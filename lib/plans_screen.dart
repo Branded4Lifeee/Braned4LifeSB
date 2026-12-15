@@ -102,7 +102,7 @@ class PlansScreen extends StatelessWidget {
       ),
     );
     field.dispose();
-    if (text == null) return;
+    if (text == null || !context.mounted) return;
     final id = groupIdFrom(text);
     if (id == null) {
       messenger.showSnackBar(
@@ -110,46 +110,7 @@ class PlansScreen extends StatelessWidget {
       );
       return;
     }
-    try {
-      final plan = await fetchGroup(id);
-      if (!context.mounted) return;
-      final join = await showDialog<bool>(
-        context: context,
-        builder: (context) => AlertDialog(
-          title: Text(plan.title),
-          content: Text(
-            '${plan.days} days, ${plan.chapters.length} chapters. Plans have '
-            'no dates, so there is nothing to fall behind.',
-          ),
-          actions: [
-            TextButton(
-              onPressed: () => Navigator.of(context).pop(false),
-              child: const Text('Not now'),
-            ),
-            TextButton(
-              onPressed: () => Navigator.of(context).pop(true),
-              child: const Text('Follow this plan'),
-            ),
-          ],
-        ),
-      );
-      if (join == true) {
-        joinGroup(settings, id, plan);
-        messenger.showSnackBar(
-          SnackBar(content: Text('Following ${plan.title}.')),
-        );
-      }
-    } on Object catch (error) {
-      messenger.showSnackBar(
-        SnackBar(
-          content: Text(
-            error is HttpException
-                ? error.message
-                : 'The group could not be reached. Try again with a connection.',
-          ),
-        ),
-      );
-    }
+    await openGroupLink(context, settings, id);
   }
 
   @override
@@ -586,6 +547,7 @@ class _PlanScreenState extends State<_PlanScreen> {
         'Share plan': () => showShareStudy(
           context,
           repository: widget.repository,
+          settings: settings,
           study: Study.fromPlan(
             plan,
             plan.chapters ?? [for (final day in schedule) ...day],
@@ -996,6 +958,56 @@ class _PlanScreenState extends State<_PlanScreen> {
               ],
             ),
           ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Shows a group plan from its link and offers to follow it, as from Plans,
+/// Join a group plan, or a group link tapped or shared into the app.
+Future<void> openGroupLink(
+  BuildContext context,
+  Settings settings,
+  String id,
+) async {
+  final messenger = ScaffoldMessenger.of(context);
+  try {
+    final plan = await fetchGroup(id);
+    if (!context.mounted) return;
+    final join = await showDialog<bool>(
+      context: context,
+      builder: (context) => AlertDialog(
+        title: Text(plan.title),
+        content: Text(
+          '${plan.days} days, ${plan.chapters.length} chapters. Plans have '
+          'no dates, so there is nothing to fall behind.',
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.of(context).pop(false),
+            child: const Text('Not now'),
+          ),
+          TextButton(
+            onPressed: () => Navigator.of(context).pop(true),
+            child: const Text('Follow this plan'),
+          ),
+        ],
+      ),
+    );
+    if (join == true) {
+      joinGroup(settings, id, plan);
+      messenger.showSnackBar(
+        SnackBar(content: Text('Following ${plan.title}.')),
+      );
+    }
+  } on Object catch (error) {
+    messenger.showSnackBar(
+      SnackBar(
+        content: Text(
+          error is HttpException
+              ? error.message
+              : 'The group could not be reached. Try again with a connection.',
         ),
       ),
     );
