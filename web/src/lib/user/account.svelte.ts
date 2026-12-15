@@ -9,7 +9,7 @@ import { syncState, turnOn } from './sync.svelte';
 import { PRF_SALT, fromB64url, lockCode, unlockCode, codeCheck } from './syncwrap';
 
 export interface AccountInfo {
-  account: { id: string; name: string; colour: number; created: number };
+  account: { id: string; name: string; colour: number; created: number; email?: string | null };
   syncLinked: boolean;
   passkeys: { id: string; label: string; created: number; used: number }[];
   sessions: { id: string; label: string; created: number; seen: number; current: boolean }[];
@@ -52,6 +52,15 @@ msg('The passkey could not be checked. Try again.');
 msg('That passkey is already in use.');
 msg('This passkey is not linked to an account here. It may have been removed.');
 msg('This is the only way into your account, so it cannot be removed. Delete the account instead.');
+msg('Email codes are not ready yet. Use a passkey for now.');
+msg('Type a whole email address, such as name@example.com.');
+msg('Too many codes. Wait an hour and try again.');
+msg('The email could not be sent. Check the address and try again.');
+msg('That code has run out. Ask for a new one.');
+msg('Too many wrong codes. Ask for a new one.');
+msg('That code is not right. Check it and try again.');
+msg('That email is already used by another account.');
+msg('This is the only way into your account, so it cannot be removed. Add a passkey first, or delete the account.');
 
 async function call(method: string, path: string, body?: unknown): Promise<any> {
   let r: Response;
@@ -317,3 +326,38 @@ export async function deleteAccount() {
   await call('DELETE', '', { confirm: 'delete' });
   signedOutHere();
 }
+
+// Email codes: for people without a passkey, or to get back in after losing a
+// phone. The address is kept only to send codes.
+
+/** Whether the site can send email codes (it needs the email service's key). */
+export const emailState = $state<{ ready: boolean }>({ ready: false });
+
+export async function loadEmailReady() {
+  try {
+    emailState.ready = !!(await call('GET', '/email')).ready;
+  } catch {
+    emailState.ready = false;
+  }
+}
+
+/** Sends a 6-digit code to [email]; gives the id to check it with. */
+export async function sendEmailCode(email: string, language: string): Promise<string> {
+  return (await call('POST', '/email/start', { email, lang: language })).id;
+}
+
+/**
+ * Signs in (or, with [name], makes the account) with the code from the email.
+ * 'needName' when no account has this address yet.
+ */
+export async function signInWithCode(id: string, code: string, name?: string, adult?: boolean): Promise<'in' | 'needName'> {
+  const body = await call('POST', '/email/verify', { id, code, label: deviceLabel(), ...(name === undefined ? {} : { name, adult }) });
+  if (body.needName) return 'needName';
+  signedIn(body);
+  await syncAfterSignIn();
+  return 'in';
+}
+
+/** Adds the address the code was sent to, to the account signed in here. */
+export const addEmail = async (id: string, code: string) => signedIn(await call('POST', '/email/verify', { id, code }));
+export const removeEmail = async () => signedIn(await call('DELETE', '/email'));

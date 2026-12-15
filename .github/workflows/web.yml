@@ -86,6 +86,7 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           BRANCH: ${{ github.ref_name }}
+          EMAIL_API_KEY: ${{ secrets.EMAIL_API_KEY }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
             echo "::notice::Cloudflare secrets are not set yet, so nothing was published. See notes/WEB_NOTES.md."
@@ -106,6 +107,14 @@ jobs:
             echo "::notice::The accounts database could not be made. Give the Cloudflare API token the permission D1: Edit (see notes/WEB_NOTES.md), then run this again."
           fi
           vars=()
+          # The key for sending email sign-in codes (resend.com). Without it,
+          # sign-in by email says it is not ready; passkeys work as before.
+          if [ -n "$EMAIL_API_KEY" ]; then
+            node -e 'process.stdout.write(JSON.stringify({EMAIL_API_KEY: process.env.EMAIL_API_KEY}))' > "$RUNNER_TEMP/secrets.json"
+            vars+=(--secrets-file "$RUNNER_TEMP/secrets.json")
+          else
+            echo "::notice::The secret EMAIL_API_KEY is not set, so sign-in by email code is off. See notes/WEB_NOTES.md."
+          fi
           if [ "$BRANCH" = "main" ] || ! npx wrangler deployments list >/dev/null 2>&1; then
             # main, or the very first publish (a preview needs the site to exist).
             npx wrangler deploy "${vars[@]}" | tee publish.log
@@ -121,6 +130,7 @@ jobs:
               npx wrangler versions upload "${vars[@]}" -c wrangler.preview.jsonc --preview-alias "$alias" | tee publish.log
             fi
           fi
+          rm -f "$RUNNER_TEMP/secrets.json"
           # Cloudflare gives no preview address to a worker with a Durable
           # Object, so there may be none to show.
           url=$(grep -oE 'https://[a-zA-Z0-9.-]+\.workers\.dev' publish.log | tail -1 || true)
