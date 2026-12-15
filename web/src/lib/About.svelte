@@ -26,38 +26,38 @@
   {#if page === 'privacy'}
     <article>
       <h1>Privacy</h1>
-      <p class="lead">Branded 4 Life Study Bible works fully without an account, and has no ads and no tracking. An account is optional, signed in with a passkey or an email code, and nothing about you is collected unless you choose to make one. Your notes, highlights, searches and anything you type in the Guide are never sent anywhere, unless you turn on sync, and then only in a locked form that nobody else can read.</p>
+      <p class="lead">Branded 4 Life Study Bible works fully without an account, and has no ads and no tracking. An account is optional, signed in with a passkey or an email code, and nothing about you is collected unless you choose to make one. Your notes, highlights, searches and anything you type in the Guide stay on your device, unless you sign in and keep your notes in your account, or turn on sync with a code.</p>
 
       <h2>What stays in your browser</h2>
       <ul>
-        <li>Your notes, highlights, bookmarks, lists, reading plans, study answers, verses you are learning and settings are kept in this browser on this device. Unless you turn on sync, they are kept nowhere else.</li>
+        <li>Your notes, highlights, bookmarks, lists, reading plans, study answers, verses you are learning and settings are kept in this browser on this device. Unless you keep them in your account or turn on sync with a code, they are kept nowhere else.</li>
         <li>What you type in the Guide is not saved at all.</li>
         <li>A backup file is made only when you ask for one, and it goes where you put it. It is the same kind of file as the Android app's, so either can open it.</li>
         <li>A study someone sends you is read in your browser. Opening one sends nothing back.</li>
       </ul>
 
-      <h2>Sync between devices</h2>
-      <p>Sync is off unless you turn it on, on the Yours page. When it is on:</p>
+      <h2>Sync with a code (no account)</h2>
+      <p>For readers without an account. Sync with a code is off unless you turn it on, under Settings, then Account and sync. When it is on:</p>
       <ul>
         <li>Your device makes a random sync code. Your other devices join by typing that code or opening a link that holds it. It needs no account, name or email.</li>
         <li>Before anything leaves your device, it is locked (encrypted with AES-256) with a key made from the code. The key never leaves your devices, so this site's server cannot read your notes, and neither can Cloudflare or anyone else who gets hold of the stored copy.</li>
         <li>The server keeps the locked copy, and earlier locked copies for a while so a mistake can be undone. It also keeps a check value made from the code, so that only devices with the code can change or delete the copy. It does not record which devices use it or where they are.</li>
         <li>What is synced: notes, highlights, bookmarks, folders, reading lists, chapters read, reading plans and your progress, study answers, verses you are learning, word cards, sermon notes and the prayer journal. Settings such as the look and text size stay on each device.</li>
         <li>Anyone who has your sync code can see and change your synced notes, so keep it private. If the code is lost, nobody can unlock the copy, including us.</li>
-        <li>To stop, choose Turn off sync on the Yours page. Turning it off on every device deletes the copy and every earlier copy from the server straight away. Your notes stay on each device.</li>
+        <li>To stop, choose Turn off sync under Settings, then Account and sync. Turning it off on every device deletes the copy and every earlier copy from the server straight away. Your notes stay on each device.</li>
       </ul>
 
       <h2>If you make an account</h2>
-      <p>An account is optional. Everything on the site works without one; it is only for being known by name to other readers, in groups and messages as they are added.</p>
+      <p>An account is optional. Everything on the site works without one. It keeps your notes on every device where you sign in, and lets other readers know you by name in groups.</p>
       <ul>
         <li><strong>What is kept:</strong> the name and colour you choose, when the account was made and last used, the public half of each passkey (the private half never leaves your phone or computer), your email address if you add one, and a list of the devices you are signed in on, named like "Chrome on Android", with when each was last used.</li>
-        <li><strong>What is not:</strong> your notes, highlights, bookmarks, prayer journal, sermon notes, reading or searches. They are not part of an account; when synced they are kept only in the locked form described under sync. No phone number, password, location or contacts are asked for, and an email address only if you choose to sign in with one.</li>
+        <li><strong>What is not:</strong> your searches and what you type in the Guide. No phone number, password, location or contacts are asked for, and an email address only if you choose to sign in with one.</li>
         <li><strong>Email codes:</strong> if you sign in with an email code, or add an email to your account, the address is kept with the account and used only to send you 6-digit sign-in codes. Never newsletters, and it is not shown to other readers. The emails are sent by Resend (resend.com), which receives the address and the code to deliver them. The server keeps only a scrambled form of each code, for 10 minutes. You can remove the address once the account has a passkey, and deleting the account removes it.</li>
-        <li><strong>Sync with your account:</strong> when you are signed in, sync turns on by itself. Your sync code is locked on your device with a secret that only your passkey can give, and only that locked form is kept with your account. Signing in with the same passkey on another device unlocks it there. The server cannot unlock it, so it still cannot read your notes. Turning sync off on every device removes the locked code from your account.</li>
+        <li><strong>Notes kept in your account:</strong> when you are signed in, your notes, highlights, bookmarks, folders, reading lists, chapters read, reading plans, study answers, verses you are learning, word cards, sermon notes and prayer journal are saved in your account on this site's server (Cloudflare), so every device where you sign in has the same. They are not locked with a code of yours, so the server could read them. Nobody looks at them, they are never shared, sold or used for anything but showing them back to you, and they are stored encrypted by Cloudflare. Earlier copies are kept for a while so a mistake can be undone. You can turn this off for any device on the Account page; notes on that device then stay only there.</li>
         <li><strong>Who sees it:</strong> your name and colour will be shown only to people in the same groups as you. There are no public profiles and no way to search for people.</li>
         <li><strong>One cookie:</strong> signing in sets a single cookie that keeps you signed in. It is only sent to this site's account service, cannot be read by scripts on the page, and is removed when you sign out. Without an account, no cookie is set.</li>
         <li><strong>Limits:</strong> to stop misuse, the server counts sign-in tries from each internet address for an hour, keeping only a scrambled form of the address.</li>
-        <li><strong>Download and delete:</strong> on the Yours page you can download everything the account holds, or delete the account. Deleting removes it from the server straight away; the database's own safety copies are gone within 30 days.</li>
+        <li><strong>Download and delete:</strong> on the Account page you can download everything the account holds, notes included, or delete the account. Deleting removes it and the notes kept in it from the server straight away; the database's own safety copies are gone within 30 days.</li>
         <li><strong>Unused accounts:</strong> an account not used for 2 years will be deleted. Signed-in devices not used for 180 days are signed out.</li>
         <li>Accounts are for people aged 13 and over.</li>
       </ul>
@@ -86,7 +86,7 @@
 
       <h2>Questions</h2>
       <p>Open an issue on <a href="https://github.com/GhostKrampus/Gecko-Bible/issues" rel="noopener">GitHub</a>. Issues are public, so leave private details out.</p>
-      <p class="quiet">Last changed December 15, 2026, to describe sync carried by your account and sign-in by email code.</p>
+      <p class="quiet">Last changed December 15, 2026, to describe notes kept in your account.</p>
     </article>
   {:else}
     <article>

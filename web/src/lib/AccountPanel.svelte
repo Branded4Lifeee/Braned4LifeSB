@@ -1,17 +1,17 @@
 <script lang="ts">
   // The Account page (Settings > Account and sync, or the card on Yours): the
-  // optional account and sync in one place. Signed out it offers to make an
-  // account or sign in, and sync with a code for those who want no account.
-  // Signed in it shows the name, one Sync switch, how you sign in, the
-  // devices signed in, and sign out, download and delete.
+  // optional account in one place. Signed out it offers to make an account or
+  // sign in, and sync with a code for those who want no account. Signed in it
+  // shows the name, whether notes are kept in the account, how you sign in,
+  // the devices signed in, and sign out, download and delete.
   import { onMount } from 'svelte';
   import { t, lang, locale } from './i18n/index.svelte';
   import SyncPanel from './SyncPanel.svelte';
-  import { syncState, turnOffHere } from './user/sync.svelte';
+  import { syncState, earlierCopies, bringBack } from './user/sync.svelte';
   import {
     accountState, loadAccount, passkeysWork, signUp, signIn, addPasskey, rename, setColour,
     removePasskey, signOutDevice, signOut, downloadAccount, deleteAccount,
-    accountSync, linkSync, joinAccountSync, unlockWithPasskey,
+    accountNotes, setAccountNotes,
     emailState, loadEmailReady, sendEmailCode, signInWithCode, addEmail, removeEmail, COLOURS,
   } from './user/account.svelte';
 
@@ -25,7 +25,6 @@
   let editing = $state(false);
   let newName = $state('');
   let confirmDelete = $state(false);
-  let syncCode = $state('');
   let busy = $state(false);
   let error = $state('');
   let note = $state('');
@@ -99,12 +98,12 @@
       adult = false;
     });
 
-  /** The Sync switch: on links this device to the account's sync, off stops it here only. */
-  const syncOn = $derived(!!syncState.code);
-  function toggleSync() {
-    if (syncOn) return run(turnOffHere, t('Sync is off on this device. Your other devices keep syncing.'));
-    if (accountSync.state === 'needCode') return;
-    return run(linkSync, t('Sync is on for this account.'));
+  const whenTime = (ms: number) => new Date(ms).toLocaleString(lang.code === 'en' ? undefined : locale(), { dateStyle: 'medium', timeStyle: 'short' });
+
+  /** Earlier copies the account keeps, fetched when that part is opened. */
+  let copies: { at: number; size: number }[] | null = $state(null);
+  async function loadCopies() {
+    copies = await earlierCopies().catch(() => []);
   }
 </script>
 
@@ -181,51 +180,45 @@
     {/if}
 
     <div class="card sync" aria-live="polite">
-      {#if accountSync.state === 'off' && info.passkeys.length === 0 && !syncOn}
-        <p class="title">{t('Sync')}</p>
-        <p class="quiet">{t('Add a passkey to this account and your notes follow you to every device where you sign in, locked so only your devices can read them.')}</p>
-        {#if works}
-          <div class="buttons"><button class="primary" disabled={busy} onclick={() => run(addPasskey, t('Passkey added.'))}>{t('Add a passkey')}</button></div>
-        {/if}
-      {:else}
-        <div class="switchrow">
-          <div class="grow">
-            <p class="title" id="sync-label">{t('Sync')}</p>
-            <p class="quiet">
-              {#if syncOn && (syncState.state === 'failed' || syncState.state === 'offline')}
-                <span class="warn">{t(syncState.message)}</span>
-              {:else if syncOn}
-                {t('Notes, highlights, plans and prayers follow you to every device where you sign in. Locked so only your devices can read them.')}
-              {:else}
-                {t('Off on this device. Turn it on and your notes follow you to every device where you sign in.')}
-              {/if}
-            </p>
-          </div>
-          <button class="switch" role="switch" aria-checked={syncOn} aria-labelledby="sync-label" disabled={busy || accountSync.busy || (!syncOn && accountSync.state === 'needCode')} onclick={toggleSync}><span></span></button>
+      <div class="switchrow">
+        <div class="grow">
+          <p class="title" id="sync-label">{t('Keep my notes in my account')}</p>
+          <p class="quiet">
+            {#if !accountNotes.on}
+              {t('Off on this device. Your notes here are kept on this device only.')}
+            {:else if syncState.state === 'syncing' || accountNotes.busy}
+              {t('Saving…')}
+            {:else if syncState.state === 'failed' || syncState.state === 'offline'}
+              <span class="warn">{t(syncState.message)}</span>
+            {:else if syncState.last}
+              {t('Saved in your account {when}.', { when: whenTime(syncState.last) })}
+            {:else}
+              {t('Notes, highlights, plans and prayers are saved in your account, so they are on every device where you sign in.')}
+            {/if}
+          </p>
         </div>
-        {#if !syncOn && accountSync.state === 'needCode'}
-          <p class="quiet">{t('This account already syncs from another device. Open it here with your passkey, or type the sync code from that device once.')}</p>
-          {#if info.passkeys.length > 0 && works}
-            <div class="buttons"><button class="primary" disabled={busy} onclick={() => run(unlockWithPasskey)}>{t('Open with my passkey')}</button></div>
-          {/if}
-          <label class="field">
-            <span>{t('Sync code')}</span>
-            <input bind:value={syncCode} autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX-XXXXX-XXXXX-XXXXX" />
-          </label>
-          <div class="buttons">
-            <button disabled={busy || !syncCode.trim()} onclick={() => run(async () => { await joinAccountSync(syncCode); syncCode = ''; }, t('Joined. Everything from both devices is now on each.'))}>{t('Join')}</button>
-          </div>
-        {/if}
+        <button class="switch" role="switch" aria-checked={accountNotes.on} aria-labelledby="sync-label" disabled={busy || accountNotes.busy} onclick={() => run(() => setAccountNotes(!accountNotes.on))}><span></span></button>
+      </div>
+      {#if syncState.joined}
+        <p class="nudge">
+          {syncState.joined === 1 ? t('One note was changed on two devices before they synced. Both versions are kept, one under the other, so you can tidy them.') : t('{n} notes were changed on two devices before they synced. Both versions are kept, one under the other, so you can tidy them.', { n: syncState.joined })}
+        </p>
       {/if}
-      {#if syncOn}
-        <details class="options">
-          <summary>{t('Sync code and options')}</summary>
-          <SyncPanel embedded />
-        </details>
-      {:else if accountSync.state === 'off' && info.passkeys.length === 0}
-        <details class="options">
-          <summary>{t('Sync with a code instead')}</summary>
-          <SyncPanel embedded {joinCode} />
+      {#if accountNotes.on && syncState.mode === 'account'}
+        <details class="options" ontoggle={(e) => (e.currentTarget as HTMLDetailsElement).open && copies === null && loadCopies()}>
+          <summary>{t('Earlier saved copies')}</summary>
+          <p class="quiet">{t('Your account keeps earlier copies for a while. Bringing one back adds what it held to what is here; nothing is removed.')}</p>
+          {#if copies === null}
+            <p class="quiet">{t('Looking…')}</p>
+          {:else if !copies.length}
+            <p class="quiet">{t('None yet.')}</p>
+          {:else}
+            <ul class="rows">
+              {#each copies as c (c.at)}
+                <li><span class="grow">{whenTime(c.at)}</span><button class="text" disabled={busy} onclick={() => run(() => bringBack(c.at), t('Brought back. Nothing here was removed.'))}>{t('Bring back')}</button></li>
+              {/each}
+            </ul>
+          {/if}
         </details>
       {/if}
     </div>
@@ -276,7 +269,7 @@
     </div>
     {#if confirmDelete}
       <div class="card">
-        <p>{t('Deleting your account removes your name, how you sign in and your signed-in devices from the server straight away. Your notes are not part of the account and stay on your devices.')}</p>
+        <p>{t('Deleting your account removes your name, how you sign in, your signed-in devices and the notes saved in it from the server straight away. Notes on your devices stay there.')}</p>
         <div class="buttons">
           <button class="danger" disabled={busy} onclick={() => run(async () => { await deleteAccount(); confirmDelete = false; }, t('Your account was deleted.'))}>{t('Delete my account')}</button>
           <button onclick={() => (confirmDelete = false)}>{t('Cancel')}</button>
@@ -343,6 +336,7 @@
   .quiet { color: var(--muted); }
   .small { font-size: 0.88rem; }
   .warn { color: #ff8a80; }
+  .nudge { color: var(--accent); margin: var(--space-2) 0; }
   .grow { flex: 1; min-width: 0; }
   .who { display: flex; align-items: center; gap: var(--space-3); }
   .name { font-family: var(--heading-font, 'Spectral'), serif; font-size: 1.4rem; }
