@@ -7,6 +7,7 @@
   import {
     accountState, loadAccount, passkeysWork, signUp, signIn, addPasskey, rename, setColour,
     removePasskey, signOutDevice, signOut, downloadAccount, deleteAccount,
+    accountSync, linkSync, joinAccountSync, unlockWithPasskey,
   } from './user/account.svelte';
 
   const COLOURS = ['#c8a24a', '#7fa7c9', '#9cc08a', '#d48a7b', '#b49bd1', '#e0b872', '#7cc4b8', '#c98fae'];
@@ -17,6 +18,7 @@
   let editing = $state(false);
   let newName = $state('');
   let confirmDelete = $state(false);
+  let syncCode = $state('');
   let busy = $state(false);
   let error = $state('');
   let note = $state('');
@@ -79,6 +81,32 @@
       </div>
     {/if}
 
+    <div class="sync" aria-live="polite">
+      <p class="label">{t('Sync')}</p>
+      {#if accountSync.busy || accountSync.state === 'unknown'}
+        <p class="quiet">{t('Checking sync…')}</p>
+      {:else if accountSync.state === 'linked'}
+        <p><span class="dot" aria-hidden="true"></span> {t('Your notes sync by themselves on every device where you sign in. They are locked so only your devices can read them.')}</p>
+      {:else if accountSync.state === 'off'}
+        <p class="quiet">{t('Sync your notes with this account, and they follow you to every device where you sign in. They are locked so only your devices can read them.')}</p>
+        <div class="buttons">
+          <button class="primary" disabled={busy} onclick={() => run(linkSync, t('Sync is on for this account.'))}>{t('Sync my notes with this account')}</button>
+        </div>
+      {:else}
+        <p class="quiet">{t('This account already syncs from another device. Open it here with your passkey, or type the sync code from that device once.')}</p>
+        <div class="buttons">
+          <button class="primary" disabled={busy} onclick={() => run(unlockWithPasskey)}>{t('Open with my passkey')}</button>
+        </div>
+        <label class="field">
+          <span>{t('Sync code')}</span>
+          <input bind:value={syncCode} autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXXX-XXXXX-XXXXX-XXXXX-XXXXX" />
+        </label>
+        <div class="buttons">
+          <button disabled={busy || !syncCode.trim()} onclick={() => run(async () => { await joinAccountSync(syncCode); syncCode = ''; }, t('Joined. Everything from both devices is now on each.'))}>{t('Join')}</button>
+        </div>
+      {/if}
+    </div>
+
     <details>
       <summary>{t('Passkeys')}</summary>
       <ul>
@@ -118,7 +146,7 @@
   {:else if accountState.status === 'unavailable'}
     <p class="quiet">{t('Accounts are not ready yet.')}</p>
   {:else}
-    <p class="quiet">{t('Optional. Everything on this site works without one. An account gives you a name to use with other readers, for groups and messages. Your notes are never part of it.')}</p>
+    <p class="quiet">{t('Optional. Everything on this site works without one. An account keeps your notes in sync on every device where you sign in, locked so only your devices can read them, and gives you a name to use with other readers.')}</p>
     {#if !works}
       <p class="quiet">{t('This browser cannot use passkeys, so it cannot sign in.')}</p>
     {:else if making}
@@ -132,7 +160,7 @@
         <span>{t('I am 13 or older')}</span>
       </label>
       <div class="buttons">
-        <button class="primary" disabled={busy || name.trim().length < 2 || !adult} onclick={() => run(() => signUp(name, adult))}>{t('Make the account')}</button>
+        <button class="primary" disabled={busy || name.trim().length < 2 || !adult} onclick={() => run(async () => { await signUp(name, adult); making = false; name = ''; adult = false; })}>{t('Make the account')}</button>
         <button onclick={() => (making = false)}>{t('Cancel')}</button>
       </div>
       <p class="quiet small">{t('Your phone or computer will ask for its screen lock (fingerprint, face or PIN) to make a passkey. There is no password.')}</p>
@@ -193,6 +221,10 @@
   .swatch { width: 44px; height: 44px; padding: 0; border: 2px solid transparent; }
   .swatch.on { border-color: var(--text); }
   details { margin-top: var(--space-4); }
+  .sync { margin-top: var(--space-4); padding: var(--space-3) var(--space-4); border: 1px solid var(--line); border-radius: 14px; }
+  .sync p { margin: var(--space-2) 0; }
+  .label { font-weight: 600; }
+  .dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); margin-right: var(--space-1); }
   summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; }
   ul { list-style: none; margin: var(--space-2) 0 var(--space-3); padding: 0; display: grid; gap: var(--space-3); }
   li { display: flex; justify-content: space-between; align-items: center; gap: var(--space-3); }
