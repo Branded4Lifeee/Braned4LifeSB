@@ -41,7 +41,7 @@ class _Spark {
 class _EmbersState extends State<Embers> with SingleTickerProviderStateMixin {
   final _random = Random();
   late final List<_Spark> _sparks = List.generate(
-    44,
+    30,
     (_) => _Spark(_random, anywhere: true),
   );
   late final _ticker = createTicker(_tick);
@@ -49,6 +49,8 @@ class _EmbersState extends State<Embers> with SingleTickerProviderStateMixin {
   Duration _last = Duration.zero;
 
   void _tick(Duration now) {
+    // Thirty frames a second is plenty for drifting sparks and halves the work.
+    if ((now - _last).inMilliseconds < 30) return;
     final dt = min(0.05, (now - _last).inMicroseconds / 1e6);
     _last = now;
     for (var i = 0; i < _sparks.length; i++) {
