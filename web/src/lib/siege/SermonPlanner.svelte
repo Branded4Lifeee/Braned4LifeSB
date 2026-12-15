@@ -17,7 +17,7 @@
     close,
   }: { nameOf: (ref: string) => string; byCode: Map<string, Book>; open: (ref: string) => void; openAccount: () => void; openSermon: (id: string) => void; close: () => void } = $props();
 
-  let ask: SermonPlanAsk = $state({ topic: '', passage: siege.from?.name ?? '', audience: 'church', minutes: 25 });
+  let ask: SermonPlanAsk = $state({ topic: '', passage: siege.from?.name ?? '', audience: 'church', minutes: 25, rich: false });
   let copied = $state(false);
 
   const title = $derived(/^##\s*(.+)$/m.exec(sermonPlan.text)?.[1]?.replace(/\*\*/g, '').trim() || ask.topic || ask.passage);
@@ -93,6 +93,12 @@
         <span>{t('Length: {n} minutes', { n: ask.minutes })}</span>
         <input type="range" min="10" max="50" step="5" bind:value={ask.minutes} />
       </label>
+      {#if siege.rich}
+        <label class="check">
+          <input type="checkbox" bind:checked={ask.rich} />
+          <span>{t('Richer plan')}<small>{t('A stronger model studies longer and writes in more depth. Takes a few minutes.')}</small></span>
+        </label>
+      {/if}
       <button class="go" type="submit" disabled={sermonPlan.busy || (!ask.topic.trim() && !ask.passage.trim())}>{sermonPlan.busy ? t('Planning…') : t('Plan the sermon')}</button>
     </form>
     {#if sermonPlan.busy}
@@ -112,6 +118,10 @@
   .field span { font-weight: 600; }
   input:not([type='range']), select { min-height: 44px; padding: 0 var(--space-3); border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; font-size: 16px; }
   input[type='range'] { accent-color: var(--accent); min-height: 44px; }
+  .check { display: flex; gap: var(--space-3); align-items: flex-start; cursor: pointer; }
+  .check input { width: 22px; height: 22px; margin-top: 2px; accent-color: var(--accent); }
+  .check span { display: grid; gap: 2px; font-weight: 600; }
+  .check small { font-weight: 400; color: var(--muted); }
   .go { min-height: 48px; border-radius: 999px; border: none; background: var(--accent); color: var(--base, #000); font: inherit; font-weight: 600; cursor: pointer; }
   .go:disabled { opacity: 0.45; cursor: default; }
   .answer { font-family: var(--reading-font); font-size: 1.02rem; line-height: 1.65; }

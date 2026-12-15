@@ -84,6 +84,8 @@ export const siege = $state({
   signedIn: false,
   left: null as { asks: number; sermons: number; resets: number } | null,
   resting: false,
+  /** Richer sermon plans are offered here. */
+  rich: false,
   open: false,
   /** The passage Siege was opened from, as a token, and its name. */
   from: null as { ref: string; name: string } | null,
@@ -123,6 +125,7 @@ export async function loadStatus() {
     siege.signedIn = !!s.signedIn;
     siege.left = s.left ?? null;
     siege.resting = !!s.resting;
+    siege.rich = !!s.rich;
   } catch {}
 }
 
@@ -257,6 +260,7 @@ export interface SermonPlanAsk {
   passage: string;
   audience: 'church' | 'youth' | 'small group' | 'children' | 'outreach';
   minutes: number;
+  rich?: boolean;
 }
 
 export const AUDIENCE_NAMES: [SermonPlanAsk['audience'], string][] = [

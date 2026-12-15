@@ -12,7 +12,7 @@ import { books, type Book, type Db } from './tools';
 import { runLoop, Resting, type AiBinding, type Message } from './model';
 import { check, lastVerses } from './check';
 import { systemPrompt, requestNote, sermonNote, AUDIENCES, type Settings, type SermonAsk, type Audience } from './prompt';
-import { paidReady, runPaidLoop, PaidFailed, centsThisMonth, monthlyCap, addCents, type PaidEnv } from './paid';
+import { paidReady, richReady, runPaidLoop, PaidFailed, centsThisMonth, monthlyCap, addCents, type PaidEnv } from './paid';
 import { allowance, count, whoIs, siteUsed, addSiteUse, siteOpen } from './guard';
 import { currentSession, type D1Database } from '../account';
 import { needsUrgentHelp } from '../../src/lib/feelings';
@@ -60,7 +60,7 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
       const who = await whoIs(request, u);
       const left = await allowance(env.DB!, who, !!u, now);
       const open = siteOpen(await siteUsed(env.DB!, now), !!u);
-      return Response.json({ on: list.length > 0, bible: true, signedIn: !!u, left, resting: !open }, { headers: { 'cache-control': 'no-store' } });
+      return Response.json({ on: list.length > 0, bible: true, signedIn: !!u, left, resting: !open, rich: richReady(env) }, { headers: { 'cache-control': 'no-store' } });
     } catch (e) {
       console.error('siege status', e);
       return Response.json({ on: false, bible: false });
@@ -193,6 +193,7 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
 
 interface SermonBody {
   ask: SermonAsk;
+  rich: boolean;
   lang: string;
   settings: Settings;
 }
@@ -208,6 +209,7 @@ export function readSermon(raw: unknown): SermonBody | null {
   const s = (b.settings ?? {}) as Record<string, unknown>;
   return {
     ask: { topic, passage, audience, minutes },
+    rich: b.rich === true,
     lang: typeof b.lang === 'string' && LANGS.has(b.lang) ? b.lang : 'en',
     settings: { tradition: typeof s.tradition === 'string' ? s.tradition : null },
   };
@@ -250,7 +252,7 @@ async function sermon(request: Request, env: SiegeEnv, ctx: Waits | undefined, n
       let text = '';
       if (paid) {
         try {
-          const r = await runPaidLoop({ env, system, messages: [{ role: 'user', content: note }], tools, books: list, rounds: 8, maxTokens: 12000, events });
+          const r = await runPaidLoop({ env, system, messages: [{ role: 'user', content: note }], tools, books: list, rounds: body.rich ? 10 : 8, maxTokens: body.rich ? 16000 : 12000, events, rich: body.rich });
           ctx?.waitUntil(addCents(db, r.cents, now));
           text = r.text;
         } catch (e) {

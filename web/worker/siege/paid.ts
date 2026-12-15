@@ -19,15 +19,20 @@ export interface PaidEnv {
   SIEGE_API_HEADERS?: string;
   SIEGE_MODEL_SERMON?: string;
   SIEGE_PRICE_SERMON?: string;
+  /** The model for richer plans, and its price. */
+  SIEGE_MODEL_SERMON_RICH?: string;
+  SIEGE_PRICE_SERMON_RICH?: string;
   SIEGE_MONTHLY_CENTS?: string;
 }
 
 export const paidReady = (env: PaidEnv) => !!(env.SIEGE_API_URL && env.SIEGE_API_KEY && env.SIEGE_MODEL_SERMON);
 
+export const richReady = (env: PaidEnv) => paidReady(env) && !!env.SIEGE_MODEL_SERMON_RICH;
+
 /** Dollars per million tokens, in and out. */
-export function price(env: PaidEnv): [number, number] {
-  const [a, b] = (env.SIEGE_PRICE_SERMON ?? '').split(',').map(Number);
-  return Number.isFinite(a) && Number.isFinite(b) && a >= 0 && b >= 0 ? [a, b] : [1, 5];
+export function price(env: PaidEnv, rich = false): [number, number] {
+  const [a, b] = ((rich ? env.SIEGE_PRICE_SERMON_RICH : env.SIEGE_PRICE_SERMON) ?? '').split(',').map(Number);
+  return Number.isFinite(a) && Number.isFinite(b) && a >= 0 && b >= 0 ? [a, b] : rich ? [5, 25] : [1, 5];
 }
 
 export const cents = (p: [number, number], tokensIn: number, tokensOut: number) => ((tokensIn * p[0] + tokensOut * p[1]) / 1e6) * 100;
@@ -87,10 +92,12 @@ export async function runPaidLoop(o: {
   rounds: number;
   maxTokens: number;
   events: LoopEvents;
+  rich?: boolean;
   fetcher?: typeof fetch;
 }): Promise<PaidResult> {
   const call = o.fetcher ?? fetch;
-  const p = price(o.env);
+  const rich = !!o.rich && richReady(o.env);
+  const p = price(o.env, rich);
   const messages: Msg[] = o.messages.map((m) => ({ role: m.role, content: m.content }));
   let spent = 0;
   for (let round = 1; ; round++) {
@@ -101,7 +108,7 @@ export async function runPaidLoop(o: {
         method: 'POST',
         headers: headers(o.env),
         body: JSON.stringify({
-          model: o.env.SIEGE_MODEL_SERMON,
+          model: rich ? o.env.SIEGE_MODEL_SERMON_RICH : o.env.SIEGE_MODEL_SERMON,
           max_tokens: o.maxTokens,
           system: o.system,
           messages,
