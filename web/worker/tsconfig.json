@@ -10,5 +10,5 @@
     "resolveJsonModule": true,
     "types": ["@cloudflare/workers-types"]
   },
-  "include": ["*.ts"]
+  "include": ["*.ts", "siege/*.ts"]
 }
