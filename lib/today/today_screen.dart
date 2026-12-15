@@ -2,6 +2,7 @@ import 'dart:math';
 
 import 'package:flutter/material.dart';
 
+import '../ui/reveal_words.dart';
 import '../art/art_content.dart';
 import '../art/art_image.dart';
 import '../art/art_places.dart';
@@ -347,13 +348,32 @@ class TodayScreen extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
       child: DecoratedBox(
+        // Lit from above like a candle, with a gold rim and a warm glow.
         decoration: BoxDecoration(
-          color: scheme.surfaceContainerLow,
-          borderRadius: BorderRadius.circular(20),
-          border: Border.all(color: scheme.outlineVariant),
+          gradient: RadialGradient(
+            center: const Alignment(0, -1.2),
+            radius: 1.3,
+            colors: [
+              Color.alphaBlend(
+                scheme.primary.withValues(alpha: 0.16),
+                scheme.surfaceContainerLow,
+              ),
+              scheme.surfaceContainerLow,
+            ],
+          ),
+          borderRadius: BorderRadius.circular(24),
+          border: Border.all(color: scheme.primary.withValues(alpha: 0.35)),
+          boxShadow: [
+            BoxShadow(
+              color: scheme.primary.withValues(alpha: 0.18),
+              blurRadius: 36,
+              spreadRadius: -8,
+              offset: const Offset(0, 10),
+            ),
+          ],
         ),
         child: Padding(
-          padding: const EdgeInsets.fromLTRB(20, 16, 12, 8),
+          padding: const EdgeInsets.fromLTRB(22, 22, 12, 8),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
@@ -369,12 +389,19 @@ class TodayScreen extends StatelessWidget {
               const SizedBox(height: 10),
               Padding(
                 padding: const EdgeInsets.only(right: 8),
-                child: Text(
+                child: RevealWords(
                   text,
-                  style: const TextStyle(
+                  style: TextStyle(
                     fontFamily: 'Spectral',
-                    fontSize: 19,
-                    height: 1.5,
+                    fontSize: 25,
+                    height: 1.3,
+                    color: scheme.onSurface,
+                    shadows: [
+                      Shadow(
+                        color: scheme.primary.withValues(alpha: 0.3),
+                        blurRadius: 18,
+                      ),
+                    ],
                   ),
                 ),
               ),

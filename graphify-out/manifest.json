@@ -846,9 +846,9 @@
     "semantic_hash": ""
   },
   "lib/shell.dart": {
-    "mtime": 1797363000.0612276,
-    "seen": 1797364509.3988414,
-    "ast_hash": "f72c6b5b0a322a0b4c3da11abf35a92a",
+    "mtime": 1797370137.506115,
+    "seen": 1797370169.9868226,
+    "ast_hash": "59e0faa0d284af6062926970928492ca",
     "semantic_hash": ""
   },
   "lib/siege/siege_answer.dart": {
@@ -1200,9 +1200,9 @@
     "semantic_hash": ""
   },
   "lib/today/today_screen.dart": {
-    "mtime": 1797363000.0661688,
-    "seen": 1797364509.3989038,
-    "ast_hash": "fa281fa55c677b663fd09c3f14b24d79",
+    "mtime": 1797370160.1825578,
+    "seen": 1797370169.9876437,
+    "ast_hash": "1ffcb20e3c027b0a0b60ecf5fc235293",
     "semantic_hash": ""
   },
   "lib/together/together.dart": {
@@ -3534,9 +3534,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1797362999.7428896,
-    "seen": 1797364509.399409,
-    "ast_hash": "fa4a683541aa0d2a45ead02a42a5ed85",
+    "mtime": 1797370072.8965223,
+    "seen": 1797370169.9934037,
+    "ast_hash": "c5b4a61b7b7e83a735629069ee2ca460",
     "semantic_hash": ""
   },
   "archive/README.md": {
@@ -5823,6 +5823,66 @@
     "mtime": 1797369087.9878767,
     "seen": 1797369154.0374842,
     "ast_hash": "a4776f208765c08707ae4b5536accf50",
+    "semantic_hash": ""
+  },
+  "lib/ui/embers.dart": {
+    "mtime": 1797370132.6803398,
+    "seen": 1797370169.987741,
+    "ast_hash": "ab9b12d797b9da9f32d0dd707515c10f",
+    "semantic_hash": ""
+  },
+  "lib/ui/reveal_words.dart": {
+    "mtime": 1797370160.1689863,
+    "seen": 1797370169.9877946,
+    "ast_hash": "4b60582ed28aba4c21f98b03a6a51519",
+    "semantic_hash": ""
+  },
+  "docs/readme/banner.webp": {
+    "mtime": 1797370044.3046548,
+    "seen": 1797370169.9988108,
+    "ast_hash": "3b4becc84b8e3f566c0773467fc6eb86",
+    "semantic_hash": ""
+  },
+  "docs/readme/display.webp": {
+    "mtime": 1797370025.1006536,
+    "seen": 1797370169.9988124,
+    "ast_hash": "b6c6797fe53e266858bc39640cc5883a",
+    "semantic_hash": ""
+  },
+  "docs/readme/explore.webp": {
+    "mtime": 1797370024.7206538,
+    "seen": 1797370169.9988139,
+    "ast_hash": "fa4b925e50c46705730a418b6bf31545",
+    "semantic_hash": ""
+  },
+  "docs/readme/landing.webp": {
+    "mtime": 1797370024.4126537,
+    "seen": 1797370169.998815,
+    "ast_hash": "fb7dda4f1d25999f580a8cca26f33ccf",
+    "semantic_hash": ""
+  },
+  "docs/readme/menu.webp": {
+    "mtime": 1797370024.9766536,
+    "seen": 1797370169.9988165,
+    "ast_hash": "f5efe780203414c18b299d46274d717a",
+    "semantic_hash": ""
+  },
+  "docs/readme/motion.gif": {
+    "mtime": 1797370026.3646538,
+    "seen": 1797370169.9988172,
+    "ast_hash": "19b21f034406dd3cbbb7a683c1cdb9ae",
+    "semantic_hash": ""
+  },
+  "docs/readme/today.webp": {
+    "mtime": 1797370024.5686536,
+    "seen": 1797370169.9988186,
+    "ast_hash": "956a6f75066dc16d6ac8a48cc37ec222",
+    "semantic_hash": ""
+  },
+  "docs/readme/verse.webp": {
+    "mtime": 1797370024.8486536,
+    "seen": 1797370169.9988196,
+    "ast_hash": "b48f87a676ab885713b034213550859c",
     "semantic_hash": ""
   },
   "web/package-lock.json": {

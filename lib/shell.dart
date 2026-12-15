@@ -40,6 +40,7 @@ import 'sync/sync_service.dart';
 import 'today/today_screen.dart';
 import 'together/together_hub.dart';
 import 'tour/tour_overlay.dart';
+import 'ui/embers.dart';
 import 'tour/tour_steps.dart';
 import 'tour/tour_target.dart';
 import 'ui/gallery_nav.dart';
@@ -114,7 +115,8 @@ class Shell extends StatefulWidget {
   State<Shell> createState() => _ShellState();
 }
 
-class _ShellState extends State<Shell> with WidgetsBindingObserver {
+class _ShellState extends State<Shell>
+    with WidgetsBindingObserver, SingleTickerProviderStateMixin {
   static const _today = 0;
   static const _reader = 1;
   static const _explore = 2;
@@ -123,6 +125,15 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
 
   final reader = GlobalKey<ReaderScreenState>();
   var tab = _today;
+
+  /// The tab before the last change, and the motion that carries the new
+  /// one in: it slides from the side of the tab you tapped, out of a haze.
+  var _cameFromTab = _today;
+  late final _enter = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 520),
+    value: 1,
+  );
 
   late final speech = widget.speech ?? PhoneSpeech();
 
@@ -286,6 +297,7 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
 
   @override
   void dispose() {
+    _enter.dispose();
     widget.settings.removeListener(_syncWidgets);
     widget.userData.removeListener(_syncWidgets);
     WidgetsBinding.instance.removeObserver(this);
@@ -577,7 +589,14 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
     );
   }
 
-  void _show(int next) => setState(() => tab = next);
+  void _show(int next) {
+    if (next == tab) return;
+    setState(() {
+      _cameFromTab = tab;
+      tab = next;
+    });
+    if (!MediaQuery.disableAnimationsOf(context)) _enter.forward(from: 0);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -585,7 +604,20 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
     Widget when(int index, Widget Function() screen) =>
         tab == index ? screen() : const SizedBox.shrink();
     final scaffold = Scaffold(
-      body: IndexedStack(
+      body: AnimatedBuilder(
+        animation: _enter,
+        builder: (context, child) {
+          final t = Curves.easeOutCubic.transform(_enter.value);
+          final side = tab > _cameFromTab ? 1.0 : -1.0;
+          return Opacity(
+            opacity: (0.15 + 0.85 * t).clamp(0.0, 1.0),
+            child: Transform.translate(
+              offset: Offset(side * 48 * (1 - t), 0),
+              child: Transform.scale(scale: 1.03 - 0.03 * t, child: child),
+            ),
+          );
+        },
+        child: IndexedStack(
         index: tab,
         children: [
           when(
@@ -663,6 +695,7 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
             ),
           ),
         ],
+        ),
       ),
       bottomNavigationBar: Column(
         mainAxisSize: MainAxisSize.min,
@@ -704,6 +737,9 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
                   : SystemUiOverlayStyle.dark,
               child: scaffold,
             ),
+            // Sparks rise over the dark look, except while reading.
+            if (dark && tab != _reader)
+              Embers(colour: Theme.of(context).colorScheme.primary),
             if (_tour case final index?)
               TourOverlay(
                 steps: _steps,
