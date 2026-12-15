@@ -15,7 +15,8 @@
     text,
     onclose,
     onstudy,
-  }: { book: number; chapter: number; verse: number; title: string; text: string; onclose: () => void; onstudy: () => void } = $props();
+    onask,
+  }: { book: number; chapter: number; verse: number; title: string; text: string; onclose: () => void; onstudy: () => void; onask?: () => void } = $props();
 
   // Highlight colours as in the app (lib/study/mark_bar.dart).
   const HIGHLIGHT_NAMES = ['Yellow', 'Green', 'Blue', 'Pink'];
@@ -170,6 +171,7 @@
       </button>
     </div>
     <div class="row">
+      {#if onask}<button class="tool" onclick={() => { flush(); onask(); }}>{t('Ask Siege')}</button>{/if}
       <button class="tool" class:on={learning} aria-pressed={learning} onclick={toggleLearn}>{t('Learn')}</button>
       <button class="tool" class:on={panel === 'list'} aria-expanded={panel === 'list'} onclick={openLists}>{t('List')}</button>
       <button class="tool" class:on={panel === 'reflect'} aria-expanded={panel === 'reflect'} onclick={() => (panel = panel === 'reflect' ? null : 'reflect')}>{t('Reflect')}</button>

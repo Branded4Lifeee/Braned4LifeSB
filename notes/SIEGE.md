@@ -24,3 +24,11 @@ The Website workflow loads it into a D1 database named `branded-4-life-bible-<fi
 `web/worker/siege/tools.ts` has the ten lookups the model can call: `get_passage`, `search_bible`, `topic`, `cross_references`, `original_words`, `word_study`, `study_notes`, `book_intro`, `dictionary`, `person_place`. The King James stays held back in the United Kingdom, as everywhere else. `web/tests/siege-tools.test.ts` builds a small copy with sixteen books and checks each tool.
 
 `GET /StudyBible/api/siege/status` answers `{"bible": true, "books": 83}` once the database is in place.
+
+## Step 2: asking Siege on the website
+
+- Server: `web/worker/siege/` (`index.ts` routes `/api/siege/status` and `/api/siege/ask`, `model.ts` the look-up loop, `check.ts` checks every verse token and swaps typed quotes for real text, `guard.ts` limits, `prompt.ts` the instructions).
+- Models are set in `web/wrangler.jsonc` vars: `SIEGE_MODEL` for questions, `SIEGE_MODEL_DEEP` for "Go deeper". Set the var `SIEGE` to `off` to turn Siege off without a deploy of code.
+- Limits: signed out 3 questions a day, signed in 10. The whole site stops at 9,500 of the 10,000 free neurons a day; signed-out questions stop at 85% of that. Counts are in D1 (`siege_use`, `siege_day`, migration 0005); questions themselves are not stored.
+- Page: `web/src/lib/siege/` (`Siege.svelte` panel, `answer.ts` turns tokens into chips, never HTML). Conversations stay in the browser (`b4l.siege`).
+- Owner step: if the deploy fails on the AI binding, add **Workers AI: Read** (and Edit) to the Cloudflare API token, then re-run the workflow.
