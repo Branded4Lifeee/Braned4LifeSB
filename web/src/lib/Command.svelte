@@ -204,6 +204,13 @@
     }
   }
 
+  // Other screens (Explore's search field) ask for the menu with this event.
+  $effect(() => {
+    const want = () => (open = true);
+    window.addEventListener('b4l:menu', want);
+    return () => window.removeEventListener('b4l:menu', want);
+  });
+
   function anywhere(e: KeyboardEvent) {
     if ((e.metaKey || e.ctrlKey) && e.key.toLowerCase() === 'k') {
       e.preventDefault();

@@ -3,6 +3,7 @@
   // Explore: every way into the Bible beyond the chapter you are reading, as a
   // few rooms with a picture each. A room opens to a short list.
   import { at } from './base';
+  import { newLook } from './preview';
 
   let {
     open,
@@ -115,7 +116,7 @@
 {:else}
   <div class="pg">
     <h1>{t('Explore')}</h1>
-    <button class="find" onclick={() => open('search')}>
+    <button class="find" onclick={() => (newLook ? window.dispatchEvent(new CustomEvent('b4l:menu')) : open('search'))}>
       <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
       {t('Verses, people, places, feelings')}
     </button>
@@ -241,6 +242,75 @@
     }
     .tile.wide {
       height: 190px;
+    }
+  }
+  /* New look: deeper cards, warm rim light, a gentle lift on hover. */
+  :global(html[data-look='new']) .pg > h1 {
+    font-family: var(--reading-font);
+    font-weight: 400;
+    font-size: clamp(2.1rem, 7vw, 2.8rem);
+    letter-spacing: -0.01em;
+  }
+  :global(html[data-look='new']) .find {
+    min-height: 56px;
+    border-radius: var(--radius-lg);
+    background: var(--raised);
+    box-shadow: var(--elev-1);
+    border-color: color-mix(in srgb, var(--accent) 18%, var(--line));
+  }
+  :global(html[data-look='new']) .find:hover {
+    border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+  }
+  :global(html[data-look='new']) .tiles {
+    gap: var(--space-4);
+  }
+  :global(html[data-look='new']) .tile {
+    border-radius: var(--radius-lg);
+    box-shadow: var(--elev-2);
+    border-color: color-mix(in srgb, var(--accent) 14%, transparent);
+    transition:
+      transform var(--dur-2) var(--ease-out),
+      box-shadow var(--dur-2) var(--ease-out),
+      border-color var(--dur-2) var(--ease-out);
+  }
+  :global(html[data-look='new']) .tile::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    border-radius: inherit;
+    pointer-events: none;
+    box-shadow: inset 0 1px 0 color-mix(in srgb, var(--accent) 22%, transparent);
+  }
+  :global(html[data-look='new']) .tile img {
+    filter: grayscale(0.2) sepia(0.3) brightness(0.86) contrast(1.04);
+  }
+  @media (hover: hover) {
+    :global(html[data-look='new']) .tile:hover {
+      transform: translateY(-3px);
+      box-shadow: var(--elev-3);
+      border-color: color-mix(in srgb, var(--accent) 38%, transparent);
+    }
+  }
+  :global(html[data-look='new']) .tile:active {
+    transform: scale(0.98);
+    transition-duration: var(--dur-1);
+  }
+  :global(html[data-look='new']) .words strong {
+    font-size: 1.34rem;
+  }
+  @media (min-width: 720px) {
+    :global(html[data-look='new']) .tiles {
+      grid-template-columns: repeat(3, 1fr);
+    }
+    :global(html[data-look='new']) .tile.wide {
+      grid-column: span 3;
+      height: 220px;
+    }
+    /* Six rooms: the last one widens so the final row has no hole. */
+    :global(html[data-look='new']) .tile:last-child {
+      grid-column: span 2;
+      height: 210px;
     }
   }
 </style>
