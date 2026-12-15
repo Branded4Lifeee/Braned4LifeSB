@@ -17,6 +17,34 @@
 - Main areas: Siege (notes/SIEGE.md), accounts and sync (notes/ACCOUNTS_DESIGN.md, notes/WEB_NOTES.md), Together (reading with a friend, group plans), five places along the foot (Today, Bible, Explore, Together, You).
 
 
+## Working log (keep this current)
+
+Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
+
+**Now:** nothing in progress (2026-12-15, evening, Denver time).
+
+**Waiting on the owner:**
+- App release v1.7.2. Every app change below is on main and the Build workflow passes, but phones only get it from a new v* release tag (Build on main with "Publish" ticked). The owner has not said yes yet. Do not release without their OK.
+- The new design's product summary (.impeccable/, kept out of git until the owner confirms it).
+
+**Next, if asked:** nothing queued.
+
+### 2026-12-15: website and app redesign ("Candlelit, taken further")
+- The new look is on for everyone. `web/src/lib/preview.ts` (`newLook`, `html[data-look='new']`); `?look=old` turns it off on one browser, `?look=new` turns it back on. Styles for it are gated with `:global(html[data-look='new'])`.
+- Website: command menu (Command.svelte, also opened by the `b4l:menu` event), dock with a gliding ember, sparks (Embers.svelte, 2D canvas, 30 fps, off under reduced motion or a hidden tab), stronger aurora, full-bleed Today hero with word-by-word verse, Explore tiles that unveil, each Explore room opening under its picture with a grid of icon cards, other lists and Settings menus as grouped cards (`.pg nav:has(> .row)` in app.css), page changes as transform-and-opacity view transitions (320 ms), Reader title card with drop cap and a reading progress bar, bolder Sheet and MarkBar.
+- Speed rules learned (keep them): no backdrop-filter over moving layers, no blur in keyframes or view transitions, no mix-blend on full-screen layers, canvases at device pixel ratio 1 and 30 fps. Measured under 4x CPU slowdown: page change 38 to 55 fps, idle 49 to 60.
+- Landing page (web/landing/index.html) and README (pictures in docs/readme/) were redone with the same look; copy kept.
+- App: gliding ember in lib/ui/gallery_nav.dart, sparks in lib/ui/embers.dart (off in tests), tab slide in lib/shell.dart, word-by-word verse (lib/ui/reveal_words.dart) on Today, chapter title card in the reader, card, chip and snackbar themes in lib/theme.dart.
+- Returning website visitors see changes only after the "Update now" bar (service worker) or reopening the tab.
+
+### 2026-12-15: Siege
+- Free vs unlocked: everyone asks on the quick model; accounts the owner unlocks at /StudyBible/admin get the heavy model, Go deeper and sermon plans (web/worker/siege/access.ts). Admin emails are stored only as hashes in SIEGE_ADMINS; never write the addresses.
+- Wording rule from the owner: Siege is "an AI trained on the Bible". No "super intelligence" and no mention of models anywhere users read, including Siege's own answers (prompt.ts). The Privacy section still says questions are processed by AI on Cloudflare.
+- The 3D brain follows what Siege really does: the server sends "Thinking…" before each model turn, "Writing the answer…" on the last, and "Checking every verse…" before the verse check, and each lookup thread lights its own region (brain.ts `stageOf`, lib/siege/siege_brain.dart `stageOf`).
+- Answers and sermon plans finish even when the phone leaves the app: each runs in a SiegeJob Durable Object (web/worker/siege/job.ts, binding SIEGE_JOBS, migration v2), and the website and app pick up the rest from `GET /api/siege/job/<id>?from=<events seen>`. Checked live by cutting a request after 2 seconds.
+- Finished sermon plans are kept in Siege's History on the website and in the app (marked "Plan a sermon"), synced to the account like conversations.
+
+
 ## What it is
 Offline English study Bible (Flutter, Android first), free for now. Hebrew, Aramaic and Greek subtext can be switched off.
 

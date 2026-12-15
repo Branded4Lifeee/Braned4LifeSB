@@ -1,3 +1,7 @@
+## Handoff
+
+Before starting each step of any task and after finishing it, update the "Working log" at the top of notes/HANDOFF.md (what is in progress, what is waiting on the owner, what comes next) and the notes the step touches, then commit, so the work can be handed to someone else at any point. Commits go to main as `Branded4Life <help@branded4life.net>` with a plain message and no trailers.
+
 ## graphify
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.

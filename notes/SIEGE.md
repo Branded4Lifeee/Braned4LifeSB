@@ -73,3 +73,16 @@ hour after they finish. Without the binding (tests, local) the job runs in the
 Worker as before. The brain's stages also come from the server: "Thinking…"
 before each model turn, "Writing the answer…" on the last one, and "Checking
 every verse…" before the verse check.
+
+## History holds sermon plans
+
+A finished sermon plan is added to Siege's History as a conversation of two
+lines (passage and topic, then the plan), both marked `sermon: true`, and
+synced to the account like any conversation (`rememberPlan` in
+web/src/lib/siege/siege.svelte.ts, `_rememberPlan` in
+lib/siege/siege_service.dart).
+
+## How Siege describes itself
+
+The owner's rule: Siege is "an AI trained on the Bible". User-facing text and
+the system prompt never mention models or model names.
