@@ -28,6 +28,9 @@ class FakeAccounts implements AccountServer {
   final sessions = <String>{};
   final wraps = <String, ({String locked, String check})>{};
   final emails = <String, String>{}; // code id -> address
+  final sites = <({String provider, String subject, String user})>[];
+  String? oauthChallenge;
+  bool oauthNew = true;
   String? email;
   var emailReady = true;
   final sent = <Object?>[];
@@ -42,6 +45,16 @@ class FakeAccounts implements AccountServer {
       'email': email,
     },
     'syncLinked': wraps.isNotEmpty,
+    'identities': [
+      for (final o in sites)
+        {
+          'provider': o.provider,
+          'subject': o.subject,
+          'email': 'ruth@gmail.com',
+          'created': 0,
+          'used': 0,
+        },
+    ],
     'passkeys': [
       for (final p in passkeys)
         {'id': p, 'label': 'Android app', 'created': 0, 'used': 0},
@@ -77,6 +90,41 @@ class FakeAccounts implements AccountServer {
       },
     };
     switch ((method, path)) {
+      case ('GET', '/oauth'):
+        return (
+          status: 200,
+          body: <String, dynamic>{
+            'providers': ['google'],
+          },
+        );
+      case ('POST', '/oauth/google/start'):
+        oauthChallenge = b['challenge'] as String?;
+        return (
+          status: 200,
+          body: <String, dynamic>{
+            'url': 'https://accounts.google.com/o/oauth2/v2/auth?state=s',
+          },
+        );
+      case ('POST', '/oauth/app'):
+        if (b['code'] != 'one' ||
+            sha256.convert(utf8.encode(b['verifier'] as String)).toString() !=
+                oauthChallenge) {
+          return (
+            status: 400,
+            body: <String, dynamic>{'error': 'That did not work. Try again.'},
+          );
+        }
+        if (oauthNew && b['name'] == null) {
+          return (
+            status: 200,
+            body: <String, dynamic>{'needName': true, 'name': 'Ruth Moab'},
+          );
+        }
+        sites.add((provider: 'google', subject: 'g1', user: 'u1'));
+        oauthNew = false;
+        final t = 'token${_n++}';
+        sessions.add(t);
+        return (status: 200, body: _me(t));
       case ('GET', '/email'):
         return (status: 200, body: <String, dynamic>{'ready': emailReady});
       case ('POST', '/email/start'):
@@ -399,6 +447,85 @@ void main() {
       expect(account.status, AccountStatus.signedOut);
       expect(accounts.sent, isEmpty);
     });
+  });
+
+  group('signing in with Google', () {
+    late UserData userData;
+    late Settings settings;
+    late Sync sync;
+    late FakeAccounts accounts;
+    late Account account;
+    final opened = <Uri>[];
+
+    setUp(() async {
+      SharedPreferences.setMockInitialValues({});
+      settings = Settings(await SharedPreferences.getInstance());
+      userData = UserData(sqlite3.openInMemory());
+      accounts = FakeAccounts();
+      sync = Sync(
+        userData: userData,
+        settings: settings,
+        server: FakeServer(),
+        notesServer: FakeNotes(accounts),
+      );
+      opened.clear();
+      account = Account(
+        settings: settings,
+        sync: sync,
+        server: accounts,
+        passkeys: FakePasskeys(),
+        openPage: (url) async => opened.add(url),
+      );
+    });
+    tearDown(() {
+      account.dispose();
+      sync.dispose();
+      userData.close();
+    });
+
+    test(
+      'opens Google, then makes the account when the app is sent back',
+      () async {
+        await account.loadSites();
+        expect(account.sites, ['google']);
+        await account.signInWith('google');
+        expect(opened.single.host, 'accounts.google.com');
+        // The secret stays on the phone; only its hash was sent.
+        expect(settings.oauthVerifier, isNotEmpty);
+        expect(
+          jsonEncode(accounts.sent),
+          isNot(contains(settings.oauthVerifier)),
+        );
+        await account.takeSignInLink('b4l://signin?code=one');
+        expect(account.pendingName, 'Ruth Moab');
+        expect(account.signedIn, isFalse);
+        await account.finishWithSite('Ruth');
+        expect(account.signedIn, isTrue);
+        expect(account.pendingName, isNull);
+        expect(account.info!.sites.single.provider, 'google');
+        expect(sync.mode, SyncMode.account);
+        // Next time it signs straight in.
+        await account.signOut();
+        await account.signInWith('google');
+        await account.takeSignInLink('b4l://signin?code=one');
+        expect(account.signedIn, isTrue);
+      },
+    );
+
+    test(
+      'a link back with an error, or another phone\'s code, signs nothing in',
+      () async {
+        await account.takeSignInLink('b4l://signin?error=cancelled');
+        expect(account.returnError, 'Signing in was cancelled.');
+        await account.signInWith('google');
+        settings.oauthVerifier = 'not-the-one';
+        await expectLater(
+          account.takeSignInLink('b4l://signin?code=one'),
+          throwsA(isA<AccountException>()),
+        );
+        expect(account.signedIn, isFalse);
+      },
+    );
   });
 
   group('email codes', () {

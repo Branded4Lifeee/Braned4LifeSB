@@ -70,6 +70,8 @@ class MainActivity : FlutterActivity() {
             val link = intent.dataString
             intent.action = null
             intent.data = null
+            // Back from signing in with Google and others (b4l://signin?code=…).
+            if (link != null && link.startsWith("b4l://signin")) return mapOf("open" to "signin", "text" to link.take(400))
             if (link.isNullOrBlank() || !link.startsWith("https://")) return null
             return mapOf("open" to "shared", "text" to link.take(4000))
         }
