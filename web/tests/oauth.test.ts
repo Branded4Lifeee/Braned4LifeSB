@@ -199,3 +199,41 @@ describe('sign in with Facebook', () => {
     expect(asked[1].searchParams.get('appsecret_proof')).toBe(createHmac('sha256', 'fsecret').update('tok').digest('hex'));
   });
 });
+
+describe('sign in with Apple', () => {
+  it('signs its own secret, takes the form Apple posts back, and the name from the first time', async () => {
+    const keys = (await crypto.subtle.generateKey({ name: 'ECDSA', namedCurve: 'P-256' }, true, ['sign', 'verify'])) as CryptoKeyPair;
+    const pkcs8 = Buffer.from(await crypto.subtle.exportKey('pkcs8', keys.privateKey)).toString('base64');
+    const pem = `-----BEGIN PRIVATE KEY-----\n${pkcs8.match(/.{1,64}/g)!.join('\n')}\n-----END PRIVATE KEY-----`;
+    const DB = fakeD1();
+    const env = { DB, APPLE_SERVICES_ID: 'net.branded4life.signin', APPLE_TEAM_ID: 'TEAM123', APPLE_KEY_ID: 'KEY123', APPLE_PRIVATE_KEY: pem } as unknown as Env;
+    const now = Date.UTC(2026, 11, 15);
+    let nonce = '';
+    vi.stubGlobal('fetch', async (input: RequestInfo | URL, init?: RequestInit) => {
+      expect(String(input)).toBe('https://appleid.apple.com/auth/token');
+      const form = new URLSearchParams(String(init?.body));
+      const [h, c, sig] = form.get('client_secret')!.split('.');
+      const head = JSON.parse(Buffer.from(h, 'base64url').toString());
+      const claims = JSON.parse(Buffer.from(c, 'base64url').toString());
+      expect(head).toEqual({ alg: 'ES256', kid: 'KEY123' });
+      expect(claims).toMatchObject({ iss: 'TEAM123', aud: 'https://appleid.apple.com', sub: 'net.branded4life.signin' });
+      const ok = await crypto.subtle.verify({ name: 'ECDSA', hash: 'SHA-256' }, keys.publicKey, Buffer.from(sig, 'base64url'), new TextEncoder().encode(`${h}.${c}`));
+      if (!ok) return Response.json({ error: 'invalid_client' }, { status: 400 });
+      const id = { iss: 'https://appleid.apple.com', aud: 'net.branded4life.signin', exp: Math.floor(now / 1000) + 600, nonce, sub: 'apple-1', email: 'x1@privaterelay.appleid.com', email_verified: 'true' };
+      return Response.json({ id_token: `${b64({ alg: 'RS256' })}.${b64(id)}.sig` });
+    });
+    const req = (method: string, path: string, body?: BodyInit, headers: Record<string, string> = { 'x-b4l': '1' }) =>
+      account(new Request(`${ORIGIN}/StudyBible/api/account${path}`, { method, headers, body }), path, env, now);
+    const start = (await (await req('POST', '/oauth/apple/start', '{}')).json()) as { url: string };
+    const to = new URL(start.url);
+    expect(to.searchParams.get('response_mode')).toBe('form_post');
+    nonce = to.searchParams.get('nonce')!;
+    // Apple posts the form back from its own site: no x-b4l header.
+    const form = new URLSearchParams({ state: to.searchParams.get('state')!, code: 'c', user: JSON.stringify({ name: { firstName: 'Ruth', lastName: 'Moab' } }) });
+    const back = await req('POST', '/oauth/apple/callback', form.toString(), { 'content-type': 'application/x-www-form-urlencoded' });
+    const hash = new URL(back.headers.get('location')!).hash;
+    expect(hash).toMatch(/^#finish=/);
+    const finish = await req('POST', '/oauth/finish', JSON.stringify({ code: hash.slice(8) }));
+    expect(await finish.json()).toEqual({ needName: true, name: 'Ruth Moab' });
+  });
+});

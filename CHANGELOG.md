@@ -3,7 +3,7 @@
 ## 1.4.0 (2026-12-15)
 - Notes kept in your account: signed in, your notes, highlights, plans, prayers and sermon notes are saved in your account, so every phone and the website where you sign in has the same, with nothing to type. Turn Keep my notes in my account off in Account to keep a phone's notes on that phone only.
 - One Account page: the card at the top of Yours, or Settings, Account and sync, shows your name, whether your notes are saved, how you sign in, the devices signed in, and sign out, download and delete. Without an account, Sync with a code still works as before.
-- Continue with Google or Facebook: sign in or make an account with your Google or Facebook account, in a browser tab over the app. Already signed in? Add Google or Facebook in Account, How you sign in, as one more way in.
+- Continue with Google, Facebook or Apple: sign in or make an account with your Google, Facebook or Apple account, in a browser tab over the app. Already signed in? Add Google, Facebook or Apple in Account, How you sign in, as one more way in.
 - A phone that synced through the account before moves over by itself the next time it opens; nothing is lost.
 ## 1.3.0 (2026-12-15)
 - Accounts, as on the website: in Yours, Settings, Account, make an optional account with a passkey (your fingerprint, face or screen lock; no password). The same account works on the app and on branded4life.net. Pick a name and colour, see your passkeys and the devices signed in, sign out, download everything the account holds or delete it. Everything still works without one.

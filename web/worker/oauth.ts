@@ -1,5 +1,5 @@
-// Sign in with another site's account (Google, Facebook; Apple to come), as
-// one more way into the same optional account
+// Sign in with another site's account (Google, Facebook, Apple), as one more
+// way into the same optional account
 // (notes/ACCOUNTS_DESIGN.md). The standard OAuth code flow with PKCE, a state
 // kept here and used once, and a nonce:
 //
@@ -38,6 +38,11 @@ export interface OAuthEnv {
   GOOGLE_CLIENT_SECRET?: string;
   FACEBOOK_APP_ID?: string;
   FACEBOOK_APP_SECRET?: string;
+  /** Sign in with Apple: the Services ID, team, key id and the .p8 key's text. */
+  APPLE_SERVICES_ID?: string;
+  APPLE_TEAM_ID?: string;
+  APPLE_KEY_ID?: string;
+  APPLE_PRIVATE_KEY?: string;
 }
 
 const GRAPH = 'https://graph.facebook.com/v26.0';
@@ -58,8 +63,26 @@ interface Person {
 interface Provider {
   ready(env: OAuthEnv): boolean;
   authorize(env: OAuthEnv, p: { redirect: string; state: string; challenge: string; nonce: string }): string;
-  /** Trades the code for who the person is, or throws. */
-  person(env: OAuthEnv, p: { code: string; redirect: string; verifier: string; nonce: string; now: number }): Promise<Person>;
+  /** Trades the code for who the person is, or throws. [form] is what came back with it. */
+  person(env: OAuthEnv, p: { code: string; redirect: string; verifier: string; nonce: string; now: number; form: URLSearchParams }): Promise<Person>;
+}
+
+const b64url = (bytes: Uint8Array) => btoa(String.fromCharCode(...bytes)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const b64urlText = (o: unknown) => b64url(new TextEncoder().encode(JSON.stringify(o)));
+
+/**
+ * The client secret Apple asks for: a short-lived JWT signed (ES256) with the
+ * key from the Apple developer account, made fresh for each sign-in, so it
+ * never runs out.
+ */
+export async function appleSecret(env: OAuthEnv, now: number): Promise<string> {
+  const pem = (env.APPLE_PRIVATE_KEY ?? '').replace(/\\n/g, '\n').replace(/-----[^-]+-----/g, '').replace(/\s+/g, '');
+  const der = Uint8Array.from(atob(pem), (c) => c.charCodeAt(0));
+  const key = await crypto.subtle.importKey('pkcs8', der, { name: 'ECDSA', namedCurve: 'P-256' }, false, ['sign']);
+  const iat = Math.floor(now / 1000);
+  const body = `${b64urlText({ alg: 'ES256', kid: env.APPLE_KEY_ID })}.${b64urlText({ iss: env.APPLE_TEAM_ID, iat, exp: iat + 300, aud: 'https://appleid.apple.com', sub: env.APPLE_SERVICES_ID })}`;
+  const sig = new Uint8Array(await crypto.subtle.sign({ name: 'ECDSA', hash: 'SHA-256' }, key, new TextEncoder().encode(body)));
+  return `${body}.${b64url(sig)}`;
 }
 
 const b64urlJson = (part: string) => JSON.parse(new TextDecoder().decode(Uint8Array.from(atob(part.replace(/-/g, '+').replace(/_/g, '/')), (c) => c.charCodeAt(0))));
@@ -148,6 +171,55 @@ export const PROVIDERS: Record<string, Provider> = {
       if (!m.ok || typeof me.id !== 'string' || !me.id) throw new SignInFailed();
       // Facebook does not say whether it checked the email, so it never joins an account by itself.
       return { subject: me.id, email: typeof me.email === 'string' ? me.email.trim().toLowerCase() : null, emailVerified: false, name: typeof me.name === 'string' ? me.name : null };
+    },
+  },
+  apple: {
+    ready: (env) => !!(env.APPLE_SERVICES_ID && env.APPLE_TEAM_ID && env.APPLE_KEY_ID && env.APPLE_PRIVATE_KEY),
+    // Apple sends the reader back with a form POST (and the name, the first time only).
+    authorize: (env, p) =>
+      'https://appleid.apple.com/auth/authorize?' +
+      new URLSearchParams({
+        client_id: env.APPLE_SERVICES_ID!,
+        redirect_uri: p.redirect,
+        response_type: 'code',
+        response_mode: 'form_post',
+        scope: 'name email',
+        state: p.state,
+        nonce: p.nonce,
+      }),
+    async person(env, p) {
+      const r = await fetch('https://appleid.apple.com/auth/token', {
+        method: 'POST',
+        headers: { 'content-type': 'application/x-www-form-urlencoded' },
+        body: new URLSearchParams({
+          client_id: env.APPLE_SERVICES_ID!,
+          client_secret: await appleSecret(env, p.now),
+          code: p.code,
+          grant_type: 'authorization_code',
+          redirect_uri: p.redirect,
+        }),
+      });
+      const body = (await r.json().catch(() => ({}))) as { id_token?: string };
+      if (!r.ok || typeof body.id_token !== 'string') throw new SignInFailed();
+      // Straight from Apple over TLS, for our own signed secret: claims are checked.
+      let c: Record<string, unknown>;
+      try {
+        c = b64urlJson(body.id_token.split('.')[1]);
+      } catch {
+        throw new SignInFailed();
+      }
+      if (c.iss !== 'https://appleid.apple.com' || c.aud !== env.APPLE_SERVICES_ID || c.nonce !== p.nonce) throw new SignInFailed();
+      if (typeof c.exp !== 'number' || c.exp * 1000 < p.now) throw new SignInFailed();
+      if (typeof c.sub !== 'string' || !c.sub) throw new SignInFailed();
+      const email = typeof c.email === 'string' ? c.email.trim().toLowerCase() : null;
+      let name: string | null = null;
+      try {
+        const user = JSON.parse(p.form.get('user') ?? 'null') as { name?: { firstName?: string; lastName?: string } } | null;
+        name = [user?.name?.firstName, user?.name?.lastName].filter(Boolean).join(' ') || null;
+      } catch {
+        name = null;
+      }
+      return { subject: c.sub, email, emailVerified: !!email && (c.email_verified === true || c.email_verified === 'true'), name };
     },
   },
 };
@@ -252,7 +324,7 @@ export async function oauth(request: Request, parts: string[], env: Env & OAuthE
     if (!code) return failed('cancelled');
     let who: Person;
     try {
-      who = await provider.person(env, { code, redirect: redirectFor(url, key), verifier: s.verifier, nonce: s.nonce, now });
+      who = await provider.person(env, { code, redirect: redirectFor(url, key), verifier: s.verifier, nonce: s.nonce, now, form: q });
     } catch {
       return failed('failed');
     }
