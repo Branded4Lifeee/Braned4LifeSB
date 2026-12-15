@@ -87,7 +87,10 @@ class Study {
 typedef StudyAdded = ({int added, int kept, String where});
 
 /// The words that start a study code.
-const studyCodeStart = 'gecko-study:';
+const studyCodeStart = 'b4l-study:';
+
+/// The start and file key that earlier versions used; still read, never written.
+const legacyStudyCodeStart = 'gecko-study:';
 
 const _mostEntries = 5000;
 const _longestTitle = 120;
@@ -96,7 +99,7 @@ const _longestNote = 20000;
 /// The study as a small readable file.
 String studyFile(BibleRepository repository, Study study) {
   return jsonEncode({
-    'geckoStudy': 1,
+    'b4lStudy': 1,
     'kind': study.kind.name,
     'title': study.title,
     if (study.kind == StudyKind.plan)
@@ -128,7 +131,7 @@ String studyFileName(String title) {
       .toLowerCase()
       .replaceAll(RegExp(r'[^a-z0-9]+'), '-')
       .replaceAll(RegExp(r'^-+|-+$'), '');
-  return 'gecko-study-${slug.isEmpty ? 'notes' : slug}';
+  return 'b4l-study-${slug.isEmpty ? 'notes' : slug}';
 }
 
 /// The study as plain words to send to anyone, with verses written out.
@@ -176,11 +179,16 @@ String studyEntryName(BibleRepository repository, StudyEntry entry) {
 ) {
   Never notStudy() => throw const FormatException('Not a study');
   var json = text.trim();
-  final start = json.indexOf(studyCodeStart);
+  var prefix = studyCodeStart;
+  var start = json.indexOf(prefix);
+  if (start < 0) {
+    prefix = legacyStudyCodeStart;
+    start = json.indexOf(prefix);
+  }
   if (start >= 0) {
     final code = RegExp(
       '[A-Za-z0-9_=-]+',
-    ).firstMatch(json.substring(start + studyCodeStart.length));
+    ).firstMatch(json.substring(start + prefix.length));
     if (code == null) notStudy();
     try {
       json = utf8.decode(gzip.decode(base64Url.decode(code.group(0)!)));
@@ -193,7 +201,8 @@ String studyEntryName(BibleRepository repository, StudyEntry entry) {
     }
   } else if (!json.startsWith('{')) {
     // A file sent inside other words.
-    final open = json.indexOf('{"geckoStudy"');
+    var open = json.indexOf('{"b4lStudy"');
+    if (open < 0) open = json.indexOf('{"geckoStudy"');
     final close = json.lastIndexOf('}');
     if (open < 0 || close < open) notStudy();
     json = json.substring(open, close + 1);
@@ -204,7 +213,7 @@ String studyEntryName(BibleRepository repository, StudyEntry entry) {
   } on FormatException {
     notStudy();
   }
-  if (data is! Map || data['geckoStudy'] != 1) notStudy();
+  if (data is! Map || (data['b4lStudy'] ?? data['geckoStudy']) != 1) notStudy();
   final kind = StudyKind.values.asNameMap()[data['kind']];
   final title = data['title'];
   final raw = data['entries'];

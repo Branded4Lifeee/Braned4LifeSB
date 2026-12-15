@@ -2,10 +2,10 @@ import 'dart:io';
 
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/data/study_share.dart';
-import 'package:gecko_bible/data/user_data.dart';
-import 'package:gecko_bible/study/study_pdf.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/data/study_share.dart';
+import 'package:b4l_study_bible/data/user_data.dart';
+import 'package:b4l_study_bible/study/study_pdf.dart';
 import 'package:pdf/pdf.dart';
 
 import 'test_repository.dart';

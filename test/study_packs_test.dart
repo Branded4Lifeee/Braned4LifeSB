@@ -1,11 +1,11 @@
 import 'dart:io';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/data/reading_plan.dart';
-import 'package:gecko_bible/data/user_data.dart';
-import 'package:gecko_bible/settings.dart';
-import 'package:gecko_bible/study/study_packs.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/data/reading_plan.dart';
+import 'package:b4l_study_bible/data/user_data.dart';
+import 'package:b4l_study_bible/settings.dart';
+import 'package:b4l_study_bible/study/study_packs.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqlite3/sqlite3.dart';
 

@@ -1,8 +1,8 @@
-# Testing Gecko Bible
+# Testing Branded 4 Life Study Bible
 
 A checklist to send to anyone trying the app. It takes about half an hour. Tick what works, and for anything that doesn't, say what you did, what happened, your phone's name and your Android version.
 
-Install: https://ghostkrampus.github.io/Gecko-Bible/ and tap Download. Report problems at https://github.com/GhostKrampus/Gecko-Bible/issues (they are public, so leave private details out) or send them to whoever asked you to test.
+Install: https://branded4life.net/ and tap Download. Report problems at https://github.com/GhostKrampus/issues (they are public, so leave private details out) or send them to whoever asked you to test.
 
 ## First
 - [ ] It installs and opens, and the short tour makes sense
@@ -73,13 +73,13 @@ Install: https://ghostkrampus.github.io/Gecko-Bible/ and tap Download. Report pr
 - [ ] Make your own plan, share it, open it elsewhere: does it keep its length?
 
 ## The new name, icon and Woodsy (0.36.0)
-- [ ] Update over the installed Gecko Bible: does it install over it, keep notes, highlights, plans and learned verses, and now show the tree of life icon and the name Branded 4 Life?
+- [ ] Fresh install: does it show the tree of life icon and the name Branded 4 Life?
 - [ ] The splash screen and the home screen icon in a round, a squircle and a square launcher: is the whole tree inside the shape?
 - [ ] Reading display sheet, appearance, "woodsy": do the pages turn bark brown with cream words, orange accents and slab headings? Look for the faint wood grain behind text. Is anything hard to read? Try Today, Read, Study, Library, Mine, search and a verse's study screen
 - [ ] With Woodsy chosen, add a widget in each look. Are the colors brown and orange, and still readable?
 - [ ] Switch back to dark: does the gold cross widget look exactly as before?
 - [ ] About: the tree mark and the new name. Share a verse as a picture: does it say Branded 4 Life at the foot? Send a study as a PDF: does the footer say Branded 4 Life Study Bible?
-- [ ] Mine, back up: is the file called branded-4-life-backup? Restore an old gecko-bible-backup file: does it still work?
+- [ ] Mine, back up: is the file called branded-4-life-backup? Restore a backup made by an earlier version: does it still work?
 
 ## Focus, atlas, a verse to learn and names by meaning (0.35.0)
 - [ ] Reading display sheet, "Reading focus": does the chapter show just the words (no Hebrew or Greek line, other translation, engravings, small footnote letters or map button)? Turn it off: does everything you had chosen come back?

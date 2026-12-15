@@ -1,9 +1,9 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/data/region.dart';
-import 'package:gecko_bible/reader/display_sheet.dart';
-import 'package:gecko_bible/settings.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/data/region.dart';
+import 'package:b4l_study_bible/reader/display_sheet.dart';
+import 'package:b4l_study_bible/settings.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'test_repository.dart';

@@ -3,7 +3,7 @@
 // openbible.com, and the computer voices and every voice's timings from the
 // app's GitHub releases. Each answer is kept in Cloudflare's cache.
 
-const RELEASES = 'https://github.com/GhostKrampus/Gecko-Bible/releases/download';
+const RELEASES = 'https://github.com/GhostKrampus/releases/download';
 
 // The books people recorded, in order, with the short names the recordings use.
 const RECORDED: Record<string, string> = {

@@ -26,7 +26,7 @@
 - Sign in with an email code: no passkey on your phone? In Account, Use an email code sends a 6-digit code to your email to sign in or make an account. You can also add an email to a passkey account, to get back in after losing a phone. The address is used only for sign-in codes.
 - Sync by itself when signed in: making an account turns sync between devices on and the account carries it. Sign in on another phone or on the website and your notes come along by themselves, with no code to type. The code is locked with your passkey on the device, so the server still cannot read your notes. A passkey that cannot carry sync asks for the code once.
 ## 1.2.1 (2026-12-15)
-- Every share is now a branded4life.net link: Share plan, Share on a reading list and sharing your notes offer Send a link, which opens in the app or on the website. Study codes (gecko-study:…) are no longer made; old ones still open, by pasting them or sharing them into the app.
+- Every share is now a branded4life.net link: Share plan, Share on a reading list and sharing your notes offer Send a link, which opens in the app or on the website. Study codes (older study codes) are no longer made; old ones still open, by pasting them or sharing them into the app.
 - branded4life.net links open in the app: tap a /s/ link or a group plan link in a message and the app opens it (a study to follow, a reading list, notes, a plan, a friend's chapter or a group plan to join). Sharing a group plan link into the app opens it too. Open a study someone sent now takes a pasted link as well as an old code.
 ## 1.2.0 (2026-12-14)
 - Study packs: in Explore, Learn, Study packs, ready-made courses such as Romans a chapter a day, Psalms for hard times and Meet Jesus in John. One tap on Start this pack adds its reading plan to Today, its verses to Learn by heart and gives you its theme to follow through the Bible. The pack page shows where you are in each. The website has the same packs, and a pack's plan goes along with backups and sync.
@@ -62,7 +62,7 @@
 - Send a plan: from a plan's menu choose Share plan, as words, a file or a one-line code. Anyone can open it from Plans, Open a plan someone sent, or from the same button on the lists and notes pages. Your own plans keep their length when sent; a ready-made plan is simply followed.
 - Each day of a plan has an About button for the book it is in.
 ## 0.36.0 (2026-12-09)
-- New name: the app is now the Branded 4 Life Study Bible. It updates over Gecko Bible, so your notes, highlights, plans and learned verses are kept. On the home screen it is called Branded 4 Life.
+- New name: the app is now the Branded 4 Life Study Bible. On the home screen it is called Branded 4 Life.
 - New icon: a tree of life, its crown above and its roots below inside a ring, burned into dark wood. The home screen widgets are unchanged, including the one with the gold cross.
 - Woodsy: a new look beside the others, in the display sheet's appearance choices. Bark brown pages, birch cream words, the orange of a hot iron and moss green, a sturdy slab typeface for headings (Zilla Slab), squarer corners and the faint grain of old boards. Home screen widgets and shared verse pictures follow it, and every other look is left exactly as it was.
 - Backups are now saved as branded-4-life-backup files. Backups made before still restore.
@@ -224,7 +224,7 @@
 
 ## 0.15.0 (2026-12-04)
 - Home screen widgets: Verse of the day, Continue reading and Today's reading, in the colors of your chosen look
-- To add one, hold an empty spot on your home screen, choose Widgets, then Gecko Bible
+- To add one, hold an empty spot on your home screen, choose Widgets, then Branded 4 Life
 - Tap a widget to open that place in the app
 - Typing "Song of Songs" or "Song of Solomon" now finds the book
 

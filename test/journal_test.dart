@@ -1,13 +1,13 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/data/backup.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/data/user_data.dart';
-import 'package:gecko_bible/mine/your_year_screen.dart';
-import 'package:gecko_bible/prayer/prayer_journal_screen.dart';
-import 'package:gecko_bible/settings.dart';
-import 'package:gecko_bible/sync/sync_merge.dart';
-import 'package:gecko_bible/ui/backdrop.dart';
+import 'package:b4l_study_bible/data/backup.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/data/user_data.dart';
+import 'package:b4l_study_bible/mine/your_year_screen.dart';
+import 'package:b4l_study_bible/prayer/prayer_journal_screen.dart';
+import 'package:b4l_study_bible/settings.dart';
+import 'package:b4l_study_bible/sync/sync_merge.dart';
+import 'package:b4l_study_bible/ui/backdrop.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqlite3/sqlite3.dart';
 

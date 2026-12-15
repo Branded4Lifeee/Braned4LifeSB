@@ -4,12 +4,12 @@ import 'dart:typed_data';
 
 import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/account/account_service.dart';
-import 'package:gecko_bible/account/sync_wrap.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/data/user_data.dart';
-import 'package:gecko_bible/settings.dart';
-import 'package:gecko_bible/sync/sync_service.dart';
+import 'package:b4l_study_bible/account/account_service.dart';
+import 'package:b4l_study_bible/account/sync_wrap.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/data/user_data.dart';
+import 'package:b4l_study_bible/settings.dart';
+import 'package:b4l_study_bible/sync/sync_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqlite3/sqlite3.dart';
 

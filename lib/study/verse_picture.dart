@@ -442,7 +442,7 @@ class _Drawing {
       text: text,
       style: TextStyle(
         fontFamily: family,
-        fontFamilyFallback: const ['GeckoMarks'],
+        fontFamilyFallback: const ['B4LMarks'],
         fontSize: size,
         height: height,
         fontWeight: weight,

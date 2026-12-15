@@ -13,7 +13,7 @@ ImageProvider heroArt(int number) => AssetImage(engraving(number).hero!);
 /// The style of a large heading over a page or a picture.
 TextStyle galleryTitle(BuildContext context, double size) => TextStyle(
   fontFamily: headingFont(context),
-  fontFamilyFallback: const ['GeckoMarks'],
+  fontFamilyFallback: const ['B4LMarks'],
   fontSize: size,
   fontWeight: FontWeight.w600,
   height: 1.1,

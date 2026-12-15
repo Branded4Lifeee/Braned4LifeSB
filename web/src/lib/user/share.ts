@@ -26,7 +26,9 @@ export interface Study {
   planKey: string | null;
 }
 
-export const STUDY_CODE_START = 'gecko-study:';
+export const STUDY_CODE_START = 'b4l-study:';
+/** Earlier versions' code start and file key: still read, never written. */
+const LEGACY_CODE_START = 'gecko-study:';
 const MOST_ENTRIES = 5000;
 const LONGEST_TITLE = 120;
 const LONGEST_NOTE = 20000;
@@ -58,7 +60,7 @@ function toBase64Url(bytes: Uint8Array): string {
 export function studyFile(books: Book[], study: Study): string {
   const code = (id: number) => books.find((b) => b.id === id)!.code;
   return JSON.stringify({
-    geckoStudy: 1,
+    b4lStudy: 1,
     kind: study.kind,
     title: study.title,
     ...(study.kind === 'plan' ? { plan: { days: study.days, ...(study.planKey ? { key: study.planKey } : {}) } } : {}),
@@ -87,9 +89,10 @@ export async function studyCode(books: Book[], study: Study): Promise<string> {
  */
 export async function readStudy(books: Book[], text: string): Promise<{ study: Study; skipped: number }> {
   let json = text.trim();
-  const start = json.indexOf(STUDY_CODE_START);
+  const prefix = json.includes(STUDY_CODE_START) ? STUDY_CODE_START : LEGACY_CODE_START;
+  const start = json.indexOf(prefix);
   if (start >= 0) {
-    const code = /[A-Za-z0-9_=-]+/.exec(json.slice(start + STUDY_CODE_START.length));
+    const code = /[A-Za-z0-9_=-]+/.exec(json.slice(start + prefix.length));
     if (!code) notStudy();
     try {
       json = new TextDecoder('utf-8', { fatal: true }).decode(await pipe(fromBase64Url(code[0]), new DecompressionStream('gzip')));
@@ -97,7 +100,8 @@ export async function readStudy(books: Book[], text: string): Promise<{ study: S
       notStudy();
     }
   } else if (!json.startsWith('{')) {
-    const open = json.indexOf('{"geckoStudy"');
+    let open = json.indexOf('{"b4lStudy"');
+    if (open < 0) open = json.indexOf('{"geckoStudy"');
     const close = json.lastIndexOf('}');
     if (open < 0 || close < open) notStudy();
     json = json.slice(open, close + 1);
@@ -108,7 +112,8 @@ export async function readStudy(books: Book[], text: string): Promise<{ study: S
   } catch {
     notStudy();
   }
-  if (!data || typeof data !== 'object' || (data as { geckoStudy?: unknown }).geckoStudy !== 1) notStudy();
+  const marker = (data as { b4lStudy?: unknown; geckoStudy?: unknown } | null)?.b4lStudy ?? (data as { geckoStudy?: unknown } | null)?.geckoStudy;
+  if (!data || typeof data !== 'object' || marker !== 1) notStudy();
   const d = data as Record<string, unknown>;
   const kind = d.kind;
   if ((kind !== 'list' && kind !== 'notes' && kind !== 'plan') || typeof d.title !== 'string' || !Array.isArray(d.entries)) notStudy();

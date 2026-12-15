@@ -7,7 +7,7 @@
   let { path }: { path: string } = $props();
   const android = typeof navigator !== 'undefined' && /Android/i.test(navigator.userAgent);
   const href = $derived(
-    `intent://branded4life.net${path}#Intent;scheme=https;package=io.github.ghostkrampus.gecko_bible;S.browser_fallback_url=${encodeURIComponent(location.href)};end`,
+    `intent://branded4life.net${path}#Intent;scheme=https;package=net.branded4life.studybible;S.browser_fallback_url=${encodeURIComponent(location.href)};end`,
   );
 </script>
 

@@ -6,7 +6,7 @@ import 'package:flutter/services.dart';
 class Device {
   const Device();
 
-  static const channel = MethodChannel('gecko/device');
+  static const channel = MethodChannel('b4l/device');
 
   /// What the phone says about where it is: the country of its mobile network
   /// and SIM, its time zone and its language region. Needs no permission.

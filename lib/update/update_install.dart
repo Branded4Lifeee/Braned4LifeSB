@@ -19,7 +19,7 @@ abstract class Installer {
 
 /// Talks to android_kotlin/MainActivity.kt.
 class AndroidInstaller implements Installer {
-  static const _channel = MethodChannel('gecko/update');
+  static const _channel = MethodChannel('b4l/update');
 
   @override
   Future<String> install(String path) async =>

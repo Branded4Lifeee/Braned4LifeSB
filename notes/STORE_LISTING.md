@@ -48,9 +48,9 @@ Your notes stay on your phone. Voices, pictures, radio and updates use the inter
 Books and reference
 
 ## Contact and links
-- Website: https://ghostkrampus.github.io/Gecko-Bible/
-- Privacy: https://ghostkrampus.github.io/Gecko-Bible/privacy.html
-- Problems: https://github.com/GhostKrampus/Gecko-Bible/issues
+- Website: https://branded4life.net/
+- Privacy: https://branded4life.net/privacy.html
+- Problems: https://github.com/GhostKrampus/issues
 
 ## Screenshots to use
 From docs/site/img, in this order: screen-today, screen-read, screen-verse, screen-listen, screen-map, screen-library, screen-storybooks, screen-art. Stores may ask for screenshots taken on a real phone.

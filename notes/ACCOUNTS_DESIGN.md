@@ -95,11 +95,11 @@ encrypted in this design, so that group owners and the site owner can act on
 reports. The privacy page says so plainly, and the prayer journal stays
 private and never goes to a group unless the reader shares one entry.
 
-## 5. Share links on branded4life.net (replaces gecko-study codes)
+## 5. Share links on branded4life.net (replaces older study codes)
 
 Owner's rule (2026-12-12): everything shared is an official
 `https://branded4life.net/s/<id>` link whose content is stored on the server.
-No text codes, no `gecko-study:` links in anything new.
+No text codes, no `b4l-study:` links in anything new.
 
 - `POST /StudyBible/api/shares` with `{kind, title, body}`; kinds: `study`
   (reading list or notes), `plan`, `verse`, `pack` (study packs),
@@ -121,7 +121,7 @@ No text codes, no `gecko-study:` links in anything new.
   links via the same assetlinks.json); otherwise the page offers the app.
 - Group plan links (`/StudyBible/group/<id>`) are already branded4life.net
   links and stay as they are; new ones may also be given a `/s/` short form.
-- **Old codes keep opening.** `gecko-study:` text, `#gecko-study:` links and
+- **Old codes keep opening.** `b4l-study:` text, `#b4l-study:` links and
   share files are still read (share.ts and study_share.dart stay as readers),
   but the share sheets no longer make them. Opening an old code offers "Make
   a branded4life.net link for this".
@@ -228,7 +228,7 @@ opened once is kept on the device and opens offline after that.
   assetlinks.json is live; email codes are typed into the app, so no deep link
   is needed for sign-in.
 - Share links open in the app when it is installed (app links), and the app
-  makes `/s/` links instead of gecko-study codes.
+  makes `/s/` links instead of older study codes.
 - The app's Mine screen gets an Account row beside Sync; the Groups page sits
   under Explore (Together room) on both.
 

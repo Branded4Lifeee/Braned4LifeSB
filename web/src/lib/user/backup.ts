@@ -105,7 +105,7 @@ export function readBackup(text: string): BackupData {
   }
   if (!data || typeof data !== 'object' || Array.isArray(data)) throw new BackupError(msg('Not a Branded 4 Life backup'));
   const d = data as Record<string, unknown>;
-  if (d.geckoBible !== 1 || !Array.isArray(d.marks)) throw new BackupError(msg('Not a Branded 4 Life backup'));
+  if ((d.b4lBible ?? d.geckoBible) !== 1 || !Array.isArray(d.marks)) throw new BackupError(msg('Not a Branded 4 Life backup'));
 
   // Own plans first, as restoreBackup does.
   const ownPlans: OwnPlan[] = list(d, 'ownPlans').map((e) => {
@@ -216,7 +216,7 @@ export function readBackup(text: string): BackupData {
 export function writeBackup(b: BackupData): string {
   const sorted = [...b.marks].sort((x, y) => x.book - y.book || x.chapter - y.chapter || x.verse - y.verse);
   const data: Record<string, unknown> = {
-    geckoBible: 1,
+    b4lBible: 1,
     marks: sorted.map(({ book, chapter, verse, mark }) => [book, chapter, verse, mark.highlight, mark.bookmarked, mark.note]),
     folders: sorted.filter((m) => m.mark.folder).map(({ book, chapter, verse, mark }) => [book, chapter, verse, mark.folder]),
     read: b.read,

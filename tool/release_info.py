@@ -13,7 +13,7 @@ import re
 import sys
 from pathlib import Path
 
-REPOSITORY = "https://github.com/GhostKrampus/Gecko-Bible"
+REPOSITORY = "https://github.com/Branded4Lifeee/B4LStudyBible"
 
 
 def main(tag, folder):

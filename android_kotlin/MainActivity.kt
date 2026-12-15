@@ -1,4 +1,4 @@
-package io.github.ghostkrampus.gecko_bible
+package net.branded4life.studybible
 
 import android.app.PendingIntent
 import android.content.Intent
@@ -86,7 +86,7 @@ class MainActivity : FlutterActivity() {
     }
 
     private fun connectWidgets(flutterEngine: FlutterEngine) {
-        val channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "gecko/widgets")
+        val channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/widgets")
         widgets = channel
         channel.setMethodCallHandler { call, result ->
             // The words for the widgets, or which widget to add.
@@ -109,7 +109,7 @@ class MainActivity : FlutterActivity() {
     }
 
     private fun connectAudio(flutterEngine: FlutterEngine) {
-        val channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "gecko/audio")
+        val channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/audio")
         channel.setMethodCallHandler(AudioChannel(applicationContext))
         Playback.onCommand = { command ->
             // A station's controls and the reading's are heard separately.
@@ -152,11 +152,11 @@ class MainActivity : FlutterActivity() {
         super.configureFlutterEngine(flutterEngine)
         connectWidgets(flutterEngine)
         connectAudio(flutterEngine)
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "gecko/device")
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/device")
             .setMethodCallHandler(device)
-        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "gecko/passkeys")
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/passkeys")
             .setMethodCallHandler(Passkeys(this))
-        val channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "gecko/update")
+        val channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/update")
         InstallReceiver.onFailure = { status -> channel.invokeMethod("failed", status) }
         channel.setMethodCallHandler { call, result ->
             val path = call.argument<String>("path")
@@ -193,7 +193,7 @@ class MainActivity : FlutterActivity() {
         val id = installer.createSession(params)
         try {
             installer.openSession(id).use { session ->
-                session.openWrite("gecko-bible.apk", 0, apk.length()).use { out ->
+                session.openWrite("branded-4-life.apk", 0, apk.length()).use { out ->
                     apk.inputStream().use { it.copyTo(out) }
                     session.fsync(out)
                 }

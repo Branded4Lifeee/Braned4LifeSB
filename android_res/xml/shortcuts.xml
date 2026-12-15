@@ -9,9 +9,9 @@
         android:shortcutShortLabel="@string/shortcut_resume">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetPackage="io.github.ghostkrampus.gecko_bible"
-            android:targetClass="io.github.ghostkrampus.gecko_bible.MainActivity">
-            <extra android:name="gecko.open" android:value="resume" />
+            android:targetPackage="net.branded4life.studybible"
+            android:targetClass="net.branded4life.studybible.MainActivity">
+            <extra android:name="b4l.open" android:value="resume" />
         </intent>
     </shortcut>
     <shortcut
@@ -21,9 +21,9 @@
         android:shortcutShortLabel="@string/shortcut_today">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetPackage="io.github.ghostkrampus.gecko_bible"
-            android:targetClass="io.github.ghostkrampus.gecko_bible.MainActivity">
-            <extra android:name="gecko.open" android:value="today" />
+            android:targetPackage="net.branded4life.studybible"
+            android:targetClass="net.branded4life.studybible.MainActivity">
+            <extra android:name="b4l.open" android:value="today" />
         </intent>
     </shortcut>
     <shortcut
@@ -33,9 +33,9 @@
         android:shortcutShortLabel="@string/shortcut_search">
         <intent
             android:action="android.intent.action.VIEW"
-            android:targetPackage="io.github.ghostkrampus.gecko_bible"
-            android:targetClass="io.github.ghostkrampus.gecko_bible.MainActivity">
-            <extra android:name="gecko.open" android:value="search" />
+            android:targetPackage="net.branded4life.studybible"
+            android:targetClass="net.branded4life.studybible.MainActivity">
+            <extra android:name="b4l.open" android:value="search" />
         </intent>
     </shortcut>
 </shortcuts>

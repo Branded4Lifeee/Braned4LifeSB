@@ -3,8 +3,8 @@ import 'dart:io';
 
 import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/update/update_install.dart';
-import 'package:gecko_bible/update/updates.dart';
+import 'package:b4l_study_bible/update/update_install.dart';
+import 'package:b4l_study_bible/update/updates.dart';
 
 class FakeInstaller implements Installer {
   var answer = 'started';

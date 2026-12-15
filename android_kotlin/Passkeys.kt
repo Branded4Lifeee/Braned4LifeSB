@@ -1,4 +1,4 @@
-package io.github.ghostkrampus.gecko_bible
+package net.branded4life.studybible
 
 import android.app.Activity
 import android.os.Build

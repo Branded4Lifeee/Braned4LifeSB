@@ -146,7 +146,7 @@ abstract class PasskeyDevice {
 class ChannelPasskeys implements PasskeyDevice {
   const ChannelPasskeys();
 
-  static const _channel = MethodChannel('gecko/passkeys');
+  static const _channel = MethodChannel('b4l/passkeys');
 
   @override
   Future<bool> supported() async {

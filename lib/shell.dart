@@ -3,7 +3,7 @@ import 'account/account_service.dart';
 import 'together/together.dart';
 import 'share/share_links.dart';
 import 'study/share_study.dart' show offerStudy, openSharedLink;
-import 'data/study_share.dart' show readStudy, studyCodeStart;
+import 'data/study_share.dart' show legacyStudyCodeStart, readStudy, studyCodeStart;
 import 'plans/group_plans.dart' show groupIdInLink;
 import 'plans_screen.dart' show openGroupLink;
 import 'dart:math';
@@ -464,8 +464,9 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
           openGroupLink(context, widget.settings, id);
           return;
         }
-        // An old gecko-study: code still opens: it is offered to add.
-        if (target.text!.contains(studyCodeStart)) {
+        // An old study code still opens: it is offered to add.
+        if (target.text!.contains(studyCodeStart) ||
+            target.text!.contains(legacyStudyCodeStart)) {
           try {
             final found = readStudy(widget.repository, target.text!);
             offerStudy(

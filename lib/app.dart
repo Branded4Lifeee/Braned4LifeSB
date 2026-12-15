@@ -16,8 +16,8 @@ import 'voice/audio.dart';
 import 'voice/speech.dart';
 import 'voice/voice_store.dart';
 
-class GeckoBibleApp extends StatelessWidget {
-  const GeckoBibleApp({
+class B4LStudyBibleApp extends StatelessWidget {
+  const B4LStudyBibleApp({
     super.key,
     required this.repository,
     required this.settings,

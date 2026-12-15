@@ -38,14 +38,14 @@ describe('shared studies', () => {
       planKey: null,
     };
     const code = await studyCode(books, study);
-    expect(code.startsWith('gecko-study:')).toBe(true);
+    expect(code.startsWith('b4l-study:')).toBe(true);
     expect((await readStudy(books, code)).study).toEqual(study);
   });
 
   it('shares as the body of a /s/ link, read back the same', async () => {
     const study = { kind: 'plan' as const, title: 'Luke', entries: [{ book: 42, chapter: 1, verse: 0, note: '', highlight: null }, { book: 42, chapter: 2, verse: 0, note: '', highlight: null }], days: 2, planKey: 'luke' };
     const body = studyBody(books, study);
-    expect(JSON.stringify(body)).not.toContain('gecko-study:');
+    expect(JSON.stringify(body)).not.toContain('b4l-study:');
     expect((await readStudy(books, JSON.stringify(body))).study).toEqual(study);
   });
 

@@ -2,11 +2,11 @@ import 'dart:convert';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/settings.dart';
-import 'package:gecko_bible/share/share_links.dart';
-import 'package:gecko_bible/study/my_studies.dart';
-import 'package:gecko_bible/study/studies_screen.dart';
-import 'package:gecko_bible/sync/sync_merge.dart';
+import 'package:b4l_study_bible/settings.dart';
+import 'package:b4l_study_bible/share/share_links.dart';
+import 'package:b4l_study_bible/study/my_studies.dart';
+import 'package:b4l_study_bible/study/studies_screen.dart';
+import 'package:b4l_study_bible/sync/sync_merge.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'test_repository.dart';
@@ -30,7 +30,7 @@ Map<String, Object?> study(
 };
 
 BackupData backup(List<Map<String, Object?>>? studies) =>
-    readBackup(jsonEncode({'geckoBible': 1, 'marks': [], 'studies': ?studies}));
+    readBackup(jsonEncode({'b4lBible': 1, 'marks': [], 'studies': ?studies}));
 
 void main() {
   group('studies in sync', () {

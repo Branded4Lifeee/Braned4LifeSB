@@ -101,7 +101,7 @@ BackupData readBackup(String text) {
   } on FormatException {
     throw const FormatException('Not a Branded 4 Life backup');
   }
-  if (data is! Map || data['geckoBible'] != 1 || data['marks'] is! List) {
+  if (data is! Map || (data['b4lBible'] ?? data['geckoBible']) != 1 || data['marks'] is! List) {
     throw const FormatException('Not a Branded 4 Life backup');
   }
 
@@ -328,7 +328,7 @@ String writeBackup(BackupData b) {
   Map<String, Object?> mark(Map<String, Object?> m) =>
       m['mark'] as Map<String, Object?>;
   final data = <String, Object?>{
-    'geckoBible': 1,
+    'b4lBible': 1,
     'marks': [
       for (final m in sorted)
         [

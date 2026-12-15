@@ -1,4 +1,4 @@
-package io.github.ghostkrampus.gecko_bible
+package net.branded4life.studybible
 
 import android.app.Notification
 import android.app.NotificationChannel
@@ -223,7 +223,7 @@ object Playback {
             val manager = context.applicationContext
                 .getSystemService(Context.WIFI_SERVICE) as WifiManager
             val lock = wifiLock
-                ?: manager.createWifiLock(WifiManager.WIFI_MODE_FULL_HIGH_PERF, "gecko:radio")
+                ?: manager.createWifiLock(WifiManager.WIFI_MODE_FULL_HIGH_PERF, "b4l:radio")
                     .also {
                         it.setReferenceCounted(false)
                         wifiLock = it
@@ -309,7 +309,7 @@ object Playback {
             takeFocus(context)
             val power = context.getSystemService(Context.POWER_SERVICE) as PowerManager
             val lock = wakeLock
-                ?: power.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "gecko:reading")
+                ?: power.newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "b4l:reading")
                     .also { wakeLock = it }
             lock.setReferenceCounted(false)
             // Longer than any chapter; renewed as each one starts.

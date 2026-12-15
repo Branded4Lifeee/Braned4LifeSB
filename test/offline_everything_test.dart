@@ -3,13 +3,13 @@ import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/offline/downloads.dart';
-import 'package:gecko_bible/offline/offline_screen.dart';
-import 'package:gecko_bible/settings.dart';
-import 'package:gecko_bible/settings_scope.dart';
-import 'package:gecko_bible/stories/picture_store.dart';
-import 'package:gecko_bible/voice/voice_store.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/offline/downloads.dart';
+import 'package:b4l_study_bible/offline/offline_screen.dart';
+import 'package:b4l_study_bible/settings.dart';
+import 'package:b4l_study_bible/settings_scope.dart';
+import 'package:b4l_study_bible/stories/picture_store.dart';
+import 'package:b4l_study_bible/voice/voice_store.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'test_repository.dart';

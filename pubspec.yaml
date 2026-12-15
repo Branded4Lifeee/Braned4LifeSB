@@ -1,4 +1,4 @@
-name: gecko_bible
+name: b4l_study_bible
 description: English study Bible with original-language subtext.
 publish_to: none
 version: 1.7.1+51
@@ -59,7 +59,7 @@ flutter:
     - assets/art/hero/
     - assets/fonts/Spectral-OFL.txt
     - assets/fonts/NotoSerifHebrew-OFL.txt
-    - assets/fonts/GeckoMarks-OFL.txt
+    - assets/fonts/B4LMarks-OFL.txt
     - assets/fonts/AtkinsonHyperlegible-OFL.txt
     - assets/fonts/ZillaSlab-OFL.txt
   fonts:
@@ -89,6 +89,6 @@ flutter:
     - family: NotoSansSyriac
       fonts:
         - asset: assets/fonts/NotoSansSyriac.ttf
-    - family: GeckoMarks
+    - family: B4LMarks
       fonts:
-        - asset: assets/fonts/GeckoMarks.ttf
+        - asset: assets/fonts/B4LMarks.ttf

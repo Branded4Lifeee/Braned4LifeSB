@@ -6,15 +6,15 @@ Android only updates an app when the new APK is signed with the same key. Set th
 
 ## 1. Make the key (on a computer with Java)
 
-    keytool -genkeypair -v -keystore gecko-release.keystore -alias gecko -keyalg RSA -keysize 2048 -validity 10000
+    keytool -genkeypair -v -keystore b4l-release.keystore -alias b4l -keyalg RSA -keysize 2048 -validity 10000
 
-Choose a password when asked, and use the same one if asked for a key password. The alias must be `gecko`.
+Choose a password when asked, and use the same one if asked for a key password. The alias must be `b4l`.
 
 ## 2. Turn the file into text
 
-- Windows PowerShell: `[Convert]::ToBase64String([IO.File]::ReadAllBytes("gecko-release.keystore")) | Set-Clipboard`
-- macOS: `base64 -i gecko-release.keystore | pbcopy`
-- Linux: `base64 -w0 gecko-release.keystore`
+- Windows PowerShell: `[Convert]::ToBase64String([IO.File]::ReadAllBytes("b4l-release.keystore")) | Set-Clipboard`
+- macOS: `base64 -i b4l-release.keystore | pbcopy`
+- Linux: `base64 -w0 b4l-release.keystore`
 
 ## 3. Add two secrets on GitHub
 

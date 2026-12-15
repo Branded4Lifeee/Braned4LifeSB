@@ -45,7 +45,7 @@ const GRAPH = 'https://graph.facebook.com/v26.0';
 const STATE_MS = 10 * 60_000;
 const APP = '/StudyBible/';
 const ACCOUNT_PAGE = `${APP}settings/account`;
-const PACKAGE = 'io.github.ghostkrampus.gecko_bible';
+const PACKAGE = 'net.branded4life.studybible';
 
 /** What came back from the other site about the person. */
 interface Person {

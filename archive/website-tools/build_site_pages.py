@@ -40,7 +40,7 @@ import studies  # noqa: E402
 root = Path(__file__).resolve().parent.parent
 source = root / "tool/site"
 docs = root / "docs"
-base = "https://ghostkrampus.github.io/Gecko-Bible/"
+base = "https://branded4life.net/"
 
 
 def version(text):
@@ -176,7 +176,7 @@ def fill(text):
         text = text.replace("{{" + key + "}}", str(value))
     # The file is named for the new brand from 0.36.0 on; until that version is
     # published the download is still the one earlier versions have.
-    apk = "branded-4-life.apk" if version(released) >= version("0.36.0") else "gecko-bible.apk"
+    apk = "branded-4-life.apk" if version(released) >= version("0.36.0") else "branded-4-life.apk"
     text = text.replace("{{apk}}", apk)
     text = text.replace("{{changelog}}", changelog()).replace("{{credits}}", credits())
     text = text.replace("{{studies}}", studies.cards())

@@ -1,4 +1,4 @@
-package io.github.ghostkrampus.gecko_bible
+package net.branded4life.studybible
 
 import android.app.AlarmManager
 import android.app.PendingIntent
@@ -18,7 +18,7 @@ import java.util.Calendar
 import java.util.TimeZone
 
 /** Shared by the four home screen widgets. */
-abstract class GeckoWidget : AppWidgetProvider() {
+abstract class B4LWidget : AppWidgetProvider() {
     override fun onReceive(context: Context, intent: Intent) {
         when (intent.action) {
             Widgets.REFRESH, Intent.ACTION_TIME_CHANGED, Intent.ACTION_TIMEZONE_CHANGED ->
@@ -45,13 +45,13 @@ abstract class GeckoWidget : AppWidgetProvider() {
     ) = Widgets.refresh(context)
 }
 
-class VerseWidget : GeckoWidget()
+class VerseWidget : B4LWidget()
 
-class ContinueWidget : GeckoWidget()
+class ContinueWidget : B4LWidget()
 
-class PlanWidget : GeckoWidget()
+class PlanWidget : B4LWidget()
 
-class MemoryWidget : GeckoWidget()
+class MemoryWidget : B4LWidget()
 
 /** The next unread day of the plan, counting days ticked on the widget. */
 class PlanNow(
@@ -73,24 +73,24 @@ class PlanNow(
  * Their layouts and colours are written by tool/make_widgets.py.
  */
 object Widgets {
-    const val EXTRA_OPEN = "gecko.open"
-    const val EXTRA_BOOK = "gecko.book"
-    const val EXTRA_CHAPTER = "gecko.chapter"
-    const val EXTRA_VERSE = "gecko.verse"
-    const val EXTRA_PLAN = "gecko.plan"
-    const val EXTRA_DAY = "gecko.day"
-    const val REFRESH = "io.github.ghostkrampus.gecko_bible.REFRESH_WIDGETS"
-    const val ANOTHER = "io.github.ghostkrampus.gecko_bible.ANOTHER_VERSE"
-    const val MARK = "io.github.ghostkrampus.gecko_bible.MARK_READ"
-    const val ANOTHER_MEMORY = "io.github.ghostkrampus.gecko_bible.ANOTHER_MEMORY"
+    const val EXTRA_OPEN = "b4l.open"
+    const val EXTRA_BOOK = "b4l.book"
+    const val EXTRA_CHAPTER = "b4l.chapter"
+    const val EXTRA_VERSE = "b4l.verse"
+    const val EXTRA_PLAN = "b4l.plan"
+    const val EXTRA_DAY = "b4l.day"
+    const val REFRESH = "net.branded4life.studybible.REFRESH_WIDGETS"
+    const val ANOTHER = "net.branded4life.studybible.ANOTHER_VERSE"
+    const val MARK = "net.branded4life.studybible.MARK_READ"
+    const val ANOTHER_MEMORY = "net.branded4life.studybible.ANOTHER_MEMORY"
 
-    private const val STORE = "gecko_widgets"
+    private const val STORE = "b4l_widgets"
     private const val KEY = "content"
 
     /** Days ticked on a widget that the app has not yet taken in. */
     private const val TICKS = "ticks"
 
-    private enum class Kind(val id: String, val provider: Class<out GeckoWidget>) {
+    private enum class Kind(val id: String, val provider: Class<out B4LWidget>) {
         VERSE("verse", VerseWidget::class.java),
         RESUME("continue", ContinueWidget::class.java),
         PLAN("plan", PlanWidget::class.java),
@@ -608,7 +608,7 @@ object Widgets {
     private fun broadcast(
         context: Context,
         code: Int,
-        to: Class<out GeckoWidget>,
+        to: Class<out B4LWidget>,
         action: String,
     ): PendingIntent =
         PendingIntent.getBroadcast(context, code, Intent(context, to).setAction(action), FLAGS)

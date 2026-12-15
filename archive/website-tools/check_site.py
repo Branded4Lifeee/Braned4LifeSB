@@ -69,15 +69,15 @@ for name, page in pages.items():
         url = urlparse(ref)
         if url.scheme in ("http", "https"):
             external_load = (tag == "script" and key == "src") or (tag == "link" and key == "href" and "github.com" not in ref and "schema" not in ref) or (tag == "img")
-            allowed = ref.startswith("https://ghostkrampus.github.io/Gecko-Bible/") or tag == "a" or ref.startswith("https://github.com/")
+            allowed = ref.startswith("https://branded4life.net/") or tag == "a" or ref.startswith("https://github.com/")
             if external_load and not allowed:
                 problems.append(f"{where}: loads from another site: {ref}")
             continue
         if url.scheme in ("mailto", "data") or ref.startswith("//"):
             continue
         target = url.path or name
-        if target.startswith("/Gecko-Bible/"):
-            target = target[len("/Gecko-Bible/"):]
+        if target.startswith("/"):
+            target = target[len("/"):]
         file = docs / (unquote(target) or "index.html")
         if file.is_dir() or target in ("", "./"):
             file = docs / "index.html"

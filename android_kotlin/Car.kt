@@ -1,4 +1,4 @@
-package io.github.ghostkrampus.gecko_bible
+package net.branded4life.studybible
 
 import android.content.Context
 import android.media.MediaDescription
@@ -14,7 +14,7 @@ import org.json.JSONObject
  * that the car can show it before the app is opened again.
  */
 object Car {
-    private const val STORE = "gecko_car"
+    private const val STORE = "b4l_car"
     private const val ITEMS = "items"
     private const val CLOSED = "closed"
 

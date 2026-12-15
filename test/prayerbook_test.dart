@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/data/prayerbook.dart';
-import 'package:gecko_bible/prayer/church_year.dart';
-import 'package:gecko_bible/prayer/daily_prayer_screen.dart';
-import 'package:gecko_bible/prayer/prayer_book_screen.dart';
-import 'package:gecko_bible/prayer/scripture_ref.dart';
-import 'package:gecko_bible/settings.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/data/prayerbook.dart';
+import 'package:b4l_study_bible/prayer/church_year.dart';
+import 'package:b4l_study_bible/prayer/daily_prayer_screen.dart';
+import 'package:b4l_study_bible/prayer/prayer_book_screen.dart';
+import 'package:b4l_study_bible/prayer/scripture_ref.dart';
+import 'package:b4l_study_bible/settings.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'test_repository.dart';

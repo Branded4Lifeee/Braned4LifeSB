@@ -5,7 +5,7 @@ import * as store from '../src/lib/user/store';
 
 // A backup as the Android app writes it (makeBackup in lib/data/backup.dart).
 const android = JSON.stringify({
-  geckoBible: 1,
+  b4lBible: 1,
   marks: [
     [1, 1, 1, 0, false, 'In the beginning', ],
     [19, 23, 1, null, true, ''],
@@ -65,7 +65,7 @@ describe('saving on the device', () => {
     for (const key of ['marks', 'folders', 'read', 'lists', 'memory', 'steps', 'plans', 'ownPlans', 'following', 'activePlan', 'vocab']) {
       expect(again[key], key).toEqual(original[key]);
     }
-    expect(again.geckoBible).toBe(1);
+    expect(again.b4lBible).toBe(1);
   });
 
   it('restoring twice adds nothing twice', async () => {

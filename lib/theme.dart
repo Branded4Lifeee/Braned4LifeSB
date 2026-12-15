@@ -131,7 +131,7 @@ ThemeData appTheme(Brightness brightness, {Color? paper, bool woodsy = false}) {
   TextStyle heading(double size, [FontWeight weight = FontWeight.w600]) =>
       TextStyle(
         fontFamily: woodsy ? woodsyHeadings : serif,
-        fontFamilyFallback: const ['GeckoMarks'],
+        fontFamilyFallback: const ['B4LMarks'],
         fontSize: size,
         fontWeight: weight,
         height: 1.2,
@@ -148,7 +148,7 @@ ThemeData appTheme(Brightness brightness, {Color? paper, bool woodsy = false}) {
 
   return ThemeData(
     // Editors' brackets in some old texts that the other fonts lack.
-    fontFamilyFallback: const ['GeckoMarks'],
+    fontFamilyFallback: const ['B4LMarks'],
     colorScheme: scheme,
     scaffoldBackgroundColor: scheme.surface,
     textTheme: base.textTheme.copyWith(

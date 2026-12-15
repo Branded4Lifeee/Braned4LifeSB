@@ -79,7 +79,7 @@ jobs:
             exit 0
           fi
           echo "$KEYSTORE" | base64 --decode > "$RUNNER_TEMP/app.keystore"
-          fp=$(keytool -list -v -keystore "$RUNNER_TEMP/app.keystore" -alias gecko -storepass:env KEYSTORE_PASSWORD | sed -n 's/^[[:space:]]*SHA256: *//p' | head -1)
+          fp=$(keytool -list -v -keystore "$RUNNER_TEMP/app.keystore" -alias b4l -storepass:env KEYSTORE_PASSWORD | sed -n 's/^[[:space:]]*SHA256: *//p' | head -1)
           rm "$RUNNER_TEMP/app.keystore"
           if ! echo "$fp" | grep -qE '^([0-9A-F]{2}:){31}[0-9A-F]{2}$'; then
             echo "::warning::Could not read the signing key's fingerprint."

@@ -3,15 +3,15 @@ import 'dart:io';
 
 import 'package:crypto/crypto.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/app_info_screen.dart';
-import 'package:gecko_bible/update/changelog.dart';
-import 'package:gecko_bible/update/updates.dart';
+import 'package:b4l_study_bible/app_info_screen.dart';
+import 'package:b4l_study_bible/update/changelog.dart';
+import 'package:b4l_study_bible/update/updates.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 String manifest(String version, int build, {String? apk}) => jsonEncode({
   'version': version,
   'build': build,
-  'apk': apk ?? '$releasesAddress/download/v$version/gecko-bible.apk',
+  'apk': apk ?? '$releasesAddress/download/v$version/branded-4-life.apk',
   'size': 4,
   'sha256': 'a' * 64,
   'changelog':
@@ -114,7 +114,7 @@ void main() {
 
   test('anything but this project\'s releases is refused', () async {
     for (final answer in [
-      manifest('1.1.0', 11, apk: 'https://example.com/gecko-bible.apk'),
+      manifest('1.1.0', 11, apk: 'https://example.com/branded-4-life.apk'),
       manifest('1.1.0', 11, apk: '$releasesAddress/download/../../../evil'),
       'Not Found',
       '{}',

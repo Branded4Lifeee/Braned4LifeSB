@@ -4,14 +4,14 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/app.dart';
-import 'package:gecko_bible/app_info_screen.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/data/user_data.dart';
-import 'package:gecko_bible/settings.dart';
-import 'package:gecko_bible/ui/backdrop.dart';
-import 'package:gecko_bible/update/update_install.dart';
-import 'package:gecko_bible/update/updates.dart';
+import 'package:b4l_study_bible/app.dart';
+import 'package:b4l_study_bible/app_info_screen.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/data/user_data.dart';
+import 'package:b4l_study_bible/settings.dart';
+import 'package:b4l_study_bible/ui/backdrop.dart';
+import 'package:b4l_study_bible/update/update_install.dart';
+import 'package:b4l_study_bible/update/updates.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqlite3/sqlite3.dart';
 
@@ -69,7 +69,7 @@ void main() {
   final newer = jsonEncode({
     'version': '9.0.0',
     'build': 900,
-    'apk': '$releasesAddress/download/v9.0.0/gecko-bible.apk',
+    'apk': '$releasesAddress/download/v9.0.0/branded-4-life.apk',
     'size': 68000000,
     'sha256': 'a' * 64,
     'changelog': '## 9.0.0\n- A shiny new thing\n\n## 0.1.0\n- The start\n',
@@ -88,7 +88,7 @@ void main() {
 
   Future<void> open(WidgetTester tester, Updates found, {Key? key}) async {
     await tester.pumpWidget(
-      GeckoBibleApp(
+      B4LStudyBibleApp(
         key: key,
         repository: repository,
         settings: Settings(await SharedPreferences.getInstance()),

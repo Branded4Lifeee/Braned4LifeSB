@@ -287,7 +287,7 @@ class _ListenScreenState extends State<ListenScreen>
     );
     final style = TextStyle(
       fontFamily: 'Spectral',
-      fontFamilyFallback: const ['GeckoMarks'],
+      fontFamilyFallback: const ['B4LMarks'],
       fontSize: size,
       fontWeight: FontWeight.w600,
       height: 1.35,

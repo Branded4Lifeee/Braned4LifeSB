@@ -108,13 +108,13 @@ def resolve(place):
 
 def code_of(title, places):
     study = {
-        "geckoStudy": 1,
+        "b4lStudy": 1,
         "kind": "list",
         "title": title,
         "entries": [list(resolve(place)) for place in places],
     }
     raw = json.dumps(study, separators=(",", ":"), ensure_ascii=False).encode()
-    return "gecko-study:" + base64.urlsafe_b64encode(gzip.compress(raw, 9, mtime=0)).decode()
+    return "b4l-study:" + base64.urlsafe_b64encode(gzip.compress(raw, 9, mtime=0)).decode()
 
 
 def label(place):

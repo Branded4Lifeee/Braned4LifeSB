@@ -886,7 +886,7 @@ def kotlin_layouts():
         for theme in THEMES
     )
     KOTLIN.write_text(f"""// Written by tool/make_widgets.py
-package io.github.ghostkrampus.gecko_bible
+package net.branded4life.studybible
 
 /** Each widget layout by name, spelled out so that the build keeps them all. */
 internal fun widgetLayout(kind: String, look: String, theme: String): Int =

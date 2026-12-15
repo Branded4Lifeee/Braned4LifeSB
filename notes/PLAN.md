@@ -1,4 +1,4 @@
-# Gecko Bible: 20-phase plan
+# Branded 4 Life Study Bible: 20-phase plan
 
 English study Bible first. Original languages are optional subtext. Flutter, offline-first, Android first, built by GitHub Actions.
 

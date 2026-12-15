@@ -1,14 +1,14 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/compare/compare_screen.dart';
-import 'package:gecko_bible/compare/retold_screen.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/data/calendar.dart';
-import 'package:gecko_bible/data/kinds.dart';
-import 'package:gecko_bible/data/refs.dart';
-import 'package:gecko_bible/data/retold.dart';
-import 'package:gecko_bible/study/calendar_screen.dart';
-import 'package:gecko_bible/study/kinds_screen.dart';
+import 'package:b4l_study_bible/compare/compare_screen.dart';
+import 'package:b4l_study_bible/compare/retold_screen.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/data/calendar.dart';
+import 'package:b4l_study_bible/data/kinds.dart';
+import 'package:b4l_study_bible/data/refs.dart';
+import 'package:b4l_study_bible/data/retold.dart';
+import 'package:b4l_study_bible/study/calendar_screen.dart';
+import 'package:b4l_study_bible/study/kinds_screen.dart';
 
 import 'test_repository.dart';
 

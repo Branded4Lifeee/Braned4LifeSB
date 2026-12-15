@@ -1,4 +1,4 @@
-package io.github.ghostkrampus.gecko_bible
+package net.branded4life.studybible
 
 import android.app.AlarmManager
 import android.app.Notification
@@ -17,10 +17,10 @@ import java.util.Calendar
  * verse of the day.
  */
 object Reminder {
-    private const val STORE = "gecko_reminder"
+    private const val STORE = "b4l_reminder"
     private const val KEY = "minutes"
     private const val CHANNEL = "reading"
-    private const val DUE = "io.github.ghostkrampus.gecko_bible.REMINDER_DUE"
+    private const val DUE = "net.branded4life.studybible.REMINDER_DUE"
 
     /** [minutes] after midnight, or null to turn it off. */
     fun set(context: Context, minutes: Int?) {

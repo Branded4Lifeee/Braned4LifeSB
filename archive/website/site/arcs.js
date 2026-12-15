@@ -584,5 +584,5 @@
   };
 
   document.querySelectorAll("[data-arcs]").forEach(mount);
-  window.GeckoArcs = { parse, gunzip, render };
+  window.B4LArcs = { parse, gunzip, render };
 })();

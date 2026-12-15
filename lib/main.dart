@@ -35,7 +35,7 @@ Future<void> main() async {
     final directory = await getApplicationSupportDirectory();
     final userData = UserData(sqlite3.open('${directory.path}/user.db'));
     runApp(
-      GeckoBibleApp(
+      B4LStudyBibleApp(
         repository: repository,
         settings: settings,
         userData: userData,

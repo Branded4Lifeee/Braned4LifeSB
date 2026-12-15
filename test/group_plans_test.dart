@@ -1,7 +1,7 @@
 // Group plans, round two: the group's day by the phone's clock, and days missed.
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/plans/group_plans.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/plans/group_plans.dart';
 
 void main() {
   const plan = GroupPlan('John', '', 10, [Passage(43, 1)], start: '2026-12-01');

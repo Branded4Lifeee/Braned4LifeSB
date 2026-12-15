@@ -157,7 +157,7 @@ describe('accounts', () => {
     expect(origin).toBe(`android:apk-key-hash:${Buffer.from(CERT.replace(/:/g, ''), 'hex').toString('base64url')}`);
     expect(androidOrigin('nonsense')).toBeNull();
     const links = await assetLinks(CERT.toLowerCase()).json();
-    expect(links).toEqual([{ relation: ['delegate_permission/common.handle_all_urls', 'delegate_permission/common.get_login_creds'], target: { namespace: 'android_app', package_name: 'io.github.ghostkrampus.gecko_bible', sha256_cert_fingerprints: [CERT] } }]);
+    expect(links).toEqual([{ relation: ['delegate_permission/common.handle_all_urls', 'delegate_permission/common.get_login_creds'], target: { namespace: 'android_app', package_name: 'net.branded4life.studybible', sha256_cert_fingerprints: [CERT] } }]);
     expect(await assetLinks('').json()).toEqual([]);
 
     const s = setup();
@@ -307,7 +307,7 @@ describe('accounts', () => {
     const s = setup();
     await signUp(s, await makePasskey());
     const gz = async (text: string) => new Uint8Array(await new Response(new Blob([text]).stream().pipeThrough(new CompressionStream('gzip'))).arrayBuffer());
-    const one = await gz(JSON.stringify({ app: 'gecko-bible', notes: ['first'] }));
+    const one = await gz(JSON.stringify({ app: 'b4l-study-bible', notes: ['first'] }));
     expect((await s.raw('GET', '/notes')).status).toBe(404);
     expect((await s.raw('PUT', '/notes', new TextEncoder().encode('not gzip at all, plain'), { 'if-none-match': '*' })).status).toBe(400);
     expect((await s.raw('PUT', '/notes', one)).status).toBe(412);

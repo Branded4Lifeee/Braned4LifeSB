@@ -1,11 +1,11 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/settings.dart';
-import 'package:gecko_bible/siege/siege_answer.dart';
-import 'package:gecko_bible/siege/siege_brain.dart';
-import 'package:gecko_bible/siege/siege_screen.dart';
-import 'package:gecko_bible/siege/siege_service.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/settings.dart';
+import 'package:b4l_study_bible/siege/siege_answer.dart';
+import 'package:b4l_study_bible/siege/siege_brain.dart';
+import 'package:b4l_study_bible/siege/siege_screen.dart';
+import 'package:b4l_study_bible/siege/siege_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 import 'test_repository.dart';

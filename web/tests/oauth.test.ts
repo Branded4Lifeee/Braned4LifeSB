@@ -159,7 +159,7 @@ describe('sign in with Google', () => {
     const page = await back.text();
     const code = page.match(/code=([A-Za-z0-9_-]+)/)![1];
     expect(page).toContain('intent://signin?code=');
-    expect(page).toContain('scheme=b4l;package=io.github.ghostkrampus.gecko_bible');
+    expect(page).toContain('scheme=b4l;package=net.branded4life.studybible');
     expect((await s.call('POST', '/oauth/app', { code, verifier: 'b'.repeat(43) }, app)).status).toBe(400);
     expect((await s.call('POST', '/oauth/app', { code, verifier: secret }, app)).body).toEqual({ needName: true, name: 'Ruth Moab' });
     const made = await s.call('POST', '/oauth/app', { code, verifier: secret, name: 'Ruth', adult: true, label: 'Android app' }, app);

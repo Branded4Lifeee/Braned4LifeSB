@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/ui/gallery_nav.dart';
+import 'package:b4l_study_bible/ui/gallery_nav.dart';
 
 /// The bar's names before the redesign, still used by older tests.
 const _renamed = {'Read': 'Bible', 'Yours': 'You'};

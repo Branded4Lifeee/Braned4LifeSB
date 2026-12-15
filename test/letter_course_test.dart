@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/data/vocab.dart';
-import 'package:gecko_bible/settings.dart';
-import 'package:gecko_bible/study/letter_course.dart';
+import 'package:b4l_study_bible/data/vocab.dart';
+import 'package:b4l_study_bible/settings.dart';
+import 'package:b4l_study_bible/study/letter_course.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
 void main() {

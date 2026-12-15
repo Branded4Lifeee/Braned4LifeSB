@@ -79,7 +79,7 @@ class CarItem {
 
 /// Talks to android_kotlin/Playback.kt.
 class AndroidAudio implements AudioOut {
-  static const _channel = MethodChannel('gecko/audio');
+  static const _channel = MethodChannel('b4l/audio');
 
   @override
   Future<void> load(

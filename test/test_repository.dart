@@ -1,7 +1,7 @@
 import 'dart:io';
 
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/data/merge_writings.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/data/merge_writings.dart';
 import 'package:sqlite3/sqlite3.dart';
 
 /// Opens the real bundled database from a temporary copy.

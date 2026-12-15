@@ -42,7 +42,7 @@ export interface Env extends MailEnv, OAuthEnv {
   ANDROID_CERT_SHA256?: string;
 }
 
-export const ANDROID_PACKAGE = 'io.github.ghostkrampus.gecko_bible';
+export const ANDROID_PACKAGE = 'net.branded4life.studybible';
 
 /** The app's passkey origin: "android:apk-key-hash:" and the certificate's SHA-256 in base64url. */
 export function androidOrigin(sha256: string | undefined): string | null {

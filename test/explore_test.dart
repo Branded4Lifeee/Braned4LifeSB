@@ -2,13 +2,13 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/app_info_screen.dart';
-import 'package:gecko_bible/compare/parallels.dart';
-import 'package:gecko_bible/compare/parallels_screen.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/library/timeline_screen.dart';
-import 'package:gecko_bible/study/bible_map.dart';
-import 'package:gecko_bible/ui/backdrop.dart';
+import 'package:b4l_study_bible/app_info_screen.dart';
+import 'package:b4l_study_bible/compare/parallels.dart';
+import 'package:b4l_study_bible/compare/parallels_screen.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/library/timeline_screen.dart';
+import 'package:b4l_study_bible/study/bible_map.dart';
+import 'package:b4l_study_bible/ui/backdrop.dart';
 
 import 'test_repository.dart';
 

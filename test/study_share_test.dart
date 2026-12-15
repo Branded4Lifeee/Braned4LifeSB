@@ -4,17 +4,17 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/data/study_share.dart';
-import 'package:gecko_bible/data/user_data.dart';
-import 'package:gecko_bible/device/device.dart';
-import 'package:gecko_bible/lists/lists_screen.dart';
-import 'package:gecko_bible/marks_screen.dart';
-import 'package:gecko_bible/settings.dart';
-import 'package:gecko_bible/share/share_links.dart' show makeShare;
-import 'package:gecko_bible/study/share_study.dart';
-import 'package:gecko_bible/study/study_pdf.dart';
-import 'package:gecko_bible/ui/backdrop.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/data/study_share.dart';
+import 'package:b4l_study_bible/data/user_data.dart';
+import 'package:b4l_study_bible/device/device.dart';
+import 'package:b4l_study_bible/lists/lists_screen.dart';
+import 'package:b4l_study_bible/marks_screen.dart';
+import 'package:b4l_study_bible/settings.dart';
+import 'package:b4l_study_bible/share/share_links.dart' show makeShare;
+import 'package:b4l_study_bible/study/share_study.dart';
+import 'package:b4l_study_bible/study/study_pdf.dart';
+import 'package:b4l_study_bible/ui/backdrop.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqlite3/sqlite3.dart';
 
@@ -72,7 +72,7 @@ void main() {
 
     test('goes through a code, even in the middle of a message', () {
       final code = studyCode(repository, notes());
-      expect(code, startsWith('gecko-study:'));
+      expect(code, startsWith('b4l-study:'));
       expect(code.contains(RegExp(r'\s')), isFalse);
       final back = readStudy(
         repository,
@@ -113,7 +113,7 @@ void main() {
     test('leaves out places this version does not have', () {
       final code = repository.book(john).code;
       final text = jsonEncode({
-        'geckoStudy': 1,
+        'b4lStudy': 1,
         'kind': 'list',
         'title': 'From a newer app',
         'entries': [
@@ -129,7 +129,7 @@ void main() {
 
     test('a long title is cut and a blank one named', () {
       final long = jsonEncode({
-        'geckoStudy': 1,
+        'b4lStudy': 1,
         'kind': 'list',
         'title': 'x' * 500,
         'entries': <Object>[],
@@ -142,9 +142,9 @@ void main() {
     test('names its file safely', () {
       expect(
         studyFileName('My Study: John 3/16!'),
-        'gecko-study-my-study-john-3-16',
+        'b4l-study-my-study-john-3-16',
       );
-      expect(studyFileName('???'), 'gecko-study-notes');
+      expect(studyFileName('???'), 'b4l-study-notes');
     });
 
     test('reads as plain words with the verses written out', () {
@@ -338,9 +338,9 @@ void main() {
       });
       await tester.pumpAndSettle();
       expect(calls.last.method, 'shareFile');
-      expect((calls.last.arguments as Map)['name'], 'gecko-study-for-mom.json');
+      expect((calls.last.arguments as Map)['name'], 'b4l-study-for-mom.json');
       expect((calls.last.arguments as Map)['type'], 'application/json');
-      final sent = File('${folder.path}/share/gecko-study-for-mom.json');
+      final sent = File('${folder.path}/share/b4l-study-for-mom.json');
       expect(
         readStudy(repository, sent.readAsStringSync()).study.title,
         'For Mom',
@@ -354,7 +354,7 @@ void main() {
       // A branded4life.net link, never a gecko-study code.
       final text = (calls.last.arguments as Map)['text'] as String;
       expect(text, contains('https://branded4life.net/s/abcde12345'));
-      expect(text, isNot(contains('gecko-study:')));
+      expect(text, isNot(contains('b4l-study:')));
       final (kind, title, body) = made.single;
       expect((kind, title), ('list', 'For Mom'));
       expect(
@@ -398,9 +398,9 @@ void main() {
       });
       await tester.pumpAndSettle();
       expect(calls.last.method, 'shareFile');
-      expect((calls.last.arguments as Map)['name'], 'gecko-study-love.pdf');
+      expect((calls.last.arguments as Map)['name'], 'b4l-study-love.pdf');
       expect((calls.last.arguments as Map)['type'], 'application/pdf');
-      final pdf = File('${folder.path}/share/gecko-study-love.pdf');
+      final pdf = File('${folder.path}/share/b4l-study-love.pdf');
       expect(
         String.fromCharCodes(pdf.readAsBytesSync().sublist(0, 5)),
         '%PDF-',

@@ -6,7 +6,7 @@
 import 'dart:io';
 import 'dart:typed_data';
 
-import 'package:gecko_bible/connect/arc_data.dart';
+import 'package:b4l_study_bible/connect/arc_data.dart';
 
 void main(List<String> args) {
   final data = ArcData.parse(File(args[0]).readAsBytesSync());

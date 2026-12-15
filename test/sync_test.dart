@@ -3,13 +3,13 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/data/backup.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/data/user_data.dart';
-import 'package:gecko_bible/settings.dart';
-import 'package:gecko_bible/sync/sync_code.dart';
-import 'package:gecko_bible/sync/sync_merge.dart';
-import 'package:gecko_bible/sync/sync_service.dart';
+import 'package:b4l_study_bible/data/backup.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/data/user_data.dart';
+import 'package:b4l_study_bible/settings.dart';
+import 'package:b4l_study_bible/sync/sync_code.dart';
+import 'package:b4l_study_bible/sync/sync_merge.dart';
+import 'package:b4l_study_bible/sync/sync_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqlite3/sqlite3.dart';
 
@@ -175,7 +175,7 @@ void main() {
     test('keeps both notes when both devices changed one', () {
       BackupData note(String text) => readBackup(
         jsonEncode({
-          'geckoBible': 1,
+          'b4lBible': 1,
           'marks': [
             [43, 3, 16, null, false, text],
           ],
@@ -189,7 +189,7 @@ void main() {
     test('takes a deletion made on one side only', () {
       final one = readBackup(
         jsonEncode({
-          'geckoBible': 1,
+          'b4lBible': 1,
           'marks': [
             [43, 3, 16, 2, false, ''],
           ],

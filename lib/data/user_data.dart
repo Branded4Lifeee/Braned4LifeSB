@@ -400,7 +400,7 @@ class UserData extends ChangeNotifier {
   /// Everything here, as a map that [restore] can read back. The marks keep
   /// the shape that older versions read.
   Map<String, Object?> export() => {
-    'geckoBible': 1,
+    'b4lBible': 1,
     'marks': [
       for (final (passage, mark) in all())
         [
@@ -459,7 +459,7 @@ class UserData extends ChangeNotifier {
   /// kept.
   ({int marks, int lists}) restore(String text, {bool replace = false}) {
     final data = jsonDecode(text);
-    if (data is! Map || data['geckoBible'] != 1 || data['marks'] is! List) {
+    if (data is! Map || (data['b4lBible'] ?? data['geckoBible']) != 1 || data['marks'] is! List) {
       throw const FormatException('Not a Branded 4 Life backup');
     }
     // Everything is checked before anything is changed.

@@ -282,7 +282,7 @@ Map<String, Object> _dayCard(
 class HomeWidgets {
   HomeWidgets(this.repository, this.settings, {this.userData});
 
-  static const channel = MethodChannel('gecko/widgets');
+  static const channel = MethodChannel('b4l/widgets');
 
   final BibleRepository repository;
   final Settings settings;

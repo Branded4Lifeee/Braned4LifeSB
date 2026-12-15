@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/study/aramaic_screen.dart';
-import 'package:gecko_bible/study/greek_sound.dart';
-import 'package:gecko_bible/voice/original_speech.dart';
-import 'package:gecko_bible/voice/speech.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/study/aramaic_screen.dart';
+import 'package:b4l_study_bible/study/greek_sound.dart';
+import 'package:b4l_study_bible/voice/original_speech.dart';
+import 'package:b4l_study_bible/voice/speech.dart';
 
 import 'test_repository.dart';
 

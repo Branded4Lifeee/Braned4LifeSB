@@ -1,12 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/data/user_data.dart';
-import 'package:gecko_bible/memory/memory_screen.dart';
-import 'package:gecko_bible/settings.dart';
-import 'package:gecko_bible/study/mark_bar.dart';
-import 'package:gecko_bible/today/today_screen.dart';
-import 'package:gecko_bible/ui/backdrop.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/data/user_data.dart';
+import 'package:b4l_study_bible/memory/memory_screen.dart';
+import 'package:b4l_study_bible/settings.dart';
+import 'package:b4l_study_bible/study/mark_bar.dart';
+import 'package:b4l_study_bible/today/today_screen.dart';
+import 'package:b4l_study_bible/ui/backdrop.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqlite3/sqlite3.dart';
 

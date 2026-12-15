@@ -3,16 +3,16 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:gecko_bible/app.dart';
-import 'package:gecko_bible/data/backup.dart';
-import 'package:gecko_bible/data/bible_repository.dart';
-import 'package:gecko_bible/data/user_data.dart';
-import 'package:gecko_bible/device/device.dart';
-import 'package:gecko_bible/marks_screen.dart';
-import 'package:gecko_bible/plans_screen.dart';
-import 'package:gecko_bible/settings.dart';
-import 'package:gecko_bible/study/mark_bar.dart';
-import 'package:gecko_bible/ui/backdrop.dart';
+import 'package:b4l_study_bible/app.dart';
+import 'package:b4l_study_bible/data/backup.dart';
+import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/data/user_data.dart';
+import 'package:b4l_study_bible/device/device.dart';
+import 'package:b4l_study_bible/marks_screen.dart';
+import 'package:b4l_study_bible/plans_screen.dart';
+import 'package:b4l_study_bible/settings.dart';
+import 'package:b4l_study_bible/study/mark_bar.dart';
+import 'package:b4l_study_bible/ui/backdrop.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqlite3/sqlite3.dart';
 
@@ -98,7 +98,7 @@ void main() {
       settings.activePlan = 'nt';
       settings.setDayRead('john', 5, true);
       final text = jsonEncode({
-        'geckoBible': 1,
+        'b4lBible': 1,
         'marks': <Object>[],
         'plans': {
           'john': [1, 99, -1],
@@ -275,7 +275,7 @@ void main() {
       SharedPreferences.setMockInitialValues({'reminder': 450});
       final calls = phone(tester);
       await tester.pumpWidget(
-        GeckoBibleApp(
+        B4LStudyBibleApp(
           repository: repository,
           settings: await newSettings(),
           userData: newData(),

@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/GhostKrampus/Gecko-Bible/releases/latest/download/gecko-bible.apk"><img src="archive/website/site/img/button-download.svg" height="48" alt="Download for Android"></a>
+  <a href="https://github.com/GhostKrampus/releases/latest/download/branded-4-life.apk"><img src="archive/website/site/img/button-download.svg" height="48" alt="Download for Android"></a>
   &nbsp;
   <a href="https://branded4life.net/"><img src="archive/website/site/img/button-website.svg" height="48" alt="Visit the website"></a>
 </p>
@@ -180,7 +180,7 @@ Nineteen things are finished and waiting to be published. The [website](https://
 - **Booklet**: a study as half-size pages to print and fold
 - **57 reading plans**: every Gospel, the letters, the prophets, the books left out, and The Birth, Death and Resurrection of Jesus (Luke, a chapter a day)
 - **Send a plan**: share a reading plan as words, a file or a one-line code, and open one someone sent
-- **New name and icon**: the Branded 4 Life Study Bible, with a tree of life icon; it updates over Gecko Bible and keeps your notes
+- **New name and icon**: the Branded 4 Life Study Bible, with a tree of life icon
 - **Woodsy**: a rustic look in bark brown and birch cream, with a slab typeface; widgets and shared pictures follow it
 - **Reading focus**: a switch that shows just the words
 - **Atlas in motion**: the Bible's places appearing on a map, in the order they are first named
@@ -220,12 +220,12 @@ The rest are old writings that are not in any of these five Bibles. They are her
 
 For Android 7.0 or newer. About 85 MB. Not on the Google Play store.
 
-1. On your phone, tap [**Download Branded 4 Life**](https://github.com/GhostKrampus/Gecko-Bible/releases/latest/download/gecko-bible.apk).
+1. On your phone, tap [**Download Branded 4 Life**](https://github.com/GhostKrampus/releases/latest/download/branded-4-life.apk).
 2. Open the file when it finishes.
 3. If Android asks, allow installs from your browser.
 4. Open Branded 4 Life. A short tour shows you around.
 
-[What's new](CHANGELOG.md) &nbsp;&nbsp; [All versions](https://github.com/GhostKrampus/Gecko-Bible/releases)
+[What's new](CHANGELOG.md) &nbsp;&nbsp; [All versions](https://github.com/GhostKrampus/releases)
 
 ## Questions
 
@@ -268,7 +268,7 @@ No. Branded 4 Life Study Bible is for Android.
 <details>
 <summary><strong>I found a mistake. Where do I report it?</strong></summary>
 <br>
-<a href="https://github.com/GhostKrampus/Gecko-Bible/issues">Open an issue</a> and say which book and verse, or which screen.
+<a href="https://github.com/GhostKrampus/issues">Open an issue</a> and say which book and verse, or which screen.
 </details>
 
 ## Where the texts come from
