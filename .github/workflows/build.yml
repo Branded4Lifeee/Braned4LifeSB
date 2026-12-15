@@ -35,6 +35,16 @@ jobs:
           flutter-version: '3.50.1'
       # Generates the android/ folder; existing source files are kept.
       - run: flutter create --platforms=android --project-name b4l_study_bible --org io.github.ghostkrampus .
+      # Moves the generated app to the package net.branded4life.studybible.
+      - run: |
+          src=android/app/src/main/kotlin
+          mkdir -p "$src/net/branded4life/studybible"
+          mv "$src/io/github/ghostkrampus/b4l_study_bible/MainActivity.kt" "$src/net/branded4life/studybible/"
+          rm -rf "$src/io"
+          sed -i 's/^package .*/package net.branded4life.studybible/' "$src/net/branded4life/studybible/MainActivity.kt"
+          sed -i 's/io\.github\.ghostkrampus\.b4l_study_bible/net.branded4life.studybible/g' android/app/build.gradle.kts
+      - run: grep -q 'namespace = "net.branded4life.studybible"' android/app/build.gradle.kts
+      - run: grep -q 'applicationId = "net.branded4life.studybible"' android/app/build.gradle.kts
       - run: sed -i 's/android:label="b4l_study_bible"/android:label="Branded 4 Life"/' android/app/src/main/AndroidManifest.xml
       - run: grep -q 'android:label="Branded 4 Life"' android/app/src/main/AndroidManifest.xml
       # Lets read-aloud find the phone's voice and links open the browser.
