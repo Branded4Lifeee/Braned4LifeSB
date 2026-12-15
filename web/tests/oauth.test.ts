@@ -1,7 +1,7 @@
 // Sign in with Google: the code flow with PKCE, state and nonce, joining the
 // right account, the app's hand-off, and keeping one way in.
 import { afterEach, describe, expect, it, vi } from 'vitest';
-import { createHash } from 'node:crypto';
+import { createHash, createHmac } from 'node:crypto';
 import { account, type Env } from '../worker/account';
 import { fakeD1 } from './d1';
 
@@ -165,5 +165,37 @@ describe('sign in with Google', () => {
     const made = await s.call('POST', '/oauth/app', { code, verifier: secret, name: 'Ruth', adult: true, label: 'Android app' }, app);
     expect(made.body.token).toMatch(/^[A-Za-z0-9_-]{40,}$/);
     expect(made.r.headers.get('set-cookie')).toBeNull();
+  });
+});
+
+describe('sign in with Facebook', () => {
+  it('trades the code with PKCE and proof, and never joins an account by email alone', async () => {
+    const DB = fakeD1();
+    DB.raw.prepare("INSERT INTO users (id, name, colour, created, seen, email) VALUES ('u1', 'Ruth', 0, 0, 0, 'ruth@example.com')").run();
+    const env = { DB, FACEBOOK_APP_ID: 'fid', FACEBOOK_APP_SECRET: 'fsecret' } as unknown as Env;
+    const now = Date.UTC(2026, 11, 15);
+    const asked: URL[] = [];
+    vi.stubGlobal('fetch', async (input: RequestInfo | URL) => {
+      const u = new URL(String(input));
+      asked.push(u);
+      if (u.pathname === '/v26.0/oauth/access_token') {
+        return u.searchParams.get('code') === 'good' ? Response.json({ access_token: 'tok' }) : Response.json({ error: {} }, { status: 400 });
+      }
+      if (u.pathname === '/v26.0/me') return Response.json({ id: 'fb-1', name: 'Ruth Moab', email: 'ruth@example.com' });
+      throw new Error(`unexpected ${u}`);
+    });
+    const req = (method: string, path: string, body?: unknown) =>
+      account(new Request(`${ORIGIN}/StudyBible/api/account${path}`, { method, headers: { 'x-b4l': '1' }, body: body === undefined ? undefined : JSON.stringify(body) }), path.split('?')[0], env, now);
+    expect(((await (await req('GET', '/oauth')).json()) as any).providers).toEqual(['facebook']);
+    const start = (await (await req('POST', '/oauth/facebook/start', {})).json()) as { url: string };
+    const to = new URL(start.url);
+    expect(to.origin + to.pathname).toBe('https://www.facebook.com/v26.0/dialog/oauth');
+    expect(to.searchParams.get('scope')).toBe('public_profile,email');
+    const back = await req('GET', `/oauth/facebook/callback?state=${to.searchParams.get('state')}&code=good`);
+    // The same email as Ruth's account, but Facebook does not say it checked it: a new account is offered.
+    expect(new URL(back.headers.get('location')!).hash).toMatch(/^#finish=/);
+    const verifier = asked[0].searchParams.get('code_verifier')!;
+    expect(to.searchParams.get('code_challenge')).toBe(createHash('sha256').update(verifier).digest('base64url'));
+    expect(asked[1].searchParams.get('appsecret_proof')).toBe(createHmac('sha256', 'fsecret').update('tok').digest('hex'));
   });
 });
