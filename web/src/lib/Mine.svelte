@@ -25,7 +25,8 @@
   } from './user/store';
   import { BackupError, dayNumber } from './user/backup';
   import { status, askToKeep, saving } from './user/status.svelte';
-  import { readStudy, studyCode, entryName, StudyError, type Study } from './user/share';
+  import { readStudy, studyBody, entryName, StudyError, type Study } from './user/share';
+  import { makeShare, fetchShare, shareIdFrom } from './shares';
   import { addStudy, items as loadItems } from './user/store';
   import { autoFileName, autoFileSupported, chooseAutoFile, autoFileState, stopAutoFile } from './user/autofile.svelte';
 
@@ -78,7 +79,7 @@
     readingLists = await Promise.all(ls.map(async (l) => ({ ...l, items: await loadItems(l.id) })));
   }
 
-  // A study sent as a link (#gecko-study:...) opens here.
+  // A study sent as a link (/s/<id>, or an old #gecko-study:...) opens here.
   onMount(() => {
     if (incoming) {
       studyText = incoming;
@@ -90,9 +91,27 @@
     studyMessage = '';
     opening = null;
     try {
+      // A branded4life.net/s/ link: a list, notes or a plan opens here; a
+      // study to follow has its own page.
+      const id = shareIdFrom(studyText);
+      if (id) {
+        let shared;
+        try {
+          shared = await fetchShare(id);
+        } catch (e) {
+          studyMessage = e instanceof Error ? t(e.message) : t('Could not open the link. Check the connection and try again.');
+          return;
+        }
+        if (shared.kind !== 'list' && shared.kind !== 'notes' && shared.kind !== 'plan') {
+          location.assign(at(`shared/${id}`));
+          return;
+        }
+        opening = await readStudy(books, JSON.stringify(shared.body));
+        return;
+      }
       opening = await readStudy(books, studyText);
     } catch (e) {
-      studyMessage = e instanceof StudyError ? t('That is not a study code or file. Check it was copied whole.') : t('The study could not be read.');
+      studyMessage = e instanceof StudyError ? t('That is not a study link, code or file. Check it was copied whole.') : t('The study could not be read.');
     }
   }
 
@@ -112,16 +131,27 @@
   }
 
   async function share(study: Study) {
+    shareMessage = '';
+    let url: string;
     try {
-      const code = await studyCode(books, study);
-      const text = `${study.title}\n${t('Open it in the Branded 4 Life Study Bible:')} ${location.origin}${at('mine')}#${code}`;
+      // Every share is a branded4life.net/s/ link kept on the server.
+      url = (await makeShare(study.kind, study.title, studyBody(books, study))).url;
+    } catch (e) {
+      shareMessage = e instanceof Error ? e.message : t('Could not make the link. Check the connection and try again.');
+      return;
+    }
+    try {
+      const text = `${study.title}\n${t('Open it in the Branded 4 Life Study Bible:')} ${url}`;
       if (navigator.share) await navigator.share({ title: study.title, text });
       else {
         await navigator.clipboard.writeText(text);
         shareMessage = t('Copied “{name}”. Paste it in a message.', { name: study.title });
       }
-    } catch {
-      /* Cancelled. */
+    } catch (e) {
+      // Cancelled, or the browser would not share after waiting for the link.
+      if ((e as Error)?.name === 'AbortError') return;
+      await navigator.clipboard?.writeText(url).catch(() => {});
+      shareMessage = t('Copied “{name}”. Paste it in a message.', { name: study.title });
     }
   }
 
@@ -373,8 +403,8 @@
 
   <section aria-labelledby="study-title">
     <h2 id="study-title">{t('Open a study someone sent')}</h2>
-    <p class="quiet">{t('Paste a study code or file from the app or this site: a reading list, notes or a plan.')}</p>
-    <textarea bind:value={studyText} rows="2" placeholder="gecko-study:…" aria-label={t('Study code')}></textarea>
+    <p class="quiet">{t('Paste a branded4life.net link, or an older study code or file, from the app or this site: a reading list, notes or a plan.')}</p>
+    <textarea bind:value={studyText} rows="2" placeholder="https://branded4life.net/s/…" aria-label={t('Link or study code')}></textarea>
     <button class="primary" disabled={!studyText.trim()} onclick={look}>{t('Open')}</button>
     {#if opening}
       <div class="opening">

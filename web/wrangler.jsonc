@@ -88,6 +88,7 @@
       "/StudyBible/shared/*",
       "/StudyBible/studies/*",
       "/s/*",
+      "/.well-known/assetlinks.json",
       "/StudyBible/sitemap.xml",
       "/robots.txt",
       "/embed/verse",

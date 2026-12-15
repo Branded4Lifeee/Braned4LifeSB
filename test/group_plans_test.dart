@@ -14,15 +14,22 @@ void main() {
   });
 
   test('falls back to the day it was shared, or none', () {
-    final made = GroupPlan(
-      'John',
-      '',
-      10,
-      const [Passage(43, 1)],
-      made: DateTime(2026, 12, 3, 9).millisecondsSinceEpoch,
-    );
+    final made = GroupPlan('John', '', 10, const [
+      Passage(43, 1),
+    ], made: DateTime(2026, 12, 3, 9).millisecondsSinceEpoch);
     expect(made.dayOn(DateTime(2026, 12, 4)), 1);
     expect(const GroupPlan('x', '', 3, []).dayOn(DateTime.now()), isNull);
+  });
+
+  test('finds a group link in a message shared into the app', () {
+    expect(
+      groupIdInLink(
+        'Read with us! https://branded4life.net/StudyBible/group/abc123def456 see you',
+      ),
+      'abc123def456',
+    );
+    expect(groupIdInLink('https://branded4life.net/s/abcde12345'), isNull);
+    expect(groupIdInLink('John 3:16'), isNull);
   });
 
   test('lists the days missed', () {
