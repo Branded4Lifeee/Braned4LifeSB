@@ -1,3 +1,4 @@
+import 'account/account_service.dart';
 import 'together/together.dart';
 import 'share/share_links.dart';
 import 'study/share_study.dart' show offerStudy, openSharedLink;
@@ -66,6 +67,7 @@ class Shell extends StatefulWidget {
     this.radioDirectory,
     this.webPage,
     this.sync,
+    this.account,
     this.showTour = false,
   });
 
@@ -94,6 +96,9 @@ class Shell extends StatefulWidget {
   /// Sync between devices, unless a test stands in for it.
   final Sync? sync;
 
+  /// The optional account; made here when null.
+  final Account? account;
+
   /// Whether to walk a newcomer through the app.
   final bool showTour;
 
@@ -115,6 +120,10 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
   /// Sync between devices; it does nothing until it is turned on.
   late final sync =
       widget.sync ?? Sync(userData: widget.userData, settings: widget.settings);
+
+  /// The optional account; it asks nothing of the server until someone signs in.
+  late final account =
+      widget.account ?? Account(settings: widget.settings, sync: sync);
 
   /// Reading aloud carries on wherever the reader goes in the app.
   late final player = ReadingPlayer(
@@ -243,6 +252,7 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
       _sendCar();
       _lookForUpdate();
       sync.start();
+      account.load();
     });
   }
 
@@ -269,6 +279,7 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
     klove.dispose();
     radio?.dispose();
     player.dispose();
+    if (widget.account == null) account.dispose();
     if (widget.sync == null) sync.dispose();
     super.dispose();
   }
@@ -597,6 +608,7 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
               onTour: () => _enterStep(0),
               updates: widget.updates,
               sync: sync,
+              account: account,
             ),
           ),
         ],

@@ -246,6 +246,12 @@ class Settings extends ChangeNotifier {
   // listeners, so that keeping track of a sync does not start another.
 
   /// The sync code, or empty when sync is off.
+  /// The optional account's session (lib/account/). Kept only on this phone.
+  String get accountToken => _store.getString('account.token') ?? '';
+  set accountToken(String value) => value.isEmpty
+      ? _store.remove('account.token')
+      : _store.setString('account.token', value);
+
   String get syncCode => _store.getString('sync.code') ?? '';
   set syncCode(String value) => _store.setString('sync.code', value);
 

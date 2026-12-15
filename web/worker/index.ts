@@ -1,4 +1,3 @@
-import { APP_CERTS } from './app-cert';
 import { UK_COUNTRIES, isHeld, HELD_PATHS } from './region';
 import { isAppPage } from './routes';
 import { voice } from './voice';
@@ -7,7 +6,7 @@ import { sync, type Env as SyncEnv } from './sync';
 import { radio } from './radio';
 import { chapterPage, sitemap, robots } from './seo';
 import { embed, passage, today } from './verses';
-import { account } from './account';
+import { account, assetLinks } from './account';
 import { ROOM_ID } from './together';
 import { shares, sharePage } from './shares';
 
@@ -136,18 +135,3 @@ export default {
   },
 } satisfies ExportedHandler<Env>;
 
-/**
- * Lets Android open branded4life.net links (/s/…, group plans) straight in
- * the app (https://developer.android.com/training/app-links/verify-android-applinks).
- */
-function assetLinks(): Response {
-  const body = APP_CERTS.length
-    ? [
-        {
-          relation: ['delegate_permission/common.handle_all_urls'],
-          target: { namespace: 'android_app', package_name: 'io.github.ghostkrampus.gecko_bible', sha256_cert_fingerprints: APP_CERTS },
-        },
-      ]
-    : [];
-  return Response.json(body, { headers: { 'cache-control': 'public, max-age=3600' } });
-}
