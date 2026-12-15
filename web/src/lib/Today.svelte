@@ -27,6 +27,7 @@
     openPath,
     openMemory,
     openYours,
+    openTogether,
     held = [],
   }: {
     books: Book[];
@@ -41,6 +42,7 @@
     openPath: (id: string | null, step?: number | null) => void;
     openMemory: () => void;
     openYours: () => void;
+    openTogether: () => void;
     held?: string[];
   } = $props();
 
@@ -65,6 +67,10 @@
   let feast: FeastDay | null = $state(null);
   let practise = $state(0);
   let study: { id: string; next: number; under: string } | null = $state(null);
+
+  /** The verse of the day, the same one the verse box and the add-on show (data/daily.json). */
+  let verse: { ref: string; text: string; place: Place | null } | null = $state(null);
+  let sharedVerse = $state(false);
 
   const now = new Date();
   const greeting = $derived(now.getHours() < 12 ? t('Good morning') : now.getHours() < 18 ? t('Good afternoon') : t('Good evening'));
@@ -116,6 +122,15 @@
   }
 
   onMount(() => {
+    fetch(at('data/daily.json'))
+      .then((r) => (r.ok ? r.json() : null))
+      .then((d: [string, string, string, number, number][] | null) => {
+        const v = d?.length ? d[dayNumber % d.length] : null;
+        if (!v) return;
+        const b = books.find((x) => x.code === v[2]);
+        verse = { ref: v[0], text: v[1], place: b ? { book: b.id, chapter: v[3], verse: v[4] } : null };
+      })
+      .catch(() => {});
     lectionary()
       .then((lect) => {
         const a = appointment(lect, churchDay(lect, now.getFullYear(), now.getMonth() + 1, now.getDate()));
@@ -175,6 +190,22 @@
     void saving(setActive(plan.key).then(() => setDayRead(plan.key, day, true)));
   }
 
+  async function shareVerse() {
+    const v = verse;
+    if (!v) return;
+    const text = `“${v.text}” ${v.ref}`;
+    const url = `${location.origin}${at('')}`;
+    try {
+      if (navigator.share) await navigator.share({ text, url });
+      else {
+        await navigator.clipboard.writeText(`${text}\n${url}`);
+        sharedVerse = true;
+      }
+    } catch {}
+  }
+
+  const inGroup = $derived(following.some((k) => k.startsWith('own.g-')));
+
   async function startJohn() {
     const first = (await allPlans())[0];
     if (first) await saving(setActive(first.key));
@@ -182,27 +213,59 @@
 </script>
 
 <div class="today">
-  <section class="hero" class:ready>
-    {#if art}
-      <img class="art" src={at(`data/${art.image}`)} alt="" decoding="async" />
-    {/if}
-    <div class="fade" aria-hidden="true"></div>
-    <p class="hello">{greeting}</p>
-    <div class="words">
-      {#if today}
-        <h1>{t('Today:')}<br />{todayRuns.map((r) => r.label).join(', ')}</h1>
-        <p class="lede">{t('Day {n} of {all}', { n: today.day + 1, all: today.plan.days })}{todayMinutes ? `, ${t('about {n} min', { n: todayMinutes })}` : ''}. {today.plan.title}.</p>
-      {:else}
-        <h1>{t('Continue in')}<br />{bookName(last.book)} {last.chapter}</h1>
-        <p class="lede">{firstVerse}</p>
-      {/if}
-      {#if pictured && art}<p class="pictured">{t('Pictured: {title}', { title: art.title })}</p>{/if}
-      <div class="buttons">
-        <button class="primary" onclick={readToday}>{t('Read')}</button>
-        {#if today}<button class="plain" onclick={markDay}>{t('✓ Mark day read')}</button>{/if}
+  <p class="hello">{greeting}</p>
+  {#if verse}
+    {@const v = verse as { ref: string; text: string; place: Place | null }}
+    <section class="hero" class:ready aria-labelledby="vod-title">
+      {#if art}<img class="art" src={at(`data/${art.image}`)} alt="" decoding="async" />{/if}
+      <div class="fade" aria-hidden="true"></div>
+      <div class="words">
+        <h2 id="vod-title">{t('Verse of the day')}</h2>
+        <p class="vod" lang="en">{v.text}</p>
+        <div class="vod-foot">
+          <span>{v.ref}</span>
+          <span class="acts">
+            {#if v.place}<button class="soft" onclick={() => v.place && go(v.place)}>{t('Read in context')}</button>{/if}
+            <button class="soft round" onclick={shareVerse} aria-label={sharedVerse ? t('Copied') : t('Share the verse')}>
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" /></svg>
+            </button>
+          </span>
+        </div>
       </div>
-    </div>
+    </section>
+  {/if}
+
+  <section class="next" aria-labelledby="next-title">
+    {#if today}
+      <div class="next-top"><h2 id="next-title">{t('Today’s reading')}</h2><span>{t('Day {n} of {all}', { n: today.day + 1, all: today.plan.days })}</span></div>
+      <div class="next-main">
+        <div class="next-words">
+          <strong>{todayRuns.map((r) => r.label).join(', ')}</strong>
+          <span>{today.plan.title}{todayMinutes ? ` · ${t('about {n} min', { n: todayMinutes })}` : ''}</span>
+        </div>
+        <button class="primary" onclick={readToday}>{t('Read')}</button>
+      </div>
+      <div class="bar" aria-hidden="true"><div style="width: {Math.round(((today.day) / today.plan.days) * 100)}%"></div></div>
+      <button class="link mark" onclick={markDay}>{t('✓ Mark day read')}</button>
+    {:else}
+      <div class="next-top"><h2 id="next-title">{t('Continue reading')}</h2></div>
+      <div class="next-main">
+        <div class="next-words">
+          <strong>{bookName(last.book)} {last.chapter}</strong>
+          {#if firstVerse}<span class="first">{firstVerse}</span>{/if}
+        </div>
+        <button class="primary" onclick={readToday}>{t('Read')}</button>
+      </div>
+    {/if}
+    {#if pictured && art}<p class="pictured">{t('Pictured: {title}', { title: art.title })}</p>{/if}
   </section>
+
+  {#if inGroup}
+    <button class="group" onclick={openTogether}>
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="9" cy="8" r="3.2" /><circle cx="17" cy="9" r="2.5" /><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15 14.2c3 0 5.5 1.8 5.5 4.8" /></svg>
+      <span><strong>{t('Your group is reading')}</strong><small>{t('See who has read today')}</small></span>
+    </button>
+  {/if}
 
   <div class="rows">
     {#if today}
@@ -285,15 +348,30 @@
 
 <style>
   .today {
-    padding-bottom: 120px;
+    max-width: 720px;
+    margin: 0 auto;
+    padding: var(--space-4) var(--space-4) 130px;
+    box-sizing: border-box;
+  }
+  .hello {
+    margin: var(--space-2) var(--space-2) var(--space-3);
+    font-family: var(--ui-font);
+    font-size: 0.74rem;
+    font-weight: 600;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--muted);
   }
   .hero {
     position: relative;
-    min-height: clamp(380px, 66vh, 680px);
+    min-height: clamp(250px, 36vh, 380px);
     display: flex;
     flex-direction: column;
     justify-content: flex-end;
     overflow: hidden;
+    border-radius: 24px;
+    border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
+    background: var(--surface);
   }
   .art {
     position: absolute;
@@ -301,7 +379,7 @@
     width: 100%;
     height: 100%;
     object-fit: cover;
-    object-position: 50% 22%;
+    object-position: 50% 28%;
     opacity: 0;
     transform: scale(1.06);
     transition: opacity 900ms var(--ease-out), transform 2400ms var(--ease-out);
@@ -313,29 +391,11 @@
   .fade {
     position: absolute;
     inset: 0;
-    background:
-      linear-gradient(to bottom, color-mix(in srgb, var(--base) 75%, transparent), transparent 22%),
-      linear-gradient(to top, var(--base) 8%, color-mix(in srgb, var(--base) 80%, transparent) 40%, transparent 75%);
-  }
-  .hello {
-    position: absolute;
-    top: var(--space-4);
-    left: var(--space-5);
-    margin: 0;
-    font-family: var(--ui-font);
-    font-size: 0.74rem;
-    font-weight: 600;
-    letter-spacing: 0.22em;
-    text-transform: uppercase;
-    color: color-mix(in srgb, var(--text) 80%, transparent);
+    background: linear-gradient(to top, var(--base) 4%, color-mix(in srgb, var(--base) 70%, transparent) 50%, color-mix(in srgb, var(--base) 15%, transparent) 100%);
   }
   .words {
     position: relative;
-    max-width: 720px;
-    width: 100%;
-    margin: 0 auto;
-    padding: 0 var(--space-5) var(--space-4);
-    box-sizing: border-box;
+    padding: var(--space-5);
     animation: rise var(--dur-calm) var(--ease-out) both;
   }
   @keyframes rise {
@@ -344,36 +404,153 @@
       transform: translateY(16px);
     }
   }
-  h1 {
+  .words h2,
+  .next h2 {
+    margin: 0;
+    font-family: var(--ui-font);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--accent);
+  }
+  .vod {
+    margin: var(--space-2) 0 var(--space-3);
+    font-family: var(--reading-font);
+    font-weight: 300;
+    font-size: clamp(1.4rem, 5.4vw, 1.9rem);
+    line-height: 1.25;
+  }
+  .vod-foot {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-3);
+    color: color-mix(in srgb, var(--text) 80%, var(--muted));
+    font-size: 0.92rem;
+  }
+  .acts {
+    display: flex;
+    gap: var(--space-2);
+  }
+  .soft {
+    min-height: 40px;
+    padding: 0 var(--space-4);
+    border-radius: 999px;
+    border: none;
+    background: color-mix(in srgb, var(--text) 13%, transparent);
+    color: var(--text);
+    font: inherit;
+    font-size: 0.88rem;
+    font-weight: 600;
+    cursor: pointer;
+    backdrop-filter: blur(8px);
+  }
+  .soft.round {
+    width: 40px;
+    padding: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .soft svg,
+  .group svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .next {
+    margin-top: var(--space-4);
+    padding: var(--space-4) var(--space-5);
+    border-radius: 22px;
+    border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+    background: color-mix(in srgb, var(--surface) 85%, transparent);
+    display: grid;
+    gap: var(--space-3);
+  }
+  .next-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+  .next-main {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-4);
+  }
+  .next-words {
+    display: grid;
+    gap: 2px;
+    min-width: 0;
+  }
+  .next-words strong {
     font-family: var(--heading-font), serif;
     font-weight: 400;
-    font-size: clamp(2.2rem, 9vw, 3.2rem);
-    letter-spacing: -0.01em;
-    line-height: 1.05;
-    margin: 0 0 var(--space-3);
+    font-size: 1.6rem;
+    line-height: 1.15;
   }
-  .lede {
-    font-family: Spectral, serif;
-    font-size: 1.05rem;
-    line-height: 1.45;
-    margin: 0;
+  .next-words span {
+    color: var(--muted);
+    font-size: 0.92rem;
+  }
+  .next-words .first {
+    font-family: var(--reading-font);
     display: -webkit-box;
-    -webkit-line-clamp: 3;
-    line-clamp: 3;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
     -webkit-box-orient: vertical;
     overflow: hidden;
+  }
+  .bar {
+    height: 4px;
+    border-radius: 2px;
+    background: color-mix(in srgb, var(--text) 10%, transparent);
+  }
+  .bar div {
+    height: 100%;
+    min-width: 4px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, var(--glow), var(--accent));
+  }
+  .mark {
+    min-height: 36px !important;
+  }
+  .group {
+    display: flex;
+    align-items: center;
+    gap: var(--space-3);
+    width: 100%;
+    margin-top: var(--space-3);
+    padding: var(--space-3) var(--space-4);
+    border-radius: 18px;
+    border: 1px solid color-mix(in srgb, var(--glow) 35%, transparent);
+    background: color-mix(in srgb, var(--glow) 10%, transparent);
+    color: var(--text);
+    font: inherit;
+    text-align: left;
+    cursor: pointer;
+  }
+  .group span {
+    display: grid;
+  }
+  .group small {
+    color: var(--muted);
+    font-size: 0.86rem;
+  }
+  .group svg {
+    color: var(--accent);
+    flex: none;
   }
   .pictured {
     font-size: 0.8rem;
     color: var(--muted);
     margin: var(--space-1) 0 0;
-  }
-  .buttons {
-    display: flex;
-    flex-wrap: wrap;
-    gap: var(--space-3);
-    align-items: center;
-    margin-top: var(--space-4);
   }
   .primary {
     min-height: 50px;
@@ -391,7 +568,6 @@
   }
   .primary:hover { filter: brightness(1.06); }
   .primary:active { transform: scale(0.97); }
-  .plain,
   .link {
     min-height: 44px;
     padding: 0 var(--space-3);
@@ -408,9 +584,8 @@
     padding: 0;
   }
   .rows {
-    max-width: 680px;
-    margin: 0 auto;
-    padding: 0 var(--space-5);
+    margin-top: var(--space-2);
+    padding: 0 var(--space-2);
     display: grid;
   }
   .row,
@@ -460,11 +635,10 @@
     font-size: 0.95rem;
   }
   .for {
-    max-width: 680px;
-    margin: var(--space-6) auto 0;
+    margin-top: var(--space-5);
   }
   .for h2 {
-    margin: 0 var(--space-5) var(--space-3);
+    margin: 0 var(--space-2) var(--space-3);
     font-family: var(--ui-font);
     font-size: 0.74rem;
     font-weight: 600;
@@ -473,20 +647,14 @@
     color: var(--accent);
   }
   .cards {
-    display: flex;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
     gap: var(--space-3);
-    overflow-x: auto;
-    scroll-snap-type: x mandatory;
-    scroll-padding-inline: var(--space-5);
-    padding: 2px var(--space-5) var(--space-2);
-    scrollbar-width: none;
   }
   .cards::-webkit-scrollbar {
     display: none;
   }
   .card {
-    flex: 0 0 min(210px, 62vw);
-    scroll-snap-align: start;
     display: grid;
     align-content: start;
     gap: 4px;

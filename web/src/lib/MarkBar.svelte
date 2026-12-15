@@ -139,11 +139,7 @@
 <section class="bar" aria-label="Mark {title}">
   <header>
     <strong>{title}</strong>
-    <button class="close" onclick={() => { flush(); onclose(); }} aria-label={t('Close')}>×</button>
-  </header>
-  {#if ready}
-    <div class="row">
-      <button class="tool study" onclick={() => { flush(); onstudy(); }}><span aria-hidden="true">✦</span> {t('Study')}</button>
+    {#if ready}
       <div class="colours" role="group" aria-label={t('Highlight')}>
         {#each HIGHLIGHT_NAMES as name, i}
           <button
@@ -155,20 +151,30 @@
           ></button>
         {/each}
       </div>
-      <button class="tool" class:on={mark.bookmarked} aria-pressed={mark.bookmarked} onclick={() => store({ ...mark, bookmarked: !mark.bookmarked })}>
-        <span aria-hidden="true">{mark.bookmarked ? '★' : '☆'}</span> {t('Bookmark')}
+    {/if}
+    <button class="close" onclick={() => { flush(); onclose(); }} aria-label={t('Close')}>×</button>
+  </header>
+  {#if ready}
+    <div class="main">
+      <button class="big" class:on={noteOpen} aria-expanded={noteOpen} onclick={() => (noteOpen = !noteOpen)}>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z" /></svg>{t('Note')}
       </button>
-      <button class="tool" class:on={noteOpen} aria-expanded={noteOpen} onclick={() => (noteOpen = !noteOpen)}>
-        <span aria-hidden="true">✎</span> {t('Note')}
+      <button class="big" onclick={() => { flush(); onstudy(); }}>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M2 5c3-1.5 7-1.5 10 1 3-2.5 7-2.5 10-1v14c-3-1.5-7-1.5-10 1-3-2.5-7-2.5-10-1z" /></svg>{t('Study')}
       </button>
-      <button class="tool" class:on={learning} aria-pressed={learning} onclick={toggleLearn}>
-        <span aria-hidden="true">♡</span> {t('Learn')}
+      <button class="big" onclick={canShare ? share : copy}>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" /></svg>{canShare ? t('Share') : copied ? t('Copied') : t('Copy')}
       </button>
-      <button class="tool" class:on={panel === 'list'} aria-expanded={panel === 'list'} onclick={openLists}><span aria-hidden="true">≡</span> {t('List')}</button>
-      <button class="tool" class:on={panel === 'reflect'} aria-expanded={panel === 'reflect'} onclick={() => (panel = panel === 'reflect' ? null : 'reflect')}><span aria-hidden="true">✧</span> {t('Reflect')}</button>
-      <button class="tool" onclick={copy}><span aria-hidden="true">⧉</span> {copied ? 'Copied' : 'Copy'}</button>
-      <button class="tool" disabled={drawing} onclick={picture}><span aria-hidden="true">▣</span> {drawing ? 'Drawing…' : 'Picture'}</button>
-      {#if canShare}<button class="tool" onclick={share}><span aria-hidden="true">↗</span> {t('Share')}</button>{/if}
+      <button class="big" class:on={mark.bookmarked} aria-pressed={mark.bookmarked} onclick={() => store({ ...mark, bookmarked: !mark.bookmarked })}>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z" /></svg>{t('Bookmark')}
+      </button>
+    </div>
+    <div class="row">
+      <button class="tool" class:on={learning} aria-pressed={learning} onclick={toggleLearn}>{t('Learn')}</button>
+      <button class="tool" class:on={panel === 'list'} aria-expanded={panel === 'list'} onclick={openLists}>{t('List')}</button>
+      <button class="tool" class:on={panel === 'reflect'} aria-expanded={panel === 'reflect'} onclick={() => (panel = panel === 'reflect' ? null : 'reflect')}>{t('Reflect')}</button>
+      {#if canShare}<button class="tool" onclick={copy}>{copied ? t('Copied') : t('Copy')}</button>{/if}
+      <button class="tool" disabled={drawing} onclick={picture}>{drawing ? t('Drawing…') : t('Picture')}</button>
     </div>
     {#if panel === 'list'}
       <div class="panel">
@@ -250,8 +256,50 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: var(--space-2);
+  }
+  header .colours {
+    margin: 0 0 0 auto;
+  }
+  .main {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-2);
+    margin: var(--space-2) 0 var(--space-3);
+  }
+  .big {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 64px;
+    border: none;
+    border-radius: 16px;
+    background: color-mix(in srgb, var(--text) 7%, var(--surface));
+    color: var(--text);
+    font: inherit;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  .big svg {
+    fill: none;
+    stroke: var(--accent);
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+  .big.on {
+    background: color-mix(in srgb, var(--accent) 18%, var(--surface));
+    color: var(--accent);
+  }
+  .big.on svg {
+    fill: color-mix(in srgb, var(--accent) 30%, transparent);
   }
   header strong {
+    flex: 1;
+    min-width: 0;
     font-family: var(--heading-font), serif;
   }
   .close {
@@ -275,8 +323,8 @@
     margin-right: var(--space-2);
   }
   .dot {
-    width: 44px;
-    height: 44px;
+    width: 40px;
+    height: 40px;
     border-radius: 50%;
     border: 2px solid transparent;
     cursor: pointer;
@@ -296,7 +344,7 @@
   .h2 { background-color: rgb(66 165 245); }
   .h3 { background-color: rgb(236 64 122); }
   .tool {
-    min-height: 44px;
+    min-height: 40px;
     padding: 0 var(--space-3);
     border-radius: 999px;
     border: 1px solid var(--line);
@@ -305,12 +353,6 @@
     font: inherit;
     font-size: 0.9rem;
     cursor: pointer;
-  }
-  .tool.study {
-    background: var(--accent);
-    border-color: var(--accent);
-    color: var(--base);
-    font-weight: 600;
   }
   .tool.on {
     border-color: var(--accent);
