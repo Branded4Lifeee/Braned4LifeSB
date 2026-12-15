@@ -1,23 +1,23 @@
-// The new look, before everyone gets it: open the site once with ?look=new to
-// try it on this device, and ?look=old to go back. Kept in this browser only.
+// The new look is on for everyone. Opening the site once with ?look=old keeps
+// the old look on this device, and ?look=new brings the new one back.
 const KEY = 'b4l.look';
 
 function read(): boolean {
   try {
     const asked = new URLSearchParams(location.search).get('look');
-    if (asked === 'new') localStorage.setItem(KEY, 'new');
-    if (asked === 'old') localStorage.removeItem(KEY);
+    if (asked === 'old') localStorage.setItem(KEY, 'old');
+    if (asked === 'new') localStorage.removeItem(KEY);
     if (asked) {
       const url = new URL(location.href);
       url.searchParams.delete('look');
       history.replaceState(history.state, '', url);
     }
-    return localStorage.getItem(KEY) === 'new';
+    return localStorage.getItem(KEY) !== 'old';
   } catch {
-    return false;
+    return true;
   }
 }
 
-/** This device is trying the new look. */
+/** This device shows the new look. */
 export const newLook = read();
 if (newLook) document.documentElement.dataset.look = 'new';
