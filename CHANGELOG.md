@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.7.0 (2026-12-15)
+- Siege's brain: while Siege works, a glowing 3D brain of thousands of points turns above the conversation, with a web of neurons and pulses running between them. Every part has its own colour for its own job: violet for thinking, blue for reading, teal for searching, orange for the original words, gold for checking and ember for writing. Several parts glow at once, because Siege now does several lookups at the same time, and the names of the jobs running show under the brain. It flashes all over when an answer is finished, and stands still if your phone asks for less motion.
+- Siege works faster and goes deeper: the passage you ask about, its study notes, its cross-references and its original words are all looked up at the same time before Siege starts writing.
 ## 1.6.0 (2026-12-15)
 - Siege, the Bible teacher, as on the website: ask a question about the Bible and Siege answers with the verses it uses, each shown from the app's own Bible (tap one to read it in context). Open it from Ask Siege on Today, from the verse of the day, or from the Ask Siege button in any verse's bar, which starts with that verse. Go deeper asks for a longer answer.
 - Conversations: History lists your past conversations. Without an account they stay on your phone; signed in, they are kept in your account and open on the website and every phone where you sign in. Without an account you get 3 questions a day; signed in, 10.

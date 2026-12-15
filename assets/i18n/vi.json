@@ -662,5 +662,11 @@
  "{n} sermon plans left today": "Còn {n} lượt soạn bài giảng hôm nay",
  "Questions about the Bible, and sermon plans": "Câu hỏi về Kinh Thánh và dàn ý bài giảng",
  "Saved to sermon notes": "Đã lưu vào ghi chú bài giảng",
- "Sign in from You, Settings, Account and sync.": "Đăng nhập tại Bạn, Cài đặt, Tài khoản và đồng bộ."
+ "Sign in from You, Settings, Account and sync.": "Đăng nhập tại Bạn, Cài đặt, Tài khoản và đồng bộ.",
+ "brain|Thinking": "Đang suy nghĩ",
+ "brain|Reading": "Đang đọc",
+ "brain|Searching": "Đang tìm",
+ "brain|Original words": "Từ nguyên văn",
+ "brain|Checking": "Đang kiểm tra",
+ "brain|Writing": "Đang viết"
 }

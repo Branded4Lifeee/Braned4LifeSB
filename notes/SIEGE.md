@@ -46,3 +46,10 @@ The Website workflow loads it into a D1 database named `branded-4-life-bible-<fi
 - The 15 most recently used kept facts and the titles of the last 3 conversations go into the request note.
 - Conversations are saved to the account (`siege_conv` list, files at `siege/<user>/conv/<id>.json`, newest 100 kept) and pulled onto other devices; ones made before signing in are moved in.
 - Routes: `/api/siege/memory`, `/memory/<id>/keep|drop`, `/convs`, `/convs/<id>`. The account download includes Siege's data; deleting the account removes it.
+
+## Threads and the brain
+
+- `worker/siege/threads.ts`: before the model's first turn, `plan()` picks the lookups a question plainly needs (for each passage it names or the verse it was opened from: get_passage, study_notes, cross_references, original_words when words matter or going deeper; a search_bible for its key words) and `runThreads()` runs them side by side. Their results go to the model as a system note (`researchNote`). Every lookup the model asks for in one turn also runs through `runThreads`, so they run at the same time too. Sermons always get the deep set first.
+- Each thread sends `thread` events (`id`, `state` start|end, `text`, `values`); the page keeps the running ones (`siege.threads`, `sermonPlan.threads`; app `Siege.threads`, `planThreads`).
+- The brain: `web/src/lib/siege/brain.ts` (shape, regions, colours, `stageOf`), `brainGL.ts` (WebGL renderer: points, neurons, links, pulses; quality high/medium/low from the device, drops a level when frames run slow; stops off screen or in a hidden tab; still for reduced motion), `Brain.svelte`. App: `lib/siege/siege_brain.dart` (same generator and colours, drawn with drawRawAtlas; still when the phone asks for less motion, which tests use so pages settle).
+- Each part has its own colour: frontal violet (thinking), occipital blue (reading), right temporal teal (searching), left temporal orange (original words), parietal gold (checking), cerebellum and stem ember (writing). While Siege works every part glows a little, the parts of running threads burn bright, and random parts flare as other threads run.

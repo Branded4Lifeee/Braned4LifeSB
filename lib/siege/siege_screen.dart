@@ -2,6 +2,8 @@
 /// opening the real text from the app's own Bible.
 library;
 
+import 'dart:async';
+
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
@@ -10,6 +12,7 @@ import '../i18n/i18n.dart';
 import '../study/sermons_screen.dart';
 import '../ui/urgent_help.dart';
 import 'siege_answer.dart';
+import 'siege_brain.dart';
 import 'siege_service.dart';
 
 /// Opens Siege over whatever is on screen.
@@ -168,10 +171,15 @@ class _SiegeScreenState extends State<SiegeScreen> {
   final _scroll = ScrollController();
   late final bible = SiegeBible(widget.repository);
 
+  /// The brain glows all over for a moment when an answer is finished.
+  bool _flash = false;
+  Timer? _flashTimer;
+
   Siege get siege => widget.siege;
 
   @override
   void dispose() {
+    _flashTimer?.cancel();
     _input.dispose();
     _scroll.dispose();
     super.dispose();
@@ -192,6 +200,13 @@ class _SiegeScreenState extends State<SiegeScreen> {
     _toEnd();
     await going;
     _toEnd();
+    if (mounted && siege.error == null) {
+      setState(() => _flash = true);
+      _flashTimer?.cancel();
+      _flashTimer = Timer(const Duration(milliseconds: 1400), () {
+        if (mounted) setState(() => _flash = false);
+      });
+    }
   }
 
   void _toEnd() => WidgetsBinding.instance.addPostFrameCallback((_) {
@@ -297,6 +312,19 @@ class _SiegeScreenState extends State<SiegeScreen> {
           ),
           body: Column(
             children: [
+              SiegeBrain(
+                stage: siege.busy
+                    ? brainStageOf(siege.status?.text, writing: siege.partial.isNotEmpty)
+                    : _flash
+                    ? BrainStage.done
+                    : BrainStage.idle,
+                also: [for (final x in siege.threads) brainStageOf(x.text)],
+                size: c == null || (siege.busy && siege.partial.isEmpty)
+                    ? BrainSize.large
+                    : siege.busy
+                    ? BrainSize.medium
+                    : BrainSize.small,
+              ),
               Expanded(
                 child: ListView(
                   controller: _scroll,
@@ -786,6 +814,14 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
                     : () => siege.planSermon(topic: _topic.text, passage: _passage.text, audience: audience, minutes: minutes.round(), richer: richer),
                 child: Text(siege.planning ? t('Planning…') : t('Plan the sermon')),
               ),
+              if (siege.planning) ...[
+                const SizedBox(height: 12),
+                SiegeBrain(
+                  stage: brainStageOf(siege.planStatus?.text),
+                  also: [for (final x in siege.planThreads) brainStageOf(x.text)],
+                  size: BrainSize.medium,
+                ),
+              ],
               if (siege.planning)
                 Padding(
                   padding: const EdgeInsets.only(top: 12),

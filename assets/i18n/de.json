@@ -662,5 +662,11 @@
  "{n} sermon plans left today": "Heute noch {n} Predigtpläne",
  "Questions about the Bible, and sermon plans": "Fragen zur Bibel und Predigtpläne",
  "Saved to sermon notes": "In Predigtnotizen gespeichert",
- "Sign in from You, Settings, Account and sync.": "Melde dich unter Du, Einstellungen, Konto und Synchronisierung an."
+ "Sign in from You, Settings, Account and sync.": "Melde dich unter Du, Einstellungen, Konto und Synchronisierung an.",
+ "brain|Thinking": "Denkt nach",
+ "brain|Reading": "Liest",
+ "brain|Searching": "Sucht",
+ "brain|Original words": "Ursprüngliche Wörter",
+ "brain|Checking": "Prüft",
+ "brain|Writing": "Schreibt"
 }
