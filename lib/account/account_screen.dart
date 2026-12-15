@@ -17,6 +17,10 @@ class AccountScreen extends StatefulWidget {
 
   final Account account;
 
+  /// How many Account pages are open, so a return from signing in with
+  /// another site opens one only when none is.
+  static int showing = 0;
+
   @override
   State<AccountScreen> createState() => _AccountScreenState();
 }
@@ -82,6 +86,7 @@ class _AccountScreenState extends State<AccountScreen> {
   bool _adult = false;
   String? _error;
   String? _note;
+  String? _given;
 
   Account get account => widget.account;
 
@@ -92,10 +97,13 @@ class _AccountScreenState extends State<AccountScreen> {
       account.load();
     }
     account.loadEmailReady();
+    account.loadSites();
+    AccountScreen.showing++;
   }
 
   @override
   void dispose() {
+    AccountScreen.showing--;
     _name.dispose();
     _email.dispose();
     _emailCode.dispose();
@@ -398,7 +406,23 @@ class _AccountScreenState extends State<AccountScreen> {
     const SizedBox(height: 20),
     if (account.status == AccountStatus.unavailable)
       Text(t('Accounts are not ready yet.'))
-    else if (_emailStep != _EmailStep.none)
+    else if (account.pendingName != null) ...[
+      Text(t('Almost there. Choose the name others see.')),
+      const SizedBox(height: 8),
+      ..._nameFields(),
+      Wrap(
+        spacing: 8,
+        children: [
+          FilledButton(
+            onPressed: account.busy || !_adult || _name.text.trim().length < 2
+                ? null
+                : () => _run(() => account.finishWithSite(_name.text)),
+            child: Text(t('Create the account')),
+          ),
+          TextButton(onPressed: account.cancelFinish, child: Text(t('Cancel'))),
+        ],
+      ),
+    ] else if (_emailStep != _EmailStep.none)
       ..._emailForm(signingIn: true)
     else if (_creating) ...[
       ..._nameFields(),
@@ -428,6 +452,17 @@ class _AccountScreenState extends State<AccountScreen> {
         style: theme.textTheme.bodySmall,
       ),
     ] else ...[
+      for (final site in account.sites) ...[
+        FilledButton.tonal(
+          onPressed: account.busy
+              ? null
+              : () => _run(() => account.signInWith(site)),
+          child: Text(
+            fill(t('Continue with {site}'), {'site': siteNames[site] ?? site}),
+          ),
+        ),
+        const SizedBox(height: 8),
+      ],
       FilledButton(
         onPressed: account.busy ? null : () => setState(() => _creating = true),
         child: Text(t('Create an account')),
@@ -554,7 +589,7 @@ class _AccountScreenState extends State<AccountScreen> {
         leading: const Icon(Icons.key),
         title: '${t('Passkey')} · ${k.label}',
         under: fill(t('Last used {when}'), {'when': _date(k.used)}),
-        trailing: info.passkeys.length > 1 || info.email != null
+        trailing: info.waysIn > 1
             ? TextButton(
                 onPressed: account.busy
                     ? null
@@ -568,11 +603,29 @@ class _AccountScreenState extends State<AccountScreen> {
         leading: const Icon(Icons.mail_outline),
         title: email,
         under: t('Email code, for when your passkey is not with you'),
-        trailing: info.passkeys.isNotEmpty
+        trailing: info.waysIn > 1
             ? TextButton(
                 onPressed: account.busy
                     ? null
                     : () => _run(account.removeEmail),
+                child: Text(t('Remove')),
+              )
+            : const SizedBox.shrink(),
+      ),
+    for (final o in info.sites)
+      GalleryRow(
+        leading: CircleAvatar(
+          radius: 12,
+          child: Text((siteNames[o.provider] ?? o.provider).characters.first),
+        ),
+        title: [siteNames[o.provider] ?? o.provider, ?o.email].join(' · '),
+        under: fill(t('Last used {when}'), {'when': _date(o.used)}),
+        trailing: info.waysIn > 1
+            ? TextButton(
+                onPressed: account.busy
+                    ? null
+                    : () =>
+                          _run(() => account.removeSite(o.provider, o.subject)),
                 child: Text(t('Remove')),
               )
             : const SizedBox.shrink(),
@@ -597,6 +650,16 @@ class _AccountScreenState extends State<AccountScreen> {
                   : () => setState(() => _emailStep = _EmailStep.address),
               child: Text(t('Add an email')),
             ),
+          for (final site in account.sites)
+            if (!info.sites.any((o) => o.provider == site))
+              OutlinedButton(
+                onPressed: account.busy
+                    ? null
+                    : () => _run(() => account.signInWith(site, link: true)),
+                child: Text(
+                  fill(t('Add {site}'), {'site': siteNames[site] ?? site}),
+                ),
+              ),
         ],
       ),
       Text(
@@ -656,6 +719,11 @@ class _AccountScreenState extends State<AccountScreen> {
       builder: (context, _) {
         final theme = Theme.of(context);
         final info = account.info;
+        // A new account after another site: start from the name it gave.
+        if (account.pendingName case final given? when given != _given) {
+          _given = given;
+          _name.text = given;
+        }
         return ListView(
           padding: const EdgeInsets.fromLTRB(20, 12, 20, 32),
           children: [
@@ -666,6 +734,10 @@ class _AccountScreenState extends State<AccountScreen> {
             if (account.busy) ...[
               const SizedBox(height: 16),
               const LinearProgressIndicator(),
+            ],
+            if (account.returnError case final error?) ...[
+              const SizedBox(height: 16),
+              Text(t(error), style: TextStyle(color: theme.colorScheme.error)),
             ],
             if (_error case final error?) ...[
               const SizedBox(height: 16),

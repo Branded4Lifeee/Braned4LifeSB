@@ -532,5 +532,12 @@
  "Saving…": "Guardando…",
  "notes on this device": "notas en este dispositivo",
  "notes saved": "notas guardadas",
- "{n} notes were changed on two devices before they synced. Both versions are kept, one under the other, so you can tidy them.": "{n} notas se cambiaron en dos dispositivos antes de sincronizarse. Se conservan ambas versiones, una debajo de la otra, para que las ordenes."
+ "{n} notes were changed on two devices before they synced. Both versions are kept, one under the other, so you can tidy them.": "{n} notas se cambiaron en dos dispositivos antes de sincronizarse. Se conservan ambas versiones, una debajo de la otra, para que las ordenes.",
+ "Add {site}": "Añadir {site}",
+ "Almost there. Choose the name others see.": "Ya casi. Elige el nombre que verán los demás.",
+ "Continue with {site}": "Continuar con {site}",
+ "Signing in did not work. Try again.": "No se pudo iniciar sesión. Inténtalo de nuevo.",
+ "Signing in was cancelled.": "Se canceló el inicio de sesión.",
+ "That account is already used to sign in to another account here.": "Esa cuenta ya se usa para iniciar sesión en otra cuenta aquí.",
+ "That way of signing in is not ready yet.": "Esa forma de iniciar sesión aún no está lista."
 }
