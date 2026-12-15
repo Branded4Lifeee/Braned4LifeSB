@@ -270,6 +270,23 @@
     packed = await packKept(books);
     packing = false;
   }
+
+  // You: four tabs instead of one long list. The last one picked stays picked.
+  type Tab = 'notes' | 'plans' | 'prayer' | 'studies';
+  let tab: Tab = $state((() => {
+    try {
+      const k = sessionStorage.getItem('b4l.youTab');
+      return k === 'plans' || k === 'prayer' || k === 'studies' ? k : 'notes';
+    } catch {
+      return 'notes';
+    }
+  })());
+  function pickTab(k: Tab) {
+    tab = k;
+    try {
+      sessionStorage.setItem('b4l.youTab', k);
+    } catch {}
+  }
 </script>
 
 {#snippet accountCard()}
@@ -292,7 +309,7 @@
   </button>
 {/snippet}
 
-<div class="mine">
+<div class="mine" class:settings={part === 'settings'}>
   {#if part === 'settings' && sub === 'account'}
     <button class="back" onclick={() => openSettings?.(null)}>
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{t('Settings')}
@@ -301,7 +318,7 @@
     <AccountPanel joinCode={syncCode} />
   {:else if part === 'settings'}
     <button class="back" onclick={() => openView?.('mine')}>
-      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{t('Yours')}
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{t('You')}
     </button>
     <h1>{t('Settings')}</h1>
 
@@ -473,7 +490,7 @@
   {/if}
   {:else}
     <div class="head">
-      <h1>{t('Yours')}</h1>
+      <h1>{t('You')}</h1>
       <button class="gear" onclick={() => openView?.('settings')} aria-label={t('Settings')}>
         <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" /></svg>
       </button>
@@ -487,19 +504,30 @@
       <div><b>{marks.filter((m) => m.highlight !== null).length}</b><span>{t('highlights')}</span></div>
     </div>
 
-    <nav class="more" aria-label={t('Your study')}>
-      {#if openPlans}<button onclick={openPlans}><strong>{t('Reading plans')}</strong><span>{t('The plans you follow, and your own')}</span></button>{/if}
-      {#if openPaths}<button onclick={openPaths}><strong>{t('Study paths')}</strong><span>{t('Your progress and answers')}</span></button>{/if}
-      {#if openMemory}<button onclick={openMemory}><strong>{t('Learn by heart')}</strong><span>{t('Verses you are learning, and practice')}</span></button>{/if}
-      {#if openView}
+    <div class="tabs" role="tablist" aria-label={t('Yours')}>
+      {#each [['notes', msg('Notes')], ['plans', msg('Plans')], ['prayer', msg('Prayer')], ['studies', msg('Studies')]] as [k, label]}
+        <button role="tab" class:on={tab === k} aria-selected={tab === k} onclick={() => pickTab(k as Tab)}>{t(label)}</button>
+      {/each}
+    </div>
+
+    {#if tab === 'plans'}
+      <nav class="more" aria-label={t('Plans')}>
+        {#if openPlans}<button onclick={openPlans}><strong>{t('Reading plans')}</strong><span>{t('The plans you follow, and your own')}</span></button>{/if}
+        {#if openPaths}<button onclick={openPaths}><strong>{t('Study paths')}</strong><span>{t('Your progress and answers')}</span></button>{/if}
+        {#if openMemory}<button onclick={openMemory}><strong>{t('Learn by heart')}</strong><span>{t('Verses you are learning, and practice')}</span></button>{/if}
+      </nav>
+    {:else if tab === 'prayer' && openView}
+      <nav class="more" aria-label={t('Prayer')}>
         <button onclick={() => openView('journal')}><strong>{t('Prayer journal')}</strong><span>{t('What you pray for, with verses and answered days')}</span></button>
         <button onclick={() => openView('sermons')}><strong>{t('Sermon notes')}</strong><span>{t('Notes for a sermon or study, with verses opened out')}</span></button>
+      </nav>
+    {:else if tab === 'studies' && openView}
+      <nav class="more" aria-label={t('Studies')}>
         <button onclick={() => openView('studies')}><strong>{t('Your studies')}</strong><span>{t('Turn your notes or a theme into a study to share')}</span></button>
         <button onclick={() => openView('recap')}><strong>{t('Your year')}</strong><span>{t('What you read, learned and wrote this year')}</span></button>
         <button onclick={() => openView('notebook')}><strong>{t('Your notes as a book')}</strong><span>{t('Highlights and notes to read, print or save as a PDF')}</span></button>
-      {/if}
-    </nav>
-
+      </nav>
+    {:else}
   {#if readingLists.length}
     <section aria-labelledby="lists-title">
       <h2 id="lists-title">{t('Reading lists')}</h2>
@@ -554,7 +582,7 @@
       </ul>
     {/if}
   </section>
-
+    {/if}
 
     {#if status.state === 'failed'}
       <button class="kept warn" onclick={() => openView?.('settings')}>
@@ -955,6 +983,40 @@
   .more span {
     color: var(--muted);
     font-size: 0.95rem;
+  }
+  /* Settings come in short groups, each in its own card. */
+  .mine.settings section {
+    margin-top: var(--space-4);
+    padding: var(--space-4);
+    border-radius: 20px;
+    border: 1px solid color-mix(in srgb, var(--line) 80%, transparent);
+    background: color-mix(in srgb, var(--surface) 70%, transparent);
+  }
+  .tabs {
+    display: flex;
+    gap: 4px;
+    margin: var(--space-5) 0 var(--space-4);
+    padding: 4px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: color-mix(in srgb, var(--surface) 70%, transparent);
+  }
+  .tabs button {
+    flex: 1;
+    min-height: 40px;
+    border: none;
+    border-radius: 999px;
+    background: none;
+    color: var(--muted);
+    font: inherit;
+    font-size: 0.92rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color var(--dur-quick), color var(--dur-quick);
+  }
+  .tabs button.on {
+    background: var(--accent);
+    color: var(--base);
   }
   .profile {
     position: relative;
