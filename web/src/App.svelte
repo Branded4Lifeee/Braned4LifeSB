@@ -47,10 +47,10 @@
   const syncCode = sent.startsWith('sync=') ? sent.slice(5) : '';
   if (incoming) history.replaceState(null, '', at('settings'));
   if (syncCode) history.replaceState(null, '', at('settings/account'));
-  type View = 'today' | 'read' | 'search' | 'mine' | 'plans' | 'guide' | 'prayer' | 'feasts' | 'light' | 'paths' | 'memory' | 'connections' | 'glance' | 'maps' | 'timeline' | 'charts' | 'about' | 'privacy' | 'terms' | 'study' | 'kinds' | 'compare' | 'retold' | 'variants' | 'quotes' | 'guides' | 'topics' | 'dictionary' | 'articles' | 'connect' | 'learn' | 'aramaic' | 'library' | 'shelf' | 'stories' | 'prayerbook' | 'group' | 'sermons' | 'journal' | 'recap' | 'notebook' | 'radio' | 'shared' | 'explore' | 'settings' | 'packs' | 'studies';
+  type View = 'today' | 'read' | 'search' | 'mine' | 'plans' | 'guide' | 'prayer' | 'feasts' | 'light' | 'paths' | 'memory' | 'connections' | 'glance' | 'maps' | 'timeline' | 'charts' | 'about' | 'privacy' | 'terms' | 'study' | 'kinds' | 'compare' | 'retold' | 'variants' | 'quotes' | 'guides' | 'topics' | 'dictionary' | 'articles' | 'connect' | 'learn' | 'aramaic' | 'library' | 'shelf' | 'stories' | 'prayerbook' | 'group' | 'sermons' | 'journal' | 'recap' | 'notebook' | 'radio' | 'shared' | 'explore' | 'settings' | 'packs' | 'studies' | 'together';
   function viewAt(path: string): View {
     const p = local(path);
-    for (const v of ['read', 'search', 'mine', 'plans', 'guide', 'prayer', 'feasts', 'light', 'paths', 'memory', 'connections', 'glance', 'maps', 'timeline', 'charts', 'about', 'privacy', 'terms', 'study', 'kinds', 'compare', 'retold', 'variants', 'quotes', 'guides', 'topics', 'dictionary', 'articles', 'connect', 'learn', 'aramaic', 'library', 'shelf', 'stories', 'prayerbook', 'group', 'sermons', 'journal', 'recap', 'notebook', 'radio', 'shared', 'explore', 'settings', 'packs', 'studies'] as const) if (p === `/${v}` || p.startsWith(`/${v}/`)) return v;
+    for (const v of ['read', 'search', 'mine', 'plans', 'guide', 'prayer', 'feasts', 'light', 'paths', 'memory', 'connections', 'glance', 'maps', 'timeline', 'charts', 'about', 'privacy', 'terms', 'study', 'kinds', 'compare', 'retold', 'variants', 'quotes', 'guides', 'topics', 'dictionary', 'articles', 'connect', 'learn', 'aramaic', 'library', 'shelf', 'stories', 'prayerbook', 'group', 'sermons', 'journal', 'recap', 'notebook', 'radio', 'shared', 'explore', 'settings', 'packs', 'studies', 'together'] as const) if (p === `/${v}` || p.startsWith(`/${v}/`)) return v;
     return 'today';
   }
   const planAt = (path: string) => /^\/plans\/([^/]+)/.exec(local(path))?.[1] ?? null;
@@ -80,7 +80,7 @@
     else swap();
     history.pushState(null, '', at(key ? `${v}/${encodeURIComponent(key)}` : v));
   }
-  const TITLES: Record<View, string> = { today: msg('Today'), read: '', search: msg('Search'), mine: msg('Yours'), plans: msg('Reading plans'), guide: msg('How are you?'), prayer: msg('Daily prayer'), feasts: msg('Feasts and seasons'), light: msg('Daily Light'), paths: msg('Study paths'), memory: msg('Learn by heart'), connections: msg('Every connection'), glance: msg('Your Bible at a glance'), maps: msg('Maps'), timeline: msg('Timeline'), charts: msg('Charts and family trees'), about: msg('Sources and credits'), privacy: msg('Privacy'), terms: msg('Terms of use'), study: msg('Study'), kinds: msg('Browse by kind'), compare: msg('Side by side'), retold: msg('Told again'), variants: msg('Where the copies differ'), quotes: msg('The Old Testament in the New'), guides: msg('Book guides'), topics: msg('Topics'), dictionary: msg('Dictionary'), articles: msg('Themes and people'), connect: msg('Connections'), learn: msg('Learn Hebrew and Greek'), aramaic: msg('Aramaic'), library: msg('Library'), shelf: msg('Your bookshelf'), stories: msg('Story books'), prayerbook: msg('Prayer book'), group: msg('Reading plan'), sermons: msg('Sermon notes'), journal: msg('Prayer journal'), recap: msg('Your year'), notebook: msg('Your notes as a book'), radio: msg('Christian radio'), shared: msg('Shared with you'), explore: msg('Explore'), settings: msg('Settings'), packs: msg('Study packs'), studies: msg('Your studies') };
+  const TITLES: Record<View, string> = { today: msg('Today'), read: '', search: msg('Search'), mine: msg('You'), plans: msg('Reading plans'), guide: msg('How are you?'), prayer: msg('Daily prayer'), feasts: msg('Feasts and seasons'), light: msg('Daily Light'), paths: msg('Study paths'), memory: msg('Learn by heart'), connections: msg('Every connection'), glance: msg('Your Bible at a glance'), maps: msg('Maps'), timeline: msg('Timeline'), charts: msg('Charts and family trees'), about: msg('Sources and credits'), privacy: msg('Privacy'), terms: msg('Terms of use'), study: msg('Study'), kinds: msg('Browse by kind'), compare: msg('Side by side'), retold: msg('Told again'), variants: msg('Where the copies differ'), quotes: msg('The Old Testament in the New'), guides: msg('Book guides'), topics: msg('Topics'), dictionary: msg('Dictionary'), articles: msg('Themes and people'), connect: msg('Connections'), learn: msg('Learn Hebrew and Greek'), aramaic: msg('Aramaic'), library: msg('Library'), shelf: msg('Your bookshelf'), stories: msg('Story books'), prayerbook: msg('Prayer book'), group: msg('Reading plan'), sermons: msg('Sermon notes'), journal: msg('Prayer journal'), recap: msg('Your year'), notebook: msg('Your notes as a book'), radio: msg('Christian radio'), shared: msg('Shared with you'), explore: msg('Explore'), settings: msg('Settings'), packs: msg('Study packs'), studies: msg('Your studies'), together: msg('Together') };
   const addressOf = (v: View) => (v === 'read' ? href(place, books) : v === 'today' ? at('') : at(v));
 
   // A copy of everything once a day, kept in the browser (see Yours).
@@ -249,6 +249,8 @@
   {:else if books.length}
     {#if view === 'mine' || view === 'settings'}
       <Mine part={view === 'settings' ? 'settings' : 'yours'} sub={view === 'settings' ? subKey : null} openSettings={(k) => openSub('settings', k)} {books} go={(p) => go(p, 'pick')} {incoming} {syncCode} openMemory={() => show('memory')} openPaths={() => openPath(null)} openPlans={() => openPlan(null)} openView={(v) => (v === 'studies' ? openSub('studies', null) : show(v))} />
+    {:else if view === 'together'}
+      {#await import('./lib/Together.svelte') then { default: Together }}<Together read={() => show('read')} openPlan={(k) => openPlan(k)} openStudy={(id) => openSub('studies', id)} />{/await}
     {:else if view === 'explore' || view === 'study'}
       <Explore {country} {held} opened={view === 'study' ? 'study' : subKey} onopen={(k) => openSub('explore', k)} open={(v, k) => (v === 'paths' ? openPath(null) : v === 'plans' ? openPlan(null) : k ? openSub(v as View, k) : show(v as View))} />
     {:else if view === 'today'}
@@ -265,6 +267,7 @@
         openPath={(id, step) => openPath(id, step ?? null)}
         openMemory={() => show('memory')}
         openYours={() => show('mine')}
+        openTogether={() => show('together')}
         {held}
       />
     {:else if view === 'prayer'}
@@ -358,17 +361,21 @@
 
 <div class="dock-fade" aria-hidden="true"></div>
 <nav class="dock" aria-label={tr('Sections')}>
+  <a class="home" href={at('')} onclick={(e) => { e.preventDefault(); show('today'); }} aria-hidden="true" tabindex="-1"><img src={at('brand/mark.webp')} alt="" width="34" height="34" /><span>Branded 4 Life</span></a>
   <button class:on={view === 'today'} aria-current={view === 'today' ? 'page' : undefined} onclick={() => show('today')}>
-    <span class="icos" aria-hidden="true"><img class="ico" src={at('brand/nav/today.png')} alt="" width="28" height="28" /><img class="ico lit" src={at('brand/nav/today-on.png')} alt="" width="28" height="28" /></span>{tr('Today')}
+    <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>{tr('Today')}
   </button>
   <button class:on={view === 'read'} aria-current={view === 'read' ? 'page' : undefined} onclick={() => show('read')}>
-    <span class="icos" aria-hidden="true"><img class="ico" src={at('brand/nav/read.png')} alt="" width="28" height="28" /><img class="ico lit" src={at('brand/nav/read-on.png')} alt="" width="28" height="28" /></span>{tr('Read')}
+    <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M2 5c3-1.5 7-1.5 10 1 3-2.5 7-2.5 10-1v14c-3-1.5-7-1.5-10 1-3-2.5-7-2.5-10-1z" /><path d="M12 6v14" /></svg>{tr('Bible')}
   </button>
   <button class:on={['explore', 'study', 'library', 'shelf', 'stories', 'kinds', 'compare', 'retold', 'variants', 'quotes', 'guides', 'topics', 'dictionary', 'articles', 'connect', 'learn', 'aramaic', 'prayerbook', 'radio', 'packs', 'paths', 'memory', 'connections', 'feasts', 'charts', 'prayer', 'maps', 'timeline', 'guide', 'glance', 'light', 'plans', 'search'].includes(view)} aria-current={view === 'explore' ? 'page' : undefined} onclick={() => show('explore')}>
-    <span class="icos" aria-hidden="true"><img class="ico" src={at('brand/nav/study.png')} alt="" width="28" height="28" /><img class="ico lit" src={at('brand/nav/study-on.png')} alt="" width="28" height="28" /></span>{tr('Explore')}
+    <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m15.5 8.5-2 5-5 2 2-5z" /></svg>{tr('Explore')}
+  </button>
+  <button class:on={['together', 'group', 'shared'].includes(view)} aria-current={view === 'together' ? 'page' : undefined} onclick={() => show('together')}>
+    <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="9" cy="8" r="3.2" /><circle cx="17" cy="9" r="2.5" /><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15 14.2c3 0 5.5 1.8 5.5 4.8" /></svg>{tr('Together')}
   </button>
   <button class:on={['mine', 'settings', 'studies', 'sermons', 'journal', 'recap', 'notebook', 'about', 'privacy', 'terms'].includes(view)} aria-current={view === 'mine' ? 'page' : undefined} onclick={() => show('mine')}>
-    <span class="icos" aria-hidden="true"><img class="ico" src={at('brand/nav/yours.png')} alt="" width="28" height="28" /><img class="ico lit" src={at('brand/nav/yours-on.png')} alt="" width="28" height="28" /></span>{tr('Yours')}
+    <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7" /></svg>{tr('You')}
   </button>
   {#key status.saves}
     <span class="saved" class:show={status.state === 'saved'} class:failed={status.state === 'failed'} role="status">
@@ -550,7 +557,7 @@
   }
   .dock button {
     min-height: 54px;
-    min-width: 76px;
+    min-width: 62px;
     display: inline-flex;
     flex-direction: column;
     align-items: center;
@@ -568,30 +575,74 @@
     cursor: pointer;
     transition: background-color var(--dur-quick), color var(--dur-quick);
   }
-  /* Gold icons; the one for the open section glows like the fire in the icon. */
-  .dock button .icos {
-    position: relative;
-    width: 28px;
-    height: 28px;
+  /* Line icons in the text colour; the open section's glows like the fire in the icon. */
+  .dock .ico {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 1.7;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    transition: transform 220ms var(--ease-out), filter 220ms;
   }
-  .dock button .ico {
-    position: absolute;
-    inset: 0;
-    width: 28px;
-    height: 28px;
-    opacity: 0.82;
-    transition: opacity 220ms, transform 220ms cubic-bezier(0.22, 1, 0.36, 1);
+  .dock button.on .ico {
+    transform: scale(1.06);
+    filter: drop-shadow(0 0 6px color-mix(in srgb, var(--glow) 70%, transparent));
   }
-  .dock button .ico.lit {
-    opacity: 0;
-    transform: scale(0.9);
+  .dock .home {
+    display: none;
   }
-  .dock button.on .ico.lit {
-    opacity: 1;
-    transform: scale(1.08);
-  }
-  .dock button.on .ico:not(.lit) {
-    opacity: 0;
+  /* On a wide screen the sections become a menu down the left side. */
+  @media (min-width: 1100px) {
+    :global(body) {
+      padding-left: 240px;
+    }
+    .dock {
+      top: 0;
+      bottom: 0;
+      left: 0;
+      transform: none;
+      width: 240px;
+      box-sizing: border-box;
+      flex-direction: column;
+      gap: 4px;
+      padding: var(--space-5) var(--space-4);
+      border-radius: 0;
+      border-width: 0 1px 0 0;
+      box-shadow: none;
+    }
+    .dock .home {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      padding: 0 var(--space-2) var(--space-5);
+      color: var(--text);
+      font-family: var(--heading-font), serif;
+      font-size: 1.2rem;
+      text-decoration: none;
+    }
+    .dock .home img {
+      border-radius: 50%;
+    }
+    .dock button {
+      flex-direction: row;
+      justify-content: flex-start;
+      gap: var(--space-3);
+      min-height: 46px;
+      padding: 0 var(--space-3);
+      border-radius: 14px;
+      font-size: 0.98rem;
+      letter-spacing: 0;
+    }
+    .dock-fade {
+      display: none;
+    }
+    .bar .mark {
+      visibility: hidden;
+    }
+    .saved {
+      bottom: var(--space-5);
+      top: auto;
+    }
   }
   .dock button.on {
     background: color-mix(in srgb, var(--accent) 11%, transparent);

@@ -25,6 +25,8 @@ export const together = $state({
   follow: true,
   /** The last chapter a friend turned to, for following them. */
   moved: null as { book: number; chapter: number; name: string; at: number } | null,
+  /** Set by the Together page so the reader opens its reading-together sheet. */
+  ask: false,
 });
 
 const SESSION = 'b4l.together';
