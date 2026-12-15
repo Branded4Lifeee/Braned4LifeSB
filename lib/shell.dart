@@ -1,3 +1,4 @@
+import 'account/account_screen.dart';
 import 'account/account_service.dart';
 import 'together/together.dart';
 import 'share/share_links.dart';
@@ -400,6 +401,18 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
 
   void _openFromWidget(WidgetTarget target) {
     if (!mounted) return;
+    if (target.open == WidgetOpen.signin) {
+      // Back from signing in with another site: finish it on the Account page.
+      account.takeSignInLink(target.text!).catchError((_) {});
+      if (AccountScreen.showing == 0) {
+        Navigator.of(context).push(
+          MaterialPageRoute<void>(
+            builder: (_) => AccountScreen(account: account),
+          ),
+        );
+      }
+      return;
+    }
     _endTour(seen: false);
     klove.hide();
     Navigator.of(context).popUntil((route) => route.isFirst);
@@ -421,6 +434,8 @@ class _ShellState extends State<Shell> with WidgetsBindingObserver {
         );
       case WidgetOpen.search:
         _search();
+      case WidgetOpen.signin:
+        break;
       case WidgetOpen.shared:
         // A branded4life.net group plan link.
         if (groupIdInLink(target.text!) case final id?) {

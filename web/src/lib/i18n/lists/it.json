@@ -1095,5 +1095,13 @@
  "Notes on this device only": "Note solo su questo dispositivo",
  "notes saved": "note salvate",
  "notes on this device": "note su questo dispositivo",
- "Sign in again to keep your notes in your account.": "Accedi di nuovo per continuare a salvare le note nel tuo account."
+ "Sign in again to keep your notes in your account.": "Accedi di nuovo per continuare a salvare le note nel tuo account.",
+ "{site} added. You can sign in with it now.": "{site} aggiunto. Ora puoi accedere con esso.",
+ "Add {site}": "Aggiungi {site}",
+ "Almost there. Choose the name others see.": "Ci sei quasi. Scegli il nome che vedranno gli altri.",
+ "Continue with {site}": "Continua con {site}",
+ "That way of signing in is not ready yet.": "Questo modo di accedere non è ancora pronto.",
+ "Signing in was cancelled.": "L'accesso è stato annullato.",
+ "Signing in did not work. Try again.": "L'accesso non è riuscito. Riprova.",
+ "That account is already used to sign in to another account here.": "Quell'account è già usato per accedere a un altro account qui."
 }

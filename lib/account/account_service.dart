@@ -7,14 +7,17 @@ library;
 
 import 'dart:convert';
 import 'dart:io';
+import 'dart:math';
 
 import 'package:flutter/foundation.dart';
+import 'package:crypto/crypto.dart';
 import 'package:flutter/services.dart';
+import 'package:url_launcher/url_launcher.dart';
 
 import '../i18n/i18n.dart';
 import '../settings.dart';
 import '../sync/sync_service.dart';
-import 'sync_wrap.dart' show codeCheck;
+import 'sync_wrap.dart' show b64url, codeCheck;
 
 // What the server can answer (web/worker/account.ts), so it is shown in the
 // reader's language.
@@ -46,7 +49,18 @@ final serverTexts = [
   msg(
     'This is the only way into your account, so it cannot be removed. Add a passkey first, or delete the account.',
   ),
+  msg('That way of signing in is not ready yet.'),
 ];
+
+/// The names of the other sites people can sign in with.
+const siteNames = {
+  'google': 'Google',
+  'facebook': 'Facebook',
+  'apple': 'Apple',
+};
+
+/// Opens another site's sign-in page in a browser tab over the app.
+typedef OpenSignInPage = Future<void> Function(Uri url);
 
 class AccountException implements Exception {
   const AccountException(this.message);
@@ -187,6 +201,15 @@ class AccountInfo {
       colour = (json['account'] as Map?)?['colour'] as int? ?? 0,
       email = (json['account'] as Map?)?['email'] as String?,
       syncLinked = json['syncLinked'] == true,
+      sites = [
+        for (final o in (json['identities'] as List?) ?? const [])
+          (
+            provider: o['provider'] as String,
+            subject: o['subject'] as String,
+            email: o['email'] as String?,
+            used: o['used'] as int,
+          ),
+      ],
       passkeys = [
         for (final k in (json['passkeys'] as List?) ?? const [])
           (
@@ -213,6 +236,13 @@ class AccountInfo {
   final String? email;
   final bool syncLinked;
   final List<({String id, String label, int used})> passkeys;
+
+  /// Other sites that sign in to this account (Google for now).
+  final List<({String provider, String subject, String? email, int used})>
+  sites;
+
+  /// How many ways in there are; the last one cannot be removed.
+  int get waysIn => passkeys.length + (email == null ? 0 : 1) + sites.length;
   final List<({String id, String label, int seen, bool current})> sessions;
 }
 
@@ -224,8 +254,10 @@ class Account extends ChangeNotifier {
     required this.sync,
     AccountServer? server,
     PasskeyDevice? passkeys,
+    OpenSignInPage? openPage,
   }) : server = server ?? const HttpAccountServer(),
-       passkeys = passkeys ?? const ChannelPasskeys() {
+       passkeys = passkeys ?? const ChannelPasskeys(),
+       openPage = openPage ?? _openInTab {
     sync.onSignedOut = _signedOutHere;
   }
 
@@ -233,6 +265,7 @@ class Account extends ChangeNotifier {
   final Sync sync;
   final AccountServer server;
   final PasskeyDevice passkeys;
+  final OpenSignInPage openPage;
 
   AccountStatus status = AccountStatus.unknown;
   AccountInfo? info;
@@ -525,4 +558,124 @@ class Account extends ChangeNotifier {
 
   Future<void> removeEmail() =>
       _work(() async => _signedIn(await _call('DELETE', '/email')));
+
+  // Signing in with another site (web/worker/oauth.ts). Its page opens in a
+  // browser tab; branded4life.net sends the reader back to the app with a
+  // one-time code (b4l://signin?code=…), which only this phone's own secret
+  // can use.
+
+  /// The sites that can sign in now, such as 'google'.
+  List<String> sites = const [];
+
+  /// A new account after signing in with another site: the name it gave,
+  /// waiting for the reader's own name and the age tick.
+  String? pendingName;
+
+  /// What went wrong when coming back from another site, to show once.
+  String? returnError;
+
+  Future<void> loadSites() async {
+    try {
+      sites = [
+        for (final p
+            in (await _call('GET', '/oauth'))['providers'] as List? ?? const [])
+          p as String,
+      ];
+    } on AccountException {
+      sites = const [];
+    }
+    notifyListeners();
+  }
+
+  /// Goes to [site] to sign in, or (signed in, [link]) to add it as a way in.
+  Future<void> signInWith(String site, {bool link = false}) => _work(() async {
+    returnError = null;
+    final verifier = b64url(
+      Uint8List.fromList(List.generate(32, (_) => _random.nextInt(256))),
+    );
+    settings.oauthVerifier = verifier;
+    final body = await _call('POST', '/oauth/$site/start', {
+      'challenge': sha256.convert(utf8.encode(verifier)).toString(),
+      'link': link,
+      'label': 'Android app',
+    });
+    await openPage(Uri.parse(body['url'] as String));
+  });
+
+  /// The app was opened by b4l://signin: collects what came back.
+  Future<void> takeSignInLink(String link) => _work(() async {
+    returnError = null;
+    final uri = Uri.tryParse(link);
+    final error = uri?.queryParameters['error'];
+    final code = uri?.queryParameters['code'];
+    if (error != null || code == null) {
+      returnError = switch (error) {
+        'cancelled' => msg('Signing in was cancelled.'),
+        'expired' => msg('That took too long. Try again.'),
+        'taken' => msg(
+          'That account is already used to sign in to another account here.',
+        ),
+        _ => msg('Signing in did not work. Try again.'),
+      };
+      return;
+    }
+    _pendingCode = code;
+    final body = await _call('POST', '/oauth/app', {
+      'code': code,
+      'verifier': settings.oauthVerifier,
+      'label': 'Android app',
+    });
+    if (body['needName'] == true) {
+      pendingName = body['name'] as String? ?? '';
+      return;
+    }
+    _done();
+    _signedIn(body);
+    await notesAfterSignIn();
+  });
+
+  /// Makes the new account after signing in with another site.
+  Future<void> finishWithSite(String name) => _work(() async {
+    _signedIn(
+      await _call('POST', '/oauth/app', {
+        'code': _pendingCode,
+        'verifier': settings.oauthVerifier,
+        'name': name,
+        'adult': true,
+        'label': 'Android app',
+      }),
+    );
+    _done();
+    await notesAfterSignIn();
+  });
+
+  void cancelFinish() {
+    _done();
+    notifyListeners();
+  }
+
+  String _pendingCode = '';
+
+  void _done() {
+    pendingName = null;
+    _pendingCode = '';
+    settings.oauthVerifier = '';
+  }
+
+  Future<void> removeSite(String provider, String subject) => _work(
+    () async => _signedIn(
+      await _call(
+        'DELETE',
+        '/identities/${Uri.encodeComponent(provider)}/${Uri.encodeComponent(subject)}',
+      ),
+    ),
+  );
+}
+
+final _random = Random.secure();
+
+Future<void> _openInTab(Uri url) async {
+  if (!await launchUrl(url, mode: LaunchMode.inAppBrowserView)) {
+    throw AccountException(msg('Signing in did not work. Try again.'));
+  }
 }

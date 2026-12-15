@@ -532,5 +532,12 @@
  "Saving…": "Salvataggio…",
  "notes on this device": "note su questo dispositivo",
  "notes saved": "note salvate",
- "{n} notes were changed on two devices before they synced. Both versions are kept, one under the other, so you can tidy them.": "{n} note sono state modificate su due dispositivi prima della sincronizzazione. Entrambe le versioni sono conservate, una sotto l’altra, così puoi sistemarle."
+ "{n} notes were changed on two devices before they synced. Both versions are kept, one under the other, so you can tidy them.": "{n} note sono state modificate su due dispositivi prima della sincronizzazione. Entrambe le versioni sono conservate, una sotto l’altra, così puoi sistemarle.",
+ "Add {site}": "Aggiungi {site}",
+ "Almost there. Choose the name others see.": "Ci sei quasi. Scegli il nome che vedranno gli altri.",
+ "Continue with {site}": "Continua con {site}",
+ "Signing in did not work. Try again.": "L'accesso non è riuscito. Riprova.",
+ "Signing in was cancelled.": "L'accesso è stato annullato.",
+ "That account is already used to sign in to another account here.": "Quell'account è già usato per accedere a un altro account qui.",
+ "That way of signing in is not ready yet.": "Questo modo di accedere non è ancora pronto."
 }
