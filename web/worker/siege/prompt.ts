@@ -69,3 +69,39 @@ export function requestNote(o: { lang: string; settings: Settings; from?: string
   if (o.from) lines.push(`The person opened Siege from ${o.from}; questions are probably about it.`);
   return lines.join(' ');
 }
+
+export const AUDIENCES = ['church', 'youth', 'small group', 'children', 'outreach'] as const;
+export type Audience = (typeof AUDIENCES)[number];
+
+export interface SermonAsk {
+  topic: string;
+  passage: string | null;
+  audience: Audience;
+  minutes: number;
+}
+
+/** What a sermon plan asks for, after the same system prompt. */
+export function sermonNote(o: { lang: string; settings: Settings; ask: SermonAsk; today: string }): string {
+  const t = o.settings.tradition;
+  return [
+    `Answer in ${LANGUAGE_NAMES[o.lang] ?? 'English'}. Today is ${o.today}.`,
+    t && (TRADITIONS as readonly string[]).includes(t) ? `The preacher's own tradition: ${t}.` : '',
+    `TASK: plan a full sermon, the way a careful pastor prepares one, for a ${o.ask.audience} audience, about ${o.ask.minutes} minutes long when preached.`,
+    `Topic: ${o.ask.topic || '(none given: take it from the passage)'}.`,
+    o.ask.passage ? `Main passage: ${o.ask.passage}.` : 'Choose the main passage that best fits the topic.',
+    'First study: read the main passage and its context with get_passage, check study_notes, cross_references and original_words for the words that carry the meaning, and find two to four supporting passages. Then write the plan.',
+    'This is a preaching plan, not a word-for-word script. Use exactly these sections, each a "## " heading:',
+    '## Title (the sermon title as the heading text itself), then one line "**Big idea:** ..." (one sentence the whole sermon serves) and the main passage as [[q:...]] on its own line (at most five verses; cite a longer passage as [[...]]).',
+    '## Introduction: a way in that raises the question the passage answers.',
+    '## Context: who wrote it, to whom, what comes before and after, in a few sentences.',
+    'Two to four main points, each a "## " heading phrased as a short sentence, each with: what the text says (cite verses), what it means (mark interpretation as such; give the original word where it matters), one supporting passage, one illustration (clearly an example the preacher can adapt or replace with a story of their own; never present an invented story as something that really happened), and how it applies to the listeners this week.',
+    '## Gospel: how the passage points to Jesus, without forcing it.',
+    '## Conclusion: gather the points into the big idea and a clear response.',
+    '## Closing prayer: a short prayer the preacher can pray.',
+    '## Questions for small groups: four or five questions, as a "- " list.',
+    '## Notes for the preacher: where Christians read the passage differently, words that are hard to translate, and anything to handle with care.',
+    `Aim for roughly ${Math.round(Math.min(1800, 500 + o.ask.minutes * 30))} words in all.`,
+  ]
+    .filter(Boolean)
+    .join('\n');
+}

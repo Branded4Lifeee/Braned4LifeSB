@@ -400,7 +400,7 @@
 <DisplaySheet bind:open={display} {held} />
 <ListenBar {books} />
 {#if books.length && siege.on}
-  <Siege {books} {country} go={(p) => go(p, 'pick')} />
+  <Siege {books} {country} go={(p) => go(p, 'pick')} openAccount={() => openSub('settings', 'account')} openSermon={(id) => openSub('sermons', id)} />
 {/if}
 
 <style>
