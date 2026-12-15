@@ -6,7 +6,7 @@ import { sync, type Env as SyncEnv } from './sync';
 import { radio } from './radio';
 import { chapterPage, sitemap, robots } from './seo';
 import { embed, passage, today } from './verses';
-import { account, assetLinks } from './account';
+import { account, assetLinks, overLimit, type D1Database as AccountDb } from './account';
 import { ROOM_ID } from './together';
 import { shares, sharePage } from './shares';
 import { siege } from './siege/index';
@@ -65,6 +65,21 @@ async function apk(request: Request, env: Env): Promise<Response> {
   return new Response(body, { headers });
 }
 
+// Sync copies, share links and group plans need no account, so each address
+// may make only so many in an hour (LIMITS in account.ts). Without the
+// accounts database, or if it cannot be reached, nothing is held back.
+async function tooMany(env: Env, action: string, request: Request): Promise<boolean> {
+  if (!env.DB) return false;
+  try {
+    return await overLimit(env.DB as unknown as AccountDb, action, request, Date.now());
+  } catch {
+    return false;
+  }
+}
+
+const TOO_MANY = () =>
+  Response.json({ error: 'Too many changes. Wait an hour and try again.' }, { status: 429, headers: { 'cache-control': 'private, no-store' } });
+
 // The study Bible is at /StudyBible/; the landing page at /. Only the paths
 // listed in wrangler.jsonc's run_worker_first come here; every other file is
 // served straight from the static assets, which costs nothing.
@@ -106,8 +121,10 @@ export default {
     if (path === `${APP}api/today`) return today(request, env);
     if (path === `${APP}api/verse`) return passage(request, env);
     if (path === '/embed/verse' || path === '/embed/verse/') return embed(request, env);
+    if (path === `${APP}api/groups` && request.method === 'POST' && (await tooMany(env, 'group', request))) return TOO_MANY();
     if (path.startsWith(`${APP}api/groups`)) return groups(request, path.slice(`${APP}api/groups`.length), env);
     if (path === `${APP}api/account` || path.startsWith(`${APP}api/account/`)) return account(request, path.slice(`${APP}api/account`.length), env);
+    if (path === `${APP}api/shares` && request.method === 'POST' && (await tooMany(env, 'share', request))) return TOO_MANY();
     if (path === `${APP}api/shares` || path.startsWith(`${APP}api/shares/`)) return shares(request, path.slice(`${APP}api/shares`.length), env as never);
     if (path.startsWith('/s/')) return sharePage(request, path.slice(3).replace(/\/$/, ''), env as never);
     if (path.startsWith(`${APP}api/together/`)) {
@@ -117,6 +134,7 @@ export default {
       return env.ROOMS.get(env.ROOMS.idFromName(id)).fetch(request);
     }
     if (path.startsWith(`${APP}api/siege/`)) return siege(request, path.slice(`${APP}api/siege`.length), env as never, ctx);
+    if (path.startsWith(`${APP}api/sync/`) && request.method === 'PUT' && (await tooMany(env, 'syncPut', request))) return TOO_MANY();
     if (path.startsWith(`${APP}api/sync/`)) return sync(request, path.slice(`${APP}api/sync`.length), env as unknown as SyncEnv);
     if (path.startsWith(`${APP}api/`)) return new Response('Not found', { status: 404 });
 

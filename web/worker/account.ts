@@ -79,7 +79,7 @@ const MAX_PASSKEYS = 10;
 const MAX_SESSIONS = 20;
 
 /** Requests per hour from one address, by action. */
-export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600, oauth: 30 };
+export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600, oauth: 30, syncPut: 600, share: 60, group: 30 };
 
 /** Where an account's notes are kept in the R2 bucket. */
 const notesAt = (user: string) => `notes/${user}/`;
