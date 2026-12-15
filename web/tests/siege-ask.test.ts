@@ -165,7 +165,11 @@ describe('the routes', () => {
   it('answers as a stream, with checked references', async () => {
     const e = env(fakeAi([call('get_passage', { ref: 'ROM.8.28' }), say('All things work together [[ROM.8.28]], see also [[ROM.8.99]].')]));
     const list = await events(await ask(e, 'What does Romans 8:28 mean?'));
-    expect(list.map((x) => x.type)).toEqual(['status', 'delta', 'done']);
+    // The research threads run side by side first, each starting and ending.
+    const threads = list.filter((x) => x.type === 'thread');
+    expect(threads.filter((x) => x.state === 'start').length).toBe(threads.filter((x) => x.state === 'end').length);
+    expect(threads.map((x) => x.text)).toContain('Checking cross-references for {ref}…');
+    expect(list.filter((x) => x.type !== 'thread' && x.type !== 'status').map((x) => x.type)).toEqual(['delta', 'done']);
     const done = list.at(-1);
     expect(done.text).toBe('All things work together [[ROM.8.28]], see also ROM 8 99.');
     expect(done.refs).toEqual(['ROM.8.28']);

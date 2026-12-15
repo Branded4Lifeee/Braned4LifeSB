@@ -1234,5 +1234,11 @@
  "Kept. You can see it in Siege settings.": "Đã giữ. Bạn có thể xem trong cài đặt Siege.",
  "Not kept.": "Không giữ.",
  "Keep": "Giữ",
- "No thanks": "Không, cảm ơn"
+ "No thanks": "Không, cảm ơn",
+ "brain|Thinking": "Đang suy nghĩ",
+ "brain|Reading": "Đang đọc",
+ "brain|Searching": "Đang tìm",
+ "brain|Original words": "Từ nguyên văn",
+ "brain|Checking": "Đang kiểm tra",
+ "brain|Writing": "Đang viết"
 }

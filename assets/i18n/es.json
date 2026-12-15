@@ -662,5 +662,11 @@
  "{n} sermon plans left today": "Quedan {n} planes de sermón hoy",
  "Questions about the Bible, and sermon plans": "Preguntas sobre la Biblia y planes de sermón",
  "Saved to sermon notes": "Guardado en notas de sermones",
- "Sign in from You, Settings, Account and sync.": "Inicia sesión en Tú, Ajustes, Cuenta y sincronización."
+ "Sign in from You, Settings, Account and sync.": "Inicia sesión en Tú, Ajustes, Cuenta y sincronización.",
+ "brain|Thinking": "Pensando",
+ "brain|Reading": "Leyendo",
+ "brain|Searching": "Buscando",
+ "brain|Original words": "Palabras originales",
+ "brain|Checking": "Comprobando",
+ "brain|Writing": "Escribiendo"
 }

@@ -47,7 +47,8 @@ HOW TO WORK
 - About a word: word_study, then get_passage for two or three uses.
 - "What do Christians believe about…": topic and search_bible, then lay out the views.
 - A life situation: listen first, then two to four passages, and a short prayer if it fits.
-- Usually two to four lookups are enough. Then answer.
+- Some research may already be done for you (RESEARCH ALREADY DONE): start from it and do not repeat those lookups.
+- When you need more, ask for every lookup you need in the same turn; they all run at the same time. Usually one more turn of lookups is enough. Then answer.
 
 LENGTH
 About 120 to 250 words unless the request says to go deeper, then up to about 600. End with one short line inviting a follow-up only when it helps.`;

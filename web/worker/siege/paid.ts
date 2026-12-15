@@ -8,7 +8,8 @@
 // The service speaks the messages shape: a system text, messages whose content
 // is a list of blocks, tools with an input_schema, and answers with text and
 // tool_use blocks; lookups go back as tool_result blocks.
-import { specsFor, runTool, statusLine, type Book, type ToolContext } from './tools';
+import { specsFor, type Book, type ToolContext } from './tools';
+import { runThreads } from './threads';
 import type { LoopEvents } from './model';
 import { today } from './guard';
 import type { D1Database } from '../account';
@@ -134,15 +135,13 @@ export async function runPaidLoop(o: {
     }
     // Every block goes back as it came, so the service can carry on from it.
     messages.push({ role: 'assistant', content: out.content });
-    const results = await Promise.all(
-      calls.map(async (c) => {
-        const input = (c.input && typeof c.input === 'object' ? c.input : {}) as Record<string, unknown>;
-        o.events.status(statusLine(c.name as string, input, o.books));
-        const res = await runTool(o.tools, c.name as string, input);
-        o.events.looked(c.name as string, res.result);
-        return { type: 'tool_result', tool_use_id: c.id as string, content: JSON.stringify(res.result) };
-      }),
+    // Every lookup asked for in this turn runs at the same time.
+    const done = await runThreads(
+      calls.map((c) => ({ name: c.name as string, input: (c.input && typeof c.input === 'object' ? c.input : {}) as Record<string, unknown> })),
+      o.tools,
+      o.books,
+      o.events,
     );
-    messages.push({ role: 'user', content: results });
+    messages.push({ role: 'user', content: done.map((d, i) => ({ type: 'tool_result', tool_use_id: calls[i].id as string, content: JSON.stringify(d.result) })) });
   }
 }

@@ -1234,5 +1234,11 @@
  "Kept. You can see it in Siege settings.": "Behalten. Du findest es in den Siege-Einstellungen.",
  "Not kept.": "Nicht behalten.",
  "Keep": "Behalten",
- "No thanks": "Nein, danke"
+ "No thanks": "Nein, danke",
+ "brain|Thinking": "Denkt nach",
+ "brain|Reading": "Liest",
+ "brain|Searching": "Sucht",
+ "brain|Original words": "Ursprüngliche Wörter",
+ "brain|Checking": "Prüft",
+ "brain|Writing": "Schreibt"
 }

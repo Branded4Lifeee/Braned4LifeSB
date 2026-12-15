@@ -3,6 +3,7 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:gecko_bible/data/bible_repository.dart';
 import 'package:gecko_bible/settings.dart';
 import 'package:gecko_bible/siege/siege_answer.dart';
+import 'package:gecko_bible/siege/siege_brain.dart';
 import 'package:gecko_bible/siege/siege_screen.dart';
 import 'package:gecko_bible/siege/siege_service.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -34,6 +35,10 @@ class FakeServer implements SiegeServer {
     }
   }
 }
+
+/// The brain keeps moving; with less motion asked for it stands still, so pages settle.
+Widget still(BuildContext context, Widget? child) =>
+    MediaQuery(data: MediaQuery.of(context).copyWith(disableAnimations: true), child: child!);
 
 Future<Settings> freshSettings() async {
   SharedPreferences.setMockInitialValues({});
@@ -87,6 +92,44 @@ void main() {
     });
   });
 
+  group('the brain', () {
+    test('lights the part for what Siege is doing', () {
+      expect(brainStageOf(null), BrainStage.deciding);
+      expect(brainStageOf('Reading {ref}…'), BrainStage.reading);
+      expect(brainStageOf('Searching the Bible for “{words}”…'), BrainStage.searching);
+      expect(brainStageOf('Looking at the Hebrew of {ref}…'), BrainStage.words);
+      expect(brainStageOf('Checking cross-references for {ref}…'), BrainStage.checking);
+      expect(brainStageOf('Reading {ref}…', writing: true), BrainStage.writing);
+    });
+
+    test('is the same brain as on the website, with every part', () {
+      final points = brainPoints(3000);
+      expect(points, hasLength(3000));
+      expect(points.map((p) => p.region).toSet(), BrainRegion.values.toSet());
+      // The website's generator gives this first point for seed 7 (tests/siege-brain.test.ts).
+      final again = brainPoints(3000);
+      expect(again[1234].x, points[1234].x);
+      final net = brainNetwork(points, 200, 2);
+      expect(net.pairs.length, greaterThan(net.nodes.length * 0.8));
+    });
+
+    testWidgets('shows every thread running at once', (tester) async {
+      await tester.pumpWidget(
+        const MaterialApp(
+          home: Scaffold(
+            body: SiegeBrain(stage: BrainStage.reading, also: [BrainStage.checking, BrainStage.words]),
+          ),
+        ),
+      );
+      await tester.pump(const Duration(milliseconds: 100));
+      await tester.pump(const Duration(milliseconds: 100));
+      expect(find.bySemanticsLabel('Reading · Checking · Original words'), findsOneWidget);
+      await tester.pumpWidget(const MaterialApp(home: Scaffold(body: SiegeBrain(stage: BrainStage.idle))));
+      await tester.pump(const Duration(milliseconds: 500));
+      expect(find.bySemanticsLabel(RegExp('Reading')), findsNothing);
+    });
+  });
+
   group('Siege on the phone', () {
     test('asks, keeps the answer and the count left', () async {
       final settings = await freshSettings();
@@ -112,6 +155,24 @@ void main() {
       // Kept on the phone for next time.
       final again = Siege(settings: settings, server: server);
       expect(again.conversations.single.said, hasLength(2));
+    });
+
+    test('lookups running side by side are tracked until they end', () async {
+      final settings = await freshSettings();
+      final server = FakeServer()
+        ..answer = [
+          200,
+          {'type': 'thread', 'id': 't1', 'state': 'start', 'text': 'Reading {ref}…'},
+          {'type': 'thread', 'id': 't2', 'state': 'start', 'text': 'Checking cross-references for {ref}…'},
+          {'type': 'thread', 'id': 't1', 'state': 'end'},
+          {'type': 'done', 'text': 'Yes.'},
+        ];
+      final siege = Siege(settings: settings, server: server);
+      final seen = <List<String>>[];
+      siege.addListener(() => seen.add([for (final x in siege.threads) x.id]));
+      await siege.ask('Two at once?');
+      expect(seen, containsAllInOrder([['t1'], ['t1', 't2'], ['t2']]));
+      expect(siege.threads, isEmpty);
     });
 
     test('a refusal at the limit says so', () async {
@@ -161,6 +222,7 @@ void main() {
       Passage? went;
       await tester.pumpWidget(
         MaterialApp(
+          builder: still,
           home: SiegeScreen(siege: siege, repository: repository, onGo: (p) => went = p),
         ),
       );
@@ -195,7 +257,7 @@ void main() {
         SiegeHooks.bible = null;
         SiegeHooks.go = null;
       });
-      await tester.pumpWidget(const MaterialApp(home: Scaffold(body: AskSiegeButton())));
+      await tester.pumpWidget(const MaterialApp(builder: still, home: Scaffold(body: AskSiegeButton())));
       expect(find.byTooltip('Ask Siege'), findsNothing);
 
       server.status = {'on': true};

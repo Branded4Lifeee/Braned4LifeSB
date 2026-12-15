@@ -267,6 +267,12 @@ class Siege extends ChangeNotifier {
   /// What Siege is doing now: a line with {placeholders}, and their values.
   ({String text, Map<String, String> values})? status;
   String partial = '';
+
+  /// The lookups running side by side right now: each lights its own part of Siege's brain.
+  List<({String id, String text})> threads = const [];
+
+  /// The same for a sermon being planned.
+  List<({String id, String text})> planThreads = const [];
   bool crisis = false;
   SiegeError? error;
 
@@ -329,6 +335,13 @@ class Siege extends ChangeNotifier {
     left = _allowance(b['left']) ?? left;
     notifyListeners();
     if (signedIn) unawaited(pullConversations());
+  }
+
+  /// A lookup thread starts or ends.
+  static List<({String id, String text})> _thread(List<({String id, String text})> list, Map e) {
+    final id = '${e['id'] ?? ''}';
+    final rest = [for (final x in list) if (x.id != id) x];
+    return e['state'] == 'start' ? [...rest, (id: id, text: '${e['text'] ?? ''}')] : rest;
   }
 
   static Allowance? _allowance(Object? json) {
@@ -423,6 +436,8 @@ class Siege extends ChangeNotifier {
           continue;
         }
         switch (e['type']) {
+          case 'thread':
+            threads = _thread(threads, e);
           case 'crisis':
             crisis = gotCrisis = true;
           case 'status':
@@ -453,6 +468,7 @@ class Siege extends ChangeNotifier {
     } finally {
       busy = false;
       status = null;
+      threads = const [];
       partial = '';
       notifyListeners();
     }
@@ -555,6 +571,7 @@ class Siege extends ChangeNotifier {
     planCredits = const [];
     planError = null;
     planStatus = null;
+    planThreads = const [];
     notifyListeners();
     var refused = false;
     var partialPlan = '';
@@ -579,6 +596,8 @@ class Siege extends ChangeNotifier {
           continue;
         }
         switch (e['type']) {
+          case 'thread':
+            planThreads = _thread(planThreads, e);
           case 'status':
             planStatus = (text: '${e['text'] ?? ''}', values: {for (final MapEntry(:key, :value) in ((e['values'] as Map?) ?? {}).entries) '$key': '$value'});
           case 'delta':
@@ -598,6 +617,7 @@ class Siege extends ChangeNotifier {
     } finally {
       planning = false;
       planStatus = null;
+      planThreads = const [];
       notifyListeners();
     }
   }
