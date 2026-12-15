@@ -1,24 +1,37 @@
 <p align="center">
-  <img src="archive/website/site/img/banner.svg" width="100%" alt="Branded 4 Life Study Bible. No one should have to pay to learn about God. A free study Bible for Android with the books most Bibles leave out.">
+  <a href="https://branded4life.net/"><img src="docs/readme/banner.webp" width="100%" alt="Branded 4 Life Study Bible. Nobody should have to pay to learn about God. 232 books, with the Hebrew, Aramaic and Greek under every verse. For Android and your browser. No price, no ads, nothing locked."></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Branded4Lifeee/Braned4LifeSB/releases/latest/download/branded-4-life.apk"><img src="archive/website/site/img/button-download.svg" height="48" alt="Download for Android"></a>
   &nbsp;
-  <a href="https://branded4life.net/"><img src="archive/website/site/img/button-website.svg" height="48" alt="Visit the website"></a>
+  <a href="https://branded4life.net/StudyBible/"><img src="archive/website/site/img/button-website.svg" height="48" alt="Read it in your browser"></a>
 </p>
 
-<p align="center"><a href="https://branded4life.net/StudyBible/"><strong>Or read it in your browser</strong></a>, on any phone or computer.</p>
+<p align="center">
+  <a href="https://github.com/Branded4Lifeee/Braned4LifeSB/releases/latest"><img alt="Latest version" src="https://img.shields.io/github/v/release/Branded4Lifeee/Braned4LifeSB?style=for-the-badge&label=version&color=f0a840&labelColor=120a06"></a>
+  <img alt="Free forever" src="https://img.shields.io/badge/price-free%20forever-f3c46a?style=for-the-badge&labelColor=120a06">
+  <img alt="No ads" src="https://img.shields.io/badge/ads-none-f3c46a?style=for-the-badge&labelColor=120a06">
+  <img alt="Works offline" src="https://img.shields.io/badge/works-offline-f3c46a?style=for-the-badge&labelColor=120a06">
+</p>
 
-<p align="center"><strong>232 books. Hebrew, Aramaic and Greek underneath. Study notes, dictionaries, maps, story books, Doré engravings and voices.<br>No price, no ads, accounts optional. Works offline.</strong></p>
+<table align="center">
+  <tr>
+    <td align="center"><h2>232</h2>books</td>
+    <td align="center"><h2>216,365</h2>cross-references</td>
+    <td align="center"><h2>900+</h2>places on the maps</td>
+    <td align="center"><h2>3</h2>original languages</td>
+    <td align="center"><h2>6</h2>menu languages</td>
+  </tr>
+</table>
 
 <p align="center">
-  <a href="#why-i-made-this">Why</a> &nbsp;&nbsp;
-  <a href="#a-look-inside">Screens</a> &nbsp;&nbsp;
-  <a href="#what-you-get">Features</a> &nbsp;&nbsp;
-  <a href="#every-connection">Connections</a> &nbsp;&nbsp;
-  <a href="#the-books">Books</a> &nbsp;&nbsp;
-  <a href="#install">Install</a> &nbsp;&nbsp;
+  <a href="#why-i-made-this">Why</a> &nbsp;·&nbsp;
+  <a href="#see-it-move">See it move</a> &nbsp;·&nbsp;
+  <a href="#what-you-get">Features</a> &nbsp;·&nbsp;
+  <a href="#every-connection">Connections</a> &nbsp;·&nbsp;
+  <a href="#the-books">Books</a> &nbsp;·&nbsp;
+  <a href="#install">Install</a> &nbsp;·&nbsp;
   <a href="#questions">Questions</a>
 </p>
 
@@ -40,7 +53,37 @@ If you know someone who has wanted to learn more and hit a price, send them here
 
 ---
 
-## A look inside
+## See it move
+
+<table>
+  <tr>
+    <td width="34%" align="center" valign="top">
+      <img src="docs/readme/motion.gif" width="300" alt="The study Bible in motion: the verse of the day surfacing word by word, embers rising, pages sliding between tabs">
+    </td>
+    <td valign="top">
+      <h3>Candlelit, and alive</h3>
+      <p>The verse of the day fills the screen like a film still. The picture drifts, light turns behind it, and the words surface one at a time.</p>
+      <p>Embers rise behind every page. Tabs slide past each other like cards being dealt, and anything you open rises out of a warm haze.</p>
+      <p>Menus come up lit along their edges, with their contents settling in one after another. Every room in Explore is unveiled by a wipe of light.</p>
+      <p>Press <kbd>Ctrl</kbd> <kbd>K</kbd> or <kbd>/</kbd> anywhere to <b>jump to anything</b>: a verse, a book, a page or a search.</p>
+      <p><a href="https://branded4life.net/StudyBible/"><b>Try it in your browser →</b></a></p>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="docs/readme/today.webp" width="160" alt="Today: the verse of the day as a film still">
+  <img src="docs/readme/explore.webp" width="160" alt="Explore: rooms with engravings">
+  <img src="docs/readme/verse.webp" width="160" alt="Tap a verse: highlight, note, study, share">
+  <img src="docs/readme/menu.webp" width="160" alt="Jump to anything">
+  <img src="docs/readme/display.webp" width="160" alt="Reading display">
+</p>
+
+Five places along the bottom: **Today**, **Bible**, **Explore**, **Together** and **You**.
+
+<details>
+<summary><b>Screens from the Android app</b></summary>
+<br>
 
 <p align="center">
   <img src="archive/website/site/img/screen-today.webp" width="170" alt="Today: pick up where you left off">
@@ -69,11 +112,16 @@ If you know someone who has wanted to learn more and hit a price, send them here
   <img src="archive/website/site/img/screen-offline.webp" width="170" alt="Offline downloads: pictures and voices kept on your phone">
 </p>
 
-Five places along the bottom: **Today**, **Bible**, **Explore**, **Together** and **You**. The pictures above show earlier versions.
+These show earlier versions.
+</details>
+
+---
 
 ## What you get
 
-### Read
+<details>
+<summary><h3>📖&nbsp; Read</h3></summary>
+
 - English with **Hebrew, Aramaic or Greek underneath** each verse of the Old and New Testament, which you can switch off
 - Dark, light and sepia looks, text from small to very large, and swiping between chapters
 - A **map above the chapter** that lights the places in the verses on your screen
@@ -82,7 +130,11 @@ Five places along the bottom: **Today**, **Bible**, **Explore**, **Together** an
 - Pronunciations written so you can read them aloud
 - A short tour the first time you open it
 
-### Study
+</details>
+
+<details>
+<summary><h3>🧭&nbsp; Study</h3></summary>
+
 - **Study paths:** short readings in order with something to think about at each step. New to the Bible, the books left out, Abraham, David, Paul, prayer, forgiveness, worry, or any book a chapter at a time
 - **Learn verses by heart:** fill in the missing words, then say them from memory
 - Tap a verse to open its **words, cross-references, people, places and commentary**
@@ -94,7 +146,11 @@ Five places along the bottom: **Today**, **Bible**, **Explore**, **Together** an
 - **Maps** of more than 900 places, each listing the verses that name it
 - Translators' notes, names and links for many of the extra books
 
-### Listen
+</details>
+
+<details>
+<summary><h3>🎧&nbsp; Listen</h3></summary>
+
 - **Letters light as they are spoken**, like song lyrics
 - Recordings of Barry Hays, Bob Souer and Jordan Gilbert reading the Old and New Testament
 - Three computer voices, Hannah, Bella and Emma, for every book, including those nobody has recorded
@@ -103,12 +159,20 @@ Five places along the bottom: **Today**, **Bible**, **Explore**, **Together** an
 - Playback with the screen off, lock screen controls, speed, a sleep timer and offline downloads
 - **Christian radio** while you study, from worship and gospel to rock, rap and hymns. It needs the internet and is not offered in the United Kingdom for now
 
-### Story books
+</details>
+
+<details>
+<summary><h3>🖼️&nbsp; Story books</h3></summary>
+
 - **Seven story books with 50 Bible stories, a picture and a few words at a time**, from creation to the spread of the good news. Open them from the Library
 - Have a story **read to you**, or jump from any page to the verses it tells
 - The pictures download once and then work offline, from **Offline downloads** under Mine
 
-### Find your way
+</details>
+
+<details>
+<summary><h3>🔎&nbsp; Find your way</h3></summary>
+
 - **The Guide:** say how you are feeling and get verses for it. What you type is never saved, and if it sounds like you are in danger, a crisis line comes first
 - One search for references, books, people and places, feelings, your notes, the dictionary and verses
 - Nine reading plans, from John in 21 days to the Old and New Testament in a year, or build your own and follow several at once
@@ -117,7 +181,11 @@ Five places along the bottom: **Today**, **Bible**, **Explore**, **Together** an
 - Return to where you were after following a link, and jump back to recent places
 - An optional daily reminder, off until you turn it on
 
-### Keep what matters
+</details>
+
+<details>
+<summary><h3>🔖&nbsp; Keep what matters</h3></summary>
+
 - Highlights, bookmarks and notes in folders, with a backup you can save and restore
 - Share any verse as words or as a picture
 - Four home screen widgets (verse of the day, continue reading, today's reading, a verse to learn), each in four looks: book art, a manuscript page, original-language words or a Doré engraving
@@ -132,6 +200,10 @@ Five places along the bottom: **Today**, **Bible**, **Explore**, **Together** an
   <img src="archive/website/site/img/continue_engraving.webp" width="32%" alt="Continue reading widget with a Doré engraving">
   <img src="archive/website/site/img/plan_engraving.webp" width="32%" alt="Today's reading widget with a Doré engraving">
 </p>
+
+</details>
+
+---
 
 ## Every connection
 
@@ -267,4 +339,4 @@ The complete list is in the app, under About.
 
 ---
 
-<p align="center">Made by GhostKrampus.</p>
+<p align="center"><img src="archive/website/site/img/icon-96.webp" width="48" alt=""><br>Made by GhostKrampus.</p>
