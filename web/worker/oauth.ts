@@ -1,5 +1,5 @@
-// Sign in with another site's account (Google now; Facebook and Apple to
-// come), as one more way into the same optional account
+// Sign in with another site's account (Google, Facebook; Apple to come), as
+// one more way into the same optional account
 // (notes/ACCOUNTS_DESIGN.md). The standard OAuth code flow with PKCE, a state
 // kept here and used once, and a nonce:
 //
@@ -36,7 +36,11 @@ import {
 export interface OAuthEnv {
   GOOGLE_CLIENT_ID?: string;
   GOOGLE_CLIENT_SECRET?: string;
+  FACEBOOK_APP_ID?: string;
+  FACEBOOK_APP_SECRET?: string;
 }
+
+const GRAPH = 'https://graph.facebook.com/v26.0';
 
 const STATE_MS = 10 * 60_000;
 const APP = '/StudyBible/';
@@ -114,6 +118,36 @@ export const PROVIDERS: Record<string, Provider> = {
       if (typeof c.sub !== 'string' || !c.sub) throw new SignInFailed();
       const email = typeof c.email === 'string' ? c.email.trim().toLowerCase() : null;
       return { subject: c.sub, email, emailVerified: !!email && c.email_verified === true, name: typeof c.name === 'string' ? c.name : null };
+    },
+  },
+  facebook: {
+    ready: (env) => !!(env.FACEBOOK_APP_ID && env.FACEBOOK_APP_SECRET),
+    authorize: (env, p) =>
+      'https://www.facebook.com/v26.0/dialog/oauth?' +
+      new URLSearchParams({
+        client_id: env.FACEBOOK_APP_ID!,
+        redirect_uri: p.redirect,
+        response_type: 'code',
+        scope: 'public_profile,email',
+        state: p.state,
+        code_challenge: p.challenge,
+        code_challenge_method: 'S256',
+      }),
+    async person(env, p) {
+      const r = await fetch(
+        `${GRAPH}/oauth/access_token?` +
+          new URLSearchParams({ client_id: env.FACEBOOK_APP_ID!, client_secret: env.FACEBOOK_APP_SECRET!, redirect_uri: p.redirect, code: p.code, code_verifier: p.verifier }),
+      );
+      const token = (await r.json().catch(() => ({}))) as { access_token?: string };
+      if (!r.ok || typeof token.access_token !== 'string') throw new SignInFailed();
+      // Proves the request comes from this app's server, as Facebook asks.
+      const key = await crypto.subtle.importKey('raw', new TextEncoder().encode(env.FACEBOOK_APP_SECRET!), { name: 'HMAC', hash: 'SHA-256' }, false, ['sign']);
+      const proof = Array.from(new Uint8Array(await crypto.subtle.sign('HMAC', key, new TextEncoder().encode(token.access_token))), (b) => b.toString(16).padStart(2, '0')).join('');
+      const m = await fetch(`${GRAPH}/me?` + new URLSearchParams({ fields: 'id,name,email', access_token: token.access_token, appsecret_proof: proof }));
+      const me = (await m.json().catch(() => ({}))) as { id?: string; name?: string; email?: string };
+      if (!m.ok || typeof me.id !== 'string' || !me.id) throw new SignInFailed();
+      // Facebook does not say whether it checked the email, so it never joins an account by itself.
+      return { subject: me.id, email: typeof me.email === 'string' ? me.email.trim().toLowerCase() : null, emailVerified: false, name: typeof me.name === 'string' ? me.name : null };
     },
   },
 };
