@@ -377,4 +377,80 @@
     min-height: 44px;
     padding: 0 var(--space-3);
   }
+  /* New look: a warm glass card with a gold rim, buttons that settle in one after another. */
+  :global(html[data-look='new']) .bar {
+    border-radius: var(--radius-lg);
+    border-color: color-mix(in srgb, var(--accent) 22%, var(--line));
+    background: color-mix(in srgb, var(--raised) 98%, transparent);
+    box-shadow:
+      inset 0 1px 0 color-mix(in srgb, var(--accent) 18%, transparent),
+      var(--elev-3);
+    animation: rise var(--dur-2) var(--ease-out);
+  }
+  @keyframes rise {
+    from {
+      transform: translate(-50%, 24px);
+      opacity: 0;
+    }
+  }
+  :global(html[data-look='new']) header strong {
+    font-family: var(--reading-font);
+    font-weight: 400;
+    font-size: 1.15rem;
+  }
+  :global(html[data-look='new']) .big {
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--text) 5%, var(--surface));
+    box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--line) 70%, transparent);
+    transition:
+      transform var(--dur-1) var(--ease-out),
+      background var(--dur-2) var(--ease-out),
+      box-shadow var(--dur-2) var(--ease-out);
+    animation: settle var(--dur-2) var(--ease-out) both;
+  }
+  :global(html[data-look='new']) .big:nth-child(2) { animation-delay: 30ms; }
+  :global(html[data-look='new']) .big:nth-child(3) { animation-delay: 60ms; }
+  :global(html[data-look='new']) .big:nth-child(4) { animation-delay: 90ms; }
+  @keyframes settle {
+    from {
+      transform: translateY(6px);
+      opacity: 0;
+    }
+  }
+  @media (hover: hover) {
+    :global(html[data-look='new']) .big:hover {
+      box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 40%, transparent);
+    }
+  }
+  :global(html[data-look='new']) .big:active {
+    transform: scale(0.96);
+  }
+  :global(html[data-look='new']) .big.on {
+    box-shadow:
+      inset 0 0 0 1px color-mix(in srgb, var(--accent) 55%, transparent),
+      0 0 18px -6px color-mix(in srgb, var(--accent) 60%, transparent);
+  }
+  :global(html[data-look='new']) .dot.on {
+    border-color: var(--accent);
+    box-shadow: 0 0 12px -2px color-mix(in srgb, var(--accent) 70%, transparent);
+  }
+  :global(html[data-look='new']) .tool {
+    background: transparent;
+    border-color: color-mix(in srgb, var(--line) 90%, transparent);
+    transition: border-color var(--dur-2), color var(--dur-2), background var(--dur-2);
+  }
+  @media (hover: hover) {
+    :global(html[data-look='new']) .tool:hover {
+      border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+    }
+  }
+  :global(html[data-look='new']) .tool.on {
+    background: color-mix(in srgb, var(--accent) 12%, transparent);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    :global(html[data-look='new']) .bar,
+    :global(html[data-look='new']) .big {
+      animation: none;
+    }
+  }
 </style>

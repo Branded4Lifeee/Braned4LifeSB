@@ -736,6 +736,17 @@
     box-shadow: 0 0 0 2px color-mix(in srgb, var(--accent) 70%, transparent);
     background: color-mix(in srgb, var(--accent) 8%, transparent);
   }
+  /* New look: the chosen verse is lit like a candle, not boxed. */
+  :global(html[data-look='new']) .verse.picked {
+    box-shadow:
+      inset 3px 0 0 color-mix(in srgb, var(--accent) 85%, transparent),
+      0 0 0 1px color-mix(in srgb, var(--accent) 22%, transparent),
+      0 10px 30px -14px color-mix(in srgb, var(--accent) 45%, transparent);
+    background: linear-gradient(90deg, color-mix(in srgb, var(--accent) 13%, transparent), color-mix(in srgb, var(--accent) 4%, transparent));
+    transition: background-color var(--dur-2) var(--ease-out), box-shadow var(--dur-2) var(--ease-out);
+    padding-inline: 12px;
+    margin-inline: -12px;
+  }
   .marks {
     position: absolute;
     left: -1.3em;
