@@ -26,7 +26,7 @@
   {#if page === 'privacy'}
     <article>
       <h1>Privacy</h1>
-      <p class="lead">Branded 4 Life Study Bible works fully without an account, and has no ads and no tracking. An account is optional, signed in with a passkey, and nothing about you is collected unless you choose to make one. Your notes, highlights, searches and anything you type in the Guide are never sent anywhere, unless you turn on sync, and then only in a locked form that nobody else can read.</p>
+      <p class="lead">Branded 4 Life Study Bible works fully without an account, and has no ads and no tracking. An account is optional, signed in with a passkey or an email code, and nothing about you is collected unless you choose to make one. Your notes, highlights, searches and anything you type in the Guide are never sent anywhere, unless you turn on sync, and then only in a locked form that nobody else can read.</p>
 
       <h2>What stays in your browser</h2>
       <ul>
