@@ -20,6 +20,7 @@ import { mailReady, sendCode, type MailEnv } from './email';
 import { APP_CERTS } from './app-cert';
 import { serveCopy, deleteAll, type Env as FilesEnv } from './sync';
 import { forgetUser, exportUser, type MemoryFiles } from './siege/memory';
+import { forgetMessages, exportMessages, tidyMessages } from './messages';
 import { oauth, waysIn, type OAuthEnv } from './oauth';
 
 /** The little of D1 used here (the tests run it on SQLite). */
@@ -79,7 +80,7 @@ const MAX_PASSKEYS = 10;
 const MAX_SESSIONS = 20;
 
 /** Requests per hour from one address, by action. */
-export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600, oauth: 30, syncPut: 600, share: 60, group: 30, chat: 240 };
+export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600, oauth: 30, syncPut: 600, share: 60, group: 30, chat: 240, message: 600, msgGroup: 20, msgJoin: 30 };
 
 /** Where an account's notes are kept in the R2 bucket. */
 const notesAt = (user: string) => `notes/${user}/`;
@@ -163,6 +164,7 @@ export async function tidy(db: D1Database, now: number) {
     db.prepare("DELETE FROM siege_memory WHERE state = 'pending' AND made < ?").bind(now - 7 * DAY),
     db.prepare('DELETE FROM users WHERE seen < ?').bind(gone),
   ]);
+  await tidyMessages(db);
 }
 
 export interface Session {
@@ -559,8 +561,9 @@ export async function account(request: Request, rest: string, env: Env, now = Da
       }
     }
     const siege = await exportUser(db, env.FILES as unknown as MemoryFiles | undefined, session.user).catch(() => null);
+    const messages = await exportMessages(db, session.user).catch(() => null);
     return json(
-      { what: 'Your Branded 4 Life account', made: new Date(now).toISOString(), ...data, notes, siege },
+      { what: 'Your Branded 4 Life account', made: new Date(now).toISOString(), ...data, notes, siege, messages },
       200,
       { 'content-disposition': 'attachment; filename="branded-4-life-account.json"' },
     );
@@ -571,6 +574,7 @@ export async function account(request: Request, rest: string, env: Env, now = Da
     if (body?.confirm !== 'delete') return fail('That did not work. Try again.', 400);
     if (env.FILES) await deleteAll({ FILES: env.FILES }, notesAt(session.user));
     await forgetUser(db, env.FILES as unknown as MemoryFiles | undefined, session.user);
+    await forgetMessages(db, session.user);
     await db.batch([
       db.prepare('DELETE FROM sessions WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM sync_wraps WHERE user = ?').bind(session.user),

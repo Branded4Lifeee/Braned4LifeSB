@@ -12,6 +12,7 @@ import { shares, sharePage } from './shares';
 import { siege } from './siege/index';
 import { kofi } from './siege/kofi';
 import { groupChat } from './chat';
+import { messagesApi } from './messages';
 import { publicStudies } from './public';
 
 export { Room } from './room';
@@ -130,6 +131,7 @@ export default {
     if (chatAt) return groupChat(request, chatAt[1], chatAt[2] ?? '', env as never);
     if (path === `${APP}api/groups` && request.method === 'POST' && (await tooMany(env, 'group', request))) return TOO_MANY();
     if (path.startsWith(`${APP}api/groups`)) return groups(request, path.slice(`${APP}api/groups`.length), env);
+    if (path === `${APP}api/messages` || path.startsWith(`${APP}api/messages/`)) return messagesApi(request, path.slice(`${APP}api/messages`.length), env as never);
     if (path === `${APP}api/account` || path.startsWith(`${APP}api/account/`)) return account(request, path.slice(`${APP}api/account`.length), env);
     if (path === `${APP}api/shares` && request.method === 'POST' && (await tooMany(env, 'share', request))) return TOO_MANY();
     if (path === `${APP}api/shares` || path.startsWith(`${APP}api/shares/`)) return shares(request, path.slice(`${APP}api/shares`.length), env as never);
