@@ -1,0 +1,491 @@
+[
+ {
+  "id": "abraham",
+  "title": "Abraham's journey",
+  "era": "About 2000 BC",
+  "line": "From Ur to the land God promised",
+  "stops": [
+   {
+    "name": "Ur",
+    "lat": 30.96,
+    "lon": 46.1,
+    "ref": "GEN 11:31",
+    "note": "Terah takes Abram and Sarai out of Ur of the Chaldeans."
+   },
+   {
+    "name": "Haran",
+    "lat": 36.86,
+    "lon": 39.03,
+    "ref": "GEN 12:4",
+    "note": "At 75, Abram leaves Haran as the LORD told him."
+   },
+   {
+    "name": "Shechem",
+    "lat": 32.21,
+    "lon": 35.28,
+    "ref": "GEN 12:7",
+    "note": "The LORD appears: \"To your offspring I will give this land.\""
+   },
+   {
+    "name": "Bethel",
+    "lat": 31.93,
+    "lon": 35.22,
+    "ref": "GEN 12:8",
+    "note": "Abram builds an altar and calls on the name of the LORD."
+   },
+   {
+    "name": "Egypt",
+    "lat": 30.9,
+    "lon": 31.9,
+    "ref": "GEN 12:10",
+    "note": "Famine drives Abram down to Egypt."
+   },
+   {
+    "name": "Hebron",
+    "lat": 31.53,
+    "lon": 35.1,
+    "ref": "GEN 13:18",
+    "note": "Abram settles by the oaks of Mamre."
+   },
+   {
+    "name": "Beersheba",
+    "lat": 31.24,
+    "lon": 34.79,
+    "ref": "GEN 21:33",
+    "note": "Abraham plants a tamarisk and calls on the Everlasting God."
+   },
+   {
+    "name": "Moriah",
+    "lat": 31.78,
+    "lon": 35.23,
+    "ref": "GEN 22:14",
+    "note": "\"The LORD will provide.\""
+   }
+  ]
+ },
+ {
+  "id": "exodus",
+  "title": "The Exodus",
+  "era": "About 1450 BC",
+  "line": "Out of Egypt, through the sea, to the edge of the promise",
+  "stops": [
+   {
+    "name": "Rameses",
+    "lat": 30.8,
+    "lon": 31.83,
+    "ref": "EXO 12:37",
+    "note": "Israel sets out from Rameses, about 600,000 on foot."
+   },
+   {
+    "name": "Succoth",
+    "lat": 30.55,
+    "lon": 32.1,
+    "ref": "EXO 13:21",
+    "note": "A pillar of cloud by day, a pillar of fire by night."
+   },
+   {
+    "name": "The Red Sea",
+    "lat": 29.9,
+    "lon": 32.55,
+    "ref": "EXO 14:21",
+    "note": "The waters are divided and Israel walks through on dry ground."
+   },
+   {
+    "name": "Marah",
+    "lat": 29.3,
+    "lon": 32.9,
+    "ref": "EXO 15:25",
+    "note": "Bitter water made sweet."
+   },
+   {
+    "name": "Elim",
+    "lat": 29.0,
+    "lon": 33.1,
+    "ref": "EXO 15:27",
+    "note": "Twelve springs and seventy palm trees."
+   },
+   {
+    "name": "Mount Sinai",
+    "lat": 28.54,
+    "lon": 33.97,
+    "ref": "EXO 19:20",
+    "note": "The LORD comes down on the mountain and gives the Law."
+   },
+   {
+    "name": "Kadesh Barnea",
+    "lat": 30.63,
+    "lon": 34.42,
+    "ref": "NUM 13:26",
+    "note": "The spies return; the people refuse to go in."
+   },
+   {
+    "name": "Mount Hor",
+    "lat": 30.32,
+    "lon": 35.4,
+    "ref": "NUM 20:28",
+    "note": "Aaron dies on the mountain."
+   },
+   {
+    "name": "Plains of Moab",
+    "lat": 31.83,
+    "lon": 35.65,
+    "ref": "NUM 22:1",
+    "note": "Camped by the Jordan across from Jericho."
+   },
+   {
+    "name": "Mount Nebo",
+    "lat": 31.77,
+    "lon": 35.73,
+    "ref": "DEU 34:1",
+    "note": "Moses sees the whole land, then dies."
+   },
+   {
+    "name": "Jericho",
+    "lat": 31.87,
+    "lon": 35.44,
+    "ref": "JOS 6:20",
+    "note": "The walls fall down flat."
+   }
+  ]
+ },
+ {
+  "id": "jesus",
+  "title": "The life of Jesus",
+  "era": "About 5 BC to AD 30",
+  "line": "From the manger to the empty tomb",
+  "stops": [
+   {
+    "name": "Bethlehem",
+    "lat": 31.7,
+    "lon": 35.2,
+    "ref": "LUK 2:7",
+    "note": "Born and laid in a manger."
+   },
+   {
+    "name": "Egypt",
+    "lat": 30.9,
+    "lon": 31.9,
+    "ref": "MAT 2:14",
+    "note": "Joseph takes the child and his mother to Egypt by night."
+   },
+   {
+    "name": "Nazareth",
+    "lat": 32.7,
+    "lon": 35.3,
+    "ref": "LUK 2:51",
+    "note": "He grows up in Nazareth."
+   },
+   {
+    "name": "The Jordan",
+    "lat": 31.84,
+    "lon": 35.55,
+    "ref": "MAT 3:16",
+    "note": "Baptized by John; the Spirit descends like a dove."
+   },
+   {
+    "name": "Cana",
+    "lat": 32.75,
+    "lon": 35.34,
+    "ref": "JHN 2:11",
+    "note": "Water into wine, the first of his signs."
+   },
+   {
+    "name": "Capernaum",
+    "lat": 32.88,
+    "lon": 35.57,
+    "ref": "MAT 4:17",
+    "note": "\"Repent, for the kingdom of heaven is at hand.\""
+   },
+   {
+    "name": "Sea of Galilee",
+    "lat": 32.82,
+    "lon": 35.59,
+    "ref": "MRK 4:39",
+    "note": "\"Peace! Be still!\" and the wind stops."
+   },
+   {
+    "name": "Caesarea Philippi",
+    "lat": 33.25,
+    "lon": 35.69,
+    "ref": "MAT 16:16",
+    "note": "\"You are the Christ, the Son of the living God.\""
+   },
+   {
+    "name": "Jericho",
+    "lat": 31.87,
+    "lon": 35.44,
+    "ref": "LUK 19:10",
+    "note": "Zacchaeus: the Son of Man came to seek and save the lost."
+   },
+   {
+    "name": "Bethany",
+    "lat": 31.77,
+    "lon": 35.26,
+    "ref": "JHN 11:43",
+    "note": "\"Lazarus, come out.\""
+   },
+   {
+    "name": "Jerusalem",
+    "lat": 31.78,
+    "lon": 35.23,
+    "ref": "LUK 24:6",
+    "note": "\"He is not here, but has risen.\""
+   }
+  ]
+ },
+ {
+  "id": "paul1",
+  "title": "Paul's first journey",
+  "era": "About AD 46 to 48",
+  "line": "Cyprus and the cities of Galatia",
+  "stops": [
+   {
+    "name": "Antioch",
+    "lat": 36.2,
+    "lon": 36.16,
+    "ref": "ACT 13:2",
+    "note": "\"Set apart for me Barnabas and Saul.\""
+   },
+   {
+    "name": "Seleucia",
+    "lat": 36.12,
+    "lon": 35.93,
+    "ref": "ACT 13:4",
+    "note": "They sail from the port to Cyprus."
+   },
+   {
+    "name": "Salamis",
+    "lat": 35.18,
+    "lon": 33.9,
+    "ref": "ACT 13:5",
+    "note": "They preach in the synagogues."
+   },
+   {
+    "name": "Paphos",
+    "lat": 34.76,
+    "lon": 32.41,
+    "ref": "ACT 13:12",
+    "note": "The proconsul believes."
+   },
+   {
+    "name": "Perga",
+    "lat": 36.96,
+    "lon": 30.85,
+    "ref": "ACT 13:13",
+    "note": "John Mark goes home to Jerusalem."
+   },
+   {
+    "name": "Pisidian Antioch",
+    "lat": 38.31,
+    "lon": 31.19,
+    "ref": "ACT 13:47",
+    "note": "\"A light for the Gentiles.\""
+   },
+   {
+    "name": "Iconium",
+    "lat": 37.87,
+    "lon": 32.49,
+    "ref": "ACT 14:3",
+    "note": "Signs and wonders done by their hands."
+   },
+   {
+    "name": "Lystra",
+    "lat": 37.58,
+    "lon": 32.45,
+    "ref": "ACT 14:19",
+    "note": "Paul is stoned and left for dead, then gets up."
+   },
+   {
+    "name": "Derbe",
+    "lat": 37.35,
+    "lon": 33.36,
+    "ref": "ACT 14:21",
+    "note": "Many disciples are made."
+   },
+   {
+    "name": "Attalia",
+    "lat": 36.89,
+    "lon": 30.7,
+    "ref": "ACT 14:25",
+    "note": "They sail for home."
+   },
+   {
+    "name": "Antioch",
+    "lat": 36.2,
+    "lon": 36.16,
+    "ref": "ACT 14:27",
+    "note": "God had opened a door of faith to the Gentiles."
+   }
+  ]
+ },
+ {
+  "id": "paul2",
+  "title": "Paul's second journey",
+  "era": "About AD 49 to 52",
+  "line": "Across the sea into Europe",
+  "stops": [
+   {
+    "name": "Antioch",
+    "lat": 36.2,
+    "lon": 36.16,
+    "ref": "ACT 15:40",
+    "note": "Paul chooses Silas and sets out."
+   },
+   {
+    "name": "Derbe",
+    "lat": 37.35,
+    "lon": 33.36,
+    "ref": "ACT 16:1",
+    "note": "On to Derbe and Lystra."
+   },
+   {
+    "name": "Lystra",
+    "lat": 37.58,
+    "lon": 32.45,
+    "ref": "ACT 16:1",
+    "note": "Timothy joins them."
+   },
+   {
+    "name": "Troas",
+    "lat": 39.75,
+    "lon": 26.16,
+    "ref": "ACT 16:9",
+    "note": "A vision: \"Come over to Macedonia and help us.\""
+   },
+   {
+    "name": "Neapolis",
+    "lat": 40.94,
+    "lon": 24.41,
+    "ref": "ACT 16:11",
+    "note": "First steps in Europe."
+   },
+   {
+    "name": "Philippi",
+    "lat": 41.01,
+    "lon": 24.29,
+    "ref": "ACT 16:25",
+    "note": "Singing hymns at midnight in prison; an earthquake."
+   },
+   {
+    "name": "Thessalonica",
+    "lat": 40.64,
+    "lon": 22.94,
+    "ref": "ACT 17:6",
+    "note": "\"These men have turned the world upside down.\""
+   },
+   {
+    "name": "Berea",
+    "lat": 40.52,
+    "lon": 22.2,
+    "ref": "ACT 17:11",
+    "note": "They search the Scriptures daily."
+   },
+   {
+    "name": "Athens",
+    "lat": 37.97,
+    "lon": 23.72,
+    "ref": "ACT 17:23",
+    "note": "\"To an unknown god.\""
+   },
+   {
+    "name": "Corinth",
+    "lat": 37.91,
+    "lon": 22.88,
+    "ref": "ACT 18:10",
+    "note": "\"I have many in this city who are my people.\""
+   },
+   {
+    "name": "Ephesus",
+    "lat": 37.94,
+    "lon": 27.34,
+    "ref": "ACT 18:21",
+    "note": "\"I will return to you if God wills.\""
+   },
+   {
+    "name": "Caesarea",
+    "lat": 32.5,
+    "lon": 34.89,
+    "ref": "ACT 18:22",
+    "note": "He lands at Caesarea."
+   },
+   {
+    "name": "Antioch",
+    "lat": 36.2,
+    "lon": 36.16,
+    "ref": "ACT 18:22",
+    "note": "Home again to Antioch."
+   }
+  ]
+ },
+ {
+  "id": "rome",
+  "title": "Paul's voyage to Rome",
+  "era": "About AD 59 to 60",
+  "line": "Storm, shipwreck and Rome",
+  "stops": [
+   {
+    "name": "Caesarea",
+    "lat": 32.5,
+    "lon": 34.89,
+    "ref": "ACT 27:1",
+    "note": "Paul sails as a prisoner for Italy."
+   },
+   {
+    "name": "Sidon",
+    "lat": 33.56,
+    "lon": 35.37,
+    "ref": "ACT 27:3",
+    "note": "Allowed to visit friends."
+   },
+   {
+    "name": "Myra",
+    "lat": 36.26,
+    "lon": 29.98,
+    "ref": "ACT 27:6",
+    "note": "Onto a grain ship bound for Italy."
+   },
+   {
+    "name": "Fair Havens",
+    "lat": 34.93,
+    "lon": 24.8,
+    "ref": "ACT 27:10",
+    "note": "Paul warns of disaster."
+   },
+   {
+    "name": "Malta",
+    "lat": 35.9,
+    "lon": 14.45,
+    "ref": "ACT 28:1",
+    "note": "Shipwrecked, every one safe on land."
+   },
+   {
+    "name": "Syracuse",
+    "lat": 37.07,
+    "lon": 15.29,
+    "ref": "ACT 28:12",
+    "note": "Three days in Syracuse."
+   },
+   {
+    "name": "Rhegium",
+    "lat": 38.11,
+    "lon": 15.65,
+    "ref": "ACT 28:13",
+    "note": "A south wind springs up."
+   },
+   {
+    "name": "Puteoli",
+    "lat": 40.82,
+    "lon": 14.12,
+    "ref": "ACT 28:14",
+    "note": "Brothers ask them to stay seven days."
+   },
+   {
+    "name": "Rome",
+    "lat": 41.89,
+    "lon": 12.49,
+    "ref": "ACT 28:31",
+    "note": "Proclaiming the kingdom of God with all boldness, unhindered."
+   }
+  ]
+ }
+]

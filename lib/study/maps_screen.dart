@@ -1,8 +1,10 @@
 import 'package:flutter/material.dart';
 
 import '../data/bible_repository.dart';
+import '../i18n/i18n.dart';
 import '../ui/gallery.dart';
 import 'atlas_screen.dart';
+import 'journey_screen.dart';
 import 'name_screen.dart';
 
 /// Every place that can be shown on a map. Pops with a [Passage].
@@ -24,6 +26,16 @@ class _MapsScreenState extends State<MapsScreen> {
     final picked = await navigator.push<Passage>(
       MaterialPageRoute(
         builder: (_) => NameScreen(repository: widget.repository, name: name),
+      ),
+    );
+    if (picked != null && mounted) navigator.pop(picked);
+  }
+
+  Future<void> _journeys() async {
+    final navigator = Navigator.of(context);
+    final picked = await navigator.push<Passage>(
+      MaterialPageRoute(
+        builder: (_) => JourneysScreen(repository: widget.repository),
       ),
     );
     if (picked != null && mounted) navigator.pop(picked);
@@ -63,6 +75,12 @@ class _MapsScreenState extends State<MapsScreen> {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
+                  FilledButton.icon(
+                    onPressed: _journeys,
+                    icon: const Icon(Icons.route),
+                    label: Text(t('Journeys in motion')),
+                  ),
+                  const SizedBox(height: 8),
                   FilledButton.tonalIcon(
                     onPressed: _atlas,
                     icon: const Icon(Icons.public),

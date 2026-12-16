@@ -868,5 +868,12 @@
  "Praying": "Đang cầu nguyện",
  "I’m praying": "Tôi cầu nguyện",
  "Talk about the reading and pray for each other": "Cùng bàn về bài đọc và cầu nguyện cho nhau",
- "Keep everything the same on this phone, other phones and the website: notes, highlights, lists, plans and streaks, studies, sermons, prayers, orders of service, the links you shared and your reading groups. Share a code between them. Everything is locked on the device with your sync code before it is sent, so nobody else can read it, not even the server that keeps it.": "Giữ mọi thứ giống nhau trên điện thoại này, các điện thoại khác và trang web: ghi chú, đánh dấu, danh sách, kế hoạch và chuỗi ngày đọc, bài học, bài giảng, lời cầu nguyện, chương trình buổi nhóm, các liên kết bạn đã chia sẻ và các nhóm đọc của bạn. Dùng chung một mã giữa chúng. Mọi thứ được mã hóa trên thiết bị bằng mã đồng bộ trước khi gửi, nên không ai khác đọc được, kể cả máy chủ lưu giữ nó."
+ "Keep everything the same on this phone, other phones and the website: notes, highlights, lists, plans and streaks, studies, sermons, prayers, orders of service, the links you shared and your reading groups. Share a code between them. Everything is locked on the device with your sync code before it is sent, so nobody else can read it, not even the server that keeps it.": "Giữ mọi thứ giống nhau trên điện thoại này, các điện thoại khác và trang web: ghi chú, đánh dấu, danh sách, kế hoạch và chuỗi ngày đọc, bài học, bài giảng, lời cầu nguyện, chương trình buổi nhóm, các liên kết bạn đã chia sẻ và các nhóm đọc của bạn. Dùng chung một mã giữa chúng. Mọi thứ được mã hóa trên thiết bị bằng mã đồng bộ trước khi gửi, nên không ai khác đọc được, kể cả máy chủ lưu giữ nó.",
+ "Journeys in motion": "Hành trình chuyển động",
+ "Follow the road as it is travelled, stop by stop, with the verse for each.": "Đi theo con đường từng chặng, mỗi điểm dừng kèm câu Kinh Thánh.",
+ "Stop {n} of {all}": "Điểm dừng {n} trên {all}",
+ "Previous stop": "Điểm dừng trước",
+ "Play": "Phát",
+ "Next stop": "Điểm dừng tiếp",
+ "Whole journey": "Cả hành trình"
 }

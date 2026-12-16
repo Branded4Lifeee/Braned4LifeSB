@@ -868,5 +868,12 @@
  "Praying": "Sto pregando",
  "I’m praying": "Prego per questo",
  "Talk about the reading and pray for each other": "Parlate della lettura e pregate gli uni per gli altri",
- "Keep everything the same on this phone, other phones and the website: notes, highlights, lists, plans and streaks, studies, sermons, prayers, orders of service, the links you shared and your reading groups. Share a code between them. Everything is locked on the device with your sync code before it is sent, so nobody else can read it, not even the server that keeps it.": "Mantieni tutto uguale su questo telefono, altri telefoni e il sito: note, evidenziazioni, liste, piani e serie, studi, sermoni, preghiere, ordini del culto, i link che hai condiviso e i tuoi gruppi di lettura. Condividi un codice tra loro. Tutto viene cifrato sul dispositivo con il tuo codice di sincronizzazione prima dell’invio, quindi nessun altro può leggerlo, nemmeno il server che lo conserva."
+ "Keep everything the same on this phone, other phones and the website: notes, highlights, lists, plans and streaks, studies, sermons, prayers, orders of service, the links you shared and your reading groups. Share a code between them. Everything is locked on the device with your sync code before it is sent, so nobody else can read it, not even the server that keeps it.": "Mantieni tutto uguale su questo telefono, altri telefoni e il sito: note, evidenziazioni, liste, piani e serie, studi, sermoni, preghiere, ordini del culto, i link che hai condiviso e i tuoi gruppi di lettura. Condividi un codice tra loro. Tutto viene cifrato sul dispositivo con il tuo codice di sincronizzazione prima dell’invio, quindi nessun altro può leggerlo, nemmeno il server che lo conserva.",
+ "Journeys in motion": "Viaggi in movimento",
+ "Follow the road as it is travelled, stop by stop, with the verse for each.": "Segui la strada mentre viene percorsa, tappa dopo tappa, con il versetto di ognuna.",
+ "Stop {n} of {all}": "Tappa {n} di {all}",
+ "Previous stop": "Tappa precedente",
+ "Play": "Riproduci",
+ "Next stop": "Tappa successiva",
+ "Whole journey": "Tutto il viaggio"
 }

@@ -868,5 +868,12 @@
  "Praying": "Ich bete",
  "I’m praying": "Ich bete mit",
  "Talk about the reading and pray for each other": "Sprecht über die Lesung und betet füreinander",
- "Keep everything the same on this phone, other phones and the website: notes, highlights, lists, plans and streaks, studies, sermons, prayers, orders of service, the links you shared and your reading groups. Share a code between them. Everything is locked on the device with your sync code before it is sent, so nobody else can read it, not even the server that keeps it.": "Halte alles auf diesem Handy, anderen Handys und der Website gleich: Notizen, Markierungen, Listen, Pläne und Serien, Studien, Predigten, Gebete, Gottesdienstabläufe, die Links, die du geteilt hast, und deine Lesegruppen. Teile dafür einen Code. Alles wird auf dem Gerät mit deinem Sync-Code verschlüsselt, bevor es gesendet wird, sodass niemand sonst es lesen kann, nicht einmal der Server, der es aufbewahrt."
+ "Keep everything the same on this phone, other phones and the website: notes, highlights, lists, plans and streaks, studies, sermons, prayers, orders of service, the links you shared and your reading groups. Share a code between them. Everything is locked on the device with your sync code before it is sent, so nobody else can read it, not even the server that keeps it.": "Halte alles auf diesem Handy, anderen Handys und der Website gleich: Notizen, Markierungen, Listen, Pläne und Serien, Studien, Predigten, Gebete, Gottesdienstabläufe, die Links, die du geteilt hast, und deine Lesegruppen. Teile dafür einen Code. Alles wird auf dem Gerät mit deinem Sync-Code verschlüsselt, bevor es gesendet wird, sodass niemand sonst es lesen kann, nicht einmal der Server, der es aufbewahrt.",
+ "Journeys in motion": "Reisen in Bewegung",
+ "Follow the road as it is travelled, stop by stop, with the verse for each.": "Folge dem Weg, wie er gegangen wurde, Station für Station, mit dem Vers zu jeder.",
+ "Stop {n} of {all}": "Station {n} von {all}",
+ "Previous stop": "Vorige Station",
+ "Play": "Abspielen",
+ "Next stop": "Nächste Station",
+ "Whole journey": "Die ganze Reise"
 }
