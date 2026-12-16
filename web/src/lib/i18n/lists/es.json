@@ -1504,5 +1504,14 @@
  "Join the chat": "Unirme al chat",
  "Talk about the reading and pray for each other": "Hablen de la lectura y oren unos por otros",
  "new": "nuevos",
- "Keep everything the same on your phone and computer: notes, highlights, lists, plans and streaks, studies, sermons, prayers, orders of service, the links you shared and your reading groups. Share a code between them. Everything is locked with the code before it leaves the device, so nobody else can read it, not even this site.": "Mantén todo igual en tu teléfono y tu computadora: notas, resaltados, listas, planes y rachas, estudios, sermones, oraciones, órdenes de culto, los enlaces que compartiste y tus grupos de lectura. Comparte un código entre ellos. Todo se cierra con el código antes de salir del dispositivo, así que nadie más puede leerlo, ni siquiera este sitio."
+ "Keep everything the same on your phone and computer: notes, highlights, lists, plans and streaks, studies, sermons, prayers, orders of service, the links you shared and your reading groups. Share a code between them. Everything is locked with the code before it leaves the device, so nobody else can read it, not even this site.": "Mantén todo igual en tu teléfono y tu computadora: notas, resaltados, listas, planes y rachas, estudios, sermones, oraciones, órdenes de culto, los enlaces que compartiste y tus grupos de lectura. Comparte un código entre ellos. Todo se cierra con el código antes de salir del dispositivo, así que nadie más puede leerlo, ni siquiera este sitio.",
+ "Map of {title}, now at {place}": "Mapa de {title}, ahora en {place}",
+ "Stop {n} of {all}": "Parada {n} de {all}",
+ "Previous stop": "Parada anterior",
+ "Next stop": "Siguiente parada",
+ "How far along the journey": "Cuánto se ha avanzado en el viaje",
+ "Whole journey": "Todo el viaje",
+ "Journeys in motion": "Viajes en movimiento",
+ "Follow the road as it is travelled, stop by stop, with the verse for each.": "Sigue el camino mientras se recorre, parada a parada, con el versículo de cada una.",
+ "Every place": "Todos los lugares"
 }

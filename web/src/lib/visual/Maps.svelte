@@ -5,6 +5,8 @@
   import { onDestroy } from 'svelte';
   import type { Book } from '../data';
   import type { Place } from '../settings.svelte';
+  import JourneyPlayer from './JourneyPlayer.svelte';
+  import { JOURNEYS, points, legPath, overview } from './journeys';
   import { mapLines, paths, project, places as allPlaces, debuts as allDebuts, viewAround, BOUNDS, NARROW, LANDMARKS, type MappedPlace } from './map';
 
   let { books, go, opened = null, onopen }: { books: Book[]; go: (p: Place) => void; opened?: string | null; onopen: (id: string | null) => void } = $props();
@@ -33,6 +35,7 @@
   });
   let limit = $state(80);
   const place = $derived(opened === 'atlas' ? null : (list.find((p) => String(p.id) === opened) ?? null));
+  const journey = $derived(opened?.startsWith('j-') ? (JOURNEYS.find((j) => `j-${j.id}` === opened) ?? null) : null);
 
   // Atlas in motion.
   let count = $state(0);
@@ -67,6 +70,9 @@
 <div class="maps">
   {#if failed}
     <p class="quiet">{tr('The map could not be loaded. Check the connection and try again.')}</p>
+  {:else if journey}
+    <button class="back" onclick={() => onopen(null)}>‹ {tr('Maps')}</button>
+    {#key journey.id}<JourneyPlayer {journey} {lines} {books} {go} />{/key}
   {:else if opened === 'atlas'}
     <button class="back" onclick={() => onopen(null)}>‹ {tr('Maps')}</button>
     <h1>{tr('Atlas in motion')}</h1>
@@ -121,6 +127,23 @@
       <svg viewBox="0 0 {W} {H}" aria-hidden="true">{@render land('', 0.08)}</svg>
       <span><strong>{tr('Atlas in motion')}</strong><small>{tr('The Bible spreading across the land')}</small></span>
     </button>
+    <h2 class="section">{tr('Journeys in motion')}</h2>
+    <p class="quiet">{tr('Follow the road as it is travelled, stop by stop, with the verse for each.')}</p>
+    <div class="journeys">
+      {#each JOURNEYS as j, n (j.id)}
+        {@const pts = points(j)}
+        {@const o = overview(pts)}
+        <button class="trip" style="--n:{n}" onclick={() => onopen(`j-${j.id}`)}>
+          <svg viewBox="{o.x - o.span / 2} {o.y - o.span * 0.3} {o.span} {o.span * 0.6}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+            {#if lines}<path class="coast" d={lines.coast} style="stroke-width: {o.span / 220}" />{/if}
+            {#each pts.slice(0, -1) as a, i}<path class="trail" d={legPath(a, pts[i + 1])} style="stroke-width: {o.span / 90}" />{/each}
+            {#each pts as [x, y]}<circle class="dot" cx={x} cy={y} r={o.span / 110} />{/each}
+          </svg>
+          <span class="trip-words"><small>{j.era}</small><strong>{j.title}</strong><span>{j.line}</span></span>
+        </button>
+      {/each}
+    </div>
+    <h2 class="section">{tr('Every place')}</h2>
     <input class="find" type="search" placeholder={tr('Find a place')} bind:value={typed} aria-label={tr('Find a place')} />
     <p class="quiet">
       {shown.length === 0 && list.length ? tr('No place by that name.') : typed.trim() ? tr('{n} found', { n: shown.length }) : tr('{n} places, the most often named first.', { n: list.length })}
@@ -138,6 +161,22 @@
 </div>
 
 <style>
+  .section { font-family: var(--heading-font), serif; font-size: 1.5rem; margin: var(--space-5) 0 var(--space-1); }
+  .journeys { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; margin: var(--space-3) 0 var(--space-4); }
+  .trip { display: grid; padding: 0; text-align: start; border-radius: 20px; overflow: hidden; border: 1px solid color-mix(in srgb, var(--accent) 30%, transparent); background: #0b0a08; color: #f3e8d2; font: inherit; cursor: pointer; animation: rise 600ms cubic-bezier(0.22, 1, 0.36, 1) both; animation-delay: calc(var(--n) * 60ms); transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.2s; }
+  .trip:active { transform: scale(0.98); }
+  @media (hover: hover) { .trip:hover { border-color: var(--accent); } }
+  @media (prefers-reduced-motion: reduce) { .trip { animation: none; } }
+  :global(html[data-calm='1']) .trip { animation: none; }
+  @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+  .trip svg { display: block; inline-size: 100%; aspect-ratio: 5 / 3; background: radial-gradient(80% 80% at 50% 40%, #1d1912, #0b0a08); }
+  .trip .coast { stroke: color-mix(in srgb, var(--accent) 35%, #5d554a); opacity: 0.7; }
+  .trip .trail { stroke: #ffe3a3; filter: drop-shadow(0 0 2px var(--accent)); }
+  .trip .dot { fill: var(--accent); opacity: 1; }
+  .trip-words { display: grid; gap: 2px; padding: 12px 16px 16px; }
+  .trip-words small { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); }
+  .trip-words strong { font-family: var(--heading-font), serif; font-size: 1.3rem; }
+  .trip-words > span { color: #cdbfa6; font-size: 0.9rem; }
   .maps {
     max-width: 820px;
     margin: 0 auto;

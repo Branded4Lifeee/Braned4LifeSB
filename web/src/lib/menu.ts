@@ -50,7 +50,7 @@ export const PAGES: Page[] = [
   { view: 'quotes', title: msg('The Old Testament in the New'), part: 'study', also: 'quotations' },
   { view: 'connect', title: msg('Connections'), part: 'study', also: 'cross references links' },
   { view: 'connections', title: msg('Every connection'), part: 'study', also: 'cross references arcs' },
-  { view: 'maps', title: msg('Maps'), part: 'study', also: 'places geography' },
+  { view: 'maps', title: msg('Maps'), part: 'study', also: 'places geography journeys exodus abraham paul travels animated' },
   { view: 'timeline', title: msg('Timeline'), part: 'study', also: 'dates history' },
   { view: 'charts', title: msg('Charts and family trees'), part: 'study', also: 'genealogy' },
   { view: 'glance', title: msg('Your Bible at a glance'), part: 'study', also: 'overview' },

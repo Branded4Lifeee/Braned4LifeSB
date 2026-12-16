@@ -1504,5 +1504,14 @@
  "Join the chat": "Vào trò chuyện",
  "Talk about the reading and pray for each other": "Cùng bàn về bài đọc và cầu nguyện cho nhau",
  "new": "mới",
- "Keep everything the same on your phone and computer: notes, highlights, lists, plans and streaks, studies, sermons, prayers, orders of service, the links you shared and your reading groups. Share a code between them. Everything is locked with the code before it leaves the device, so nobody else can read it, not even this site.": "Giữ mọi thứ giống nhau trên điện thoại và máy tính: ghi chú, đánh dấu, danh sách, kế hoạch và chuỗi ngày đọc, bài học, bài giảng, lời cầu nguyện, chương trình buổi nhóm, các liên kết bạn đã chia sẻ và các nhóm đọc của bạn. Dùng chung một mã giữa chúng. Mọi thứ được khóa bằng mã trước khi rời thiết bị, nên không ai khác đọc được, kể cả trang này."
+ "Keep everything the same on your phone and computer: notes, highlights, lists, plans and streaks, studies, sermons, prayers, orders of service, the links you shared and your reading groups. Share a code between them. Everything is locked with the code before it leaves the device, so nobody else can read it, not even this site.": "Giữ mọi thứ giống nhau trên điện thoại và máy tính: ghi chú, đánh dấu, danh sách, kế hoạch và chuỗi ngày đọc, bài học, bài giảng, lời cầu nguyện, chương trình buổi nhóm, các liên kết bạn đã chia sẻ và các nhóm đọc của bạn. Dùng chung một mã giữa chúng. Mọi thứ được khóa bằng mã trước khi rời thiết bị, nên không ai khác đọc được, kể cả trang này.",
+ "Map of {title}, now at {place}": "Bản đồ {title}, hiện ở {place}",
+ "Stop {n} of {all}": "Điểm dừng {n} trên {all}",
+ "Previous stop": "Điểm dừng trước",
+ "Next stop": "Điểm dừng tiếp",
+ "How far along the journey": "Đã đi được bao xa",
+ "Whole journey": "Cả hành trình",
+ "Journeys in motion": "Hành trình chuyển động",
+ "Follow the road as it is travelled, stop by stop, with the verse for each.": "Đi theo con đường từng chặng, mỗi điểm dừng kèm câu Kinh Thánh.",
+ "Every place": "Mọi địa danh"
 }
