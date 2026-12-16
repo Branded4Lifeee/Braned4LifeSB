@@ -21,11 +21,12 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
-**Now:** working through the owner's 21-feature list, easiest to hardest. all 21 are done and pushed (2026-12-16). Nothing from the list is left; what remains is waiting on the owner (below). The live tracker, with the current step, is notes/FEATURE_LIST.md (2026-12-16).
+**Now (2026-12-16):** releasing the app as v1.7.5 (the owner asked for it; it replaces the 1.7.2 release that was never built). Steps: 1) bump pubspec.yaml to 1.7.5+55, appVersion/appBuild in lib/app_info_screen.dart, and a 1.7.5 section at the top of CHANGELOG.md; 2) wait for Build to pass on that commit; 3) run Build on main with "Publish" ticked, which makes the v1.7.5 release (APK signed with the b4l key from the ANDROID_KEYSTORE_* secrets, plus update.json); 4) check that "Android app to the website" copied it and branded4life.net/download/android serves it. Current step: 1.
+
+The 21-feature list is all done and pushed (tracker: notes/FEATURE_LIST.md).
 
 **Waiting on the owner:**
 - Ko-fi: add the GitHub secrets `KOFI_PAGE` (the Ko-fi page link) and `KOFI_TOKEN` (Ko-fi's webhook verification token), and set Ko-fi's webhook URL to https://branded4life.net/StudyBible/api/kofi. Steps in notes/SIEGE.md under "Ko-fi gifts unlock on their own". Until then the Support card stays hidden.
-- App release v1.7.2. Every app change below is on main and the Build workflow passes, but phones only get it from a new v* release tag (Build on main with "Publish" ticked). The owner has not said yes yet. Do not release without their OK.
 - The new design's product summary (.impeccable/, kept out of git until the owner confirms it).
 
 **Next, if asked:** nothing queued.
