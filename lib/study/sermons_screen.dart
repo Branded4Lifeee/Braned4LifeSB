@@ -311,7 +311,7 @@ class _SermonEditorState extends State<SermonEditor> {
         id = await makeShare(widget.settings, 'sermon', title, body);
         widget.settings.setSermonShare(widget.sermon.id, id);
       }
-      await device.share('$title\n${shareLink(id)}');
+      await device?.share('$title\n${shareLink(id)}');
     } on Object catch (e) {
       messenger.showSnackBar(
         SnackBar(

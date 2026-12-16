@@ -28,6 +28,7 @@ import '../study/paths_content.dart';
 import '../study/paths_screen.dart';
 import '../tour/tour_target.dart';
 import 'daily_light_screen.dart';
+import 'devotional.dart';
 import 'streak_card.dart';
 import '../ui/gallery.dart';
 import '../update/update_views.dart';
@@ -470,6 +471,8 @@ class TodayScreen extends StatelessWidget {
     if (streak.current > 0 || streak.best > 0) {
       rows.add(StreakCard(streak: streak, now: time));
     }
+
+    rows.add(DevotionalCard(settings: settings));
 
     rows.add(_verseOfDay(context, day));
 

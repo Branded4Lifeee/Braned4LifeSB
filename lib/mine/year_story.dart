@@ -55,12 +55,12 @@ class YearStory extends StatefulWidget {
     super.key,
     required this.slides,
     required this.picture,
-    required this.device,
+    this.device,
   });
 
   final List<StorySlide> slides;
   final YearPicture picture;
-  final Device device;
+  final Device? device;
 
   @override
   State<YearStory> createState() => _YearStoryState();
@@ -129,6 +129,8 @@ class _YearStoryState extends State<YearStory> with TickerProviderStateMixin {
   }
 
   Future<void> _share() async {
+    final device = widget.device;
+    if (device == null) return;
     setState(() => _sharing = true);
     final messenger = ScaffoldMessenger.of(context);
     try {
@@ -137,7 +139,7 @@ class _YearStoryState extends State<YearStory> with TickerProviderStateMixin {
       await folder.create(recursive: true);
       final name = 'my-${widget.picture.year}-in-the-bible.png';
       await File('${folder.path}/$name').writeAsBytes(bytes);
-      await widget.device.sharePicture(name);
+      await device.sharePicture(name);
     } on PlatformException {
       messenger.showSnackBar(
         const SnackBar(content: Text('The phone could not send the picture.')),
@@ -387,7 +389,7 @@ class _YearStoryState extends State<YearStory> with TickerProviderStateMixin {
               shape: const StadiumBorder(),
               textStyle: const TextStyle(fontWeight: FontWeight.w700, fontSize: 16),
             ),
-            onPressed: _sharing ? null : _share,
+            onPressed: _sharing || widget.device == null ? null : _share,
             child: const Text('Share my year'),
           )),
           const SizedBox(height: 10),

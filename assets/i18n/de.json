@@ -684,5 +684,8 @@
  "Best: {n}": "Bestwert: {n}",
  "The last seven days": "Die letzten sieben Tage",
  "read": "gelesen",
- "not read": "nicht gelesen"
+ "not read": "nicht gelesen",
+ "Today’s devotional": "Andacht für heute",
+ "Written for today by Siege, an AI trained on the Bible, from the day’s passage. Check it against the verses, and talk it over with your church.": "Für heute von Siege geschrieben, einer an der Bibel geschulten KI, ausgehend vom Text des Tages. Prüfe es an den Versen und sprich mit deiner Gemeinde darüber.",
+ "Also read Our Daily Bread": "Lies auch Our Daily Bread"
 }

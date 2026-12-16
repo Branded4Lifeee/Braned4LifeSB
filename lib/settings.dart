@@ -167,6 +167,13 @@ class Settings extends ChangeNotifier {
         : _store.setString('shareKey.$id', key),
   );
 
+  /// The last few daily devotionals read here, as JSON, so one opened once
+  /// can be read again without a connection.
+  String? get devotionals => _store.getString('devotionals');
+  set devotionals(String? value) => _save(
+    value == null ? _store.remove('devotionals') : _store.setString('devotionals', value),
+  );
+
   /// The /s/ link a set of sermon notes was shared under, so sharing again
   /// updates it.
   String? sermonShare(String id) => _store.getString('sermonShare.$id');
