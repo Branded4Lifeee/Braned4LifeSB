@@ -34,95 +34,132 @@ class GalleryNav extends StatelessWidget {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final still = MediaQuery.disableAnimationsOf(context);
+    // As the website's dock: a rounded pill floating over the foot of the
+    // page, with one light behind the open place that glides to the next.
     return Material(
-      color: scheme.surfaceContainerLowest,
-      child: DecoratedBox(
-        decoration: BoxDecoration(
-          border: Border(
-            top: BorderSide(color: scheme.outlineVariant, width: 0.8),
-          ),
-        ),
-        child: SafeArea(
-          top: false,
-          child: SizedBox(
-            height: 68,
-            child: LayoutBuilder(
-              builder: (context, box) {
-                final each = box.maxWidth / tabs.length;
-                const inset = 8.0;
-                return Stack(
-                  children: [
-                    // The ember: a soft lit pill that glides to the open place.
-                    AnimatedPositioned(
-                      duration: still
-                          ? Duration.zero
-                          : const Duration(milliseconds: 420),
-                      curve: Curves.easeOutBack,
-                      left: each * index + inset,
-                      top: 8,
-                      bottom: 8,
-                      width: each - inset * 2,
-                      child: IgnorePointer(
-                        child: DecoratedBox(
-                          decoration: BoxDecoration(
-                            borderRadius: BorderRadius.circular(16),
-                            color: scheme.primary.withValues(alpha: 0.12),
-                            border: Border.all(
-                              color: scheme.primary.withValues(alpha: 0.28),
-                              width: 0.8,
-                            ),
-                            boxShadow: [
-                              BoxShadow(
-                                color: scheme.primary.withValues(alpha: 0.22),
-                                blurRadius: 18,
-                                spreadRadius: -4,
-                              ),
-                            ],
-                          ),
-                        ),
-                      ),
+      color: scheme.surface,
+      child: SafeArea(
+        top: false,
+        minimum: const EdgeInsets.only(bottom: 10),
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(12, 6, 12, 0),
+          child: LayoutBuilder(
+            builder: (context, box) {
+              const pad = 5.0;
+              const gap = 2.0;
+              final each = ((box.maxWidth - pad * 2 - gap * 4 - 2) / tabs.length)
+                  .clamp(52.0, 70.0);
+              final width = each * tabs.length + gap * 4 + pad * 2 + 2;
+              return Center(
+                child: Container(
+                  width: width,
+                  height: 64,
+                  padding: const EdgeInsets.all(pad),
+                  decoration: BoxDecoration(
+                    color: scheme.surfaceContainerLow,
+                    borderRadius: BorderRadius.circular(999),
+                    border: Border.all(
+                      color: scheme.outlineVariant.withValues(alpha: 0.8),
                     ),
-                    Row(
-                      children: [
-                        for (final (i, (id, label, icon, lit)) in tabs.indexed)
-                          Expanded(
-                            child: TourTarget(
-                              id: 'nav-$id',
-                              child: Semantics(
-                                selected: i == index,
-                                button: true,
-                                child: InkResponse(
-                                  containedInkWell: true,
-                                  highlightShape: BoxShape.rectangle,
-                                  borderRadius: BorderRadius.circular(16),
-                                  onTap: () {
-                                    HapticFeedback.selectionClick();
-                                    onChanged(i);
-                                  },
-                                  child: _Place(
-                                    icon: i == index ? lit : icon,
-                                    lit: i == index,
-                                    label: t(label),
-                                    colour: i == index
-                                        ? scheme.primary
-                                        : scheme.onSurfaceVariant,
-                                    count: id == 'together' ? counts : null,
+                    boxShadow: const [
+                      BoxShadow(
+                        color: Color(0x8C000000),
+                        blurRadius: 40,
+                        spreadRadius: -20,
+                        offset: Offset(0, 18),
+                      ),
+                    ],
+                  ),
+                  child: Stack(
+                    children: [
+                      AnimatedPositioned(
+                        duration: still
+                            ? Duration.zero
+                            : const Duration(milliseconds: 300),
+                        curve: const Cubic(0.22, 1, 0.36, 1),
+                        left: (each + gap) * index,
+                        top: 0,
+                        bottom: 0,
+                        width: each,
+                        child: IgnorePointer(child: _Ember(scheme: scheme)),
+                      ),
+                      Row(
+                        children: [
+                          for (final (i, (id, label, icon, _))
+                              in tabs.indexed) ...[
+                            if (i > 0) const SizedBox(width: gap),
+                            SizedBox(
+                              width: each,
+                              child: TourTarget(
+                                id: 'nav-$id',
+                                child: Semantics(
+                                  selected: i == index,
+                                  button: true,
+                                  child: InkResponse(
+                                    containedInkWell: true,
+                                    highlightShape: BoxShape.rectangle,
+                                    borderRadius: BorderRadius.circular(999),
+                                    onTap: () {
+                                      HapticFeedback.selectionClick();
+                                      onChanged(i);
+                                    },
+                                    child: _Place(
+                                      icon: icon,
+                                      lit: i == index,
+                                      label: t(label),
+                                      colour: i == index
+                                          ? scheme.primary
+                                          : scheme.onSurfaceVariant,
+                                      count: id == 'together' ? counts : null,
+                                    ),
                                   ),
                                 ),
                               ),
                             ),
-                          ),
-                      ],
-                    ),
-                  ],
-                );
-              },
-            ),
+                          ],
+                        ],
+                      ),
+                    ],
+                  ),
+                ),
+              );
+            },
           ),
         ),
       ),
     );
   }
+}
+
+/// The light behind the open place: warm from above, with a gold rim.
+class _Ember extends StatelessWidget {
+  const _Ember({required this.scheme});
+
+  final ColorScheme scheme;
+
+  @override
+  Widget build(BuildContext context) => DecoratedBox(
+    decoration: BoxDecoration(
+      borderRadius: BorderRadius.circular(999),
+      border: Border.all(color: scheme.primary.withValues(alpha: 0.3)),
+      gradient: RadialGradient(
+        center: const Alignment(0, -1),
+        radius: 0.9,
+        colors: [
+          const Color(0xFFD9742A).withValues(alpha: 0.35),
+          scheme.primary.withValues(alpha: 0.14),
+        ],
+      ),
+      boxShadow: const [
+        BoxShadow(
+          color: Color(0x99000000),
+          blurRadius: 16,
+          spreadRadius: -8,
+          offset: Offset(0, 6),
+        ),
+      ],
+    ),
+  );
 }
 
 class _Place extends StatelessWidget {
@@ -141,7 +178,7 @@ class _Place extends StatelessWidget {
   final Unread? count;
 
   Widget _icon(BuildContext context) {
-    final glyph = Icon(icon, key: ValueKey(lit), size: 26, color: colour);
+    final glyph = Icon(icon, key: ValueKey(lit), size: 24, color: colour);
     final count = this.count;
     if (count == null) return glyph;
     final scheme = Theme.of(context).colorScheme;
@@ -181,6 +218,7 @@ class _Place extends StatelessWidget {
           overflow: TextOverflow.ellipsis,
           style: TextStyle(
             fontSize: 11.5,
+            letterSpacing: 0.3,
             color: colour,
             fontWeight: lit ? FontWeight.w600 : FontWeight.w400,
           ),

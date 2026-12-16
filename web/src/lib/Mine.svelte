@@ -1113,26 +1113,35 @@
     font-variant-numeric: tabular-nums;
     color: var(--accent);
   }
-  /* New look: the menus here are grouped cards, not bare lists. */
+  /* New look: each item of these menus is a card of its own, like Today's
+     "For today" boxes (the owner asked for every menu as cards). */
   :global(html[data-look='new']) .more {
-    border-radius: var(--radius-lg);
-    border: 1px solid color-mix(in srgb, var(--accent) 14%, var(--line));
-    background: var(--surface);
-    box-shadow: var(--elev-1);
-    overflow: hidden;
+    display: grid;
+    gap: 10px;
     margin-top: var(--space-3);
   }
   :global(html[data-look='new']) .more button {
     padding: var(--space-4) 40px var(--space-4) var(--space-4);
-    transition: background-color 200ms ease;
+    border-radius: 18px;
+    border: 1px solid color-mix(in srgb, var(--accent) 14%, var(--line));
+    background: var(--surface);
+    box-shadow: var(--elev-1);
+    transition:
+      background-color 200ms ease,
+      border-color 200ms ease,
+      transform 160ms cubic-bezier(0.22, 1, 0.36, 1);
   }
-  :global(html[data-look='new']) .more button:last-child {
-    border-bottom: none;
+  @media (hover: hover) and (pointer: fine) {
+    :global(html[data-look='new']) .more button:hover {
+      border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+    }
   }
   :global(html[data-look='new']) .more button::after {
     right: 18px;
+    border-color: var(--accent);
   }
   :global(html[data-look='new']) .more button:active {
-    background: color-mix(in srgb, var(--accent) 10%, transparent);
+    background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+    transform: scale(0.98);
   }
 </style>

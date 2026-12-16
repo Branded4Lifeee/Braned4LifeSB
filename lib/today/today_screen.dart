@@ -1,8 +1,9 @@
-import 'dart:math';
-
 import 'package:flutter/material.dart';
 
 import '../ui/reveal_words.dart';
+import '../ui/cards.dart';
+import '../ui/film.dart';
+import '../guide/guide_screen.dart';
 import '../art/art_content.dart';
 import '../art/art_image.dart';
 import '../art/art_places.dart';
@@ -18,7 +19,6 @@ import '../home_widgets/home_widgets.dart';
 import '../memory/memory_screen.dart';
 import '../plans_screen.dart';
 import '../prayer/daily_prayer_screen.dart';
-import '../search_screen.dart';
 import '../siege/siege_screen.dart';
 import '../siege/siege_service.dart';
 import '../study/calendar_screen.dart';
@@ -46,6 +46,7 @@ class TodayScreen extends StatelessWidget {
     required this.onGo,
     required this.onResume,
     this.onHear,
+    this.onTogether,
     this.pictureStore,
     this.updates,
     this.now,
@@ -63,6 +64,9 @@ class TodayScreen extends StatelessWidget {
 
   /// Reads a chapter aloud.
   final ValueChanged<Passage>? onHear;
+
+  /// Opens Together, for a group reading a plan.
+  final VoidCallback? onTogether;
 
   /// Null where nothing can be downloaded.
   final PictureStore? pictureStore;
@@ -118,16 +122,88 @@ class TodayScreen extends StatelessWidget {
         ?updates,
         ?updates?.installer,
       ]),
-      // Built whole, so that the tour can scroll to any part of it.
+      // Built whole, so that the tour can scroll to any part of it. The order
+      // is the website's (web/src/lib/Today.svelte): greeting, the verse of
+      // the day as a film still, the reading, the streak, the devotional,
+      // what is waiting, and the For today cards.
       builder: (context, _) {
         final today = _today();
+        final streak = streakOf(readingDays(settings, userData), time);
         return SingleChildScrollView(
-          padding: const EdgeInsets.only(bottom: 16),
+          padding: const EdgeInsets.only(bottom: 24),
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              _hero(context, time, today),
+              // A new version waits at the very top, where it is seen.
+              if (updates?.offered case final update?)
+                Padding(
+                  padding: const EdgeInsets.only(top: 8),
+                  child: GalleryRow(
+                    leading: const Icon(Icons.system_update_outlined),
+                    title: fill(t('Version {version} is ready'), {
+                      'version': update.version,
+                    }),
+                    under: updateStatus(updates!.installer),
+                    onTap: () => showUpdate(context, updates!, update),
+                  ),
+                ),
+              Padding(
+                padding: const EdgeInsets.fromLTRB(24, 28, 24, 8),
+                child: RiseLetters(_greeting(time)),
+              ),
+              _verseOfDay(context, time, today),
+              Padding(
+                padding: const EdgeInsets.symmetric(horizontal: 16),
+                child: _next(context, today),
+              ),
+              if (streak.current > 0 || streak.best > 0)
+                StreakCard(streak: streak, now: time),
+              DevotionalCard(settings: settings),
+              if (onTogether case final together?
+                  when settings.followed.any(
+                    (plan) => plan.key.startsWith('own.g-'),
+                  ))
+                Padding(
+                  padding: const EdgeInsets.fromLTRB(16, 12, 16, 0),
+                  child: SoftCard(
+                    lit: true,
+                    onTap: together,
+                    child: Row(
+                      children: [
+                        Icon(
+                          Icons.groups_outlined,
+                          color: Theme.of(context).colorScheme.primary,
+                        ),
+                        const SizedBox(width: 14),
+                        Expanded(
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                t('Your group is reading'),
+                                style: const TextStyle(
+                                  fontWeight: FontWeight.w700,
+                                ),
+                              ),
+                              Text(
+                                t('See who has read today'),
+                                style: TextStyle(
+                                  color: Theme.of(
+                                    context,
+                                  ).colorScheme.onSurfaceVariant,
+                                ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              const SizedBox(height: 8),
               ..._rows(context, time, today),
+              CardHeading(t('For today')),
+              CardStrip(children: _forToday(context, time)),
             ],
           ),
         );
@@ -135,60 +211,59 @@ class TodayScreen extends StatelessWidget {
     );
   }
 
-  Widget _hero(
+  String _greeting(DateTime time) => time.hour < 12
+      ? t('Good morning')
+      : time.hour < 18
+      ? t('Good afternoon')
+      : t('Good evening');
+
+  /// The day's verse as a film still: the engraving runs edge to edge,
+  /// drifts, and dissolves into the page, light falls from above, and the
+  /// words surface one by one. The same verse the home screen widget shows.
+  static final _verses = Expando<List<Map<String, Object>>>();
+
+  Widget _verseOfDay(
     BuildContext context,
     DateTime time,
     (ReadingPlan, int, List<Passage>)? today,
   ) {
-    final theme = Theme.of(context);
-    final scheme = theme.colorScheme;
-    final greeting = time.hour < 12
-        ? t('Good morning')
-        : time.hour < 18
-        ? t('Good afternoon')
-        : t('Good evening');
+    final verses = _verses[repository] ??= verseCards(repository);
+    if (verses.isEmpty) return const SizedBox.shrink();
+    final verse = verses[dayNumber(time) % verses.length];
+    final scheme = Theme.of(context).colorScheme;
+    final ref = verse['ref'] as String;
+    final text = verse['text'] as String;
+    final at = Passage(
+      verse['book'] as int,
+      verse['chapter'] as int,
+      verse['verse'] as int,
+    );
+    final (art, _) = _art(today?.$3 ?? [settings.lastPassage], time);
     final screen = MediaQuery.sizeOf(context);
-    final height = min(max(screen.height * 0.66, 380.0), 680.0);
+    final height = (screen.height * 0.74).clamp(460.0, 720.0);
+    final size = (screen.width * 0.086).clamp(30.0, 46.0);
+    final device = DeviceScope.of(context);
 
-    final last = settings.lastPassage;
-    final Passage target;
-    final String title;
-    final String words;
-    final List<Passage> chapters;
-    if (today case (final plan, final day, final due)) {
-      final runs = planRuns(repository, due);
-      target = runs.first.$2;
-      title = '${t('Today:')}\n${runs.map((run) => run.$1).join(', ')}';
-      words = fill(t('Day {n} of {all}, about {min} min. {plan}.'), {
-        'n': day + 1,
-        'all': plan.days,
-        'min': planMinutes(repository, due),
-        'plan': plan.title,
-      });
-      chapters = due;
-    } else {
-      final book = repository.book(last.book);
-      target = last;
-      title = '${t('Continue in')}\n${book.name} ${last.chapter}';
-      words =
-          repository
-              .chapter(last)
-              .where((verse) => verse.label != '0')
-              .firstOrNull
-              ?.english ??
-          '';
-      chapters = [last];
-    }
-    final (art, pictures) = _art(chapters, time);
-    final plain = TextButton.styleFrom(foregroundColor: scheme.onSurface);
-
-    return ConstrainedBox(
-      constraints: BoxConstraints(minHeight: height),
-      child: Stack(
-        alignment: Alignment.bottomLeft,
-        children: [
-          Positioned.fill(
-            child: GestureDetector(
+    return SizedBox(
+      height: height,
+      child: ShaderMask(
+        // The still fades in from the page above and out into the page below.
+        blendMode: BlendMode.dstIn,
+        shaderCallback: (box) => const LinearGradient(
+          begin: Alignment.topCenter,
+          end: Alignment.bottomCenter,
+          colors: [
+            Color(0x00000000),
+            Color(0xFF000000),
+            Color(0xFF000000),
+            Color(0x00000000),
+          ],
+          stops: [0, 0.14, 0.86, 1],
+        ).createShader(box),
+        child: Stack(
+          fit: StackFit.expand,
+          children: [
+            GestureDetector(
               onTap: () => _open(
                 context,
                 ArtScreen(
@@ -200,252 +275,401 @@ class TodayScreen extends StatelessWidget {
               ),
               child: Hero(
                 tag: 'art-today-${art.number}',
-                child: ArtImage(
-                  art,
-                  store: pictureStore,
-                  alignment: const Alignment(0, -0.55),
+                child: Drift(
+                  child: ColorFiltered(
+                    colorFilter: const ColorFilter.matrix(_filmGrade),
+                    child: ArtImage(
+                      art,
+                      store: pictureStore,
+                      alignment: const Alignment(0, -0.44),
+                    ),
+                  ),
                 ),
               ),
             ),
-          ),
-          const Positioned.fill(
-            child: IgnorePointer(child: ArtFade(from: 0.4, top: true)),
-          ),
-          Positioned(
-            left: 20,
-            right: 8,
-            top: MediaQuery.paddingOf(context).top + 4,
-            child: Row(
-              children: [
-                Expanded(
-                  child: Text(
-                    greeting,
-                    style: const TextStyle(
-                      fontFamily: 'Spectral',
-                      fontSize: 20,
-                    ),
+            IgnorePointer(
+              child: DecoratedBox(
+                decoration: BoxDecoration(
+                  gradient: LinearGradient(
+                    begin: Alignment.bottomCenter,
+                    end: Alignment.topCenter,
+                    colors: [
+                      scheme.surface,
+                      scheme.surface.withValues(alpha: 0.55),
+                      scheme.surface.withValues(alpha: 0),
+                    ],
+                    stops: const [0.02, 0.45, 1],
                   ),
                 ),
-                TourTarget(
-                  id: 'search',
-                  child: IconButton(
-                    tooltip: t('Search'),
-                    iconSize: 28,
-                    icon: const Icon(Icons.search),
-                    onPressed: () => _open(
-                      context,
-                      SearchScreen(repository: repository, userData: userData),
-                    ),
-                  ),
-                ),
-              ],
+              ),
             ),
-          ),
-          Padding(
-            padding: EdgeInsets.fromLTRB(20, height * 0.42, 20, 12),
-            child: SizedBox(
-              width: double.infinity,
+            if (Theme.of(context).brightness == Brightness.dark)
+              const IgnorePointer(child: CustomPaint(painter: _Rays())),
+            Positioned(
+              left: 24,
+              right: 24,
+              bottom: 40 + screen.height * 0.04,
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min,
                 children: [
+                  RevealWords(
+                    text,
+                    style: TextStyle(
+                      fontFamily: 'Spectral',
+                      fontSize: size,
+                      height: 1.12,
+                      letterSpacing: -0.012 * size,
+                      color: scheme.onSurface,
+                      shadows: [
+                        Shadow(
+                          color: scheme.surface.withValues(alpha: 0.7),
+                          blurRadius: 18,
+                          offset: const Offset(0, 1),
+                        ),
+                      ],
+                    ),
+                  ),
+                  const SizedBox(height: 12),
                   Semantics(
                     header: true,
-                    child: Text(title, style: galleryTitle(context, 42)),
-                  ),
-                  const SizedBox(height: 10),
-                  Text(
-                    words,
-                    maxLines: 3,
-                    overflow: TextOverflow.ellipsis,
-                    style: const TextStyle(
-                      fontFamily: 'Spectral',
-                      fontSize: 16.5,
-                      height: 1.45,
-                    ),
-                  ),
-                  if (today case (final plan, final day, _)) ...[
-                    const SizedBox(height: 10),
-                    ClipRRect(
-                      borderRadius: BorderRadius.circular(3),
-                      child: LinearProgressIndicator(
-                        value: day / plan.days,
-                        minHeight: 5,
-                        backgroundColor: scheme.outlineVariant,
-                      ),
-                    ),
-                  ],
-                  if (pictures) ...[
-                    const SizedBox(height: 4),
-                    Text(
-                      fill(t('Pictured: {title}'), {'title': art.title}),
+                    child: Text(
+                      t('Verse of the day').toUpperCase(),
                       style: TextStyle(
-                        fontSize: 12.5,
-                        color: scheme.onSurfaceVariant,
+                        fontSize: 12,
+                        letterSpacing: 2.6,
+                        fontWeight: FontWeight.w700,
+                        color: scheme.primary,
                       ),
                     ),
-                  ],
+                  ),
                   const SizedBox(height: 16),
                   Wrap(
-                    spacing: 10,
-                    runSpacing: 8,
+                    alignment: WrapAlignment.spaceBetween,
                     crossAxisAlignment: WrapCrossAlignment.center,
+                    spacing: 8,
+                    runSpacing: 8,
                     children: [
-                      TourTarget(
-                        id: 'continue',
-                        child: FilledButton(
-                          style: FilledButton.styleFrom(
-                            padding: const EdgeInsets.symmetric(
-                              horizontal: 32,
-                              vertical: 14,
-                            ),
+                      Padding(
+                        padding: const EdgeInsets.only(right: 8),
+                        child: Text(
+                          ref,
+                          style: TextStyle(
+                            fontSize: 15,
+                            color: scheme.onSurface.withValues(alpha: 0.85),
                           ),
-                          onPressed: () =>
-                              today == null ? onResume() : onGo(target),
-                          child: Text(t('Read')),
                         ),
                       ),
-                      if (onHear case final hear?)
-                        TextButton.icon(
-                          style: plain,
-                          onPressed: () => hear(target),
-                          icon: const Icon(Icons.play_arrow_rounded),
-                          label: Text(t('Listen')),
-                        ),
-                      if (today case (final plan, final day, _))
-                        TextButton.icon(
-                          style: plain,
-                          onPressed: () {
-                            settings.activePlan = plan.key;
-                            settings.setDayRead(plan.key, day, true);
-                          },
-                          icon: const Icon(Icons.check_rounded),
-                          label: Text(t('Mark day read')),
-                        ),
+                      Row(
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Flexible(
+                            child: _Glass(
+                              onTap: () => onGo(at),
+                              child: Text(
+                                t('Read in context'),
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: const TextStyle(
+                                  fontSize: 14,
+                                  fontWeight: FontWeight.w700,
+                                ),
+                              ),
+                            ),
+                          ),
+                          if (device != null) ...[
+                            const SizedBox(width: 8),
+                            _Glass(
+                              round: true,
+                              tooltip: t('Share'),
+                              onTap: () => device.share('“$text” $ref'),
+                              child: const Icon(Icons.ios_share, size: 18),
+                            ),
+                          ],
+                        ],
+                      ),
                     ],
                   ),
                 ],
               ),
             ),
+          ],
+        ),
+      ),
+    );
+  }
+
+  /// The website's grade on the engravings: a little sepia, a little more
+  /// contrast, a little darker.
+  static const List<double> _filmGrade = [
+    0.836, 0.252, 0.062, 0, -10, //
+    0.115, 0.884, 0.055, 0, -10, //
+    0.089, 0.175, 0.638, 0, -10, //
+    0, 0, 0, 1, 0,
+  ];
+
+  /// Today's reading, or where the reader left off, with Read.
+  Widget _next(BuildContext context, (ReadingPlan, int, List<Passage>)? today) {
+    final scheme = Theme.of(context).colorScheme;
+    final last = settings.lastPassage;
+    final Passage target;
+    final String heading;
+    final String? count;
+    final String title;
+    final String under;
+    if (today case (final plan, final day, final due)) {
+      final runs = planRuns(repository, due);
+      target = runs.first.$2;
+      heading = t('Today’s reading');
+      count = fill(t('Day {n} of {all}'), {'n': day + 1, 'all': plan.days});
+      title = runs.map((run) => run.$1).join(', ');
+      under = fill(t('{plan}, about {min} min'), {
+        'plan': plan.title,
+        'min': planMinutes(repository, due),
+      });
+    } else {
+      target = last;
+      heading = t('Continue reading');
+      count = null;
+      title = '${repository.book(last.book).name} ${last.chapter}';
+      under =
+          repository
+              .chapter(last)
+              .where((verse) => verse.label != '0')
+              .firstOrNull
+              ?.english ??
+          '';
+    }
+    final small = TextStyle(fontSize: 14, color: scheme.onSurfaceVariant);
+    return SoftCard(
+      padding: const EdgeInsets.fromLTRB(20, 16, 20, 12),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          Row(
+            children: [
+              Expanded(
+                child: Semantics(
+                  header: true,
+                  child: Text(
+                    heading,
+                    style: small.copyWith(fontWeight: FontWeight.w700),
+                  ),
+                ),
+              ),
+              if (count != null) Text(count, style: small),
+            ],
+          ),
+          const SizedBox(height: 10),
+          Row(
+            children: [
+              Expanded(
+                child: Column(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [
+                    Text(
+                      title,
+                      style: galleryTitle(
+                        context,
+                        30,
+                      ).copyWith(fontWeight: FontWeight.w400, height: 1.15),
+                    ),
+                    const SizedBox(height: 4),
+                    Text(
+                      under,
+                      maxLines: 2,
+                      overflow: TextOverflow.ellipsis,
+                      style: small.copyWith(
+                        fontFamily: today == null ? 'Spectral' : null,
+                        fontSize: today == null ? 15 : 14,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+              const SizedBox(width: 16),
+              TourTarget(
+                id: 'continue',
+                child: FilledButton(
+                  style: FilledButton.styleFrom(
+                    minimumSize: const Size(96, 52),
+                    padding: const EdgeInsets.symmetric(horizontal: 28),
+                    shape: const StadiumBorder(),
+                    elevation: 6,
+                    shadowColor: const Color(0xCC000000),
+                  ),
+                  onPressed: () => today == null ? onResume() : onGo(target),
+                  child: Text(
+                    t('Read'),
+                    style: const TextStyle(
+                      fontWeight: FontWeight.w700,
+                      fontSize: 16,
+                    ),
+                  ),
+                ),
+              ),
+            ],
+          ),
+          if (today case (final plan, final day, _)) ...[
+            const SizedBox(height: 14),
+            ClipRRect(
+              borderRadius: BorderRadius.circular(3),
+              child: SizedBox(
+                height: 6,
+                child: Stack(
+                  fit: StackFit.expand,
+                  children: [
+                    ColoredBox(color: scheme.onSurface.withValues(alpha: 0.1)),
+                    FractionallySizedBox(
+                      alignment: Alignment.centerLeft,
+                      widthFactor: (day / plan.days).clamp(0.02, 1.0),
+                      child: const DecoratedBox(
+                        decoration: BoxDecoration(
+                          gradient: LinearGradient(
+                            colors: [Color(0xFFD9742A), Color(0xFFDCB36A)],
+                          ),
+                        ),
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+            ),
+          ],
+          Wrap(
+            alignment: WrapAlignment.spaceBetween,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              if (today case (final plan, final day, _))
+                TextButton.icon(
+                  style: TextButton.styleFrom(padding: EdgeInsets.zero),
+                  onPressed: () {
+                    settings.activePlan = plan.key;
+                    settings.setDayRead(plan.key, day, true);
+                  },
+                  icon: const Icon(Icons.check_rounded, size: 18),
+                  label: Text(t('Mark day read')),
+                ),
+              if (onHear case final hear?)
+                TextButton.icon(
+                  style: TextButton.styleFrom(
+                    foregroundColor: scheme.onSurface,
+                  ),
+                  onPressed: () => hear(target),
+                  icon: const Icon(Icons.play_arrow_rounded),
+                  label: Text(t('Listen')),
+                ),
+            ],
           ),
         ],
       ),
     );
   }
 
-  /// The day's verse: the same one the home screen widget shows.
-  static final _verses = Expando<List<Map<String, Object>>>();
-
-  Widget _verseOfDay(BuildContext context, int day) {
-    final verses = _verses[repository] ??= verseCards(repository);
-    if (verses.isEmpty) return const SizedBox.shrink();
-    final verse = verses[day % verses.length];
-    final scheme = Theme.of(context).colorScheme;
-    final ref = verse['ref'] as String;
-    final text = verse['text'] as String;
-    final at = Passage(
-      verse['book'] as int,
-      verse['chapter'] as int,
-      verse['verse'] as int,
-    );
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(16, 8, 16, 12),
-      child: DecoratedBox(
-        // Lit from above like a candle, with a gold rim and a warm glow.
-        decoration: BoxDecoration(
-          gradient: RadialGradient(
-            center: const Alignment(0, -1.2),
-            radius: 1.3,
-            colors: [
-              Color.alphaBlend(
-                scheme.primary.withValues(alpha: 0.16),
-                scheme.surfaceContainerLow,
+  /// The cards under For today, as on the website.
+  List<Widget> _forToday(BuildContext context, DateTime time) {
+    final cards = <Widget>[];
+    final evening = eveningAt(time);
+    if (repository.prayer.available) {
+      final prayer = repository.prayer;
+      final appointment = prayer.appointment(prayer.churchDay(time));
+      cards.add(
+        TourTarget(
+          id: 'prayer',
+          child: CardTile(
+            minHeight: 118,
+            label: evening ? t('Evening prayer') : t('Morning prayer'),
+            title: t('Daily prayer'),
+            under:
+                '${appointment.title}. '
+                '${evening ? t('Evening Prayer') : t('Morning Prayer')}: '
+                '${officeSummary(evening ? appointment.evening : appointment.morning)}',
+            onTap: () => _open(
+              context,
+              DailyPrayerScreen(
+                repository: repository,
+                settings: settings,
+                now: now,
               ),
-              scheme.surfaceContainerLow,
-            ],
-          ),
-          borderRadius: BorderRadius.circular(24),
-          border: Border.all(color: scheme.primary.withValues(alpha: 0.35)),
-          boxShadow: [
-            BoxShadow(
-              color: scheme.primary.withValues(alpha: 0.18),
-              blurRadius: 36,
-              spreadRadius: -8,
-              offset: const Offset(0, 10),
             ),
-          ],
+          ),
         ),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(22, 22, 12, 8),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                t('Verse of the day').toUpperCase(),
-                style: TextStyle(
-                  fontSize: 12,
-                  letterSpacing: 1.6,
-                  fontWeight: FontWeight.w600,
-                  color: scheme.primary,
+      );
+    }
+
+    // The next feast within a fortnight, church or Jewish.
+    final coming = upcomingFeasts(time, count: 1);
+    if (coming.isNotEmpty &&
+        coming.first.date
+                .difference(DateTime.utc(time.year, time.month, time.day))
+                .inDays <=
+            14) {
+      final next = coming.first;
+      cards.add(
+        CardTile(
+          minHeight: 118,
+          label: t('Coming up'),
+          title: next.feast.name,
+          under: '${feastDate(next.date)}, ${daysUntil(next.date, time)}',
+          onTap: () =>
+              _open(context, CalendarScreen(repository: repository, now: now)),
+        ),
+      );
+    }
+
+    // Its verses are the King James Version, which is held back in the UK.
+    if (!repository.inUk) {
+      cards.add(
+        CardTile(
+          minHeight: 118,
+          label: evening ? t('Evening') : t('Morning'),
+          title: t('Daily Light'),
+          under: t('A short reading made of verses'),
+          onTap: () => _open(context, DailyLightScreen(now: now)),
+        ),
+      );
+    }
+
+    if (Siege.current case final siege?) {
+      cards.add(
+        ListenableBuilder(
+          listenable: siege,
+          builder: (context, _) => !siege.on
+              ? const SizedBox.shrink()
+              : CardTile(
+                  minHeight: 118,
+                  label: t('Ask anything'),
+                  title: t('Siege'),
+                  under: t('A Bible teacher who opens the verses with you'),
+                  onTap: () => askSiege(context),
                 ),
-              ),
-              const SizedBox(height: 10),
-              Padding(
-                padding: const EdgeInsets.only(right: 8),
-                child: RevealWords(
-                  text,
-                  style: TextStyle(
-                    fontFamily: 'Spectral',
-                    fontSize: 25,
-                    height: 1.3,
-                    color: scheme.onSurface,
-                    shadows: [
-                      Shadow(
-                        color: scheme.primary.withValues(alpha: 0.3),
-                        blurRadius: 18,
-                      ),
-                    ],
-                  ),
-                ),
-              ),
-              const SizedBox(height: 6),
-              Text(ref, style: TextStyle(color: scheme.onSurfaceVariant)),
-              Row(
-                children: [
-                  Expanded(
-                    child: Align(
-                      alignment: Alignment.centerLeft,
-                      child: TextButton(
-                        onPressed: () => onGo(at),
-                        child: Text(
-                          t('Read in context'),
-                          maxLines: 1,
-                          overflow: TextOverflow.ellipsis,
-                        ),
-                      ),
-                    ),
-                  ),
-                  AskSiegeButton(
-                    from: (
-                      ref: '${repository.book(at.book).code}.${at.chapter}.${at.verse}',
-                      name: ref,
-                    ),
-                  ),
-                  if (DeviceScope.of(context) case final device?)
-                    IconButton(
-                      tooltip: t('Share'),
-                      icon: const Icon(Icons.ios_share),
-                      onPressed: () => device.share('“$text” $ref'),
-                    ),
-                ],
-              ),
-            ],
+        ),
+      );
+    }
+
+    cards.add(
+      CardTile(
+        minHeight: 118,
+        label: t('When you need it'),
+        title: t('How are you?'),
+        under: t('Passages for how you feel'),
+        onTap: () => _open(
+          context,
+          Builder(
+            builder: (page) => GuideScreen(
+              repository: repository,
+              userData: userData,
+              settings: settings,
+              onGo: (passage) => Navigator.of(page).pop(passage),
+            ),
           ),
         ),
       ),
     );
+    return cards;
   }
 
+  /// What is waiting for the reader, between the cards above and For today.
   List<Widget> _rows(
     BuildContext context,
     DateTime time,
@@ -453,28 +677,6 @@ class TodayScreen extends StatelessWidget {
   ) {
     final day = dayNumber(time);
     final rows = <Widget>[];
-
-    if (updates?.offered case final update?) {
-      rows.add(
-        GalleryRow(
-          leading: const Icon(Icons.system_update_outlined),
-          title: fill(t('Version {version} is ready'), {
-            'version': update.version,
-          }),
-          under: updateStatus(updates!.installer),
-          onTap: () => showUpdate(context, updates!, update),
-        ),
-      );
-    }
-
-    final streak = streakOf(readingDays(settings, userData), time);
-    if (streak.current > 0 || streak.best > 0) {
-      rows.add(StreakCard(streak: streak, now: time));
-    }
-
-    rows.add(DevotionalCard(settings: settings));
-
-    rows.add(_verseOfDay(context, day));
 
     final last = settings.lastPassage;
     if (today != null) {
@@ -485,22 +687,6 @@ class TodayScreen extends StatelessWidget {
           }),
           under: t('Where you left off'),
           onTap: onResume,
-        ),
-      );
-    }
-
-    if (Siege.current case final siege?) {
-      rows.add(
-        ListenableBuilder(
-          listenable: siege,
-          builder: (context, _) => !siege.on
-              ? const SizedBox.shrink()
-              : GalleryRow(
-                  leading: const Icon(Icons.forum_outlined),
-                  title: t('Ask Siege'),
-                  under: t('Questions about the Bible, and sermon plans'),
-                  onTap: () => askSiege(context),
-                ),
         ),
       );
     }
@@ -583,64 +769,7 @@ class TodayScreen extends StatelessWidget {
       }
     }
 
-    if (repository.prayer.available) {
-      final prayer = repository.prayer;
-      final church = prayer.churchDay(time);
-      final appointment = prayer.appointment(church);
-      rows.add(
-        TourTarget(
-          id: 'prayer',
-          child: GalleryRow(
-            title: t('Daily prayer'),
-            under:
-                '${appointment.title}. '
-                '${eveningAt(time) ? t('Evening Prayer') : t('Morning Prayer')}: '
-                '${officeSummary(eveningAt(time) ? appointment.evening : appointment.morning)}',
-            onTap: () => _open(
-              context,
-              DailyPrayerScreen(
-                repository: repository,
-                settings: settings,
-                now: now,
-              ),
-            ),
-          ),
-        ),
-      );
-    }
-
-    // The next feast within a fortnight, church or Jewish.
-    final coming = upcomingFeasts(time, count: 1);
-    if (coming.isNotEmpty &&
-        coming.first.date
-                .difference(DateTime.utc(time.year, time.month, time.day))
-                .inDays <=
-            14) {
-      final next = coming.first;
-      rows.add(
-        GalleryRow(
-          title: next.feast.name,
-          under:
-              '${feastDate(next.date)}, ${daysUntil(next.date, time)}. '
-              '${t('Touch for readings.')}',
-          onTap: () =>
-              _open(context, CalendarScreen(repository: repository, now: now)),
-        ),
-      );
-    }
-
-    // Its verses are the King James Version, which is held back in the UK.
-    if (!repository.inUk) {
-      rows.add(
-        GalleryRow(
-          title: t('Daily Light'),
-          under: eveningAt(time)
-              ? t('An evening reading made of verses')
-              : t('A morning reading made of verses'),
-          onTap: () => _open(context, DailyLightScreen(now: now)),
-        ),
-      );
-    }
+    if (_backUpDue(day)) rows.add(_backUp(context, day));
 
     Widget plans() => PlansScreen(
       repository: repository,
@@ -673,8 +802,6 @@ class TodayScreen extends StatelessWidget {
         ),
       );
     }
-
-    if (_backUpDue(day)) rows.add(_backUp(context, day));
     return rows;
   }
 
@@ -729,4 +856,89 @@ class TodayScreen extends StatelessWidget {
       ),
     );
   }
+}
+
+/// A soft pill over the picture, as the website's `.soft` buttons.
+class _Glass extends StatelessWidget {
+  const _Glass({
+    required this.child,
+    required this.onTap,
+    this.round = false,
+    this.tooltip,
+  });
+
+  final Widget child;
+  final VoidCallback onTap;
+  final bool round;
+  final String? tooltip;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final button = Material(
+      color: scheme.onSurface.withValues(alpha: 0.1),
+      shape: StadiumBorder(
+        side: BorderSide(color: scheme.onSurface.withValues(alpha: 0.14)),
+      ),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: onTap,
+        child: SizedBox(
+          height: 44,
+          width: round ? 44 : null,
+          child: Padding(
+            padding: EdgeInsets.symmetric(horizontal: round ? 0 : 16),
+            child: Center(
+              child: DefaultTextStyle.merge(
+                style: TextStyle(color: scheme.onSurface),
+                child: IconTheme.merge(
+                  data: IconThemeData(color: scheme.onSurface),
+                  child: child,
+                ),
+              ),
+            ),
+          ),
+        ),
+      ),
+    );
+    return tooltip == null ? button : Tooltip(message: tooltip!, child: button);
+  }
+}
+
+/// Light falling from above the picture in thin rays, fading out from where
+/// it starts, as the website's `.rays`.
+class _Rays extends CustomPainter {
+  const _Rays();
+
+  @override
+  void paint(Canvas canvas, Size size) {
+    final centre = Offset(size.width / 2, size.height * 0.18);
+    final reach = size.longestSide * 0.9;
+    final paint = Paint()
+      ..shader = RadialGradient(
+        colors: [
+          const Color(0xFFD9742A).withValues(alpha: 0.07),
+          const Color(0x00D9742A),
+        ],
+      ).createShader(Rect.fromCircle(center: centre, radius: reach * 0.6));
+    const period = 13.0;
+    const lit = 4.0;
+    for (var a = 0.0; a < 360; a += period) {
+      final from = a * 3.14159265 / 180;
+      final sweep = lit * 3.14159265 / 180;
+      final path = Path()
+        ..moveTo(centre.dx, centre.dy)
+        ..arcTo(
+          Rect.fromCircle(center: centre, radius: reach),
+          from,
+          sweep,
+          false,
+        )
+        ..close();
+      canvas.drawPath(path, paint);
+    }
+  }
+
+  @override
+  bool shouldRepaint(_Rays old) => false;
 }

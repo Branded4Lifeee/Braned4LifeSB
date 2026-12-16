@@ -153,7 +153,7 @@ void main() {
 
   testWidgets('without internet the app opens as usual', (tester) async {
     await open(tester, await updates(null));
-    expect(find.text('Continue in\nGenesis 1'), findsOneWidget);
+    expect(find.text('Continue reading'), findsOneWidget);
     expect(find.textContaining('is ready'), findsNothing);
     expect(find.byType(BottomSheet), findsNothing);
   });

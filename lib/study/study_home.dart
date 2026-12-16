@@ -15,6 +15,7 @@ import '../prayer/daily_prayer_screen.dart';
 import '../prayer/prayer_journal_screen.dart';
 import '../settings.dart';
 import '../tour/tour_target.dart';
+import '../ui/cards.dart';
 import '../ui/gallery.dart';
 import 'aramaic_screen.dart';
 import 'book_guides_screen.dart';
@@ -287,23 +288,56 @@ class StudyHome extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           if (header) TabHeader(title: t('Study')),
-          Column(
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              for (final (id, title, under, art, page) in shown)
-                TourTarget(
-                  id: 'study-$id',
-                  child: ArtBand(
-                    art: heroArt(art),
-                    title: title,
-                    under: under,
-                    onTap: () => _open(context, page),
+          // As the website's rooms: each page is a card with an icon, two to
+          // a row.
+          Padding(
+            padding: const EdgeInsets.only(top: 8),
+            child: CardGrid(
+              children: [
+                for (final (id, title, under, _, page) in shown)
+                  TourTarget(
+                    id: 'study-$id',
+                    child: CardTile(
+                      icon: _icons[id] ?? Icons.auto_stories_outlined,
+                      title: title,
+                      under: under,
+                      onTap: () => _open(context, page),
+                    ),
                   ),
-                ),
-            ],
+              ],
+            ),
           ),
         ],
       ),
     );
   }
 }
+
+/// A line icon for each way of studying, as the website's room cards.
+const _icons = <String, IconData>{
+  'guides': Icons.menu_book_outlined,
+  'side': Icons.view_column_outlined,
+  'retold': Icons.autorenew,
+  'quotes': Icons.format_quote_outlined,
+  'variants': Icons.difference_outlined,
+  'dictionary': Icons.import_contacts_outlined,
+  'topics': Icons.segment,
+  'themes': Icons.article_outlined,
+  'kinds': Icons.grid_view_outlined,
+  'connections': Icons.hub_outlined,
+  'sermons': Icons.edit_note,
+  'packs': Icons.layers_outlined,
+  'plans': Icons.calendar_month_outlined,
+  'paths': Icons.route_outlined,
+  'memory': Icons.psychology_outlined,
+  'learn': Icons.translate,
+  'language': Icons.record_voice_over_outlined,
+  'maps': Icons.map_outlined,
+  'timeline': Icons.timeline,
+  'charts': Icons.account_tree_outlined,
+  'web': Icons.share_outlined,
+  'prayer': Icons.wb_twilight_outlined,
+  'journal': Icons.volunteer_activism_outlined,
+  'calendar': Icons.event_outlined,
+  'feelings': Icons.favorite_border,
+};

@@ -31,10 +31,18 @@ Compared side by side at phone size (website at branded4life.net/StudyBible, app
 ## Menus and sub-menus
 - Owner wants every menu as cards like the "For today" boxes, in the app and on the website.
 
-## Status
-- [ ] Shell: top bar and floating dock
-- [ ] Today
-- [ ] Explore tiles
-- [ ] Reader title card
-- [ ] Together and You
-- [ ] Menus as cards (app and website)
+## Status (2026-12-16)
+- [x] Shell: top bar (lib/ui/top_bar.dart) on every tab but the reader; floating rounded dock with the gliding light (lib/ui/gallery_nav.dart).
+- [x] Today (lib/today/today_screen.dart): website order. Greeting with rising letters, verse of the day as a film still (drift, grade, rays, words surface), reading card with Read, streak, devotional, group card, rows, For today cards that scroll sideways. A new version's row sits at the very top.
+- [x] Explore: picture tiles (ArtTile in lib/ui/cards.dart) as the website, with Stories as its own tile; each room's pages are icon cards two to a row (study_home.dart).
+- [x] Reader: title card (book name spaced in gold, huge number in a candle glow, rule, Listen and With a friend, intro and date on chapter 1); compact under 720 px tall so the first verse stays in sight. Section headings in gold italic between rules (verse_tile.dart).
+- [x] Together: Read with a friend card with two buttons, serif headings with hairlines, the website's wording.
+- [x] You: three stat boxes (chapters read, notes, highlights); no picture header.
+- [x] Menus as cards: every GalleryRow in the app is its own card (lib/ui/gallery.dart). On the website, `.pg nav > .row`, Mine `.more` buttons and Today's rows are separate cards (new look).
+- Shared pieces: lib/ui/cards.dart (SoftCard, CardTile, CardGrid, CardStrip, CardHeading, ArtTile), lib/ui/film.dart (RiseLetters, Drift, filmMotion: off in tests and under reduced motion).
+- Tests: verses can sit below a short test screen now; test/nav.dart `tapIn` scrolls them into sight first.
+
+## Still different
+- No drop cap on the first verse, no reading progress thread, no Present button in the app reader.
+- The website's You lists notes and highlights on the page; the app opens them as a page.
+- The app has no Aurora background glow, only the sparks.

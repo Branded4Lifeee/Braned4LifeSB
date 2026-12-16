@@ -14,6 +14,7 @@ import '../settings.dart';
 import '../study/my_studies.dart';
 import '../study/studies_screen.dart';
 import '../theme.dart';
+import '../ui/cards.dart';
 import '../ui/gallery.dart';
 import 'together.dart';
 
@@ -75,14 +76,16 @@ class TogetherHub extends StatelessWidget {
       return ListView(
         padding: EdgeInsets.zero,
         children: [
-          TabHeader(title: t('Together'), art: heroArt(92)),
+          TabHeader(title: t('Together')),
           if (onMessages case final open?)
             _MessagesCard(unread: unread, onTap: open),
           _FriendCard(onFriend: onFriend),
-          _Label(t('Groups')),
+          _Label(t('Your groups')),
           if (groups.isEmpty)
             _Empty(
-              t('Read a plan with your church or friends, a day at a time.'),
+              t(
+                'Share a reading plan with a church or small group, and everyone reads the same passages each day.',
+              ),
             )
           else
             for (final (i, plan) in groups.indexed)
@@ -98,16 +101,19 @@ class TogetherHub extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(20, 8, 20, 0),
             child: Align(
               alignment: Alignment.centerLeft,
-              child: TextButton.icon(
-                onPressed: () => _open(context, _plans),
-                icon: const Icon(Icons.add),
-                label: Text(t('Start a group plan')),
+              child: _Link(
+                t('Start a group plan'),
+                () => _open(context, _plans),
               ),
             ),
           ),
           _Label(t('Shared with you')),
           if (followed.isEmpty)
-            _Empty(t('Studies friends share with you show here.'))
+            _Empty(
+              t(
+                'Studies, lists and notes others send you by a branded4life.net link show here once you open them.',
+              ),
+            )
           else
             for (final (i, study) in followed.indexed)
               GalleryRow(
@@ -128,11 +134,7 @@ class TogetherHub extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(20, 8, 20, 32),
             child: Align(
               alignment: Alignment.centerLeft,
-              child: TextButton.icon(
-                onPressed: () => _open(context, _studies),
-                icon: const Icon(Icons.school_outlined),
-                label: Text(t('Your studies')),
-              ),
+              child: _Link(t('Your studies'), () => _open(context, _studies)),
             ),
           ),
         ],
@@ -154,51 +156,70 @@ class _FriendCard extends StatelessWidget {
     final friends = together.friends.length;
     return Padding(
       padding: const EdgeInsets.fromLTRB(16, 4, 16, 8),
-      child: DecoratedBox(
-        decoration: BoxDecoration(
-          color: scheme.surfaceContainerLow,
-          borderRadius: BorderRadius.circular(20),
-          border: Border.all(color: scheme.outlineVariant),
-        ),
-        child: Padding(
-          padding: const EdgeInsets.fromLTRB(20, 18, 20, 18),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Row(
-                children: [
-                  Icon(Icons.people_alt_outlined, color: scheme.primary),
-                  const SizedBox(width: 12),
-                  Expanded(
-                    child: Text(
-                      t('Read with a friend'),
-                      style: TextStyle(
-                        fontFamily: headingFont(context),
-                        fontSize: 22,
-                      ),
+      child: SoftCard(
+        lit: true,
+        padding: const EdgeInsets.fromLTRB(20, 24, 20, 20),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            Text(
+              t('Read with a friend'),
+              style: TextStyle(fontFamily: headingFont(context), fontSize: 26),
+            ),
+            const SizedBox(height: 10),
+            Divider(color: scheme.outlineVariant),
+            const SizedBox(height: 10),
+            Text(
+              inRoom
+                  ? friends == 0
+                        ? t('Waiting for your friend to join.')
+                        : fill(t('{n} reading with you'), {'n': friends})
+                  : t(
+                      'Open the same chapter and see each other’s highlights as you make them. Locked with your code, gone when you leave.',
                     ),
+              style: TextStyle(
+                color: scheme.onSurface.withValues(alpha: 0.85),
+                height: 1.45,
+                fontSize: 15,
+              ),
+            ),
+            const SizedBox(height: 18),
+            FilledButton(
+              style: FilledButton.styleFrom(
+                minimumSize: const Size.fromHeight(52),
+                shape: const StadiumBorder(),
+              ),
+              onPressed: onFriend,
+              child: Text(
+                inRoom ? t('Back to reading') : t('Start reading together'),
+                style: const TextStyle(
+                  fontWeight: FontWeight.w700,
+                  fontSize: 15,
+                ),
+              ),
+            ),
+            if (!inRoom) ...[
+              const SizedBox(height: 10),
+              OutlinedButton(
+                style: OutlinedButton.styleFrom(
+                  minimumSize: const Size.fromHeight(52),
+                  shape: const StadiumBorder(),
+                  foregroundColor: scheme.onSurface,
+                  side: BorderSide(
+                    color: scheme.onSurface.withValues(alpha: 0.3),
                   ),
-                ],
-              ),
-              const SizedBox(height: 8),
-              Text(
-                inRoom
-                    ? friends == 0
-                          ? t('Waiting for your friend to join.')
-                          : fill(t('{n} reading with you'), {'n': friends})
-                    : t(
-                        'Open the same chapter on two phones and see where each other is reading.',
-                      ),
-                style: TextStyle(color: scheme.onSurfaceVariant, height: 1.4),
-              ),
-              const SizedBox(height: 14),
-              FilledButton.icon(
+                ),
                 onPressed: onFriend,
-                icon: Icon(inRoom ? Icons.menu_book : Icons.person_add_alt),
-                label: Text(inRoom ? t('Back to reading') : t('Start or join')),
+                child: Text(
+                  t('Join with a code'),
+                  style: const TextStyle(
+                    fontWeight: FontWeight.w700,
+                    fontSize: 15,
+                  ),
+                ),
               ),
             ],
-          ),
+          ],
         ),
       ),
     );
@@ -241,18 +262,20 @@ class _Label extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Padding(
-    padding: const EdgeInsets.fromLTRB(20, 24, 20, 6),
-    child: Semantics(
-      header: true,
-      child: Text(
-        text.toUpperCase(),
-        style: TextStyle(
-          fontSize: 12,
-          letterSpacing: 1.6,
-          fontWeight: FontWeight.w600,
-          color: Theme.of(context).colorScheme.primary,
+    padding: const EdgeInsets.fromLTRB(20, 32, 20, 12),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Semantics(
+          header: true,
+          child: Text(
+            text,
+            style: TextStyle(fontFamily: headingFont(context), fontSize: 23),
+          ),
         ),
-      ),
+        const SizedBox(height: 8),
+        Divider(color: Theme.of(context).colorScheme.outlineVariant),
+      ],
     ),
   );
 }
@@ -373,4 +396,25 @@ class _MessagesCard extends StatelessWidget {
       ),
     );
   }
+}
+
+/// A gold link under a group, as the website's.
+class _Link extends StatelessWidget {
+  const _Link(this.text, this.onTap);
+
+  final String text;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) => TextButton(
+    style: TextButton.styleFrom(
+      padding: EdgeInsets.zero,
+      minimumSize: const Size(48, 44),
+    ),
+    onPressed: onTap,
+    child: Text(
+      text,
+      style: const TextStyle(fontWeight: FontWeight.w700, fontSize: 15),
+    ),
+  );
 }

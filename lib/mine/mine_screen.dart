@@ -27,6 +27,7 @@ import '../sync/sync_service.dart';
 import '../settings.dart';
 import '../siege/support_card.dart';
 import '../tour/tour_target.dart';
+import '../ui/cards.dart';
 import '../ui/gallery.dart';
 import '../update/updates.dart';
 
@@ -99,7 +100,6 @@ class MineScreen extends StatelessWidget {
           children: [
             TabHeader(
               title: t('You'),
-              art: heroArt(75),
               trailing: TourTarget(
                 id: 'settings',
                 child: IconButton(
@@ -462,22 +462,60 @@ class MineScreen extends StatelessWidget {
     );
   }
 
+  /// What has been done so far, as three boxes like the website's.
   Widget _stats(BuildContext context) {
-    final theme = Theme.of(context);
+    final scheme = Theme.of(context).colorScheme;
+    final marks = userData.all();
     final read = userData.chaptersRead().length;
-    final marked = userData.all().length;
-    final learned = userData.memories().length;
-    String count(int n, String one, String many) => '$n ${n == 1 ? one : many}';
+    final notes = marks.where((each) => each.$2.note.isNotEmpty).length;
+    final lit = marks.where((each) => each.$2.highlight != null).length;
+    Widget box(int n, String label) => Expanded(
+      child: SoftCard(
+        lit: true,
+        padding: const EdgeInsets.fromLTRB(8, 18, 8, 16),
+        child: Semantics(
+          label: '$n $label',
+          child: ExcludeSemantics(
+            child: Column(
+              children: [
+                Text(
+                  '$n',
+                  style: TextStyle(
+                    fontFamily: 'Spectral',
+                    fontSize: 38,
+                    height: 1,
+                    color: scheme.primary,
+                    fontFeatures: const [FontFeature.tabularFigures()],
+                  ),
+                ),
+                const SizedBox(height: 8),
+                Text(
+                  label,
+                  textAlign: TextAlign.center,
+                  maxLines: 2,
+                  style: TextStyle(
+                    fontSize: 13,
+                    color: scheme.onSurfaceVariant,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
     return Padding(
-      padding: const EdgeInsets.fromLTRB(20, 0, 20, 14),
-      child: Text(
-        [
-          count(read, t('chapter read'), t('chapters read')),
-          count(marked, t('verse marked'), t('verses marked')),
-          count(learned, t('verse learned'), t('verses learned')),
-        ].join('  ·  '),
-        style: theme.textTheme.bodyMedium?.copyWith(
-          color: theme.colorScheme.onSurfaceVariant,
+      padding: const EdgeInsets.fromLTRB(16, 8, 16, 20),
+      child: IntrinsicHeight(
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.stretch,
+          children: [
+            box(read, read == 1 ? t('chapter read') : t('chapters read')),
+            const SizedBox(width: 10),
+            box(notes, notes == 1 ? t('note') : t('notes')),
+            const SizedBox(width: 10),
+            box(lit, lit == 1 ? t('highlight') : t('highlights')),
+          ],
         ),
       ),
     );

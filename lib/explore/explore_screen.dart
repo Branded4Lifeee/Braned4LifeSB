@@ -9,11 +9,22 @@ import '../settings.dart';
 import '../stories/story_data.dart';
 import '../study/study_home.dart';
 import '../tour/tour_target.dart';
+import '../ui/cards.dart';
 import '../ui/gallery.dart';
 
 /// One room of Explore: a picture, and the ways in that it holds.
 class ExploreRoom {
-  const ExploreRoom(this.key, this.title, this.under, this.art, [this.bands]);
+  const ExploreRoom(
+    this.key,
+    this.title,
+    this.under,
+    this.art, [
+    this.bands,
+    this.wide = false,
+  ]);
+
+  /// Whether its tile runs the full width, as on the website.
+  final bool wide;
 
   final String key;
   final String title;
@@ -29,10 +40,19 @@ final exploreRooms = [
   ExploreRoom(
     'books',
     msg('Every book'),
-    msg('All of them, by tradition and age, and the story books'),
-    36,
+    msg('All 232, by tradition and age'),
+    63,
+    null,
+    true,
   ),
-  ExploreRoom('study', msg('Study'), msg('Guides, words and topics'), 63, [
+  ExploreRoom(
+    'stories',
+    msg('Stories'),
+    msg('Seven picture books'),
+    57,
+    const [],
+  ),
+  ExploreRoom('study', msg('Study'), msg('Guides, words and topics'), 36, [
     'guides',
     'side',
     'retold',
@@ -45,7 +65,7 @@ final exploreRooms = [
     'connections',
     'sermons',
   ]),
-  ExploreRoom('learn', msg('Learn'), msg('Plans, paths, languages'), 46, [
+  ExploreRoom('learn', msg('Learn'), msg('Plans, paths, languages'), 61, [
     'packs',
     'plans',
     'paths',
@@ -65,7 +85,7 @@ final exploreRooms = [
     'journal',
     'calendar',
     'feelings',
-  ]),
+  ], true),
 ];
 
 /// Every way into the Bible beyond the chapter being read: search, then a few
@@ -103,6 +123,7 @@ class ExploreScreen extends StatelessWidget {
   Widget _room(BuildContext page, ExploreRoom room) {
     void go(Passage passage) => Navigator.of(page).pop(passage);
     final bands = room.bands;
+    if (room.key == 'stories') return _stories(page);
     if (bands == null) {
       return Scaffold(
         body: Stack(
@@ -137,6 +158,36 @@ class ExploreScreen extends StatelessWidget {
     );
   }
 
+  /// The story books as picture cards, two to a row.
+  Widget _stories(BuildContext page) => GalleryScaffold(
+    title: t('Stories'),
+    plain: true,
+    body: SingleChildScrollView(
+      padding: const EdgeInsets.only(top: 8, bottom: 24),
+      child: CardGrid(
+        children: [
+          for (final (i, book) in storyBooks.indexed)
+            ArtTile(
+              order: i,
+              art: AssetImage(book.cover),
+              title: book.title,
+              under: fill(t('{n} stories'), {'n': book.length}),
+              onTap: () async {
+                final stories = await Stories.load();
+                if (!page.mounted || storyBook == null) return;
+                final picked = await Navigator.of(page).push<Passage>(
+                  MaterialPageRoute(builder: (_) => storyBook!(book, stories)),
+                );
+                if (picked != null && page.mounted) {
+                  Navigator.of(page).pop(picked);
+                }
+              },
+            ),
+        ],
+      ),
+    ),
+  );
+
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
@@ -147,16 +198,24 @@ class ExploreScreen extends StatelessWidget {
         children: [
           TabHeader(title: t('Explore')),
           Padding(
-            padding: const EdgeInsets.fromLTRB(20, 0, 20, 18),
+            padding: const EdgeInsets.fromLTRB(16, 0, 16, 24),
             child: TourTarget(
               id: 'explore-search',
               child: Material(
                 color: theme.colorScheme.surfaceContainerLow,
-                shape: StadiumBorder(
-                  side: BorderSide(color: theme.colorScheme.outlineVariant),
+                elevation: 1,
+                shadowColor: Colors.black,
+                shape: RoundedRectangleBorder(
+                  borderRadius: BorderRadius.circular(20),
+                  side: BorderSide(
+                    color: Color.alphaBlend(
+                      theme.colorScheme.primary.withValues(alpha: 0.18),
+                      theme.colorScheme.outlineVariant,
+                    ),
+                  ),
                 ),
                 child: InkWell(
-                  customBorder: const StadiumBorder(),
+                  borderRadius: BorderRadius.circular(20),
                   onTap: () => _open(
                     context,
                     (_) => SearchScreen(
@@ -167,7 +226,7 @@ class ExploreScreen extends StatelessWidget {
                   child: Padding(
                     padding: const EdgeInsets.symmetric(
                       horizontal: 18,
-                      vertical: 14,
+                      vertical: 16,
                     ),
                     child: Row(
                       children: [
@@ -178,7 +237,7 @@ class ExploreScreen extends StatelessWidget {
                         const SizedBox(width: 12),
                         Expanded(
                           child: Text(
-                            t('Search the Bible, people, places and words'),
+                            t('Verses, people, places, feelings'),
                             style: theme.textTheme.bodyLarge?.copyWith(
                               color: theme.colorScheme.onSurfaceVariant,
                             ),
@@ -191,21 +250,58 @@ class ExploreScreen extends StatelessWidget {
               ),
             ),
           ),
-          TourTarget(
-            id: 'explore-rooms',
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                for (final room in exploreRooms)
-                  ArtBand(
-                    art: heroArt(room.art),
-                    title: t(room.title),
-                    under: t(room.under),
-                    onTap: () => _open(context, (page) => _room(page, room)),
-                  ),
-              ],
-            ),
-          ),
+          TourTarget(id: 'explore-rooms', child: _tiles(context)),
+        ],
+      ),
+    );
+  }
+
+  /// The rooms as the website's tiles: wide ones alone on their row, the
+  /// rest two to a row.
+  Widget _tiles(BuildContext context) {
+    final rows = <Widget>[];
+    final pair = <Widget>[];
+    void flush() {
+      if (pair.isEmpty) return;
+      rows.add(
+        Row(
+          children: [
+            Expanded(child: pair[0]),
+            const SizedBox(width: 16),
+            Expanded(child: pair.length > 1 ? pair[1] : const SizedBox()),
+          ],
+        ),
+      );
+      pair.clear();
+    }
+
+    for (final (i, room) in exploreRooms.indexed) {
+      final tile = ArtTile(
+        order: i,
+        art: heroArt(room.art),
+        title: t(room.title),
+        under: t(room.under),
+        height: room.wide ? 156 : 176,
+        onTap: () => _open(context, (page) => _room(page, room)),
+      );
+      if (room.wide) {
+        flush();
+        rows.add(tile);
+      } else {
+        pair.add(tile);
+        if (pair.length == 2) flush();
+      }
+    }
+    flush();
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (final (i, row) in rows.indexed) ...[
+            if (i > 0) const SizedBox(height: 16),
+            row,
+          ],
         ],
       ),
     );

@@ -90,3 +90,11 @@ Future<void> youTab(WidgetTester tester, String tab) async {
   await tester.tap(find.text(tab).first);
   await tester.pumpAndSettle();
 }
+
+/// Scrolls [target] into sight, then taps it: the chapter's title card can
+/// push the first verses below the fold on a short test screen.
+Future<void> tapIn(WidgetTester tester, Finder target) async {
+  await tester.ensureVisible(target);
+  await tester.pumpAndSettle();
+  await tester.tap(target);
+}

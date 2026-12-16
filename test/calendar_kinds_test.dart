@@ -10,6 +10,7 @@ import 'package:b4l_study_bible/data/retold.dart';
 import 'package:b4l_study_bible/study/calendar_screen.dart';
 import 'package:b4l_study_bible/study/kinds_screen.dart';
 
+import 'nav.dart';
 import 'test_repository.dart';
 
 /// Opens [screen] from a page that records what it pops with.
@@ -203,7 +204,7 @@ void main() {
       await tester.tap(find.text('Parables of Jesus'));
       await tester.pumpAndSettle();
       await tester.scrollUntilVisible(find.text('The lost son'), 200);
-      await tester.tap(find.text('The lost son'));
+      await tapIn(tester, find.text('The lost son'));
       await tester.pumpAndSettle();
       expect(popped.value?.book, repository.reference('Luke 1')!.book);
       expect(popped.value?.chapter, 15);

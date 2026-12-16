@@ -43,7 +43,7 @@ void main() {
   ) async {
     await openReader(tester, const Size(1280, 800));
     expect(find.text('Tap a verse'), findsOneWidget);
-    await tester.tap(verse);
+    await tapIn(tester, verse);
     await tester.pumpAndSettle();
     expect(find.text('Tap a verse'), findsNothing);
     expect(find.text('Genesis 1:1'), findsOneWidget);
@@ -56,13 +56,13 @@ void main() {
     expect(pane.width, 420);
 
     // Another verse changes the pane without closing it.
-    await tester.tap(find.textContaining('formless and void'));
+    await tapIn(tester, find.textContaining('formless and void'));
     await tester.pumpAndSettle();
     expect(find.text('Genesis 1:2'), findsOneWidget);
     expect(find.text('Study view'), findsOneWidget);
 
     // Tapping it again puts the pane away.
-    await tester.tap(find.textContaining('formless and void'));
+    await tapIn(tester, find.textContaining('formless and void'));
     await tester.pumpAndSettle();
     expect(find.text('Tap a verse'), findsOneWidget);
     expect(tester.takeException(), isNull);
@@ -86,7 +86,7 @@ void main() {
     final left = tester.getTopLeft(verse).dx;
     final right = tester.getTopRight(verse).dx;
     expect(right - left, lessThanOrEqualTo(720));
-    await tester.tap(verse);
+    await tapIn(tester, verse);
     await tester.pumpAndSettle();
     // The study opens under the verse, as on a phone.
     expect(find.text('Study view'), findsOneWidget);
@@ -97,7 +97,7 @@ void main() {
   testWidgets('a phone is as it was', (tester) async {
     await openReader(tester, const Size(400, 800));
     expect(find.text('Tap a verse'), findsNothing);
-    await tester.tap(verse);
+    await tapIn(tester, verse);
     await tester.pumpAndSettle();
     expect(find.text('Study view'), findsOneWidget);
     expect(find.byKey(const ValueKey('study-pane')), findsNothing);

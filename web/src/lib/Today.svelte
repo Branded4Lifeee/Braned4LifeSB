@@ -982,4 +982,33 @@
       animation: none !important;
     }
   }
+  /* Every row on Today is a card of its own too, like the For today boxes. */
+  :global(html[data-look='new']) .rows {
+    gap: 10px;
+    padding: 0;
+    margin-top: var(--space-4);
+  }
+  :global(html[data-look='new']) .rows .row {
+    padding: var(--space-4) 40px var(--space-4) var(--space-4);
+    border-radius: 18px;
+    border: 1px solid color-mix(in srgb, var(--accent) 14%, var(--line));
+    background: var(--surface);
+    box-shadow: var(--elev-1);
+    transition: border-color var(--dur-1), transform var(--dur-2) var(--ease-out);
+  }
+  :global(html[data-look='new']) .rows div.row {
+    padding-right: var(--space-4);
+  }
+  :global(html[data-look='new']) .rows button.row::after {
+    right: 18px;
+    border-color: var(--accent);
+  }
+  :global(html[data-look='new']) .rows .row:active {
+    transform: scale(0.98);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    :global(html[data-look='new']) .rows .row:hover {
+      border-color: color-mix(in srgb, var(--accent) 45%, var(--line));
+    }
+  }
 </style>

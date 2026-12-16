@@ -905,88 +905,212 @@ class ReaderScreenState extends State<ReaderScreen> {
   Widget _marked(int index, Widget tile) =>
       index == _example ? TourTarget(id: 'verse', child: tile) : tile;
 
-  /// The head of a chapter: where it belongs, and its number set large.
+  /// The head of a chapter, as the website opens one like a film's title
+  /// card: the book's name spaced out in gold, a huge number surfacing out of
+  /// a candle glow, a gold rule that draws itself, ways to hear it or read it
+  /// with a friend, and on the first chapter what the book is.
   Widget _heading(BuildContext context) {
     final theme = Theme.of(context);
+    final scheme = theme.colorScheme;
     final book = widget.repository.book(passage.book);
-    final quiet = theme.textTheme.bodySmall?.copyWith(
-      color: theme.colorScheme.onSurfaceVariant,
-    );
-    return Padding(
-      padding: const EdgeInsets.fromLTRB(20, 4, 20, 8),
-      child: Row(
-        crossAxisAlignment: CrossAxisAlignment.end,
-        children: [
-          Expanded(
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.start,
+    final width = MediaQuery.sizeOf(context).width;
+    final still = MediaQuery.disableAnimationsOf(context);
+    final height = MediaQuery.sizeOf(context).height;
+    // Short screens keep the first verse in sight under the title card.
+    final short = height < 720;
+    final number = min(
+      width * 0.34,
+      height * (short ? 0.14 : 0.17),
+    ).clamp(72.0, 176.0);
+    Widget pill(IconData icon, String label, VoidCallback onTap) => Material(
+      color: scheme.onSurface.withValues(alpha: 0.06),
+      shape: const StadiumBorder(),
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: onTap,
+        child: SizedBox(
+          height: 40,
+          child: Padding(
+            padding: const EdgeInsets.symmetric(horizontal: 14),
+            child: Row(
+              mainAxisSize: MainAxisSize.min,
               children: [
-                Text(book.section, style: theme.textTheme.titleLarge),
-                const SizedBox(height: 2),
-                Text(book.date, style: quiet),
-                if (places.isNotEmpty && !widget.settings.showMap && !_focus)
-                  TextButton.icon(
-                    style: TextButton.styleFrom(padding: EdgeInsets.zero),
-                    icon: const Icon(Icons.map_outlined, size: 18),
-                    label: Text(
-                      places.length == 1
-                          ? t('1 place on the map')
-                          : fill(t('{n} places on the map'), {
-                              'n': places.length,
-                            }),
+                Icon(
+                  icon,
+                  size: 17,
+                  color: scheme.onSurface.withValues(alpha: 0.8),
+                ),
+                const SizedBox(width: 8),
+                Flexible(
+                  child: Text(
+                    label,
+                    maxLines: 1,
+                    overflow: TextOverflow.ellipsis,
+                    style: TextStyle(
+                      fontSize: 14,
+                      letterSpacing: 0.3,
+                      color: scheme.onSurface.withValues(alpha: 0.8),
                     ),
-                    onPressed: () => _showMap(true),
                   ),
-                const SizedBox(height: 8),
+                ),
               ],
             ),
           ),
+        ),
+      ),
+    );
+    return Padding(
+      padding: EdgeInsets.fromLTRB(20, short ? 12 : 28, 20, short ? 8 : 16),
+      child: Column(
+        children: [
           // The number surfaces like a film's title card each new chapter,
           // with a gold rule that draws itself beneath it.
-          ExcludeSemantics(
-            child: TweenAnimationBuilder<double>(
-              key: ValueKey('${passage.book}.${passage.chapter}'),
-              tween: Tween(begin: 0, end: 1),
-              duration: MediaQuery.disableAnimationsOf(context)
-                  ? Duration.zero
-                  : const Duration(milliseconds: 900),
-              curve: Curves.easeOutQuart,
-              builder: (context, t, _) => Column(
-                crossAxisAlignment: CrossAxisAlignment.end,
-                children: [
-                  Opacity(
-                    opacity: t,
-                    child: Transform.scale(
-                      scale: 1.18 - 0.18 * t,
-                      alignment: Alignment.bottomRight,
-                      child: Text(
-                        '${passage.chapter}',
-                        style: TextStyle(
-                          fontFamily: 'Spectral',
-                          fontSize: 96,
-                          height: 1,
-                          color: theme.colorScheme.primary,
+          Semantics(
+            header: true,
+            label: book.chapters > 1
+                ? '${book.name} ${passage.chapter}'
+                : book.name,
+            child: ExcludeSemantics(
+              child: TweenAnimationBuilder<double>(
+                key: ValueKey('${passage.book}.${passage.chapter}'),
+                tween: Tween(begin: 0, end: 1),
+                duration: still
+                    ? Duration.zero
+                    : const Duration(milliseconds: 1400),
+                curve: const Cubic(0.22, 1, 0.36, 1),
+                builder: (context, t, _) => Stack(
+                  alignment: Alignment.center,
+                  clipBehavior: Clip.none,
+                  children: [
+                    if (theme.brightness == Brightness.dark)
+                      Positioned(
+                        top: number * 0.05,
+                        child: IgnorePointer(
+                          child: Opacity(
+                            opacity: 0.65 + 0.35 * t,
+                            child: Container(
+                              width: min(420.0, width * 0.9),
+                              height: min(420.0, width * 0.9),
+                              decoration: const BoxDecoration(
+                                gradient: RadialGradient(
+                                  colors: [
+                                    Color(0x4DD9742A),
+                                    Color(0x00D9742A),
+                                  ],
+                                  stops: [0, 0.6],
+                                ),
+                              ),
+                            ),
+                          ),
                         ),
                       ),
+                    Column(
+                      children: [
+                        Opacity(
+                          opacity: t,
+                          child: Transform.translate(
+                            offset: Offset(0, 6 * (1 - t)),
+                            child: Text(
+                              book.name.toUpperCase(),
+                              textAlign: TextAlign.center,
+                              style: TextStyle(
+                                fontSize: 12,
+                                fontWeight: FontWeight.w700,
+                                letterSpacing: 3.1,
+                                color: scheme.primary,
+                              ),
+                            ),
+                          ),
+                        ),
+                        const SizedBox(height: 12),
+                        if (book.chapters > 1)
+                          Opacity(
+                            opacity: t,
+                            child: Transform.translate(
+                              offset: Offset(0, 10 * (1 - t)),
+                              child: Transform.scale(
+                                scale: 1.2 - 0.2 * t,
+                                child: Text(
+                                  '${passage.chapter}',
+                                  style: TextStyle(
+                                    fontFamily: 'Spectral',
+                                    fontSize: number,
+                                    height: 0.95,
+                                    letterSpacing: -0.04 * number,
+                                    color: scheme.onSurface,
+                                  ),
+                                ),
+                              ),
+                            ),
+                          ),
+                        const SizedBox(height: 14),
+                        Container(
+                          width: 120 * t,
+                          height: 1.5,
+                          decoration: BoxDecoration(
+                            gradient: LinearGradient(
+                              colors: [
+                                scheme.primary.withValues(alpha: 0),
+                                scheme.primary,
+                                scheme.primary.withValues(alpha: 0),
+                              ],
+                            ),
+                          ),
+                        ),
+                      ],
                     ),
-                  ),
-                  const SizedBox(height: 6),
-                  Container(
-                    width: 64 * t,
-                    height: 1.5,
-                    decoration: BoxDecoration(
-                      gradient: LinearGradient(
-                        colors: [
-                          theme.colorScheme.primary.withValues(alpha: 0),
-                          theme.colorScheme.primary,
-                        ],
-                      ),
-                    ),
-                  ),
-                ],
+                  ],
+                ),
               ),
             ),
           ),
+          if (!short) ...[
+            const SizedBox(height: 28),
+            Wrap(
+              alignment: WrapAlignment.center,
+              spacing: 8,
+              runSpacing: 8,
+              children: [
+                pill(Icons.headphones_outlined, t('Listen'), _sounds),
+                pill(Icons.group_outlined, t('With a friend'), openTogether),
+              ],
+            ),
+          ],
+          if (passage.chapter == 1 &&
+              book.intro.isNotEmpty &&
+              !_focus &&
+              !short) ...[
+            const SizedBox(height: 20),
+            Text(
+              book.intro,
+              textAlign: TextAlign.center,
+              style: TextStyle(
+                fontFamily: 'Spectral',
+                fontStyle: FontStyle.italic,
+                fontSize: 17,
+                height: 1.5,
+                color: scheme.onSurfaceVariant,
+              ),
+            ),
+            if (book.date.isNotEmpty) ...[
+              const SizedBox(height: 8),
+              Text(
+                book.date,
+                textAlign: TextAlign.center,
+                style: TextStyle(fontSize: 13, color: scheme.onSurfaceVariant),
+              ),
+            ],
+          ],
+          if (places.isNotEmpty && !widget.settings.showMap && !_focus)
+            TextButton.icon(
+              icon: const Icon(Icons.map_outlined, size: 18),
+              label: Text(
+                places.length == 1
+                    ? t('1 place on the map')
+                    : fill(t('{n} places on the map'), {'n': places.length}),
+              ),
+              onPressed: () => _showMap(true),
+            ),
         ],
       ),
     );

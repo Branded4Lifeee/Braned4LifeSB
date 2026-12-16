@@ -43,13 +43,13 @@ void main() {
 
   testWidgets('today leads on to the reader and back', (tester) async {
     await pump(tester, read: false);
-    expect(find.text('Continue in\nGenesis 1'), findsOneWidget);
+    expect(find.text('Continue reading'), findsOneWidget);
     await reach(tester, readNow);
     expect(find.text('Genesis 1'), findsOneWidget);
 
     await tester.binding.handlePopRoute();
     await tester.pumpAndSettle();
-    expect(find.text('Continue in\nGenesis 1'), findsOneWidget);
+    expect(find.text('Continue reading'), findsOneWidget);
   });
 
   testWidgets('today starts a plan and keeps it moving', (tester) async {
@@ -96,7 +96,7 @@ void main() {
 
   testWidgets('You lists what was marked lately', (tester) async {
     await pump(tester);
-    await tester.tap(find.textContaining('In the beginning God created'));
+    await tapIn(tester, find.textContaining('In the beginning God created'));
     await tester.pumpAndSettle();
     await tester.ensureVisible(find.byTooltip('Bookmark'));
     await tester.pumpAndSettle();
@@ -169,7 +169,7 @@ void main() {
     settings.readingRuler = true;
     await tester.pump();
     // The band appears where the page is touched.
-    await tester.tap(find.textContaining('In the beginning God created'));
+    await tapIn(tester, find.textContaining('In the beginning God created'));
     await tester.pumpAndSettle();
     expect(find.byKey(const ValueKey('reading-ruler')), findsOneWidget);
   });
@@ -178,7 +178,7 @@ void main() {
     tester,
   ) async {
     await pump(tester);
-    await tester.tap(find.textContaining('In the beginning God created'));
+    await tapIn(tester, find.textContaining('In the beginning God created'));
     await tester.pumpAndSettle();
     final god = repository
         .wordsAt(const Passage(1, 1, 1))
@@ -189,7 +189,7 @@ void main() {
         if (use.book == 1 && use.chapter == 1 && use.verse != 1) use.verse!,
     };
     expect(again, isNotEmpty);
-    await tester.tap(find.text(god.text).first);
+    await tapIn(tester, find.text(god.text).first);
     await tester.pumpAndSettle();
     expect(
       find.textContaining('Also in this chapter, lit in the text'),
@@ -217,7 +217,7 @@ void main() {
 
   testWidgets('a bookmarked, highlighted verse is listed', (tester) async {
     await pump(tester);
-    await tester.tap(find.textContaining('In the beginning God created'));
+    await tapIn(tester, find.textContaining('In the beginning God created'));
     await tester.pumpAndSettle();
     await tester.ensureVisible(find.byTooltip('Bookmark'));
     await tester.pumpAndSettle();
@@ -297,9 +297,9 @@ void main() {
   ) async {
     await pump(tester);
     final verse = find.textContaining('In the beginning God created');
-    await tester.tap(verse);
+    await tapIn(tester, verse);
     await tester.pumpAndSettle();
-    await tester.tap(find.text('he created'));
+    await tapIn(tester, find.text('he created'));
     await tester.pumpAndSettle();
     await tester.ensureVisible(find.text('Every use'));
     await tester.tap(find.text('Every use'));
@@ -309,7 +309,7 @@ void main() {
     await tester.pageBack();
     await tester.pumpAndSettle();
     await tester.ensureVisible(verse);
-    await tester.tap(verse);
+    await tapIn(tester, verse);
     await tester.pumpAndSettle();
     expect(find.text('Every use'), findsNothing);
   });

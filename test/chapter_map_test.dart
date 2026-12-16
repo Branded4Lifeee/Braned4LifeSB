@@ -58,6 +58,9 @@ void main() {
     await tester.tap(find.textContaining('places on the map'));
     await tester.pumpAndSettle();
     expect(settings.showMap, isTrue);
+    // The chapter's title card is tall: bring the opening verses into view.
+    await tester.ensureVisible(find.textContaining('born in Bethlehem').first);
+    await tester.pumpAndSettle();
     // The places in the opening verses are offered under the map.
     final bethlehem = find.widgetWithText(ActionChip, 'Bethlehem');
     expect(bethlehem, findsOneWidget);

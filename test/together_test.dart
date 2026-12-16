@@ -160,7 +160,7 @@ void main() {
 
     await tester.tap(find.byTooltip('More'));
     await tester.pumpAndSettle();
-    await tester.tap(find.text('With a friend'));
+    await tester.tap(find.text('With a friend').last);
     await tester.pumpAndSettle();
     await tester.tap(find.text('Start reading together'));
     await tester.pump(const Duration(seconds: 1));

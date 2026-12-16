@@ -50,6 +50,9 @@ import 'ui/embers.dart';
 import 'tour/tour_steps.dart';
 import 'tour/tour_target.dart';
 import 'ui/gallery_nav.dart';
+import 'ui/top_bar.dart';
+import 'reader/book_picker.dart';
+import 'reader/display_sheet.dart';
 import 'update/update_views.dart';
 import 'update/updates.dart';
 import 'voice/audio.dart';
@@ -604,6 +607,41 @@ class _ShellState extends State<Shell>
   /// The tab a passage was opened from, which Back returns to.
   int? _cameFrom;
 
+  /// The bar at the head of every place but the reader, as on the website.
+  Widget _topBar() {
+    final at = widget.settings.lastPassage;
+    final book = widget.repository.book(at.book);
+    Future<void> pick(Widget screen) async {
+      final picked = await Navigator.of(
+        context,
+      ).push<Passage>(MaterialPageRoute(builder: (_) => screen));
+      if (picked != null && mounted) _read(picked);
+    }
+
+    return ListenableBuilder(
+      listenable: widget.settings,
+      builder: (context, _) => TopBar(
+        place: book.chapters > 1 ? '${book.name} ${at.chapter}' : book.name,
+        onPlace: () => pick(BookPicker(books: widget.repository.books)),
+        onSearch: () => pick(
+          SearchScreen(
+            repository: widget.repository,
+            userData: widget.userData,
+          ),
+        ),
+        onSiege: () => askSiege(context),
+        onDisplay: () => showModalBottomSheet<void>(
+          context: context,
+          showDragHandle: true,
+          builder: (_) => DisplaySheet(
+            settings: widget.settings,
+            translations: widget.repository.translations,
+          ),
+        ),
+      ),
+    );
+  }
+
   void _read(Passage passage) {
     if (tab != _reader) _cameFrom = tab;
     setState(() => tab = _reader);
@@ -656,6 +694,14 @@ class _ShellState extends State<Shell>
     Widget when(int index, Widget Function() screen) =>
         tab == index ? screen() : const SizedBox.shrink();
     final scaffold = Scaffold(
+      appBar: tab == _reader
+          ? null
+          : PreferredSize(
+              preferredSize: Size.fromHeight(
+                56 + MediaQuery.paddingOf(context).top,
+              ),
+              child: _topBar(),
+            ),
       body: AnimatedBuilder(
         animation: _enter,
         builder: (context, child) {
@@ -724,6 +770,7 @@ class _ShellState extends State<Shell>
                         onGo: _read,
                         onResume: () => _show(_reader),
                         onHear: (passage) => _listen(passage, 0),
+                        onTogether: () => _show(_together),
                       ),
               ),
             ),

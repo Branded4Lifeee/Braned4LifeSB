@@ -78,9 +78,32 @@ class VerseTile extends StatelessWidget {
         if (setting.gap && verse.heading == null)
           SizedBox(height: textSize * 0.55),
         if (verse.heading case final heading?)
+          // Between two gold rules, in the serif's italic, as the website.
           Padding(
-            padding: const EdgeInsets.symmetric(vertical: 8),
-            child: Text(heading, style: theme.textTheme.titleMedium),
+            padding: const EdgeInsets.fromLTRB(0, 32, 0, 12),
+            child: Row(
+              children: [
+                Expanded(child: _rule(theme.colorScheme.primary, false)),
+                Flexible(
+                  flex: 4,
+                  child: Padding(
+                    padding: const EdgeInsets.symmetric(horizontal: 12),
+                    child: Text(
+                      heading,
+                      textAlign: TextAlign.center,
+                      style: TextStyle(
+                        fontFamily: 'Spectral',
+                        fontStyle: FontStyle.italic,
+                        fontSize: 19,
+                        height: 1.3,
+                        color: theme.colorScheme.primary,
+                      ),
+                    ),
+                  ),
+                ),
+                Expanded(child: _rule(theme.colorScheme.primary, true)),
+              ],
+            ),
           ),
         InkWell(
           borderRadius: BorderRadius.circular(12),
@@ -404,3 +427,15 @@ class VerseTile extends StatelessWidget {
     ),
   );
 }
+
+/// A fine gold rule that fades toward the page's edge.
+Widget _rule(Color gold, bool after) => Container(
+  height: 1,
+  decoration: BoxDecoration(
+    gradient: LinearGradient(
+      colors: after
+          ? [gold.withValues(alpha: 0.55), gold.withValues(alpha: 0)]
+          : [gold.withValues(alpha: 0), gold.withValues(alpha: 0.55)],
+    ),
+  ),
+);

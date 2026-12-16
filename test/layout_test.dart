@@ -155,7 +155,7 @@ void main() {
       const note = 'Selah or Interlude is probably a musical or literary term';
       expect(mark('a'), findsOneWidget);
       expect(find.textContaining(note), findsNothing);
-      await tester.tap(mark('a'));
+      await tapIn(tester, mark('a'));
       await tester.pumpAndSettle();
       expect(find.textContaining(note), findsOneWidget);
       await tester.tap(find.textContaining(note));

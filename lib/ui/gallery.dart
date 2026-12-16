@@ -4,6 +4,8 @@ library;
 
 import 'package:flutter/material.dart';
 
+import 'cards.dart';
+
 import '../art/art_content.dart';
 import '../theme.dart';
 
@@ -195,42 +197,33 @@ class TabHeader extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final top = MediaQuery.paddingOf(context).top;
-    final art = this.art;
-    final row = Padding(
-      padding: EdgeInsets.fromLTRB(20, top + (art == null ? 16 : 120), 8, 14),
+    // As the website's page titles: one large serif line at the top, with no
+    // picture behind it (the art stays for pages that ask for it).
+    final width = MediaQuery.sizeOf(context).width;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(24, 24, 8, 16),
       child: Row(
-        crossAxisAlignment: CrossAxisAlignment.end,
+        crossAxisAlignment: CrossAxisAlignment.center,
         children: [
           Expanded(
             child: Semantics(
               header: true,
-              child: Text(title, style: galleryTitle(context, 40)),
+              child: Text(
+                title,
+                style: galleryTitle(
+                  context,
+                  (width * 0.1).clamp(36.0, 52.0),
+                ).copyWith(fontWeight: FontWeight.w400, height: 1.05),
+              ),
             ),
           ),
           ?trailing,
         ],
       ),
     );
-    if (art == null) return row;
-    return Stack(
-      children: [
-        Positioned.fill(
-          child: Image(
-            image: art,
-            fit: BoxFit.cover,
-            alignment: artAlignment,
-            excludeFromSemantics: true,
-          ),
-        ),
-        const Positioned.fill(child: ArtFade(from: 0.2, top: true)),
-        row,
-      ],
-    );
   }
 }
 
-/// A row of a list: a title, a line under it and perhaps something beside.
 class GalleryRow extends StatelessWidget {
   const GalleryRow({
     super.key,
@@ -250,72 +243,75 @@ class GalleryRow extends StatelessWidget {
   final Widget? trailing;
   final VoidCallback? onTap;
 
-  /// Whether a fine line parts it from what is above.
+  /// Whether a fine line parts it from what is above. Rows are cards now,
+  /// as the owner asked for every menu, so this no longer draws anything.
   final bool line;
 
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
-    return Material(
-      type: MaterialType.transparency,
-      child: InkWell(
+    // Each row is a box of its own, like the website's "For today" cards.
+    return Padding(
+      padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 5),
+      child: SoftCard(
         onTap: onTap,
-        child: Padding(
-          padding: const EdgeInsets.symmetric(horizontal: 20),
-          child: DecoratedBox(
-            decoration: BoxDecoration(
-              border: line
-                  ? Border(
-                      top: BorderSide(color: scheme.outlineVariant, width: 0.8),
-                    )
-                  : null,
-            ),
-            child: Padding(
-              padding: const EdgeInsets.symmetric(vertical: 13),
-              child: Row(
+        radius: 18,
+        padding: const EdgeInsets.fromLTRB(16, 14, 12, 14),
+        child: Row(
+          children: [
+            if (leading case final leading?) ...[
+              Container(
+                width: 40,
+                height: 40,
+                decoration: BoxDecoration(
+                  shape: BoxShape.circle,
+                  color: scheme.primary.withValues(alpha: 0.1),
+                ),
+                child: IconTheme(
+                  data: IconThemeData(color: scheme.primary, size: 21),
+                  child: Center(child: leading),
+                ),
+              ),
+              const SizedBox(width: 14),
+            ],
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  if (leading case final leading?) ...[
-                    IconTheme(
-                      data: IconThemeData(color: scheme.primary),
-                      child: leading,
-                    ),
-                    const SizedBox(width: 16),
-                  ],
-                  Expanded(
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      children: [
-                        Text(
-                          title,
-                          style: TextStyle(
-                            fontFamily: headingFont(context),
-                            fontSize: 19,
-                            height: 1.25,
-                          ),
-                        ),
-                        if (under case final under?)
-                          Text(
-                            under,
-                            maxLines: 2,
-                            overflow: TextOverflow.ellipsis,
-                            style: TextStyle(
-                              fontSize: 13.5,
-                              height: 1.4,
-                              color: scheme.onSurfaceVariant,
-                            ),
-                          ),
-                      ],
+                  Text(
+                    title,
+                    style: TextStyle(
+                      fontFamily: headingFont(context),
+                      fontSize: 19,
+                      height: 1.25,
                     ),
                   ),
-                  if (trailing case final trailing?) ...[
-                    const SizedBox(width: 12),
-                    trailing,
-                  ] else if (onTap != null)
-                    Icon(Icons.chevron_right, color: scheme.onSurfaceVariant),
+                  if (under case final under?)
+                    Padding(
+                      padding: const EdgeInsets.only(top: 2),
+                      child: Text(
+                        under,
+                        maxLines: 3,
+                        overflow: TextOverflow.ellipsis,
+                        style: TextStyle(
+                          fontSize: 13.5,
+                          height: 1.4,
+                          color: scheme.onSurfaceVariant,
+                        ),
+                      ),
+                    ),
                 ],
               ),
             ),
-          ),
+            if (trailing case final trailing?) ...[
+              const SizedBox(width: 12),
+              trailing,
+            ] else if (onTap != null)
+              Icon(
+                Icons.chevron_right,
+                color: scheme.primary.withValues(alpha: 0.7),
+              ),
+          ],
         ),
       ),
     );

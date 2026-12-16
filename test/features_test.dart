@@ -59,7 +59,7 @@ void main() {
   testWidgets('Back returns to where a link was followed from', (tester) async {
     await pump(tester);
     await goTo(tester, 'Read');
-    await tester.tap(find.textContaining('In the beginning God created'));
+    await tapIn(tester, find.textContaining('In the beginning God created'));
     await tester.pumpAndSettle();
     await tester.tap(find.widgetWithText(ChoiceChip, 'Links'));
     await tester.pumpAndSettle();
@@ -81,7 +81,7 @@ void main() {
     expect(find.widgetWithText(ChoiceChip, 'Links'), findsOneWidget);
 
     await back(tester);
-    expect(find.text('Continue in\nGenesis 1'), findsOneWidget);
+    expect(find.text('Continue reading'), findsOneWidget);
   });
 
   testWidgets('a chapter read to its end is marked and ticks the plan', (
@@ -90,7 +90,7 @@ void main() {
     final (settings, data) = await pump(tester);
     settings.activePlan = 'john';
     await tester.pumpAndSettle();
-    expect(find.text('Today:\nJohn 1'), findsOneWidget);
+    expect(find.text('Today’s reading'), findsOneWidget);
     await reach(tester, find.widgetWithText(FilledButton, 'Read'));
     expect(find.text('John 1'), findsOneWidget);
     expect(data.isRead(58, 1), isFalse);
@@ -143,7 +143,7 @@ void main() {
     final (settings, data) = await pump(tester);
     data.save(const Passage(58, 3, 16), const Mark(note: 'love'));
     await goTo(tester, 'Read');
-    await tester.tap(find.textContaining('In the beginning God created'));
+    await tapIn(tester, find.textContaining('In the beginning God created'));
     await tester.pumpAndSettle();
     await tester.ensureVisible(find.byTooltip('Note'));
     await tester.pumpAndSettle();
@@ -155,7 +155,7 @@ void main() {
     await tester.pumpAndSettle();
     expect(data.mark(const Passage(1, 1, 1)).folder, 'Creation');
     // A later highlight keeps the folder.
-    await tester.tap(find.byTooltip('Yellow highlight'));
+    await tapIn(tester, find.byTooltip('Yellow highlight'));
     await tester.pumpAndSettle();
     expect(data.mark(const Passage(1, 1, 1)).folder, 'Creation');
 

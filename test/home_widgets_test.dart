@@ -379,7 +379,7 @@ void main() {
       expect(find.widgetWithText(TextButton, 'Genesis 1'), findsOneWidget);
 
       await tapped(tester, {'open': 'today'});
-      expect(find.widgetWithText(TextButton, 'Genesis 1'), findsNothing);
+      expect(find.text('Continue reading'), findsOneWidget);
     });
 
     testWidgets('a look can be chosen and a widget asked for', (tester) async {
