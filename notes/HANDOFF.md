@@ -21,7 +21,9 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
-**Now:** nothing in progress. v1.7.5 (build 55) was released on 2026-12-16 from commit a967add: https://github.com/Branded4Lifeee/Braned4LifeSB/releases/tag/v1.7.5. The APK is signed with the b4l key (certificate SHA-256 28:26:EC:8C:...:61:44:F9, same as 1.7.1, so it updates over it), and branded4life.net/download/android serves the same file (SHA-256 checked against update.json). The empty v1.7.2 release the owner made by hand is still there; v1.7.5 is the latest, so phones and the website use it.
+**Now:** building full messaging (owner asked 2026-12-16 for "full group and private messaging"). Plan in notes/MESSAGING.md: groups that stand on their own (make one, invite by link, members, admins) and private messages between accounts, with block, report and unread counts, on the website and in the app. The plan group chat (worker/chat.ts) stays as it is. Step 1 of 5: server (worker/messages.ts, migration 0011). No release until the owner says.
+
+Before that: v1.7.5 (build 55) was released on 2026-12-16 from commit a967add: https://github.com/Branded4Lifeee/Braned4LifeSB/releases/tag/v1.7.5. The APK is signed with the b4l key (certificate SHA-256 28:26:EC:8C:...:61:44:F9, same as 1.7.1, so it updates over it), and branded4life.net/download/android serves the same file (SHA-256 checked against update.json). The empty v1.7.2 release the owner made by hand is still there; v1.7.5 is the latest, so phones and the website use it.
 
 The 21-feature list is all done and pushed (tracker: notes/FEATURE_LIST.md).
 
