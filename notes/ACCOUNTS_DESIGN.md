@@ -89,6 +89,7 @@ convenience without breaking that:
   for this account. Type your sync code on this device once." Nothing about
   the code is on the server.
 - Turning sync off, or deleting the account, deletes the locked code.
+- What syncs (2026-12-16): everything a backup holds, plus the `kept` section: orders of service, reading days, the edit keys of links shared, gallery listings and reading groups. Device settings (look, accessibility, kids mode) stay on each device on purpose.
 
 Group messages and prayer requests (section 5) are **not** end-to-end
 encrypted in this design, so that group owners and the site owner can act on

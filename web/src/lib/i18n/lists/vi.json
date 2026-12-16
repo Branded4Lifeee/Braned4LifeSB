@@ -1070,7 +1070,6 @@
  "Not signed in": "Chưa đăng nhập",
  "Add a daily event to your phone's calendar so it reminds you to read. Nothing is sent from this site.": "Thêm một sự kiện hằng ngày vào lịch điện thoại để nhắc bạn đọc. Trang này không gửi gì cả.",
  "Sync with a code": "Đồng bộ bằng mã",
- "Keep your notes, highlights, lists, plans and answers the same on your phone and computer by sharing a code between them. Everything is locked with the code before it leaves the device, so nobody else can read it, not even this site.": "Giữ ghi chú, đánh dấu, danh sách, kế hoạch và câu trả lời giống nhau trên điện thoại và máy tính bằng cách dùng chung một mã. Mọi thứ được mã hóa bằng mã đó trước khi rời thiết bị, nên không ai khác đọc được, kể cả trang này.",
  "On your other device, open Settings, then Account and sync, choose “I have a code from another device”, and type this code:": "Trên thiết bị kia, mở Cài đặt, rồi Tài khoản và đồng bộ, chọn “Tôi có mã từ thiết bị khác” và nhập mã này:",
  "Open the same chapter together and see each other’s highlights as you make them. What you send is locked with the code, so only those with it can read it, and nothing is kept once you leave.": "Cùng mở một chương và thấy đánh dấu của nhau khi đang làm. Những gì bạn gửi được mã hóa bằng mã, nên chỉ người có mã mới đọc được, và không gì được giữ lại khi bạn rời đi.",
  "Everything you make is saved on this device. Make an optional account from the card at the top of Yours, and your notes follow you to every device where you sign in, the Android app too.": "Mọi thứ bạn tạo được lưu trên thiết bị này. Tạo tài khoản tùy chọn từ thẻ ở đầu mục Của bạn, và ghi chú sẽ theo bạn đến mọi thiết bị bạn đăng nhập, cả ứng dụng Android.",
@@ -1504,5 +1503,6 @@
  "First name": "Tên",
  "Join the chat": "Vào trò chuyện",
  "Talk about the reading and pray for each other": "Cùng bàn về bài đọc và cầu nguyện cho nhau",
- "new": "mới"
+ "new": "mới",
+ "Keep everything the same on your phone and computer: notes, highlights, lists, plans and streaks, studies, sermons, prayers, orders of service, the links you shared and your reading groups. Share a code between them. Everything is locked with the code before it leaves the device, so nobody else can read it, not even this site.": "Giữ mọi thứ giống nhau trên điện thoại và máy tính: ghi chú, đánh dấu, danh sách, kế hoạch và chuỗi ngày đọc, bài học, bài giảng, lời cầu nguyện, chương trình buổi nhóm, các liên kết bạn đã chia sẻ và các nhóm đọc của bạn. Dùng chung một mã giữa chúng. Mọi thứ được khóa bằng mã trước khi rời thiết bị, nên không ai khác đọc được, kể cả trang này."
 }

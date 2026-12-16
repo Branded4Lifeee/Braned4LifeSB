@@ -305,6 +305,7 @@ class Sync extends ChangeNotifier {
       sermons: data.sermons,
       prayers: data.prayers,
       studies: data.studies,
+      kept: data.kept,
     );
   }
 
@@ -335,6 +336,7 @@ class Sync extends ChangeNotifier {
       if (data.studies case final studies?) {
         settings.studies = jsonEncode(studies);
       }
+      data.kept?.applyTo(settings);
       // Kept so that the next sync sends them back unchanged.
       final extra = {
         'plans': {

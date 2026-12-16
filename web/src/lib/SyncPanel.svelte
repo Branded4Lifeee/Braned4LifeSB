@@ -87,7 +87,7 @@
     {#if !embedded}
       <p class="title">{t('Sync with a code')}</p>
       <p class="quiet">
-        {t('Keep your notes, highlights, lists, plans and answers the same on your phone and computer by sharing a code between them. Everything is locked with the code before it leaves the device, so nobody else can read it, not even this site.')}
+        {t('Keep everything the same on your phone and computer: notes, highlights, lists, plans and streaks, studies, sermons, prayers, orders of service, the links you shared and your reading groups. Share a code between them. Everything is locked with the code before it leaves the device, so nobody else can read it, not even this site.')}
       </p>
     {/if}
     {#if syncState.message}<p class="message" role="status">{t(syncState.message)}</p>{/if}

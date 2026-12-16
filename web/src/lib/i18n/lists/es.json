@@ -1070,7 +1070,6 @@
  "Not signed in": "Sin sesión iniciada",
  "Add a daily event to your phone's calendar so it reminds you to read. Nothing is sent from this site.": "Añade un evento diario al calendario de tu teléfono para que te recuerde leer. Este sitio no envía nada.",
  "Sync with a code": "Sincronizar con un código",
- "Keep your notes, highlights, lists, plans and answers the same on your phone and computer by sharing a code between them. Everything is locked with the code before it leaves the device, so nobody else can read it, not even this site.": "Mantén iguales tus notas, resaltados, listas, planes y respuestas en tu teléfono y tu ordenador compartiendo un código entre ellos. Todo se cifra con el código antes de salir del dispositivo, así que nadie más puede leerlo, ni siquiera este sitio.",
  "On your other device, open Settings, then Account and sync, choose “I have a code from another device”, and type this code:": "En tu otro dispositivo, abre Ajustes, luego Cuenta y sincronización, elige «Tengo un código de otro dispositivo» y escribe este código:",
  "Open the same chapter together and see each other’s highlights as you make them. What you send is locked with the code, so only those with it can read it, and nothing is kept once you leave.": "Abrid el mismo capítulo juntos y ved los resaltados del otro mientras los hacéis. Lo que envías se cifra con el código, así que solo quien lo tenga puede leerlo, y no se guarda nada al salir.",
  "Everything you make is saved on this device. Make an optional account from the card at the top of Yours, and your notes follow you to every device where you sign in, the Android app too.": "Todo lo que haces se guarda en este dispositivo. Crea una cuenta opcional desde la tarjeta de arriba en Lo tuyo y tus notas te seguirán a cada dispositivo donde inicies sesión, también la app de Android.",
@@ -1504,5 +1503,6 @@
  "First name": "Nombre",
  "Join the chat": "Unirme al chat",
  "Talk about the reading and pray for each other": "Hablen de la lectura y oren unos por otros",
- "new": "nuevos"
+ "new": "nuevos",
+ "Keep everything the same on your phone and computer: notes, highlights, lists, plans and streaks, studies, sermons, prayers, orders of service, the links you shared and your reading groups. Share a code between them. Everything is locked with the code before it leaves the device, so nobody else can read it, not even this site.": "Mantén todo igual en tu teléfono y tu computadora: notas, resaltados, listas, planes y rachas, estudios, sermones, oraciones, órdenes de culto, los enlaces que compartiste y tus grupos de lectura. Comparte un código entre ellos. Todo se cierra con el código antes de salir del dispositivo, así que nadie más puede leerlo, ni siquiera este sitio."
 }

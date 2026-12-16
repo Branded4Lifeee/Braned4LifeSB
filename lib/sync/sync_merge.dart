@@ -10,6 +10,8 @@ library;
 import 'dart:convert';
 import 'dart:math';
 
+import 'kept.dart';
+
 /// Values are kept as plain JSON (lists, maps, numbers, strings), in the
 /// order the website keeps them, so two copies of the same work compare
 /// equal.
@@ -31,6 +33,7 @@ class BackupData {
     List<Map<String, Object?>>? sermons,
     List<Map<String, Object?>>? prayers,
     this.studies,
+    this.kept,
   }) : marks = marks ?? [],
        read = read ?? [],
        lists = lists ?? [],
@@ -74,6 +77,11 @@ class BackupData {
   /// followed. Null when the copy has no list at all (written by a version
   /// without studies), which must not count as deleting them.
   final List<Map<String, Object?>>? studies;
+
+  /// Orders of service, reading days, shared links, gallery listings and
+  /// reading groups (kept.dart). Null when the copy has none (an older
+  /// version), which must not count as deleting them.
+  final Kept? kept;
 }
 
 const _highlights = 4;
@@ -311,6 +319,7 @@ BackupData readBackup(String text) {
     sermons: sermons,
     prayers: prayers,
     studies: studies,
+    kept: Kept.read(data['kept']),
   );
 }
 
@@ -364,6 +373,7 @@ String writeBackup(BackupData b) {
   if (b.prayers.isNotEmpty) data['prayers'] = b.prayers;
   // Always written, even empty, as the website does.
   data['studies'] = b.studies ?? const <Map<String, Object?>>[];
+  data['kept'] = (b.kept ?? Kept.none).toJson();
   return jsonEncode(data);
 }
 
@@ -788,8 +798,50 @@ MergeResult mergeSync(BackupData base, BackupData local, BackupData remote) {
     sermons: sermons.values.toList(),
     prayers: prayers.values.toList(),
     studies: studies.values.toList(),
+    kept: _joinKept(
+      base.kept ?? Kept.none,
+      local.kept ?? base.kept ?? Kept.none,
+      remote.kept ?? base.kept ?? Kept.none,
+      j,
+    ),
   );
   return (data: data, conflicts: j.conflicts);
+}
+
+/// Joins the kept sections: each order of service whole (the newer wins),
+/// reading days added up, the rest key by key.
+Kept _joinKept(Kept base, Kept local, Kept remote, _Joined j) {
+  String idOf(Map<String, Object?> s) => s['id'] as String;
+  Map<String, Object?> self(Map<String, Object?> s) => s;
+  final services = _keyed<Map<String, Object?>>(
+    _byKey(base.services, idOf, self),
+    _byKey(local.services, idOf, self),
+    _byKey(remote.services, idOf, self),
+    (l, r, _) => (l['at'] as int) >= (r['at'] as int) ? l : r,
+    j,
+  );
+  List<Pair> pairs(List<Pair> b, List<Pair> l, List<Pair> r) {
+    Map<String, String> m(List<Pair> p) => {for (final (a, v) in p) a: v};
+    return [
+      for (final MapEntry(:key, :value) in _keyed<String>(
+        m(b),
+        m(l),
+        m(r),
+        (l, _, _) => l,
+        j,
+      ).entries)
+        (key, value),
+    ];
+  }
+
+  return Kept(
+    services: services.values.toList(),
+    days: {...local.days, ...remote.days}.toList(),
+    links: pairs(base.links, local.links, remote.links),
+    listed: _set(base.listed, local.listed, remote.listed),
+    groups: pairs(base.groups, local.groups, remote.groups),
+    names: pairs(base.names, local.names, remote.names),
+  );
 }
 
 /// The same work, whatever order the lists, plans and notes are in?
@@ -814,6 +866,7 @@ bool sameWork(BackupData a, BackupData b) {
       sermons: [...d.sermons]..sort((x, y) => by(x, y, 'id')),
       prayers: [...d.prayers]..sort((x, y) => by(x, y, 'id')),
       studies: [...?d.studies]..sort((x, y) => by(x, y, 'id')),
+      kept: d.kept,
     ),
   );
   return canon(a) == canon(b);

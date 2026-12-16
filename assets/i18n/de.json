@@ -503,7 +503,6 @@
  "Email code, for when your passkey is not with you": "E-Mail-Code, wenn du deinen Passkey nicht dabeihast",
  "How you sign in": "So meldest du dich an",
  "Keep your notes on every device, and use one name in groups. Everything works without an account.": "Hab deine Notizen auf jedem Gerät und nutze einen Namen in Gruppen. Alles funktioniert auch ohne Konto.",
- "Keep your notes, highlights, lists, plans, sermon notes and prayers the same on this phone, other phones and the website by sharing a code between them. Everything is locked on the device with your sync code before it is sent, so nobody else can read it, not even the server that keeps it.": "Halte deine Notizen, Markierungen, Listen, Pläne, Predigtnotizen und Gebete auf diesem Handy, anderen Handys und der Website gleich, indem sie einen Code teilen. Alles wird auf dem Gerät mit deinem Synchronisierungscode verschlüsselt, bevor es gesendet wird, sodass niemand sonst es lesen kann, nicht einmal der Server, der es aufbewahrt.",
  "Link your devices by typing a code": "Verbinde deine Geräte, indem du einen Code eingibst",
  "Not signed in": "Nicht angemeldet",
  "Open the same chapter together and see each other’s highlights as you make them. What you send is locked with the code, so only those with it can read it, and nothing is kept once you leave.": "Öffnet gemeinsam dasselbe Kapitel und seht die Markierungen des anderen, während ihr sie setzt. Was du sendest, ist mit dem Code verschlüsselt, sodass nur wer ihn hat es lesen kann, und nichts wird gespeichert, wenn ihr geht.",
@@ -868,5 +867,6 @@
  "Prayer request": "Gebetsanliegen",
  "Praying": "Ich bete",
  "I’m praying": "Ich bete mit",
- "Talk about the reading and pray for each other": "Sprecht über die Lesung und betet füreinander"
+ "Talk about the reading and pray for each other": "Sprecht über die Lesung und betet füreinander",
+ "Keep everything the same on this phone, other phones and the website: notes, highlights, lists, plans and streaks, studies, sermons, prayers, orders of service, the links you shared and your reading groups. Share a code between them. Everything is locked on the device with your sync code before it is sent, so nobody else can read it, not even the server that keeps it.": "Halte alles auf diesem Handy, anderen Handys und der Website gleich: Notizen, Markierungen, Listen, Pläne und Serien, Studien, Predigten, Gebete, Gottesdienstabläufe, die Links, die du geteilt hast, und deine Lesegruppen. Teile dafür einen Code. Alles wird auf dem Gerät mit deinem Sync-Code verschlüsselt, bevor es gesendet wird, sodass niemand sonst es lesen kann, nicht einmal der Server, der es aufbewahrt."
 }

@@ -286,6 +286,26 @@ class Settings extends ChangeNotifier {
   void setGroupOf(String plan, String id) =>
       _save(_store.setString('groupOf.$plan', id));
 
+  void forgetGroupOf(String plan) => _save(_store.remove('groupOf.$plan'));
+
+  /// What follows after a dot in the keys that start with [prefix].
+  List<String> _after(String prefix) => [
+    for (final k in _store.getKeys())
+      if (k.startsWith(prefix)) k.substring(prefix.length),
+  ];
+
+  /// The plans shared with a group, by key.
+  List<String> groupPlanKeys() => _after('groupOf.');
+
+  /// The groups this phone gave a first name.
+  List<String> groupNameIds() => _after('groupName.');
+
+  /// The share links this phone can change.
+  List<String> shareKeyIds() => _after('shareKey.');
+
+  /// The share links this phone listed in the public gallery.
+  List<String> listedIds() => _after('publicListed.');
+
   /// The first name this phone shows a group beside finished days, or ''.
   /// The name shown to friends when reading together.
   String get togetherName => _store.getString('togetherName') ?? '';
@@ -295,8 +315,11 @@ class Settings extends ChangeNotifier {
 
   String groupName(String id) => _store.getString('groupName.$id') ?? '';
 
-  void setGroupName(String id, String name) =>
-      _save(_store.setString('groupName.$id', name));
+  void setGroupName(String id, String name) => _save(
+    name.isEmpty
+        ? _store.remove('groupName.$id')
+        : _store.setString('groupName.$id', name),
+  );
 
   /// The newest message this phone has seen in a group's chat.
   int chatSeen(String id) => _store.getInt('chatSeen.$id') ?? 0;
