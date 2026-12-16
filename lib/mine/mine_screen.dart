@@ -19,6 +19,7 @@ import '../prayer/prayer_journal_screen.dart';
 import '../plans_screen.dart';
 import '../study/mark_bar.dart';
 import '../study/sermons_screen.dart';
+import '../church/church_screen.dart';
 import '../account/account_screen.dart';
 import 'accessibility_screen.dart';
 import '../account/account_service.dart';
@@ -204,6 +205,20 @@ class MineScreen extends StatelessWidget {
                         onTap: () => _open(
                           context,
                           (_) => SermonsScreen(
+                            repository: repository,
+                            settings: settings,
+                          ),
+                        ),
+                      ),
+                      GalleryRow(
+                        leading: const Icon(Icons.church_outlined),
+                        title: t('Church mode'),
+                        under: t(
+                          'Plan the order of service, put it on the projector and share it with the church',
+                        ),
+                        onTap: () => _open(
+                          context,
+                          (_) => ChurchScreen(
                             repository: repository,
                             settings: settings,
                           ),

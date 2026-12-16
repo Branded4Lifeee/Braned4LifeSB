@@ -205,6 +205,10 @@ class Settings extends ChangeNotifier {
   set supportPage(String value) =>
       _save(_store.setString('supportPage', value));
 
+  /// Church mode's orders of service, as JSON (lib/church/service.dart).
+  String get services => _store.getString('services') ?? '[]';
+  set services(String value) => _save(_store.setString('services', value));
+
   /// Whether the server had Siege on when last asked.
   bool get siegeOn => _store.getBool('siegeOn') ?? false;
   set siegeOn(bool value) => _save(_store.setBool('siegeOn', value));

@@ -9,6 +9,8 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
+import '../church/church_screen.dart';
+import '../church/service.dart';
 import '../data/bible_repository.dart';
 import '../data/topics.dart';
 import '../data/user_data.dart';
@@ -1013,6 +1015,11 @@ class _SharedLinkScreenState extends State<SharedLinkScreen> {
         title: s.title,
         date: sermon['date'] is String ? sermon['date'] as String : '',
         text: sermon['text'] as String,
+      );
+    } else if (s.kind == 'service' && Service.shared(s.title, s.body) != null) {
+      body = SharedServiceView(
+        repository: widget.repository,
+        service: Service.shared(s.title, s.body)!,
       );
     } else if (s.kind != 'study') {
       body = Padding(
