@@ -6,7 +6,7 @@
 // is lost. The output is in a fixed order (the server's first), so two devices
 // that agree write the same text.
 
-import { mergeVocab, writeBackup, type BackupData, type Mark, type OwnPlan, type Sermon, type Prayer, type MyStudy } from './backup';
+import { mergeVocab, writeBackup, NO_KEPT, type Kept, type KeptService, type BackupData, type Mark, type OwnPlan, type Sermon, type Prayer, type MyStudy } from './backup';
 
 export const EMPTY: BackupData = {
   marks: [],
@@ -22,6 +22,7 @@ export const EMPTY: BackupData = {
   sermons: [],
   prayers: [],
   studies: [],
+  kept: NO_KEPT,
 };
 
 const same = (a: unknown, b: unknown) => JSON.stringify(a) === JSON.stringify(b);
@@ -236,6 +237,8 @@ export function mergeSync(base: BackupData, local: BackupData, remote: BackupDat
     j,
   );
 
+  const kept = joinKept(base.kept ?? NO_KEPT, local.kept ?? base.kept ?? NO_KEPT, remote.kept ?? base.kept ?? NO_KEPT, j);
+
   const data: BackupData = {
     marks: [...marks].filter(([, m]) => m.highlight !== null || m.bookmarked || m.note.trim() || m.folder).map(([k, mark]) => {
       const [book, chapter, v] = k.split('.').map(Number);
@@ -253,8 +256,30 @@ export function mergeSync(base: BackupData, local: BackupData, remote: BackupDat
     sermons: [...sermons.values()],
     prayers: [...prayers.values()],
     studies: [...studies.values()],
+    kept,
   };
   return { data, conflicts: j.conflicts };
+}
+
+/** Joins the kept sections: each order of service whole (the newer wins), reading days added up, the rest key by key. */
+function joinKept(base: Kept, local: Kept, remote: Kept, j: Joined): Kept {
+  const services = keyed(
+    byKey(base.services, (s) => s.id, (s) => s),
+    byKey(local.services, (s) => s.id, (s) => s),
+    byKey(remote.services, (s) => s.id, (s) => s),
+    (l: KeptService, r: KeptService) => (l.at >= r.at ? l : r),
+    j,
+  );
+  const pairs = (b: [string, string][], l: [string, string][], r: [string, string][]) =>
+    [...keyed(new Map(b), new Map(l), new Map(r), (x) => x, j).entries()] as [string, string][];
+  return {
+    services: [...services.values()],
+    days: [...new Set([...local.days, ...remote.days])],
+    links: pairs(base.links, local.links, remote.links),
+    listed: set(base.listed, local.listed, remote.listed),
+    groups: pairs(base.groups, local.groups, remote.groups),
+    names: pairs(base.names, local.names, remote.names),
+  };
 }
 
 /** The same work, whatever order the lists are in? */

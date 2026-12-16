@@ -72,6 +72,78 @@ export interface BackupData {
   sermons?: Sermon[];
   prayers?: Prayer[];
   studies?: MyStudy[];
+  /** The rest that follows an account (see Kept); undefined from a version without it. */
+  kept?: Kept;
+}
+
+/**
+ * The rest of what a person keeps, so it follows them to every device:
+ * orders of service, the days they read (streaks), the edit keys of links
+ * they shared and which of those are in the public gallery, and the reading
+ * groups they belong to with the first name each group sees. Maps are written
+ * as sorted pairs, so the website and the app write the same text.
+ */
+export interface Kept {
+  services: KeptService[];
+  days: string[];
+  links: [string, string][];
+  listed: string[];
+  groups: [string, string][];
+  names: [string, string][];
+}
+export interface KeptService {
+  id: string;
+  title: string;
+  date: string;
+  items: { id: string; kind: string; title: string; text: string }[];
+  share?: string;
+  at: number;
+}
+
+export const NO_KEPT: Kept = { services: [], days: [], links: [], listed: [], groups: [], names: [] };
+const pairs = (v: unknown): [string, string][] =>
+  (Array.isArray(v) ? v : []).filter((x): x is [string, string] => Array.isArray(x) && x.length === 2 && typeof x[0] === 'string' && typeof x[1] === 'string');
+const strings = (v: unknown): string[] => (Array.isArray(v) ? v : []).filter((x): x is string => typeof x === 'string');
+
+/** A kept section read from a backup, or undefined when it has none. */
+export function readKept(v: unknown): Kept | undefined {
+  if (!v || typeof v !== 'object' || Array.isArray(v)) return undefined;
+  const k = v as Record<string, unknown>;
+  const services: KeptService[] = [];
+  for (const e of Array.isArray(k.services) ? k.services : []) {
+    if (!e || typeof e !== 'object') continue;
+    const { id, title, date, items, share, at } = e as Record<string, unknown>;
+    if (typeof id !== 'string' || typeof at !== 'number' || !Array.isArray(items)) continue;
+    services.push({
+      id,
+      title: typeof title === 'string' ? title : '',
+      date: typeof date === 'string' ? date : '',
+      items: items
+        .filter((i): i is Record<string, unknown> => !!i && typeof i === 'object')
+        .filter((i) => typeof i.kind === 'string' && typeof i.title === 'string')
+        .map((i) => ({ id: typeof i.id === 'string' ? i.id : '', kind: i.kind as string, title: i.title as string, text: typeof i.text === 'string' ? i.text : '' })),
+      ...(typeof share === 'string' && share ? { share } : {}),
+      at,
+    });
+  }
+  return { services, days: strings(k.days), links: pairs(k.links), listed: strings(k.listed), groups: pairs(k.groups), names: pairs(k.names) };
+}
+
+const byFirst = (a: [string, string], b: [string, string]) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0);
+const alpha = (a: string, b: string) => (a < b ? -1 : a > b ? 1 : 0);
+
+/** The kept section in its written, sorted shape. */
+export function writeKept(k: Kept): Kept {
+  return {
+    services: [...k.services]
+      .sort((a, b) => alpha(a.id, b.id))
+      .map((s) => ({ id: s.id, title: s.title, date: s.date, items: s.items.map((i) => ({ id: i.id, kind: i.kind, title: i.title, text: i.text })), ...(s.share ? { share: s.share } : {}), at: s.at })),
+    days: [...new Set(k.days)].sort(alpha).slice(-800),
+    links: [...k.links].sort(byFirst),
+    listed: [...new Set(k.listed)].sort(alpha),
+    groups: [...k.groups].sort(byFirst),
+    names: [...k.names].sort(byFirst),
+  };
 }
 
 export const HIGHLIGHTS = 4;
@@ -209,7 +281,7 @@ export function readBackup(text: string): BackupData {
     studies!.push({ id, title, intro: isStr(intro) ? intro : '', steps: good, share: isStr(share) ? share : '', from: isStr(from) ? from : '', step: isInt(step) ? step : 0, at });
   }
 
-  return { marks, read, lists, memory, steps, plans, ownPlans, following, activePlan, vocab, sermons, prayers, studies };
+  return { marks, read, lists, memory, steps, plans, ownPlans, following, activePlan, vocab, sermons, prayers, studies, kept: readKept(d.kept) };
 }
 
 /** Writes a backup's text in the app's shape. Marks keep the shape older versions read. */
@@ -233,6 +305,8 @@ export function writeBackup(b: BackupData): string {
   if (b.prayers?.length) data.prayers = b.prayers;
   // Always written, even empty, so a copy without it is known to come from a version without studies.
   data.studies = b.studies ?? [];
+  // Always written too, for the same reason.
+  data.kept = writeKept(b.kept ?? NO_KEPT);
   return JSON.stringify(data);
 }
 

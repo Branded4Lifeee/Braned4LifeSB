@@ -12,6 +12,9 @@ import { openDB, type DBSchema, type IDBPDatabase, type IDBPTransaction } from '
 import {
   readBackup,
   writeBackup,
+  writeKept,
+  type Kept,
+  type KeptService,
   mergeVocab,
   dayNumber,
   MEMORY_GAPS,
@@ -243,7 +246,50 @@ async function collect(tx: AnyTx): Promise<BackupData> {
     sermons: ((await kvStore.get('sermons')) as Sermon[] | undefined) ?? [],
     prayers: ((await kvStore.get('prayers')) as Prayer[] | undefined) ?? [],
     studies: ((await kvStore.get('studies')) as MyStudy[] | undefined) ?? [],
+    kept: await collectKept(kvStore, kvKeys),
   };
+}
+
+type KvLike = { get(k: string): Promise<unknown>; put(v: unknown, k: string): Promise<unknown>; delete(k: string): Promise<unknown> };
+
+/** The rest that follows an account (backup.ts Kept), read from kv. */
+async function collectKept(kv: Pick<KvLike, 'get'>, keys: string[]): Promise<Kept> {
+  const str = (v: unknown) => (typeof v === 'string' ? v : '');
+  const groups: [string, string][] = [];
+  const names: [string, string][] = [];
+  for (const k of keys) {
+    if (k.startsWith('groupOf.')) {
+      const id = str(await kv.get(k));
+      if (id) groups.push([k.slice(8), id]);
+    } else if (k.startsWith('groupName.')) {
+      const name = str(await kv.get(k));
+      if (name) names.push([k.slice(10), name]);
+    }
+  }
+  return writeKept({
+    services: ((await kv.get('services')) as KeptService[] | undefined) ?? [],
+    days: (((await kv.get('readingDays')) as unknown[] | undefined) ?? []).filter((d): d is string => typeof d === 'string'),
+    links: Object.entries(((await kv.get('shareKeys')) as Record<string, string> | undefined) ?? {}),
+    listed: Object.keys(((await kv.get('publicListed')) as Record<string, boolean> | undefined) ?? {}),
+    groups,
+    names,
+  });
+}
+
+/** Makes kv hold exactly [k]. */
+async function applyKept(kv: KvLike, keys: string[], k: Kept) {
+  await kv.put(k.services, 'services');
+  await kv.put(k.days, 'readingDays');
+  await kv.put(Object.fromEntries(k.links), 'shareKeys');
+  await kv.put(Object.fromEntries(k.listed.map((id) => [id, true])), 'publicListed');
+  const groups = new Map(k.groups);
+  const names = new Map(k.names);
+  for (const key of keys) {
+    if (key.startsWith('groupOf.') && !groups.has(key.slice(8))) await kv.delete(key);
+    if (key.startsWith('groupName.') && !names.has(key.slice(10))) await kv.delete(key);
+  }
+  for (const [plan, id] of groups) await kv.put(id, `groupOf.${plan}`);
+  for (const [id, name] of names) await kv.put(name, `groupName.${id}`);
 }
 
 /** Everything here, as the app's backup file. */
@@ -329,6 +375,7 @@ export async function applySynced(expected: string, merged: BackupData, base: st
     await kv.put(merged.sermons ?? [], 'sermons');
     await kv.put(merged.prayers ?? [], 'prayers');
     await kv.put(merged.studies ?? [], 'studies');
+    if (merged.kept) await applyKept(kv, await kv.getAllKeys(), merged.kept);
   }
   await tx.objectStore('kv').put(base, 'sync.base');
   await tx.done;
@@ -425,6 +472,22 @@ export async function restoreBackup(text: string): Promise<Restored> {
     await kv.put(have, 'studies');
   }
   if (b.vocab) await kv.put(mergeVocab(((await kv.get('vocabCards')) as string | undefined) ?? '', b.vocab), 'vocabCards');
+  if (b.kept) {
+    // Added to what is here; nothing here is taken away.
+    const keys = await kv.getAllKeys();
+    const here = await collectKept(kv, keys);
+    const services = new Map(here.services.map((x) => [x.id, x]));
+    for (const n of b.kept.services) if (!services.has(n.id) || n.at > services.get(n.id)!.at) services.set(n.id, n);
+    const both = (a: [string, string][], b: [string, string][]) => [...new Map([...b, ...a]).entries()] as [string, string][];
+    await applyKept(kv, keys, writeKept({
+      services: [...services.values()],
+      days: [...here.days, ...b.kept.days],
+      links: both(here.links, b.kept.links),
+      listed: [...here.listed, ...b.kept.listed],
+      groups: both(here.groups, b.kept.groups),
+      names: both(here.names, b.kept.names),
+    }));
+  }
   await tx.done;
   changed('all');
   return { marks: b.marks.length, plans, lists: b.lists.length };
