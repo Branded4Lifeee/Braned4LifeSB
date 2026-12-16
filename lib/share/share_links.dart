@@ -33,6 +33,8 @@ Future<(int, Object?)> _call(
   String path, {
   Object? body,
   String? key,
+  String base = _base,
+  Map<String, String>? query,
 }) async {
   final client = HttpClient()
     ..userAgent = 'Branded4Life'
@@ -40,7 +42,7 @@ Future<(int, Object?)> _call(
   try {
     final request = await client.openUrl(
       method,
-      Uri.https(_host, '$_base$path'),
+      Uri.https(_host, '$base$path', query),
     );
     if (key != null) request.headers.set('authorization', 'Bearer $key');
     if (body != null) {
@@ -135,4 +137,107 @@ Future<void> deleteShare(Settings settings, String id) async {
     throw HttpException(_error(data, 'The link could not be deleted.'));
   }
   settings.setShareKey(id, null);
+}
+
+// The public gallery (web/worker/public.ts): a study shared by link can also be
+// listed there for anyone to find.
+
+const _gallery = '/StudyBible/api/public';
+
+/// A study in the public gallery.
+class Listed {
+  const Listed({
+    required this.id,
+    required this.title,
+    required this.intro,
+    required this.steps,
+    required this.books,
+    required this.follows,
+  });
+
+  final String id;
+  final String title;
+  final String intro;
+  final int steps;
+
+  /// Book codes, such as PSA and ROM.
+  final List<String> books;
+  final int follows;
+
+  static Listed? fromJson(Object? json) {
+    if (json is! Map || json['id'] is! String || json['title'] is! String) {
+      return null;
+    }
+    return Listed(
+      id: json['id'] as String,
+      title: json['title'] as String,
+      intro: json['intro'] is String ? json['intro'] as String : '',
+      steps: json['steps'] is int ? json['steps'] as int : 0,
+      books: json['books'] is String
+          ? (json['books'] as String)
+                .split(' ')
+                .where((b) => b.isNotEmpty)
+                .toList()
+          : const [],
+      follows: json['follows'] is int ? json['follows'] as int : 0,
+    );
+  }
+}
+
+/// The listed studies, 30 at a time; [popular] puts the most followed first.
+Future<({List<Listed> studies, bool more})> listPublic({
+  String q = '',
+  bool popular = false,
+  int from = 0,
+}) async {
+  final (status, data) = await _call(
+    'GET',
+    '',
+    base: _gallery,
+    query: {
+      'sort': popular ? 'popular' : 'new',
+      'from': '$from',
+      if (q.trim().isNotEmpty) 'q': q.trim(),
+    },
+  );
+  if (status != 200 || data is! Map || data['studies'] is! List) {
+    throw HttpException(
+      _error(
+        data,
+        'Could not open the gallery. Check the connection and try again.',
+      ),
+    );
+  }
+  return (
+    studies: [for (final x in data['studies'] as List) ?Listed.fromJson(x)],
+    more: data['more'] == true,
+  );
+}
+
+/// Lists a study this phone shared in the public gallery, or takes it off.
+Future<void> setListed(Settings settings, String id, bool on) async {
+  final key = settings.shareKey(id);
+  if (key == null) {
+    throw const HttpException('Only the person who shared this can change it.');
+  }
+  final (status, data) = await _call(
+    on ? 'POST' : 'DELETE',
+    '/$id',
+    base: _gallery,
+    key: key,
+  );
+  if (status != 200 && !(status == 404 && !on)) {
+    throw HttpException(_error(data, 'The link could not be changed.'));
+  }
+  settings.setPublicListed(id, on);
+}
+
+/// Counts a follow or a report of a listed study. Quiet if it fails.
+Future<bool> markPublic(String id, String what) async {
+  try {
+    final (status, _) = await _call('POST', '/$id/$what', base: _gallery);
+    return status == 200;
+  } on Object {
+    return false;
+  }
 }

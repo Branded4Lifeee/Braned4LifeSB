@@ -168,6 +168,15 @@ class Settings extends ChangeNotifier {
         : _store.setString('shareKey.$id', key),
   );
 
+  /// Whether this phone listed a study's share link in the public gallery.
+  bool publicListed(String id) => _store.getBool('publicListed.$id') ?? false;
+
+  void setPublicListed(String id, bool on) => _save(
+    on
+        ? _store.setBool('publicListed.$id', true)
+        : _store.remove('publicListed.$id'),
+  );
+
   /// Accessibility: the clear typeface everywhere, with roomier lines.
   bool get easyReading => _store.getBool('easyReading') ?? false;
   set easyReading(bool value) => _save(_store.setBool('easyReading', value));

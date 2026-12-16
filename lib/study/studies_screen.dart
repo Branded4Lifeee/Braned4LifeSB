@@ -19,6 +19,7 @@ import '../reading_font.dart';
 import '../settings.dart';
 import '../share/share_links.dart';
 import 'my_studies.dart';
+import 'gallery_screen.dart';
 import 'path_builder.dart';
 import 'sermons_screen.dart' show SharedSermonView;
 import 'share_study.dart' show openSharedLink;
@@ -244,6 +245,22 @@ class StudiesScreen extends StatelessWidget {
                   style: theme.textTheme.bodySmall,
                 ),
               ),
+              GalleryDoor(
+                onTap: () async {
+                  final picked = await Navigator.of(context).push<Passage>(
+                    MaterialPageRoute(
+                      builder: (_) => GalleryScreen(
+                        repository: repository,
+                        userData: userData,
+                        settings: settings,
+                      ),
+                    ),
+                  );
+                  if (picked != null && context.mounted) {
+                    Navigator.of(context).pop(picked);
+                  }
+                },
+              ),
               if (mine.isNotEmpty) _label(context, t('Made by you')),
               for (final s in mine)
                 ListTile(
@@ -377,6 +394,39 @@ class _StudyEditScreenState extends State<StudyEditScreen> {
     _change(study.copyWith(steps: [...study.steps, s]));
   }
 
+  bool listing = false;
+
+  Future<void> _toggleListed(bool on) async {
+    final messenger = ScaffoldMessenger.of(context);
+    setState(() => listing = true);
+    try {
+      if (on) {
+        await updateShare(
+          widget.settings,
+          study.share,
+          'study',
+          study.title,
+          studyBody(widget.repository, study),
+        );
+      }
+      await setListed(widget.settings, study.share, on);
+    } on Object catch (e) {
+      messenger.showSnackBar(
+        SnackBar(
+          content: Text(
+            e is HttpException
+                ? e.message
+                : t(
+                    'Could not change the link. Check the connection and try again.',
+                  ),
+          ),
+        ),
+      );
+    } finally {
+      if (mounted) setState(() => listing = false);
+    }
+  }
+
   Future<void> _share() async {
     final messenger = ScaffoldMessenger.of(context);
     setState(() => busy = true);
@@ -388,6 +438,9 @@ class _StudyEditScreenState extends State<StudyEditScreen> {
       } else {
         id = await makeShare(widget.settings, 'study', study.title, body);
         _change(study.copyWith(share: id));
+      }
+      if (widget.settings.publicListed(id)) {
+        await setListed(widget.settings, id, true);
       }
       final link = shareLink(id);
       await Clipboard.setData(ClipboardData(text: link));
@@ -435,6 +488,9 @@ class _StudyEditScreenState extends State<StudyEditScreen> {
     if (sure != true || !mounted) return;
     if (study.share.isNotEmpty) {
       try {
+        if (widget.settings.publicListed(study.share)) {
+          await setListed(widget.settings, study.share, false);
+        }
         await deleteShare(widget.settings, study.share);
       } on Object {
         // Offline: the study goes; the link can be taken down later.
@@ -638,6 +694,26 @@ class _StudyEditScreenState extends State<StudyEditScreen> {
                     : t('Update the link'),
               ),
             ),
+            if (study.share.isNotEmpty &&
+                widget.settings.shareKey(study.share) != null)
+              Padding(
+                padding: const EdgeInsets.only(top: 12),
+                child: SwitchListTile(
+                  contentPadding: EdgeInsets.zero,
+                  title: Text(t('List it in the public gallery')),
+                  subtitle: Text(
+                    widget.settings.publicListed(study.share)
+                        ? t(
+                            'Anyone can find this study in Public studies. Turn this off to take it out.',
+                          )
+                        : t(
+                            'Let anyone find this study in Public studies, not only people you send the link to.',
+                          ),
+                  ),
+                  value: widget.settings.publicListed(study.share),
+                  onChanged: listing ? null : _toggleListed,
+                ),
+              ),
           ],
         ),
       ),
@@ -966,6 +1042,7 @@ class _SharedLinkScreenState extends State<SharedLinkScreen> {
     final s = share!;
     final id = 'f-${s.id}';
     final had = studiesOf(widget.settings).where((x) => x.id == id).firstOrNull;
+    if (had == null) markPublic(s.id, 'follow');
     putStudy(
       widget.settings,
       MyStudy(
