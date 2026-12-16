@@ -10,8 +10,8 @@ import 'update/updates.dart';
 const sourceAddress = 'https://github.com/Branded4Lifeee/Braned4LifeSB';
 
 /// Keep both in step with the version in pubspec.yaml.
-const appVersion = '1.7.1';
-const appBuild = 51;
+const appVersion = '1.7.5';
+const appBuild = 55;
 
 /// Who made the app and where its source is.
 class AppInfoScreen extends StatelessWidget {

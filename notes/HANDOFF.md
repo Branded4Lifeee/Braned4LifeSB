@@ -6,10 +6,10 @@
 
 - Feature list build (owner's list of 21 features, easiest to hardest): live tracker with status, current step and open questions in notes/FEATURE_LIST.md. Read it first.
 
-## Where things stand (1.7.1, 2026-12-15)
+## Where things stand (1.7.5, 2026-12-16)
 
 - Repository: Branded4Lifeee/Braned4LifeSB (renamed from Gecko-Bible; the history was started again, so there are no older tags). Every link to it (lib/update/updates.dart, lib/app_info_screen.dart, tool/release_info.py, web/worker/index.ts, web/worker/voice.ts, About, the landing page, README) uses this name.
-- Version 1.7.1+51 in pubspec.yaml and the top of CHANGELOG.md. What changed in 1.0 to 1.7 is in CHANGELOG.md; the sections below are the history of 0.29 to 0.37.
+- Version 1.7.5+55 in pubspec.yaml and the top of CHANGELOG.md. What changed in 1.0 to 1.7 is in CHANGELOG.md; the sections below are the history of 0.29 to 0.37.
 - Releases: the repository was left with no releases. The app reads update.json from the latest release, story pictures and art from `pictures-1`, and voices from `audio-<voice>`; the website streams voices from the same releases and falls back to the latest release for /download/android. To bring them back: run Build on main with "Publish" ticked (makes v1.7.1 and, if missing, `pictures-1`), then run Voices with "all" (many hours; running it again carries on).
 - "Delete All Releases" (Cleanup-releases.yml) now needs DELETE typed to run and keeps `pictures-1` and `audio-*` unless "Also delete pictures and voices" is ticked.
 - Older formats: backups (`b4lBible`) and study files (`b4lStudy`) from before the rebrand are not read, on purpose.
@@ -21,7 +21,7 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
-**Now (2026-12-16):** releasing the app as v1.7.5 (the owner asked for it; it replaces the 1.7.2 release that was never built). Steps: 1) bump pubspec.yaml to 1.7.5+55, appVersion/appBuild in lib/app_info_screen.dart, and a 1.7.5 section at the top of CHANGELOG.md; 2) wait for Build to pass on that commit; 3) run Build on main with "Publish" ticked, which makes the v1.7.5 release (APK signed with the b4l key from the ANDROID_KEYSTORE_* secrets, plus update.json); 4) check that "Android app to the website" copied it and branded4life.net/download/android serves it. Current step: 1.
+**Now (2026-12-16):** releasing the app as v1.7.5 (the owner asked for it; it replaces the 1.7.2 release that was never built). Steps: 1) bump pubspec.yaml to 1.7.5+55, appVersion/appBuild in lib/app_info_screen.dart, and a 1.7.5 section at the top of CHANGELOG.md; 2) wait for Build to pass on that commit; 3) run Build on main with "Publish" ticked, which makes the v1.7.5 release (APK signed with the b4l key from the ANDROID_KEYSTORE_* secrets, plus update.json); 4) check that "Android app to the website" copied it and branded4life.net/download/android serves it. Current step: 2 (version bumped and pushed; waiting for Build).
 
 The 21-feature list is all done and pushed (tracker: notes/FEATURE_LIST.md).
 

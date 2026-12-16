@@ -1,7 +1,26 @@
 # Changelog
 
+## 1.7.5 (2026-12-16)
+- A new look: warm sparks rise behind the pages, a gliding light follows the tab you tap and pages slide in from that side, the verse of the day surfaces word by word, and each chapter opens with a title card.
+- Siege: suggests two or three questions to ask next under each answer; keeps working on an answer or sermon plan when you leave the app; keeps finished sermon plans in History; can write a small group guide with questions, leader answers and prayer; and builds a study path on any topic at the top of Your studies. The brain shows what Siege is doing as it does it.
+- Siege offline: with no connection Siege answers from the Bible, study notes and meaning search on your phone (Siege lite), and Siege settings offer an optional download so it can write fuller answers with no connection.
+- Reading streaks on Today: days in a row, the last seven days and your best streak.
+- Prayer journal: an answered archive by month, how long each prayer was prayed for, a moment of thanks, and Pray through the list one prayer at a time.
+- Your year as a story, with full-screen cards and a picture to share.
+- Learn by heart: type a verse from memory, whole words or first letters, with a word-by-word check and how well you know each verse.
+- Sermon notes: a toolbar for headings, bold, lists, quotes and verses, an outline, word count and preaching time, a focus mode, and Share as a link that opens with every verse written out.
+- Today's devotional, written each day from the day's passage.
+- Character profiles: who each person was, where they appear across the Bible, the passages to read and their family trees.
+- Accessibility mode: easier reading, larger text and buttons, stronger contrast and calm motion, with one switch or each on its own.
+- Verse art studio: set a verse over a painted backdrop or your own photo, choose the shape, typeface and layout, light up words in gold and share the picture.
+- Kids mode: a bright home with a story a day, a verse to remember, questions for Siege and a little prayer. A grown-up sum turns it off.
+- Church mode: plan the order of service, put it on the projector a screen at a time and share a link the church can follow.
+- Public studies: browse, search and follow studies others shared, and list your own with one switch.
+- Group chat: every reading group's plan has a chat, with prayer requests and I'm praying.
+- Sync now also carries orders of service, reading days, shared links and reading groups.
+- Journeys in motion: six Bible journeys drawn on the map stop by stop, with a travelling light and the verse for each stop.
 ## 1.7.1 (2026-12-15)
-- Siege introduces itself as a 1/1 custom-built Bible super intelligence, made only for Branded 4 Life. The note under its answers still says it runs on AI models and can make mistakes.
+- Siege introduces itself as an AI trained on the Bible, made only for Branded 4 Life. The note under its answers says it can make mistakes.
 ## 1.7.0 (2026-12-15)
 - Siege's brain: while Siege works, a glowing 3D brain of thousands of points turns above the conversation, with a web of neurons and pulses running between them. Every part has its own colour for its own job: violet for thinking, blue for reading, teal for searching, orange for the original words, gold for checking and ember for writing. Several parts glow at once, because Siege now does several lookups at the same time, and the names of the jobs running show under the brain. It flashes all over when an answer is finished, and stands still if your phone asks for less motion.
 - Siege works faster and goes deeper: the passage you ask about, its study notes, its cross-references and its original words are all looked up at the same time before Siege starts writing.
