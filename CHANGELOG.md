@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.7.6 (2026-12-16)
+- The app now looks like the website: a bar at the top with search, Siege and reading display on every page, a floating dock, and Today as a film still with the verse of the day, a card for your reading, your streak and For today cards.
+- Explore opens with picture tiles, Stories has its own, and each room's pages are cards.
+- Each chapter opens with a title card, and section headings sit between gold rules.
+- Every menu is now a set of cards. You shows chapters read, notes and highlights in three boxes.
+- Messages: groups and private messages between accounts, from Together, with invite links and an unread count.
 ## 1.7.5 (2026-12-16)
 - A new look: warm sparks rise behind the pages, a gliding light follows the tab you tap and pages slide in from that side, the verse of the day surfaces word by word, and each chapter opens with a title card.
 - Siege: suggests two or three questions to ask next under each answer; keeps working on an answer or sermon plan when you leave the app; keeps finished sermon plans in History; can write a small group guide with questions, leader answers and prayer; and builds a study path on any topic at the top of Your studies. The brain shows what Siege is doing as it does it.
