@@ -24,3 +24,13 @@ describe('kids mode', () => {
     expect(high.answer).toBe(144);
   });
 });
+
+import { requestNote } from '../worker/siege/prompt';
+
+describe('Siege in kids mode', () => {
+  it('asks for a simple, gentle answer only when kids mode is on', () => {
+    const base = { lang: 'en', deeper: false, today: '2026-12-16' };
+    expect(requestNote({ ...base, settings: { kids: true } })).toMatch(/Kids mode is on/);
+    expect(requestNote({ ...base, settings: {} })).not.toMatch(/Kids mode/);
+  });
+});

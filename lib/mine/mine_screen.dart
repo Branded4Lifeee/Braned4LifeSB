@@ -10,6 +10,7 @@ import '../device/note_lock.dart';
 import '../home_widgets/home_widgets.dart';
 import '../home_widgets/looks_screen.dart';
 import '../i18n/i18n.dart';
+import '../kids/kids_home.dart';
 import '../lists/lists_screen.dart';
 import '../marks_screen.dart';
 import 'reading_map_screen.dart';
@@ -329,6 +330,7 @@ class MineScreen extends StatelessWidget {
                     (_) => AccessibilityScreen(settings: settings),
                   ),
                 ),
+                KidsModeTile(settings: settings),
                 _backUp(context),
                 _lock(context),
                 _language(context),

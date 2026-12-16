@@ -33,6 +33,7 @@ import 'reader/reader_screen.dart';
 import 'search_screen.dart';
 import 'settings.dart';
 import 'stories/picture_store.dart';
+import 'kids/kids_home.dart';
 import 'siege/offline_siege.dart';
 import 'siege/siege_lite.dart';
 import 'study/sermons_screen.dart' show findRefs;
@@ -267,7 +268,8 @@ class _ShellState extends State<Shell>
     SiegeHooks.bible = widget.repository;
     SiegeHooks.go = _read;
     siege.lite = (question) => liteAnswer(widget.repository, question);
-    siege.offline = (question) => OfflineSiege.instance.answer(widget.repository, question);
+    siege.offline = (question) =>
+        OfflineSiege.instance.answer(widget.repository, question);
     unawaited(OfflineSiege.instance.check());
     WidgetsBinding.instance.addObserver(this);
     widget.settings.addListener(_syncWidgets);
@@ -624,83 +626,125 @@ class _ShellState extends State<Shell>
           );
         },
         child: IndexedStack(
-        index: tab,
-        children: [
-          when(
-            _today,
-            () => TodayScreen(
-              repository: widget.repository,
-              settings: widget.settings,
-              userData: widget.userData,
-              updates: widget.updates,
-              pictureStore: widget.pictureStore,
-              onGo: _read,
-              onResume: () => _show(_reader),
-              onHear: (passage) => _listen(passage, 0),
+          index: tab,
+          children: [
+            when(
+              _today,
+              () => ListenableBuilder(
+                listenable: widget.settings,
+                builder: (context, _) => widget.settings.kidsMode
+                    ? KidsHome(
+                        repository: widget.repository,
+                        onGo: _read,
+                        onStory: (stories, index) =>
+                            Navigator.of(context).push<void>(
+                              MaterialPageRoute(
+                                builder: (_) => StoryScreen(
+                                  repository: widget.repository,
+                                  stories: stories.all,
+                                  index: index,
+                                  store: widget.pictureStore,
+                                  speech: speech,
+                                  voice: player.phoneVoice,
+                                  beforeSpeaking: _quiet,
+                                ),
+                              ),
+                            ),
+                        onBook: (stories, book) =>
+                            Navigator.of(context).push<void>(
+                              MaterialPageRoute(
+                                builder: (_) => _storyBook(book, stories),
+                              ),
+                            ),
+                        onAsk: siege.on
+                            ? (question) {
+                                siege.newConversation();
+                                unawaited(
+                                  openSiege(
+                                    context,
+                                    siege: siege,
+                                    repository: widget.repository,
+                                    onGo: _read,
+                                  ),
+                                );
+                                unawaited(siege.ask(question));
+                              }
+                            : null,
+                      )
+                    : TodayScreen(
+                        repository: widget.repository,
+                        settings: widget.settings,
+                        userData: widget.userData,
+                        updates: widget.updates,
+                        pictureStore: widget.pictureStore,
+                        onGo: _read,
+                        onResume: () => _show(_reader),
+                        onHear: (passage) => _listen(passage, 0),
+                      ),
+              ),
             ),
-          ),
-          ReaderScreen(
-            key: reader,
-            repository: widget.repository,
-            settings: widget.settings,
-            userData: widget.userData,
-            player: player,
-            onListen: _listen,
-            onRadio: radio == null || widget.repository.inUk
-                ? null
-                : _openRadio,
-            visible: tab == _reader,
-          ),
-          when(
-            _explore,
-            () => ExploreScreen(
+            ReaderScreen(
+              key: reader,
               repository: widget.repository,
               settings: widget.settings,
               userData: widget.userData,
-              onGo: _read,
-              verse: () => reader.currentState!.focus,
-              storyBook: _storyBook,
-              onUrgent: _endTour,
-            ),
-          ),
-          when(
-            _together,
-            () => TogetherHub(
-              repository: widget.repository,
-              settings: widget.settings,
-              userData: widget.userData,
-              onGo: _read,
-              onFriend: () {
-                _show(_reader);
-                WidgetsBinding.instance.addPostFrameCallback(
-                  (_) => reader.currentState?.openTogether(),
-                );
-              },
-            ),
-          ),
-          when(
-            _mine,
-            () => MineScreen(
-              repository: widget.repository,
-              settings: widget.settings,
-              userData: widget.userData,
-              onGo: _read,
-              onListen: _listenList,
-              downloads:
-                  widget.pictureStore == null && widget.voiceStore == null
+              player: player,
+              onListen: _listen,
+              onRadio: radio == null || widget.repository.inUk
                   ? null
-                  : (_) => OfflineScreen(
-                      repository: widget.repository,
-                      downloads: downloads,
-                    ),
-              homeWidgets: widget.homeWidgets,
-              onTour: () => _enterStep(0),
-              updates: widget.updates,
-              sync: sync,
-              account: account,
+                  : _openRadio,
+              visible: tab == _reader,
             ),
-          ),
-        ],
+            when(
+              _explore,
+              () => ExploreScreen(
+                repository: widget.repository,
+                settings: widget.settings,
+                userData: widget.userData,
+                onGo: _read,
+                verse: () => reader.currentState!.focus,
+                storyBook: _storyBook,
+                onUrgent: _endTour,
+              ),
+            ),
+            when(
+              _together,
+              () => TogetherHub(
+                repository: widget.repository,
+                settings: widget.settings,
+                userData: widget.userData,
+                onGo: _read,
+                onFriend: () {
+                  _show(_reader);
+                  WidgetsBinding.instance.addPostFrameCallback(
+                    (_) => reader.currentState?.openTogether(),
+                  );
+                },
+              ),
+            ),
+            when(
+              _mine,
+              () => MineScreen(
+                repository: widget.repository,
+                settings: widget.settings,
+                userData: widget.userData,
+                onGo: _read,
+                onListen: _listenList,
+                downloads:
+                    widget.pictureStore == null && widget.voiceStore == null
+                    ? null
+                    : (_) => OfflineScreen(
+                        repository: widget.repository,
+                        downloads: downloads,
+                      ),
+                homeWidgets: widget.homeWidgets,
+                onTour: () => _enterStep(0),
+                updates: widget.updates,
+                sync: sync,
+                account: account,
+              ),
+            ),
+          ],
         ),
       ),
       bottomNavigationBar: Column(

@@ -185,6 +185,11 @@ class Settings extends ChangeNotifier {
   set strongContrast(bool value) =>
       _save(_store.setBool('strongContrast', value));
 
+  /// Kids mode: Today becomes a bright home of picture stories, and Siege
+  /// answers for children.
+  bool get kidsMode => _store.getBool('kidsMode') ?? false;
+  set kidsMode(bool value) => _save(_store.setBool('kidsMode', value));
+
   /// Whether every accessibility help is on.
   bool get allAccess =>
       easyReading && calmMotion && biggerText && strongContrast;

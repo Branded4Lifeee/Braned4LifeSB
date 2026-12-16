@@ -648,7 +648,7 @@ class Siege extends ChangeNotifier {
         'mode': deeper ? 'deeper' : 'ask',
         'from': from?.ref,
         'lang': Menus.code,
-        'settings': _settingsJson,
+        'settings': {..._settingsJson, 'kids': settings.kidsMode},
       }, token: _token)) {
         if (event is int) {
           if (event != 200) error = SiegeError.server;

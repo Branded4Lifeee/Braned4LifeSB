@@ -21,7 +21,7 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
-**Now:** working through the owner's 21-feature list, easiest to hardest. 1 to 15 are done and pushed; 16 (kids mode) is next. The live tracker, with the current step, is notes/FEATURE_LIST.md (2026-12-16).
+**Now:** working through the owner's 21-feature list, easiest to hardest. 1 to 16 are done and pushed; 17 (church mode) is next. The live tracker, with the current step, is notes/FEATURE_LIST.md (2026-12-16).
 
 **Waiting on the owner:**
 - Ko-fi: add the GitHub secrets `KOFI_PAGE` (the Ko-fi page link) and `KOFI_TOKEN` (Ko-fi's webhook verification token), and set Ko-fi's webhook URL to https://branded4life.net/StudyBible/api/kofi. Steps in notes/SIEGE.md under "Ko-fi gifts unlock on their own". Until then the Support card stays hidden.
