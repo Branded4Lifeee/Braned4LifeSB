@@ -8,11 +8,13 @@
   import { counts, groupIdOf, type Counts } from './groups';
   import { together, startRoom, joinRoom, leaveRoom } from './together/together.svelte';
   import { RoomCodeError } from './together/code';
+  import { unread } from './messages.svelte';
 
   let {
     read,
     openPlan,
     openStudy,
+    openMessages,
   }: {
     /** Opens the reader at the chapter last read. */
     read: () => void;
@@ -20,6 +22,8 @@
     openPlan: (key: string | null) => void;
     /** Opens a study by id, or the list of studies with null. */
     openStudy: (id: string | null) => void;
+    /** Opens Messages: groups and private conversations. */
+    openMessages: () => void;
   } = $props();
 
   let groups: { key: string; title: string; counts: Counts | null }[] = $state([]);
@@ -73,6 +77,15 @@
 
 <div class="pg">
   <h1>{t('Together')}</h1>
+
+  <button class="messages" onclick={openMessages}>
+    <span class="glyph" aria-hidden="true">✉</span>
+    <span class="words">
+      <strong>{t('Messages')}</strong>
+      <span>{unread.count ? t('{n} unread messages', { n: unread.count }) : t('Your groups and private conversations')}</span>
+    </span>
+    {#if unread.count}<span class="count">{unread.count > 99 ? '99+' : unread.count}</span>{/if}
+  </button>
 
   <section class="friend">
     <h2 class="big">{t('Read with a friend')}</h2>
@@ -262,4 +275,11 @@
       opacity: 0.3;
     }
   }
+  .messages { inline-size: 100%; display: flex; align-items: center; gap: 14px; margin: 8px 0 20px; padding: 16px; border-radius: 22px; border: 1px solid color-mix(in srgb, var(--accent) 40%, var(--line)); background: radial-gradient(120% 120% at 0% 0%, color-mix(in srgb, var(--accent) 26%, transparent), transparent 60%), var(--surface); color: var(--text); font: inherit; text-align: start; cursor: pointer; transition: transform 0.15s; }
+  .messages:active { transform: scale(0.98); }
+  .messages .glyph { flex: none; inline-size: 48px; block-size: 48px; border-radius: 16px; display: grid; place-items: center; font-size: 1.4rem; background: var(--accent); color: var(--base); box-shadow: 0 8px 30px -10px var(--accent); }
+  .messages .words { flex: 1; display: grid; gap: 2px; }
+  .messages .words strong { font-size: 1.15rem; }
+  .messages .words span { color: var(--muted); font-size: 0.9rem; }
+  .messages .count { min-inline-size: 26px; block-size: 26px; padding: 0 8px; border-radius: 999px; display: grid; place-items: center; background: var(--accent); color: var(--base); font-weight: 800; font-size: 0.8rem; }
 </style>

@@ -298,6 +298,9 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
     return json({ id: c.id, title: c.title, about: c.about, members: count?.n ?? 0, member: inIt });
   }
 
+  // The site's cookie goes with requests from other sites too, so a change made
+  // with it must carry the header only the site's own scripts send.
+  if (method !== 'GET' && !request.headers.get('authorization') && request.headers.get('x-b4l') !== '1') return fail('Not allowed.', 403);
   const session = await currentSession(db, request, now);
   if (!session) return fail('Sign in to use messages.', 401);
   const me = session.user;
