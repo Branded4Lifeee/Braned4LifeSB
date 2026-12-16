@@ -12,6 +12,7 @@
   import { saving } from './user/status.svelte';
   import BackupNudge from './BackupNudge.svelte';
   import Streak from './Streak.svelte';
+  import DevotionalCard from './DevotionalCard.svelte';
   import { noteReadingDay } from './streak';
   import { allFeasts, upcomingFeasts, feastDate, daysUntil, todayCount, type FeastDay } from './feasts';
   import { studyPaths, findPath, progress, activePath, pathSteps } from './paths';
@@ -32,6 +33,7 @@
     openMemory,
     openYours,
     openTogether,
+    openDevotional,
     held = [],
   }: {
     books: Book[];
@@ -47,6 +49,7 @@
     openMemory: () => void;
     openYours: () => void;
     openTogether: () => void;
+    openDevotional: () => void;
     held?: string[];
   } = $props();
 
@@ -275,6 +278,8 @@
   </section>
 
   <Streak />
+
+  <DevotionalCard open={openDevotional} />
 
   {#if inGroup}
     <button class="group" onclick={openTogether}>

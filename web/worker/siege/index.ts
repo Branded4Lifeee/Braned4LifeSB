@@ -14,6 +14,7 @@
 // Nothing a person asks is stored: the conversation is kept on their device
 // and sent with each question. Only daily counts are kept, for fair use.
 import { splitNext } from './next';
+import { devotionalNote, passageFor, splitTitle, type Devotional } from './devotional';
 import { books, type Book, type Db } from './tools';
 import { plan, researchNote, runThreads } from './threads';
 import { runLoop, Resting, type AiBinding, type Message } from './model';
@@ -77,6 +78,7 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
       return Response.json({ on: false, bible: false });
     }
   }
+  if (path === '/devotional' && request.method === 'GET') return devotional(request, env, ctx, now);
   if (path === '/ask' && request.method === 'POST') return ask(request, env, ctx, now);
   if (path === '/sermon' && request.method === 'POST') return sermon(request, env, ctx, now);
   if (path.startsWith('/job/') && request.method === 'GET') return resume(env, jobId(path.slice(5)), Number(new URL(request.url).searchParams.get('from')));
@@ -416,6 +418,68 @@ export async function runSermon(env: SiegeEnv, job: SermonJob, send: Send, ctx?:
       await send('error', { code: 'server' });
     }
   }
+}
+
+interface DevotionalFiles {
+  get(key: string): Promise<{ text(): Promise<string> } | null>;
+  put(key: string, value: string, options?: { httpMetadata?: { contentType?: string } }): Promise<unknown>;
+}
+
+/**
+ * The devotional for a day (?day=YYYY-MM-DD&lang=en): written by Siege the
+ * first time anyone asks, then kept. Only days near today can be written, so
+ * nobody can ask for a year of them at once.
+ */
+async function devotional(request: Request, env: SiegeEnv, ctx: Waits | undefined, now: number): Promise<Response> {
+  const url = new URL(request.url);
+  const day = url.searchParams.get('day') ?? '';
+  const lang = LANGS.has(url.searchParams.get('lang') ?? '') ? url.searchParams.get('lang')! : 'en';
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(day)) return Response.json({ error: 'bad request' }, { status: 400 });
+  const files = env.FILES as DevotionalFiles | undefined;
+  if (!files) return Response.json({ error: 'off' }, { status: 503 });
+  const key = `devotionals/${lang}/${day}.json`;
+  const kept = await files.get(key);
+  const headers = { 'cache-control': 'public, max-age=3600' };
+  if (kept) return new Response(await kept.text(), { headers: { ...headers, 'content-type': 'application/json' } });
+  const away = Math.abs(Date.parse(`${day}T12:00:00Z`) - now) / 86400000;
+  if (!(away <= 1.6)) return Response.json({ error: 'not yet' }, { status: 404 });
+  if (!ready(env)) return Response.json({ error: 'off' }, { status: 503 });
+  const db = env.DB!;
+  if (!siteOpen(await siteUsed(db, now), true)) return Response.json({ error: 'resting' }, { status: 429 });
+  const bible = env.BIBLE as unknown as Db;
+  const list = await books(bible);
+  const seen = new Map<string, string>();
+  const credits = new Set<string>();
+  const words = new Set<string>();
+  const events = { status: () => {}, thread: () => {}, looked: (_name: string, r: unknown) => collect(r, seen, credits, words) };
+  const tools = { db: bible, country: null };
+  const note = devotionalNote(day, lang);
+  let text = '';
+  try {
+    const research = researchNote(await runThreads(plan(passageFor(day), null, list, false), tools, list, events));
+    const ask = research ? `${note}\n\n${research}` : note;
+    for (const model of [env.SIEGE_MODEL_DEEP, env.SIEGE_MODEL].filter((m): m is string => !!m)) {
+      try {
+        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'user', content: ask }], tools, books: list, rounds: 5, maxTokens: 2500, events });
+        ctx?.waitUntil(addSiteUse(db, r.neurons, now));
+        text = splitNext(r.text).text;
+        if (text.trim()) break;
+      } catch (e) {
+        if (e instanceof Resting) throw e;
+        console.error('devotional model', model, String((e as Error)?.message ?? e).slice(0, 300));
+      }
+    }
+  } catch (e) {
+    console.error('devotional', e);
+    return Response.json({ error: 'resting' }, { status: 429 });
+  }
+  if (!text.trim()) return Response.json({ error: 'empty' }, { status: 503 });
+  const checked = check(text, list, seen, await lastVerses(text, list, bible), words);
+  const { title, body } = splitTitle(checked.text);
+  const out: Devotional = { day, lang, passage: passageFor(day), title, text: body, credits: [...credits], made: now };
+  const json = JSON.stringify(out);
+  ctx?.waitUntil(files.put(key, json, { httpMetadata: { contentType: 'application/json' } }));
+  return new Response(json, { headers: { ...headers, 'content-type': 'application/json' } });
 }
 
 /** Keeps the text of every verse a lookup returned, and the credits to show. */
