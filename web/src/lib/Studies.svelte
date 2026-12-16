@@ -2,7 +2,7 @@
   // Your studies: make a study from your notes, a theme or by hand, write a note
   // on each passage, share it by link, and follow studies shared with you step by step.
   import { onMount } from 'svelte';
-  import { t } from './i18n/index.svelte';
+  import { t, lang } from './i18n/index.svelte';
   import { chapter, type Book } from './data';
   import type { Place } from './settings.svelte';
   import { onChange } from './user/store';
@@ -20,10 +20,13 @@
     stepName,
     publish,
     typedStep,
+    buildWithSiege,
+    buildFromMeaning,
     type MyStudy,
     type Step,
   } from './studies';
   import { deleteShare } from './shares';
+  import { siege } from './siege/siege.svelte';
 
   let { books, go, opened = null, onopen }: { books: Book[]; go: (p: Place) => void; opened?: string | null; onopen: (id: string | null) => void } = $props();
 
@@ -54,6 +57,41 @@
     await refresh();
     choosing = false;
     onopen(s.id);
+  }
+
+  // Building a path with Siege ------------------------------------------------
+  let topic = $state('');
+  let size = $state(7);
+  let building = $state(false);
+  let buildProblem = $state('');
+  async function build(e: SubmitEvent) {
+    e.preventDefault();
+    const q = topic.trim();
+    if (q.length < 2 || building) return;
+    building = true;
+    buildProblem = '';
+    try {
+      let got = navigator.onLine && siege.on ? await buildWithSiege(books, q, size, lang.code, t('Ask yourself:')) : ('offline' as const);
+      if (got === 'offline') {
+        const near = await buildFromMeaning(books, q, size);
+        got = near ?? 'offline';
+      }
+      if (typeof got === 'string') {
+        buildProblem =
+          got === 'limit'
+            ? t('That is all the questions for today. Siege is back tomorrow.')
+            : got === 'resting'
+              ? t('Siege is resting until tomorrow; everyone has used today’s free questions. The rest of the app works as usual.')
+              : got === 'offline'
+                ? t('Building a path needs a connection. Try again when you are online.')
+                : t('Siege could not build that path. Try a different topic.');
+        return;
+      }
+      topic = '';
+      await make(got);
+    } finally {
+      building = false;
+    }
   }
 
   // Editing ----------------------------------------------------------------------
@@ -278,6 +316,23 @@
         <button class="plain" onclick={() => (choosing = false)}>{t('Cancel')}</button>
       </div>
     {:else}
+      <form class="forge" class:building onsubmit={build} aria-busy={building}>
+        <svg class="trail" viewBox="0 0 320 60" aria-hidden="true" preserveAspectRatio="none">
+          <path d="M4 46 C 60 6, 110 58, 160 30 S 260 4, 316 22" />
+          {#each [0.06, 0.3, 0.5, 0.72, 0.96] as x, i}<circle cx={4 + x * 312} cy={[44, 30, 32, 14, 22][i]} r="4" style="--i:{i}" />{/each}
+        </svg>
+        <p class="eyebrow">{t('Build a study path')}</p>
+        <h2 class="forge-title">{t('Tell Siege what you want to study')}</h2>
+        <input bind:value={topic} placeholder={t('Forgiveness, the life of David, fear and faith…')} aria-label={t('What you want to study')} disabled={building} maxlength="300" />
+        <div class="sizes" role="radiogroup" aria-label={t('How many steps')}>
+          {#each [5, 7, 10] as n}
+            <button type="button" role="radio" aria-checked={size === n} class:on={size === n} onclick={() => (size = n)} disabled={building}>{t('{n} steps', { n })}</button>
+          {/each}
+        </div>
+        <button class="primary go" disabled={building || topic.trim().length < 2}>{building ? t('Siege is laying out the path…') : t('Build the path')}</button>
+        {#if buildProblem}<p class="problem" role="alert">{buildProblem}</p>{/if}
+        <p class="quiet small">{t('Each step is a passage with a note and a question. You can change anything before you follow or share it.')}</p>
+      </form>
       <div class="makes">
         <button onclick={startFromNotes}><strong>{t('From my notes')}</strong><span>{t('Your notes in a folder, in Bible order')}</span></button>
         <button onclick={() => make(blank(t('A new study')))}><strong>{t('Start empty')}</strong><span>{t('Add passages one by one')}</span></button>
@@ -343,4 +398,28 @@
   .steps { display: flex; gap: var(--space-2); justify-content: space-between; margin: var(--space-4) 0; }
   .steps button { min-height: 44px; padding: 0 var(--space-4); border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--text); font: inherit; cursor: pointer; }
   .steps .open { border-color: var(--accent); color: var(--accent); }
+  .forge {
+    position: relative; overflow: hidden; display: grid; gap: var(--space-3); margin: var(--space-4) 0; padding: var(--space-5);
+    border-radius: 24px; border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent);
+    background: radial-gradient(120% 120% at 100% 0%, color-mix(in srgb, var(--accent) 20%, transparent), transparent 60%), var(--surface);
+  }
+  .trail { position: absolute; right: 0; top: 10px; width: 62%; height: 60px; opacity: 0.55; pointer-events: none; }
+  .trail path { fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-dasharray: 4 6; }
+  .trail circle { fill: var(--accent); filter: drop-shadow(0 0 6px var(--accent)); transform-box: fill-box; transform-origin: center; }
+  .building .trail path { animation: march 900ms linear infinite; }
+  .building .trail circle { animation: beat 1400ms cubic-bezier(0.22, 1, 0.36, 1) infinite; animation-delay: calc(var(--i) * 180ms); }
+  .eyebrow { margin: 0; font-family: var(--ui-font); font-size: 0.74rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--accent); }
+  .forge h2.forge-title { margin: 0; padding: 0; border: 0; font-size: clamp(1.5rem, 5.5vw, 2rem); color: var(--text); line-height: 1.1; max-width: 16ch; }
+  .forge input { font-size: 1.05rem; background: color-mix(in srgb, var(--base, #000) 30%, transparent); }
+  .sizes { display: flex; gap: var(--space-2); flex-wrap: wrap; }
+  .sizes button { min-height: 40px; padding: 0 var(--space-4); border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--text); font: inherit; cursor: pointer; transition: border-color 160ms, background 160ms; }
+  .sizes button.on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent); }
+  .go { justify-self: start; min-height: 48px; color: #1a0f05; background: linear-gradient(135deg, color-mix(in srgb, var(--accent) 80%, #fff), var(--accent)); box-shadow: 0 8px 28px -10px var(--accent); transition: transform 140ms cubic-bezier(0.22, 1, 0.36, 1), opacity 160ms; }
+  .go:active { transform: scale(0.97); }
+  .go:disabled { opacity: 0.55; cursor: default; }
+  .building .go { opacity: 1; animation: glow 1.6s ease-in-out infinite; }
+  @keyframes march { to { stroke-dashoffset: -20; } }
+  @keyframes beat { 0%, 100% { transform: scale(1); } 40% { transform: scale(1.8); } }
+  @keyframes glow { 50% { box-shadow: 0 8px 36px -6px var(--accent); } }
+  @media (prefers-reduced-motion: reduce) { .building .trail path, .building .trail circle, .building .go { animation: none; } }
 </style>

@@ -1353,5 +1353,16 @@
  "Nothing on this device answers that yet. Name a passage or a person, or ask again when you are online.": "Nada en este dispositivo responde eso todavía. Nombra un pasaje o una persona, o vuelve a preguntar cuando tengas conexión.",
  "Siege lite: found on this device in the Bible and its study notes, without a connection. Ask again when you are online for a full answer.": "Siege lite: encontrado en este dispositivo, en la Biblia y sus notas de estudio, sin conexión. Vuelve a preguntar con conexión para una respuesta completa.",
  "Offline. Siege lite answers from the Bible and study notes on this device.": "Sin conexión. Siege lite responde con la Biblia y las notas de estudio de este dispositivo.",
- "Siege lite, offline": "Siege lite, sin conexión"
+ "Siege lite, offline": "Siege lite, sin conexión",
+ "Ask yourself:": "Pregúntate:",
+ "Building a path needs a connection. Try again when you are online.": "Crear un recorrido necesita conexión. Inténtalo de nuevo cuando estés en línea.",
+ "Siege could not build that path. Try a different topic.": "Siege no pudo crear ese recorrido. Prueba otro tema.",
+ "Build a study path": "Crea un recorrido de estudio",
+ "Tell Siege what you want to study": "Dile a Siege qué quieres estudiar",
+ "Forgiveness, the life of David, fear and faith…": "El perdón, la vida de David, el miedo y la fe…",
+ "What you want to study": "Lo que quieres estudiar",
+ "How many steps": "Cuántos pasos",
+ "Siege is laying out the path…": "Siege está trazando el recorrido…",
+ "Build the path": "Crear el recorrido",
+ "Each step is a passage with a note and a question. You can change anything before you follow or share it.": "Cada paso es un pasaje con una nota y una pregunta. Puedes cambiar lo que quieras antes de seguirlo o compartirlo."
 }

@@ -14,6 +14,7 @@
 // Nothing a person asks is stored: the conversation is kept on their device
 // and sent with each question. Only daily counts are kept, for fair use.
 import { splitNext } from './next';
+import { readPathBody, pathNote, parsePath } from './path';
 import { devotionalNote, passageFor, splitTitle, type Devotional } from './devotional';
 import { books, type Book, type Db } from './tools';
 import { plan, researchNote, runThreads } from './threads';
@@ -80,6 +81,7 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
   }
   if (path === '/devotional' && request.method === 'GET') return devotional(request, env, ctx, now);
   if (path === '/ask' && request.method === 'POST') return ask(request, env, ctx, now);
+  if (path === '/path' && request.method === 'POST') return buildPath(request, env, ctx, now);
   if (path === '/sermon' && request.method === 'POST') return sermon(request, env, ctx, now);
   if (path.startsWith('/job/') && request.method === 'GET') return resume(env, jobId(path.slice(5)), Number(new URL(request.url).searchParams.get('from')));
   const parts = path.split('/').filter(Boolean);
@@ -417,6 +419,56 @@ export async function runSermon(env: SiegeEnv, job: SermonJob, send: Send, ctx?:
       console.error('siege sermon', e);
       await send('error', { code: 'server' });
     }
+  }
+}
+
+/**
+ * A study path on a topic: counts as one question. Not streamed; the page
+ * shows Siege at work until it comes back.
+ */
+async function buildPath(request: Request, env: SiegeEnv, ctx: Waits | undefined, now: number): Promise<Response> {
+  if (!ready(env)) return Response.json({ error: 'off' }, { status: 503 });
+  const body = readPathBody(await request.json().catch(() => null));
+  if (!body) return Response.json({ error: 'bad request' }, { status: 400 });
+  const db = env.DB!;
+  const u = await user(env, request, now);
+  const who = await whoIs(request, u);
+  const left = await allowance(db, who, !!u, now);
+  if (left.asks <= 0) return Response.json({ error: 'limit', signedIn: !!u, left }, { status: 429 });
+  if (!siteOpen(await siteUsed(db, now), !!u)) return Response.json({ error: 'resting', left }, { status: 429 });
+  if (inDangerText(body.topic)) return Response.json({ error: 'empty' }, { status: 422 });
+  const bible = env.BIBLE as unknown as Db;
+  const list = await books(bible);
+  const seen = new Map<string, string>();
+  const credits = new Set<string>();
+  const words = new Set<string>();
+  const events = { status: () => {}, thread: () => {}, looked: (_name: string, r: unknown) => collect(r, seen, credits, words) };
+  const tools = { db: bible, country: null };
+  let note = pathNote(body);
+  try {
+    await count(db, who, 'asks', now);
+    const research = researchNote(await runThreads(plan(body.topic, null, list, false), tools, list, events));
+    if (research) note = `${note}\n\n${research}`;
+    const unlocked = await isUnlocked(db, env, u);
+    const everyday = env.SIEGE_MODEL ?? '@cf/google/gemma-4-26b-a4b-it';
+    for (const model of [...new Set((unlocked ? [env.SIEGE_MODEL_DEEP, everyday] : [everyday]).filter((m): m is string => !!m))]) {
+      try {
+        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'user', content: note }], tools, books: list, rounds: 5, maxTokens: 3000, events });
+        ctx?.waitUntil(addSiteUse(db, r.neurons, now));
+        const built = parsePath(check(r.text, list, seen, await lastVerses(r.text, list, bible), words).text, list);
+        if (built.steps.length >= 2) {
+          return Response.json({ ...built, credits: [...credits], left: await allowance(db, who, !!u, now) }, { headers: { 'cache-control': 'no-store' } });
+        }
+      } catch (e) {
+        if (e instanceof Resting) throw e;
+        console.error('siege path', model, String((e as Error)?.message ?? e).slice(0, 300));
+      }
+    }
+    return Response.json({ error: 'empty' }, { status: 503 });
+  } catch (e) {
+    if (e instanceof Resting) return Response.json({ error: 'resting' }, { status: 429 });
+    console.error('siege path', e);
+    return Response.json({ error: 'server' }, { status: 500 });
   }
 }
 

@@ -2,6 +2,7 @@
 // their notes, from a theme followed through the Bible, or by hand, and shared
 // by a branded4life.net/s/ link that anyone can open and follow step by step.
 // Kept in kv `studies` (in backups and sync, as MyStudy).
+import { at } from './base';
 import type { Book } from './data';
 import { getValue, setValue, allMarks, type MyStudy } from './user/store';
 import { makeShare, updateShare, canEdit, type Share } from './shares';
@@ -169,4 +170,73 @@ export function typedStep(text: string, books: Book[], resolve: (t: string, b: B
     endVerse = verse;
   }
   return [p.book, p.chapter, verse, endChapter, endVerse, ''];
+}
+
+// Built by Siege ---------------------------------------------------------------
+
+/** A step's note from Siege's title, note and question. */
+export function builtNote(title: string, note: string, question: string, ask: string): string {
+  return [title, note, question && `${ask} ${question}`].filter(Boolean).join('\n\n');
+}
+
+/** A Siege token such as JHN.3.1-21 or ROM.8.28 as a step, or null. */
+export function tokenStep(token: string, books: Book[]): Step | null {
+  const m = /^([1-4]?[A-Z]{2,4}[A-Z0-9]?)\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?$/.exec(token);
+  if (!m) return null;
+  const book = books.find((b) => b.code === m[1]);
+  if (!book) return null;
+  const chapter = Number(m[2]);
+  const verse = m[3] ? Number(m[3]) : 0;
+  let endChapter = chapter;
+  let endVerse = verse;
+  if (m[4] && m[5]) [endChapter, endVerse] = [Number(m[4]), Number(m[5])];
+  else if (m[4]) {
+    if (verse) endVerse = Number(m[4]);
+    else endChapter = Number(m[4]);
+  }
+  return [book.id, chapter, verse, endChapter, endVerse, ''];
+}
+
+export type BuildError = 'limit' | 'resting' | 'offline' | 'empty' | 'server';
+
+/** Asks Siege for a path on [topic]: a new study to edit, or why not. */
+export async function buildWithSiege(
+  books: Book[],
+  topic: string,
+  steps: number,
+  lang: string,
+  ask: string,
+): Promise<MyStudy | BuildError> {
+  let r: Response;
+  try {
+    r = await fetch(at('api/siege/path'), {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: { 'content-type': 'application/json' },
+      body: JSON.stringify({ topic, steps, lang }),
+    });
+  } catch {
+    return 'offline';
+  }
+  const data = await r.json().catch(() => ({}));
+  if (!r.ok) return data.error === 'limit' ? 'limit' : data.error === 'resting' ? 'resting' : data.error === 'empty' ? 'empty' : 'server';
+  const made: Step[] = [];
+  for (const s of Array.isArray(data.steps) ? data.steps : []) {
+    const step = typeof s?.ref === 'string' ? tokenStep(s.ref, books) : null;
+    if (step) made.push([...step.slice(0, 5), builtNote(String(s.title ?? ''), String(s.note ?? ''), String(s.question ?? ''), ask)] as Step);
+  }
+  if (made.length < 2) return 'empty';
+  return blank(String(data.title || topic), made, String(data.intro ?? ''));
+}
+
+/** With no connection: the verses closest in meaning to [topic], in Bible order. */
+export async function buildFromMeaning(books: Book[], topic: string, steps: number): Promise<MyStudy | null> {
+  const { meaningIndex } = await import('./meaning');
+  const index = await meaningIndex();
+  if (!index) return null;
+  // The sixty-six books only (profile.ts), as Siege's own paths.
+  const hits = index.find(topic, steps, (b) => b <= 39 || (b >= 55 && b <= 81));
+  if (hits.length < 2) return null;
+  const made: Step[] = hits.map((h) => [h.book, h.chapter, h.verse, h.chapter, h.verse, '']);
+  return blank(topic, made.sort(sorter(books)));
 }
