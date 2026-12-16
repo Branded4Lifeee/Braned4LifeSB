@@ -1347,5 +1347,11 @@
  "Their story, passage by passage": "Câu chuyện, từng đoạn một",
  "In the family trees": "Trong các cây gia phả",
  "Named in this family tree": "Có tên trong cây gia phả này",
- "About {name}": "Về {name}"
+ "About {name}": "Về {name}",
+ "Where to read:": "Đọc ở đâu:",
+ "Verses close to your question": "Những câu gần với câu hỏi của bạn",
+ "Nothing on this device answers that yet. Name a passage or a person, or ask again when you are online.": "Chưa có gì trên thiết bị này trả lời được. Hãy nêu một đoạn Kinh Thánh hoặc một người, hoặc hỏi lại khi có mạng.",
+ "Siege lite: found on this device in the Bible and its study notes, without a connection. Ask again when you are online for a full answer.": "Siege lite: tìm trên thiết bị này trong Kinh Thánh và ghi chú nghiên cứu, không cần mạng. Hãy hỏi lại khi có mạng để có câu trả lời đầy đủ.",
+ "Offline. Siege lite answers from the Bible and study notes on this device.": "Ngoại tuyến. Siege lite trả lời từ Kinh Thánh và ghi chú nghiên cứu trên thiết bị này.",
+ "Siege lite, offline": "Siege lite, ngoại tuyến"
 }

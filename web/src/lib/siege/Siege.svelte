@@ -109,6 +109,17 @@
   });
 
   const when = (ms: number) => new Date(ms).toLocaleDateString(lang.code, { day: 'numeric', month: 'short' });
+  let online = $state(typeof navigator === 'undefined' ? true : navigator.onLine);
+  $effect(() => {
+    const on = () => (online = true);
+    const off = () => (online = false);
+    addEventListener('online', on);
+    addEventListener('offline', off);
+    return () => {
+      removeEventListener('online', on);
+      removeEventListener('offline', off);
+    };
+  });
 </script>
 
 <svelte:window onkeydown={(e) => e.key === 'Escape' && siege.open && (siege.open = false)} />
@@ -200,6 +211,7 @@
             <p class="tag">{t('An AI trained on the Bible, made only for Branded 4 Life.')}</p>
             <p class="lede">{t('I’m Siege. I can open any passage with you, explain the original words, compare what different Christians believe, or help you think something through.')}</p>
             {#if siege.from}<p class="quiet">{t('About {ref}', { ref: siege.from.name })}</p>{/if}
+            {#if !online}<p class="litebar"><i aria-hidden="true"></i>{t('Offline. Siege lite answers from the Bible and study notes on this device.')}</p>{/if}
             <div class="starters">
               {#each starters as s}<button onclick={() => send(s)}>{s}</button>{/each}
             </div>
@@ -214,7 +226,8 @@
               <p class="me">{#if s.sermon}<b class="kind">{t('Plan a sermon')}</b><br />{/if}{s.content}</p>
             {:else}
               {#if s.crisis}<UrgentHelp {country} />{/if}
-              <article class="answer">
+              <article class="answer" class:lite={s.lite}>
+                {#if s.lite}<p class="litetag"><i aria-hidden="true"></i>{t('Siege lite, offline')}</p>{/if}
                 <Answer text={s.content} {nameOf} {byCode} open={openInReader} />
                 {#each s.proposals ?? [] as p (p.id)}
                   <div class="keep" role="group" aria-label={t('Siege would like to remember')}>
@@ -331,6 +344,13 @@
   @media (hover: hover) { .next button:hover { border-color: var(--accent); box-shadow: 0 6px 24px -10px color-mix(in srgb, var(--accent) 70%, transparent); } .next button:hover svg { transform: translateX(3px); } }
   .next button:active { transform: scale(0.97); }
   .next button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .litebar, .litetag { display: flex; align-items: center; gap: 8px; font-family: var(--ui-font); color: var(--accent); }
+  .litebar { margin: 10px 0; padding: 10px 14px; border-radius: 14px; font-size: 0.88rem; border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); background: color-mix(in srgb, var(--accent) 8%, transparent); }
+  .litetag { margin: 0 0 8px; font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; }
+  .litebar i, .litetag i { width: 7px; height: 7px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 10px var(--accent); flex: none; animation: litePulse 2.4s ease-in-out infinite; }
+  .answer.lite { border-left: 2px solid color-mix(in srgb, var(--accent) 50%, transparent); padding-left: 14px; }
+  @keyframes litePulse { 50% { opacity: 0.35; } }
+  @media (prefers-reduced-motion: reduce) { .litebar i, .litetag i { animation: none; } }
   @keyframes nextIn { from { opacity: 0; transform: translateY(10px) scale(0.96); } }
   @media (prefers-reduced-motion: reduce) { .next button { animation: none; transition: none; } }
   .after { display: flex; gap: var(--space-2); }

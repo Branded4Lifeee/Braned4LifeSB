@@ -1347,5 +1347,11 @@
  "Their story, passage by passage": "La sua storia, brano per brano",
  "In the family trees": "Negli alberi genealogici",
  "Named in this family tree": "Nominato in questo albero genealogico",
- "About {name}": "Su {name}"
+ "About {name}": "Su {name}",
+ "Where to read:": "Dove leggere:",
+ "Verses close to your question": "Versetti vicini alla tua domanda",
+ "Nothing on this device answers that yet. Name a passage or a person, or ask again when you are online.": "Niente su questo dispositivo risponde ancora a questo. Indica un brano o una persona, oppure chiedi di nuovo quando sei online.",
+ "Siege lite: found on this device in the Bible and its study notes, without a connection. Ask again when you are online for a full answer.": "Siege lite: trovato su questo dispositivo nella Bibbia e nelle sue note di studio, senza connessione. Chiedi di nuovo online per una risposta completa.",
+ "Offline. Siege lite answers from the Bible and study notes on this device.": "Offline. Siege lite risponde dalla Bibbia e dalle note di studio su questo dispositivo.",
+ "Siege lite, offline": "Siege lite, offline"
 }

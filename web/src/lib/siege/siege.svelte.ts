@@ -19,6 +19,8 @@ export interface Said {
   proposals?: { id: string; text: string; state?: 'kept' | 'dropped' }[];
   /** Questions Siege suggests asking next, shown as buttons under the answer. */
   next?: string[];
+  /** Answered offline by Siege lite, from what is on this device. */
+  lite?: boolean;
   at: number;
 }
 
@@ -88,9 +90,18 @@ function readList(): Conversation[] {
   }
 }
 
+const ON_KEY = 'b4l.siege.on';
+function readOn(): boolean {
+  try {
+    return localStorage.getItem(ON_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
 export const siege = $state({
-  /** The server has Siege on. */
-  on: false,
+  /** The server has Siege on (as last seen, so Siege lite still opens offline). */
+  on: readOn(),
   signedIn: false,
   /** The owner unlocked Siege for this account: the heavy model, "go deeper" and sermon plans. */
   unlocked: false,
@@ -138,6 +149,9 @@ export async function loadStatus() {
     if (!r.ok) return;
     const s = await r.json();
     siege.on = !!s.on;
+    try {
+      localStorage.setItem(ON_KEY, siege.on ? '1' : '0');
+    } catch {}
     siege.signedIn = !!s.signedIn;
     siege.unlocked = !!s.unlocked;
     siege.left = s.left ?? null;
@@ -319,7 +333,7 @@ export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
   const text = question.trim();
   if (!text || siege.busy) return;
   if (!navigator.onLine) {
-    siege.error = 'offline';
+    await askLite(text);
     return;
   }
   let c = currentConversation();
@@ -378,12 +392,44 @@ export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
       }
     }
   } catch {
-    siege.error = navigator.onLine ? 'server' : 'offline';
+    if (navigator.onLine) siege.error = 'server';
+    else {
+      // The connection dropped: the question is answered on this device instead.
+      c.said.pop();
+      siege.busy = false;
+      await askLite(text);
+    }
   } finally {
     siege.busy = false;
     siege.status = null;
     siege.threads = [];
     siege.partial = '';
+  }
+}
+
+/** Siege lite: the question answered from what is on this device, with no connection. */
+async function askLite(text: string) {
+  let c = currentConversation();
+  if (!c) {
+    c = { id: newId(), title: text.slice(0, 80), said: [], at: Date.now() };
+    siege.conversations = [c, ...siege.conversations];
+    siege.current = c.id;
+    c = currentConversation()!;
+  }
+  c.said.push({ role: 'user', content: text, at: Date.now() });
+  siege.busy = true;
+  siege.error = null;
+  try {
+    const { liteAnswer } = await import('./lite');
+    const a = await liteAnswer(text);
+    c.said.push({ role: 'assistant', content: a.text, refs: a.refs, lite: true, at: Date.now() });
+    c.at = Date.now();
+    keep();
+  } catch {
+    c.said.pop();
+    siege.error = 'offline';
+  } finally {
+    siege.busy = false;
   }
 }
 
