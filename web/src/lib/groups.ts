@@ -143,3 +143,42 @@ export async function setGroupName(id: string, name: string) {
   if (!r.ok) throw new Error(msg('Could not save the name. Check the connection and try again.'));
   await setValue(`groupName.${id}`, clean);
 }
+
+// The group's chat (worker/chat.ts). Messages go up under this device's group
+// token and the first name it gave the group.
+export interface ChatMessage {
+  n: number;
+  name: string;
+  text: string;
+  prayer: boolean;
+  at: number;
+  mine: boolean;
+  praying: number;
+  iPray: boolean;
+}
+
+async function chatCall(id: string, path: string, init: RequestInit = {}) {
+  let r: Response;
+  try {
+    r = await fetch(api(`/${id}/chat${path}`), { ...init, headers: { 'x-b4l-who': await token(), ...(init.body ? { 'content-type': 'application/json' } : {}) } });
+  } catch {
+    throw new Error(msg('Could not reach the group. Check the connection and try again.'));
+  }
+  const data = (await r.json().catch(() => null)) as Record<string, unknown> | null;
+  if (!r.ok) throw new Error(typeof data?.error === 'string' ? data.error : msg('Could not reach the group. Check the connection and try again.'));
+  return data ?? {};
+}
+
+/** Messages after [after] (the newest ones when 0), oldest first. */
+export const chatMessages = async (id: string, after = 0) => ((await chatCall(id, after ? `?after=${after}` : '')).messages ?? []) as ChatMessage[];
+
+export const postChat = async (id: string, name: string, text: string, prayer = false) =>
+  (await chatCall(id, '', { method: 'POST', body: JSON.stringify({ name, text, prayer }) })).message as ChatMessage;
+
+export const takeBack = (id: string, n: number) => chatCall(id, `/${n}`, { method: 'DELETE' });
+
+export const praying = async (id: string, n: number) => (await chatCall(id, `/${n}/praying`, { method: 'POST' })) as { praying: number; iPray: boolean };
+
+/** The newest message this device has seen in a group's chat. */
+export const chatSeen = async (id: string) => (await getValue<number>(`chatSeen.${id}`)) ?? 0;
+export const setChatSeen = (id: string, n: number) => setValue(`chatSeen.${id}`, n);

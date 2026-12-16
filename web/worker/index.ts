@@ -11,6 +11,7 @@ import { ROOM_ID } from './together';
 import { shares, sharePage } from './shares';
 import { siege } from './siege/index';
 import { kofi } from './siege/kofi';
+import { groupChat } from './chat';
 import { publicStudies } from './public';
 
 export { Room } from './room';
@@ -124,6 +125,9 @@ export default {
     if (path === `${APP}api/today`) return today(request, env);
     if (path === `${APP}api/verse`) return passage(request, env);
     if (path === '/embed/verse' || path === '/embed/verse/') return embed(request, env);
+    const chatAt = new RegExp(`^${APP}api/groups/([a-z0-9]{10,16})/chat(/.*)?$`).exec(path);
+    if (chatAt && request.method === 'POST' && !chatAt[2] && (await tooMany(env, 'chat', request))) return TOO_MANY();
+    if (chatAt) return groupChat(request, chatAt[1], chatAt[2] ?? '', env as never);
     if (path === `${APP}api/groups` && request.method === 'POST' && (await tooMany(env, 'group', request))) return TOO_MANY();
     if (path.startsWith(`${APP}api/groups`)) return groups(request, path.slice(`${APP}api/groups`.length), env);
     if (path === `${APP}api/account` || path.startsWith(`${APP}api/account/`)) return account(request, path.slice(`${APP}api/account`.length), env);

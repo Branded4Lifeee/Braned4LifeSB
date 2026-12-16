@@ -6,7 +6,7 @@
   import { getValue, type OwnPlan } from './user/store';
   import type { Book } from './data';
   import { planDays, type Plan } from './plans';
-  import { share, counts, finished, fetchGroup, groupLink, groupIdOf, groupDay, missed, isoDay, groupName, setGroupName, type Counts, type Finished, type GroupPlan } from './groups';
+  import { share, counts, finished, fetchGroup, groupLink, groupIdOf, groupDay, missed, isoDay, groupName, setGroupName, chatMessages, chatSeen, type Counts, type Finished, type GroupPlan } from './groups';
 
   let { plan, books, day, done, pick }: { plan: Plan; books: Book[]; day: number; done: Set<number>; pick: (day: number) => void } = $props();
   const planKey = $derived(plan.key);
@@ -22,7 +22,22 @@
   let savedName = $state('');
   let naming = $state(false);
 
+  let chatOpen = $state(false);
+  let unread = $state(0);
+  let latest = $state('');
+  async function peek(g: string) {
+    try {
+      const [msgs, seen] = await Promise.all([chatMessages(g), chatSeen(g)]);
+      if (id !== g) return;
+      unread = msgs.filter((m) => m.n > seen && !m.mine).length;
+      const top = msgs.at(-1);
+      latest = top ? `${top.mine ? t('You') : top.name}: ${top.text}` : '';
+    } catch {
+      /* offline: the chat opens and says so */
+    }
+  }
   async function load(g: string) {
+    void peek(g);
     const [c, p, n] = await Promise.all([counts(g), fetchGroup(g).catch(() => null), groupName(g)]);
     if (id !== g) return;
     tally = c;
@@ -163,6 +178,19 @@
       </div>
     {/if}
 
+    <button class="chat-door" onclick={() => (chatOpen = true)}>
+      <span class="glow" aria-hidden="true"></span>
+      <span class="words">
+        <strong>{t('Group chat')}</strong>
+        <span>{latest || t('Talk about the reading and pray for each other')}</span>
+      </span>
+      {#if unread}<span class="unread">{unread > 99 ? '99+' : unread}<span class="sr"> {t('new')}</span></span>{/if}
+    </button>
+    {#if chatOpen}
+      {#await import('./GroupChat.svelte') then { default: GroupChat }}
+        <GroupChat id={id} title={group?.title ?? plan.title} day={groupToday !== null && groupToday >= 0 && groupToday < plan.days ? groupToday : null} onclose={() => { chatOpen = false; unread = 0; if (id) void peek(id); }} />
+      {/await}
+    {/if}
     <div class="line">
       <button class="primary" onclick={send}>{copied ? t('Link copied') : t('Send the link')}</button>
     </div>
@@ -208,6 +236,17 @@
   .name label, .start { display: grid; gap: var(--space-1); flex: 1; min-width: 12em; }
   .start { margin: var(--space-3) 0; max-width: 16em; }
   label span { font-size: 0.9rem; color: var(--muted); }
+  .chat-door { position: relative; display: flex; align-items: center; gap: 14px; inline-size: 100%; margin: var(--space-3) 0; padding: 16px 18px; border-radius: 18px; text-align: start; font: inherit; color: inherit; cursor: pointer; overflow: hidden;
+    border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent);
+    background: radial-gradient(120% 160% at 0% 50%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 60%), var(--surface);
+    transition: transform 0.18s cubic-bezier(0.2, 0.8, 0.2, 1); }
+  .chat-door:active { transform: scale(0.98); }
+  .glow { flex: none; inline-size: 14px; block-size: 22px; border-radius: 50% 50% 45% 45% / 65% 65% 35% 35%; background: radial-gradient(circle at 50% 70%, #fff6d8, var(--accent) 55%, transparent 72%); box-shadow: 0 0 26px 8px color-mix(in srgb, var(--accent) 35%, transparent); }
+  .words { flex: 1; min-inline-size: 0; display: grid; gap: 2px; }
+  .words strong { font-family: var(--heading-font), serif; font-size: 1.15rem; }
+  .words span { color: var(--muted); font-size: 0.9rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .unread { flex: none; min-inline-size: 26px; block-size: 26px; padding: 0 8px; border-radius: 999px; display: grid; place-items: center; background: var(--accent); color: var(--base); font-weight: 800; font-size: 0.85rem; }
+  .sr { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
   input { min-height: 44px; padding: 0 var(--space-3); border-radius: 12px; border: 1px solid var(--line); background: transparent; color: var(--text); font: inherit; }
   .problem { color: var(--danger, #e57373); }
 </style>
