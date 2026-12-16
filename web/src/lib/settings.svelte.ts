@@ -37,6 +37,8 @@ interface Stored {
   big: boolean;
   /** Accessibility: stronger contrast for text and edges. */
   contrast: boolean;
+  /** Kids mode: a brighter, simpler home of picture stories, and Siege answering for children. */
+  kids: boolean;
 }
 
 const KEY = 'b4l.settings';
@@ -64,12 +66,13 @@ const defaults: Stored = {
   calm: false,
   big: false,
   contrast: false,
+  kids: false,
 };
 
 /** Puts the accessibility choices on <html>, where app.css reads them. */
-export function applyAccess(s: Pick<Stored, 'easy' | 'calm' | 'big' | 'contrast'>) {
+export function applyAccess(s: Pick<Stored, 'easy' | 'calm' | 'big' | 'contrast' | 'kids'>) {
   const d = document.documentElement.dataset;
-  for (const k of ['easy', 'calm', 'big', 'contrast'] as const) {
+  for (const k of ['easy', 'calm', 'big', 'contrast', 'kids'] as const) {
     if (s[k]) d[k] = '1';
     else delete d[k];
   }

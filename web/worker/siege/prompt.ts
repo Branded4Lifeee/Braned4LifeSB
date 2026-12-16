@@ -64,6 +64,8 @@ export interface Settings {
   length?: 'short' | 'normal' | 'long' | null;
   /** Signed-in people can turn memory off. */
   memory?: boolean;
+  /** Kids mode is on where the question was asked. */
+  kids?: boolean;
 }
 
 /** The note sent with each request, after the system prompt. */
@@ -81,6 +83,10 @@ export function requestNote(o: {
   const lines = [`Answer in ${LANGUAGE_NAMES[o.lang] ?? 'English'}. Today is ${o.today}.`];
   const t = o.settings.tradition;
   if (t && (TRADITIONS as readonly string[]).includes(t)) lines.push(`The person's own tradition: ${t}.`);
+  if (o.settings.kids)
+    lines.push(
+      'Kids mode is on: a child is probably asking. Answer warmly and simply for about ages 6 to 11: short sentences, everyday words, about 120 words, one Bible verse they can remember, and one small thing to do or pray today. Tell Bible stories as stories. Leave out frightening detail; for hard questions (death, suffering, why people are punished) be gentle and honest and suggest asking a parent or trusted grown-up too. Never ask for their name, age, school or where they live.',
+    );
   if (o.deeper) lines.push('The person asked to go deeper: give a fuller, more scholarly answer (up to about 600 words) and use more lookups.');
   else if (o.settings.length === 'short') lines.push('The person prefers short answers: about 100 words.');
   else if (o.settings.length === 'long') lines.push('The person prefers fuller answers: up to about 400 words.');

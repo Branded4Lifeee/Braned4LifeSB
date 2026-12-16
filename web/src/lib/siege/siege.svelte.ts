@@ -4,6 +4,7 @@
 import { at } from '../base';
 import { lang } from '../i18n/index.svelte';
 import { msg } from '../i18n/msg';
+import { settings as appSettings } from '../settings.svelte';
 
 export interface Said {
   role: 'user' | 'assistant';
@@ -367,7 +368,7 @@ export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
         mode,
         from: siege.from?.ref ?? null,
         lang: lang.code,
-        settings: siege.settings,
+        settings: { ...siege.settings, kids: appSettings.kids },
       }),
     });
     if (!r.ok || !r.body) {

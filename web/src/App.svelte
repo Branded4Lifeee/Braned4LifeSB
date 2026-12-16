@@ -363,6 +363,8 @@
       {#await import('./lib/Together.svelte') then { default: Together }}<Together read={() => show('read')} openPlan={(k) => openPlan(k)} openStudy={(id) => openSub('studies', id)} />{/await}
     {:else if view === 'explore' || view === 'study'}
       <Explore {country} {held} opened={view === 'study' ? 'study' : subKey} onopen={(k) => openSub('explore', k)} open={(v, k) => (v === 'paths' ? openPath(null) : v === 'plans' ? openPlan(null) : k ? openSub(v as View, k) : show(v as View))} />
+    {:else if view === 'today' && settings.kids}
+      {#await import('./lib/KidsHome.svelte') then { default: KidsHome }}<KidsHome {books} go={(p) => go(p, 'pick')} openStory={(k) => openSub('stories', k)} />{/await}
     {:else if view === 'today'}
       <Today
         {books}

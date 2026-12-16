@@ -131,6 +131,7 @@ function readAsk(raw: unknown): AskBody | null {
       tradition: typeof s.tradition === 'string' ? s.tradition : null,
       length: s.length === 'short' || s.length === 'long' ? s.length : 'normal',
       memory: s.memory !== false,
+      kids: s.kids === true,
     },
   };
 }
