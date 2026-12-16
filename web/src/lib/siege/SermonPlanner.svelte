@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Support from '../Support.svelte';
   // Plan a sermon with Siege: a topic or passage, who it is for and how long;
   // Siege studies first, then drafts the plan, which can be saved to Sermon notes.
   import { t } from '../i18n/index.svelte';
@@ -63,6 +64,7 @@
     <h3>{t('Plan a sermon')}</h3>
     <p>{t('Siege studies the passage and drafts a full plan you can save to your sermon notes.')}</p>
     <p class="quiet">{t('Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.')}</p>
+    <Support compact />
     {#if !siege.signedIn}
       <p class="quiet">{t('Already a supporter? Sign in to use them.')}</p>
       <button class="go" onclick={() => { openAccount(); close(); }}>{t('Sign in')}</button>

@@ -15,6 +15,7 @@
 //   POST /admin/unlock          { user, note }
 //   POST /admin/lock            { user }
 import { sha256, type D1Database } from '../account';
+import { claimGifts } from './kofi';
 
 export interface AccessEnv {
   SIEGE_ADMINS?: string;
@@ -55,7 +56,10 @@ export async function isUnlocked(db: D1Database, env: AccessEnv, user: string | 
   if (!user) return false;
   if (await isAdmin(db, env, user)) return true;
   const row = await db.prepare('SELECT 1 AS y FROM siege_access WHERE user = ?').bind(user).first<{ y: number }>();
-  return !!row;
+  if (row) return true;
+  // A gift on Ko-fi made before this account existed, or before its email was added.
+  const me = await db.prepare('SELECT email FROM users WHERE id = ?').bind(user).first<{ email: string | null }>();
+  return !!me && (await claimGifts(db, user, await emailsOf(db, user, me.email)));
 }
 
 const json = (body: unknown, status = 200) => Response.json(body, { status, headers: { 'cache-control': 'private, no-store' } });

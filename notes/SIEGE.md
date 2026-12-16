@@ -55,6 +55,14 @@ Everyone can ask Siege on the quick model (`SIEGE_MODEL`). Accounts the owner un
 
 The owner unlocks and locks accounts at `/StudyBible/admin` (`web/public/admin.html`): search by name, email or account id. Who is admin is `SIEGE_ADMINS` in `web/wrangler.jsonc`: account ids or `sha256:` hashes of `b4l admin <email>` (lower case), so the addresses are not readable in the code. An email counts when it is the account's checked email or the email of its Google sign-in. Admins are always unlocked.
 
+### Ko-fi gifts unlock on their own
+
+`web/worker/siege/kofi.ts`, migration 0008 (`donations`). Ko-fi posts each gift to `https://branded4life.net/StudyBible/api/kofi` (a form whose `data` field is JSON with `verification_token`, `email`, `amount`, `currency`, `from_name`, `kofi_transaction_id`). The token must match the Worker secret `KOFI_TOKEN`; until it is set the route answers 503 and Ko-fi retries. A gift is kept once per transaction id, and every account with that email (checked email or Google sign-in) is unlocked with the note "Ko-fi 5.00 USD on 2026-12-16 from Name"; an account the owner already unlocked keeps its note. An account made later with that email is unlocked the first time `isUnlocked` runs for it (`claimGifts`).
+
+The Support card (web `Support.svelte` in Settings and the locked sermon planner; app `lib/siege/support_card.dart` in Settings and the locked sermon plan screen) shows only when the secret `KOFI_PAGE` (a `https://ko-fi.com/<name>` link) is set; `/api/siege/status` hands it to both apps as `support`, and the app keeps it in `Settings.supportPage`.
+
+Owner setup (phone is fine): GitHub > Settings > Secrets and variables > Actions > add `KOFI_PAGE` (the Ko-fi page link) and `KOFI_TOKEN` (the verification token on Ko-fi's API page, ko-fi.com/manage/webhooks, under Advanced). On that same page set the webhook URL to `https://branded4life.net/StudyBible/api/kofi`. Then run the Website workflow (or push anything).
+
 ## Threads and the brain
 
 - `worker/siege/threads.ts`: before the model's first turn, `plan()` picks the lookups a question plainly needs (for each passage it names or the verse it was opened from: get_passage, study_notes, cross_references, original_words when words matter or going deeper; a search_bible for its key words) and `runThreads()` runs them side by side. Their results go to the model as a system note (`researchNote`). Every lookup the model asks for in one turn also runs through `runThreads`, so they run at the same time too. Sermons always get the deep set first.

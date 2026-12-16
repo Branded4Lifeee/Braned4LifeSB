@@ -67,7 +67,8 @@ class Said {
     if (credits.isNotEmpty) 'credits': credits,
     if (crisis) 'crisis': true,
     if (sermon) 'sermon': true,
-    if (proposals.isNotEmpty) 'proposals': [for (final p in proposals) p.toJson()],
+    if (proposals.isNotEmpty)
+      'proposals': [for (final p in proposals) p.toJson()],
     if (next.isNotEmpty) 'next': next,
     if (lite) 'lite': true,
     if (device) 'device': true,
@@ -77,16 +78,25 @@ class Said {
     if (json is! Map) return null;
     final role = json['role'];
     final content = json['content'];
-    if ((role != 'user' && role != 'assistant') || content is! String) return null;
+    if ((role != 'user' && role != 'assistant') || content is! String)
+      return null;
     final at = json['at'];
     return Said(
       role: role as String,
       content: content,
       at: at is int ? at : 0,
-      credits: [for (final c in json['credits'] is List ? json['credits'] as List : const []) if (c is String) c],
+      credits: [
+        for (final c
+            in json['credits'] is List ? json['credits'] as List : const [])
+          if (c is String) c,
+      ],
       crisis: json['crisis'] == true,
       sermon: json['sermon'] == true,
-      proposals: [for (final p in json['proposals'] is List ? json['proposals'] as List : const []) ?Proposal.fromJson(p)],
+      proposals: [
+        for (final p
+            in json['proposals'] is List ? json['proposals'] as List : const [])
+          ?Proposal.fromJson(p),
+      ],
       next: nextQuestions(json['next']),
       lite: json['lite'] == true,
       device: json['device'] == true,
@@ -105,23 +115,42 @@ class Proposal {
   Map<String, Object?> toJson() => {'id': id, 'text': text, 'state': ?state};
 
   static Proposal? fromJson(Object? json) {
-    if (json is! Map || json['id'] is! String || json['text'] is! String) return null;
+    if (json is! Map || json['id'] is! String || json['text'] is! String)
+      return null;
     final state = json['state'];
-    return Proposal(json['id'] as String, json['text'] as String, state is String ? state : null);
+    return Proposal(
+      json['id'] as String,
+      json['text'] as String,
+      state is String ? state : null,
+    );
   }
 }
 
 class Conversation {
-  Conversation({required this.id, required this.title, required this.at, List<Said>? said}) : said = said ?? [];
+  Conversation({
+    required this.id,
+    required this.title,
+    required this.at,
+    List<Said>? said,
+  }) : said = said ?? [];
   final String id;
   String title;
   int at;
   final List<Said> said;
 
-  Map<String, Object?> toJson() => {'id': id, 'title': title, 'at': at, 'said': [for (final s in said) s.toJson()]};
+  Map<String, Object?> toJson() => {
+    'id': id,
+    'title': title,
+    'at': at,
+    'said': [for (final s in said) s.toJson()],
+  };
 
   static Conversation? fromJson(Object? json) {
-    if (json is! Map || json['id'] is! String || json['title'] is! String || json['said'] is! List) return null;
+    if (json is! Map ||
+        json['id'] is! String ||
+        json['title'] is! String ||
+        json['said'] is! List)
+      return null;
     final at = json['at'];
     return Conversation(
       id: json['id'] as String,
@@ -182,7 +211,12 @@ final statusLines = [
 /// The server: branded4life.net, or a stand-in in tests.
 abstract class SiegeServer {
   /// A plain call; null when it failed.
-  Future<({int status, Map<String, dynamic> body})?> call(String method, String path, {String? token, Object? body});
+  Future<({int status, Map<String, dynamic> body})?> call(
+    String method,
+    String path, {
+    String? token,
+    Object? body,
+  });
 
   /// A call that answers as events; the first item is the status code.
   Stream<Object> events(String path, Object body, {String? token});
@@ -192,11 +226,23 @@ class HttpSiegeServer implements SiegeServer {
   const HttpSiegeServer({this.host = 'branded4life.net'});
   final String host;
 
-  Future<HttpClientRequest> _open(HttpClient client, String method, String path, String? token, Object? body, {String? job, Map<String, String>? query}) async {
-    final request = await client.openUrl(method, Uri.https(host, '/StudyBible/api/siege$path', query));
+  Future<HttpClientRequest> _open(
+    HttpClient client,
+    String method,
+    String path,
+    String? token,
+    Object? body, {
+    String? job,
+    Map<String, String>? query,
+  }) async {
+    final request = await client.openUrl(
+      method,
+      Uri.https(host, '/StudyBible/api/siege$path', query),
+    );
     request.headers.set('x-b4l-client', 'app');
     if (job != null) request.headers.set('x-siege-job', job);
-    if (token != null && token.isNotEmpty) request.headers.set('authorization', 'Bearer $token');
+    if (token != null && token.isNotEmpty)
+      request.headers.set('authorization', 'Bearer $token');
     if (body != null) {
       final bytes = utf8.encode(jsonEncode(body));
       request.headers.contentType = ContentType.json;
@@ -207,12 +253,23 @@ class HttpSiegeServer implements SiegeServer {
   }
 
   @override
-  Future<({int status, Map<String, dynamic> body})?> call(String method, String path, {String? token, Object? body}) async {
+  Future<({int status, Map<String, dynamic> body})?> call(
+    String method,
+    String path, {
+    String? token,
+    Object? body,
+  }) async {
     final client = HttpClient()
       ..userAgent = 'Branded4Life'
       ..connectionTimeout = const Duration(seconds: 10);
     try {
-      final response = await (await _open(client, method, path, token, body)).close().timeout(const Duration(seconds: 30));
+      final response = await (await _open(
+        client,
+        method,
+        path,
+        token,
+        body,
+      )).close().timeout(const Duration(seconds: 30));
       final text = await response.transform(utf8.decoder).join();
       Object? decoded;
       try {
@@ -220,7 +277,10 @@ class HttpSiegeServer implements SiegeServer {
       } on FormatException {
         decoded = null;
       }
-      return (status: response.statusCode, body: decoded is Map<String, dynamic> ? decoded : <String, dynamic>{});
+      return (
+        status: response.statusCode,
+        body: decoded is Map<String, dynamic> ? decoded : <String, dynamic>{},
+      );
     } on Exception {
       return null;
     } finally {
@@ -229,12 +289,18 @@ class HttpSiegeServer implements SiegeServer {
   }
 
   /// A random id for one question or plan, which is also the key to pick its answer up again.
-  static String _jobKey() => List.generate(20, (_) => '0123456789abcdefghijklmnopqrstuvwxyz'[Siege._random.nextInt(36)]).join();
+  static String _jobKey() => List.generate(
+    20,
+    (_) => '0123456789abcdefghijklmnopqrstuvwxyz'[Siege._random.nextInt(36)],
+  ).join();
 
   /// Reads server-sent events, counting them in [seen].
   Stream<Map> _read(HttpClientResponse response, void Function() seen) async* {
     var buffer = '';
-    await for (final piece in response.transform(utf8.decoder).timeout(const Duration(minutes: 5))) {
+    await for (final piece
+        in response
+            .transform(utf8.decoder)
+            .timeout(const Duration(minutes: 5))) {
       buffer += piece;
       int i;
       while ((i = buffer.indexOf('\n\n')) >= 0) {
@@ -264,7 +330,14 @@ class HttpSiegeServer implements SiegeServer {
       ..userAgent = 'Branded4Life'
       ..connectionTimeout = const Duration(seconds: 10);
     try {
-      final response = await (await _open(client, 'POST', path, token, body, job: job)).close().timeout(const Duration(seconds: 60));
+      final response = await (await _open(
+        client,
+        'POST',
+        path,
+        token,
+        body,
+        job: job,
+      )).close().timeout(const Duration(seconds: 60));
       yield response.statusCode;
       if (response.statusCode != 200) {
         final text = await response.transform(utf8.decoder).join();
@@ -289,14 +362,24 @@ class HttpSiegeServer implements SiegeServer {
             // Lost the connection; ask again below.
           }
         }
-        await Future<void>.delayed(Duration(milliseconds: min(500 * (tries + 1), 4000)));
+        await Future<void>.delayed(
+          Duration(milliseconds: min(500 * (tries + 1), 4000)),
+        );
         client.close(force: true);
         client = HttpClient()
           ..userAgent = 'Branded4Life'
           ..connectionTimeout = const Duration(seconds: 10);
         try {
-          final again = await (await _open(client, 'GET', '/job/$job', token, null, query: {'from': '$count'})).close().timeout(const Duration(seconds: 30));
-          if (again.statusCode == 404) throw const SocketException('The answer is gone');
+          final again = await (await _open(
+            client,
+            'GET',
+            '/job/$job',
+            token,
+            null,
+            query: {'from': '$count'},
+          )).close().timeout(const Duration(seconds: 30));
+          if (again.statusCode == 404)
+            throw const SocketException('The answer is gone');
           next = again.statusCode == 200 ? again : null;
         } on SocketException catch (e) {
           if (e.message == 'The answer is gone') rethrow;
@@ -374,19 +457,28 @@ class Siege extends ChangeNotifier {
   /// Signed in: what Siege remembers, once loaded.
   List<({String id, String text})>? memories;
 
-  String? get _token => settings.accountToken.isEmpty ? null : settings.accountToken;
+  String? get _token =>
+      settings.accountToken.isEmpty ? null : settings.accountToken;
 
-  Conversation? get conversation => conversations.where((c) => c.id == currentId).firstOrNull;
+  Conversation? get conversation =>
+      conversations.where((c) => c.id == currentId).firstOrNull;
 
   void _load() {
     try {
-      final list = jsonDecode(settings.siegeConversations.isEmpty ? '[]' : settings.siegeConversations);
-      if (list is List) conversations = [for (final c in list) ?Conversation.fromJson(c)];
+      final list = jsonDecode(
+        settings.siegeConversations.isEmpty
+            ? '[]'
+            : settings.siegeConversations,
+      );
+      if (list is List)
+        conversations = [for (final c in list) ?Conversation.fromJson(c)];
     } on FormatException {
       conversations = [];
     }
     try {
-      final s = jsonDecode(settings.siegeSettings.isEmpty ? '{}' : settings.siegeSettings);
+      final s = jsonDecode(
+        settings.siegeSettings.isEmpty ? '{}' : settings.siegeSettings,
+      );
       if (s is Map) {
         tradition = s['tradition'] is String ? s['tradition'] as String : null;
         length = s['length'] is String ? s['length'] as String : 'normal';
@@ -399,20 +491,36 @@ class Siege extends ChangeNotifier {
 
   void _keep() {
     conversations.sort((a, b) => b.at.compareTo(a.at));
-    if (conversations.length > _mostKept) conversations = conversations.sublist(0, _mostKept);
-    settings.siegeConversations = jsonEncode([for (final c in conversations) c.toJson()]);
+    if (conversations.length > _mostKept)
+      conversations = conversations.sublist(0, _mostKept);
+    settings.siegeConversations = jsonEncode([
+      for (final c in conversations) c.toJson(),
+    ]);
   }
 
-  void saveSettings({String? tradition, bool clearTradition = false, String? length, bool? memory}) {
+  void saveSettings({
+    String? tradition,
+    bool clearTradition = false,
+    String? length,
+    bool? memory,
+  }) {
     if (clearTradition) this.tradition = null;
     if (tradition != null) this.tradition = tradition;
     if (length != null) this.length = length;
     if (memory != null) this.memory = memory;
-    settings.siegeSettings = jsonEncode({'tradition': this.tradition, 'length': this.length, 'memory': this.memory});
+    settings.siegeSettings = jsonEncode({
+      'tradition': this.tradition,
+      'length': this.length,
+      'memory': this.memory,
+    });
     notifyListeners();
   }
 
-  Map<String, Object?> get _settingsJson => {'tradition': tradition, 'length': length, 'memory': memory};
+  Map<String, Object?> get _settingsJson => {
+    'tradition': tradition,
+    'length': length,
+    'memory': memory,
+  };
 
   Future<void> loadStatus() async {
     final r = await server.call('GET', '/status', token: _token);
@@ -423,6 +531,11 @@ class Siege extends ChangeNotifier {
     signedIn = b['signedIn'] == true;
     unlocked = b['unlocked'] == true;
     rich = b['rich'] == true;
+    final support = b['support'];
+    final page = support is String && support.startsWith('https://ko-fi.com/')
+        ? support
+        : '';
+    if (settings.supportPage != page) settings.supportPage = page;
     resting = b['resting'] == true;
     left = _allowance(b['left']) ?? left;
     notifyListeners();
@@ -430,10 +543,18 @@ class Siege extends ChangeNotifier {
   }
 
   /// A lookup thread starts or ends.
-  static List<({String id, String text})> _thread(List<({String id, String text})> list, Map e) {
+  static List<({String id, String text})> _thread(
+    List<({String id, String text})> list,
+    Map e,
+  ) {
     final id = '${e['id'] ?? ''}';
-    final rest = [for (final x in list) if (x.id != id) x];
-    return e['state'] == 'start' ? [...rest, (id: id, text: '${e['text'] ?? ''}')] : rest;
+    final rest = [
+      for (final x in list)
+        if (x.id != id) x,
+    ];
+    return e['state'] == 'start'
+        ? [...rest, (id: id, text: '${e['text'] ?? ''}')]
+        : rest;
   }
 
   static Allowance? _allowance(Object? json) {
@@ -482,18 +603,31 @@ class Siege extends ChangeNotifier {
   }
 
   static final _random = Random.secure();
-  static String newId() => List.generate(12, (_) => '0123456789abcdefghijklmnopqrstuvwxyz'[_random.nextInt(36)]).join();
+  static String newId() => List.generate(
+    12,
+    (_) => '0123456789abcdefghijklmnopqrstuvwxyz'[_random.nextInt(36)],
+  ).join();
 
   Future<void> ask(String question, {bool deeper = false}) async {
     final text = question.trim();
     if (text.isEmpty || busy) return;
     var c = conversation;
     if (c == null) {
-      c = Conversation(id: newId(), title: text.length > 80 ? text.substring(0, 80) : text, at: DateTime.now().millisecondsSinceEpoch);
+      c = Conversation(
+        id: newId(),
+        title: text.length > 80 ? text.substring(0, 80) : text,
+        at: DateTime.now().millisecondsSinceEpoch,
+      );
       conversations.insert(0, c);
       currentId = c.id;
     }
-    c.said.add(Said(role: 'user', content: text, at: DateTime.now().millisecondsSinceEpoch));
+    c.said.add(
+      Said(
+        role: 'user',
+        content: text,
+        at: DateTime.now().millisecondsSinceEpoch,
+      ),
+    );
     c.at = DateTime.now().millisecondsSinceEpoch;
     _keep();
     busy = true;
@@ -504,18 +638,18 @@ class Siege extends ChangeNotifier {
     notifyListeners();
     var gotCrisis = false;
     try {
-      final history = c.said.length > _mostHistory ? c.said.sublist(c.said.length - _mostHistory) : c.said;
-      await for (final event in server.events(
-        '/ask',
-        {
-          'messages': [for (final s in history) {'role': s.role, 'content': s.content}],
-          'mode': deeper ? 'deeper' : 'ask',
-          'from': from?.ref,
-          'lang': Menus.code,
-          'settings': _settingsJson,
-        },
-        token: _token,
-      )) {
+      final history = c.said.length > _mostHistory
+          ? c.said.sublist(c.said.length - _mostHistory)
+          : c.said;
+      await for (final event in server.events('/ask', {
+        'messages': [
+          for (final s in history) {'role': s.role, 'content': s.content},
+        ],
+        'mode': deeper ? 'deeper' : 'ask',
+        'from': from?.ref,
+        'lang': Menus.code,
+        'settings': _settingsJson,
+      }, token: _token)) {
         if (event is int) {
           if (event != 200) error = SiegeError.server;
           continue;
@@ -523,7 +657,13 @@ class Siege extends ChangeNotifier {
         final e = event as Map;
         if (error != null) {
           // The refusal's reason.
-          error = e['error'] == 'limit' ? SiegeError.limit : e['error'] == 'locked' ? SiegeError.locked : e['error'] == 'resting' ? SiegeError.resting : SiegeError.server;
+          error = e['error'] == 'limit'
+              ? SiegeError.limit
+              : e['error'] == 'locked'
+              ? SiegeError.locked
+              : e['error'] == 'resting'
+              ? SiegeError.resting
+              : SiegeError.server;
           left = _allowance(e['left']) ?? left;
           continue;
         }
@@ -533,25 +673,44 @@ class Siege extends ChangeNotifier {
           case 'crisis':
             crisis = gotCrisis = true;
           case 'status':
-            status = (text: '${e['text'] ?? ''}', values: {for (final MapEntry(:key, :value) in ((e['values'] as Map?) ?? {}).entries) '$key': '$value'});
+            status = (
+              text: '${e['text'] ?? ''}',
+              values: {
+                for (final MapEntry(:key, :value)
+                    in ((e['values'] as Map?) ?? {}).entries)
+                  '$key': '$value',
+              },
+            );
           case 'delta':
             status = null;
             partial += '${e['text'] ?? ''}';
           case 'done':
-            c.said.add(Said(
-              role: 'assistant',
-              content: '${e['text'] ?? partial}',
-              at: DateTime.now().millisecondsSinceEpoch,
-              credits: [for (final x in (e['credits'] as List?) ?? const []) if (x is String) x],
-              crisis: gotCrisis,
-              proposals: [for (final p in (e['proposals'] as List?) ?? const []) ?Proposal.fromJson(p)],
-              next: nextQuestions(e['next']),
-            ));
+            c.said.add(
+              Said(
+                role: 'assistant',
+                content: '${e['text'] ?? partial}',
+                at: DateTime.now().millisecondsSinceEpoch,
+                credits: [
+                  for (final x in (e['credits'] as List?) ?? const [])
+                    if (x is String) x,
+                ],
+                crisis: gotCrisis,
+                proposals: [
+                  for (final p in (e['proposals'] as List?) ?? const [])
+                    ?Proposal.fromJson(p),
+                ],
+                next: nextQuestions(e['next']),
+              ),
+            );
             left = _allowance(e['left']) ?? left;
             _keep();
             _push(c);
           case 'error':
-            error = e['code'] == 'resting' ? SiegeError.resting : e['code'] == 'empty' ? SiegeError.empty : SiegeError.server;
+            error = e['code'] == 'resting'
+                ? SiegeError.resting
+                : e['code'] == 'empty'
+                ? SiegeError.empty
+                : SiegeError.server;
             if (e['code'] == 'resting') resting = true;
         }
         notifyListeners();
@@ -562,7 +721,14 @@ class Siege extends ChangeNotifier {
       if (answer == null) {
         error = SiegeError.offline;
       } else {
-        c.said.add(Said(role: 'assistant', content: answer, at: DateTime.now().millisecondsSinceEpoch, lite: true));
+        c.said.add(
+          Said(
+            role: 'assistant',
+            content: answer,
+            at: DateTime.now().millisecondsSinceEpoch,
+            lite: true,
+          ),
+        );
         _keep();
       }
     } finally {
@@ -590,7 +756,14 @@ class Siege extends ChangeNotifier {
       return false;
     }
     if (partial.trim().isEmpty) return false;
-    c.said.add(Said(role: 'assistant', content: partial, at: DateTime.now().millisecondsSinceEpoch, device: true));
+    c.said.add(
+      Said(
+        role: 'assistant',
+        content: partial,
+        at: DateTime.now().millisecondsSinceEpoch,
+        device: true,
+      ),
+    );
     _keep();
     return true;
   }
@@ -616,7 +789,18 @@ class Siege extends ChangeNotifier {
 
   void _push(Conversation c) {
     if (!signedIn) return;
-    unawaited(server.call('PUT', '/convs/${c.id}', token: _token, body: {'title': c.title, 'at': c.at, 'said': [for (final s in c.said) s.toJson()]}));
+    unawaited(
+      server.call(
+        'PUT',
+        '/convs/${c.id}',
+        token: _token,
+        body: {
+          'title': c.title,
+          'at': c.at,
+          'said': [for (final s in c.said) s.toJson()],
+        },
+      ),
+    );
   }
 
   /// Signed in: brings in conversations from the account that this phone
@@ -633,12 +817,17 @@ class Siege extends ChangeNotifier {
       final at = item['at'] is int ? item['at'] as int : 0;
       if ((here[id]?.at ?? -1) >= at) continue;
       final one = await server.call('GET', '/convs/$id', token: _token);
-      final c = one == null ? null : Conversation.fromJson({...one.body, 'id': id});
+      final c = one == null
+          ? null
+          : Conversation.fromJson({...one.body, 'id': id});
       if (c == null) continue;
       here[id] = c;
       changed = true;
     }
-    final known = {for (final item in list) if (item is Map) item['id']};
+    final known = {
+      for (final item in list)
+        if (item is Map) item['id'],
+    };
     for (final c in conversations) {
       if (!known.contains(c.id)) _push(c);
     }
@@ -655,7 +844,8 @@ class Siege extends ChangeNotifier {
     if (list is List) {
       memories = [
         for (final m in list)
-          if (m is Map && m['id'] is String && m['text'] is String) (id: m['id'] as String, text: m['text'] as String),
+          if (m is Map && m['id'] is String && m['text'] is String)
+            (id: m['id'] as String, text: m['text'] as String),
       ];
       notifyListeners();
     }
@@ -678,7 +868,11 @@ class Siege extends ChangeNotifier {
     if (p.state != null) return;
     p.state = yes ? 'kept' : 'dropped';
     notifyListeners();
-    final r = await server.call('POST', '/memory/${p.id}/${yes ? 'keep' : 'drop'}', token: _token);
+    final r = await server.call(
+      'POST',
+      '/memory/${p.id}/${yes ? 'keep' : 'drop'}',
+      token: _token,
+    );
     if ((r == null || r.status != 200) && yes) p.state = null;
     if (yes) memories = null;
     _keep();
@@ -696,20 +890,50 @@ class Siege extends ChangeNotifier {
   ({String text, Map<String, String> values})? planStatus;
 
   /// A finished sermon plan goes into Siege's history, so it opens again like any conversation.
-  void _rememberPlan(String topic, String passage, String text, List<String> credits) {
-    final what = [passage.trim(), topic.trim()].where((x) => x.isNotEmpty).join(' · ');
-    final heading = RegExp(r'^##\s*(.+)$', multiLine: true).firstMatch(text)?.group(1)?.replaceAll('**', '').trim();
+  void _rememberPlan(
+    String topic,
+    String passage,
+    String text,
+    List<String> credits,
+  ) {
+    final what = [
+      passage.trim(),
+      topic.trim(),
+    ].where((x) => x.isNotEmpty).join(' · ');
+    final heading = RegExp(
+      r'^##\s*(.+)$',
+      multiLine: true,
+    ).firstMatch(text)?.group(1)?.replaceAll('**', '').trim();
     final title = heading == null || heading.isEmpty ? what : heading;
     final now = DateTime.now().millisecondsSinceEpoch;
-    final c = Conversation(id: newId(), title: title.length > 80 ? title.substring(0, 80) : title, at: now);
+    final c = Conversation(
+      id: newId(),
+      title: title.length > 80 ? title.substring(0, 80) : title,
+      at: now,
+    );
     c.said.add(Said(role: 'user', content: what, at: now, sermon: true));
-    c.said.add(Said(role: 'assistant', content: text, at: now + 1, credits: credits, sermon: true));
+    c.said.add(
+      Said(
+        role: 'assistant',
+        content: text,
+        at: now + 1,
+        credits: credits,
+        sermon: true,
+      ),
+    );
     conversations.insert(0, c);
     _keep();
     _push(c);
   }
 
-  Future<void> planSermon({required String topic, required String passage, required String audience, required int minutes, bool richer = false, bool group = false}) async {
+  Future<void> planSermon({
+    required String topic,
+    required String passage,
+    required String audience,
+    required int minutes,
+    bool richer = false,
+    bool group = false,
+  }) async {
     if (planning || (topic.trim().isEmpty && passage.trim().isEmpty)) return;
     planning = true;
     plan = '';
@@ -721,11 +945,16 @@ class Siege extends ChangeNotifier {
     var refused = false;
     var partialPlan = '';
     try {
-      await for (final event in server.events(
-        '/sermon',
-        {'topic': topic, 'passage': passage, 'audience': audience, 'minutes': minutes, 'rich': richer, if (group) 'kind': 'group', 'lang': Menus.code, 'settings': _settingsJson},
-        token: _token,
-      )) {
+      await for (final event in server.events('/sermon', {
+        'topic': topic,
+        'passage': passage,
+        'audience': audience,
+        'minutes': minutes,
+        'rich': richer,
+        if (group) 'kind': 'group',
+        'lang': Menus.code,
+        'settings': _settingsJson,
+      }, token: _token)) {
         if (event is int) {
           if (event == 401) planError = SiegeError.signIn;
           refused = event != 200;
@@ -735,7 +964,13 @@ class Siege extends ChangeNotifier {
         final e = event as Map;
         if (refused) {
           if (planError != SiegeError.signIn) {
-            planError = e['error'] == 'limit' ? SiegeError.limit : e['error'] == 'locked' ? SiegeError.locked : e['error'] == 'resting' ? SiegeError.resting : SiegeError.server;
+            planError = e['error'] == 'limit'
+                ? SiegeError.limit
+                : e['error'] == 'locked'
+                ? SiegeError.locked
+                : e['error'] == 'resting'
+                ? SiegeError.resting
+                : SiegeError.server;
           }
           left = _allowance(e['left']) ?? left;
           continue;
@@ -744,17 +979,31 @@ class Siege extends ChangeNotifier {
           case 'thread':
             planThreads = _thread(planThreads, e);
           case 'status':
-            planStatus = (text: '${e['text'] ?? ''}', values: {for (final MapEntry(:key, :value) in ((e['values'] as Map?) ?? {}).entries) '$key': '$value'});
+            planStatus = (
+              text: '${e['text'] ?? ''}',
+              values: {
+                for (final MapEntry(:key, :value)
+                    in ((e['values'] as Map?) ?? {}).entries)
+                  '$key': '$value',
+              },
+            );
           case 'delta':
             planStatus = null;
             partialPlan += '${e['text'] ?? ''}';
           case 'done':
             plan = '${e['text'] ?? partialPlan}';
-            planCredits = [for (final x in (e['credits'] as List?) ?? const []) if (x is String) x];
+            planCredits = [
+              for (final x in (e['credits'] as List?) ?? const [])
+                if (x is String) x,
+            ];
             left = _allowance(e['left']) ?? left;
             _rememberPlan(topic, passage, plan, planCredits);
           case 'error':
-            planError = e['code'] == 'resting' ? SiegeError.resting : e['code'] == 'empty' ? SiegeError.empty : SiegeError.server;
+            planError = e['code'] == 'resting'
+                ? SiegeError.resting
+                : e['code'] == 'empty'
+                ? SiegeError.empty
+                : SiegeError.server;
         }
         notifyListeners();
       }

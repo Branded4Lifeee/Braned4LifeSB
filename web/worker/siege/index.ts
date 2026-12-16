@@ -29,6 +29,8 @@ import { adminRoutes, isUnlocked, type AccessEnv } from './access';
 import { memoryRoutes, propose, memoriesFor, recentTitles, REMEMBER_SPEC, type MemoryFiles } from './memory';
 
 export interface SiegeEnv extends PaidEnv, AccessEnv {
+  /** The owner's Ko-fi page (wrangler.jsonc vars), shown as Support in the apps. */
+  KOFI_PAGE?: string;
   /** Siege's read-only Bible database (tool/build_siege_db.py); missing until the Website workflow has loaded it. */
   BIBLE?: D1Database;
   /** Accounts, and Siege's daily counts. */
@@ -63,9 +65,12 @@ async function user(env: SiegeEnv, request: Request, now: number): Promise<strin
   }
 }
 
+/** The Ko-fi page to send supporters to, when the owner has set one. */
+const supportPage = (env: SiegeEnv) => (/^https:\/\/ko-fi\.com\/[\w-]+\/?$/.test(env.KOFI_PAGE ?? '') ? env.KOFI_PAGE : '');
+
 export async function siege(request: Request, path: string, env: SiegeEnv, ctx?: Waits, now = Date.now()): Promise<Response> {
   if (path === '/status' && request.method === 'GET') {
-    if (!ready(env)) return Response.json({ on: false, bible: !!env.BIBLE });
+    if (!ready(env)) return Response.json({ on: false, bible: !!env.BIBLE, support: supportPage(env) });
     try {
       const list = await books(env.BIBLE as unknown as Db);
       const u = await user(env, request, now);
@@ -73,10 +78,10 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
       const left = await allowance(env.DB!, who, !!u, now);
       const open = siteOpen(await siteUsed(env.DB!, now), !!u);
       const unlocked = await isUnlocked(env.DB!, env, u);
-      return Response.json({ on: list.length > 0, bible: true, signedIn: !!u, unlocked, left, resting: !open, rich: unlocked && richReady(env) }, { headers: { 'cache-control': 'no-store' } });
+      return Response.json({ on: list.length > 0, bible: true, signedIn: !!u, unlocked, left, resting: !open, rich: unlocked && richReady(env), support: supportPage(env) }, { headers: { 'cache-control': 'no-store' } });
     } catch (e) {
       console.error('siege status', e);
-      return Response.json({ on: false, bible: false });
+      return Response.json({ on: false, bible: false, support: supportPage(env) });
     }
   }
   if (path === '/devotional' && request.method === 'GET') return devotional(request, env, ctx, now);

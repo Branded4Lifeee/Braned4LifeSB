@@ -109,6 +109,8 @@ export const siege = $state({
   resting: false,
   /** Richer sermon plans are offered here. */
   rich: false,
+  /** The owner's Ko-fi page, once set: gifts there unlock Siege's fuller answers. */
+  support: '',
   open: false,
   /** The passage Siege was opened from, as a token, and its name. */
   from: null as { ref: string; name: string } | null,
@@ -157,6 +159,7 @@ export async function loadStatus() {
     siege.left = s.left ?? null;
     siege.resting = !!s.resting;
     siege.rich = !!s.rich;
+    siege.support = typeof s.support === 'string' && s.support.startsWith('https://ko-fi.com/') ? s.support : '';
     if (siege.signedIn) void pullConversations();
   } catch {}
 }

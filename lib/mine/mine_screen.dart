@@ -23,6 +23,7 @@ import 'accessibility_screen.dart';
 import '../account/account_service.dart';
 import '../sync/sync_service.dart';
 import '../settings.dart';
+import '../siege/support_card.dart';
 import '../tour/tour_target.dart';
 import '../ui/gallery.dart';
 import '../update/updates.dart';
@@ -287,6 +288,7 @@ class MineScreen extends StatelessWidget {
       builder: (context, _) => ListView(
         padding: const EdgeInsets.only(bottom: 24),
         children: [
+          SupportCard(page: settings.supportPage),
           if (downloads case final page?)
             KeyedSubtree(
               key: const ValueKey('downloads'),

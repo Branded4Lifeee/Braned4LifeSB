@@ -10,6 +10,7 @@ import { account, assetLinks, overLimit, type D1Database as AccountDb } from './
 import { ROOM_ID } from './together';
 import { shares, sharePage } from './shares';
 import { siege } from './siege/index';
+import { kofi } from './siege/kofi';
 
 export { Room } from './room';
 export { SiegeJob } from './siege/job';
@@ -134,6 +135,7 @@ export default {
       if (!env.ROOMS) return new Response('Reading together is not on this copy of the site yet.', { status: 503 });
       return env.ROOMS.get(env.ROOMS.idFromName(id)).fetch(request);
     }
+    if (path === `${APP}api/kofi`) return kofi(request, env as never);
     if (path.startsWith(`${APP}api/siege/`)) return siege(request, path.slice(`${APP}api/siege`.length), env as never, ctx);
     if (path.startsWith(`${APP}api/sync/`) && request.method === 'PUT' && (await tooMany(env, 'syncPut', request))) return TOO_MANY();
     if (path.startsWith(`${APP}api/sync/`)) return sync(request, path.slice(`${APP}api/sync`.length), env as unknown as SyncEnv);

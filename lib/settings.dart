@@ -195,6 +195,11 @@ class Settings extends ChangeNotifier {
     _save(_store.setBool('strongContrast', value));
   }
 
+  /// The owner's Ko-fi page, as the server last gave it; empty until set.
+  String get supportPage => _store.getString('supportPage') ?? '';
+  set supportPage(String value) =>
+      _save(_store.setString('supportPage', value));
+
   /// Whether the server had Siege on when last asked.
   bool get siegeOn => _store.getBool('siegeOn') ?? false;
   set siegeOn(bool value) => _save(_store.setBool('siegeOn', value));

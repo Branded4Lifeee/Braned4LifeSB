@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Support from './Support.svelte';
   import { countUp } from './count';
   import { t, msg, lang, locale } from './i18n/index.svelte';
   import LanguagePicker from './i18n/LanguagePicker.svelte';
@@ -356,6 +357,7 @@
   </section>
 
 
+  <Support />
   <Reminder />
   <section class="access" aria-labelledby="access-title">
     <h2 id="access-title">{t('Accessibility')}</h2>

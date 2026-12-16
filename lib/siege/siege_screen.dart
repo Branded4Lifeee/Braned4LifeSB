@@ -15,6 +15,7 @@ import 'siege_answer.dart';
 import 'siege_brain.dart';
 import 'offline_siege.dart';
 import 'siege_service.dart';
+import 'support_card.dart';
 
 /// Opens Siege over whatever is on screen.
 Future<void> openSiege(
@@ -769,6 +770,7 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
               Text(t('Siege studies the passage and drafts a full plan you can save to your sermon notes.')),
               const SizedBox(height: 12),
               Text(t('Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.'), style: theme.textTheme.bodySmall),
+              SupportCard(page: siege.settings.supportPage, compact: true),
               if (!siege.signedIn) ...[
                 const SizedBox(height: 8),
                 Text(t('Already a supporter? Sign in to use them.'), style: theme.textTheme.bodySmall),
