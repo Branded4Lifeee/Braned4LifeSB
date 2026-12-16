@@ -733,5 +733,21 @@
  "Small group guide": "Guida per piccolo gruppo",
  "Questions to lead a group": "Domande per guidare un gruppo",
  "Who is in the group": "Chi c’è nel gruppo",
- "Write the group guide": "Scrivi la guida del gruppo"
+ "Write the group guide": "Scrivi la guida del gruppo",
+ "Accessibility": "Accessibilità",
+ "Accessibility mode": "Modalità accessibilità",
+ "Everything below is on": "Tutto ciò che segue è attivo",
+ "Turn everything below on at once": "Attiva tutto ciò che segue in una volta",
+ "Easier reading": "Lettura più facile",
+ "Clear letters with more space between letters, words and lines, everywhere. Helps with dyslexia.": "Lettere chiare con più spazio tra lettere, parole e righe, ovunque. Aiuta con la dislessia.",
+ "Larger text and buttons": "Testo e pulsanti più grandi",
+ "Everything a size up, and every button big enough to tap easily.": "Tutto una taglia più grande, e ogni pulsante abbastanza grande da toccare facilmente.",
+ "Calm motion": "Movimento calmo",
+ "No moving light, sparks or animation.": "Niente luci in movimento, scintille o animazioni.",
+ "Stronger contrast": "Contrasto più forte",
+ "All on": "Tutto attivo",
+ "Easier reading, larger text, contrast, calm motion": "Lettura più facile, testo più grande, contrasto, movimento calmo",
+ "Quiet grey text and edges made clearer.": "Testo grigio tenue e bordi resi più chiari.",
+ "Screen readers such as TalkBack read every page, button and verse aloud. The size of text set on your phone is always followed too.": "I lettori di schermo come TalkBack leggono ad alta voce ogni pagina, pulsante e versetto. Viene sempre rispettata anche la dimensione del testo del telefono.",
+ "For God so loved the world, that he gave his only begotten Son.": "Perché Dio ha tanto amato il mondo, che ha dato il suo unigenito Figlio."
 }

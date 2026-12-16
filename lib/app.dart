@@ -10,6 +10,7 @@ import 'settings_scope.dart';
 import 'shell.dart';
 import 'stories/picture_store.dart';
 import 'theme.dart';
+import 'ui/access.dart';
 import 'ui/wood_grain.dart';
 import 'update/updates.dart';
 import 'voice/audio.dart';
@@ -68,11 +69,14 @@ class B4LStudyBibleApp extends StatelessWidget {
           // Above every page, so that art anywhere finds its downloads.
           builder: (context, child) => SettingsScope(
             settings: settings,
-            child: Pictures(
-              store: pictureStore,
-              child: WoodGrain(
-                on: settings.appearance == Appearance.woodsy,
-                child: child!,
+            child: Access(
+              settings: settings,
+              child: Pictures(
+                store: pictureStore,
+                child: WoodGrain(
+                  on: settings.appearance == Appearance.woodsy,
+                  child: child!,
+                ),
               ),
             ),
           ),
@@ -86,10 +90,14 @@ class B4LStudyBibleApp extends StatelessWidget {
           theme: appTheme(
             Brightness.light,
             paper: settings.appearance == Appearance.sepia ? sepiaPaper : null,
+            easy: settings.easyReading,
+            contrast: settings.strongContrast,
           ),
           darkTheme: appTheme(
             Brightness.dark,
             woodsy: settings.appearance == Appearance.woodsy,
+            easy: settings.easyReading,
+            contrast: settings.strongContrast,
           ),
           home: Shell(
             repository: repository,

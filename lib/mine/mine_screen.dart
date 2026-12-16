@@ -19,6 +19,7 @@ import '../plans_screen.dart';
 import '../study/mark_bar.dart';
 import '../study/sermons_screen.dart';
 import '../account/account_screen.dart';
+import 'accessibility_screen.dart';
 import '../account/account_service.dart';
 import '../sync/sync_service.dart';
 import '../settings.dart';
@@ -314,6 +315,18 @@ class MineScreen extends StatelessWidget {
                       ),
                     ),
                   ),
+                GalleryRow(
+                  key: const ValueKey('accessibility'),
+                  leading: const Icon(Icons.accessibility_new),
+                  title: t('Accessibility'),
+                  under: settings.allAccess
+                      ? t('All on')
+                      : t('Easier reading, larger text, contrast, calm motion'),
+                  onTap: () => _open(
+                    context,
+                    (_) => AccessibilityScreen(settings: settings),
+                  ),
+                ),
                 _backUp(context),
                 _lock(context),
                 _language(context),

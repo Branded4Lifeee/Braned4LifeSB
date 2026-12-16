@@ -57,7 +57,16 @@ const serif = 'Spectral';
 String headingFont(BuildContext context) =>
     Theme.of(context).textTheme.displaySmall?.fontFamily ?? serif;
 
-ThemeData appTheme(Brightness brightness, {Color? paper, bool woodsy = false}) {
+/// The clear typeface of the easy reading help.
+const clearFont = 'AtkinsonHyperlegible';
+
+ThemeData appTheme(
+  Brightness brightness, {
+  Color? paper,
+  bool woodsy = false,
+  bool easy = false,
+  bool contrast = false,
+}) {
   if (woodsy) brightness = Brightness.dark;
   var scheme = ColorScheme.fromSeed(
     seedColor: woodsy
@@ -128,9 +137,31 @@ ThemeData appTheme(Brightness brightness, {Color? paper, bool woodsy = false}) {
     );
   }
 
+  if (contrast) {
+    // Faint text as strong as the rest, and lines that can be seen.
+    final dark = brightness == Brightness.dark;
+    scheme = scheme.copyWith(
+      onSurfaceVariant: Color.lerp(
+        scheme.onSurfaceVariant,
+        scheme.onSurface,
+        0.7,
+      ),
+      outlineVariant: Color.lerp(
+        scheme.outlineVariant,
+        dark ? Colors.white : Colors.black,
+        0.35,
+      ),
+      outline: scheme.onSurface,
+    );
+  }
+
   TextStyle heading(double size, [FontWeight weight = FontWeight.w600]) =>
       TextStyle(
-        fontFamily: woodsy ? woodsyHeadings : serif,
+        fontFamily: easy
+            ? clearFont
+            : woodsy
+            ? woodsyHeadings
+            : serif,
         fontFamilyFallback: const ['B4LMarks'],
         fontSize: size,
         fontWeight: weight,
@@ -144,9 +175,14 @@ ThemeData appTheme(Brightness brightness, {Color? paper, bool woodsy = false}) {
   );
   // Squarer corners, like cut boards, in the woodsy look.
   final corner = woodsy ? 5.0 : 14.0;
-  final base = ThemeData(brightness: brightness, colorScheme: scheme);
+  final base = ThemeData(
+    brightness: brightness,
+    colorScheme: scheme,
+    fontFamily: easy ? clearFont : null,
+  );
 
   return ThemeData(
+    fontFamily: easy ? clearFont : null,
     // Editors' brackets in some old texts that the other fonts lack.
     fontFamilyFallback: const ['B4LMarks'],
     colorScheme: scheme,

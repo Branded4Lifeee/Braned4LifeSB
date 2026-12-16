@@ -151,7 +151,8 @@ class Settings extends ChangeNotifier {
 
   /// Siege's conversations on this phone, as written by Siege.save
   /// (lib/siege/siege_service.dart), and its settings.
-  String get siegeConversations => _store.getString('siege.conversations') ?? '';
+  String get siegeConversations =>
+      _store.getString('siege.conversations') ?? '';
   set siegeConversations(String value) =>
       _store.setString('siege.conversations', value);
 
@@ -167,6 +168,33 @@ class Settings extends ChangeNotifier {
         : _store.setString('shareKey.$id', key),
   );
 
+  /// Accessibility: the clear typeface everywhere, with roomier lines.
+  bool get easyReading => _store.getBool('easyReading') ?? false;
+  set easyReading(bool value) => _save(_store.setBool('easyReading', value));
+
+  /// Accessibility: hold the drifting, sliding and counting motion still.
+  bool get calmMotion => _store.getBool('calmMotion') ?? false;
+  set calmMotion(bool value) => _save(_store.setBool('calmMotion', value));
+
+  /// Accessibility: text a third larger, on top of the phone's own size.
+  bool get biggerText => _store.getBool('biggerText') ?? false;
+  set biggerText(bool value) => _save(_store.setBool('biggerText', value));
+
+  /// Accessibility: brighter faint text and firmer lines.
+  bool get strongContrast => _store.getBool('strongContrast') ?? false;
+  set strongContrast(bool value) =>
+      _save(_store.setBool('strongContrast', value));
+
+  /// Whether every accessibility help is on.
+  bool get allAccess =>
+      easyReading && calmMotion && biggerText && strongContrast;
+  set allAccess(bool value) {
+    _store.setBool('easyReading', value);
+    _store.setBool('calmMotion', value);
+    _store.setBool('biggerText', value);
+    _save(_store.setBool('strongContrast', value));
+  }
+
   /// Whether the server had Siege on when last asked.
   bool get siegeOn => _store.getBool('siegeOn') ?? false;
   set siegeOn(bool value) => _save(_store.setBool('siegeOn', value));
@@ -175,7 +203,9 @@ class Settings extends ChangeNotifier {
   /// can be read again without a connection.
   String? get devotionals => _store.getString('devotionals');
   set devotionals(String? value) => _save(
-    value == null ? _store.remove('devotionals') : _store.setString('devotionals', value),
+    value == null
+        ? _store.remove('devotionals')
+        : _store.setString('devotionals', value),
   );
 
   /// The /s/ link a set of sermon notes was shared under, so sharing again
@@ -314,7 +344,8 @@ class Settings extends ChangeNotifier {
   set syncLast(int value) => _store.setInt('sync.last', value);
 
   /// Days with reading, as YYYY-MM-DD, oldest first (lib/data/streak.dart).
-  List<String> get readingDays => _store.getStringList('readingDays') ?? const [];
+  List<String> get readingDays =>
+      _store.getStringList('readingDays') ?? const [];
   set readingDays(List<String> value) =>
       _save(_store.setStringList('readingDays', value));
 
