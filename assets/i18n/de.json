@@ -687,5 +687,21 @@
  "not read": "nicht gelesen",
  "Today’s devotional": "Andacht für heute",
  "Written for today by Siege, an AI trained on the Bible, from the day’s passage. Check it against the verses, and talk it over with your church.": "Für heute von Siege geschrieben, einer an der Bibel geschulten KI, ausgehend vom Text des Tages. Prüfe es an den Versen und sprich mit deiner Gemeinde darüber.",
- "Also read Our Daily Bread": "Lies auch Our Daily Bread"
+ "Also read Our Daily Bread": "Lies auch Our Daily Bread",
+ "Both Testaments": "Beide Testamente",
+ "book": "Buch",
+ "books": "Bücher",
+ "passage to read": "Abschnitt zum Lesen",
+ "passages to read": "Abschnitte zum Lesen",
+ "Where they appear in the Bible": "Wo die Person in der Bibel vorkommt",
+ "Read where they first appear": "Lesen, wo die Person zuerst vorkommt",
+ "Ask Siege about {name}": "Siege nach {name} fragen",
+ "Who was {name}, and what can we learn from their life?": "Wer war {name}, und was können wir aus diesem Leben lernen?",
+ "Their story, passage by passage": "Die Geschichte, Abschnitt für Abschnitt",
+ "In the family trees": "In den Stammbäumen",
+ "Named in this family tree": "In diesem Stammbaum genannt",
+ "About {name}": "Über {name}",
+ "Person": "Person",
+ "Old Testament": "Altes Testament",
+ "New Testament": "Neues Testament"
 }

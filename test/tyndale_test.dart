@@ -278,7 +278,9 @@ void main() {
       expect(find.text('Person'), findsOneWidget);
       await tester.tap(find.text('Aaron'));
       await tester.pumpAndSettle();
-      expect(find.textContaining('Moses’ older brother'), findsOneWidget);
+      // A person opens as a profile: who they were first, the article below.
+      expect(find.textContaining('Moses’ older brother'), findsWidgets);
+      await tester.scrollUntilVisible(find.textContaining('Exod 6:20', findRichText: true), 300);
       await tester.tapOnText(find.textRange.ofSubstring('Exod 6:20'));
       await tester.pumpAndSettle();
       // Back through both screens, with the passage that was chosen.

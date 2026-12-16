@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import '../data/bible_repository.dart';
 import '../data/tyndale.dart';
 import '../ui/gallery.dart';
+import 'person_profile.dart';
 import 'tyndale_text.dart';
 
 /// The line that gives the notes' source, small, under whatever shows them.
@@ -179,8 +180,9 @@ class _ArticlesScreenState extends State<ArticlesScreen> {
   Future<void> _open(Article article) async {
     final picked = await Navigator.of(context).push<Passage>(
       MaterialPageRoute(
-        builder: (_) =>
-            ArticleScreen(repository: widget.repository, article: article),
+        builder: (_) => article.isPerson
+            ? PersonProfileScreen(repository: widget.repository, article: article)
+            : ArticleScreen(repository: widget.repository, article: article),
       ),
     );
     if (picked != null && mounted) Navigator.of(context).pop(picked);
@@ -246,6 +248,15 @@ class _ArticlesScreenState extends State<ArticlesScreen> {
           return ListTile(
             key: ValueKey(article.id),
             contentPadding: const EdgeInsets.symmetric(horizontal: 20),
+            leading: article.isPerson
+                ? CircleAvatar(
+                    backgroundColor: Theme.of(context).colorScheme.primary.withValues(alpha: 0.15),
+                    child: Text(
+                      article.title.characters.first,
+                      style: TextStyle(fontFamily: 'Spectral', fontSize: 22, color: Theme.of(context).colorScheme.primary),
+                    ),
+                  )
+                : null,
             title: Text(article.title),
             subtitle: Text(article.isPerson ? 'Person' : 'Theme'),
             trailing: const Icon(Icons.chevron_right),

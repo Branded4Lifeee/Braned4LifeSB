@@ -687,5 +687,21 @@
  "not read": "chưa đọc",
  "Today’s devotional": "Tĩnh nguyện hôm nay",
  "Written for today by Siege, an AI trained on the Bible, from the day’s passage. Check it against the verses, and talk it over with your church.": "Được Siege, một AI được huấn luyện trên Kinh Thánh, viết cho hôm nay từ đoạn Kinh Thánh trong ngày. Hãy đối chiếu với các câu Kinh Thánh và trao đổi với hội thánh của bạn.",
- "Also read Our Daily Bread": "Đọc thêm Our Daily Bread"
+ "Also read Our Daily Bread": "Đọc thêm Our Daily Bread",
+ "Both Testaments": "Cả hai Giao Ước",
+ "book": "sách",
+ "books": "sách",
+ "passage to read": "đoạn để đọc",
+ "passages to read": "đoạn để đọc",
+ "Where they appear in the Bible": "Nơi người này xuất hiện trong Kinh Thánh",
+ "Read where they first appear": "Đọc nơi người này xuất hiện lần đầu",
+ "Ask Siege about {name}": "Hỏi Siege về {name}",
+ "Who was {name}, and what can we learn from their life?": "{name} là ai, và chúng ta học được gì từ cuộc đời người ấy?",
+ "Their story, passage by passage": "Câu chuyện, từng đoạn một",
+ "In the family trees": "Trong các cây gia phả",
+ "Named in this family tree": "Có tên trong cây gia phả này",
+ "About {name}": "Về {name}",
+ "Person": "Nhân vật",
+ "Old Testament": "Cựu Ước",
+ "New Testament": "Tân Ước"
 }
