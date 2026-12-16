@@ -21,7 +21,7 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
-**Release 1.7.6 (in progress, owner approved 2026-12-16):** version bumped, Build dispatched with Publish. Carries the design parity pass and Messages.
+**Release 1.7.6 (done 2026-12-16, owner approved):** https://github.com/Branded4Lifeee/Braned4LifeSB/releases/tag/v1.7.6, build 56. branded4life.net/download/android serves the same file (size checked against update.json). Carries the design parity pass and Messages.
 
 **Design (done, pushed):** the app now matches the website about 1:1 (owner, 2026-12-16: "the app looks far worse than the website", wants every menu and sub-menu like the website and menus as cards like Today's "For today" boxes, on both). What changed, the shared pieces and what is still different: notes/APP_PARITY.md. The app part reaches phones only with the next release; the website part (menus as cards) is live on the next deploy. No release until the owner says.
 
