@@ -18,6 +18,7 @@ dependencies:
   webview_flutter: ^4.14.1
   pdf: ^3.13.1
   pointycastle: ^4.0.0
+  llamadart: ^0.30.0
 
 dev_dependencies:
   flutter_lints: ^6.0.0
@@ -92,3 +93,15 @@ flutter:
     - family: B4LMarks
       fonts:
         - asset: assets/fonts/B4LMarks.ttf
+
+# Offline Siege (lib/siege/offline_siege.dart) runs GGUF files with llama.cpp
+# on the CPU only, so the app carries the smallest native runtime.
+hooks:
+  user_defines:
+    llamadart:
+      llamadart_native_runtimes: [llama_cpp]
+      llamadart_native_backends:
+        platforms:
+          android-arm64:
+            backends: [cpu]
+            cpu_profile: compact

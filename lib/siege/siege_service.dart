@@ -32,6 +32,7 @@ class Said {
     List<Proposal>? proposals,
     this.next = const [],
     this.lite = false,
+    this.device = false,
   }) : proposals = proposals ?? [];
 
   final String role;
@@ -54,6 +55,9 @@ class Said {
   /// Answered offline by Siege lite, from what is on this phone.
   final bool lite;
 
+  /// Written on the phone by offline Siege, the optional download.
+  final bool device;
+
   bool get mine => role == 'user';
 
   Map<String, Object?> toJson() => {
@@ -66,6 +70,7 @@ class Said {
     if (proposals.isNotEmpty) 'proposals': [for (final p in proposals) p.toJson()],
     if (next.isNotEmpty) 'next': next,
     if (lite) 'lite': true,
+    if (device) 'device': true,
   };
 
   static Said? fromJson(Object? json) {
@@ -84,6 +89,7 @@ class Said {
       proposals: [for (final p in json['proposals'] is List ? json['proposals'] as List : const []) ?Proposal.fromJson(p)],
       next: nextQuestions(json['next']),
       lite: json['lite'] == true,
+      device: json['device'] == true,
     );
   }
 }
@@ -327,6 +333,11 @@ class Siege extends ChangeNotifier {
   /// Siege lite: answers a question from what is on this phone when the
   /// server can't be reached (lib/siege/siege_lite.dart). Set by the shell.
   Future<String?> Function(String question)? lite;
+
+  /// Offline Siege, when downloaded (lib/siege/offline_siege.dart): the
+  /// answer so far on each step, or null when it is not there. Set by the
+  /// shell.
+  Stream<String>? Function(String question)? offline;
   bool signedIn = false;
 
   /// The owner unlocked Siege for this account: the heavy model, "go deeper" and sermon plans.
@@ -546,6 +557,7 @@ class Siege extends ChangeNotifier {
         notifyListeners();
       }
     } on Exception {
+      if (await _offline(c, text)) return;
       final answer = await _lite(text);
       if (answer == null) {
         error = SiegeError.offline;
@@ -560,6 +572,27 @@ class Siege extends ChangeNotifier {
       partial = '';
       notifyListeners();
     }
+  }
+
+  /// Offline Siege writes the answer; false when it is not downloaded or
+  /// could not.
+  Future<bool> _offline(Conversation c, String question) async {
+    final stream = offline?.call(question);
+    if (stream == null) return false;
+    try {
+      await for (final text in stream) {
+        status = null;
+        partial = text;
+        notifyListeners();
+      }
+    } on Object {
+      partial = '';
+      return false;
+    }
+    if (partial.trim().isEmpty) return false;
+    c.said.add(Said(role: 'assistant', content: partial, at: DateTime.now().millisecondsSinceEpoch, device: true));
+    _keep();
+    return true;
   }
 
   Future<String?> _lite(String question) async {

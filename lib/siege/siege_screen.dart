@@ -13,6 +13,7 @@ import '../study/sermons_screen.dart';
 import '../ui/urgent_help.dart';
 import 'siege_answer.dart';
 import 'siege_brain.dart';
+import 'offline_siege.dart';
 import 'siege_service.dart';
 
 /// Opens Siege over whatever is on screen.
@@ -398,7 +399,7 @@ class _SiegeScreenState extends State<SiegeScreen> {
                               crossAxisAlignment: CrossAxisAlignment.stretch,
                               children: [
                                 if (s.crisis) const UrgentHelpCard(),
-                                if (s.lite) const LiteTag(),
+                                if (s.lite || s.device) LiteTag(device: s.device),
                                 SiegeAnswer(text: s.content, bible: bible, onGo: _go),
                                 for (final p in s.proposals) _KeepCard(siege: siege, said: s, proposal: p),
                                 if (s.credits.isNotEmpty) Text(s.credits.join(' · '), style: theme.textTheme.bodySmall),
@@ -944,6 +945,8 @@ class _SiegeSettingsScreenState extends State<SiegeSettingsScreen> {
                 Align(alignment: Alignment.centerLeft, child: TextButton(onPressed: siege.forgetAll, child: Text(t('Forget everything')))),
               ],
             ],
+            const SizedBox(height: 24),
+            const OfflineSiegeCard(),
             const SizedBox(height: 16),
             Text(t('Siege is an AI trained on the Bible, made only for this app. It can still make mistakes, so check the verses and talk with your pastor.'), style: theme.textTheme.bodySmall),
             const SizedBox(height: 8),
@@ -1061,7 +1064,10 @@ class _NextQuestionsState extends State<NextQuestions> with SingleTickerProvider
 
 /// Marks an answer Siege lite gave offline, from what is on this phone.
 class LiteTag extends StatelessWidget {
-  const LiteTag({super.key});
+  const LiteTag({super.key, this.device = false});
+
+  /// Written by offline Siege on the phone, not found by Siege lite.
+  final bool device;
 
   @override
   Widget build(BuildContext context) {
@@ -1077,10 +1083,88 @@ class LiteTag extends StatelessWidget {
           ),
           const SizedBox(width: 8),
           Text(
-            t('Siege lite, offline').toUpperCase(),
+            (device ? t('Siege offline, on this phone') : t('Siege lite, offline')).toUpperCase(),
             style: Theme.of(context).textTheme.labelSmall?.copyWith(color: gold, letterSpacing: 2),
           ),
         ],
+      ),
+    );
+  }
+}
+
+/// The optional download that lets Siege write answers with no connection.
+class OfflineSiegeCard extends StatelessWidget {
+  const OfflineSiegeCard({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final gold = theme.colorScheme.primary;
+    final offline = OfflineSiege.instance;
+    return ListenableBuilder(
+      listenable: offline,
+      builder: (context, _) => Container(
+        padding: const EdgeInsets.all(18),
+        decoration: BoxDecoration(
+          borderRadius: BorderRadius.circular(20),
+          border: Border.all(color: gold.withValues(alpha: 0.35)),
+          gradient: RadialGradient(
+            center: Alignment.topRight,
+            radius: 1.5,
+            colors: [gold.withValues(alpha: 0.16), theme.colorScheme.surface.withValues(alpha: 0)],
+          ),
+        ),
+        child: Column(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Row(
+              children: [
+                Icon(offline.ready ? Icons.offline_bolt : Icons.download_for_offline_outlined, color: gold),
+                const SizedBox(width: 10),
+                Expanded(child: Text(t('Offline Siege'), style: const TextStyle(fontFamily: 'Spectral', fontSize: 22, fontWeight: FontWeight.w600))),
+              ],
+            ),
+            const SizedBox(height: 8),
+            Text(
+              offline.ready
+                  ? t('Downloaded. With no connection, Siege writes its answers on this phone, from the verses and notes it finds here.')
+                  : t('An optional download of about 1.1 GB, best over Wi-Fi. With no connection, Siege then writes its answers on this phone instead of only listing verses. Answers are shorter and simpler than online.'),
+              style: theme.textTheme.bodyMedium?.copyWith(color: theme.colorScheme.onSurfaceVariant, height: 1.45),
+            ),
+            const SizedBox(height: 14),
+            if (offline.state == OfflineState.downloading) ...[
+              ClipRRect(
+                borderRadius: BorderRadius.circular(6),
+                child: LinearProgressIndicator(value: offline.progress, minHeight: 8),
+              ),
+              const SizedBox(height: 8),
+              Row(
+                children: [
+                  Expanded(child: Text(fill(t('{n}% downloaded'), {'n': ((offline.progress ?? 0) * 100).floor()}), style: theme.textTheme.bodySmall)),
+                  TextButton(onPressed: offline.cancel, child: Text(t('Pause'))),
+                ],
+              ),
+            ] else if (offline.ready)
+              OutlinedButton.icon(
+                icon: const Icon(Icons.delete_outline),
+                label: Text(t('Remove and free 1.1 GB')),
+                onPressed: offline.remove,
+              )
+            else ...[
+              if (offline.state == OfflineState.failed)
+                Padding(
+                  padding: const EdgeInsets.only(bottom: 8),
+                  child: Text(t('The download stopped. Try again: it carries on from where it was.'), style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.error)),
+                ),
+              FilledButton.icon(
+                style: FilledButton.styleFrom(minimumSize: const Size(0, 48)),
+                icon: const Icon(Icons.download),
+                label: Text(t('Download offline Siege')),
+                onPressed: offline.download,
+              ),
+            ],
+          ],
+        ),
       ),
     );
   }

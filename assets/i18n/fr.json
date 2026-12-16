@@ -708,5 +708,14 @@
  "Verses close to your question": "Versets proches de votre question",
  "Nothing on this device answers that yet. Name a passage or a person, or ask again when you are online.": "Rien sur cet appareil ne répond encore à cela. Nommez un passage ou une personne, ou reposez la question une fois en ligne.",
  "Siege lite: found on this device in the Bible and its study notes, without a connection. Ask again when you are online for a full answer.": "Siege lite : trouvé sur cet appareil, dans la Bible et ses notes d’étude, sans connexion. Reposez la question en ligne pour une réponse complète.",
- "Siege lite, offline": "Siege lite, hors ligne"
+ "Siege lite, offline": "Siege lite, hors ligne",
+ "Siege offline, on this phone": "Siege hors ligne, sur ce téléphone",
+ "Offline Siege": "Siege hors ligne",
+ "Downloaded. With no connection, Siege writes its answers on this phone, from the verses and notes it finds here.": "Téléchargé. Sans connexion, Siege rédige ses réponses sur ce téléphone, à partir des versets et des notes qu’il y trouve.",
+ "An optional download of about 1.1 GB, best over Wi-Fi. With no connection, Siege then writes its answers on this phone instead of only listing verses. Answers are shorter and simpler than online.": "Un téléchargement facultatif d’environ 1,1 Go, de préférence en Wi-Fi. Sans connexion, Siege rédige alors ses réponses sur ce téléphone au lieu de seulement lister des versets. Les réponses sont plus courtes et plus simples qu’en ligne.",
+ "{n}% downloaded": "{n} % téléchargé",
+ "Pause": "Pause",
+ "Remove and free 1.1 GB": "Supprimer et libérer 1,1 Go",
+ "The download stopped. Try again: it carries on from where it was.": "Le téléchargement s’est arrêté. Réessayez : il reprend là où il en était.",
+ "Download offline Siege": "Télécharger Siege hors ligne"
 }

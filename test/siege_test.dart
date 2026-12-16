@@ -235,6 +235,28 @@ void main() {
       expect(Said.fromJson(said.last.toJson())!.lite, isTrue);
     });
 
+    test('with offline Siege downloaded, it writes the answer on the phone', () async {
+      final settings = await freshSettings();
+      final siege = Siege(settings: settings, server: _Offline())
+        ..offline = ((q) => Stream.fromIterable(['Grace ', 'Grace is God’s gift [[EPH.2.8]].']))
+        ..lite = (q) async => 'not used';
+      await siege.ask('What is grace?');
+      final last = siege.conversation!.said.last;
+      expect(last.device, isTrue);
+      expect(last.lite, isFalse);
+      expect(last.content, 'Grace is God’s gift [[EPH.2.8]].');
+      expect(Said.fromJson(last.toJson())!.device, isTrue);
+    });
+
+    test('if offline Siege fails, Siege lite answers instead', () async {
+      final settings = await freshSettings();
+      final siege = Siege(settings: settings, server: _Offline())
+        ..offline = ((q) => Stream<String>.error(StateError('no')))
+        ..lite = (q) async => 'Lite';
+      await siege.ask('What is grace?');
+      expect(siege.conversation!.said.last.lite, isTrue);
+    });
+
     test('Siege stays on offline once the server said so', () async {
       final settings = await freshSettings();
       settings.siegeOn = true;

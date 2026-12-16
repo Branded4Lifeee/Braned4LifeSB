@@ -5,6 +5,8 @@
 /// so, and asking again online gives the full one.
 library;
 
+import 'dart:math';
+
 import '../data/bible_repository.dart';
 import '../data/meaning.dart';
 import '../i18n/i18n.dart';
@@ -94,4 +96,33 @@ Future<String> liteAnswer(BibleRepository repository, String question) async {
   }
   out.add('*${t('Siege lite: found on this device in the Bible and its study notes, without a connection. Ask again when you are online for a full answer.')}*');
   return out.join('\n\n');
+}
+
+/// What Siege lite finds, with every verse written out, for offline Siege to
+/// read before it answers.
+Future<String> liteContext(BibleRepository repository, String question) async {
+  final found = await liteAnswer(repository, question);
+  final lines = found.split('\n\n');
+  // The closing line about Siege lite is for people, not for offline Siege.
+  if (lines.isNotEmpty) lines.removeLast();
+  return lines
+      .join('\n')
+      .replaceAllMapped(RegExp(r'\[\[(?:q:)?([^\]\n]{1,40})\]\]'), (m) {
+        final text = tokenText(repository, m[1]!);
+        return text.isEmpty ? '[[${m[1]}]]' : '[[${m[1]}]] "$text"';
+      });
+}
+
+/// The words of a token such as ROM.8.28 or ROM.8.28-30 (five verses at most).
+String tokenText(BibleRepository repository, String token) {
+  final m = RegExp(r'^([1-4]?[A-Z]{2,4}[A-Z0-9]?)\.(\d+)\.(\d+)(?:-(\d+))?$').firstMatch(token);
+  if (m == null) return '';
+  final book = repository.books.where((b) => b.code == m[1]).firstOrNull;
+  if (book == null) return '';
+  final chapter = int.parse(m[2]!);
+  final first = int.parse(m[3]!);
+  final last = min(int.tryParse(m[4] ?? '') ?? first, first + 4);
+  return [
+    for (var v = first; v <= last; v++) repository.verseText(Passage(book.id, chapter, v)),
+  ].where((s) => s.isNotEmpty).join(' ');
 }

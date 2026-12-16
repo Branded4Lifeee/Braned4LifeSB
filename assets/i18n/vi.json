@@ -708,5 +708,14 @@
  "Verses close to your question": "Những câu gần với câu hỏi của bạn",
  "Nothing on this device answers that yet. Name a passage or a person, or ask again when you are online.": "Chưa có gì trên thiết bị này trả lời được. Hãy nêu một đoạn Kinh Thánh hoặc một người, hoặc hỏi lại khi có mạng.",
  "Siege lite: found on this device in the Bible and its study notes, without a connection. Ask again when you are online for a full answer.": "Siege lite: tìm trên thiết bị này trong Kinh Thánh và ghi chú nghiên cứu, không cần mạng. Hãy hỏi lại khi có mạng để có câu trả lời đầy đủ.",
- "Siege lite, offline": "Siege lite, ngoại tuyến"
+ "Siege lite, offline": "Siege lite, ngoại tuyến",
+ "Siege offline, on this phone": "Siege ngoại tuyến, trên điện thoại này",
+ "Offline Siege": "Siege ngoại tuyến",
+ "Downloaded. With no connection, Siege writes its answers on this phone, from the verses and notes it finds here.": "Đã tải về. Khi không có mạng, Siege viết câu trả lời ngay trên điện thoại này, từ các câu Kinh Thánh và ghi chú có ở đây.",
+ "An optional download of about 1.1 GB, best over Wi-Fi. With no connection, Siege then writes its answers on this phone instead of only listing verses. Answers are shorter and simpler than online.": "Một bản tải về tùy chọn khoảng 1,1 GB, nên dùng Wi-Fi. Khi không có mạng, Siege sẽ viết câu trả lời ngay trên điện thoại thay vì chỉ liệt kê câu Kinh Thánh. Câu trả lời ngắn và đơn giản hơn khi trực tuyến.",
+ "{n}% downloaded": "Đã tải {n}%",
+ "Pause": "Tạm dừng",
+ "Remove and free 1.1 GB": "Gỡ và giải phóng 1,1 GB",
+ "The download stopped. Try again: it carries on from where it was.": "Quá trình tải đã dừng. Hãy thử lại: nó sẽ tiếp tục từ chỗ cũ.",
+ "Download offline Siege": "Tải Siege ngoại tuyến"
 }

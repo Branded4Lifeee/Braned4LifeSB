@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'account/account_screen.dart';
 import 'account/account_service.dart';
 import 'together/together.dart';
@@ -32,6 +33,7 @@ import 'reader/reader_screen.dart';
 import 'search_screen.dart';
 import 'settings.dart';
 import 'stories/picture_store.dart';
+import 'siege/offline_siege.dart';
 import 'siege/siege_lite.dart';
 import 'study/sermons_screen.dart' show findRefs;
 import 'stories/stories_screen.dart';
@@ -265,6 +267,8 @@ class _ShellState extends State<Shell>
     SiegeHooks.bible = widget.repository;
     SiegeHooks.go = _read;
     siege.lite = (question) => liteAnswer(widget.repository, question);
+    siege.offline = (question) => OfflineSiege.instance.answer(widget.repository, question);
+    unawaited(OfflineSiege.instance.check());
     WidgetsBinding.instance.addObserver(this);
     widget.settings.addListener(_syncWidgets);
     widget.userData.addListener(_syncWidgets);

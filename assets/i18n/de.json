@@ -708,5 +708,14 @@
  "Verses close to your question": "Verse nah an deiner Frage",
  "Nothing on this device answers that yet. Name a passage or a person, or ask again when you are online.": "Auf diesem Gerät beantwortet das noch nichts. Nenne einen Bibeltext oder eine Person, oder frag noch einmal, wenn du online bist.",
  "Siege lite: found on this device in the Bible and its study notes, without a connection. Ask again when you are online for a full answer.": "Siege lite: auf diesem Gerät in der Bibel und ihren Studiennotizen gefunden, ohne Verbindung. Frag online noch einmal für eine vollständige Antwort.",
- "Siege lite, offline": "Siege lite, offline"
+ "Siege lite, offline": "Siege lite, offline",
+ "Siege offline, on this phone": "Siege offline, auf diesem Handy",
+ "Offline Siege": "Siege offline",
+ "Downloaded. With no connection, Siege writes its answers on this phone, from the verses and notes it finds here.": "Heruntergeladen. Ohne Verbindung schreibt Siege seine Antworten auf diesem Handy, aus den Versen und Notizen, die es hier findet.",
+ "An optional download of about 1.1 GB, best over Wi-Fi. With no connection, Siege then writes its answers on this phone instead of only listing verses. Answers are shorter and simpler than online.": "Ein optionaler Download von etwa 1,1 GB, am besten über WLAN. Ohne Verbindung schreibt Siege dann seine Antworten auf diesem Handy, statt nur Verse aufzulisten. Die Antworten sind kürzer und einfacher als online.",
+ "{n}% downloaded": "{n}% heruntergeladen",
+ "Pause": "Pausieren",
+ "Remove and free 1.1 GB": "Entfernen und 1,1 GB freigeben",
+ "The download stopped. Try again: it carries on from where it was.": "Der Download wurde unterbrochen. Versuch es noch einmal: er macht dort weiter, wo er war.",
+ "Download offline Siege": "Siege offline herunterladen"
 }

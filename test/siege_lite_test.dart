@@ -1,3 +1,4 @@
+import 'package:b4l_study_bible/siege/offline_siege.dart';
 import 'package:b4l_study_bible/siege/siege_lite.dart';
 import 'package:flutter_test/flutter_test.dart';
 
@@ -18,5 +19,12 @@ void main() {
     expect(personIn('tell me about adam and eve', people), 'Adam and Eve');
     expect(personIn('What is grace?', people), isNull);
     expect(personIn('Aaronic priesthood', people), isNull);
+  });
+
+  test('offline Siege is told what was found and how to name verses', () {
+    final prompt = offlinePrompt('[[JHN.3.16]] "For God so loved the world"');
+    expect(prompt, contains('[[JHN.3.16]] "For God so loved'));
+    expect(prompt, contains('an AI trained on the Bible'));
+    expect(offlineSiegeUrl, endsWith('.gguf'));
   });
 }
