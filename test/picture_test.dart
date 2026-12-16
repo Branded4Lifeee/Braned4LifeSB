@@ -11,6 +11,7 @@ import 'package:b4l_study_bible/settings.dart';
 import 'package:b4l_study_bible/settings_scope.dart';
 import 'package:b4l_study_bible/study/mark_bar.dart';
 import 'package:b4l_study_bible/study/picture_palette.dart';
+import 'package:b4l_study_bible/study/art_studio.dart';
 import 'package:b4l_study_bible/study/verse_picture.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqlite3/sqlite3.dart';
@@ -245,7 +246,12 @@ void main() {
         ),
       ),
     );
-    await tester.tap(find.byTooltip('Share as a picture'));
+    await tester.tap(find.byTooltip('Verse art'));
+    await tester.pumpAndSettle();
+    // The studio opens first; the card with the original is a tap away.
+    final studio = tester.widget<ArtStudioScreen>(find.byType(ArtStudioScreen));
+    expect(studio.verse, 'For God so loved');
+    await tester.tap(find.byTooltip('Card with the original language'));
     await tester.pump();
     await tester.pump(const Duration(milliseconds: 500));
     await until(tester, drawn);

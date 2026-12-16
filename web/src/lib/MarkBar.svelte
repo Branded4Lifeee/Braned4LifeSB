@@ -1,6 +1,5 @@
 <script lang="ts">
   import { t } from './i18n/index.svelte';
-  import { settings } from './settings.svelte';
   // Highlight, bookmark, note and learn one verse. Every change is saved at
   // once; a note is saved a moment after typing stops, and on leaving.
   import { onDestroy } from 'svelte';
@@ -113,14 +112,17 @@
     } catch {}
   }
 
+  // The verse art studio, loaded only when it is first opened.
+  let studio: typeof import('./art/ArtStudio.svelte').default | null = $state(null);
+  let studioOpen = $state(false);
   let drawing = $state(false);
   async function picture() {
     drawing = true;
     try {
-      const { versePicture, sharePicture } = await import('./picture');
-      await sharePicture(await versePicture(text, title, settings.theme), title.replace(/\W+/g, '-').toLowerCase());
+      studio ??= (await import('./art/ArtStudio.svelte')).default;
+      studioOpen = true;
     } catch (e) {
-      console.error('picture', e);
+      console.error('studio', e);
     }
     drawing = false;
   }
@@ -176,7 +178,7 @@
       <button class="tool" class:on={panel === 'list'} aria-expanded={panel === 'list'} onclick={openLists}>{t('List')}</button>
       <button class="tool" class:on={panel === 'reflect'} aria-expanded={panel === 'reflect'} onclick={() => (panel = panel === 'reflect' ? null : 'reflect')}>{t('Reflect')}</button>
       {#if canShare}<button class="tool" onclick={copy}>{copied ? t('Copied') : t('Copy')}</button>{/if}
-      <button class="tool" disabled={drawing} onclick={picture}>{drawing ? t('Drawing…') : t('Picture')}</button>
+      <button class="tool" disabled={drawing} onclick={picture}>{drawing ? t('Drawing…') : t('Verse art')}</button>
     </div>
     {#if panel === 'list'}
       <div class="panel">
@@ -220,6 +222,11 @@
     {/if}
   {/if}
 </section>
+
+{#if studio && studioOpen}
+  {@const Studio = studio}
+  <Studio verse={text} reference={title} onclose={() => (studioOpen = false)} />
+{/if}
 
 <style>
   .panel { display: grid; gap: var(--space-2); margin-top: var(--space-3); max-height: 40vh; overflow-y: auto; }

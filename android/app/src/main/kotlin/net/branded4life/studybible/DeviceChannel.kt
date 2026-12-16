@@ -57,6 +57,13 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
                     .setType("*/*")
                 ask(pick, OPEN, result)
             }
+            "openPhoto" -> {
+                // A photo for the verse art studio, as its bytes.
+                val pick = Intent(Intent.ACTION_OPEN_DOCUMENT)
+                    .addCategory(Intent.CATEGORY_OPENABLE)
+                    .setType("image/*")
+                ask(pick, PHOTO, result)
+            }
             "canLock" -> result.success(lock.possible())
             "unlock" -> lock.ask(
                 call.argument<String>("title") ?: "",
@@ -149,7 +156,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
     /** Returns false if the result is someone else's. */
     fun onActivityResult(code: Int, resultCode: Int, data: Intent?): Boolean {
         if (lock.onActivityResult(code, resultCode)) return true
-        if (code != SAVE && code != OPEN) return false
+        if (code != SAVE && code != OPEN && code != PHOTO) return false
         val result = waiting ?: return true
         val text = toWrite
         waiting = null
@@ -162,7 +169,11 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
         // A file kept online can be slow; stay off the main thread.
         thread {
             try {
-                val answer: Any = if (code == SAVE) write(uri, text ?: "") else read(uri)
+                val answer: Any = when (code) {
+                    SAVE -> write(uri, text ?: "")
+                    PHOTO -> bytesOf(uri)
+                    else -> read(uri)
+                }
                 activity.runOnUiThread { result.success(answer) }
             } catch (error: Exception) {
                 activity.runOnUiThread { result.error("file", error.message, null) }
@@ -176,6 +187,22 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
             ?: throw IOException("Could not open the file")
         stream.use { it.write(text.toByteArray(Charsets.UTF_8)) }
         return true
+    }
+
+    private fun bytesOf(uri: Uri): ByteArray {
+        val stream = activity.contentResolver.openInputStream(uri)
+            ?: throw IOException("Could not open the photo")
+        val bytes = ByteArrayOutputStream()
+        stream.use {
+            val chunk = ByteArray(64 * 1024)
+            while (true) {
+                val count = it.read(chunk)
+                if (count < 0) break
+                bytes.write(chunk, 0, count)
+                if (bytes.size() > LARGEST_PHOTO) throw IOException("Too large a photo")
+            }
+        }
+        return bytes.toByteArray()
     }
 
     private fun read(uri: Uri): String {
@@ -236,6 +263,8 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
     private companion object {
         const val SAVE = 4101
         const val OPEN = 4102
+        const val PHOTO = 4103
+        const val LARGEST_PHOTO = 30 * 1024 * 1024
         const val NOTIFY = 4103
         const val LARGEST = 5 * 1024 * 1024
     }

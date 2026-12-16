@@ -6,6 +6,7 @@ import '../data/user_data.dart';
 import '../device/device.dart';
 import '../lists/lists_screen.dart';
 import '../siege/siege_screen.dart';
+import 'art_studio.dart';
 import 'verse_picture.dart';
 import '../i18n/i18n.dart';
 
@@ -200,18 +201,29 @@ class MarkBar extends StatelessWidget {
                 ),
               if (device != null)
                 IconButton(
-                  tooltip: t('Share as a picture'),
+                  tooltip: t('Verse art'),
                   icon: const Icon(Icons.image_outlined),
                   onPressed: () {
                     final [verse, reference] = quote.split('\n— ');
-                    Navigator.of(context).push(
+                    final navigator = Navigator.of(context);
+                    navigator.push(
                       MaterialPageRoute<void>(
-                        builder: (_) => VersePictureScreen(
+                        fullscreenDialog: true,
+                        builder: (_) => ArtStudioScreen(
                           verse: verse,
                           reference: reference,
-                          original: original,
-                          language: language,
                           device: device,
+                          onCard: () => navigator.push(
+                            MaterialPageRoute<void>(
+                              builder: (_) => VersePictureScreen(
+                                verse: verse,
+                                reference: reference,
+                                original: original,
+                                language: language,
+                                device: device,
+                              ),
+                            ),
+                          ),
                         ),
                       ),
                     );

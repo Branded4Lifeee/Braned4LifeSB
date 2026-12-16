@@ -33,6 +33,10 @@ class Device {
       await channel.invokeMethod<bool>('save', {'name': name, 'text': text}) ??
       false;
 
+  /// Asks for a photo and returns its bytes, or null if the reader backed out.
+  Future<Uint8List?> openPhoto() =>
+      channel.invokeMethod<Uint8List>('openPhoto');
+
   /// Asks for a file and returns its text, or null if the reader backed out.
   Future<String?> openFile() => channel.invokeMethod<String>('open');
 
