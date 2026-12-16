@@ -63,6 +63,7 @@ export const PAGES: Page[] = [
   { view: 'settings', title: msg('Settings'), part: 'you', also: 'account preferences options sync' },
   { view: 'studies', title: msg('Your studies'), part: 'you' },
   { view: 'sermons', title: msg('Sermon notes'), part: 'you', also: 'preach' },
+  { view: 'church', title: msg('Church mode'), part: 'you', also: 'order of service projector worship songs' },
   { view: 'notebook', title: msg('Your notes as a book'), part: 'you', also: 'print export' },
   { view: 'recap', title: msg('Your year'), part: 'you', also: 'stats summary' },
   { view: 'about', title: msg('Sources and credits'), part: 'you', also: 'about licenses' },

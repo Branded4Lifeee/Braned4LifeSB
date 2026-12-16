@@ -54,7 +54,7 @@
     openMemory?: () => void;
     openPaths?: () => void;
     openPlans?: () => void;
-    openView?: (v: 'mine' | 'settings' | 'journal' | 'sermons' | 'studies' | 'recap' | 'notebook' | 'about' | 'privacy' | 'terms') => void;
+    openView?: (v: 'mine' | 'settings' | 'journal' | 'sermons' | 'church' | 'studies' | 'recap' | 'notebook' | 'about' | 'privacy' | 'terms') => void;
     /** Yours shows what you have made; Settings holds saving, backups, sync and the rest. */
     part?: 'yours' | 'settings';
     /** A page inside Settings: 'account'. */
@@ -543,6 +543,7 @@
       <nav class="more" aria-label={t('Prayer')}>
         <button onclick={() => openView('journal')}><strong>{t('Prayer journal')}</strong><span>{t('What you pray for, with verses and answered days')}</span></button>
         <button onclick={() => openView('sermons')}><strong>{t('Sermon notes')}</strong><span>{t('Notes for a sermon or study, with verses opened out')}</span></button>
+        <button onclick={() => openView('church')}><strong>{t('Church mode')}</strong><span>{t('Plan the order of service, put it on the projector and share it with the church')}</span></button>
       </nav>
     {:else if tab === 'studies' && openView}
       <nav class="more" aria-label={t('Studies')}>

@@ -26,7 +26,7 @@ export interface Env {
 
 // list, notes and plan bodies are the study file of web/src/lib/user/share.ts
 // (book codes), the same as the app's lib/data/study_share.dart.
-export const KINDS = ['study', 'plan', 'verse', 'pack', 'sermon', 'friend', 'list', 'notes'] as const;
+export const KINDS = ['study', 'plan', 'verse', 'pack', 'sermon', 'friend', 'list', 'notes', 'service'] as const;
 export type Kind = (typeof KINDS)[number];
 export const SHARE_ID = /^[a-z0-9]{10}$/;
 /** A study of 5,000 noted verses fits; anything larger is not a share. */
@@ -80,6 +80,19 @@ export function checkedShare(raw: unknown): { kind: Kind; title: string; body: u
     const b = body as Record<string, unknown>;
     if (typeof b.text !== 'string' || !b.text.trim() || b.text.length > MAX_SERMON || typeof b.date !== 'string' || b.date.length > 20) return 'Sermon notes need their text.';
     return { kind: 'sermon', title: title.trim(), body: { date: b.date, text: b.text } };
+  }
+  if (kind === 'service') {
+    // An order of service (web/src/lib/church.ts, lib/church/service.dart): its date and parts.
+    const b = body as Record<string, unknown>;
+    const parts = new Set(['song', 'reading', 'prayer', 'sermon', 'notice']);
+    if (typeof b.date !== 'string' || b.date.length > 20 || !Array.isArray(b.items) || !b.items.length || b.items.length > 60) return 'An order of service needs its parts.';
+    const items = [];
+    for (const raw of b.items) {
+      const i = (raw ?? {}) as Record<string, unknown>;
+      if (!parts.has(i.kind as string) || typeof i.title !== 'string' || i.title.length > 200 || typeof i.text !== 'string' || i.text.length > 4000) return 'An order of service needs its parts.';
+      items.push({ kind: i.kind, title: i.title, text: i.text });
+    }
+    return { kind: 'service', title: title.trim(), body: { date: b.date, items } };
   }
   return { kind: kind as Kind, title: title.trim(), body };
 }
@@ -163,6 +176,7 @@ const WHAT: Record<Kind, string> = {
   friend: 'Read the Bible with me',
   list: 'A reading list',
   notes: 'Notes and highlights',
+  service: 'Order of service',
 };
 
 /**
