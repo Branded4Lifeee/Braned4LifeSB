@@ -11,6 +11,9 @@ import 'data/study_share.dart';
 import 'data/user_data.dart';
 import 'device/device.dart';
 import 'library/bookshelf_screen.dart';
+import 'i18n/i18n.dart';
+import 'plans/group_chat.dart';
+import 'plans/group_chat_screen.dart';
 import 'plans/group_plans.dart';
 import 'plans/plan_builder.dart';
 import 'settings.dart';
@@ -429,6 +432,10 @@ class _PlanScreenState extends State<_PlanScreen> {
   /// The group this plan is shared with, and who finished the group's day.
   GroupPlan? group;
   Finished? finished;
+
+  /// The group chat's unread count and newest line, once looked at.
+  int unread = 0;
+  String latest = '';
   int? finishedDay;
 
   @override
@@ -447,7 +454,41 @@ class _PlanScreenState extends State<_PlanScreen> {
     } on Object {
       // Offline: the plan works without it.
     }
+    unawaited(_peekChat(id));
     await _loadFinished();
+  }
+
+  Future<void> _peekChat(String id) async {
+    try {
+      final got = await SiteChat(settings).messages(id);
+      if (!mounted) return;
+      final seen = settings.chatSeen(id);
+      setState(() {
+        unread = got.where((m) => m.n > seen && !m.mine).length;
+        latest = got.isEmpty
+            ? ''
+            : '${got.last.mine ? t('You') : got.last.name}: ${got.last.text}';
+      });
+    } on Object {
+      // Offline: the chat says so when opened.
+    }
+  }
+
+  Future<void> _openChat(String id) async {
+    final today = group?.dayOn(DateTime.now());
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) => GroupChatScreen(
+          settings: settings,
+          group: id,
+          title: group?.title ?? plan.title,
+          day: today != null && today >= 0 && today < plan.days ? today : null,
+        ),
+      ),
+    );
+    if (!mounted) return;
+    setState(() => unread = 0);
+    unawaited(_peekChat(id));
   }
 
   /// The day whose finishers are shown: the group's day, while it lasts.
@@ -768,6 +809,25 @@ class _PlanScreenState extends State<_PlanScreen> {
             ),
           ),
         ],
+        ListTile(
+          leading: Icon(Icons.forum_outlined, color: scheme.primary),
+          title: Text(t('Group chat')),
+          subtitle: Text(
+            latest.isEmpty
+                ? t('Talk about the reading and pray for each other')
+                : latest,
+            maxLines: 1,
+            overflow: TextOverflow.ellipsis,
+          ),
+          trailing: unread > 0
+              ? Badge.count(
+                  count: unread,
+                  backgroundColor: scheme.primary,
+                  textColor: scheme.onPrimary,
+                )
+              : const Icon(Icons.chevron_right),
+          onTap: () => _openChat(id),
+        ),
         ListTile(
           leading: const Icon(Icons.badge_outlined),
           title: Text(

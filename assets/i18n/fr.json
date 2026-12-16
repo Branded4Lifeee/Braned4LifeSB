@@ -851,5 +851,22 @@
  "Show more": "Afficher plus",
  "Reported": "Signalée",
  "1 follower": "1 personne la suit",
- "{n} followers": "{n} personnes la suivent"
+ "{n} followers": "{n} personnes la suivent",
+ "Could not reach the group. Check the connection and try again.": "Impossible de joindre le groupe. Vérifiez la connexion et réessayez.",
+ "Could not save the name. Check the connection and try again.": "Impossible d’enregistrer le nom. Vérifiez la connexion et réessayez.",
+ "Take this message back? The group will not see it any more.": "Retirer ce message ? Le groupe ne le verra plus.",
+ "Take back": "Retirer",
+ "Group chat": "Discussion du groupe",
+ "Day {n}": "Jour {n}",
+ "Ask the group to pray": "Demander au groupe de prier",
+ "What should the group pray for?": "Pour quoi le groupe doit-il prier ?",
+ "Write to the group": "Écrire au groupe",
+ "Your first name shows beside your messages and the days you finish.": "Votre prénom apparaît à côté de vos messages et des jours que vous terminez.",
+ "First name": "Prénom",
+ "Join the chat": "Rejoindre la discussion",
+ "Say what struck you in today’s reading, or ask the group to pray.": "Dites ce qui vous a frappé dans la lecture du jour, ou demandez au groupe de prier.",
+ "Prayer request": "Demande de prière",
+ "Praying": "Je prie",
+ "I’m praying": "Je prie pour cela",
+ "Talk about the reading and pray for each other": "Parlez de la lecture et priez les uns pour les autres"
 }

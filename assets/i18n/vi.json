@@ -851,5 +851,22 @@
  "Show more": "Xem thêm",
  "Reported": "Đã báo cáo",
  "1 follower": "1 người theo",
- "{n} followers": "{n} người theo"
+ "{n} followers": "{n} người theo",
+ "Could not reach the group. Check the connection and try again.": "Không kết nối được với nhóm. Hãy kiểm tra kết nối rồi thử lại.",
+ "Could not save the name. Check the connection and try again.": "Không thể lưu tên. Hãy kiểm tra kết nối và thử lại.",
+ "Take this message back? The group will not see it any more.": "Thu hồi tin nhắn này? Nhóm sẽ không thấy nó nữa.",
+ "Take back": "Thu hồi",
+ "Group chat": "Trò chuyện nhóm",
+ "Day {n}": "Ngày {n}",
+ "Ask the group to pray": "Xin nhóm cầu nguyện",
+ "What should the group pray for?": "Nhóm nên cầu nguyện cho điều gì?",
+ "Write to the group": "Viết cho nhóm",
+ "Your first name shows beside your messages and the days you finish.": "Tên của bạn hiện bên cạnh tin nhắn và những ngày bạn đọc xong.",
+ "First name": "Tên",
+ "Join the chat": "Vào trò chuyện",
+ "Say what struck you in today’s reading, or ask the group to pray.": "Chia sẻ điều chạm đến bạn trong bài đọc hôm nay, hoặc xin nhóm cầu nguyện.",
+ "Prayer request": "Xin cầu nguyện",
+ "Praying": "Đang cầu nguyện",
+ "I’m praying": "Tôi cầu nguyện",
+ "Talk about the reading and pray for each other": "Cùng bàn về bài đọc và cầu nguyện cho nhau"
 }

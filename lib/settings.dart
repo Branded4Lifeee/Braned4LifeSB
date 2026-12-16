@@ -298,6 +298,11 @@ class Settings extends ChangeNotifier {
   void setGroupName(String id, String name) =>
       _save(_store.setString('groupName.$id', name));
 
+  /// The newest message this phone has seen in a group's chat.
+  int chatSeen(String id) => _store.getInt('chatSeen.$id') ?? 0;
+
+  void setChatSeen(String id, int n) => _save(_store.setInt('chatSeen.$id', n));
+
   /// A random code for this device, sent with a day ticked in a group plan. It
   /// names no one: it only stops one person being counted twice.
   String get groupToken {
