@@ -14,6 +14,7 @@
 </script>
 
 <script lang="ts">
+  import { calm } from './motion';
   import { t } from './i18n/index.svelte';
   // The year as a story: full-screen cards one after another, each with its
   // own light, numbers that count up, and a share picture at the end.
@@ -31,7 +32,7 @@
   let shown = $state(0);
   let raf = 0;
   let sharing = $state(false);
-  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const still = calm();
 
   const slide = $derived(slides[at]);
 

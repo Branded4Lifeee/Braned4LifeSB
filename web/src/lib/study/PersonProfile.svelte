@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { calm } from '../motion';
   // A person's profile (lib/study/person_profile.dart): who they were in a
   // line, the books they appear in lit on a strip of all sixty-six, the
   // passages to read, the family trees that name them, and the whole article.
@@ -44,7 +45,7 @@
   let shownMoments = $state(0);
   $effect(() => {
     const [nb, nm] = [p.books.length, p.moments.length];
-    if (matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    if (calm()) {
       shownBooks = nb;
       shownMoments = nm;
       return;

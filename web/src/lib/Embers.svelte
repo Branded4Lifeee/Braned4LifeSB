@@ -63,7 +63,7 @@
     const loop = (now: number) => {
       // Thirty frames a second is plenty for drifting sparks and halves the cost.
       if (now - last < 30) {
-        frame = document.hidden || reduce.matches ? 0 : requestAnimationFrame(loop);
+        frame = document.hidden || (reduce.matches || document.documentElement.dataset.calm === '1') ? 0 : requestAnimationFrame(loop);
         return;
       }
       const dt = Math.min(0.05, (now - last) / 1000);
@@ -87,14 +87,14 @@
         ctx.drawImage(sprite, x - size / 2, p.y - size / 2, size, size);
       }
       ctx.globalAlpha = 1;
-      frame = document.hidden || reduce.matches ? 0 : requestAnimationFrame(loop);
+      frame = document.hidden || (reduce.matches || document.documentElement.dataset.calm === '1') ? 0 : requestAnimationFrame(loop);
     };
     const wake = () => {
-      if (!frame && !document.hidden && !reduce.matches) {
+      if (!frame && !document.hidden && !(reduce.matches || document.documentElement.dataset.calm === '1')) {
         last = performance.now();
         frame = requestAnimationFrame(loop);
       }
-      if (reduce.matches) ctx.clearRect(0, 0, w, h);
+      if ((reduce.matches || document.documentElement.dataset.calm === '1')) ctx.clearRect(0, 0, w, h);
     };
     const onResize = () => {
       resize();

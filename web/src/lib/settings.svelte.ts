@@ -29,6 +29,14 @@ interface Stored {
   /** Who reads aloud (lib/voice/voices.dart ids), and how fast. */
   voice: string;
   speed: number;
+  /** Accessibility: easier reading for dyslexia (clear letters, more space), everywhere. */
+  easy: boolean;
+  /** Accessibility: no moving light, sparks or animation. */
+  calm: boolean;
+  /** Accessibility: larger text and buttons everywhere. */
+  big: boolean;
+  /** Accessibility: stronger contrast for text and edges. */
+  contrast: boolean;
 }
 
 const KEY = 'b4l.settings';
@@ -52,7 +60,20 @@ const defaults: Stored = {
   prayerTraditional: false,
   voice: 'phone',
   speed: 1,
+  easy: false,
+  calm: false,
+  big: false,
+  contrast: false,
 };
+
+/** Puts the accessibility choices on <html>, where app.css reads them. */
+export function applyAccess(s: Pick<Stored, 'easy' | 'calm' | 'big' | 'contrast'>) {
+  const d = document.documentElement.dataset;
+  for (const k of ['easy', 'calm', 'big', 'contrast'] as const) {
+    if (s[k]) d[k] = '1';
+    else delete d[k];
+  }
+}
 
 function read(): Stored {
   try {
@@ -73,6 +94,7 @@ export function persistSettings() {
   $effect.root(() => {
     $effect(() => {
       const snapshot = JSON.stringify(settings);
+      applyAccess(settings);
       try {
         localStorage.setItem(KEY, snapshot);
         localStorage.setItem('b4l.theme', settings.theme);

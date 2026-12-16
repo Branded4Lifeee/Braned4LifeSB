@@ -1371,5 +1371,19 @@
  "Small group guide": "Leitfaden für Kleingruppen",
  "Questions to lead a group": "Fragen, um eine Gruppe zu leiten",
  "Who is in the group": "Wer in der Gruppe ist",
- "Write the group guide": "Gruppenleitfaden schreiben"
+ "Write the group guide": "Gruppenleitfaden schreiben",
+ "Accessibility": "Barrierefreiheit",
+ "For dyslexia, low vision and screen readers. Each one works on its own; turn on what helps.": "Für Legasthenie, Sehschwäche und Screenreader. Jede Option wirkt für sich; schalte ein, was hilft.",
+ "Accessibility mode": "Barrierefreier Modus",
+ "Everything below is on": "Alles unten ist eingeschaltet",
+ "Turn everything below on at once": "Alles unten auf einmal einschalten",
+ "Easier reading": "Leichter lesen",
+ "Clear letters with more space between letters, words and lines, everywhere. Helps with dyslexia.": "Klare Buchstaben mit mehr Abstand zwischen Buchstaben, Wörtern und Zeilen, überall. Hilft bei Legasthenie.",
+ "Larger text and buttons": "Größere Schrift und Schaltflächen",
+ "Everything a size up, and every button big enough to tap easily.": "Alles eine Stufe größer, und jede Schaltfläche groß genug zum leichten Tippen.",
+ "Stronger contrast": "Stärkerer Kontrast",
+ "Quiet grey text and edges made clearer, and a bold outline on whatever has focus.": "Blasser grauer Text und Ränder werden deutlicher, und was den Fokus hat, bekommt einen kräftigen Rahmen.",
+ "Calm motion": "Ruhige Bewegung",
+ "No moving light, sparks or animation.": "Kein bewegtes Licht, keine Funken, keine Animation.",
+ "With a screen reader: every page starts with a skip link, each change of page is announced, and verses can be read aloud with Listen.": "Mit Screenreader: Jede Seite beginnt mit einem Sprunglink, jeder Seitenwechsel wird angesagt, und Verse lassen sich mit Anhören vorlesen."
 }

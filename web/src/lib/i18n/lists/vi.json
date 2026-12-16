@@ -1371,5 +1371,19 @@
  "Small group guide": "Hướng dẫn nhóm nhỏ",
  "Questions to lead a group": "Câu hỏi để dẫn dắt nhóm",
  "Who is in the group": "Nhóm gồm những ai",
- "Write the group guide": "Viết hướng dẫn nhóm"
+ "Write the group guide": "Viết hướng dẫn nhóm",
+ "Accessibility": "Trợ năng",
+ "For dyslexia, low vision and screen readers. Each one works on its own; turn on what helps.": "Dành cho chứng khó đọc, thị lực kém và trình đọc màn hình. Mỗi tùy chọn hoạt động riêng; hãy bật những gì giúp bạn.",
+ "Accessibility mode": "Chế độ trợ năng",
+ "Everything below is on": "Mọi mục bên dưới đang bật",
+ "Turn everything below on at once": "Bật tất cả các mục bên dưới cùng lúc",
+ "Easier reading": "Đọc dễ hơn",
+ "Clear letters with more space between letters, words and lines, everywhere. Helps with dyslexia.": "Chữ rõ ràng, giãn cách hơn giữa các chữ, từ và dòng ở mọi nơi. Giúp người khó đọc.",
+ "Larger text and buttons": "Chữ và nút lớn hơn",
+ "Everything a size up, and every button big enough to tap easily.": "Mọi thứ lớn hơn một cỡ, và nút nào cũng đủ lớn để chạm dễ dàng.",
+ "Stronger contrast": "Tương phản mạnh hơn",
+ "Quiet grey text and edges made clearer, and a bold outline on whatever has focus.": "Chữ xám nhạt và đường viền rõ hơn, và mục đang được chọn có viền đậm.",
+ "Calm motion": "Chuyển động nhẹ nhàng",
+ "No moving light, sparks or animation.": "Không có ánh sáng chuyển động, tia lửa hay hoạt ảnh.",
+ "With a screen reader: every page starts with a skip link, each change of page is announced, and verses can be read aloud with Listen.": "Với trình đọc màn hình: mỗi trang bắt đầu bằng liên kết bỏ qua, mỗi lần đổi trang đều được thông báo, và có thể nghe đọc câu Kinh Thánh bằng Nghe."
 }

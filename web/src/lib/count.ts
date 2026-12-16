@@ -2,10 +2,11 @@
 // new look. It only changes the digits of the text Svelte already drew, so
 // later updates still land, and it does nothing for anyone who asks for less motion.
 import { newLook } from './preview';
+import { calm } from './motion';
 
 export function countUp(node: HTMLElement) {
   const text = node.firstChild;
-  if (!newLook || !(text instanceof Text) || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  if (!newLook || !(text instanceof Text) || calm()) return;
   const to = Number(text.data);
   if (!Number.isFinite(to) || to <= 0) return;
   const start = performance.now();

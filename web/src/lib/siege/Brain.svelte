@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { calm } from '../motion';
   // Siege's brain over the conversation: its parts light in the colour of what
   // Siege is doing. Drawn with WebGL (brainGL.ts); it stops drawing while the
   // tab is hidden or the brain is off screen, and stands still for people who
@@ -28,7 +29,7 @@
 
   onMount(() => {
     if (!canvas) return;
-    const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const still = calm();
     try {
       renderer = new BrainRenderer(canvas, guessQuality(), still);
     } catch {

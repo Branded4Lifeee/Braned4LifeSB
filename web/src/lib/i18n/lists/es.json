@@ -1371,5 +1371,19 @@
  "Small group guide": "Guía para grupo pequeño",
  "Questions to lead a group": "Preguntas para guiar un grupo",
  "Who is in the group": "Quiénes forman el grupo",
- "Write the group guide": "Escribir la guía del grupo"
+ "Write the group guide": "Escribir la guía del grupo",
+ "Accessibility": "Accesibilidad",
+ "For dyslexia, low vision and screen readers. Each one works on its own; turn on what helps.": "Para dislexia, baja visión y lectores de pantalla. Cada opción funciona por separado; activa lo que te ayude.",
+ "Accessibility mode": "Modo de accesibilidad",
+ "Everything below is on": "Todo lo de abajo está activado",
+ "Turn everything below on at once": "Activa todo lo de abajo a la vez",
+ "Easier reading": "Lectura más fácil",
+ "Clear letters with more space between letters, words and lines, everywhere. Helps with dyslexia.": "Letras claras con más espacio entre letras, palabras y líneas, en todas partes. Ayuda con la dislexia.",
+ "Larger text and buttons": "Texto y botones más grandes",
+ "Everything a size up, and every button big enough to tap easily.": "Todo una talla más grande, y cada botón lo bastante grande para tocarlo con facilidad.",
+ "Stronger contrast": "Más contraste",
+ "Quiet grey text and edges made clearer, and a bold outline on whatever has focus.": "El texto gris tenue y los bordes se ven más claros, y lo que tiene el foco lleva un contorno marcado.",
+ "Calm motion": "Movimiento tranquilo",
+ "No moving light, sparks or animation.": "Sin luces en movimiento, chispas ni animaciones.",
+ "With a screen reader: every page starts with a skip link, each change of page is announced, and verses can be read aloud with Listen.": "Con un lector de pantalla: cada página empieza con un enlace para saltar, cada cambio de página se anuncia y los versículos se pueden escuchar con Escuchar."
 }

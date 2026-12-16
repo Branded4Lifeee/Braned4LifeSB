@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { calm } from './motion';
   import { t, locale } from './i18n/index.svelte';
   // Days in a row with reading, as lib/today/streak_card.dart: a flame that is
   // lit once today's reading is done, the count rising to its number, and the
@@ -14,7 +15,7 @@
   function countTo(n: number) {
     cancelAnimationFrame(raf);
     const from = shown;
-    if (from === n || matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    if (from === n || calm()) {
       shown = n;
       return;
     }

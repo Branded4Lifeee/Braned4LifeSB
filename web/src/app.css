@@ -188,3 +188,24 @@ html[data-look='new'] .pg nav > .row:last-child { border-bottom: none; }
 @media (min-width: 1200px) {
   html[data-desk] .chapter { margin-right: 520px; margin-left: auto; max-width: calc(100vw - 560px); }
 }
+
+/* Accessibility (Settings, Accessibility; settings.svelte.ts applyAccess). */
+/* Easier reading: clear letters everywhere, more room between letters, words and lines, no slanted text. */
+html[data-easy] { --reading-font: 'Atkinson Hyperlegible', system-ui, sans-serif !important; --heading-font: 'Atkinson Hyperlegible', system-ui, sans-serif !important; }
+html[data-easy] body { letter-spacing: 0.035em; word-spacing: 0.14em; line-height: 1.75; }
+html[data-easy] :is(p, li, dd, blockquote) { line-height: 1.8; text-align: left; hyphens: none; max-width: 68ch; }
+html[data-easy] :is(em, i, cite) { font-style: normal; font-weight: 600; }
+/* Calm motion: nothing slides, fades, pulses or drifts. */
+html[data-calm] { --dur-1: 0ms; --dur-2: 0ms; --dur-quick: 0ms; --dur-calm: 0ms; scroll-behavior: auto; }
+html[data-calm] *, html[data-calm] *::before, html[data-calm] *::after {
+  animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; animation-delay: 0ms !important;
+  transition-duration: 0.01ms !important; transition-delay: 0ms !important; scroll-behavior: auto !important;
+}
+html[data-calm]::view-transition-group(*), html[data-calm]::view-transition-old(*), html[data-calm]::view-transition-new(*) { animation: none !important; }
+/* Larger text and buttons: everything scales up, and every control is at least 48px. */
+html[data-big] { font-size: 118%; }
+html[data-big] :is(button, [role='button'], a.row, select, input:not([type='checkbox']):not([type='radio']):not([type='range'])) { min-height: 48px; }
+/* Stronger contrast: quiet text and edges are made clearer, focus is always visible. */
+html[data-contrast] { --muted: color-mix(in srgb, var(--text) 86%, var(--base)) !important; --line: color-mix(in srgb, var(--text) 45%, transparent) !important; }
+html[data-contrast] :focus-visible { outline: 3px solid var(--accent) !important; outline-offset: 3px !important; }
+html[data-contrast] :is(input, textarea, select) { border-color: color-mix(in srgb, var(--text) 60%, transparent) !important; }

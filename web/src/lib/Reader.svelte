@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { calm } from './motion';
   import { siege, openSiege } from './siege/siege.svelte';
   import { t as tr } from './i18n/index.svelte';
   import { flushSync } from 'svelte';
@@ -48,7 +49,7 @@
     const el = document.querySelectorAll<HTMLElement>('.verse')[i];
     if (!el) return;
     const r = el.getBoundingClientRect();
-    if (r.top < 80 || r.bottom > innerHeight - 180) el.scrollIntoView({ block: 'center', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
+    if (r.top < 80 || r.bottom > innerHeight - 180) el.scrollIntoView({ block: 'center', behavior: calm() ? 'instant' : 'smooth' });
   });
   // Copying words from the chapter adds where they come from.
   $effect(() => {
@@ -244,7 +245,7 @@
           if (want.verse) bringIntoView(want.verse);
         };
         const moving = shown && (shown.book !== want.book || shown.chapter !== want.chapter);
-        if (moving && document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        if (moving && document.startViewTransition && !calm()) {
           document.startViewTransition(() => flushSync(swap));
         } else swap();
         // Have the neighbours ready.
@@ -357,9 +358,9 @@
 
 <div
   class="chapter"
-  class:airy={settings.airy}
+  class:airy={(settings.airy || settings.easy)}
   class:dragging
-  style="--dx: {dx}px; --size: {settings.textSize}px; --spacing: {settings.lineSpacing}; --reading: {settings.font === 'clear'
+  style="--dx: {dx}px; --size: {settings.textSize}px; --spacing: {settings.lineSpacing}; --reading: {(settings.font === 'clear' || settings.easy)
     ? "'Atkinson Hyperlegible', system-ui, sans-serif"
     : "'Spectral', Georgia, serif"}"
   onpointerdown={down}

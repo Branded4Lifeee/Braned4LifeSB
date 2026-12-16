@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { calm } from './lib/motion';
   import Aurora from './lib/Aurora.svelte';
   import Reader from './lib/Reader.svelte';
   import BookSheet from './lib/BookSheet.svelte';
@@ -85,7 +86,7 @@
       scrollTo({ top: 0, behavior: 'instant' });
     };
     document.documentElement.dataset.move = 'pick';
-    if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(swap);
+    if (document.startViewTransition && !calm()) document.startViewTransition(swap);
     else swap();
     history.pushState(null, '', at(key ? `${v}/${encodeURIComponent(key)}` : v));
   }
@@ -121,7 +122,7 @@
       scrollTo({ top: 0, behavior: 'instant' });
     };
     document.documentElement.dataset.move = moveTo(next);
-    if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(swap);
+    if (document.startViewTransition && !calm()) document.startViewTransition(swap);
     else swap();
     if (next !== 'plans') planKey = null;
     if (next !== 'paths') pathRoute = { id: null, step: null };
@@ -143,16 +144,21 @@
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', t.base);
   });
 
+  /** The page now showing, said by screen readers when it changes. */
+  let heard = $state('');
+
   // Keep the address, the title and the saved place in step with the chapter.
   $effect(() => {
     if (!books.length || !book) return;
     if (view !== 'read') {
       document.title = `${tr(TITLES[view])} · Branded 4 Life`;
+      heard = tr(TITLES[view]);
       return;
     }
     const url = href(place, books);
     if (location.pathname !== url) history.replaceState(null, '', url);
     document.title = `${book.name}${book.chapters > 1 ? ' ' + place.chapter : ''} · Branded 4 Life`;
+    heard = `${book.name}${book.chapters > 1 ? ' ' + place.chapter : ''}`;
     settings.place = { book: place.book, chapter: place.chapter };
   });
 
@@ -190,7 +196,7 @@
       scrollTo({ top: 0, behavior: 'instant' });
     };
     document.documentElement.dataset.move = 'pick';
-    if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(swap);
+    if (document.startViewTransition && !calm()) document.startViewTransition(swap);
     else swap();
     history.pushState(null, '', at(id ? `paths/${encodeURIComponent(id)}${step != null ? `/${step + 1}` : ''}` : 'paths'));
   }
@@ -202,7 +208,7 @@
       scrollTo({ top: 0, behavior: 'instant' });
     };
     document.documentElement.dataset.move = 'pick';
-    if (document.startViewTransition && !matchMedia('(prefers-reduced-motion: reduce)').matches) document.startViewTransition(swap);
+    if (document.startViewTransition && !calm()) document.startViewTransition(swap);
     else swap();
     history.pushState(null, '', at(key ? `plans/${encodeURIComponent(key)}` : 'plans'));
   }
@@ -218,7 +224,7 @@
     const to = { x: b.offsetLeft, y: b.offsetTop, w: b.offsetWidth, h: b.offsetHeight };
     // New look: the light moves like a drop of liquid. Its leading edge reaches
     // the new place first, stretching it across both, then the tail follows.
-    if (newLook && !first && ember.ready && to.y === ember.y && to.x !== ember.x && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    if (newLook && !first && ember.ready && to.y === ember.y && to.x !== ember.x && !calm()) {
       const left = Math.min(ember.x, to.x);
       const right = Math.max(ember.x + ember.w, to.x + to.w);
       ember = { ...ember, x: left, w: right - left, on: true };
@@ -238,7 +244,7 @@
   // New look: a ripple of light wherever a finger or pointer presses, and a
   // short buzz on the dock's tabs where the phone allows it.
   $effect(() => {
-    if (!newLook || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!newLook || calm()) return;
     const press = (e: PointerEvent) => {
       // Only on things that can be pressed: a scroll should not flash.
       const target = (e.target as HTMLElement | null)?.closest?.('button, a, [role="option"], [role="tab"], .verse');
@@ -342,6 +348,7 @@
   <button class="tool type" onclick={() => (display = true)} aria-label={tr('Reading display')} aria-haspopup="dialog">Aa</button>
 </header>
 
+<p class="heard" aria-live="polite" aria-atomic="true">{heard}</p>
 <main id="main" tabindex="-1">
   {#if failed}
     <div class="failed" role="alert">
@@ -501,6 +508,7 @@
 {/if}
 
 <style>
+  .heard { position: absolute; width: 1px; height: 1px; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .skip {
     position: fixed;
     top: 8px;

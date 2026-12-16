@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { calm } from './motion';
   // The jump-to-anything menu: a verse, a book, any page, or a quick action,
   // from one field. Opens from the search button, Ctrl+K or ⌘K, / or g.
   // Nothing typed here is saved or sent; only the last few picks are kept, on this device.
@@ -167,7 +168,7 @@
 
   function shut() {
     if (!dialog?.open || closing) return;
-    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const reduce = calm();
     closing = true;
     setTimeout(
       () => {

@@ -3,6 +3,10 @@ import './app.css';
 import App from './App.svelte';
 import { startPwa } from './lib/pwa.svelte';
 import { ready } from './lib/i18n/index.svelte';
+import { settings, applyAccess } from './lib/settings.svelte';
+
+// Accessibility choices go on before the first paint, so nothing flashes or moves.
+applyAccess(settings);
 
 // The server puts the chapter's text in the page for search engines; the app replaces it.
 const target = document.getElementById('app')!;

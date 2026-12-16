@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { calm } from '../motion';
   import { t as tr } from '../i18n/index.svelte';
   // Timeline, as lib/library/timeline_screen.dart: every book in the order it
   // was probably written, with a chart of when the writing happened.
@@ -75,7 +76,7 @@
     const year = Math.round(START + ((e.clientX - box.left) / box.width) * (END - START));
     const wanted = periodOf(year);
     const g = groups.find(([p]) => p >= wanted) ?? groups[groups.length - 1];
-    headings[g[0]]?.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'start' });
+    headings[g[0]]?.scrollIntoView({ behavior: calm() ? 'instant' : 'smooth', block: 'start' });
   }
 
   // The period whose heading is nearest the top lights its bars.

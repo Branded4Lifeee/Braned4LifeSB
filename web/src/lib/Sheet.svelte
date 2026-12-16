@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { calm } from './motion';
   // A sheet that rises from the bottom on phones and sits centred on wide
   // screens. Built on <dialog>, so focus, Escape and the screen reader work.
   import type { Snippet } from 'svelte';
@@ -16,7 +17,7 @@
   // New look: the sheet follows the finger down and goes when flicked or pulled
   // far enough; otherwise it springs back. It also slides away when closed.
   const phone = () => matchMedia('(max-width: 719px)').matches;
-  const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const still = () => calm();
   let drag: { y0: number; dy: number; t: number; v: number; on: boolean } | null = null;
 
   function setDrag(dy: number) {

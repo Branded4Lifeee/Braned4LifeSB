@@ -90,7 +90,7 @@
     // One full cycle every 40 seconds, as in the app.
     const draw = (now: number) => {
       resize();
-      const t = reduce.matches ? 0.18 : ((now - start) / (newLook ? 22000 : 40000)) % 1;
+      const t = (reduce.matches || document.documentElement.dataset.calm === '1') ? 0.18 : ((now - start) / (newLook ? 22000 : 40000)) % 1;
       gl.uniform2f(uSize, canvas.width, canvas.height);
       gl.uniform1f(uTime, t);
       gl.uniform3fv(uBase, colours.base);
@@ -107,12 +107,12 @@
         drawn = now;
         draw(now);
       }
-      frame = reduce.matches || document.hidden ? 0 : requestAnimationFrame(loop);
+      frame = (reduce.matches || document.documentElement.dataset.calm === '1') || document.hidden ? 0 : requestAnimationFrame(loop);
     };
     const wake = () => {
       if (!frame) frame = requestAnimationFrame(loop);
     };
-    redraw = () => (reduce.matches ? draw(performance.now()) : wake());
+    redraw = () => ((reduce.matches || document.documentElement.dataset.calm === '1') ? draw(performance.now()) : wake());
     document.addEventListener('visibilitychange', wake);
     reduce.addEventListener('change', wake);
     addEventListener('resize', redraw);

@@ -12,7 +12,7 @@
   import { onMount } from 'svelte';
   import type { Book } from './data';
   import { at } from './base';
-  import type { Place } from './settings.svelte';
+  import { settings, type Place } from './settings.svelte';
   import {
     allMarks,
     makeBackup,
@@ -288,6 +288,7 @@
       sessionStorage.setItem('b4l.youTab', k);
     } catch {}
   }
+  const allAccess = $derived(settings.easy && settings.calm && settings.big && settings.contrast);
 </script>
 
 {#snippet accountCard()}
@@ -356,6 +357,23 @@
 
 
   <Reminder />
+  <section class="access" aria-labelledby="access-title">
+    <h2 id="access-title">{t('Accessibility')}</h2>
+    <p class="quiet">{t('For dyslexia, low vision and screen readers. Each one works on its own; turn on what helps.')}</p>
+    <button class="allaccess" class:on={allAccess} aria-pressed={allAccess} onclick={() => { const v = !allAccess; settings.easy = v; settings.calm = v; settings.big = v; settings.contrast = v; }}>
+      <span class="knob" aria-hidden="true"></span>
+      <span><strong>{t('Accessibility mode')}</strong><small>{allAccess ? t('Everything below is on') : t('Turn everything below on at once')}</small></span>
+    </button>
+    {#each [['easy', t('Easier reading'), t('Clear letters with more space between letters, words and lines, everywhere. Helps with dyslexia.')], ['big', t('Larger text and buttons'), t('Everything a size up, and every button big enough to tap easily.')], ['contrast', t('Stronger contrast'), t('Quiet grey text and edges made clearer, and a bold outline on whatever has focus.')], ['calm', t('Calm motion'), t('No moving light, sparks or animation.')]] as [k, name, under] (k)}
+      {@const key = k as 'easy' | 'big' | 'contrast' | 'calm'}
+      <label class="switch">
+        <input type="checkbox" role="switch" bind:checked={settings[key]} />
+        <span><strong>{name}</strong><small>{under}</small></span>
+      </label>
+    {/each}
+    <p class="quiet small">{t('With a screen reader: every page starts with a skip link, each change of page is announced, and verses can be read aloud with Listen.')}</p>
+  </section>
+
   <section aria-labelledby="lang-title">
     <h2 id="lang-title">{t('Language')}</h2>
     <LanguagePicker />
@@ -716,6 +734,17 @@
     font-size: 1rem;
     margin: 0 0 var(--space-2);
   }
+  .access { display: grid; gap: var(--space-2); }
+  .allaccess { display: flex; align-items: center; gap: var(--space-3); width: 100%; min-height: 64px; padding: var(--space-3) var(--space-4); border-radius: 18px; border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); background: color-mix(in srgb, var(--accent) 8%, transparent); color: var(--text); font: inherit; text-align: left; cursor: pointer; }
+  .allaccess span:last-child { display: grid; gap: 2px; }
+  .allaccess small, .switch small { color: var(--muted); font-size: 0.86rem; }
+  .knob { position: relative; flex: none; width: 46px; height: 28px; border-radius: 999px; background: var(--line); transition: background 200ms; }
+  .knob::after { content: ''; position: absolute; top: 3px; left: 3px; width: 22px; height: 22px; border-radius: 50%; background: var(--text); transition: transform 260ms cubic-bezier(0.32, 0.72, 0, 1); }
+  .allaccess.on .knob { background: var(--accent); }
+  .allaccess.on .knob::after { transform: translateX(18px); background: var(--base); }
+  .switch { display: flex; align-items: flex-start; gap: var(--space-3); padding: var(--space-2) 0; cursor: pointer; }
+  .switch input { flex: none; width: 24px; height: 24px; margin-top: 2px; accent-color: var(--accent); }
+  .switch span { display: grid; gap: 2px; }
   section {
     animation: rise var(--dur-calm) var(--ease-out) both;
   }

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { calm } from './motion';
   import { t as tr, locale } from './i18n/index.svelte';
   import { flip } from 'svelte/animate';
   import { fade, fly, scale } from 'svelte/transition';
@@ -63,7 +64,7 @@
   const counts = $derived(countsOf(all, today()));
   const months = $derived(byMonth(all));
   const monthName = (m: string) => new Date(`${m}-01T12:00:00`).toLocaleDateString(locale(), { month: 'long', year: 'numeric' });
-  const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const still = () => calm();
 
   // A moment of thanks when a prayer is marked answered.
   let thanks = $state(false);
