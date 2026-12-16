@@ -25,10 +25,10 @@
     type MyStudy,
     type Step,
   } from './studies';
-  import { deleteShare } from './shares';
+  import { deleteShare, isListed, setListed } from './shares';
   import { siege } from './siege/siege.svelte';
 
-  let { books, go, opened = null, onopen }: { books: Book[]; go: (p: Place) => void; opened?: string | null; onopen: (id: string | null) => void } = $props();
+  let { books, go, opened = null, onopen, ongallery }: { books: Book[]; go: (p: Place) => void; opened?: string | null; onopen: (id: string | null) => void; ongallery?: () => void } = $props();
 
   let all: MyStudy[] = $state([]);
   let loaded = $state(false);
@@ -107,7 +107,26 @@
     reading = !!study?.from;
     link = study?.share ? `${location.origin}/s/${study.share}` : '';
     problem = '';
+    listed = false;
+    const was = study?.share;
+    if (was) void isListed(was).then((on) => study?.share === was && (listed = on));
   });
+  let listed = $state(false);
+  let listing = $state(false);
+  async function toggleListed() {
+    if (!study?.share) return;
+    listing = true;
+    problem = '';
+    try {
+      if (!listed) await publish(books, study);
+      await setListed(study.share, !listed);
+      listed = !listed;
+    } catch (e) {
+      problem = e instanceof Error ? t(e.message) : t('Could not change the link. Check the connection and try again.');
+    } finally {
+      listing = false;
+    }
+  }
 
   let timer: ReturnType<typeof setTimeout> | undefined;
   function changed(s: MyStudy) {
@@ -151,6 +170,7 @@
     try {
       await saveStudy(study);
       link = await publish(books, study);
+      if (listed && study.share) await setListed(study.share, true);
       await refresh();
     } catch (e) {
       problem = e instanceof Error ? t(e.message) : t('Could not make the link. Check the connection and try again.');
@@ -176,6 +196,7 @@
     if (!study || !confirm(t('Delete “{title}”? Its link stops working too.', { title: study.title }))) return;
     const s = study;
     onopen(null);
+    if (s.share) await setListed(s.share, false).catch(() => {});
     if (s.share) await deleteShare(s.share).catch(() => {});
     await saving(deleteStudy(s.id));
     await refresh();
@@ -294,6 +315,10 @@
         <button class="primary" onclick={send}>{copied ? t('Link copied') : t('Send the link')}</button>
         <button class="plain" disabled={busy} onclick={share}>{busy ? t('Updating…') : t('Update the link')}</button>
       </div>
+      <label class="listed" class:on={listed}>
+        <input type="checkbox" role="switch" checked={listed} disabled={listing} onchange={toggleListed} />
+        <span><strong>{t('List it in the public gallery')}</strong><small>{listed ? t('Anyone can find this study in Public studies. Turn this off to take it out.') : t('Let anyone find this study in Public studies, not only people you send the link to.')}</small></span>
+      </label>
     {:else}
       <p class="quiet">{t('Share this study by a branded4life.net link. Others can follow it step by step, with your notes. Your other notes stay private.')}</p>
       <button class="primary" disabled={busy || !study.steps.length || !study.title.trim()} onclick={share}>{busy ? t('Making the link…') : t('Make a link')}</button>
@@ -340,6 +365,13 @@
       <p class="quiet small">{t('To make a study of a theme, open Topics, pick a subject and choose Make it a study.')}</p>
     {/if}
 
+    {#if ongallery}
+      <button class="gallery-door" onclick={ongallery}>
+        <span class="eyebrow">{t('Public studies')}</span>
+        <strong>{t('Walk a path someone else laid')}</strong>
+        <span>{t('Studies shared by people everywhere, to search, follow and learn from')}</span>
+      </button>
+    {/if}
     {#if mine.length}
       <h2>{t('Made by you')}</h2>
       <ul class="cards">
@@ -383,6 +415,16 @@
   .primary { min-height: 44px; padding: 0 var(--space-4); border-radius: 999px; border: none; background: var(--accent); color: var(--base); font: inherit; font-weight: 600; cursor: pointer; }
   .plain { min-height: 44px; padding: 0 var(--space-4); border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--text); font: inherit; cursor: pointer; }
   .danger { margin-top: var(--space-6); min-height: 44px; padding: 0 var(--space-4); border-radius: 999px; border: 1px solid color-mix(in srgb, var(--danger, #e57373) 60%, transparent); background: none; color: var(--danger, #e57373); font: inherit; cursor: pointer; }
+  .listed { display: flex; gap: 0.8rem; align-items: flex-start; margin: 1rem 0; padding: 0.9rem 1rem; border: 1px solid var(--line); border-radius: 14px; cursor: pointer; transition: border-color 0.25s, background 0.25s; }
+  .listed.on { border-color: var(--accent); background: color-mix(in srgb, var(--accent) 8%, transparent); }
+  .listed input { min-height: 0; padding: 0; inline-size: 1.4rem; block-size: 1.4rem; accent-color: var(--accent); margin-top: 0.1rem; flex: none; }
+  .listed span { display: grid; gap: 0.2rem; }
+  .listed small { color: var(--muted); }
+  .gallery-door { display: grid; gap: 0.3rem; inline-size: 100%; text-align: start; margin: 1.4rem 0 0.4rem; padding: 1.4rem 1.2rem; border-radius: 18px; border: 1px solid color-mix(in srgb, var(--accent) 45%, transparent); color: inherit; font: inherit; cursor: pointer;
+    background: radial-gradient(120% 140% at 100% 0%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 60%), var(--card, transparent); transition: transform 0.2s cubic-bezier(0.2, 0.8, 0.2, 1), border-color 0.2s; }
+  .gallery-door:active { transform: scale(0.98); }
+  .gallery-door strong { font-family: var(--heading-font, Spectral, serif); font-size: 1.35rem; }
+  .gallery-door span:last-child { color: var(--muted); }
   .link { font-family: ui-monospace, monospace; color: var(--accent); word-break: break-all; }
   .problem { color: var(--danger, #e57373); }
   .makes, .cards { display: grid; gap: var(--space-2); padding: 0; list-style: none; margin: var(--space-3) 0; }

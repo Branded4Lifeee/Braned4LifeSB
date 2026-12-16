@@ -6,7 +6,7 @@
   import { href } from './route.svelte';
   import { at } from './base';
   import OpenInApp from './OpenInApp.svelte';
-  import { fetchShare, type Share } from './shares';
+  import { fetchShare, markPublic, type Share } from './shares';
   import { follow, readBody, getStudy, stepName } from './studies';
 
   import SharedSermon from './SharedSermon.svelte';
@@ -27,6 +27,7 @@
   async function take() {
     if (!share) return;
     busy = true;
+    if (!following) void markPublic(share.id, 'follow');
     const s = await follow(books, share);
     busy = false;
     openStudy(s.id);

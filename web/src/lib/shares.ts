@@ -80,3 +80,51 @@ export async function deleteShare(id: string) {
 
 /** The /s/ id in a pasted link, or null. */
 export const shareIdFrom = (text: string) => /\/s\/([a-z0-9]{10})\b/.exec(text)?.[1] ?? (/^\s*([a-z0-9]{10})\s*$/.exec(text)?.[1] ?? null);
+
+// The public gallery (worker/public.ts): a study shared by link can also be
+// listed there for anyone to find. Which links this device listed is kept in kv.
+export interface Listed {
+  id: string;
+  title: string;
+  intro: string;
+  steps: number;
+  books: string;
+  published: number;
+  follows: number;
+}
+const LISTED = 'publicListed';
+const gallery = (path = '') => at(`api/public${path}`);
+
+export async function listPublic(q = '', sort: 'new' | 'popular' = 'new', from = 0): Promise<{ studies: Listed[]; more: boolean }> {
+  const query = new URLSearchParams({ sort, from: String(from), ...(q.trim() ? { q: q.trim() } : {}) });
+  let r: Response;
+  try {
+    r = await fetch(gallery(`?${query}`));
+  } catch {
+    throw new Error(msg('Could not open the gallery. Check the connection and try again.'));
+  }
+  if (!r.ok || !r.headers.get('content-type')?.includes('json')) await problem(r, msg('Could not open the gallery. Check the connection and try again.'));
+  return (await r.json()) as { studies: Listed[]; more: boolean };
+}
+
+export const isListed = async (id: string) => !!((await getValue<Record<string, boolean>>(LISTED)) ?? {})[id];
+
+/** Lists a study's link in the public gallery, or takes it off. */
+export async function setListed(id: string, on: boolean) {
+  const key = ((await getValue<Record<string, string>>(KEYS)) ?? {})[id];
+  if (!key) throw new Error(msg('Only the person who shared this can change it.'));
+  let r: Response;
+  try {
+    r = await fetch(gallery(`/${id}`), { method: on ? 'POST' : 'DELETE', headers: { authorization: `Bearer ${key}` } });
+  } catch {
+    throw new Error(msg('Could not change the link. Check the connection and try again.'));
+  }
+  if (!r.ok && !(r.status === 404 && !on)) await problem(r, msg('Could not change the link. Check the connection and try again.'));
+  const listed = (await getValue<Record<string, boolean>>(LISTED)) ?? {};
+  if (on) listed[id] = true;
+  else delete listed[id];
+  await setValue(LISTED, listed);
+}
+
+/** Counts a follow, or a report, of a listed study. Quiet if it fails. */
+export const markPublic = (id: string, what: 'follow' | 'report') => fetch(gallery(`/${id}/${what}`), { method: 'POST' }).then((r) => r.ok, () => false);

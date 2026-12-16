@@ -62,6 +62,7 @@ export const PAGES: Page[] = [
   { view: 'mine', title: msg('You'), part: 'you', also: 'notes highlights bookmarks' },
   { view: 'settings', title: msg('Settings'), part: 'you', also: 'account preferences options sync' },
   { view: 'studies', title: msg('Your studies'), part: 'you' },
+  { view: 'gallery', title: msg('Public studies'), part: 'together', also: 'gallery community shared studies follow' },
   { view: 'sermons', title: msg('Sermon notes'), part: 'you', also: 'preach' },
   { view: 'church', title: msg('Church mode'), part: 'you', also: 'order of service projector worship songs' },
   { view: 'notebook', title: msg('Your notes as a book'), part: 'you', also: 'print export' },

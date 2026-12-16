@@ -11,6 +11,7 @@ import { ROOM_ID } from './together';
 import { shares, sharePage } from './shares';
 import { siege } from './siege/index';
 import { kofi } from './siege/kofi';
+import { publicStudies } from './public';
 
 export { Room } from './room';
 export { SiegeJob } from './siege/job';
@@ -136,6 +137,8 @@ export default {
       return env.ROOMS.get(env.ROOMS.idFromName(id)).fetch(request);
     }
     if (path === `${APP}api/kofi`) return kofi(request, env as never);
+    if (path.startsWith(`${APP}api/public`) && request.method === 'POST' && (await tooMany(env, 'share', request))) return TOO_MANY();
+    if (path === `${APP}api/public` || path.startsWith(`${APP}api/public/`)) return publicStudies(request, path.slice(`${APP}api/public`.length), env as never);
     if (path.startsWith(`${APP}api/siege/`)) return siege(request, path.slice(`${APP}api/siege`.length), env as never, ctx);
     if (path.startsWith(`${APP}api/sync/`) && request.method === 'PUT' && (await tooMany(env, 'syncPut', request))) return TOO_MANY();
     if (path.startsWith(`${APP}api/sync/`)) return sync(request, path.slice(`${APP}api/sync`.length), env as unknown as SyncEnv);
