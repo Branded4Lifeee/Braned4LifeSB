@@ -1,4 +1,5 @@
 import 'dart:async';
+import 'dart:io' show Platform;
 import 'account/account_screen.dart';
 import 'account/account_service.dart';
 import 'together/together.dart';
@@ -49,6 +50,7 @@ import 'tour/tour_overlay.dart';
 import 'ui/embers.dart';
 import 'tour/tour_steps.dart';
 import 'tour/tour_target.dart';
+import 'ui/gallery.dart' show heroArt;
 import 'ui/gallery_nav.dart';
 import 'ui/top_bar.dart';
 import 'reader/book_picker.dart';
@@ -305,6 +307,13 @@ class _ShellState extends State<Shell>
       _sendCar();
       _lookForUpdate();
       sync.start();
+      // Explore's pictures, decoded now so the first visit there does not
+      // wait on them mid-animation.
+      if (!Platform.environment.containsKey('FLUTTER_TEST') && mounted) {
+        for (final room in exploreRooms) {
+          unawaited(precacheImage(heroArt(room.art), context));
+        }
+      }
       account.load();
       account.addListener(_accountForUnread);
       _unreadTimer = Timer.periodic(const Duration(minutes: 1), (_) {
@@ -707,137 +716,141 @@ class _ShellState extends State<Shell>
         builder: (context, child) {
           final t = Curves.easeOutCubic.transform(_enter.value);
           final side = tab > _cameFromTab ? 1.0 : -1.0;
+          // Only a move and a fade of a finished picture of the tab: a
+          // growing scale would redraw every letter on every frame.
           return Opacity(
             opacity: (0.15 + 0.85 * t).clamp(0.0, 1.0),
             child: Transform.translate(
-              offset: Offset(side * 48 * (1 - t), 0),
-              child: Transform.scale(scale: 1.03 - 0.03 * t, child: child),
+              offset: Offset(side * 40 * (1 - t), 0),
+              child: child,
             ),
           );
         },
-        child: IndexedStack(
-          index: tab,
-          children: [
-            when(
-              _today,
-              () => ListenableBuilder(
-                listenable: widget.settings,
-                builder: (context, _) => widget.settings.kidsMode
-                    ? KidsHome(
-                        repository: widget.repository,
-                        onGo: _read,
-                        onStory: (stories, index) =>
-                            Navigator.of(context).push<void>(
-                              MaterialPageRoute(
-                                builder: (_) => StoryScreen(
-                                  repository: widget.repository,
-                                  stories: stories.all,
-                                  index: index,
-                                  store: widget.pictureStore,
-                                  speech: speech,
-                                  voice: player.phoneVoice,
-                                  beforeSpeaking: _quiet,
+        child: RepaintBoundary(
+          child: IndexedStack(
+            index: tab,
+            children: [
+              when(
+                _today,
+                () => ListenableBuilder(
+                  listenable: widget.settings,
+                  builder: (context, _) => widget.settings.kidsMode
+                      ? KidsHome(
+                          repository: widget.repository,
+                          onGo: _read,
+                          onStory: (stories, index) =>
+                              Navigator.of(context).push<void>(
+                                MaterialPageRoute(
+                                  builder: (_) => StoryScreen(
+                                    repository: widget.repository,
+                                    stories: stories.all,
+                                    index: index,
+                                    store: widget.pictureStore,
+                                    speech: speech,
+                                    voice: player.phoneVoice,
+                                    beforeSpeaking: _quiet,
+                                  ),
                                 ),
                               ),
-                            ),
-                        onBook: (stories, book) =>
-                            Navigator.of(context).push<void>(
-                              MaterialPageRoute(
-                                builder: (_) => _storyBook(book, stories),
+                          onBook: (stories, book) =>
+                              Navigator.of(context).push<void>(
+                                MaterialPageRoute(
+                                  builder: (_) => _storyBook(book, stories),
+                                ),
                               ),
-                            ),
-                        onAsk: siege.on
-                            ? (question) {
-                                siege.newConversation();
-                                unawaited(
-                                  openSiege(
-                                    context,
-                                    siege: siege,
-                                    repository: widget.repository,
-                                    onGo: _read,
-                                  ),
-                                );
-                                unawaited(siege.ask(question));
-                              }
-                            : null,
-                      )
-                    : TodayScreen(
-                        repository: widget.repository,
-                        settings: widget.settings,
-                        userData: widget.userData,
-                        updates: widget.updates,
-                        pictureStore: widget.pictureStore,
-                        onGo: _read,
-                        onResume: () => _show(_reader),
-                        onHear: (passage) => _listen(passage, 0),
-                        onTogether: () => _show(_together),
-                      ),
+                          onAsk: siege.on
+                              ? (question) {
+                                  siege.newConversation();
+                                  unawaited(
+                                    openSiege(
+                                      context,
+                                      siege: siege,
+                                      repository: widget.repository,
+                                      onGo: _read,
+                                    ),
+                                  );
+                                  unawaited(siege.ask(question));
+                                }
+                              : null,
+                        )
+                      : TodayScreen(
+                          repository: widget.repository,
+                          settings: widget.settings,
+                          userData: widget.userData,
+                          updates: widget.updates,
+                          pictureStore: widget.pictureStore,
+                          onGo: _read,
+                          onResume: () => _show(_reader),
+                          onHear: (passage) => _listen(passage, 0),
+                          onTogether: () => _show(_together),
+                        ),
+                ),
               ),
-            ),
-            ReaderScreen(
-              key: reader,
-              repository: widget.repository,
-              settings: widget.settings,
-              userData: widget.userData,
-              player: player,
-              onListen: _listen,
-              onRadio: radio == null || widget.repository.inUk
-                  ? null
-                  : _openRadio,
-              visible: tab == _reader,
-            ),
-            when(
-              _explore,
-              () => ExploreScreen(
+              ReaderScreen(
+                key: reader,
                 repository: widget.repository,
                 settings: widget.settings,
                 userData: widget.userData,
-                onGo: _read,
-                verse: () => reader.currentState!.focus,
-                storyBook: _storyBook,
-                onUrgent: _endTour,
-              ),
-            ),
-            when(
-              _together,
-              () => TogetherHub(
-                unread: unread,
-                onMessages: () => openMessages(null),
-                repository: widget.repository,
-                settings: widget.settings,
-                userData: widget.userData,
-                onGo: _read,
-                onFriend: () {
-                  _show(_reader);
-                  WidgetsBinding.instance.addPostFrameCallback(
-                    (_) => reader.currentState?.openTogether(),
-                  );
-                },
-              ),
-            ),
-            when(
-              _mine,
-              () => MineScreen(
-                repository: widget.repository,
-                settings: widget.settings,
-                userData: widget.userData,
-                onGo: _read,
-                onListen: _listenList,
-                downloads:
-                    widget.pictureStore == null && widget.voiceStore == null
+                player: player,
+                onListen: _listen,
+                onRadio: radio == null || widget.repository.inUk
                     ? null
-                    : (_) => OfflineScreen(
-                        repository: widget.repository,
-                        downloads: downloads,
-                      ),
-                homeWidgets: widget.homeWidgets,
-                onTour: () => _enterStep(0),
-                updates: widget.updates,
-                sync: sync,
-                account: account,
+                    : _openRadio,
+                visible: tab == _reader,
               ),
-            ),
-          ],
+              when(
+                _explore,
+                () => ExploreScreen(
+                  repository: widget.repository,
+                  settings: widget.settings,
+                  userData: widget.userData,
+                  onGo: _read,
+                  verse: () => reader.currentState!.focus,
+                  storyBook: _storyBook,
+                  onUrgent: _endTour,
+                ),
+              ),
+              when(
+                _together,
+                () => TogetherHub(
+                  unread: unread,
+                  onMessages: () => openMessages(null),
+                  repository: widget.repository,
+                  settings: widget.settings,
+                  userData: widget.userData,
+                  onGo: _read,
+                  onFriend: () {
+                    _show(_reader);
+                    WidgetsBinding.instance.addPostFrameCallback(
+                      (_) => reader.currentState?.openTogether(),
+                    );
+                  },
+                ),
+              ),
+              when(
+                _mine,
+                () => MineScreen(
+                  repository: widget.repository,
+                  settings: widget.settings,
+                  userData: widget.userData,
+                  onGo: _read,
+                  onListen: _listenList,
+                  downloads:
+                      widget.pictureStore == null && widget.voiceStore == null
+                      ? null
+                      : (_) => OfflineScreen(
+                          repository: widget.repository,
+                          downloads: downloads,
+                        ),
+                  homeWidgets: widget.homeWidgets,
+                  onTour: () => _enterStep(0),
+                  updates: widget.updates,
+                  sync: sync,
+                  account: account,
+                ),
+              ),
+            ],
+          ),
         ),
       ),
       bottomNavigationBar: Column(

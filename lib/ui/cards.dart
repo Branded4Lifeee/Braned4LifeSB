@@ -62,25 +62,23 @@ class _SoftCardState extends State<SoftCard> {
                 ? scheme.primary.withValues(alpha: 0.35)
                 : scheme.outlineVariant.withValues(alpha: 0.8),
           ),
+          // One soft shadow: each blurred shadow is drawn again on every
+          // frame while anything on screen moves.
           boxShadow: const [
             BoxShadow(
-              color: Color(0x2E000000),
-              blurRadius: 2,
-              offset: Offset(0, 1),
-            ),
-            BoxShadow(
-              color: Color(0x38000000),
-              blurRadius: 8,
-              spreadRadius: -2,
+              color: Color(0x40000000),
+              blurRadius: 6,
+              spreadRadius: -1,
               offset: Offset(0, 2),
             ),
           ],
         ),
+        // The ink keeps to the corners by itself, so the card needs no clip
+        // layer, which is costly on every frame.
         child: Material(
           type: MaterialType.transparency,
-          borderRadius: radius,
-          clipBehavior: Clip.antiAlias,
           child: InkWell(
+            borderRadius: radius,
             onTap: widget.onTap,
             onHighlightChanged: widget.onTap == null
                 ? null
@@ -298,9 +296,21 @@ class ArtTile extends StatefulWidget {
 }
 
 class _ArtTileState extends State<ArtTile> with SingleTickerProviderStateMixin {
+  /// Tiles already unveiled since the app opened. Coming back to a page
+  /// shows them at once, rather than playing the entrance every time.
+  static final _seen = <String>{};
+
   late final _in = AnimationController(
     vsync: this,
-    duration: Duration(milliseconds: 1000 + 120 + widget.order * 90),
+    duration: Duration(milliseconds: 560 + widget.order * 60),
+  );
+  late final Animation<double> _rise = CurvedAnimation(
+    parent: _in,
+    curve: Interval(
+      widget.order * 60 / (560 + widget.order * 60),
+      1,
+      curve: const Cubic(0.22, 1, 0.36, 1),
+    ),
   );
   var _down = false;
 
@@ -308,7 +318,8 @@ class _ArtTileState extends State<ArtTile> with SingleTickerProviderStateMixin {
   void didChangeDependencies() {
     super.didChangeDependencies();
     if (_in.isAnimating || _in.value > 0) return;
-    if (filmMotion(context)) {
+    final key = '${widget.title}|${widget.order}';
+    if (filmMotion(context) && _seen.add(key)) {
       _in.forward();
     } else {
       _in.value = 1;
@@ -321,7 +332,8 @@ class _ArtTileState extends State<ArtTile> with SingleTickerProviderStateMixin {
     super.dispose();
   }
 
-  /// The grade the website gives these pictures.
+  /// The grade the website gives these pictures. It is painted with the
+  /// picture itself, so no extra layer is needed.
   static const _grade = ColorFilter.matrix([
     0.62, 0.38, 0.07, 0, -6, //
     0.21, 0.73, 0.06, 0, -6, //
@@ -333,146 +345,117 @@ class _ArtTileState extends State<ArtTile> with SingleTickerProviderStateMixin {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final radius = BorderRadius.circular(20);
-    final delay = (120 + widget.order * 90) / _in.duration!.inMilliseconds;
     final tile = SizedBox(
       height: widget.height,
       child: DecoratedBox(
         decoration: BoxDecoration(
           borderRadius: radius,
-          border: Border.all(color: scheme.primary.withValues(alpha: 0.14)),
           boxShadow: const [
             BoxShadow(
-              color: Color(0x29000000),
-              blurRadius: 4,
-              offset: Offset(0, 2),
-            ),
-            BoxShadow(
-              color: Color(0x73000000),
-              blurRadius: 28,
-              spreadRadius: -10,
-              offset: Offset(0, 12),
+              color: Color(0x59000000),
+              blurRadius: 14,
+              spreadRadius: -6,
+              offset: Offset(0, 8),
             ),
           ],
         ),
-        child: ClipRRect(
-          borderRadius: radius,
-          child: Material(
-            type: MaterialType.transparency,
-            child: InkWell(
-              onTap: widget.onTap,
-              onHighlightChanged: (down) => setState(() => _down = down),
-              child: Stack(
-                fit: StackFit.expand,
-                children: [
-                  ColorFiltered(
-                    colorFilter: _grade,
-                    child: Image(
-                      image: widget.art,
-                      fit: BoxFit.cover,
-                      alignment: widget.alignment,
-                      excludeFromSemantics: true,
-                    ),
-                  ),
-                  const DecoratedBox(
-                    decoration: BoxDecoration(
-                      gradient: LinearGradient(
-                        begin: Alignment.bottomCenter,
-                        end: Alignment.topCenter,
-                        colors: [
-                          Color(0xF00B0908),
-                          Color(0x4D0B0908),
-                          Color(0x000B0908),
-                        ],
-                        stops: [0.1, 0.55, 0.8],
-                      ),
-                    ),
-                  ),
-                  Positioned(
-                    left: 14,
-                    right: 12,
-                    bottom: 12,
-                    child: Column(
-                      crossAxisAlignment: CrossAxisAlignment.start,
-                      mainAxisSize: MainAxisSize.min,
-                      children: [
-                        Text(
-                          widget.title,
-                          style: const TextStyle(
-                            fontFamily: 'Spectral',
-                            fontSize: 24,
-                            height: 1.12,
-                            color: Color(0xFFF2EBDF),
-                            shadows: [
-                              Shadow(
-                                color: Color(0x99000000),
-                                blurRadius: 20,
-                                offset: Offset(0, 2),
-                              ),
-                            ],
-                          ),
-                        ),
-                        if (widget.under case final under?)
+        position: DecorationPosition.background,
+        child: DecoratedBox(
+          // The picture, its grade and the shade for the words, all drawn
+          // straight into the rounded box: no clip and no layer.
+          decoration: BoxDecoration(
+            borderRadius: radius,
+            border: Border.all(color: scheme.primary.withValues(alpha: 0.14)),
+            image: DecorationImage(
+              image: widget.art,
+              fit: BoxFit.cover,
+              alignment: widget.alignment,
+              colorFilter: _grade,
+              filterQuality: FilterQuality.medium,
+            ),
+          ),
+          child: DecoratedBox(
+            decoration: BoxDecoration(
+              borderRadius: radius,
+              gradient: const LinearGradient(
+                begin: Alignment.bottomCenter,
+                end: Alignment.topCenter,
+                colors: [
+                  Color(0xF00B0908),
+                  Color(0x4D0B0908),
+                  Color(0x000B0908),
+                ],
+                stops: [0.1, 0.55, 0.8],
+              ),
+            ),
+            child: Material(
+              type: MaterialType.transparency,
+              child: InkWell(
+                borderRadius: radius,
+                onTap: widget.onTap,
+                onHighlightChanged: (down) => setState(() => _down = down),
+                child: Stack(
+                  fit: StackFit.expand,
+                  children: [
+                    Positioned(
+                      left: 14,
+                      right: 12,
+                      bottom: 12,
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
                           Text(
-                            under,
+                            widget.title,
                             style: const TextStyle(
-                              fontSize: 13,
-                              color: Color(0xFFCFC3B2),
+                              fontFamily: 'Spectral',
+                              fontSize: 24,
+                              height: 1.12,
+                              color: Color(0xFFF2EBDF),
+                              shadows: [
+                                Shadow(
+                                  color: Color(0x99000000),
+                                  blurRadius: 6,
+                                  offset: Offset(0, 1),
+                                ),
+                              ],
                             ),
                           ),
-                      ],
+                          if (widget.under case final under?)
+                            Text(
+                              under,
+                              style: const TextStyle(
+                                fontSize: 13,
+                                color: Color(0xFFCFC3B2),
+                              ),
+                            ),
+                        ],
+                      ),
                     ),
-                  ),
-                ],
+                  ],
+                ),
               ),
             ),
           ),
         ),
       ),
     );
+    // The unveiling only moves and fades a finished picture of the tile,
+    // which costs next to nothing per frame; the tile is drawn once.
     return AnimatedScale(
       scale: _down ? 0.98 : 1,
       duration: const Duration(milliseconds: 150),
-      child: AnimatedBuilder(
-        animation: _in,
-        builder: (context, child) {
-          final v = const Cubic(
-            0.22,
-            1,
-            0.36,
-            1,
-          ).transform(((_in.value - delay) / (1 - delay)).clamp(0.0, 1.0));
-          if (v == 1) return child!;
-          return Opacity(
-            opacity: v.clamp(0.0, 1.0),
-            child: Transform.translate(
-              offset: Offset(0, 40 * (1 - v)),
-              child: Transform.scale(
-                scale: 0.94 + 0.06 * v,
-                child: ClipRect(clipper: _FromBelow(v), child: child),
-              ),
-            ),
-          );
-        },
-        child: tile,
+      child: FadeTransition(
+        opacity: _rise,
+        child: AnimatedBuilder(
+          animation: _rise,
+          builder: (context, child) => Transform.translate(
+            offset: Offset(0, 28 * (1 - _rise.value)),
+            child: child,
+          ),
+          child: RepaintBoundary(child: tile),
+        ),
       ),
     );
   }
-}
-
-/// Shows the share [shown] of a box, from its foot up.
-class _FromBelow extends CustomClipper<Rect> {
-  const _FromBelow(this.shown);
-
-  final double shown;
-
-  @override
-  Rect getClip(Size size) => Rect.fromLTRB(
-    -40,
-    size.height * (1 - shown),
-    size.width + 40,
-    size.height + 40,
-  );
-
-  @override
-  bool shouldReclip(_FromBelow old) => old.shown != shown;
 }

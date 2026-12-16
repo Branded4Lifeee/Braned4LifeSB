@@ -42,6 +42,10 @@ Compared side by side at phone size (website at branded4life.net/StudyBible, app
 - Shared pieces: lib/ui/cards.dart (SoftCard, CardTile, CardGrid, CardStrip, CardHeading, ArtTile), lib/ui/film.dart (RiseLetters, Drift, filmMotion: off in tests and under reduced motion).
 - Tests: verses can sit below a short test screen now; test/nav.dart `tapIn` scrolls them into sight first.
 
+## Keeping it smooth
+
+Rules from the Explore stutter fix (1.7.6): paint picture grades with `DecorationImage(colorFilter:)`, not `ColorFiltered`; animate only move and fade over a `RepaintBoundary`, never scale or clip on every frame; one blurred shadow per card; no `clipBehavior` on cards (InkWell `borderRadius` keeps the ink in). The Embers overlay redraws the whole screen 30 times a second, so everything under it must be cheap to draw.
+
 ## Still different
 - No drop cap on the first verse, no reading progress thread, no Present button in the app reader.
 - The website's You lists notes and highlights on the page; the app opens them as a page.
