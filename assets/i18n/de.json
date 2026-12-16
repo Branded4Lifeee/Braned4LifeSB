@@ -703,5 +703,10 @@
  "About {name}": "Über {name}",
  "Person": "Person",
  "Old Testament": "Altes Testament",
- "New Testament": "Neues Testament"
+ "New Testament": "Neues Testament",
+ "Where to read:": "Wo lesen:",
+ "Verses close to your question": "Verse nah an deiner Frage",
+ "Nothing on this device answers that yet. Name a passage or a person, or ask again when you are online.": "Auf diesem Gerät beantwortet das noch nichts. Nenne einen Bibeltext oder eine Person, oder frag noch einmal, wenn du online bist.",
+ "Siege lite: found on this device in the Bible and its study notes, without a connection. Ask again when you are online for a full answer.": "Siege lite: auf diesem Gerät in der Bibel und ihren Studiennotizen gefunden, ohne Verbindung. Frag online noch einmal für eine vollständige Antwort.",
+ "Siege lite, offline": "Siege lite, offline"
 }

@@ -31,6 +31,7 @@ class Said {
     this.sermon = false,
     List<Proposal>? proposals,
     this.next = const [],
+    this.lite = false,
   }) : proposals = proposals ?? [];
 
   final String role;
@@ -50,6 +51,9 @@ class Said {
   /// Questions Siege suggests asking next, shown as buttons under the answer.
   final List<String> next;
 
+  /// Answered offline by Siege lite, from what is on this phone.
+  final bool lite;
+
   bool get mine => role == 'user';
 
   Map<String, Object?> toJson() => {
@@ -61,6 +65,7 @@ class Said {
     if (sermon) 'sermon': true,
     if (proposals.isNotEmpty) 'proposals': [for (final p in proposals) p.toJson()],
     if (next.isNotEmpty) 'next': next,
+    if (lite) 'lite': true,
   };
 
   static Said? fromJson(Object? json) {
@@ -78,6 +83,7 @@ class Said {
       sermon: json['sermon'] == true,
       proposals: [for (final p in json['proposals'] is List ? json['proposals'] as List : const []) ?Proposal.fromJson(p)],
       next: nextQuestions(json['next']),
+      lite: json['lite'] == true,
     );
   }
 }
@@ -314,8 +320,13 @@ class Siege extends ChangeNotifier {
   static const _mostKept = 30;
   static const _mostHistory = 12;
 
-  /// The server has Siege on.
-  bool on = false;
+  /// The server has Siege on, as last seen, so Siege lite still opens
+  /// offline.
+  late bool on = settings.siegeOn;
+
+  /// Siege lite: answers a question from what is on this phone when the
+  /// server can't be reached (lib/siege/siege_lite.dart). Set by the shell.
+  Future<String?> Function(String question)? lite;
   bool signedIn = false;
 
   /// The owner unlocked Siege for this account: the heavy model, "go deeper" and sermon plans.
@@ -397,6 +408,7 @@ class Siege extends ChangeNotifier {
     if (r == null || r.status != 200) return;
     final b = r.body;
     on = b['on'] == true;
+    if (settings.siegeOn != on) settings.siegeOn = on;
     signedIn = b['signedIn'] == true;
     unlocked = b['unlocked'] == true;
     rich = b['rich'] == true;
@@ -534,13 +546,29 @@ class Siege extends ChangeNotifier {
         notifyListeners();
       }
     } on Exception {
-      error = SiegeError.offline;
+      final answer = await _lite(text);
+      if (answer == null) {
+        error = SiegeError.offline;
+      } else {
+        c.said.add(Said(role: 'assistant', content: answer, at: DateTime.now().millisecondsSinceEpoch, lite: true));
+        _keep();
+      }
     } finally {
       busy = false;
       status = null;
       threads = const [];
       partial = '';
       notifyListeners();
+    }
+  }
+
+  Future<String?> _lite(String question) async {
+    final answer = lite;
+    if (answer == null) return null;
+    try {
+      return await answer(question);
+    } on Object {
+      return null;
     }
   }
 

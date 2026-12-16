@@ -167,6 +167,10 @@ class Settings extends ChangeNotifier {
         : _store.setString('shareKey.$id', key),
   );
 
+  /// Whether the server had Siege on when last asked.
+  bool get siegeOn => _store.getBool('siegeOn') ?? false;
+  set siegeOn(bool value) => _save(_store.setBool('siegeOn', value));
+
   /// The last few daily devotionals read here, as JSON, so one opened once
   /// can be read again without a connection.
   String? get devotionals => _store.getString('devotionals');

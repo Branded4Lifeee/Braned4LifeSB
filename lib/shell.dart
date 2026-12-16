@@ -32,6 +32,7 @@ import 'reader/reader_screen.dart';
 import 'search_screen.dart';
 import 'settings.dart';
 import 'stories/picture_store.dart';
+import 'siege/siege_lite.dart';
 import 'study/sermons_screen.dart' show findRefs;
 import 'stories/stories_screen.dart';
 import 'stories/story_data.dart';
@@ -263,6 +264,7 @@ class _ShellState extends State<Shell>
     Siege.current = siege;
     SiegeHooks.bible = widget.repository;
     SiegeHooks.go = _read;
+    siege.lite = (question) => liteAnswer(widget.repository, question);
     WidgetsBinding.instance.addObserver(this);
     widget.settings.addListener(_syncWidgets);
     widget.userData.addListener(_syncWidgets);

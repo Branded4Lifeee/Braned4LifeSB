@@ -398,6 +398,7 @@ class _SiegeScreenState extends State<SiegeScreen> {
                               crossAxisAlignment: CrossAxisAlignment.stretch,
                               children: [
                                 if (s.crisis) const UrgentHelpCard(),
+                                if (s.lite) const LiteTag(),
                                 SiegeAnswer(text: s.content, bible: bible, onGo: _go),
                                 for (final p in s.proposals) _KeepCard(siege: siege, said: s, proposal: p),
                                 if (s.credits.isNotEmpty) Text(s.credits.join(' · '), style: theme.textTheme.bodySmall),
@@ -1053,6 +1054,33 @@ class _NextQuestionsState extends State<NextQuestions> with SingleTickerProvider
               ),
           ],
         ),
+      ),
+    );
+  }
+}
+
+/// Marks an answer Siege lite gave offline, from what is on this phone.
+class LiteTag extends StatelessWidget {
+  const LiteTag({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    final gold = Theme.of(context).colorScheme.primary;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 8),
+      child: Row(
+        children: [
+          Container(
+            width: 7,
+            height: 7,
+            decoration: BoxDecoration(shape: BoxShape.circle, color: gold, boxShadow: [BoxShadow(color: gold, blurRadius: 8)]),
+          ),
+          const SizedBox(width: 8),
+          Text(
+            t('Siege lite, offline').toUpperCase(),
+            style: Theme.of(context).textTheme.labelSmall?.copyWith(color: gold, letterSpacing: 2),
+          ),
+        ],
       ),
     );
   }

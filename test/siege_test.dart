@@ -224,6 +224,23 @@ void main() {
       expect(siege.error, SiegeError.offline);
     });
 
+    test('with no connection, Siege lite answers from the phone', () async {
+      final settings = await freshSettings();
+      final siege = Siege(settings: settings, server: _Offline())..lite = (q) async => 'Lite: $q';
+      await siege.ask('Who was Aaron?');
+      expect(siege.error, isNull);
+      final said = siege.conversation!.said;
+      expect(said.last.lite, isTrue);
+      expect(said.last.content, 'Lite: Who was Aaron?');
+      expect(Said.fromJson(said.last.toJson())!.lite, isTrue);
+    });
+
+    test('Siege stays on offline once the server said so', () async {
+      final settings = await freshSettings();
+      settings.siegeOn = true;
+      expect(Siege(settings: settings, server: _Offline()).on, isTrue);
+    });
+
     test('settings stay on the phone', () async {
       final settings = await freshSettings();
       Siege(settings: settings, server: FakeServer()).saveSettings(tradition: 'baptist', length: 'short', memory: false);
