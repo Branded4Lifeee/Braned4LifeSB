@@ -413,7 +413,7 @@
     {:else if view === 'dictionary'}
       {#await import('./lib/study/Dictionary.svelte') then { default: Dictionary }}<Dictionary />{/await}
     {:else if view === 'articles'}
-      {#await import('./lib/study/Articles.svelte') then { default: Articles }}<Articles go={(p) => go(p, 'pick')} opened={subKey} onopen={(k) => openSub('articles', k)} />{/await}
+      {#await import('./lib/study/Articles.svelte') then { default: Articles }}<Articles {books} go={(p) => go(p, 'pick')} opened={subKey} onopen={(k) => openSub('articles', k)} openChart={(id) => openSub('charts', id)} />{/await}
     {:else if view === 'library'}
       {#await import('./lib/library/Library.svelte') then { default: Library }}<Library {books} go={(p) => go(p, 'pick')} open={(v, k) => (k ? openSub(v as View, k) : show(v as View))} />{/await}
     {:else if view === 'shelf'}

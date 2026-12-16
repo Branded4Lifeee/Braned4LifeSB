@@ -1334,5 +1334,18 @@
  "Written for today by Siege, an AI trained on the Bible, from the day’s passage. Check it against the verses, and talk it over with your church.": "Scritto per oggi da Siege, un’IA addestrata sulla Bibbia, dal brano del giorno. Verificalo con i versetti e parlane con la tua chiesa.",
  "Today’s devotional is not ready yet. Check your connection, or come back a little later.": "Il devozionale di oggi non è ancora pronto. Controlla la connessione o torna un po’ più tardi.",
  "Also read Our Daily Bread": "Leggi anche Our Daily Bread",
- "Their devotional, on their own website.": "Il loro devozionale, sul loro sito."
+ "Their devotional, on their own website.": "Il loro devozionale, sul loro sito.",
+ "Both Testaments": "Entrambi i Testamenti",
+ "book": "libro",
+ "books": "libri",
+ "passage to read": "brano da leggere",
+ "passages to read": "brani da leggere",
+ "Where they appear in the Bible": "Dove compare nella Bibbia",
+ "Read where they first appear": "Leggi dove compare per la prima volta",
+ "Ask Siege about {name}": "Chiedi a Siege di {name}",
+ "Who was {name}, and what can we learn from their life?": "Chi era {name}, e cosa possiamo imparare dalla sua vita?",
+ "Their story, passage by passage": "La sua storia, brano per brano",
+ "In the family trees": "Negli alberi genealogici",
+ "Named in this family tree": "Nominato in questo albero genealogico",
+ "About {name}": "Su {name}"
 }
