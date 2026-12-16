@@ -717,5 +717,15 @@
  "Pause": "Tạm dừng",
  "Remove and free 1.1 GB": "Gỡ và giải phóng 1,1 GB",
  "The download stopped. Try again: it carries on from where it was.": "Quá trình tải đã dừng. Hãy thử lại: nó sẽ tiếp tục từ chỗ cũ.",
- "Download offline Siege": "Tải Siege ngoại tuyến"
+ "Download offline Siege": "Tải Siege ngoại tuyến",
+ "Ask yourself:": "Hãy tự hỏi:",
+ "Building a path needs a connection. Try again when you are online.": "Tạo lộ trình cần có mạng. Hãy thử lại khi có kết nối.",
+ "Siege could not build that path. Try a different topic.": "Siege không tạo được lộ trình đó. Hãy thử chủ đề khác.",
+ "Build a study path": "Tạo lộ trình học",
+ "Tell Siege what you want to study": "Cho Siege biết bạn muốn học gì",
+ "Forgiveness, the life of David, fear and faith…": "Sự tha thứ, cuộc đời Đa-vít, nỗi sợ và đức tin…",
+ "What you want to study": "Điều bạn muốn học",
+ "Siege is laying out the path…": "Siege đang vạch lộ trình…",
+ "Build the path": "Tạo lộ trình",
+ "Each step is a passage with a note and a question. You can change anything before you follow or share it.": "Mỗi bước là một đoạn Kinh Thánh kèm ghi chú và câu hỏi. Bạn có thể sửa bất cứ điều gì trước khi theo hoặc chia sẻ."
 }

@@ -717,5 +717,15 @@
  "Pause": "Pausar",
  "Remove and free 1.1 GB": "Quitar y liberar 1,1 GB",
  "The download stopped. Try again: it carries on from where it was.": "La descarga se detuvo. Inténtalo de nuevo: continúa desde donde estaba.",
- "Download offline Siege": "Descargar Siege sin conexión"
+ "Download offline Siege": "Descargar Siege sin conexión",
+ "Ask yourself:": "Pregúntate:",
+ "Building a path needs a connection. Try again when you are online.": "Crear un recorrido necesita conexión. Inténtalo de nuevo cuando estés en línea.",
+ "Siege could not build that path. Try a different topic.": "Siege no pudo crear ese recorrido. Prueba otro tema.",
+ "Build a study path": "Crea un recorrido de estudio",
+ "Tell Siege what you want to study": "Dile a Siege qué quieres estudiar",
+ "Forgiveness, the life of David, fear and faith…": "El perdón, la vida de David, el miedo y la fe…",
+ "What you want to study": "Lo que quieres estudiar",
+ "Siege is laying out the path…": "Siege está trazando el recorrido…",
+ "Build the path": "Crear el recorrido",
+ "Each step is a passage with a note and a question. You can change anything before you follow or share it.": "Cada paso es un pasaje con una nota y una pregunta. Puedes cambiar lo que quieras antes de seguirlo o compartirlo."
 }

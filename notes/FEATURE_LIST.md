@@ -30,7 +30,7 @@ Status: todo, doing, done (with commit), blocked (with why).
 | 8 | Daily devotionals (our own, ODB link only) | done | Worker GET /api/siege/devotional?day=&lang= writes one per day per language into R2 devotionals/<lang>/<day>.json (web/worker/siege/devotional.ts). Website: Devotional.svelte page + DevotionalCard on Today. App: lib/today/devotional.dart (card on Today, DevotionalScreen). ODB is a plain link to odb.org. |
 | 9 | Character profiles | done | Built from the 125 Tyndale person articles: a profile with a one-line who, books and passages counted, a 66-book strip lit where they appear, moments to read, family-tree mention (charts.json), Ask Siege, and the article. People grid in Themes and people. |
 | 10 | Siege lite (offline Siege) | done (download needs a device test) | Owner: "an offline version of Siege". Two parts: (a) lite, no extra download: answer from on-device data (meaning search lib/data/meaning.dart, topics, study notes, word studies) and keep past answers and sermon plans readable offline; (b) owner WANTS the optional "Download offline Siege" (a small on-device model, about 0.4 to 2 GB, opt-in, app only; verses still looked up on the phone). |
-| 11 | Study path builder | todo | Paths exist: lib/study/paths_screen.dart, web/src/lib/Paths.svelte |
+| 11 | Study path builder | done | Builder card at the top of Your studies (website Studies.svelte, app lib/study/path_builder.dart PathForge). POST /api/siege/path (web/worker/siege/path.ts) returns title, intro, steps {ref,title,note,question}; counts as one question. Offline: meaning search, 66 books, Bible order. Result is a normal study (edit, follow, share). |
 | 12 | Small group guide generator | todo | Siege sermon planner already has a "small group" audience |
 | 13 | Accessibility mode (dyslexic, screen reader) | todo | Atkinson Hyperlegible already in assets/fonts |
 | 14 | Verse art studio | todo | Exists: lib/study/verse_picture.dart |
@@ -43,7 +43,7 @@ Status: todo, doing, done (with commit), blocked (with why).
 | 21 | Animated map | todo | Owner said "Astra" is GPT Astra 6.3 (another AI); we cannot run it, so build the map in our own code; owner may send visuals made there. Atlas in motion exists in the app (lib/study/atlas_screen.dart) |
 
 ## Current step
-Starting 11, study path builder: let people make their own study paths (steps of passages with a note/question each), save, follow and share them, on website (web/src/lib/Paths.svelte) and app (lib/study/paths_screen.dart). Feature 10 notes: offline Siege adds the llamadart package (build hook downloads llama.cpp for Android at build time); if the APK Build fails on it, the hooks block at the end of pubspec.yaml is the place to look. See notes/SIEGE.md.
+Starting 12, small group guide generator: from a passage (or a study path), Siege writes a printable small-group guide (welcome, read, discussion questions, going deeper, prayer, leader notes). Reuse the sermon planner's 'small group' audience in web/worker/siege/prompt.ts if it fits; output to sermon notes or a share link.
 
 ## Pushing
 The Android build thread asked (2026-12-15) to batch pushes about 20 minutes apart: Build cancels in-progress runs on each push to main, so frequent pushes stop the APK being built. Commit locally and push in batches.

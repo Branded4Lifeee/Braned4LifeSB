@@ -17,6 +17,7 @@ import '../reading_font.dart';
 import '../settings.dart';
 import '../share/share_links.dart';
 import 'my_studies.dart';
+import 'path_builder.dart';
 import 'sermons_screen.dart' show SharedSermonView;
 import 'share_study.dart' show openSharedLink;
 
@@ -214,6 +215,11 @@ class StudiesScreen extends StatelessWidget {
                     color: theme.colorScheme.onSurfaceVariant,
                   ),
                 ),
+              ),
+              PathForge(
+                repository: repository,
+                settings: settings,
+                onMade: (study) => _open(context, study),
               ),
               ListTile(
                 leading: const Icon(Icons.sticky_note_2_outlined),

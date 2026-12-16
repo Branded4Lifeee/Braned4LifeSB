@@ -717,5 +717,15 @@
  "Pause": "Pausieren",
  "Remove and free 1.1 GB": "Entfernen und 1,1 GB freigeben",
  "The download stopped. Try again: it carries on from where it was.": "Der Download wurde unterbrochen. Versuch es noch einmal: er macht dort weiter, wo er war.",
- "Download offline Siege": "Siege offline herunterladen"
+ "Download offline Siege": "Siege offline herunterladen",
+ "Ask yourself:": "Frag dich:",
+ "Building a path needs a connection. Try again when you are online.": "Zum Erstellen eines Pfads braucht es eine Verbindung. Versuch es wieder, wenn du online bist.",
+ "Siege could not build that path. Try a different topic.": "Siege konnte diesen Pfad nicht erstellen. Versuch ein anderes Thema.",
+ "Build a study path": "Einen Studienpfad bauen",
+ "Tell Siege what you want to study": "Sag Siege, was du studieren möchtest",
+ "Forgiveness, the life of David, fear and faith…": "Vergebung, das Leben Davids, Angst und Glaube…",
+ "What you want to study": "Was du studieren möchtest",
+ "Siege is laying out the path…": "Siege legt den Pfad an…",
+ "Build the path": "Pfad bauen",
+ "Each step is a passage with a note and a question. You can change anything before you follow or share it.": "Jeder Schritt ist ein Bibeltext mit einer Notiz und einer Frage. Du kannst alles ändern, bevor du ihm folgst oder ihn teilst."
 }
