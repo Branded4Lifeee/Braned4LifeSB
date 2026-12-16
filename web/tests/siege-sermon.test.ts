@@ -83,7 +83,7 @@ describe('the sermon route', () => {
 
   it('reads the request', () => {
     expect(readSermon({ topic: 'x', rich: true })?.rich).toBe(true);
-    expect(readSermon({ topic: 'x', minutes: 999, audience: 'aliens' })?.ask).toEqual({ topic: 'x', passage: null, audience: 'church', minutes: 60 });
+    expect(readSermon({ topic: 'x', minutes: 999, audience: 'aliens' })?.ask).toEqual({ topic: 'x', passage: null, audience: 'church', minutes: 60, kind: 'sermon' });
     expect(readSermon({ topic: ' ' })).toBeNull();
     expect(sermonNote({ lang: 'de', settings: {}, ask: { topic: 'hope', passage: null, audience: 'youth', minutes: 20 }, today: '2026-12-15' })).toContain('German');
   });

@@ -100,6 +100,35 @@ export interface SermonAsk {
   passage: string | null;
   audience: Audience;
   minutes: number;
+  /** A sermon plan (the default) or a guide for leading a small group. */
+  kind?: 'sermon' | 'group';
+}
+
+/** What a small group guide asks for: a session a leader can run from the page. */
+export function groupNote(o: { lang: string; settings: Settings; ask: SermonAsk; today: string }): string {
+  const t = o.settings.tradition;
+  return [
+    `Answer in ${LANGUAGE_NAMES[o.lang] ?? 'English'}. Today is ${o.today}.`,
+    t && (TRADITIONS as readonly string[]).includes(t) ? `The leader's own tradition: ${t}.` : '',
+    `TASK: write a small group Bible study guide a leader can run straight from the page, for a session of about ${o.ask.minutes} minutes.`,
+    o.ask.audience !== 'church' && o.ask.audience !== 'small group' ? `The group: ${o.ask.audience}.` : '',
+    `Topic: ${o.ask.topic || '(none given: take it from the passage)'}.`,
+    o.ask.passage ? `Passage: ${o.ask.passage}.` : 'Choose the one passage that best fits the topic.',
+    'First study: read the passage and its context with get_passage, check study_notes and cross_references, and original_words where a word carries the meaning. Then write the guide.',
+    'Use exactly these sections, each a "## " heading:',
+    '## Title (the session title as the heading text itself), then one line "**Big idea:** ..." and the passage as [[...]] on its own line.',
+    '## Welcome: an icebreaker question anyone can answer, linked to the theme, and one sentence the leader can say to open.',
+    '## Read together: how to read it (aloud, in turns, or twice), with the passage as [[q:...]] when it is five verses or fewer.',
+    '## Look closer: three or four observation questions on what the text says, as a "- " list, each with the verse it is about.',
+    '## What it means: three or four interpretation questions, as a "- " list. After each, a short italic "*Leader:*" line with what the passage shows, for the leader only.',
+    '## Live it: two or three application questions for this week, as a "- " list.',
+    '## Pray: a few prayer prompts the group can pray, as a "- " list, and a short closing prayer.',
+    '## Going deeper: two other passages to read during the week, as [[...]], one line each on why.',
+    '## Leader notes: hard words, where Christians read it differently, and anything sensitive to handle with care.',
+    `Keep the questions open (not yes or no) and short. Aim for roughly ${Math.round(Math.min(1400, 500 + o.ask.minutes * 12))} words in all.`,
+  ]
+    .filter(Boolean)
+    .join('\n');
 }
 
 /** What a sermon plan asks for, after the same system prompt. */

@@ -714,6 +714,7 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
   var audience = 'church';
   var minutes = 25.0;
   var richer = false;
+  var group = false;
   String? savedId;
 
   Siege get siege => widget.siege;
@@ -802,6 +803,21 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
               const SizedBox(height: 12),
               Text(t('A plan to pray over and make your own: check every verse and add your own stories.'), style: theme.textTheme.bodySmall),
             ] else ...[
+              SegmentedButton<bool>(
+                segments: [
+                  ButtonSegment(value: false, label: Text(t('Sermon plan')), icon: const Icon(Icons.campaign_outlined)),
+                  ButtonSegment(value: true, label: Text(t('Small group guide')), icon: const Icon(Icons.groups_outlined)),
+                ],
+                selected: {group},
+                onSelectionChanged: (v) => setState(() {
+                  group = v.first;
+                  minutes = group ? 60 : 25;
+                  audience = group ? 'small group' : 'church';
+                }),
+              ),
+              const SizedBox(height: 6),
+              Text(group ? t('Questions to lead a group') : t('For preaching'), style: theme.textTheme.bodySmall),
+              const SizedBox(height: 8),
               TextField(
                 controller: _topic,
                 maxLength: 300,
@@ -814,14 +830,22 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
               ),
               const SizedBox(height: 8),
               DropdownButtonFormField<String>(
+                key: ValueKey('audience $group'),
                 initialValue: audience,
-                decoration: InputDecoration(labelText: t('Who will hear it')),
+                decoration: InputDecoration(labelText: group ? t('Who is in the group') : t('Who will hear it')),
                 items: [for (final (k, name) in audiences) DropdownMenuItem(value: k, child: Text(t(name)))],
                 onChanged: (v) => setState(() => audience = v ?? 'church'),
               ),
               const SizedBox(height: 16),
               Text(fill(t('Length: {n} minutes'), {'n': '${minutes.round()}'})),
-              Slider(value: minutes, min: 10, max: 50, divisions: 8, label: '${minutes.round()}', onChanged: (v) => setState(() => minutes = v)),
+              Slider(
+                value: minutes,
+                min: group ? 30 : 10,
+                max: group ? 120 : 50,
+                divisions: group ? 18 : 8,
+                label: '${minutes.round()}',
+                onChanged: (v) => setState(() => minutes = v),
+              ),
               if (siege.rich)
                 CheckboxListTile(
                   contentPadding: EdgeInsets.zero,
@@ -834,8 +858,8 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
               FilledButton(
                 onPressed: siege.planning || (_topic.text.trim().isEmpty && _passage.text.trim().isEmpty)
                     ? null
-                    : () => siege.planSermon(topic: _topic.text, passage: _passage.text, audience: audience, minutes: minutes.round(), richer: richer),
-                child: Text(siege.planning ? t('Planning…') : t('Plan the sermon')),
+                    : () => siege.planSermon(topic: _topic.text, passage: _passage.text, audience: audience, minutes: minutes.round(), richer: richer, group: group),
+                child: Text(siege.planning ? t('Planning…') : group ? t('Write the group guide') : t('Plan the sermon')),
               ),
               if (siege.planning) ...[
                 const SizedBox(height: 12),

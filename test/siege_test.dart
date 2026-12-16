@@ -184,6 +184,18 @@ void main() {
       // Kept on the phone for next time.
       final again = Siege(settings: settings, server: server);
       expect(again.conversations.single.said.first.sermon, isTrue);
+      expect((server.sent.single as Map).containsKey('kind'), isFalse);
+    });
+
+    test('a small group guide is asked for by kind', () async {
+      final settings = await freshSettings();
+      final server = FakeServer()
+        ..answer = [
+          200,
+          {'type': 'done', 'text': '## Hope that holds\n## Welcome\nWhat gives you hope?'},
+        ];
+      await Siege(settings: settings, server: server).planSermon(topic: 'Hope', passage: '', audience: 'small group', minutes: 60, group: true);
+      expect((server.sent.single as Map)['kind'], 'group');
     });
 
     test('lookups running side by side are tracked until they end', () async {

@@ -709,7 +709,7 @@ class Siege extends ChangeNotifier {
     _push(c);
   }
 
-  Future<void> planSermon({required String topic, required String passage, required String audience, required int minutes, bool richer = false}) async {
+  Future<void> planSermon({required String topic, required String passage, required String audience, required int minutes, bool richer = false, bool group = false}) async {
     if (planning || (topic.trim().isEmpty && passage.trim().isEmpty)) return;
     planning = true;
     plan = '';
@@ -723,7 +723,7 @@ class Siege extends ChangeNotifier {
     try {
       await for (final event in server.events(
         '/sermon',
-        {'topic': topic, 'passage': passage, 'audience': audience, 'minutes': minutes, 'rich': richer, 'lang': Menus.code, 'settings': _settingsJson},
+        {'topic': topic, 'passage': passage, 'audience': audience, 'minutes': minutes, 'rich': richer, if (group) 'kind': 'group', 'lang': Menus.code, 'settings': _settingsJson},
         token: _token,
       )) {
         if (event is int) {

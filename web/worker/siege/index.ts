@@ -20,7 +20,7 @@ import { books, type Book, type Db } from './tools';
 import { plan, researchNote, runThreads } from './threads';
 import { runLoop, Resting, type AiBinding, type Message } from './model';
 import { check, lastVerses } from './check';
-import { systemPrompt, requestNote, sermonNote, AUDIENCES, type Settings, type SermonAsk, type Audience } from './prompt';
+import { systemPrompt, requestNote, sermonNote, groupNote, AUDIENCES, type Settings, type SermonAsk, type Audience } from './prompt';
 import { paidReady, richReady, runPaidLoop, PaidFailed, centsThisMonth, monthlyCap, addCents, type PaidEnv } from './paid';
 import { allowance, count, whoIs, siteUsed, addSiteUse, siteOpen } from './guard';
 import { currentSession, type D1Database } from '../account';
@@ -318,10 +318,10 @@ export function readSermon(raw: unknown): SermonBody | null {
   const passage = typeof b.passage === 'string' && b.passage.trim() ? b.passage.trim().slice(0, 60) : null;
   if (!topic && !passage) return null;
   const audience = (AUDIENCES as readonly string[]).includes(b.audience as string) ? (b.audience as Audience) : 'church';
-  const minutes = Math.min(60, Math.max(5, Math.round(Number(b.minutes) || 25)));
+  const minutes = Math.min(b.kind === 'group' ? 120 : 60, Math.max(5, Math.round(Number(b.minutes) || 25)));
   const s = (b.settings ?? {}) as Record<string, unknown>;
   return {
-    ask: { topic, passage, audience, minutes },
+    ask: { topic, passage, audience, minutes, kind: b.kind === 'group' ? 'group' : 'sermon' },
     rich: b.rich === true,
     lang: typeof b.lang === 'string' && LANGS.has(b.lang) ? b.lang : 'en',
     settings: { tradition: typeof s.tradition === 'string' ? s.tradition : null },
@@ -363,7 +363,8 @@ export async function runSermon(env: SiegeEnv, job: SermonJob, send: Send, ctx?:
     looked: (_name: string, r: unknown) => collect(r, seen, credits, words),
   };
   const system = systemPrompt(list);
-  let note = sermonNote({ lang: body.lang, settings: body.settings, ask: body.ask, today: new Date(now).toISOString().slice(0, 10) });
+  const asked = { lang: body.lang, settings: body.settings, ask: body.ask, today: new Date(now).toISOString().slice(0, 10) };
+  let note = body.ask.kind === 'group' ? groupNote(asked) : sermonNote(asked);
   const tools = { db: bible, country };
   try {
     await count(db, who, 'sermons', now);

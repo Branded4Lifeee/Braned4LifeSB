@@ -443,6 +443,8 @@ export function retry() {
 }
 
 export interface SermonPlanAsk {
+  /** A sermon plan, or a guide for leading a small group. */
+  kind?: 'sermon' | 'group';
   topic: string;
   passage: string;
   audience: 'church' | 'youth' | 'small group' | 'children' | 'outreach';

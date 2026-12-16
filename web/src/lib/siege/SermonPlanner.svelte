@@ -19,7 +19,8 @@
     close,
   }: { nameOf: (ref: string) => string; byCode: Map<string, Book>; open: (ref: string) => void; openAccount: () => void; openSermon: (id: string) => void; close: () => void } = $props();
 
-  let ask: SermonPlanAsk = $state({ topic: '', passage: siege.from?.name ?? '', audience: 'church', minutes: 25, rich: false });
+  let ask: SermonPlanAsk = $state({ topic: '', passage: siege.from?.name ?? '', audience: 'church', minutes: 25, rich: false, kind: 'sermon' });
+  const group = $derived(ask.kind === 'group');
   let copied = $state(false);
 
   const title = $derived(/^##\s*(.+)$/m.exec(sermonPlan.text)?.[1]?.replace(/\*\*/g, '').trim() || ask.topic || ask.passage);
@@ -80,7 +81,15 @@
     </div>
     <p class="quiet small">{t('A plan to pray over and make your own: check every verse and add your own stories.')}</p>
   {:else}
-    <h3>{t('Plan a sermon')}</h3>
+    <div class="kinds" role="radiogroup" aria-label={t('What to write')}>
+      <button type="button" role="radio" aria-checked={!group} class:on={!group} onclick={() => { ask.kind = 'sermon'; ask.minutes = 25; ask.audience = 'church'; }}>
+        <strong>{t('Sermon plan')}</strong><small>{t('For preaching')}</small>
+      </button>
+      <button type="button" role="radio" aria-checked={group} class:on={group} onclick={() => { ask.kind = 'group'; ask.minutes = 60; ask.audience = 'small group'; }}>
+        <strong>{t('Small group guide')}</strong><small>{t('Questions to lead a group')}</small>
+      </button>
+      <i class="glide" class:right={group} aria-hidden="true"></i>
+    </div>
     <form onsubmit={(e) => { e.preventDefault(); void planSermon(ask); }}>
       <label class="field">
         <span>{t('Topic')}</span>
@@ -91,14 +100,14 @@
         <input bind:value={ask.passage} maxlength="60" placeholder={t('For example: Romans 8:18-30')} />
       </label>
       <label class="field">
-        <span>{t('Who will hear it')}</span>
+        <span>{group ? t('Who is in the group') : t('Who will hear it')}</span>
         <select bind:value={ask.audience}>
           {#each AUDIENCE_NAMES as [k, name]}<option value={k}>{t(name)}</option>{/each}
         </select>
       </label>
       <label class="field">
         <span>{t('Length: {n} minutes', { n: ask.minutes })}</span>
-        <input type="range" min="10" max="50" step="5" bind:value={ask.minutes} />
+        <input type="range" min={group ? 30 : 10} max={group ? 120 : 50} step="5" bind:value={ask.minutes} />
       </label>
       {#if siege.rich}
         <label class="check">
@@ -106,7 +115,7 @@
           <span>{t('Richer plan')}<small>{t('Studies longer and writes in more depth. Takes a few minutes.')}</small></span>
         </label>
       {/if}
-      <button class="go" type="submit" disabled={sermonPlan.busy || (!ask.topic.trim() && !ask.passage.trim())}>{sermonPlan.busy ? t('Planning…') : t('Plan the sermon')}</button>
+      <button class="go" type="submit" disabled={sermonPlan.busy || (!ask.topic.trim() && !ask.passage.trim())}>{sermonPlan.busy ? t('Planning…') : group ? t('Write the group guide') : t('Plan the sermon')}</button>
     </form>
     {#if sermonPlan.busy}
       <Brain stage={stageOf(sermonPlan.status?.text)} also={sermonPlan.threads.map((x) => stageOf(x.text))} size="medium" />
@@ -130,6 +139,14 @@
   .check input { width: 22px; height: 22px; margin-top: 2px; accent-color: var(--accent); }
   .check span { display: grid; gap: 2px; font-weight: 600; }
   .check small { font-weight: 400; color: var(--muted); }
+  .kinds { position: relative; display: grid; grid-template-columns: 1fr 1fr; gap: 4px; padding: 4px; border-radius: 18px; border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 70%, transparent); isolation: isolate; }
+  .kinds button { display: grid; gap: 2px; padding: 10px 12px; min-height: 56px; border: 0; border-radius: 14px; background: none; color: var(--muted); font: inherit; text-align: left; cursor: pointer; transition: color 200ms; }
+  .kinds button.on { color: var(--text); }
+  .kinds strong { font-size: 0.95rem; }
+  .kinds small { font-size: 0.78rem; color: var(--muted); }
+  .glide { position: absolute; z-index: -1; top: 4px; bottom: 4px; left: 4px; width: calc(50% - 6px); border-radius: 14px; border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent); background: color-mix(in srgb, var(--accent) 16%, transparent); box-shadow: 0 0 22px -6px var(--accent); transition: transform 380ms cubic-bezier(0.32, 0.72, 0, 1); }
+  .glide.right { transform: translateX(calc(100% + 4px)); }
+  @media (prefers-reduced-motion: reduce) { .glide { transition: none; } }
   .go { min-height: 48px; border-radius: 999px; border: none; background: var(--accent); color: var(--base, #000); font: inherit; font-weight: 600; cursor: pointer; }
   .go:disabled { opacity: 0.45; cursor: default; }
   .answer { font-family: var(--reading-font); font-size: 1.02rem; line-height: 1.65; }
