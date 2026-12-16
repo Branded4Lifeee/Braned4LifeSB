@@ -21,7 +21,7 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
-**Now:** building full messaging (owner asked 2026-12-16 for "full group and private messaging"). Plan in notes/MESSAGING.md: groups that stand on their own (make one, invite by link, members, admins) and private messages between accounts, with block, report and unread counts, on the website and in the app. The plan group chat (worker/chat.ts) stays as it is. Steps 1 and 2 of 5 done: server (worker/messages.ts, migration 0011, tests/messages.test.ts) and the website page (web/src/lib/Messages.svelte, opened from Together, badge on the Together tab). Step 3 now: the app screens (lib/messages/). No release until the owner says.
+**Now:** nothing in progress. Messages (owner asked 2026-12-16 for "full group and private messaging") is built and pushed: notes/MESSAGING.md. Groups that stand on their own (make one, invite link, owner and admins, members) and private messages between accounts, with prayer requests, block, report, mute and unread counts, on the website (Together, then Messages; /StudyBible/messages) and in the app (Together card, count on the Together tab; invite and message links open the app). The plan group chat (worker/chat.ts) is unchanged. Not in a release yet: the app part ships with the next release, when the owner asks for one. No push notifications: new messages show while the app or page is open (and as the count).
 
 Before that: v1.7.5 (build 55) was released on 2026-12-16 from commit a967add: https://github.com/Branded4Lifeee/Braned4LifeSB/releases/tag/v1.7.5. The APK is signed with the b4l key (certificate SHA-256 28:26:EC:8C:...:61:44:F9, same as 1.7.1, so it updates over it), and branded4life.net/download/android serves the same file (SHA-256 checked against update.json). The empty v1.7.2 release the owner made by hand is still there; v1.7.5 is the latest, so phones and the website use it.
 
@@ -31,7 +31,13 @@ The 21-feature list is all done and pushed (tracker: notes/FEATURE_LIST.md).
 - Ko-fi: add the GitHub secrets `KOFI_PAGE` (the Ko-fi page link) and `KOFI_TOKEN` (Ko-fi's webhook verification token), and set Ko-fi's webhook URL to https://branded4life.net/StudyBible/api/kofi. Steps in notes/SIEGE.md under "Ko-fi gifts unlock on their own". Until then the Support card stays hidden.
 - The new design's product summary (.impeccable/, kept out of git until the owner confirms it).
 
-**Next, if asked:** nothing queued.
+**Next, if asked:** a release with Messages in the app; push notifications for messages (needs Firebase Cloud Messaging set up by the owner); a page for the owner to read reported messages (they are in the D1 table `reports` for now).
+
+### 2026-12-16: Messages (groups and private messages)
+- Server: web/worker/messages.ts, /StudyBible/api/messages, tables in worker/migrations/0011_messages.sql (applied by the Website workflow). Tests: web/tests/messages.test.ts. Account delete and the 2-year tidy clear a person's messages (forgetMessages, tidyMessages); the account export includes what they sent.
+- Website: web/src/lib/Messages.svelte and messages.svelte.ts; card at the top of Together, count on the Together tab (asked once a minute). Signing in from an invite link comes back to it.
+- App: lib/messages/ (messages_api.dart, messages_screen.dart, conversation_screen.dart), card in lib/together/together_hub.dart, count on the tab (lib/ui/gallery_nav.dart), links handled in lib/shell.dart, manifest takes /StudyBible/messages/ links. Tests: test/messages_test.dart.
+- Texts are in all five languages, web and app.
 
 ### 2026-12-15: Android project committed
 - android/ is now in the repository and Build compiles it as it is: no more `flutter create` and sed patches on each run, and Gradle and Flutter are cached. Kotlin is in android/app/src/main/kotlin/net/branded4life/studybible/, resources in android/app/src/main/res/; edit the manifest and build.gradle.kts directly. Same app id, label, permissions and signing, so updates install over 1.7.1. First full Build on it passed (run 49670629482, APK signed with the b4l key). Details: notes/ANDROID_BUILD.md.

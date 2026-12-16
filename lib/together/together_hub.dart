@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 import '../data/bible_repository.dart';
 import '../data/user_data.dart';
 import '../i18n/i18n.dart';
+import '../messages/messages_api.dart' show Unread;
 import '../plans/group_plans.dart';
 import '../plans_screen.dart';
 import '../settings.dart';
@@ -24,7 +25,13 @@ class TogetherHub extends StatelessWidget {
     required this.userData,
     required this.onGo,
     required this.onFriend,
+    this.unread,
+    this.onMessages,
   });
+
+  /// Unread messages, and opening Messages.
+  final Unread? unread;
+  final VoidCallback? onMessages;
 
   final BibleRepository repository;
   final Settings settings;
@@ -69,6 +76,8 @@ class TogetherHub extends StatelessWidget {
         padding: EdgeInsets.zero,
         children: [
           TabHeader(title: t('Together'), art: heroArt(92)),
+          if (onMessages case final open?)
+            _MessagesCard(unread: unread, onTap: open),
           _FriendCard(onFriend: onFriend),
           _Label(t('Groups')),
           if (groups.isEmpty)
@@ -264,4 +273,104 @@ class _Empty extends StatelessWidget {
       ),
     ),
   );
+}
+
+/// Messages: groups and private conversations, with the unread count.
+class _MessagesCard extends StatelessWidget {
+  const _MessagesCard({required this.unread, required this.onTap});
+
+  final Unread? unread;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final gold = theme.colorScheme.primary;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 4, 16, 12),
+      child: ListenableBuilder(
+        listenable: unread ?? const AlwaysStoppedAnimation(0),
+        builder: (context, _) {
+          final n = unread?.count ?? 0;
+          return Material(
+            shape: RoundedRectangleBorder(
+              borderRadius: BorderRadius.circular(22),
+              side: BorderSide(color: gold.withValues(alpha: 0.45)),
+            ),
+            clipBehavior: Clip.antiAlias,
+            child: Ink(
+              decoration: BoxDecoration(
+                gradient: RadialGradient(
+                  center: Alignment.topLeft,
+                  radius: 2,
+                  colors: [
+                    gold.withValues(alpha: 0.24),
+                    theme.colorScheme.surfaceContainer,
+                  ],
+                ),
+              ),
+              child: InkWell(
+                onTap: onTap,
+                child: Padding(
+                  padding: const EdgeInsets.all(16),
+                  child: Row(
+                    children: [
+                      Container(
+                        width: 48,
+                        height: 48,
+                        decoration: BoxDecoration(
+                          color: gold,
+                          borderRadius: BorderRadius.circular(16),
+                          boxShadow: [
+                            BoxShadow(
+                              color: gold.withValues(alpha: 0.4),
+                              blurRadius: 24,
+                              offset: const Offset(0, 8),
+                            ),
+                          ],
+                        ),
+                        child: Icon(
+                          Icons.forum_outlined,
+                          color: theme.colorScheme.onPrimary,
+                        ),
+                      ),
+                      const SizedBox(width: 14),
+                      Expanded(
+                        child: Column(
+                          crossAxisAlignment: CrossAxisAlignment.start,
+                          children: [
+                            Text(
+                              t('Messages'),
+                              style: theme.textTheme.titleLarge?.copyWith(
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                            Text(
+                              n > 0
+                                  ? fill(t('{n} unread messages'), {'n': n})
+                                  : t('Your groups and private conversations'),
+                              style: TextStyle(
+                                color: theme.colorScheme.onSurfaceVariant,
+                              ),
+                            ),
+                          ],
+                        ),
+                      ),
+                      if (n > 0)
+                        Badge(
+                          label: Text(n > 99 ? '99+' : '$n'),
+                          backgroundColor: gold,
+                          textColor: theme.colorScheme.onPrimary,
+                          largeSize: 24,
+                        ),
+                    ],
+                  ),
+                ),
+              ),
+            ),
+          );
+        },
+      ),
+    );
+  }
 }

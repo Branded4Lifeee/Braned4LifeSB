@@ -2,14 +2,23 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../i18n/i18n.dart';
+import '../messages/messages_api.dart' show Unread;
 import '../tour/tour_target.dart';
 
 /// The bar along the foot with the five places of the app.
 class GalleryNav extends StatelessWidget {
-  const GalleryNav({super.key, required this.index, required this.onChanged});
+  const GalleryNav({
+    super.key,
+    required this.index,
+    required this.onChanged,
+    this.counts,
+  });
 
   final int index;
   final ValueChanged<int> onChanged;
+
+  /// Unread messages, shown on Together.
+  final Unread? counts;
 
   /// Each place: the id the tour points at, its name, and its line icon,
   /// drawn filled while the place is open.
@@ -97,6 +106,7 @@ class GalleryNav extends StatelessWidget {
                                     colour: i == index
                                         ? scheme.primary
                                         : scheme.onSurfaceVariant,
+                                    count: id == 'together' ? counts : null,
                                   ),
                                 ),
                               ),
@@ -121,12 +131,32 @@ class _Place extends StatelessWidget {
     required this.lit,
     required this.label,
     required this.colour,
+    this.count,
   });
 
   final IconData icon;
   final bool lit;
   final String label;
   final Color colour;
+  final Unread? count;
+
+  Widget _icon(BuildContext context) {
+    final glyph = Icon(icon, key: ValueKey(lit), size: 26, color: colour);
+    final count = this.count;
+    if (count == null) return glyph;
+    final scheme = Theme.of(context).colorScheme;
+    return ListenableBuilder(
+      key: ValueKey(lit),
+      listenable: count,
+      builder: (context, _) => Badge(
+        isLabelVisible: count.count > 0,
+        label: Text(count.count > 99 ? '99+' : '${count.count}'),
+        backgroundColor: scheme.primary,
+        textColor: scheme.onPrimary,
+        child: glyph,
+      ),
+    );
+  }
 
   @override
   Widget build(BuildContext context) => Column(
@@ -138,7 +168,7 @@ class _Place extends StatelessWidget {
         curve: Curves.easeOutBack,
         child: AnimatedSwitcher(
           duration: const Duration(milliseconds: 220),
-          child: Icon(icon, key: ValueKey(lit), size: 26, color: colour),
+          child: _icon(context),
         ),
       ),
       const SizedBox(height: 2),

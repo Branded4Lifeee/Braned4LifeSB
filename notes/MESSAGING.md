@@ -49,6 +49,6 @@ All under /StudyBible/api/messages.
 | DELETE /c/<id>/members/<user> | leave (yourself) or remove (owner/admin) |
 | GET /blocked, PUT /blocked/<user>, DELETE /blocked/<user> | blocks |
 
-## Steps
+## Where it stands (2026-12-16)
 
-1. Server and tests. 2. Website page. 3. App screens. 4. Links (join and message links open the app). 5. Notes, graph.
+All built and pushed: server, website, app, links. The app part reaches phones with the next release. Not done: push notifications (would need Firebase Cloud Messaging), a page to read reports (read the `reports` table in D1 for now), and the graphify graph was not rebuilt in this pass.

@@ -7,6 +7,8 @@ import 'study/share_study.dart' show offerStudy, openSharedLink;
 import 'data/study_share.dart' show readStudy, studyCodeStart;
 import 'plans/group_plans.dart' show groupIdInLink;
 import 'plans_screen.dart' show openGroupLink;
+import 'messages/messages_api.dart';
+import 'messages/messages_screen.dart';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -149,6 +151,20 @@ class _ShellState extends State<Shell>
   late final account =
       widget.account ?? Account(settings: widget.settings, sync: sync);
 
+  /// Unread messages, for the count on Together; asked only when signed in.
+  late final unread = Unread(
+    SiteMessages(widget.settings),
+    signedIn: () => account.signedIn,
+  );
+  Timer? _unreadTimer;
+  bool _wasSignedIn = false;
+
+  void _accountForUnread() {
+    if (account.signedIn == _wasSignedIn) return;
+    _wasSignedIn = account.signedIn;
+    unread.refresh();
+  }
+
   /// Siege asks the server only whether it is on until someone uses it.
   late final siege = widget.siege ?? Siege(settings: widget.settings);
 
@@ -287,6 +303,13 @@ class _ShellState extends State<Shell>
       _lookForUpdate();
       sync.start();
       account.load();
+      account.addListener(_accountForUnread);
+      _unreadTimer = Timer.periodic(const Duration(minutes: 1), (_) {
+        if (WidgetsBinding.instance.lifecycleState ==
+            AppLifecycleState.resumed) {
+          unread.refresh();
+        }
+      });
       siege.loadStatus().catchError((_) {});
     });
   }
@@ -315,6 +338,9 @@ class _ShellState extends State<Shell>
     klove.dispose();
     radio?.dispose();
     player.dispose();
+    _unreadTimer?.cancel();
+    account.removeListener(_accountForUnread);
+    unread.dispose();
     if (widget.account == null) account.dispose();
     if (Siege.current == siege) {
       Siege.current = null;
@@ -333,6 +359,7 @@ class _ShellState extends State<Shell>
       _lookForUpdate();
       _takeFromWidgets();
       sync.resumed();
+      unread.refresh();
     } else if (state != AppLifecycleState.detached) {
       // The place in the reader changes quietly, so hand it over on leaving.
       _syncWidgets();
@@ -440,6 +467,17 @@ class _ShellState extends State<Shell>
     _show(from ?? _today);
   }
 
+  /// Opens Messages, with an invite or message link when one came in.
+  Future<void> openMessages((String, String)? link) async {
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        builder: (_) =>
+            MessagesScreen(account: account, unread: unread, link: link),
+      ),
+    );
+    unread.refresh();
+  }
+
   void _openFromWidget(WidgetTarget target) {
     if (!mounted) return;
     if (target.open == WidgetOpen.signin) {
@@ -478,6 +516,12 @@ class _ShellState extends State<Shell>
       case WidgetOpen.signin:
         break;
       case WidgetOpen.shared:
+        // A group's invite or someone's message link.
+        if (messagesLinkIn(target.text!) case final link?) {
+          _show(_together);
+          openMessages(link);
+          return;
+        }
         // A branded4life.net group plan link.
         if (groupIdInLink(target.text!) case final id?) {
           _show(_today);
@@ -710,6 +754,8 @@ class _ShellState extends State<Shell>
             when(
               _together,
               () => TogetherHub(
+                unread: unread,
+                onMessages: () => openMessages(null),
                 repository: widget.repository,
                 settings: widget.settings,
                 userData: widget.userData,
@@ -758,6 +804,7 @@ class _ShellState extends State<Shell>
             id: 'navbar',
             child: GalleryNav(
               index: tab,
+              counts: unread,
               onChanged: (next) {
                 // Choosing a tab starts afresh from there.
                 _cameFrom = null;
