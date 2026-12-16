@@ -10,7 +10,7 @@ it as it is, and Gradle and Flutter are cached between runs.
 Must not change for phones: application id `net.branded4life.studybible`,
 label "Branded 4 Life", every permission, receiver, service, provider and
 intent filter, the widgets, and signing (apksigner with alias b4l after the
-build, from the ANDROID_KEYSTORE_* secrets), so the APK installs over v1.7.1.
+build, from the ANDROID_KEYSTORE_* secrets), so the APK installs over earlier releases (last: v1.7.5, build 55).
 The "Check the Android project" step in build.yml fails if any of these go.
 
 ## Where things are now

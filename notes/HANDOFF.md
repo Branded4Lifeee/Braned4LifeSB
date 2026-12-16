@@ -21,7 +21,7 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
-**Now (2026-12-16):** releasing the app as v1.7.5 (the owner asked for it; it replaces the 1.7.2 release that was never built). Steps: 1) bump pubspec.yaml to 1.7.5+55, appVersion/appBuild in lib/app_info_screen.dart, and a 1.7.5 section at the top of CHANGELOG.md; 2) wait for Build to pass on that commit; 3) run Build on main with "Publish" ticked, which makes the v1.7.5 release (APK signed with the b4l key from the ANDROID_KEYSTORE_* secrets, plus update.json); 4) check that "Android app to the website" copied it and branded4life.net/download/android serves it. Current step: 2 (version bumped and pushed; waiting for Build).
+**Now:** nothing in progress. v1.7.5 (build 55) was released on 2026-12-16 from commit a967add: https://github.com/Branded4Lifeee/Braned4LifeSB/releases/tag/v1.7.5. The APK is signed with the b4l key (certificate SHA-256 28:26:EC:8C:...:61:44:F9, same as 1.7.1, so it updates over it), and branded4life.net/download/android serves the same file (SHA-256 checked against update.json). The empty v1.7.2 release the owner made by hand is still there; v1.7.5 is the latest, so phones and the website use it.
 
 The 21-feature list is all done and pushed (tracker: notes/FEATURE_LIST.md).
 
