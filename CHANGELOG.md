@@ -1,5 +1,7 @@
 # Changelog
 
+## 1.7.7 (2026-12-16)
+- Smoother: no more stutter opening Explore and its pages. The picture tiles and menu cards draw far less on each frame, the tiles rise in only the first time, and changing tabs is lighter.
 ## 1.7.6 (2026-12-16)
 - The app now looks like the website: a bar at the top with search, Siege and reading display on every page, a floating dock, and Today as a film still with the verse of the day, a card for your reading, your streak and For today cards.
 - Explore opens with picture tiles, Stories has its own, and each room's pages are cards.
