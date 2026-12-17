@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.7.8 (2026-12-16)
+- Smoother everywhere: the sparks, Today's moving picture and large pictures take far less work to draw.
+- The app looks for an update every time it opens, and reminds you each time until you install or skip it.
 ## 1.7.7 (2026-12-16)
 - Smoother: no more stutter opening Explore and its pages. The picture tiles and menu cards draw far less on each frame, the tiles rise in only the first time, and changing tabs is lighter.
 ## 1.7.6 (2026-12-16)
