@@ -305,7 +305,7 @@ class _ShellState extends State<Shell>
       _takeFromWidgets();
       _keepReminder();
       _sendCar();
-      _lookForUpdate();
+      _lookForUpdate(opening: true);
       sync.start();
       // Explore's pictures, decoded now so the first visit there does not
       // wait on them mid-animation.
@@ -601,10 +601,18 @@ class _ShellState extends State<Shell>
     if (picked != null && mounted) _read(picked);
   }
 
-  Future<void> _lookForUpdate() async {
+  Future<void> _lookForUpdate({bool opening = false}) async {
     final updates = widget.updates;
     if (updates == null) return;
-    await updates.checkQuietly();
+    await updates.checkQuietly(opening: opening);
+    _announceUpdate();
+  }
+
+  /// Opens the message about a new version, if one is waiting. It is tried
+  /// again on coming back to Today, so it is not lost while reading.
+  Future<void> _announceUpdate() async {
+    final updates = widget.updates;
+    if (updates == null) return;
     // The message opens only on Today, never over reading, the tour or another
     // page.
     if (!mounted || tab != _today || _tour != null || klove.shown) return;
@@ -695,6 +703,9 @@ class _ShellState extends State<Shell>
       tab = next;
     });
     if (!MediaQuery.disableAnimationsOf(context)) _enter.forward(from: 0);
+    if (next == _today) {
+      WidgetsBinding.instance.addPostFrameCallback((_) => _announceUpdate());
+    }
   }
 
   @override

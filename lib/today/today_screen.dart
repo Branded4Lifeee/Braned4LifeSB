@@ -246,155 +246,164 @@ class TodayScreen extends StatelessWidget {
 
     return SizedBox(
       height: height,
-      child: ShaderMask(
-        // The still fades in from the page above and out into the page below.
-        blendMode: BlendMode.dstIn,
-        shaderCallback: (box) => const LinearGradient(
-          begin: Alignment.topCenter,
-          end: Alignment.bottomCenter,
-          colors: [
-            Color(0x00000000),
-            Color(0xFF000000),
-            Color(0xFF000000),
-            Color(0x00000000),
-          ],
-          stops: [0, 0.14, 0.86, 1],
-        ).createShader(box),
-        child: Stack(
-          fit: StackFit.expand,
-          children: [
-            GestureDetector(
-              onTap: () => _open(
-                context,
-                ArtScreen(
-                  repository: repository,
-                  art: art,
-                  store: pictureStore,
-                  heroTag: 'art-today-${art.number}',
-                ),
+      child: Stack(
+        fit: StackFit.expand,
+        children: [
+          GestureDetector(
+            onTap: () => _open(
+              context,
+              ArtScreen(
+                repository: repository,
+                art: art,
+                store: pictureStore,
+                heroTag: 'art-today-${art.number}',
               ),
-              child: Hero(
-                tag: 'art-today-${art.number}',
-                child: Drift(
-                  child: ColorFiltered(
-                    colorFilter: const ColorFilter.matrix(_filmGrade),
-                    child: ArtImage(
-                      art,
-                      store: pictureStore,
-                      alignment: const Alignment(0, -0.44),
-                    ),
+            ),
+            child: Hero(
+              tag: 'art-today-${art.number}',
+              // The picture is drawn once with its grade; the slow drift
+              // only moves that finished picture.
+              child: Drift(
+                child: RepaintBoundary(
+                  child: ArtImage(
+                    art,
+                    store: pictureStore,
+                    alignment: const Alignment(0, -0.44),
+                    grade: const ColorFilter.matrix(_filmGrade),
                   ),
                 ),
               ),
             ),
-            IgnorePointer(
+          ),
+          IgnorePointer(
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                gradient: LinearGradient(
+                  begin: Alignment.bottomCenter,
+                  end: Alignment.topCenter,
+                  colors: [
+                    scheme.surface,
+                    scheme.surface.withValues(alpha: 0.55),
+                    scheme.surface.withValues(alpha: 0),
+                  ],
+                  stops: const [0.02, 0.45, 1],
+                ),
+              ),
+            ),
+          ),
+          // The still comes in from the page above, painted rather than
+          // masked, which would cost a layer on every frame of the drift.
+          Positioned(
+            left: 0,
+            right: 0,
+            top: 0,
+            height: height * 0.16,
+            child: IgnorePointer(
               child: DecoratedBox(
                 decoration: BoxDecoration(
                   gradient: LinearGradient(
-                    begin: Alignment.bottomCenter,
-                    end: Alignment.topCenter,
+                    begin: Alignment.topCenter,
+                    end: Alignment.bottomCenter,
                     colors: [
                       scheme.surface,
-                      scheme.surface.withValues(alpha: 0.55),
                       scheme.surface.withValues(alpha: 0),
                     ],
-                    stops: const [0.02, 0.45, 1],
                   ),
                 ),
               ),
             ),
-            if (Theme.of(context).brightness == Brightness.dark)
-              const IgnorePointer(child: CustomPaint(painter: _Rays())),
-            Positioned(
-              left: 24,
-              right: 24,
-              bottom: 40 + screen.height * 0.04,
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                mainAxisSize: MainAxisSize.min,
-                children: [
-                  RevealWords(
-                    text,
-                    style: TextStyle(
-                      fontFamily: 'Spectral',
-                      fontSize: size,
-                      height: 1.12,
-                      letterSpacing: -0.012 * size,
-                      color: scheme.onSurface,
-                      shadows: [
-                        Shadow(
-                          color: scheme.surface.withValues(alpha: 0.7),
-                          blurRadius: 18,
-                          offset: const Offset(0, 1),
-                        ),
-                      ],
-                    ),
-                  ),
-                  const SizedBox(height: 12),
-                  Semantics(
-                    header: true,
-                    child: Text(
-                      t('Verse of the day').toUpperCase(),
-                      style: TextStyle(
-                        fontSize: 12,
-                        letterSpacing: 2.6,
-                        fontWeight: FontWeight.w700,
-                        color: scheme.primary,
-                      ),
-                    ),
-                  ),
-                  const SizedBox(height: 16),
-                  Wrap(
-                    alignment: WrapAlignment.spaceBetween,
-                    crossAxisAlignment: WrapCrossAlignment.center,
-                    spacing: 8,
-                    runSpacing: 8,
-                    children: [
-                      Padding(
-                        padding: const EdgeInsets.only(right: 8),
-                        child: Text(
-                          ref,
-                          style: TextStyle(
-                            fontSize: 15,
-                            color: scheme.onSurface.withValues(alpha: 0.85),
-                          ),
-                        ),
-                      ),
-                      Row(
-                        mainAxisSize: MainAxisSize.min,
-                        children: [
-                          Flexible(
-                            child: _Glass(
-                              onTap: () => onGo(at),
-                              child: Text(
-                                t('Read in context'),
-                                maxLines: 1,
-                                overflow: TextOverflow.ellipsis,
-                                style: const TextStyle(
-                                  fontSize: 14,
-                                  fontWeight: FontWeight.w700,
-                                ),
-                              ),
-                            ),
-                          ),
-                          if (device != null) ...[
-                            const SizedBox(width: 8),
-                            _Glass(
-                              round: true,
-                              tooltip: t('Share'),
-                              onTap: () => device.share('“$text” $ref'),
-                              child: const Icon(Icons.ios_share, size: 18),
-                            ),
-                          ],
-                        ],
+          ),
+          if (Theme.of(context).brightness == Brightness.dark)
+            const IgnorePointer(child: CustomPaint(painter: _Rays())),
+          Positioned(
+            left: 24,
+            right: 24,
+            bottom: 40 + screen.height * 0.04,
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                RevealWords(
+                  text,
+                  style: TextStyle(
+                    fontFamily: 'Spectral',
+                    fontSize: size,
+                    height: 1.12,
+                    letterSpacing: -0.012 * size,
+                    color: scheme.onSurface,
+                    shadows: [
+                      Shadow(
+                        color: scheme.surface.withValues(alpha: 0.7),
+                        blurRadius: 18,
+                        offset: const Offset(0, 1),
                       ),
                     ],
                   ),
-                ],
-              ),
+                ),
+                const SizedBox(height: 12),
+                Semantics(
+                  header: true,
+                  child: Text(
+                    t('Verse of the day').toUpperCase(),
+                    style: TextStyle(
+                      fontSize: 12,
+                      letterSpacing: 2.6,
+                      fontWeight: FontWeight.w700,
+                      color: scheme.primary,
+                    ),
+                  ),
+                ),
+                const SizedBox(height: 16),
+                Wrap(
+                  alignment: WrapAlignment.spaceBetween,
+                  crossAxisAlignment: WrapCrossAlignment.center,
+                  spacing: 8,
+                  runSpacing: 8,
+                  children: [
+                    Padding(
+                      padding: const EdgeInsets.only(right: 8),
+                      child: Text(
+                        ref,
+                        style: TextStyle(
+                          fontSize: 15,
+                          color: scheme.onSurface.withValues(alpha: 0.85),
+                        ),
+                      ),
+                    ),
+                    Row(
+                      mainAxisSize: MainAxisSize.min,
+                      children: [
+                        Flexible(
+                          child: _Glass(
+                            onTap: () => onGo(at),
+                            child: Text(
+                              t('Read in context'),
+                              maxLines: 1,
+                              overflow: TextOverflow.ellipsis,
+                              style: const TextStyle(
+                                fontSize: 14,
+                                fontWeight: FontWeight.w700,
+                              ),
+                            ),
+                          ),
+                        ),
+                        if (device != null) ...[
+                          const SizedBox(width: 8),
+                          _Glass(
+                            round: true,
+                            tooltip: t('Share'),
+                            onTap: () => device.share('“$text” $ref'),
+                            child: const Icon(Icons.ios_share, size: 18),
+                          ),
+                        ],
+                      ],
+                    ),
+                  ],
+                ),
+              ],
             ),
-          ],
-        ),
+          ),
+        ],
       ),
     );
   }

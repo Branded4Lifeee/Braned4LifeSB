@@ -41,7 +41,7 @@ class _Spark {
 class _EmbersState extends State<Embers> with SingleTickerProviderStateMixin {
   final _random = Random();
   late final List<_Spark> _sparks = List.generate(
-    30,
+    22,
     (_) => _Spark(_random, anywhere: true),
   );
   late final _ticker = createTicker(_tick);
@@ -116,20 +116,22 @@ class _Sparks extends CustomPainter {
         s.x * size.width + sin(s.phase + s.age * 0.9) * s.sway,
         s.y * size.height,
       );
-      final r = s.radius * 4.5 * (1 - t * 0.4);
-      final paint = Paint()
-        ..blendMode = BlendMode.plus
-        ..shader = RadialGradient(
-          colors: [
-            const Color(0xFFFFECC8).withValues(alpha: alpha),
-            colour.withValues(alpha: alpha * 0.8),
-            colour.withValues(alpha: 0),
-          ],
-          stops: const [0, 0.25, 1],
-        ).createShader(Rect.fromCircle(center: centre, radius: r));
-      canvas.drawCircle(centre, r, paint);
+      final r = s.radius * (1 - t * 0.4);
+      // Plain circles in one colour each: a soft halo and a bright core.
+      // A gradient per spark meant thirty new shaders on every frame.
+      _halo.color = colour.withValues(alpha: alpha * 0.16);
+      canvas.drawCircle(centre, r * 4, _halo);
+      _core.color = Color.lerp(
+        const Color(0xFFFFECC8),
+        colour,
+        0.35,
+      )!.withValues(alpha: alpha);
+      canvas.drawCircle(centre, r * 1.1, _core);
     }
   }
+
+  static final _halo = Paint()..blendMode = BlendMode.plus;
+  static final _core = Paint()..blendMode = BlendMode.plus;
 
   @override
   bool shouldRepaint(_Sparks old) => false;

@@ -111,8 +111,11 @@ void main() {
     await tester.tap(find.text('Later'));
     await tester.pumpAndSettle();
     expect(find.text('Download in the browser'), findsNothing);
-    // It stays on Today, without a connection, but does not pop up again.
+    // Opened again, it says so again, even without a connection.
     await open(tester, await updates(null), key: const ValueKey('again'));
+    expect(find.text('Download in the browser'), findsOneWidget);
+    await tester.tap(find.text('Later'));
+    await tester.pumpAndSettle();
     expect(find.text('Download in the browser'), findsNothing);
     await tester.tap(find.text('Version 9.0.0 is ready'));
     await tester.pumpAndSettle();

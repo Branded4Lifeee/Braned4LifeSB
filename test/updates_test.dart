@@ -53,13 +53,18 @@ void main() {
     expect(isNewerVersion('1.0', '1.0.0'), isFalse);
   });
 
-  test('a newer version is offered, and announced only once', () async {
+  test('a newer version is offered, and announced once each opening', () async {
     final found = updates(manifest('1.1.0', 11));
     expect(await found.check(), Checked.newer);
     expect(found.offered!.version, '1.1.0');
     expect(found.offered!.releases.first.changes, ['A new thing']);
     expect(found.announce(), isNotNull);
     expect(found.announce(), isNull);
+    // Opened again later, it is announced again until installed or skipped.
+    final again = updates(null);
+    expect(again.announce(), isNotNull);
+    again.skip();
+    expect(updates(null).announce(), isNull);
   });
 
   test('the same or an older version is not offered', () async {
@@ -78,20 +83,25 @@ void main() {
     expect(calls, 2);
   });
 
-  test('it looks by itself about once a day, and not at all if off', () async {
-    final found = updates(manifest('1.1.0', 11));
-    await found.checkQuietly();
-    await found.checkQuietly();
-    expect(calls, 1);
-    clock = clock.add(const Duration(hours: 25));
-    await found.checkQuietly();
-    expect(calls, 2);
+  test(
+    'it looks on every opening, every half hour otherwise, never if off',
+    () async {
+      final found = updates(manifest('1.1.0', 11));
+      await found.checkQuietly();
+      await found.checkQuietly();
+      expect(calls, 1);
+      await found.checkQuietly(opening: true);
+      expect(calls, 2);
+      clock = clock.add(const Duration(minutes: 31));
+      await found.checkQuietly();
+      expect(calls, 3);
 
-    found.automatic = false;
-    clock = clock.add(const Duration(days: 3));
-    await found.checkQuietly();
-    expect(calls, 2);
-  });
+      found.automatic = false;
+      clock = clock.add(const Duration(days: 3));
+      await found.checkQuietly(opening: true);
+      expect(calls, 3);
+    },
+  );
 
   test('what was found is remembered without a connection', () async {
     await updates(manifest('1.1.0', 11)).check();

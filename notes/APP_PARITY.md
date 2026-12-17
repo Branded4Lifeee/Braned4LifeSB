@@ -44,7 +44,7 @@ Compared side by side at phone size (website at branded4life.net/StudyBible, app
 
 ## Keeping it smooth
 
-Rules from the Explore stutter fix (1.7.6): paint picture grades with `DecorationImage(colorFilter:)`, not `ColorFiltered`; animate only move and fade over a `RepaintBoundary`, never scale or clip on every frame; one blurred shadow per card; no `clipBehavior` on cards (InkWell `borderRadius` keeps the ink in). The Embers overlay redraws the whole screen 30 times a second, so everything under it must be cheap to draw.
+Rules from the Explore stutter fix (1.7.6): paint picture grades with `DecorationImage(colorFilter:)`, not `ColorFiltered`; animate only move and fade over a `RepaintBoundary`, never scale or clip on every frame; one blurred shadow per card; no `clipBehavior` on cards (InkWell `borderRadius` keeps the ink in). The Embers overlay redraws the whole screen 30 times a second, so everything under it must be cheap to draw. No ShaderMask or ColorFiltered around anything that moves (Today's drift): use painted gradients and ArtImage `grade`.
 
 ## Still different
 - No drop cap on the first verse, no reading progress thread, no Present button in the app reader.

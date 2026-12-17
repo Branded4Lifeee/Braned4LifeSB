@@ -8,7 +8,8 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'changelog.dart';
 import 'update_install.dart';
 
-const releasesAddress = 'https://github.com/Branded4Lifeee/Braned4LifeSB/releases';
+const releasesAddress =
+    'https://github.com/Branded4Lifeee/Braned4LifeSB/releases';
 
 /// Published beside every release; the address always leads to the latest.
 final updateAddress = Uri.parse('$releasesAddress/latest/download/update.json');
@@ -92,7 +93,7 @@ class Updates extends ChangeNotifier {
   static const _checked = 'updates.checked';
   static const _skipped = 'updates.skipped';
   static const _announced = 'updates.announced';
-  static const _between = Duration(hours: 24);
+  static const _between = Duration(minutes: 30);
 
   final SharedPreferences _store;
 
@@ -121,18 +122,22 @@ class Updates extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// The version to announce with a message, only once for each one.
+  /// The version to announce with a message: once each time the app is
+  /// opened, until it is installed or skipped.
   Update? announce() {
     final update = offered;
-    if (update == null || _store.getInt(_announced) == update.build) {
-      return null;
-    }
+    if (update == null || _announcedNow == update.build) return null;
     seen(update);
     return update;
   }
 
-  /// The reader has had the message for this version.
-  void seen(Update update) => _store.setInt(_announced, update.build);
+  int? _announcedNow;
+
+  /// The reader has had the message for this version, this time round.
+  void seen(Update update) {
+    _announcedNow = update.build;
+    _store.setInt(_announced, update.build);
+  }
 
   void skip() {
     final build = _latest?.build;
@@ -141,11 +146,13 @@ class Updates extends ChangeNotifier {
     notifyListeners();
   }
 
-  /// At most one successful look a day, and silent when there is no internet.
-  Future<void> checkQuietly() async {
+  /// Looks each time the app is opened (unless turned off), and on coming
+  /// back to it at most every half hour; silent when there is no internet.
+  Future<void> checkQuietly({bool opening = false}) async {
     if (!automatic) return;
     final last = _store.getInt(_checked);
-    if (last != null &&
+    if (!opening &&
+        last != null &&
         _now().difference(DateTime.fromMillisecondsSinceEpoch(last)).abs() <
             _between) {
       return;
