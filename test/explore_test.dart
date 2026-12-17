@@ -48,10 +48,13 @@ void main() {
     );
   });
 
-  testWidgets('the About page names the maker and source', (tester) async {
+  testWidgets('the About page names the maker, with no source link', (
+    tester,
+  ) async {
     await tester.pumpWidget(const MaterialApp(home: AppInfoScreen()));
     expect(find.textContaining('Made by GhostKrampus'), findsOneWidget);
-    expect(find.text(sourceAddress), findsOneWidget);
+    expect(find.textContaining('github.com/Branded4Lifeee'), findsNothing);
+    expect(find.text('Open on GitHub'), findsNothing);
   });
 
   testWidgets('the timeline starts with the oldest books and jumps by chart', (

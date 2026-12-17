@@ -357,7 +357,7 @@ class _UpdateSettingsState extends State<UpdateSettings> {
           SwitchListTile(
             title: const Text('Check by itself'),
             subtitle: const Text(
-              'About once a day, when there is internet, the app asks GitHub '
+              'Each time the app opens, when there is internet, it asks GitHub '
               'whether there is a newer version. Your notes and what you type '
               'are not sent. GitHub sees your internet address, as any '
               'website does.',

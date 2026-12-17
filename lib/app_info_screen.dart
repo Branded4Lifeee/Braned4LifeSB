@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:flutter/services.dart';
 import 'package:url_launcher/url_launcher.dart';
 
 import 'about_screen.dart';
@@ -7,13 +6,11 @@ import 'ui/gallery.dart';
 import 'update/update_views.dart';
 import 'update/updates.dart';
 
-const sourceAddress = 'https://github.com/Branded4Lifeee/Braned4LifeSB';
-
 /// Keep both in step with the version in pubspec.yaml.
 const appVersion = '1.7.8';
 const appBuild = 58;
 
-/// Who made the app and where its source is.
+/// Who made the app, its version and updates.
 class AppInfoScreen extends StatelessWidget {
   const AppInfoScreen({super.key, this.updates});
 
@@ -54,24 +51,6 @@ class AppInfoScreen extends StatelessWidget {
             'An offline study Bible with the books most Bibles leave out. '
             'It is free. Your notes and what you type stay on your phone.',
             textAlign: TextAlign.center,
-          ),
-          const SizedBox(height: 24),
-          const Text('Find the source on GitHub:', textAlign: TextAlign.center),
-          const SelectableText(sourceAddress, textAlign: TextAlign.center),
-          const SizedBox(height: 12),
-          FilledButton.icon(
-            icon: const Icon(Icons.open_in_new),
-            label: const Text('Open on GitHub'),
-            onPressed: () => launchUrl(
-              Uri.parse(sourceAddress),
-              mode: LaunchMode.externalApplication,
-            ),
-          ),
-          TextButton.icon(
-            icon: const Icon(Icons.copy),
-            label: const Text('Copy address'),
-            onPressed: () =>
-                Clipboard.setData(const ClipboardData(text: sourceAddress)),
           ),
           const Divider(height: 32),
           ListTile(
