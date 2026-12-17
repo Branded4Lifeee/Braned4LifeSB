@@ -10,7 +10,7 @@ import 'update/updates.dart';
 const appVersion = '1.7.8';
 const appBuild = 58;
 
-/// Who made the app, its version and updates.
+/// The app's name, version and updates.
 class AppInfoScreen extends StatelessWidget {
   const AppInfoScreen({super.key, this.updates});
 
@@ -45,13 +45,6 @@ class AppInfoScreen extends StatelessWidget {
             ),
           ),
           const Text('Version $appVersion', textAlign: TextAlign.center),
-          const SizedBox(height: 20),
-          const Text(
-            'Made by GhostKrampus.\n\n'
-            'An offline study Bible with the books most Bibles leave out. '
-            'It is free. Your notes and what you type stay on your phone.',
-            textAlign: TextAlign.center,
-          ),
           const Divider(height: 32),
           ListTile(
             title: const Text("What's new"),

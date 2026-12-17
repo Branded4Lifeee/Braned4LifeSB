@@ -48,11 +48,12 @@ void main() {
     );
   });
 
-  testWidgets('the About page names the maker, with no source link', (
+  testWidgets('the About page is short, with no source link', (
     tester,
   ) async {
     await tester.pumpWidget(const MaterialApp(home: AppInfoScreen()));
-    expect(find.textContaining('Made by GhostKrampus'), findsOneWidget);
+    expect(find.textContaining('Version $appVersion'), findsOneWidget);
+    expect(find.textContaining('Made by'), findsNothing);
     expect(find.textContaining('github.com/Branded4Lifeee'), findsNothing);
     expect(find.text('Open on GitHub'), findsNothing);
   });

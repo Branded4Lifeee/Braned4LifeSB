@@ -26,7 +26,6 @@
 </table>
 
 <p align="center">
-  <a href="#why-i-made-this">Why</a> &nbsp;·&nbsp;
   <a href="#see-it-move">See it move</a> &nbsp;·&nbsp;
   <a href="#what-you-get">Features</a> &nbsp;·&nbsp;
   <a href="#every-connection">Connections</a> &nbsp;·&nbsp;
@@ -34,22 +33,6 @@
   <a href="#install">Install</a> &nbsp;·&nbsp;
   <a href="#questions">Questions</a>
 </p>
-
----
-
-## Why I made this
-
-I got tired of having to pay to learn more about God.
-
-Every time I wanted to go deeper, there seemed to be another price in the way.
-
-Yet so much of what helps you understand the Bible already belongs to everyone: free translations, the Hebrew and Greek texts, dictionaries and commentaries written long ago, and old books most people have never been shown.
-
-So I put them together in one place and I am giving it away. No price, no ads, and an account only if you want one. Just you and the words.
-
-If you know someone who has wanted to learn more and hit a price, send them here.
-
-*GhostKrampus*
 
 ---
 
@@ -339,4 +322,4 @@ The complete list is in the app, under About.
 
 ---
 
-<p align="center"><img src="archive/website/site/img/icon-96.webp" width="48" alt=""><br>Made by GhostKrampus.</p>
+<p align="center"><img src="archive/website/site/img/icon-96.webp" width="48" alt=""></p>
