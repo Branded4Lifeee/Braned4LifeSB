@@ -11,12 +11,14 @@
   import { blocks, plainText, parseToken } from './answer';
   import Answer from './Answer.svelte';
   import SermonPlanner from './SermonPlanner.svelte';
+  import SiegeTools, { TOOLS, type Tool } from './SiegeTools.svelte';
   import Brain from './Brain.svelte';
   import { stageOf, type Stage } from './brain';
 
   let { books, country = null, go, openAccount, openSermon }: { books: Book[]; country?: string | null; go: (p: Place) => void; openAccount: () => void; openSermon: (id: string) => void } = $props();
 
-  let view: 'chat' | 'history' | 'settings' | 'sermon' = $state('chat');
+  let view: 'chat' | 'history' | 'settings' | 'sermon' | 'tool' = $state('chat');
+  let tool: Tool = $state('four');
   let draft = $state('');
   let list: HTMLElement | undefined = $state();
   let input: HTMLTextAreaElement | undefined = $state();
@@ -138,6 +140,8 @@
 
     {#if view === 'sermon'}
       <SermonPlanner {nameOf} {byCode} open={openInReader} {openAccount} {openSermon} close={() => (siege.open = false)} />
+    {:else if view === 'tool'}
+      <SiegeTools {tool} about={siege.from?.name ?? ''} busy={siege.busy} send={(text) => { newConversation(); void send(text); }} back={() => (view = 'chat')} />
     {:else if view === 'history'}
       <div class="scroll">
         <button class="newchat" onclick={() => { newConversation(); view = 'chat'; }}>{t('New conversation')}</button>
@@ -219,6 +223,9 @@
               <strong>{t('Plan a sermon')}</strong>
               <span>{t('Siege studies the passage and drafts a full plan you can save to your sermon notes.')}</span>
             </button>
+            <div class="tools">
+              {#each TOOLS as x (x.id)}<button class="plan" onclick={() => ((tool = x.id), (view = 'tool'))}><strong>{t(x.title)}</strong><span>{t(x.under)}</span></button>{/each}
+            </div>
           </div>
         {:else}
           {#each conversation.said as s, i (s.at + s.role)}
@@ -325,6 +332,8 @@
   .scroll { flex: 1; overflow-y: auto; padding: var(--space-4); display: flex; flex-direction: column; gap: var(--space-3); }
   .welcome .tag { margin: 0 0 var(--space-2); font-family: var(--ui-font); font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); }
   .welcome .lede { font-family: var(--reading-font); font-size: 1.15rem; line-height: 1.6; }
+  .tools { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); margin-top: var(--space-2); }
+  .tools .plan { width: 100%; margin: 0; align-content: start; }
   .starters { display: flex; flex-direction: column; gap: var(--space-2); margin-top: var(--space-3); }
   .starters button { text-align: left; min-height: 44px; padding: var(--space-2) var(--space-4); border-radius: var(--radius); border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 60%, transparent); color: var(--text); font: inherit; cursor: pointer; }
   .starters button:hover { border-color: var(--accent); }

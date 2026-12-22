@@ -2,6 +2,7 @@
 // name, the part of the site it belongs to, and a few other words people may
 // type for it. The names are the pages' own titles, so they are translated.
 import { msg } from './i18n/msg';
+import { MOMENT_PAGES, viewOf } from './moments/pages';
 
 export type Part = 'bible' | 'study' | 'library' | 'together' | 'you';
 
@@ -70,6 +71,7 @@ export const PAGES: Page[] = [
   { view: 'about', title: msg('Sources and credits'), part: 'you', also: 'about licenses' },
   { view: 'privacy', title: msg('Privacy'), part: 'you' },
   { view: 'terms', title: msg('Terms of use'), part: 'you' },
+  ...MOMENT_PAGES.map((p): Page => ({ view: viewOf(p), title: p.title, part: p.key === 'iphone' ? 'you' : p.room === 'now' ? 'bible' : 'study', also: p.also })),
 ];
 
 /** Lower case, without accents, so "génesis" finds "Genesis". */

@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { MOMENTS, historyFor, smallHours } from './moments/moments';
+  import { dayNumber as kidDay } from './kids';
   import { siege, openSiege } from './siege/siege.svelte';
   import { t, lang, locale } from './i18n/index.svelte';
   // Where the site opens, as lib/today/today_screen.dart: today's reading over
@@ -34,6 +36,7 @@
     openYours,
     openTogether,
     openDevotional,
+    openMoment,
     held = [],
   }: {
     books: Book[];
@@ -45,6 +48,7 @@
     openPrayer: () => void;
     openFeasts: () => void;
     openLight: () => void;
+    openMoment: (room: 'now' | 'discover', key: string) => void;
     openPath: (id: string | null, step?: number | null) => void;
     openMemory: () => void;
     openYours: () => void;
@@ -80,6 +84,8 @@
   let sharedVerse = $state(false);
 
   const now = new Date();
+  const word = MOMENTS.words[kidDay(now) % MOMENTS.words.length];
+  const past = historyFor(now);
   const greeting = $derived(now.getHours() < 12 ? t('Good morning') : now.getHours() < 18 ? t('Good afternoon') : t('Good evening'));
   /** A feast's date and how far off it is, in the chosen language. */
   const when = (day: number) => {
@@ -338,6 +344,13 @@
   <section class="for" aria-labelledby="for-title">
     <h2 id="for-title">{t('For today')}</h2>
     <div class="cards">
+      {#if smallHours(now)}
+        <button class="card" onclick={() => openMoment('now', 'night')}>
+          <small>{t('Awake?')}</small>
+          <strong>{t('3 a.m.')}</strong>
+          <span>{t('Awake in the dark: one psalm, one prayer')}</span>
+        </button>
+      {/if}
       <button class="card" onclick={openPrayer}>
         <small>{eveningAt(now) ? t('Evening prayer') : t('Morning prayer')}</small>
         <strong>{t('Daily prayer')}</strong>
@@ -369,6 +382,21 @@
         <small>{t('When you need it')}</small>
         <strong>{t('How are you?')}</strong>
         <span>{t('Passages for how you feel')}</span>
+      </button>
+      <button class="card" onclick={() => openMoment('now', 'sos')}>
+        <small>{t('Right now')}</small>
+        <strong>{t('Emergency verses')}</strong>
+        <span>{t('Fear, anger, temptation, grief')}</span>
+      </button>
+      <button class="card" onclick={() => openMoment('discover', 'word')}>
+        <small>{t('Word of the day')}</small>
+        <strong lang="en">{word[2]}</strong>
+        <span lang="en">{word[3]}</span>
+      </button>
+      <button class="card" onclick={() => openMoment('discover', 'history')}>
+        <small>{past.days ? t('Next, in {n} days', { n: past.days }) : t('On this day')}</small>
+        <strong>{past.entry.year}</strong>
+        <span lang="en">{past.entry.what}</span>
       </button>
     </div>
   </section>

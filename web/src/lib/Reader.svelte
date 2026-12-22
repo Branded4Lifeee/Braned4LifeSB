@@ -11,7 +11,10 @@
   import StudyPanel from './StudyPanel.svelte';
   import { chapterRead } from './plans';
   import { noteReadingDay } from './streak';
-  import { chapterMarks, onChange, markRead, markUnread, isRead, type Mark } from './user/store';
+  import { chapterMarks, chaptersRead, onChange, markRead, markUnread, isRead, type Mark } from './user/store';
+  import { measuresIn, type Tapped } from './moments/moments';
+  import { bookDone } from './moments/finish';
+  import MeasureSheet from './moments/MeasureSheet.svelte';
   import { saving } from './user/status.svelte';
   import { onMount } from 'svelte';
   import { settings, type Place } from './settings.svelte';
@@ -34,6 +37,14 @@
   let shown: Place | null = $state(null);
   let rulerY = $state(0);
   let presenting = $state(false);
+  /** One verse at a time, full screen. */
+  let swiping = $state(false);
+  /** The book just finished, for its last page. */
+  let ended: Book | null = $state(null);
+  let tapped: Tapped | null = $state(null);
+  let measuring = $state(false);
+  // English text cut into plain pieces and measures to tap; only the Bible's own books use them.
+  const cut = (text: string): Tapped[] => (focus || !shown || shown.book > 83 ? [{ text }] : measuresIn(text));
   let art: Engraving[] = $state([]);
   let skips: Skipped[] = $state([]);
   let opened: Set<number> = $state(new Set());
@@ -170,15 +181,25 @@
   function maybeRead(at: Place) {
     if (lingered && atEnd && !read) {
       read = true;
-      void saving(markRead(at.book, at.chapter).then(() => chapterRead(at.book, at.chapter, books).catch(() => {})));
+      void saving(finish(at));
     }
+  }
+  /** Marks a chapter read; the last one left in a book opens its last page. */
+  async function finish(at: Place) {
+    const before = await chaptersRead();
+    await markRead(at.book, at.chapter);
+    await chapterRead(at.book, at.chapter, books).catch(() => {});
+    const b = books.find((x) => x.id === at.book);
+    if (!b || before.has(`${at.book}.${at.chapter}`)) return;
+    before.set(`${at.book}.${at.chapter}`, Date.now());
+    if (bookDone(before, b)) ended = b;
   }
   function toggleRead() {
     if (!shown) return;
     read = !read;
     const { book, chapter } = shown;
     if (read) void noteReadingDay();
-    void saving(read ? markRead(book, chapter).then(() => chapterRead(book, chapter, books).catch(() => {})) : markUnread(book, chapter));
+    void saving(read ? finish({ book, chapter }) : markUnread(book, chapter));
   }
 
   // Scrolls to a verse asked for (from a cross-reference, a word's uses, a
@@ -352,6 +373,35 @@
   {#await import('./Presenter.svelte') then { default: Presenter }}<Presenter {books} place={shown as Place} close={() => (presenting = false)} />{/await}
 {/if}
 
+{#if swiping && shown}
+  {@const from = shown as Place}
+  {#await import('./moments/Swipe.svelte') then { default: Swipe }}
+    {#key `${from.book}.${from.chapter}`}
+      <Swipe
+        {books}
+        place={{ book: from.book, chapter: from.chapter, verse: selected !== null && verses[selected] ? number(verses[selected]) : from.verse }}
+        close={(v) => {
+          swiping = false;
+          bringIntoView(v);
+        }}
+        go={(p) => go(p, 'pick')}
+        finished={() => {
+          void noteReadingDay();
+          if (!read) {
+            read = true;
+            void saving(finish(from));
+          }
+        }}
+      />
+    {/key}
+  {/await}
+{/if}
+{#if ended}
+  {@const done = ended as Book}
+  {#await import('./moments/LastPage.svelte') then { default: LastPage }}<LastPage {books} book={done} close={() => (ended = null)} go={(p) => { ended = null; swiping = false; go(p, 'pick'); }} />{/await}
+{/if}
+<MeasureSheet bind:open={measuring} {tapped} book={place.book} />
+
 {#if settings.ruler && rulerY > 0}
   <div class="ruler" aria-hidden="true" style="--y: {rulerY}px"></div>
 {/if}
@@ -381,6 +431,7 @@
       <div class="hears">
       <button class="hear" onclick={() => shown && play(shown)}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2" /><rect x="3" y="14" width="4" height="6" rx="1.5" /><rect x="17" y="14" width="4" height="6" rx="1.5" /></svg>{tr('Listen')}</button>
       <button class="hear" onclick={() => (presenting = true)}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /></svg>{tr('Present')}</button>
+      <button class="hear" onclick={() => (swiping = true)}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><rect x="7" y="4" width="10" height="16" rx="2" /><path d="M3.5 7v10M20.5 7v10" /></svg>{tr('Verse by verse')}</button>
       <button class="hear" class:on={!!together.code} onclick={() => (withFriend = true)}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="9" cy="8" r="3.2" /><circle cx="17" cy="9" r="2.5" /><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15 14.2c3 0 5.5 1.8 5.5 4.8" /></svg>{tr('With a friend')}</button>
       </div>
       {#if together.code}
@@ -441,7 +492,7 @@
               style:padding-left={poem ? `${indent(line.level) * 1.4 + (poem ? 1.6 : 0)}em` : undefined}
             >
               {#if li === 0 && v.label !== '0'}<sup class="num">{v.label}</sup>{/if}<span lang="en"
-                >{#each line.pieces as piece}{#if 'text' in piece}{piece.text}{:else}<button
+                >{#each line.pieces as piece}{#if 'text' in piece}{#each cut(piece.text) as c}{#if c.measure || c.hour}<button class="measure" onclick={() => ((tapped = c), (measuring = true))}>{c.text}</button>{:else}{c.text}{/if}{/each}{:else}<button
                       class="fn"
                       aria-label="Footnote {letter(piece.note)}"
                       aria-expanded={opened.has(i)}
@@ -750,6 +801,21 @@
     transition: background-color var(--dur-2) var(--ease-out), box-shadow var(--dur-2) var(--ease-out);
     padding-inline: 12px;
     margin-inline: -12px;
+  }
+  /* A number that can be tapped to see it in today's measures. */
+  .measure {
+    display: inline;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: inherit;
+    font: inherit;
+    letter-spacing: inherit;
+    text-align: inherit;
+    text-decoration: underline dotted color-mix(in srgb, var(--accent) 75%, transparent) 1.5px;
+    text-underline-offset: 4px;
+    cursor: pointer;
+    user-select: text;
   }
   .marks {
     position: absolute;

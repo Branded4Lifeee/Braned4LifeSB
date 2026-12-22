@@ -21,6 +21,10 @@
     "not_found_handling": "404-page",
     "run_worker_first": [
       "/StudyBible/data/kjv/*",
+      "/StudyBible/now",
+      "/StudyBible/now/*",
+      "/StudyBible/discover",
+      "/StudyBible/discover/*",
       "/StudyBible/data/held/*",
       "/StudyBible/api/*",
       "/StudyBible/read/*",

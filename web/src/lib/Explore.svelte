@@ -4,6 +4,7 @@
   // few rooms with a picture each. A room opens to a short list.
   import { at } from './base';
   import { newLook } from './preview';
+  import { MOMENT_PAGES, viewOf } from './moments/pages';
 
   let {
     open,
@@ -16,6 +17,8 @@
 
   type Item = [view: string, title: string, under: string];
   type Room = { key: string; title: string; under: string; art: string; wide?: boolean; view?: string; groups?: [string, Item[]][] };
+
+  const moments = (room: 'now' | 'discover', keys: string[]): Item[] => MOMENT_PAGES.filter((p) => p.room === room && keys.includes(p.key)).map((p) => [viewOf(p), p.title, p.under]);
 
   const ROOMS: Room[] = [
     { key: 'books', title: msg('Every book'), under: msg('All 232, by tradition and age'), art: '063', wide: true, view: 'library' },
@@ -76,6 +79,24 @@
       ],
     },
     {
+      key: 'now',
+      title: msg('For this moment'),
+      under: msg('Awake, afraid, angry, thankful'),
+      art: '064',
+      groups: [['', moments('now', ['night', 'sos', 'breathe', 'burn', 'talk', 'thanks', 'rest'])]],
+    },
+    {
+      key: 'discover',
+      title: msg('Discover'),
+      under: msg('Words, names, lost books'),
+      art: '058',
+      groups: [
+        [msg('New every day'), moments('discover', ['word', 'history'])],
+        [msg('Look closer'), moments('discover', ['names', 'lost', 'acrostics', 'cost', 'city'])],
+        [msg('Make and share'), moments('discover', ['coloring', 'stickers', 'iphone'])],
+      ],
+    },
+    {
       key: 'pray',
       title: msg('Pray'),
       under: msg('Daily prayer, seasons, comfort'),
@@ -125,6 +146,12 @@
     radio: 'M4 9h16v11H4z M7 9l10-5 M15 14a2 2 0 1 0 0 .1 M7 13h4 M7 16h4',
   };
 
+  for (const p of MOMENT_PAGES) ICON[viewOf(p)] = p.icon;
+  const go = (v: string) => {
+    const [view, key] = v.split('/');
+    open(view, key ?? null);
+  };
+
   const shown = (v: string) => !(v === 'radio' && uk) && !(v === 'light' && held.includes('kjv'));
   const room = $derived(ROOMS.find((r) => r.key === opened && r.groups));
 </script>
@@ -142,7 +169,7 @@
       {#if label}<h2 class="group">{t(label)}</h2>{/if}
       <nav class="cards" aria-label={t(label || room.title)}>
         {#each items.filter(([v]) => shown(v)) as [view, title, under], i (view)}
-          <button class="card" style="--i: {i + g * 3}" onclick={() => open(view)}>
+          <button class="card" style="--i: {i + g * 3}" onclick={() => go(view)}>
             <span class="ico" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d={ICON[view] ?? 'M12 5v14 M5 12h14'} /></svg></span>
             <strong>{t(title)}</strong>
             <span class="under">{t(under)}</span>
@@ -161,7 +188,7 @@
       {#if label}<h2>{t(label)}</h2>{:else}<div class="gap"></div>{/if}
       <nav aria-label={t(label || room.title)}>
         {#each items.filter(([v]) => shown(v)) as [view, title, under], i (view)}
-          <button class="row" style="--i: {i}" onclick={() => open(view)}><strong>{t(title)}</strong><span>{t(under)}</span></button>
+          <button class="row" style="--i: {i}" onclick={() => go(view)}><strong>{t(title)}</strong><span>{t(under)}</span></button>
         {/each}
       </nav>
     {/each}
@@ -359,11 +386,6 @@
     :global(html[data-look='new']) .tile.wide {
       grid-column: span 3;
       height: 220px;
-    }
-    /* Six rooms: the last one widens so the final row has no hole. */
-    :global(html[data-look='new']) .tile:last-child {
-      grid-column: span 2;
-      height: 210px;
     }
   }
   /* Bold pass: each room is unveiled by a wipe of light, and its picture

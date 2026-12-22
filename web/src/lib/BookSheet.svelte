@@ -3,6 +3,7 @@
   import type { Book } from './data';
   import type { Place } from './settings.svelte';
   import { t } from './i18n/index.svelte';
+  import { minutesFor, TIMES } from './moments/moments';
 
   let {
     open = $bindable(false),
@@ -12,6 +13,9 @@
   }: { open: boolean; books: Book[]; current: Place; go: (p: Place) => void } = $props();
 
   let filter = $state('');
+  /** Only books that can be read in this many minutes; 0 is any. */
+  let time = $state(0);
+  const long = (n: number) => (n < 60 ? t('{n} min', { n }) : t('{n} hr', { n: Math.round(n / 30) / 2 }));
   let picked: Book | null = $state(null);
 
   $effect(() => {
@@ -26,6 +30,7 @@
     const groups = new Map<string, Book[]>();
     for (const b of books) {
       if (q && !b.name.toLowerCase().includes(q) && !b.code.toLowerCase().startsWith(q)) continue;
+      if (time && !(minutesFor(b.id) <= time)) continue;
       const list = groups.get(b.section) ?? [];
       list.push(b);
       groups.set(b.section, list);
@@ -48,6 +53,7 @@
       <button class="back" onclick={() => (picked = null)} aria-label={t('Back to the books')}>‹</button>
       <h2>{book.name}</h2>
     </div>
+    <p class="none">{t('Time to finish')}: {long(minutesFor(book.id))}</p>
     <div class="grid">
       {#each { length: book.chapters } as _, i}
         <button
@@ -61,6 +67,10 @@
     </div>
   {:else}
     <input class="filter" type="search" placeholder={t('Find a book')} bind:value={filter} aria-label={t('Find a book')} />
+    <div class="times" role="group" aria-label={t('How long do you have?')}>
+      <button aria-pressed={!time} onclick={() => (time = 0)}>{t('Any length')}</button>
+      {#each TIMES as n (n)}<button aria-pressed={time === n} onclick={() => (time = n)}>{long(n)}</button>{/each}
+    </div>
     {#each sections as [section, list] (section)}
       <h3>{t(section)}</h3>
       <ul>
@@ -68,7 +78,7 @@
           <li>
             <button class:on={current.book === book.id} onclick={() => choose(book)}>
               {book.name}
-              <span>{book.chapters}</span>
+              <span title={t('Time to finish')}>{long(minutesFor(book.id))}</span>
             </button>
           </li>
         {/each}
@@ -144,6 +154,7 @@
     cursor: pointer;
   }
   ul button span {
+    flex: none;
     color: var(--muted);
     font-size: 0.8rem;
   }
@@ -175,6 +186,28 @@
   }
   .grid button.on {
     border-color: var(--accent);
+  }
+  .times {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-top: var(--space-3);
+  }
+  .times button {
+    min-height: 40px;
+    padding: 0 14px;
+    border-radius: 999px;
+    border: 1px solid var(--line);
+    background: none;
+    color: var(--text);
+    font: inherit;
+    font-size: 0.92rem;
+    cursor: pointer;
+  }
+  .times button[aria-pressed='true'] {
+    border-color: var(--accent);
+    color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 14%, transparent);
   }
   .none {
     color: var(--muted);
