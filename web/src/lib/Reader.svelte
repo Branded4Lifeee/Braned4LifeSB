@@ -1,7 +1,7 @@
 <script lang="ts">
   import { calm } from './motion';
   import { siege, openSiege } from './siege/siege.svelte';
-  import { t as tr } from './i18n/index.svelte';
+  import { t as tr, msg } from './i18n/index.svelte';
   import { flushSync } from 'svelte';
   import { newLook } from './preview';
   import { clipOf } from './sound/clipAt';
@@ -25,6 +25,12 @@
   import TogetherSheet from './TogetherSheet.svelte';
   import { together, share as shareHere, here, joinRoom, resumeRoom } from './together/together.svelte';
   import { roomCodeFrom } from './together/code';
+  import { oldNotes } from './user/store';
+  import { themeOf } from './themes';
+  import { asidesOf, colorsOf, factsOf, GHOST_AGE, momentAt, partsOf, placesOf, READING, skyAt, skyOf, start as startPage, voicesOf, yearsSince, type Aside, type PageFacts, type Part, type Voices } from './page/page';
+  import Lens, { type Way } from './page/Lens.svelte';
+  import AsideSheet from './page/AsideSheet.svelte';
+  import Heartbeat from './page/Heartbeat.svelte';
 
   let {
     books,
@@ -32,7 +38,8 @@
     go,
     held,
     clip,
-  }: { books: Book[]; place: Place; go: (p: Place, from?: 'next' | 'prev' | 'pick') => void; held: string[]; clip?: () => void } = $props();
+    openPage,
+  }: { books: Book[]; place: Place; go: (p: Place, from?: 'next' | 'prev' | 'pick') => void; held: string[]; clip?: () => void; openPage?: (key: string) => void } = $props();
 
   let verses: Verse[] = $state([]);
   let other: Map<number, string> = $state(new Map());
@@ -50,6 +57,91 @@
   type Tap = Tapped & { instrument?: Instrument };
   const cut = (text: string): Tap[] => (focus || !shown || shown.book > 83 ? [{ text }] : measuresIn(text).flatMap((p): Tap[] => (p.measure || p.hour ? [p] : instrumentsIn(p.text))));
   let art: Engraving[] = $state([]);
+  const focus = $derived(settings.focus);
+  // The smarter page (lib/page): the facts of this chapter, and what stands beside its verses.
+  let facts: PageFacts = $state.raw({});
+  let voices: Voices = $state.raw({});
+  let readBefore: { has(k: string): boolean } = $state.raw(new Map());
+  let ghosts: Aside[] = $state.raw([]);
+  let lensing = $state(false);
+  let over: Way | 'xray' | null = $state(null);
+  let xray: Place | null = $state(null);
+  let aside: Aside | null = $state.raw(null);
+  let asideOpen = $state(false);
+  /** The verse in the middle of the screen, for the sky and the heartbeat. */
+  let middle = $state(1);
+  const bookNow = $derived(books.find((b) => b.id === (shown as Place | null)?.book));
+  const on = $derived({ voices: !focus && settings.voices, kinds: !focus && settings.kinds, who: !focus && settings.who });
+  const colors = $derived(colorsOf(facts, voices));
+  const speakers = $derived([...colors].map(([id, color]) => ({ name: voices[id]?.[0] ?? '', kind: voices[id]?.[1] ?? 'm', color })));
+  const asides = $derived.by(() => {
+    if (focus || !shown || !bookNow) return new Map<number, Aside[]>();
+    const out = asidesOf(bookNow, (shown as Place).chapter, facts, readBefore, { margins: settings.margins, lights: settings.lights });
+    if (settings.margins) for (const g of ghosts) out.set(g.verse, [...(out.get(g.verse) ?? []), g]);
+    return out;
+  });
+  const skies = $derived(shown && bookNow && !focus && settings.sky ? skyOf(bookNow.code, (shown as Place).chapter) : []);
+  const moment = $derived(shown && bookNow ? momentAt(bookNow.code, (shown as Place).chapter) : null);
+  $effect(() => {
+    const s = shown as Place | null;
+    if (!s) return;
+    middle = 1;
+    facts = {};
+    ghosts = [];
+    void Promise.all([factsOf(s.book, s.chapter), voicesOf(), chaptersRead(), oldNotes(s.book, s.chapter, Date.now() - GHOST_AGE)])
+      .then(([f, v, r, notes]) => {
+        if (shown !== s) return;
+        [facts, voices, readBefore] = [f, v, r];
+        ghosts = notes.map((n) => ({ kind: 'ghost', verse: n.verse, note: n.note, years: yearsSince(n.at) }));
+      })
+      .catch(() => {});
+  });
+  $effect(() => {
+    if (!skies.length && !(settings.heart && facts.h)) return;
+    let waiting = 0;
+    const look = () => {
+      waiting = 0;
+      const all = document.querySelectorAll<HTMLElement>('.chapter .verse');
+      const line = innerHeight * 0.42;
+      let [lo, hi] = [0, all.length - 1];
+      while (lo < hi) {
+        const mid = (lo + hi + 1) >> 1;
+        if (all[mid].getBoundingClientRect().top <= line) lo = mid;
+        else hi = mid - 1;
+      }
+      middle = Number(all[lo]?.dataset.v) || 1;
+    };
+    const moved = () => (waiting ||= requestAnimationFrame(look));
+    addEventListener('scroll', moved, { passive: true });
+    moved();
+    return () => {
+      removeEventListener('scroll', moved);
+      cancelAnimationFrame(waiting);
+    };
+  });
+  const KINDS = { p: msg('Promise'), c: msg('Command'), q: msg('Question'), w: msg('Warning') };
+  /** The pieces of a verse's lines, each knowing where it begins in the English. */
+  function placed(v: Verse, set: ReturnType<typeof lines>) {
+    const places = placesOf(v.english, set.flatMap((l) => l.pieces.flatMap((p) => ('text' in p ? [p.text] : []))));
+    let i = 0;
+    return set.map((l) => ({ ...l, pieces: l.pieces.map((p) => ('text' in p ? { ...p, at: places[i++] } : p)) }));
+  }
+  const parts = (v: Verse, text: string, at: number): Part[] => partsOf(facts, number(v), text, at, on);
+  function openAside(a: Aside) {
+    aside = a;
+    asideOpen = true;
+  }
+  const sayAside = (a: Aside) =>
+    a.kind === 'pun' ? tr('A pun you missed') : a.kind === 'josephus' ? tr('Josephus was there') : a.kind === 'question' ? tr('People often ask') : a.kind === 'echo' ? tr('Echo of {place}', { place: `${books.find((b) => b.id === a.to.book)?.name} ${a.to.chapter}:${a.to.verse}` }) : a.kind === 'ghost' ? a.note : '';
+  function way(w: Way) {
+    if (w === 'gospels') {
+      startPage.moment = moment ?? 0;
+      openPage?.('gospels');
+    } else if (w === 'letter') {
+      startPage.letter = bookNow?.code;
+      openPage?.('letters');
+    } else over = w;
+  }
   let skips: Skipped[] = $state([]);
   let opened: Set<number> = $state(new Set());
   let marks: Map<number, Mark> = $state(new Map());
@@ -229,7 +321,6 @@
   const book = $derived(books.find((b) => b.id === place.book)!);
   const prev = $derived(step(place, -1, books));
   const next = $derived(step(place, 1, books));
-  const focus = $derived(settings.focus);
   const translation = $derived(focus || !settings.translation || held.includes(settings.translation) ? null : settings.translation);
 
   // Load the chapter, then swap it in. The swap is the moment the page
@@ -404,6 +495,30 @@
   {@const done = ended as Book}
   {#await import('./moments/LastPage.svelte') then { default: LastPage }}<LastPage {books} book={done} close={() => (ended = null)} go={(p) => { ended = null; swiping = false; go(p, 'pick'); }} />{/await}
 {/if}
+{#if over === 'chat' && shown}
+  {@const at = shown as Place}
+  {#await import('./page/Chat.svelte') then { default: Chat }}<Chat {books} place={at} close={() => (over = null)} go={(p) => { over = null; bringIntoView(p.verse ?? 1); }} />{/await}
+{:else if over === 'scroll' && shown}
+  {@const at = shown as Place}
+  {#await import('./page/Scroll.svelte') then { default: Scroll }}<Scroll {books} place={at} close={(p) => { over = null; if (p.chapter !== at.chapter) go(p, 'pick'); }} />{/await}
+{:else if over === 'bare' && shown}
+  {@const at = shown as Place}
+  {#await import('./page/Bare.svelte') then { default: Bare }}<Bare {books} place={at} close={() => (over = null)} />{/await}
+{:else if over === 'xray' && xray}
+  {@const at = xray as Place}
+  {#await import('./page/Xray.svelte') then { default: Xray }}<Xray {books} place={at} close={() => (over = null)} go={(p) => { over = null; go(p, 'pick'); }} />{/await}
+{/if}
+{#if skies.length}
+  {#await import('./page/SkyLayer.svelte') then { default: SkyLayer }}<SkyLayer sky={skyAt(skies, middle)} dark={themeOf(settings.theme, settings.own).dark} />{/await}
+{/if}
+{#if shown && bookNow}
+  <Lens bind:open={lensing} {speakers} plain={bookNow.id > 81 || (bookNow.id > 39 && bookNow.id < 55)} moment={moment !== null} letter={READING.letters.some((l) => l.code === bookNow?.code)} choose={way} />
+  <AsideSheet bind:open={asideOpen} {aside} book={bookNow} chapter={(shown as Place).chapter} {books} go={(p) => { asideOpen = false; go(p, 'pick'); }} study={(n) => {
+    const v = verses.find((x) => number(x) === n);
+    asideOpen = false;
+    if (v) (studied = { verse: n, label: v.label, lang: v.lang, text: v.english }), (studying = true);
+  }} />
+{/if}
 <MeasureSheet bind:open={measuring} {tapped} book={place.book} {books} go={(p) => go(p, 'pick')} />
 
 {#if settings.ruler && rulerY > 0}
@@ -434,6 +549,7 @@
       </h1>
       <div class="hears">
       <button class="hear" onclick={() => shown && play(shown)}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M3 14v-2a9 9 0 0 1 18 0v2" /><rect x="3" y="14" width="4" height="6" rx="1.5" /><rect x="17" y="14" width="4" height="6" rx="1.5" /></svg>{tr('Listen')}</button>
+      <button class="hear" onclick={() => (lensing = true)}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path d="M3 12s3.5-6 9-6 9 6 9 6-3.5 6-9 6-9-6-9-6z" /><circle cx="12" cy="12" r="2.6" /></svg>{tr('See it differently')}</button>
       <button class="hear" onclick={() => (presenting = true)}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><rect x="3" y="4" width="18" height="12" rx="2" /><path d="M8 20h8M12 16v4" /></svg>{tr('Present')}</button>
       <button class="hear" onclick={() => (swiping = true)}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><rect x="7" y="4" width="10" height="16" rx="2" /><path d="M3.5 7v10M20.5 7v10" /></svg>{tr('Verse by verse')}</button>
       <button class="hear" class:on={!!together.code} onclick={() => (withFriend = true)}><svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><circle cx="9" cy="8" r="3.2" /><circle cx="17" cy="9" r="2.5" /><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15 14.2c3 0 5.5 1.8 5.5 4.8" /></svg>{tr('With a friend')}</button>
@@ -458,10 +574,16 @@
         {/if}
       {/if}
       {#if translation && otherNote}<p class="other-note">{otherNote}</p>{/if}
+      {#if settings.heart && !focus && facts.h && facts.h.length > 3}
+        <Heartbeat beats={facts.h} verse={middle} go={bringIntoView} />
+      {/if}
+      {#if on.kinds && facts.k}
+        <p class="kinds">{#each Object.entries(KINDS) as [k, name] (k)}{#if facts.k.some((x) => x[3] === k)}<span data-kind={k}>{tr(name)}</span>{/if}{/each}</p>
+      {/if}
       {#each verses as v, i (i)}
         {#each artAt.get(i) ?? [] as a (a.n)}<ArtBlock art={a} />{/each}
         {#if v.heading && !focus}<h2 class="heading">{v.heading}</h2>{/if}
-        {@const set = lines(v.english, v.setting, showNotes)}
+        {@const set = placed(v, lines(v.english, v.setting, showNotes))}
         {@const poem = !!v.setting?.l?.length}
         {@const m = marks.get(number(v))}
         <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
@@ -496,7 +618,7 @@
               style:padding-left={poem ? `${indent(line.level) * 1.4 + (poem ? 1.6 : 0)}em` : undefined}
             >
               {#if li === 0 && v.label !== '0'}<sup class="num">{v.label}</sup>{/if}<span lang="en"
-                >{#each line.pieces as piece}{#if 'text' in piece}{#each cut(piece.text) as c}{#if c.measure || c.hour || c.instrument}<button class="measure" onclick={() => ((tapped = c), (measuring = true))}>{c.text}</button>{:else}{c.text}{/if}{/each}{:else}<button
+                >{#each line.pieces as piece}{#if 'text' in piece}{#each parts(v, piece.text, piece.at) as p}{#if p.opens && p.voice !== undefined}<span class="speaker" style="--v: {colors.get(p.voice)}">{voices[p.voice]?.[0]}</span>{/if}{#if p.who}{@const w = p.who}<button class="who" class:voiced={p.voice !== undefined} data-kind={p.kind} style:--v={p.voice === undefined ? undefined : colors.get(p.voice)} onclick={() => openAside({ kind: 'who', verse: number(v), word: p.text, sure: w.sure, names: w.names })}>{p.text}</button>{:else if p.voice !== undefined || p.kind}<span class:voiced={p.voice !== undefined} data-kind={p.kind} style:--v={p.voice === undefined ? undefined : colors.get(p.voice)}>{#each cut(p.text) as c}{#if c.measure || c.hour || c.instrument}<button class="measure" onclick={() => ((tapped = c), (measuring = true))}>{c.text}</button>{:else}{c.text}{/if}{/each}</span>{:else}{#each cut(p.text) as c}{#if c.measure || c.hour || c.instrument}<button class="measure" onclick={() => ((tapped = c), (measuring = true))}>{c.text}</button>{:else}{c.text}{/if}{/each}{/if}{/each}{:else}<button
                       class="fn"
                       aria-label="Footnote {letter(piece.note)}"
                       aria-expanded={opened.has(i)}
@@ -505,6 +627,13 @@
               >
             </p>
           {/each}
+          {#if asides.has(number(v))}
+            <span class="asides">
+              {#each asides.get(number(v)) ?? [] as a}
+                <button class={a.kind} class:known={a.kind === 'echo' && a.read} onclick={() => openAside(a)} aria-label={a.kind === 'question' ? `${sayAside(a)}: ${a.question}` : undefined}>{#if a.kind !== 'question'}<span>{sayAside(a)}</span>{/if}</button>
+              {/each}
+            </span>
+          {/if}
           {#if showNotes && opened.has(i) && v.setting?.n}
             <ol class="notes" aria-label={tr('Footnotes')}>
               {#each v.setting.n as [, note], n}
@@ -557,6 +686,11 @@
         onclose={() => (selected = null)}
         onask={siege.on && b ? () => { openSiege({ ref: `${b.code}.${shown!.chapter}.${number(v)}`, name: `${b.name} ${shown!.chapter}:${v.label}` }); selected = null; } : undefined}
         onclip={clip && (() => { clipOf({ book: shown!.book, chapter: shown!.chapter, verse: number(v) }); selected = null; clip!(); })}
+        onxray={() => {
+          xray = { book: shown!.book, chapter: shown!.chapter, verse: number(v) };
+          selected = null;
+          over = 'xray';
+        }}
         onstudy={() => {
           studied = { verse: number(v), label: v.label, lang: v.lang, text: v.english };
           studying = true;
@@ -722,6 +856,29 @@
     color: var(--base);
     background: var(--accent);
   }
+  /* The smarter page: a voice's colour, its name where it begins, and the tint of a kind of sentence. */
+  .voiced { color: var(--v); }
+  .speaker { margin-right: 0.5em; color: var(--v); font: 700 0.62em var(--ui-font); text-transform: uppercase; letter-spacing: 0.05em; user-select: none; }
+  .line [data-kind] { border-radius: 3px; background: color-mix(in srgb, var(--k) 20%, transparent); box-decoration-break: clone; -webkit-box-decoration-break: clone; }
+  [data-kind='p'] { --k: #d9a63a; }
+  [data-kind='c'] { --k: #4f9d69; }
+  [data-kind='q'] { --k: #4a8fd0; }
+  [data-kind='w'] { --k: #d0543f; }
+  .kinds { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 16px; margin: 0 0 var(--space-5); color: var(--muted); font-size: 0.88rem; }
+  .kinds span::before { content: ''; display: inline-block; width: 11px; height: 11px; margin-right: 6px; border-radius: 3px; background: var(--k); }
+  .who { display: inline; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; text-decoration: underline dotted 1.5px; text-decoration-color: color-mix(in srgb, currentColor 55%, transparent); text-underline-offset: 4px; }
+  .who.voiced { color: var(--v); }
+  .asides { display: flex; flex-wrap: wrap; gap: 6px 8px; margin-top: 2px; }
+  .asides button { position: relative; min-height: 34px; max-width: 100%; padding: 0 12px; border: 1px solid color-mix(in srgb, var(--accent) 34%, var(--line)); border-radius: 17px; background: color-mix(in srgb, var(--surface) 80%, transparent); color: var(--accent); font: 500 0.82rem var(--ui-font); cursor: pointer; }
+  .asides button::after { content: ''; position: absolute; inset: -5px 0; }
+  .asides button > span { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .asides .question { width: 34px; padding: 0; border: 0; background: radial-gradient(circle, var(--accent) 0 4px, color-mix(in srgb, var(--glow) 45%, transparent) 5px 8px, transparent 14px); }
+  .asides .known::before { content: ''; position: absolute; inset: -1px; border: 2px solid var(--accent); border-radius: inherit; pointer-events: none; animation: echo 3.2s ease-out 4; opacity: 0; }
+  @keyframes echo { 0% { opacity: 0.8; transform: scale(1); } 60%, 100% { opacity: 0; transform: scale(1.12, 1.5); } }
+  .asides .ghost { border: 0; background: none; color: color-mix(in srgb, var(--muted) 75%, transparent); font: italic 1rem var(--reading-font); animation: drift 2.6s var(--ease-out) both; animation-timeline: auto; }
+  @keyframes drift { from { opacity: 0; transform: translateX(34px); } }
+  @media (prefers-reduced-motion: reduce) { .asides .ghost, .asides .known::before { animation: none; } }
+  :global(html[data-calm]) .asides :is(.ghost, .known::before) { animation: none; }
   .together {
     display: block;
     margin: calc(-1 * var(--space-3)) auto var(--space-5);

@@ -119,6 +119,12 @@ export async function chapterMarks(book: number, chapter: number): Promise<Map<n
   return new Map(rows.map((r) => [r.verse, { highlight: r.highlight, bookmarked: r.bookmarked, note: r.note, folder: r.folder }]));
 }
 
+/** Notes in a chapter last touched before [before], for the margins (lib/page). */
+export async function oldNotes(book: number, chapter: number, before: number): Promise<{ verse: number; note: string; at: number }[]> {
+  const rows = await (await db()).getAllFromIndex('marks', 'chapter', [book, chapter]);
+  return rows.filter((r) => r.note.trim() && r.at < before).map((r) => ({ verse: r.verse, note: r.note.trim(), at: r.at }));
+}
+
 export async function getMark(book: number, chapter: number, verse: number): Promise<Mark> {
   const r = await (await db()).get('marks', [book, chapter, verse]);
   return r ? { highlight: r.highlight, bookmarked: r.bookmarked, note: r.note, folder: r.folder } : { ...NO_MARK };

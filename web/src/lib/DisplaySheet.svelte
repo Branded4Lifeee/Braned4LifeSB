@@ -1,7 +1,7 @@
 <script lang="ts">
   import Sheet from './Sheet.svelte';
   import { settings, LINE_SPACINGS, MIN_TEXT, MAX_TEXT } from './settings.svelte';
-  import { themes, themeNames } from './themes';
+  import { themes, themeNames, themeOf, type ThemeName } from './themes';
   import { TRANSLATIONS } from './data';
   import { t as tr, msg } from './i18n/index.svelte';
   import LanguagePicker from './i18n/LanguagePicker.svelte';
@@ -20,12 +20,13 @@
 
   <h3>{tr('Look')}</h3>
   <div class="chips">
-    {#each themeNames as name}
+    {#each settings.own ? [...themeNames, 'mine' as ThemeName] : themeNames as name}
+      {@const look = themeOf(name, settings.own)}
       <button
         class:on={settings.theme === name}
         aria-pressed={settings.theme === name}
         onclick={() => (settings.theme = name)}
-        style="--swatch: {themes[name].base}; --swatch-glow: {themes[name].glow}"
+        style="--swatch: {look.base}; --swatch-glow: {look.glow}"
       >
         <span class="swatch" aria-hidden="true"></span>{tr(themes[name].label)}
       </button>

@@ -1,6 +1,7 @@
 // Reading settings. Kept in localStorage (small, read before the first paint).
 // The reader's own work (notes, marks, plans) is kept in IndexedDB instead.
 import { isThemeName, type ThemeName } from './themes';
+import type { Recipe } from './page/look';
 
 export interface Place {
   book: number;
@@ -23,6 +24,24 @@ interface Stored {
   showNotes: boolean;
   translation: string | null;
   focus: boolean;
+  /** The smarter page (lib/page): each voice in its own colour. */
+  voices: boolean;
+  /** Promises, commands, questions and warnings tinted. */
+  kinds: boolean;
+  /** Tap "he" to see who. */
+  who: boolean;
+  /** The background follows the scene. */
+  sky: boolean;
+  /** The line of how strongly the chapter feels. */
+  heart: boolean;
+  /** Small lights where people often have a question. */
+  lights: boolean;
+  /** Puns, echoes, Josephus and last year's notes beside the verses. */
+  margins: boolean;
+  /** Whose Bible the library is arranged as: J, P, C, O or E. */
+  canon: string | null;
+  /** A look made from the reader's own picture, for the theme "mine". */
+  own: Recipe | null;
   place: Place;
   /** Daily prayer in the traditional wording (Rite One). */
   prayerTraditional: boolean;
@@ -60,6 +79,15 @@ const defaults: Stored = {
   showNotes: true,
   translation: null,
   focus: false,
+  voices: false,
+  kinds: false,
+  who: false,
+  sky: false,
+  heart: false,
+  lights: false,
+  margins: true,
+  canon: null,
+  own: null,
   place: { book: 1, chapter: 1 },
   prayerTraditional: false,
   voice: 'phone',
@@ -85,7 +113,7 @@ function read(): Stored {
   try {
     const raw = JSON.parse(localStorage.getItem(KEY) ?? '{}');
     const s = { ...defaults, ...raw };
-    if (!isThemeName(s.theme)) s.theme = defaults.theme;
+    if (!isThemeName(s.theme) || (s.theme === 'mine' && !s.own)) s.theme = defaults.theme;
     s.textSize = Math.min(MAX_TEXT, Math.max(MIN_TEXT, Number(s.textSize) || defaults.textSize));
     if (!LINE_SPACINGS.includes(s.lineSpacing)) s.lineSpacing = 1;
     return s;

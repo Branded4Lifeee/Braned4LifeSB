@@ -1,7 +1,7 @@
 // The quick wins, for Explore's two rooms, the jump menu and Moments.svelte.
 import { msg } from '../i18n/msg';
 
-export type Room = 'now' | 'discover' | 'listen';
+export type Room = 'now' | 'discover' | 'listen' | 'page';
 
 export interface MomentPage {
   room: Room;
@@ -17,6 +17,8 @@ export interface MomentPage {
 const now = (key: string, title: string, under: string, also: string, icon: string): MomentPage => ({ room: 'now', key, title, under, also, icon });
 const find = (key: string, title: string, under: string, also: string, icon: string): MomentPage => ({ room: 'discover', key, title, under, also, icon });
 const hear = (key: string, title: string, under: string, also: string, icon: string): MomentPage => ({ room: 'listen', key, title, under, also, icon });
+
+const see = (key: string, title: string, under: string, also: string, icon: string): MomentPage => ({ room: 'page', key, title, under, also, icon });
 
 export const MOMENT_PAGES: MomentPage[] = [
   now('night', msg('3 a.m.'), msg('Awake in the dark: one psalm, one prayer'), 'night sleep insomnia cannot sleep dark', 'M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z'),
@@ -51,6 +53,20 @@ export const MOMENT_PAGES: MomentPage[] = [
   hear('theater', msg('Bedtime theater'), msg('A story in the dark, with voices'), 'kids children story night sleep', 'M4 5h16v9a8 8 0 0 1-16 0z M8 9h2 M14 9h2 M9 14c2 2 4 2 6 0'),
   hear('clip', msg('Clip that'), msg('Verses as a video, with moving words'), 'share video reel shorts story tiktok instagram audio', 'M4 5h16v14H4z M10 9l5 3-5 3z'),
   hear('instruments', msg('Sound of the shofar'), msg('Hear the instruments of the Bible'), 'horn trumpet harp lyre flute cymbals music', 'M4 17c8 1 14-4 15-13l2 1c0 11-7 17-17 15z'),
+  see('chats', msg('Chat view'), msg('Bible talks as message threads'), 'text messages nicodemus job conversation bubbles', 'M4 5h12v8H9l-5 4z M9 16h7l4 3V9h-2'),
+  see('gospels', msg('Four Gospels at once'), msg('The same moment, side by side'), 'harmony parallel synoptic split screen matthew mark luke john', 'M4 5v14 M9.3 5v14 M14.6 5v14 M20 5v14'),
+  see('letters', msg('Letters from Paul’s desk'), msg('Who sent it, and what had gone wrong'), 'epistle mail romans corinthians letter', 'M3 6h18v12H3z M3 7l9 7 9-7'),
+  see('look', msg('Bible in your colors'), msg('A look made from any photo'), 'theme color photo custom share code', 'M12 4a8 8 0 1 0 0 16c1.5 0 2-1 1.5-2-.6-1.3.3-2.5 1.7-2.5H18a3 3 0 0 0 3-3c0-4.5-4-8.5-9-8.5z M8 11h.1 M11 8h.1 M15.5 9h.1'),
+  see('untranslatable', msg('The untranslatables'), msg('Words no English word can carry'), 'hesed shalom logos ruach hebrew greek', 'M4 5h16v11H9l-5 4z M9 9l6 4 M15 9l-6 4'),
+  see('puns', msg('Puns you missed'), msg('Jokes that only work in Hebrew or Greek'), 'wordplay adam adamah joke humor', 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16z M8.5 13.5c1.5 3 5.5 3 7 0z M9 9.5h.1 M15 9.5h.1'),
+  see('families', msg('Family of a word'), msg('One root, grown into a tree'), 'root hebrew greek tree shalom amen', 'M12 21v-9 M12 12c0-4-3-6-7-6 0 4 3 6 7 6z M12 15c0-4 3-7 7-7 0 4-3 7-7 7z'),
+  see('travel', msg('Translation time travel'), msg('One verse, from Greek to today'), 'wycliffe tyndale geneva king james old english history versions', 'M12 4a8 8 0 1 1-7.5 5.200 M4 4v5.5h5.5 M12 8v4.5l3 2'),
+  see('josephus', msg('Josephus was there'), msg('His account beside the Bible’s'), 'history first century jewish historian antiquities war', 'M5 4h6v16H5z M13 4h6v16h-6z M7 8h2 M15 8h2 M7 12h2 M15 12h2'),
+  see('claims', msg('Compare the claims'), msg('Later gospels beside the four'), 'thomas judas mary gnostic apocryphal lost gospels', 'M12 4v16 M5 8h14 M5 8l-2.5 6h5z M19 8l-2.5 6h5z'),
+  see('canon', msg('Switch my canon'), msg('Jewish, Protestant, Catholic, Orthodox, Ethiopian'), 'books order tanakh apocrypha deuterocanon tradition', 'M5 4v16 M9 4v16 M13 4l4 16 M4 20h16'),
+  see('witness', msg('Interview the witness'), msg('Ask Peter or Ruth, in their own words'), 'siege ai ask character person talk', 'M12 4a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z M5 20c0-4 3-6 7-6s7 2 7 6'),
+  see('detective', msg('Verse detective'), msg('Find a verse you half remember'), 'siege ai search forgot what is the verse find', 'M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13z M15.5 15.5l5 5 M8 10.5h5'),
+  see('thread', msg('The thread puller'), msg('One theme from Genesis to Revelation'), 'siege ai trace theme topic water lamb light', 'M4 18c4 0 3-12 8-12s4 12 8 12 M4 18h.1 M20 18h.1'),
 ];
 
 /** What the menu says for one: "now/night". */

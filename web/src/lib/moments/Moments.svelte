@@ -18,7 +18,7 @@
 {:else if info?.key === 'sleep'}{#await import('../sound/pages/Sleep.svelte') then { default: Page }}<Page close={back} />{/await}
 {:else}
   <div class="pg">
-    <button class="back" onclick={back}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{room === 'now' ? t('For this moment') : room === 'listen' ? t('Listen') : t('Discover')}</button>
+    <button class="back" onclick={back}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{room === 'now' ? t('For this moment') : room === 'listen' ? t('Listen') : room === 'page' ? t('A smarter page') : t('Discover')}</button>
     {#if info}
       <h1>{t(info.title)}</h1>
       {#if info.key === 'sos'}{#await import('./Sos.svelte') then { default: Page }}<Page {books} {go} {country} />{/await}
@@ -46,7 +46,21 @@
       {:else if info.key === 'pray'}{#await import('../sound/pages/Pray.svelte') then { default: Page }}<Page {books} />{/await}
       {:else if info.key === 'theater'}{#await import('../sound/pages/Theater.svelte') then { default: Page }}<Page />{/await}
       {:else if info.key === 'clip'}{#await import('../sound/pages/Clip.svelte') then { default: Page }}<Page {books} />{/await}
-      {:else if info.key === 'instruments'}{#await import('../sound/pages/Instruments.svelte') then { default: Page }}<Page {books} {go} />{/await}{/if}
+      {:else if info.key === 'instruments'}{#await import('../sound/pages/Instruments.svelte') then { default: Page }}<Page {books} {go} />{/await}
+      {:else if info.key === 'chats'}{#await import('../page/pages/Chats.svelte') then { default: Page }}<Page {books} {go} />{/await}
+      {:else if info.key === 'gospels'}{#await import('../page/pages/Gospels.svelte') then { default: Page }}<Page {books} {go} />{/await}
+      {:else if info.key === 'letters'}{#await import('../page/pages/Letters.svelte') then { default: Page }}<Page {books} {go} />{/await}
+      {:else if info.key === 'look'}{#await import('../page/pages/Look.svelte') then { default: Page }}<Page {books} {go} />{/await}
+      {:else if info.key === 'untranslatable'}{#await import('../page/pages/Untranslatable.svelte') then { default: Page }}<Page {books} {go} />{/await}
+      {:else if info.key === 'puns'}{#await import('../page/pages/Puns.svelte') then { default: Page }}<Page {books} {go} />{/await}
+      {:else if info.key === 'families'}{#await import('../page/pages/Families.svelte') then { default: Page }}<Page {books} {go} />{/await}
+      {:else if info.key === 'travel'}{#await import('../page/pages/Travel.svelte') then { default: Page }}<Page {books} {go} />{/await}
+      {:else if info.key === 'josephus'}{#await import('../page/pages/Josephus.svelte') then { default: Page }}<Page {books} {go} />{/await}
+      {:else if info.key === 'claims'}{#await import('../page/pages/Claims.svelte') then { default: Page }}<Page {books} {go} />{/await}
+      {:else if info.key === 'canon'}{#await import('../page/pages/Canon.svelte') then { default: Page }}<Page {books} {go} />{/await}
+      {:else if info.key === 'witness'}{#await import('../page/pages/Witness.svelte') then { default: Page }}<Page {books} {go} />{/await}
+      {:else if info.key === 'detective'}{#await import('../page/pages/Detective.svelte') then { default: Page }}<Page {books} {go} />{/await}
+      {:else if info.key === 'thread'}{#await import('../page/pages/Thread.svelte') then { default: Page }}<Page {books} {go} />{/await}{/if}
     {:else}<h1>{t('That page is not here.')}</h1>{/if}
   </div>
 {/if}

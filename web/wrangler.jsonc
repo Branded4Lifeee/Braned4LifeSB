@@ -25,6 +25,7 @@
       "/StudyBible/now/*",
       "/StudyBible/discover", "/StudyBible/listen",
       "/StudyBible/discover/*", "/StudyBible/listen/*",
+      "/StudyBible/page", "/StudyBible/page/*",
       "/StudyBible/data/held/*",
       "/StudyBible/api/*",
       "/StudyBible/read/*",

@@ -16,7 +16,8 @@
     onstudy,
     onask,
     onclip,
-  }: { book: number; chapter: number; verse: number; title: string; text: string; onclose: () => void; onstudy: () => void; onask?: () => void; onclip?: () => void } = $props();
+    onxray,
+  }: { book: number; chapter: number; verse: number; title: string; text: string; onclose: () => void; onstudy: () => void; onask?: () => void; onclip?: () => void; onxray?: () => void } = $props();
 
   // Highlight colours as in the app (lib/study/mark_bar.dart).
   const HIGHLIGHT_NAMES = ['Yellow', 'Green', 'Blue', 'Pink'];
@@ -180,6 +181,7 @@
       <button class="tool" class:on={panel === 'reflect'} aria-expanded={panel === 'reflect'} onclick={() => (panel = panel === 'reflect' ? null : 'reflect')}>{t('Reflect')}</button>
       {#if canShare}<button class="tool" onclick={copy}>{copied ? t('Copied') : t('Copy')}</button>{/if}
       <button class="tool" disabled={drawing} onclick={picture}>{drawing ? t('Drawing…') : t('Verse art')}</button>
+      {#if onxray}<button class="tool" onclick={() => { flush(); onxray(); }}>{t('Verse X-ray')}</button>{/if}
       {#if onclip}<button class="tool" onclick={() => { flush(); onclip(); }}>{t('Clip that')}</button>{/if}
     </div>
     {#if panel === 'list'}

@@ -35,6 +35,9 @@ every build and never edited by hand. Layout:
   dict/terms.json             dictionary entries: [[term, source, shard]...]; dict/<letter>.json: {"source|term": body}
   tr/<code>/<book>.json       another translation, by chapter: [[number, text], ...]
   kjv/<book>.json             the King James, kept apart so the server can hold it back in the UK
+  page/<book>.json            the smarter page (tool/page/build_page.py): {chapter: {s, p, k, h, e}}; page/voices.json: {id: [name, kind]}
+  page/said/<voice>.json      every verse a witness speaks: ["book.chapter.verse"...]
+  old/<code>/<book>.json      Wycliffe, Tyndale and Geneva, by chapter: {chapter: {verse: text}}
   daily.json                  the verse of the day, as the app's home screen widget picks it (lib/home_widgets):
                               [[reference, text, book code, chapter, verse], ...] in the order the days take them;
                               day n (days since 1970 by the reader's clock) has entry n % length
@@ -601,6 +604,34 @@ def export_paths(out, sizes):
     return len(paths)
 
 
+def export_page(out, sizes, tmp):
+    """Who speaks, who is meant and what kind of sentence it is (tool/page/build_page.py), and the oldest English Bibles."""
+    db = sqlite3.connect(unpack('page.db.gz', tmp))
+    voices = {str(i): [name, kind] for i, name, kind in db.execute('SELECT id, name, kind FROM voice')}
+    sizes['page/voices.json'] = write(out, 'page/voices.json', voices)
+    books, said = {}, {}
+    for b, c, data in db.execute('SELECT book, chapter, data FROM page ORDER BY book, chapter'):
+        page = json.loads(data)
+        books.setdefault(b, {})[str(c)] = page
+        for v, _, _, who in page.get('s', []):
+            here = said.setdefault(who, [])
+            if not here or here[-1] != f'{b}.{c}.{v}':
+                here.append(f'{b}.{c}.{v}')
+    for b, page in books.items():
+        sizes[f'page/{b}.json'] = write(out, f'page/{b}.json', page)
+    with open(os.path.join(ASSETS, 'reading.json'), encoding='utf-8') as f:
+        for _, who, _ in json.load(f)['witnesses']:
+            sizes[f'page/said/{who}.json'] = write(out, f'page/said/{who}.json', said[who])
+    db.close()
+    db = sqlite3.connect(unpack('old.db.gz', tmp))
+    old = {}
+    for code, b, c, v, text in db.execute('SELECT code, book, chapter, number, text FROM verse ORDER BY code, book, chapter, number'):
+        old.setdefault((code, b), {}).setdefault(str(c), {})[str(v)] = text
+    for (code, b), chapters in old.items():
+        sizes[f'old/{code}/{b}.json'] = write(out, f'old/{code}/{b}.json', chapters)
+    db.close()
+
+
 def main():
     out = sys.argv[1] if len(sys.argv) > 1 else os.path.join(ROOT, 'web', 'public', 'data')
     if os.path.isdir(out):
@@ -716,6 +747,7 @@ def main():
         export_topics(out, sizes, tmp)
         export_peshitta(db, out, sizes)
         export_stories(out, sizes)
+        export_page(out, sizes, tmp)
         # Finding by meaning: the app's file, gzipped since the site serves it as it is.
         with open(os.path.join(ASSETS, 'meaning.bin'), 'rb') as f:
             packed = gzip.compress(f.read(), 9, mtime=0)

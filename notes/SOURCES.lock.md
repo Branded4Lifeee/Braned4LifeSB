@@ -264,3 +264,16 @@ Zilla Slab, Mozilla Foundation, SIL Open Font License 1.1. Downloaded 2026-12-09
 The tree of life icon is drawn by tool/brand.py (no outside artwork). tool/icon/source.png, the burning Bible with the gold cross, is still used for the widgets' Icon artwork look and the website cover.
 
 The feast dates are computed, not downloaded: Easter by the Gregorian reckoning, and the Jewish feasts by the fixed rules of the Hebrew calendar as set out in Calendrical Calculations (Nachum Dershowitz and Edward Reingold). test/calendar_kinds_test.dart checks them against known dates for 2024 to 2027. The passages in Told again, Browse by kind and the ready-made studies are references into the app's own books.
+
+## The smarter page (phase 3, 2026-12-22)
+
+Used at build time by tool/page; only what is worked out from them is shipped (assets/page.db.gz, assets/old.db.gz).
+
+| Source | Commit | Licence |
+|---|---|---|
+| https://github.com/Clear-Bible/speaker-quotations | b09e308a3a1aafdb7d6c75baf0fe2a31d61601da | CC BY 4.0, © 2023 Clear Bible, Inc; includes Glyssen data (MIT) |
+| https://github.com/Clear-Bible/macula-greek | 8423afe47b9e8f24b7772e808af45c7159a6fe7e | CC BY 4.0 |
+| https://github.com/Clear-Bible/macula-hebrew | 47db250bd55d0d8577f2a94fba114ef16c35b23c | CC BY 4.0 |
+| https://github.com/scrollmapper/bible_databases (Wycliffe, Tyndale, Geneva1599) | 59b18c5af5845728c275d5b7178ad0d024172b1f | public domain texts |
+
+The Wycliffe psalms are renumbered from the Latin count to the English one. Tyndale has only the books this copy holds.

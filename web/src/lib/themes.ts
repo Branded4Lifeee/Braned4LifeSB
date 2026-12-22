@@ -3,8 +3,9 @@
 // Dark and Light follow the fire cross icon: warm black, gold and ember.
 // Sepia and Woodsy come from lib/theme.dart in the Android app.
 import { msg } from './i18n/msg';
+import { lookFrom, type Recipe } from './page/look';
 
-export type ThemeName = 'dark' | 'light' | 'sepia' | 'woodsy';
+export type ThemeName = 'dark' | 'light' | 'sepia' | 'woodsy' | 'mine';
 
 export interface Theme {
   label: string;
@@ -75,9 +76,27 @@ export const themes: Record<ThemeName, Theme> = {
     headingFont: 'Zilla Slab',
     dark: true,
   },
+  mine: {
+    label: msg('Yours'),
+    base: '#0b0908',
+    glow: '#d9742a',
+    surface: '#131010',
+    raised: '#1a1614',
+    line: '#2f2824',
+    text: '#f2ebdf',
+    muted: '#a99e8f',
+    accent: '#dcb36a',
+    headingFont: 'Spectral',
+    dark: true,
+  },
 };
 
-export const themeNames = Object.keys(themes) as ThemeName[];
+/** The looks everyone has. "mine" is made from a picture (page/look.ts). */
+export const themeNames: ThemeName[] = ['dark', 'light', 'sepia', 'woodsy'];
+
+/** The colours of a look, with the reader's own filled in. */
+export const themeOf = (name: ThemeName, own: Recipe | null): Theme =>
+  name === 'mine' && own ? { ...themes.dark, ...lookFrom(own.page, own.light, own.strength, own.dark), label: themes.mine.label } : themes[name];
 
 export function isThemeName(v: unknown): v is ThemeName {
   return typeof v === 'string' && v in themes;

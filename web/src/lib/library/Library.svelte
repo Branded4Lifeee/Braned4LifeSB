@@ -3,7 +3,8 @@
   // The Library tab (lib/library/library_screen.dart): the story books, every
   // book by section with the canons that hold it, the timeline and your shelf.
   import type { Book } from '../data';
-  import type { Place } from '../settings.svelte';
+  import { settings, type Place } from '../settings.svelte';
+  import { READING } from '../page/page';
   import { SECTION_NOTES, DATE_NOTE, acceptance } from '../sections';
   import { onChange } from '../user/store';
   import AddToList from '../AddToList.svelte';
@@ -12,9 +13,14 @@
   let { books, go, open }: { books: Book[]; go: (p: Place) => void; open: (view: string, key?: string | null) => void } = $props();
 
   const CANONS: [string, string][] = [['J', msg('Jewish')], ['P', msg('Protestant')], ['C', msg('Catholic')], ['O', msg('Orthodox')], ['E', msg('Ethiopian')]];
-  let canon: string | null = $state(null);
+  // The chosen canon is kept, and puts the shelves in that church's order (lib/page).
+  const canon = $derived(settings.canon);
   const lit = $derived(canon ? books.filter((b) => b.canons.includes(canon!)).length : books.length);
-  const sections = $derived([...new Set(books.map((b) => b.section))]);
+  const shelves = $derived.by((): { title: string; note: string; books: Book[] }[] => {
+    const chosen = READING.canons.find((c) => c.letter === canon);
+    if (chosen) return chosen.groups.map(([title, codes]) => ({ title, note: '', books: codes.map((c) => books.find((b) => b.code === c)).filter((b): b is Book => !!b) }));
+    return [...new Set(books.map((b) => b.section))].map((s) => ({ title: s, note: SECTION_NOTES[s] ?? '', books: books.filter((b) => b.section === s) }));
+  });
   let openBook: number | null = $state(null);
   let seen: Set<string> = $state(new Set());
   const refresh = () => chaptersSeen(books).then((s) => (seen = s));
@@ -30,20 +36,20 @@
 
   <p class="count">{canon ? t('{n} of {all} in the {name} canon', { n: lit, all: books.length, name: t(CANONS.find(([l]) => l === canon)?.[1] ?? '') }) : t('{n} books', { n: books.length })}</p>
   <div class="chips" role="radiogroup" aria-label={t('Canon')}>
-    <button role="radio" aria-checked={canon === null} class:on={canon === null} onclick={() => (canon = null)}>{t('All')}</button>
+    <button role="radio" aria-checked={canon === null} class:on={canon === null} onclick={() => (settings.canon = null)}>{t('All')}</button>
     {#each CANONS as [letter, title]}
-      <button role="radio" aria-checked={canon === letter} class:on={canon === letter} onclick={() => (canon = letter)}>{t(title)}</button>
+      <button role="radio" aria-checked={canon === letter} class:on={canon === letter} onclick={() => (settings.canon = letter)}>{t(title)}</button>
     {/each}
   </div>
   <button class="row" onclick={() => open('timeline')}><strong>{t('See them on a timeline')}</strong><span>{t(DATE_NOTE)}</span></button>
   <button class="row" onclick={() => open('shelf')}><strong>{t('Your bookshelf')}</strong><span>{t('How far you have read in each book')}</span></button>
 
-  {#each sections as section}
-    <h2>{t(section)}</h2>
-    <p class="quiet">{SECTION_NOTES[section] ?? ''}</p>
-    {#each books.filter((b) => b.section === section) as b (b.id)}
+  {#each shelves as shelf (shelf.title)}
+    <h2>{t(shelf.title)}</h2>
+    {#if shelf.note}<p class="quiet">{shelf.note}</p>{/if}
+    {#each shelf.books as b (b.id)}
       {@const read = readIn(b)}
-      <button class="row book" class:dim={canon && !b.canons.includes(canon)} aria-expanded={openBook === b.id} onclick={() => ((openBook = openBook === b.id ? null : b.id), (adding = false))}>
+      <button class="row book" aria-expanded={openBook === b.id} onclick={() => ((openBook = openBook === b.id ? null : b.id), (adding = false))}>
         <strong>{b.name}</strong>
         <span>{b.date}{read ? ` · ${read === b.chapters ? t('All read') : t('{n} of {all} read', { n: read, all: b.chapters })}` : ''}</span>
       </button>
@@ -69,7 +75,6 @@
 
 <style>
   .count { color: var(--accent); margin: 0; }
-  .book.dim { opacity: 0.4; }
   .details { padding: var(--space-2) 0 var(--space-4); animation: pg-rise var(--dur-calm) var(--ease-out) both; }
   .chapters { display: grid; grid-template-columns: repeat(auto-fill, minmax(44px, 1fr)); gap: 6px; margin-top: var(--space-3); }
   .chapters button { min-height: 44px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; }

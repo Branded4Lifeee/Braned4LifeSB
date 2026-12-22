@@ -47,6 +47,18 @@ class AboutScreen extends StatelessWidget {
       'Word tagging and lexicons (TAHOT, TAGNT, TBESH, TBESG) from STEP Bible, www.STEPBible.org, CC BY 4.0. Greek limited to words in the SBL edition; markup removed.',
     ),
     (
+      'Who is speaking',
+      'MACULA Quotation and Speaker Data, © 2023 by Clear Bible, Inc, available at https://github.com/Clear-Bible/speaker-quotations/, CC BY 4.0. It draws on the Glyssen project (MIT license). Matched to the English here by rules, with corrections, so a few speakers will be wrong.',
+    ),
+    (
+      'Who "he" is, and what kind of sentence it is',
+      'MACULA Greek Linguistic Datasets, available at https://github.com/Clear-Bible/macula-greek/, and MACULA Hebrew Linguistic Datasets, available at https://github.com/Clear-Bible/macula-hebrew/, both CC BY 4.0. Matched to the English here by rules, so some will be wrong.',
+    ),
+    (
+      'Wycliffe, Tyndale and Geneva Bibles',
+      'Shown in translation time travel: Wycliffe (about 1395), Tyndale (1526 to 1530, only the books this copy has) and the Geneva Bible (1599), from the scrollmapper bible_databases project. Public domain.',
+    ),
+    (
       'Links in the ancient writings',
       'Scripture references in the footnotes of the Ante-Nicene Fathers (text from ccel.org) and of M. R. James and M. S. Terry (text from Wikisource). Public domain.',
     ),

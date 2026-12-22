@@ -111,6 +111,19 @@
       ],
     },
     {
+      key: 'page',
+      title: msg('A smarter page'),
+      under: msg('Four Gospels at once, puns, voices, letters'),
+      art: '091',
+      wide: true,
+      groups: [
+        [msg('Read it another way'), moments('page', ['chats', 'gospels', 'letters', 'look'])],
+        [msg('Under the English'), moments('page', ['untranslatable', 'puns', 'families', 'travel'])],
+        [msg('Beside the Bible'), moments('page', ['josephus', 'claims', 'canon'])],
+        [msg('With Siege'), moments('page', ['witness', 'detective', 'thread'])],
+      ],
+    },
+    {
       key: 'pray',
       title: msg('Pray'),
       under: msg('Daily prayer, seasons, comfort'),
