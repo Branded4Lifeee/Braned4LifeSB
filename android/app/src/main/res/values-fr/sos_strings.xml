@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The emergency verses widget (SosWidget.kt) -->
+<resources>
+    <string name="sos_name">Versets d’urgence</string>
+    <string name="sos_description">Peur, colère, tentation, deuil</string>
+    <string name="sos_fear">Peur</string>
+    <string name="sos_anger">Colère</string>
+    <string name="sos_temptation">Tentation</string>
+    <string name="sos_grief">Deuil</string>
+</resources>

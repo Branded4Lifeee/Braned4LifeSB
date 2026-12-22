@@ -9,6 +9,7 @@ import android.os.Bundle
 import android.provider.Settings
 import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
+import io.flutter.plugin.common.EventChannel
 import io.flutter.plugin.common.MethodChannel
 import java.io.File
 import kotlin.concurrent.thread
@@ -26,6 +27,7 @@ import kotlin.concurrent.thread
 class MainActivity : FlutterActivity() {
     private var widgets: MethodChannel? = null
     private val device = DeviceChannel(this)
+    private var shake: Shake? = null
 
     /** Whether the Dart side is up and has asked how it was started. */
     private var listening = false
@@ -124,6 +126,7 @@ class MainActivity : FlutterActivity() {
     }
 
     override fun onDestroy() {
+        shake?.onCancel(null)
         // The app is closing for good, and its reading with it.
         if (isFinishing) {
             Playback.stop(applicationContext)
@@ -156,6 +159,8 @@ class MainActivity : FlutterActivity() {
             .setMethodCallHandler(device)
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/passkeys")
             .setMethodCallHandler(Passkeys(this))
+        EventChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/shake")
+            .setStreamHandler(Shake(applicationContext).also { shake = it })
         val channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/update")
         InstallReceiver.onFailure = { status -> channel.invokeMethod("failed", status) }
         channel.setMethodCallHandler { call, result ->

@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../data/bible_repository.dart';
 import '../data/sections.dart';
 import '../i18n/i18n.dart';
+import '../moments/moments.dart';
 
 /// Which books the picker lists.
 enum _Filter {
@@ -46,18 +47,64 @@ class BookPicker extends StatefulWidget {
 class _BookPickerState extends State<BookPicker> {
   var filter = _Filter.all;
 
+  /// Only books that can be read in this many minutes; null for any.
+  int? _time;
+
+  @override
+  void initState() {
+    super.initState();
+    if (Moments.now == null) {
+      Moments.load().then((_) {
+        if (mounted) setState(() {});
+      }).ignore();
+    }
+  }
+
+  static String _long(int minutes) => minutes < 60
+      ? fill(t('{n} min'), {'n': minutes})
+      : fill(t('{n} hr'), {
+          'n': switch ((minutes / 30).round()) {
+            final halves when halves.isEven => halves ~/ 2,
+            final halves => halves / 2,
+          },
+        });
+
   @override
   Widget build(BuildContext context) {
-    final books = widget.books.where(filter.accepts).toList();
+    final times = Moments.now;
+    final books = [
+      for (final book in widget.books)
+        if (filter.accepts(book) &&
+            (_time == null || (times?.minutesFor(book.id) ?? 1e9) <= _time!))
+          book,
+    ];
     final sections = {for (final book in books) book.section};
     // A new key per filter resets the tabs to match its sections.
     return DefaultTabController(
-      key: ValueKey(filter),
+      key: ValueKey((filter, _time)),
       length: sections.length,
       child: Scaffold(
         appBar: AppBar(
           title: Text(t('Books')),
           actions: [
+            if (times != null)
+              PopupMenuButton<int>(
+                tooltip: t('How long do you have?'),
+                icon: Icon(
+                  Icons.timer_outlined,
+                  color: _time == null
+                      ? null
+                      : Theme.of(context).colorScheme.primary,
+                ),
+                initialValue: _time ?? 0,
+                onSelected: (value) =>
+                    setState(() => _time = value == 0 ? null : value),
+                itemBuilder: (_) => [
+                  PopupMenuItem(value: 0, child: Text(t('Any length'))),
+                  for (final value in readingTimes)
+                    PopupMenuItem(value: value, child: Text(_long(value))),
+                ],
+              ),
             PopupMenuButton<_Filter>(
               tooltip: t('Filter by tradition'),
               icon: const Icon(Icons.filter_list),
@@ -99,7 +146,14 @@ class _BookPickerState extends State<BookPicker> {
   Widget _bookTile(BuildContext context, Book book) {
     return ExpansionTile(
       title: Text(book.name),
-      subtitle: Text(book.date, style: Theme.of(context).textTheme.bodySmall),
+      subtitle: Text(
+        [
+          if (Moments.now?.minutesFor(book.id) case final minutes?)
+            _long(minutes),
+          if (book.date.isNotEmpty) book.date,
+        ].join(' · '),
+        style: Theme.of(context).textTheme.bodySmall,
+      ),
       childrenPadding: const EdgeInsets.all(8),
       expandedCrossAxisAlignment: CrossAxisAlignment.start,
       children: [

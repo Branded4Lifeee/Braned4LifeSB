@@ -137,7 +137,11 @@ object Widgets {
     fun pin(context: Context, kind: String): Boolean {
         if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return false
         val manager = AppWidgetManager.getInstance(context) ?: return false
-        val provider = Kind.values().firstOrNull { it.id == kind }?.provider ?: return false
+        val provider = if (kind == "sos") {
+            SosWidget::class.java
+        } else {
+            Kind.values().firstOrNull { it.id == kind }?.provider ?: return false
+        }
         if (!manager.isRequestPinAppWidgetSupported) return false
         return manager.requestPinAppWidget(ComponentName(context, provider), null, null)
     }

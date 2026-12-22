@@ -15,6 +15,7 @@ import 'siege_answer.dart';
 import 'siege_brain.dart';
 import 'offline_siege.dart';
 import 'siege_service.dart';
+import 'siege_tools.dart';
 import 'support_card.dart';
 
 /// Opens Siege over whatever is on screen.
@@ -369,6 +370,14 @@ class _SiegeScreenState extends State<SiegeScreen> {
                             MaterialPageRoute<void>(builder: (_) => SermonPlanScreen(siege: siege, bible: bible, onGo: _go)),
                           ),
                         ),
+                      ),
+                      const SizedBox(height: 12),
+                      SiegeToolCards(
+                        about: from?.name ?? '',
+                        onQuestion: (question) {
+                          siege.newConversation();
+                          _send(question);
+                        },
                       ),
                     ] else ...[
                       for (final (i, s) in c.said.indexed)

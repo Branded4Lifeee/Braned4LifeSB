@@ -35,6 +35,7 @@ flutter:
     - assets/writings.db.gz
     - assets/map.json.gz
     - assets/journeys.json
+    - assets/moments.json
     - assets/study.db.gz
     - assets/translations.db.gz
     - assets/layout.db.gz

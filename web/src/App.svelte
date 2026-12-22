@@ -47,8 +47,8 @@
   let searchFor = $state('');
   let failed = $state(false);
   // The welcome tour waits while someone is reading the privacy notice, the
-  // terms or the credits, so a first visit to those pages shows the page.
-  const READING_ONLY = /^\/(privacy|terms|about)\/?$/;
+  // terms or the credits, or is on a page for a hard moment (/now), so a first visit to those pages shows the page.
+  const READING_ONLY = /^\/(privacy|terms|about|now(\/.*)?)\/?$/;
   let touring = $state((() => { try { return localStorage.getItem('b4l.tour') === 'again' || (!READING_ONLY.test(local(location.pathname)) && !localStorage.getItem('b4l.toured') && !localStorage.getItem('b4l.settings')); } catch { return false; } })());
   // a study sent as a link: /mine#b4l-study:... (or any address with
   // that hash). A /s/ link to a list, notes or a plan comes here as #s=<id>.

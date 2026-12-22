@@ -16,6 +16,10 @@ import '../data/progress.dart';
 import '../data/streak.dart';
 import '../data/user_data.dart';
 import '../lists/lists_screen.dart';
+import '../moments/last_page.dart';
+import '../moments/measure_sheet.dart';
+import '../moments/moments.dart' show Moments, bookDone;
+import '../moments/swipe.dart';
 import '../marks_screen.dart';
 import '../search_screen.dart';
 import '../settings.dart';
@@ -155,13 +159,56 @@ class ReaderScreenState extends State<ReaderScreen> {
     _lingered = false;
   }
 
-  void _markRead() => markChapterRead(
-    widget.repository,
-    widget.settings,
-    widget.userData,
-    passage.book,
-    passage.chapter,
-  );
+  /// Marks the chapter read; the last one left in a book opens its last page.
+  Future<void> _markRead() async {
+    final again = widget.userData.isRead(passage.book, passage.chapter);
+    markChapterRead(
+      widget.repository,
+      widget.settings,
+      widget.userData,
+      passage.book,
+      passage.chapter,
+    );
+    final book = widget.repository.book(passage.book);
+    if (again || !bookDone(widget.userData.chaptersRead(), book)) return;
+    final next = await Navigator.of(context).push<Passage>(
+      MaterialPageRoute(
+        builder: (_) => LastPage(
+          repository: widget.repository,
+          userData: widget.userData,
+          book: book,
+        ),
+      ),
+    );
+    if (next == null || !mounted) return;
+    // The verse by verse page may still be open under it.
+    Navigator.of(context).popUntil((route) => route.isFirst);
+    jump(next);
+  }
+
+  /// The chapter one verse at a time, from the verse being looked at.
+  Future<void> _swipe() async {
+    final to = await Navigator.of(context).push<Passage>(
+      MaterialPageRoute(
+        builder: (_) => SwipePage(
+          repository: widget.repository,
+          settings: widget.settings,
+          passage: Passage(
+            passage.book,
+            passage.chapter,
+            unfolded ?? _topVerse ?? passage.verse,
+          ),
+          onFinished: () {
+            noteReadingDay(widget.settings);
+            if (!widget.userData.isRead(passage.book, passage.chapter)) {
+              _markRead();
+            }
+          },
+        ),
+      ),
+    );
+    if (to != null && mounted) open(to);
+  }
 
   bool _scrolled(ScrollMetrics metrics, int depth) {
     if (depth == 0 && metrics.axis == Axis.vertical) {
@@ -292,6 +339,12 @@ class ReaderScreenState extends State<ReaderScreen> {
     super.initState();
     _load(widget.settings.lastPassage);
     together.addListener(_withFriends);
+    if (Moments.now == null) {
+      // Its measures can be tapped once they are known.
+      Moments.load().then((_) {
+        if (mounted) setState(() {});
+      }).ignore();
+    }
   }
 
   /// The last chapter a friend turned to that this page followed.
@@ -795,6 +848,14 @@ class ReaderScreenState extends State<ReaderScreen> {
                             beside: other[verse.number],
                             besideName: beside?.short ?? '',
                             setting: layout.of(verse.ord),
+                            // Only the Bible's own books use these measures.
+                            onMeasure: _focus || passage.book > 83
+                                ? null
+                                : (tapped) => showMeasure(
+                                    context,
+                                    tapped,
+                                    passage.book,
+                                  ),
                             inLines: layout.inLines,
                             numberChars: numberChars,
                             showNotes: settings.showNotes && !_focus,
@@ -1073,6 +1134,7 @@ class ReaderScreenState extends State<ReaderScreen> {
               children: [
                 pill(Icons.headphones_outlined, t('Listen'), _sounds),
                 pill(Icons.group_outlined, t('With a friend'), openTogether),
+                pill(Icons.view_carousel_outlined, t('Verse by verse'), _swipe),
               ],
             ),
           ],
@@ -1118,6 +1180,7 @@ class ReaderScreenState extends State<ReaderScreen> {
 
   Widget _menu() {
     final screens = <String, VoidCallback>{
+      t('Verse by verse'): _swipe,
       t('With a friend'): openTogether,
       t('Notes and highlights'): () => _openFrom(
         MarksScreen(

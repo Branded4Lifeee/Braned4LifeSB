@@ -13,7 +13,7 @@ import 'widget_look.dart';
 /// What a tap on a home screen widget, a long-press shortcut or the quick
 /// settings tile asks the app to show, words shared from another app, or the
 /// way back from signing in with another site.
-enum WidgetOpen { passage, resume, today, memory, search, shared, signin }
+enum WidgetOpen { passage, resume, today, memory, search, shared, signin, sos }
 
 class WidgetTarget {
   const WidgetTarget(this.open, [this.passage, this.text]);
@@ -24,12 +24,17 @@ class WidgetTarget {
   final Passage? passage;
 
   /// The shared words, when [open] is [WidgetOpen.shared], or the link back
-  /// when it is [WidgetOpen.signin].
+  /// when it is [WidgetOpen.signin], or which of the four emergency buttons
+  /// was tapped when it is [WidgetOpen.sos].
   final String? text;
 
   /// Reads what Android passes on, or null if it makes no sense.
   static WidgetTarget? read(Object? from, BibleRepository repository) {
     if (from is! Map) return null;
+    // "sos:fear" and the like, from the emergency verses widget.
+    if (from['open'] case final String open when open.startsWith('sos:')) {
+      return WidgetTarget(WidgetOpen.sos, null, open.substring(4));
+    }
     final open = WidgetOpen.values.asNameMap()[from['open']];
     if (open == null) return null;
     if (open == WidgetOpen.shared || open == WidgetOpen.signin) {
@@ -38,6 +43,7 @@ class WidgetTarget {
           ? WidgetTarget(open, null, text)
           : null;
     }
+    if (open == WidgetOpen.sos) return null;
     if (open != WidgetOpen.passage) return WidgetTarget(open);
     final id = from['book'];
     final chapter = from['chapter'];
@@ -279,6 +285,16 @@ Map<String, Object> _dayCard(
 /// Hands the home screen widgets their words and hears taps on them. The
 /// widgets never read the database; they show what was last handed over.
 /// Talks to android/app/src/main/kotlin/net/branded4life/studybible/MainActivity.kt and Widgets.kt.
+/// Asks Android to add the emergency verses widget (SosWidget.kt), which has
+/// one look and needs nothing from the app; false where it cannot be asked.
+Future<bool> pinSosWidget() async {
+  try {
+    return await HomeWidgets.channel.invokeMethod<bool>('pin', 'sos') ?? false;
+  } catch (_) {
+    return false;
+  }
+}
+
 class HomeWidgets {
   HomeWidgets(this.repository, this.settings, {this.userData});
 

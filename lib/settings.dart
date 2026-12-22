@@ -209,6 +209,27 @@ class Settings extends ChangeNotifier {
     _save(_store.setBool('strongContrast', value));
   }
 
+  /// Words a minute for the pace reader.
+  int get pace => (_store.getInt('pace') ?? 180).clamp(60, 420);
+  set pace(int value) => _save(_store.setInt('pace', value));
+
+  /// The city the Bible's walks start from.
+  String get city => _store.getString('city') ?? 'New York';
+  set city(String value) => _save(_store.setString('city', value));
+
+  /// What the reader earns in a day, for the old prices; never leaves the
+  /// phone.
+  double? get dayPay => _store.getDouble('dayPay');
+  set dayPay(double? value) => _save(
+    value == null
+        ? _store.remove('dayPay')
+        : _store.setDouble('dayPay', value),
+  );
+
+  /// The thank you jar, as written by writeThanks (lib/moments/moments.dart).
+  String get thanks => _store.getString('thanks') ?? '';
+  set thanks(String value) => _save(_store.setString('thanks', value));
+
   /// The owner's Ko-fi page, as the server last gave it; empty until set.
   String get supportPage => _store.getString('supportPage') ?? '';
   set supportPage(String value) =>

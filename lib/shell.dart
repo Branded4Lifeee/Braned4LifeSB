@@ -25,6 +25,10 @@ import 'device/note_lock.dart';
 import 'home_widgets/home_widgets.dart';
 import 'explore/explore_screen.dart';
 import 'mine/mine_screen.dart';
+import 'moments/pages.dart';
+import 'moments/moments.dart' show Moments;
+import 'moments/sos.dart' show SosVerse;
+import 'moments/stage.dart' show MomentHooks;
 import 'offline/downloads.dart';
 import 'offline/offline_screen.dart';
 import 'radio/directory.dart';
@@ -288,6 +292,14 @@ class _ShellState extends State<Shell>
     Siege.current = siege;
     SiegeHooks.bible = widget.repository;
     SiegeHooks.go = _read;
+    MomentHooks.speech = speech;
+    MomentHooks.quiet = _quiet;
+    // Word of the day and the like join Today as soon as they are read.
+    if (Moments.now == null) {
+      Moments.load().then((_) {
+        if (mounted) setState(() {});
+      }).ignore();
+    }
     siege.lite = (question) => liteAnswer(widget.repository, question);
     siege.offline = (question) =>
         OfflineSiege.instance.answer(widget.repository, question);
@@ -358,6 +370,10 @@ class _ShellState extends State<Shell>
       Siege.current = null;
       SiegeHooks.bible = null;
       SiegeHooks.go = null;
+    }
+    if (MomentHooks.speech == speech) {
+      MomentHooks.speech = null;
+      MomentHooks.quiet = null;
     }
     if (widget.siege == null) siege.dispose();
     if (widget.sync == null) sync.dispose();
@@ -490,6 +506,25 @@ class _ShellState extends State<Shell>
     unread.refresh();
   }
 
+  /// One of the four buttons on the emergency verses widget.
+  Future<void> _openSos(String id) async {
+    final moments = await Moments.load();
+    if (!mounted) return;
+    final sos = moments.sos.where((each) => each.id == id).firstOrNull;
+    final picked = await Navigator.of(context).push<Passage>(
+      MaterialPageRoute(
+        builder: (_) => sos == null
+            ? momentPage(
+                'sos',
+                repository: widget.repository,
+                settings: widget.settings,
+              )
+            : SosVerse(repository: widget.repository, sos: sos),
+      ),
+    );
+    if (picked != null && mounted) _read(picked);
+  }
+
   void _openFromWidget(WidgetTarget target) {
     if (!mounted) return;
     if (target.open == WidgetOpen.signin) {
@@ -523,6 +558,8 @@ class _ShellState extends State<Shell>
             ),
           ),
         );
+      case WidgetOpen.sos:
+        _openSos(target.text!);
       case WidgetOpen.search:
         _search();
       case WidgetOpen.signin:

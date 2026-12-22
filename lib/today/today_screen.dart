@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 
+import '../moments/moments.dart';
+import '../moments/pages.dart';
+import '../moments/word_page.dart' show wordOfDay;
 import '../ui/reveal_words.dart';
 import '../ui/cards.dart';
 import '../ui/film.dart';
@@ -579,6 +582,27 @@ class TodayScreen extends StatelessWidget {
   List<Widget> _forToday(BuildContext context, DateTime time) {
     final cards = <Widget>[];
     final evening = eveningAt(time);
+    CardTile moment(String key, String label, String title, String under) =>
+        CardTile(
+          minHeight: 118,
+          label: label,
+          title: title,
+          under: under,
+          onTap: () => _open(
+            context,
+            momentPage(key, repository: repository, settings: settings),
+          ),
+        );
+    if (smallHours(time)) {
+      cards.add(
+        moment(
+          'night',
+          t('Awake?'),
+          t('3 a.m.'),
+          t('Awake in the dark: one psalm, one prayer'),
+        ),
+      );
+    }
     if (repository.prayer.available) {
       final prayer = repository.prayer;
       final appointment = prayer.appointment(prayer.churchDay(time));
@@ -675,6 +699,29 @@ class TodayScreen extends StatelessWidget {
         ),
       ),
     );
+    cards.add(
+      moment(
+        'sos',
+        t('Right now'),
+        t('Emergency verses'),
+        t('Fear, anger, temptation, grief'),
+      ),
+    );
+    if (Moments.now case final moments?) {
+      final word = wordOfDay(moments, time);
+      cards.add(moment('word', t('Word of the day'), word.say, word.gloss));
+      final (past, days) = moments.historyFor(time);
+      cards.add(
+        moment(
+          'history',
+          days == 0
+              ? t('On this day')
+              : fill(t('Next, in {n} days'), {'n': days}),
+          past.year,
+          past.what,
+        ),
+      );
+    }
     return cards;
   }
 

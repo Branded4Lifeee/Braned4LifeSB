@@ -1,8 +1,10 @@
+import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 
 import '../data/bible_repository.dart';
 import '../data/layout.dart';
 import '../data/user_data.dart';
+import '../moments/moments.dart' show Moments, Tapped;
 import '../reading_font.dart';
 import '../study/mark_bar.dart';
 import '../i18n/i18n.dart';
@@ -27,6 +29,7 @@ class VerseTile extends StatelessWidget {
     this.notesOpen = false,
     this.onNotes,
     this.friendMarks = const [],
+    this.onMeasure,
   });
 
   final Verse verse;
@@ -65,6 +68,10 @@ class VerseTile extends StatelessWidget {
   /// Friends reading with you who highlighted this verse: their initial and
   /// highlight colour.
   final List<(String, int)> friendMarks;
+
+  /// Opens what a measure in the words comes to today; null leaves them as
+  /// plain words.
+  final ValueChanged<Tapped>? onMeasure;
 
   @override
   Widget build(BuildContext context) {
@@ -133,7 +140,10 @@ class VerseTile extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                _words(context, theme, isTitle),
+                _Taps(
+                  builder: (context, tap) =>
+                      _words(context, theme, isTitle, tap),
+                ),
                 if (showNotes && setting.notes.isNotEmpty)
                   AnimatedSize(
                     duration: const Duration(milliseconds: 200),
@@ -196,7 +206,12 @@ class VerseTile extends StatelessWidget {
 
   /// The English: running text with the number in front, or lines of poetry
   /// with the number in a margin of its own.
-  Widget _words(BuildContext context, ThemeData theme, bool isTitle) {
+  Widget _words(
+    BuildContext context,
+    ThemeData theme,
+    bool isTitle,
+    _MakeTap tap,
+  ) {
     final family = readingFamily(context);
     final spacing = readingSpacing(context);
     final room = readingRoom(context);
@@ -223,7 +238,7 @@ class VerseTile extends StatelessWidget {
         TextSpan(
           children: [
             if (!isTitle) TextSpan(text: '${verse.label}  '),
-            ..._spans(theme, 0, text.length, text.length),
+            ..._spans(theme, 0, text.length, text.length, tap),
             ...icons,
           ],
         ),
@@ -267,6 +282,7 @@ class VerseTile extends StatelessWidget {
                           i + 1 < lines.length
                               ? setting.starts[i + 1].$1
                               : text.length,
+                          tap,
                         ),
                         if (i == lines.length - 1) ...icons,
                       ],
@@ -293,7 +309,13 @@ class VerseTile extends StatelessWidget {
 
   /// The words from [from] to [to], with a mark after each word that has a
   /// footnote. Notes up to [limit] belong to this stretch.
-  List<InlineSpan> _spans(ThemeData theme, int from, int to, int limit) {
+  List<InlineSpan> _spans(
+    ThemeData theme,
+    int from,
+    int to,
+    int limit,
+    _MakeTap tap,
+  ) {
     final text = verse.english;
     final spans = <InlineSpan>[];
     var at = from;
@@ -304,13 +326,36 @@ class VerseTile extends StatelessWidget {
           continue;
         }
         final cut = note.at.clamp(from, to);
-        if (cut > at) spans.add(TextSpan(text: text.substring(at, cut)));
+        if (cut > at) spans.addAll(_plain(theme, text.substring(at, cut), tap));
         at = cut;
         spans.add(_mark(theme, n));
       }
     }
-    if (at < to) spans.add(TextSpan(text: text.substring(at, to)));
+    if (at < to) spans.addAll(_plain(theme, text.substring(at, to), tap));
     return spans;
+  }
+
+  /// Words without footnotes, with any measure in them underlined and open to
+  /// a tap.
+  List<InlineSpan> _plain(ThemeData theme, String text, _MakeTap tap) {
+    final open = onMeasure;
+    final moments = Moments.now;
+    if (open == null || moments == null) return [TextSpan(text: text)];
+    return [
+      for (final piece in moments.measuresIn(text))
+        piece.plain
+            ? TextSpan(text: piece.text)
+            : TextSpan(
+                text: piece.text,
+                recognizer: tap(() => open(piece)),
+                style: TextStyle(
+                  decoration: TextDecoration.underline,
+                  decorationStyle: TextDecorationStyle.dotted,
+                  decorationThickness: 1.5,
+                  decorationColor: theme.colorScheme.primary,
+                ),
+              ),
+    ];
   }
 
   /// A small raised letter that opens the notes.
@@ -426,6 +471,46 @@ class VerseTile extends StatelessWidget {
       child: Icon(icon, size: textSize),
     ),
   );
+}
+
+typedef _MakeTap = TapGestureRecognizer Function(VoidCallback onTap);
+
+/// Gives [builder] a way to make taps for its words, and lets go of them when
+/// the words are built again or go away.
+class _Taps extends StatefulWidget {
+  const _Taps({required this.builder});
+
+  final Widget Function(BuildContext context, _MakeTap tap) builder;
+
+  @override
+  State<_Taps> createState() => _TapsState();
+}
+
+class _TapsState extends State<_Taps> {
+  final _made = <TapGestureRecognizer>[];
+
+  void _letGo() {
+    for (final each in _made) {
+      each.dispose();
+    }
+    _made.clear();
+  }
+
+  @override
+  void dispose() {
+    _letGo();
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    _letGo();
+    return widget.builder(context, (onTap) {
+      final tap = TapGestureRecognizer()..onTap = onTap;
+      _made.add(tap);
+      return tap;
+    });
+  }
 }
 
 /// A fine gold rule that fades toward the page's edge.

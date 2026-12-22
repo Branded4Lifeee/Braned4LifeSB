@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The emergency verses widget (SosWidget.kt) -->
+<resources>
+    <string name="sos_name">Câu Kinh Thánh khẩn cấp</string>
+    <string name="sos_description">Sợ hãi, giận dữ, cám dỗ, đau buồn</string>
+    <string name="sos_fear">Sợ hãi</string>
+    <string name="sos_anger">Giận dữ</string>
+    <string name="sos_temptation">Cám dỗ</string>
+    <string name="sos_grief">Đau buồn</string>
+</resources>

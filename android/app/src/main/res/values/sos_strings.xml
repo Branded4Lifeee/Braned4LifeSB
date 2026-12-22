@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The emergency verses widget (SosWidget.kt) -->
+<resources>
+    <string name="sos_name">Emergency verses</string>
+    <string name="sos_description">Fear, anger, temptation, grief</string>
+    <string name="sos_fear">Fear</string>
+    <string name="sos_anger">Anger</string>
+    <string name="sos_temptation">Temptation</string>
+    <string name="sos_grief">Grief</string>
+</resources>

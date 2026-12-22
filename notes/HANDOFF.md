@@ -21,7 +21,7 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
-**Quick wins, phase 1 of the ideas list (in progress, owner said "Start phase 1" 2026-12-22):** 26 small features on the website and the app. The list, status and design are in notes/QUICK_WINS.md; read it first. The website part is done; the app part is next. App parts ship only with the next release the owner approves.
+**Quick wins, phase 1 of the ideas list (in progress, owner said "Start phase 1" 2026-12-22):** 26 small features on the website and the app. The list, status and design are in notes/QUICK_WINS.md; read it first. The website and app parts are both written; the app part waits for a release. App parts ship only with the next release the owner approves.
 
 **Short About (done 2026-12-17, owner asked):** "Remove all links to the source code from both website and app. Also no longer need a full about me or anything". Source links were already gone (see below); checked again, only release download addresses remain. Removed the "Made by" line and blurb from the app's About (now name, version, What's new, updates, credits, Privacy, Terms), and the "Why I made this" letter and "Made by" line from the README. The website had no about-me text; its About is only Sources and credits, Privacy and Terms, kept because the licences need credit. App part ships with the next release.
 

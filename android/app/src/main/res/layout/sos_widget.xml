@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Four buttons, two by two (SosWidget.kt) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/gw_bg_engraving_dark"
+    android:orientation="vertical"
+    android:padding="8dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/sos_fear"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/sos_fear"
+                android:ellipsize="end"
+                android:fontFamily="@font/spectral_regular"
+                android:gravity="center"
+                android:maxLines="1"
+                android:paddingLeft="6dp"
+                android:paddingRight="6dp"
+                android:text="@string/sos_fear"
+                android:textColor="@color/gw_dark_eng_text"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/sos_anger"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/sos_anger"
+                android:ellipsize="end"
+                android:fontFamily="@font/spectral_regular"
+                android:gravity="center"
+                android:maxLines="1"
+                android:paddingLeft="6dp"
+                android:paddingRight="6dp"
+                android:text="@string/sos_anger"
+                android:textColor="@color/gw_dark_eng_text"
+                android:textSize="18sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1"
+            android:orientation="horizontal">
+
+            <TextView
+                android:id="@+id/sos_temptation"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/sos_temptation"
+                android:ellipsize="end"
+                android:fontFamily="@font/spectral_regular"
+                android:gravity="center"
+                android:maxLines="1"
+                android:paddingLeft="6dp"
+                android:paddingRight="6dp"
+                android:text="@string/sos_temptation"
+                android:textColor="@color/gw_dark_eng_text"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/sos_grief"
+                android:layout_width="0dp"
+                android:layout_height="match_parent"
+                android:layout_margin="4dp"
+                android:layout_weight="1"
+                android:background="@drawable/sos_grief"
+                android:ellipsize="end"
+                android:fontFamily="@font/spectral_regular"
+                android:gravity="center"
+                android:maxLines="1"
+                android:paddingLeft="6dp"
+                android:paddingRight="6dp"
+                android:text="@string/sos_grief"
+                android:textColor="@color/gw_dark_eng_text"
+                android:textSize="18sp" />
+        </LinearLayout>
+</LinearLayout>

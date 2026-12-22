@@ -4,6 +4,8 @@ import '../data/bible_repository.dart';
 import '../data/user_data.dart';
 import '../i18n/i18n.dart';
 import '../library/library_screen.dart';
+import '../moments/pages.dart';
+import '../moments/stage.dart' show openOver;
 import '../search_screen.dart';
 import '../settings.dart';
 import '../stories/story_data.dart';
@@ -86,6 +88,20 @@ final exploreRooms = [
     'calendar',
     'feelings',
   ], true),
+  ExploreRoom(
+    'now',
+    msg('For this moment'),
+    msg('Awake, afraid, angry, thankful'),
+    64,
+    const [],
+  ),
+  ExploreRoom(
+    'discover',
+    msg('Discover'),
+    msg('Words, names, lost books'),
+    58,
+    const [],
+  ),
 ];
 
 /// Every way into the Bible beyond the chapter being read: search, then a few
@@ -124,6 +140,9 @@ class ExploreScreen extends StatelessWidget {
     void go(Passage passage) => Navigator.of(page).pop(passage);
     final bands = room.bands;
     if (room.key == 'stories') return _stories(page);
+    if (momentRooms[room.key] case final groups?) {
+      return _moments(page, room, groups);
+    }
     if (bands == null) {
       return Scaffold(
         body: Stack(
@@ -157,6 +176,45 @@ class ExploreScreen extends StatelessWidget {
       ),
     );
   }
+
+  /// The small pages for one moment or one question, as cards.
+  Widget _moments(
+    BuildContext page,
+    ExploreRoom room,
+    List<(String?, List<MomentCard>)> groups,
+  ) => GalleryScaffold(
+    title: t(room.title),
+    plain: true,
+    body: SingleChildScrollView(
+      padding: const EdgeInsets.only(top: 8, bottom: 24),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.stretch,
+        children: [
+          for (final (heading, cards) in groups) ...[
+            if (heading != null) CardHeading(t(heading)),
+            CardGrid(
+              children: [
+                for (final card in cards)
+                  CardTile(
+                    icon: card.icon,
+                    title: t(card.title),
+                    under: t(card.under),
+                    onTap: () => openOver(
+                      page,
+                      momentPage(
+                        card.key,
+                        repository: repository,
+                        settings: settings,
+                      ),
+                    ),
+                  ),
+              ],
+            ),
+          ],
+        ],
+      ),
+    ),
+  );
 
   /// The story books as picture cards, two to a row.
   Widget _stories(BuildContext page) => GalleryScaffold(

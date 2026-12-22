@@ -5,7 +5,7 @@ import '../data/daily_light.dart';
 import '../ui/gallery.dart';
 import '../i18n/i18n.dart';
 
-String _month(int month) => switch (month) {
+String monthWord(int month) => switch (month) {
   1 => t('January'),
   2 => t('February'),
   3 => t('March'),
@@ -101,7 +101,7 @@ class _DailyLightScreenState extends State<DailyLightScreen> {
             Expanded(
               child: Text(
                 fill(t('{month} {day}'), {
-                  'month': _month(date.month),
+                  'month': monthWord(date.month),
                   'day': date.day,
                 }),
                 textAlign: TextAlign.center,
