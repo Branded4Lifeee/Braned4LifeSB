@@ -186,9 +186,9 @@
     "semantic_hash": ""
   },
   "lib/app_info_screen.dart": {
-    "mtime": 1797969421.7996523,
-    "seen": 1797972176.6559825,
-    "ast_hash": "c5067b977bd2906aa2376d1b568489f0",
+    "mtime": 1797974705.269185,
+    "seen": 1797974769.3772912,
+    "ast_hash": "d778f315e640c0af335ba4f1bed31ef7",
     "semantic_hash": ""
   },
   "lib/art/art_block.dart": {
@@ -1308,9 +1308,9 @@
     "semantic_hash": ""
   },
   "pubspec.yaml": {
-    "mtime": 1797972769.4507704,
-    "seen": 1797973305.7215152,
-    "ast_hash": "b770d09ad0698ee912687da20447a7f7",
+    "mtime": 1797974705.2687163,
+    "seen": 1797974769.3814213,
+    "ast_hash": "82d40feb6b52dd28b69fd56413471873",
     "semantic_hash": ""
   },
   "test/account_test.dart": {
@@ -3456,9 +3456,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1797969421.7276523,
-    "seen": 1797972176.657148,
-    "ast_hash": "b0603f514f936cbfd32c876bbd25d745",
+    "mtime": 1797974705.2702293,
+    "seen": 1797974769.3907478,
+    "ast_hash": "b6ee4a769d833c87f412e84534af0451",
     "semantic_hash": ""
   },
   "README.md": {
@@ -3660,9 +3660,9 @@
     "semantic_hash": ""
   },
   "notes/HANDOFF.md": {
-    "mtime": 1797973296.7752032,
-    "seen": 1797973305.732539,
-    "ast_hash": "97bb7bca500be102db566927f13fe443",
+    "mtime": 1797974705.2723515,
+    "seen": 1797974769.3914137,
+    "ast_hash": "5a478546437b8b0c82c9c5749e221870",
     "semantic_hash": ""
   },
   "notes/HELPLINES.md": {
@@ -7404,9 +7404,9 @@
     "semantic_hash": ""
   },
   "notes/SMARTER_PAGE.md": {
-    "mtime": 1797973296.7729785,
-    "seen": 1797973305.7326288,
-    "ast_hash": "c3dd148769a8c0975f9572a96d8ce4cd",
+    "mtime": 1797974705.2727263,
+    "seen": 1797974769.3915021,
+    "ast_hash": "2f275fc9236aaddcbeb27f9248d5c4a6",
     "semantic_hash": ""
   },
   "notes/SOUND.md": {

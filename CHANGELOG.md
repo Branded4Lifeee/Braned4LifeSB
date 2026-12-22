@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.10.0 (2026-12-22)
+- See it differently, above every chapter: a color for each voice, promises, commands, questions and warnings tinted, who "he" is with a tap, the weather of the chapter, and its heartbeat.
+- New ways to open a chapter: as a chat, as one long scroll, as the first readers saw it, as four Gospels side by side, or as a letter with a seal to break.
+- Hold a verse for its X-ray: the words, the original, and what lies behind them.
+- In the margin: your own notes from long ago, older books a verse repeats, wordplay English hides, and what Siege has to say.
+- A smarter page, a new room in Explore: words no English word can carry, puns you missed, the family of a word, a verse through 600 years of English, Josephus beside the Bible, other gospels beside the four, each church's own shelf of books, and letters from Paul's desk.
+- With Siege: interview a witness, find a verse you half remember, and pull one thread through the whole Bible.
+- Bible in your colors: turn a photo into your own reading look, and share it as a short code. The photo stays on your phone.
 ## 1.9.0 (2026-12-22)
 - Cinema audio: the sounds of the place under the reading, such as wind, waves, fire and crowds. Choose subtle or dramatic under Voice and sound in the player.
 - The Listen room, new in Explore: sleep psalms, whisper mode, commute mode, workout Word, battle cry, Bible beats, the instruments of the Bible, echo reading, the original language first, pray it with me, bedtime theater, the daily drop and one-minute answers from Siege.

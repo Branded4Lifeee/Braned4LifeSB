@@ -1,12 +1,12 @@
 # A smarter page (phase 3 of the owner's ideas list)
 
-Started 2026-12-22. 25 ideas, on the website and in the app, speaker colors (C3) first. Both parts are written and pushed. The app part ships only with a release the owner approves, and has not been tried on a phone yet.
+Started 2026-12-22. 25 ideas, on the website and in the app, speaker colors (C3) first. Both parts are written and pushed. The owner approved the app part for 1.10.0 (build 61); it has not been tried on a phone yet.
 
 | Idea | Website | App |
 |---|---|---|
-| On the page: C3 speaker colors, C14 promise or command, C18 who is "he"?, C2 weather, C8 heartbeat, C12 margin ghosts, C19 long-distance echo, B15 Siege in the margins | done | done, not released |
-| Over the page: C4 chat view, C5 scroll mode, C9 the original page, C1 verse X-ray | done | done, not released |
-| Explore, A smarter page: C15 four Gospels, B17 letters from Paul's desk, C13 Bible in your colors, D7 untranslatables, D11 puns, D16 family of a word, D19 translation time travel, D17 Josephus, D5 compare the claims, D4 switch my canon, B3 interview the witness, B5 verse detective, B11 thread puller | done | done, not released |
+| On the page: C3 speaker colors, C14 promise or command, C18 who is "he"?, C2 weather, C8 heartbeat, C12 margin ghosts, C19 long-distance echo, B15 Siege in the margins | done | done, 1.10.0 |
+| Over the page: C4 chat view, C5 scroll mode, C9 the original page, C1 verse X-ray | done | done, 1.10.0 |
+| Explore, A smarter page: C15 four Gospels, B17 letters from Paul's desk, C13 Bible in your colors, D7 untranslatables, D11 puns, D16 family of a word, D19 translation time travel, D17 Josephus, D5 compare the claims, D4 switch my canon, B3 interview the witness, B5 verse detective, B11 thread puller | done | done, 1.10.0 |
 
 ## Where things come from
 - `tool/page/build_page.py <folder of the Clear Bible clones>` works out who speaks, who a pronoun means, promises, commands, questions and warnings, how strongly each verse feels, and which verses quote an older book. It writes `assets/page.db.gz`. `BY_HAND` at the top corrects single passages: a wrong speaker the owner reports is fixed there, then rebuild.

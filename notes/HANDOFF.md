@@ -21,7 +21,7 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
-**A smarter page, phase 3 of the ideas list (done, app part not released, owner said "Start and push stage 3 when ready" 2026-12-22):** 25 features, speaker colors (C3) first. The list, status and design are in notes/SMARTER_PAGE.md; read it first. All 25 are written and pushed for the website and the app. Still to do: the owner's OK for the app release, then try the app part on a phone.
+**A smarter page, phase 3 of the ideas list (done, releasing as 1.10.0, build 61, owner approved 2026-12-22; owner said "Start and push stage 3 when ready"):** 25 features, speaker colors (C3) first. The list, status and design are in notes/SMARTER_PAGE.md; read it first. All 25 are written and pushed for the website and the app. Still to do: try the app part on a phone.
 
 **Sound, phase 2 of the ideas list (done, owner said "Start phase 2" 2026-12-22):** 18 features on the website and the app, cinema audio (F1) first, with the dramatic and subtle choices the owner asked for. The list, status and design are in notes/SOUND.md; read it first. App parts ship only with the next release the owner approves. All 18 are live on the website and in the app 1.9.0, build 60 (the verse alarm is app only). Still to do: try the app parts on a phone, above all the alarm and the clips; have the hymn tunes heard by someone who knows them; run the Voices workflow for `af_nicole` (whisper mode).
 
