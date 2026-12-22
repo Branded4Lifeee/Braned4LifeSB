@@ -10,6 +10,7 @@ import '../i18n/i18n.dart';
 import '../theme.dart';
 import '../ui/film.dart';
 import '../ui/urgent_help.dart';
+import '../voice/player.dart';
 import '../voice/speech.dart';
 import 'moments.dart';
 import 'say.dart';
@@ -19,6 +20,9 @@ import 'say.dart';
 abstract final class MomentHooks {
   static Speech? speech;
   static VoidCallback? quiet;
+
+  /// Reads aloud, for the Listen room's pages.
+  static ReadingPlayer? player;
 }
 
 const stageInk = Color(0xFFF6EEE2);
@@ -329,7 +333,12 @@ class _HelpFirstState extends State<HelpFirst> {
 /// One verse from the app's own Bible with its name under it, which closes
 /// the page and opens the verse in the reader.
 class VerseWords extends StatelessWidget {
-  const VerseWords(this.verse, {super.key, required this.repository, this.big = false});
+  const VerseWords(
+    this.verse, {
+    super.key,
+    required this.repository,
+    this.big = false,
+  });
 
   /// Such as "PSA 23:1".
   final String verse;

@@ -45,6 +45,7 @@ class AudioChannel(private val context: Context) : MethodChannel.MethodCallHandl
                 "seek" -> Playback.seek(context, call.argument<Int>("ms")!!)
                 "speed" -> Playback.setSpeed(context, call.argument<Double>("speed")!!.toFloat())
                 "stop" -> Playback.stop(context)
+                "volume" -> Playback.setVolume(call.argument<Double>("volume")!!.toFloat())
                 "hold" -> Playback.hold(
                     context,
                     call.argument<String>("title")!!,
@@ -112,6 +113,7 @@ object Playback {
     private var title = ""
     private var subtitle = ""
     private var speed = 1f
+    private var volume = 1f
 
     /** Whether sound should be coming out, by player or by the phone's voice. */
     private var playing = false
@@ -145,6 +147,7 @@ object Playback {
             next.setAudioAttributes(speech)
             next.setWakeMode(context.applicationContext, PowerManager.PARTIAL_WAKE_LOCK)
             next.setDataSource(path)
+            next.setVolume(volume, volume)
             // A file on the phone, so this takes only a moment.
             next.prepare()
         } catch (error: Exception) {
@@ -296,6 +299,12 @@ object Playback {
         val current = player ?: return
         if (current.isPlaying) applySpeed(current)
         show(context)
+    }
+
+    /** How loud readings are, for whispering and for falling asleep to. */
+    fun setVolume(value: Float) {
+        volume = value
+        if (!live) player?.setVolume(value, value)
     }
 
     fun hold(context: Context, newTitle: String, newSubtitle: String, nowPlaying: Boolean) {
@@ -616,6 +625,7 @@ class PlaybackService : Service() {
     override fun onTaskRemoved(rootIntent: Intent?) {
         // Swiping the app away ends the reading with it.
         Playback.stop(this)
+        Sounds.stop()
         stopSelf()
     }
 

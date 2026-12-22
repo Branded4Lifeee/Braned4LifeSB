@@ -70,6 +70,14 @@ class Voice {
     'A computer voice, American.',
   );
 
+  /// Only for whisper mode, so it is not among the choices.
+  static const whisper = Voice(
+    'af_nicole',
+    'A whisper',
+    VoiceKind.computer,
+    '',
+  );
+
   /// The voices to choose from.
   static const choices = [phone, barry, bob, jordan, hannah, bella, emma];
 

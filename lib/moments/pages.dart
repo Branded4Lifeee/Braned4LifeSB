@@ -8,6 +8,7 @@ import 'package:flutter/material.dart';
 import '../data/bible_repository.dart';
 import '../i18n/i18n.dart';
 import '../settings.dart';
+import '../sound/listen_pages.dart';
 import 'acrostics_page.dart';
 import 'breathe.dart';
 import 'burn.dart';
@@ -153,6 +154,124 @@ final momentRooms = <String, List<(String?, List<MomentCard>)>>{
       ],
     ),
   ],
+  'listen': [
+    (
+      msg('Quiet'),
+      [
+        _card(
+          'sleep',
+          msg('Sleep psalms'),
+          msg('Slow psalms over rain, then silence'),
+          Icons.bedtime_outlined,
+        ),
+        _card(
+          'whisper',
+          msg('Whisper mode'),
+          msg('Hushed, beside someone sleeping'),
+          Icons.volume_down_outlined,
+        ),
+        _card(
+          'beats',
+          msg('Bible beats'),
+          msg('Music for studying, with no words'),
+          Icons.music_note_outlined,
+        ),
+        _card(
+          'theater',
+          msg('Bedtime theater'),
+          msg('A story in the dark, with voices'),
+          Icons.theater_comedy_outlined,
+        ),
+      ],
+    ),
+    (
+      msg('Say and sing'),
+      [
+        _card(
+          'echo',
+          msg('Echo reading'),
+          msg('It reads a phrase, you say it back'),
+          Icons.record_voice_over_outlined,
+        ),
+        _card(
+          'pray',
+          msg('Pray it with me'),
+          msg('Bible prayers, a phrase at a time'),
+          Icons.volunteer_activism_outlined,
+        ),
+        _card(
+          'hymns',
+          msg('Hymn finder'),
+          msg('Old hymns for the chapter you are in'),
+          Icons.lyrics_outlined,
+        ),
+        _card(
+          'original',
+          msg('The original first'),
+          msg('Hebrew or Greek, then English'),
+          Icons.translate,
+        ),
+      ],
+    ),
+    (
+      msg('On the move'),
+      [
+        _card(
+          'alarm',
+          msg('Verse alarm'),
+          msg('Wake to a morning verse'),
+          Icons.alarm,
+        ),
+        _card(
+          'drop',
+          msg('Daily drop'),
+          msg('Five minutes for this morning'),
+          Icons.podcasts,
+        ),
+        _card(
+          'minute',
+          msg('One-minute answer'),
+          msg('Ask, and hear it answered'),
+          Icons.timer_outlined,
+        ),
+        _card(
+          'commute',
+          msg('Commute mode'),
+          msg('Chapters that end as you arrive'),
+          Icons.directions_car_outlined,
+        ),
+        _card(
+          'workout',
+          msg('Workout Word'),
+          msg('Strong passages over a beat'),
+          Icons.fitness_center,
+        ),
+        _card(
+          'battle',
+          msg('Battle cry'),
+          msg('One minute, before something hard'),
+          Icons.shield_outlined,
+        ),
+      ],
+    ),
+    (
+      msg('Look closer'),
+      [
+        _card(
+          'clip',
+          msg('Clip that'),
+          msg('Verses as a video, with moving words'),
+          Icons.movie_creation_outlined,
+        ),
+        _card(
+          'instruments',
+          msg('Sound of the shofar'),
+          msg('Hear the instruments of the Bible'),
+          Icons.campaign_outlined,
+        ),
+      ],
+    ),
+  ],
 };
 
 /// The page of that [key]. It may close with a [Passage] to read.
@@ -185,6 +304,22 @@ Widget momentPage(
     ),
     'coloring' => ColoringPage(repository: repository, moments: moments),
     'stickers' => StickersPage(repository: repository, moments: moments),
+    'sleep' ||
+    'whisper' ||
+    'beats' ||
+    'commute' ||
+    'workout' ||
+    'battle' ||
+    'instruments' ||
+    'clip' ||
+    'echo' ||
+    'original' ||
+    'pray' ||
+    'theater' ||
+    'drop' ||
+    'alarm' ||
+    'minute' ||
+    'hymns' => ListenPage(key, repository: repository, settings: settings),
     _ => SosPage(repository: repository, moments: moments),
   },
 );

@@ -36,6 +36,7 @@ class ShareProvider : ContentProvider() {
         when (uri.lastPathSegment?.substringAfterLast('.', "")?.lowercase()) {
             "pdf" -> "application/pdf"
             "json" -> "application/json"
+            "mp4" -> "video/mp4"
             else -> "image/png"
         }
 

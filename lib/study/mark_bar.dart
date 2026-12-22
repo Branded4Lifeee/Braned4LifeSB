@@ -33,7 +33,11 @@ class MarkBar extends StatelessWidget {
     required this.quote,
     this.original,
     this.language,
+    this.onClip,
   });
+
+  /// Opens the page that makes a video of the verse, where there is one.
+  final VoidCallback? onClip;
 
   final UserData userData;
   final Passage passage;
@@ -198,6 +202,12 @@ class MarkBar extends StatelessWidget {
                   tooltip: t('Copy verse'),
                   icon: const Icon(Icons.copy),
                   onPressed: copy,
+                ),
+              if (device != null && onClip != null)
+                IconButton(
+                  tooltip: t('Clip that'),
+                  icon: const Icon(Icons.movie_creation_outlined),
+                  onPressed: onClip,
                 ),
               if (device != null)
                 IconButton(

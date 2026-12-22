@@ -2,6 +2,8 @@ import 'dart:convert';
 
 import 'package:flutter/services.dart';
 
+import 'speech.dart';
+
 /// Where the player is.
 class AudioState {
   const AudioState({
@@ -78,7 +80,7 @@ class CarItem {
 }
 
 /// Talks to android/app/src/main/kotlin/net/branded4life/studybible/Playback.kt.
-class AndroidAudio implements AudioOut {
+class AndroidAudio implements AudioOut, Volume {
   static const _channel = MethodChannel('b4l/audio');
 
   @override
@@ -110,6 +112,10 @@ class AndroidAudio implements AudioOut {
   @override
   Future<void> setSpeed(double speed) =>
       _channel.invokeMethod('speed', {'speed': speed});
+
+  @override
+  Future<void> setVolume(double volume) =>
+      _channel.invokeMethod('volume', {'volume': volume});
 
   @override
   Future<void> stop() => _channel.invokeMethod('stop');

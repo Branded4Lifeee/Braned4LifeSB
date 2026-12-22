@@ -4,7 +4,7 @@
   // few rooms with a picture each. A room opens to a short list.
   import { at } from './base';
   import { newLook } from './preview';
-  import { MOMENT_PAGES, viewOf } from './moments/pages';
+  import { MOMENT_PAGES, viewOf, type Room as MomentRoom } from './moments/pages';
 
   let {
     open,
@@ -18,7 +18,7 @@
   type Item = [view: string, title: string, under: string];
   type Room = { key: string; title: string; under: string; art: string; wide?: boolean; view?: string; groups?: [string, Item[]][] };
 
-  const moments = (room: 'now' | 'discover', keys: string[]): Item[] => MOMENT_PAGES.filter((p) => p.room === room && keys.includes(p.key)).map((p) => [viewOf(p), p.title, p.under]);
+  const moments = (room: MomentRoom, keys: string[]): Item[] => MOMENT_PAGES.filter((p) => p.room === room && keys.includes(p.key)).map((p) => [viewOf(p), p.title, p.under]);
 
   const ROOMS: Room[] = [
     { key: 'books', title: msg('Every book'), under: msg('All 232, by tradition and age'), art: '063', wide: true, view: 'library' },
@@ -94,6 +94,20 @@
         [msg('New every day'), moments('discover', ['word', 'history'])],
         [msg('Look closer'), moments('discover', ['names', 'lost', 'acrostics', 'cost', 'city'])],
         [msg('Make and share'), moments('discover', ['coloring', 'stickers', 'iphone'])],
+      ],
+    },
+    {
+      key: 'listen',
+      title: msg('Listen'),
+      under: msg('Sleep psalms, beats, battle cries'),
+      art: '069',
+      wide: true,
+      groups: [
+        [msg('Quiet'), moments('listen', ['sleep', 'whisper', 'beats', 'theater'])],
+        [msg('Say and sing'), moments('listen', ['echo', 'pray', 'hymns', 'original'])],
+        [msg('On the move'), moments('listen', ['drop', 'minute', 'commute', 'workout', 'battle'])],
+        [msg('To share'), moments('listen', ['clip'])],
+        [msg('Look closer'), moments('listen', ['instruments'])],
       ],
     },
     {

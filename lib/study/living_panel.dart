@@ -7,6 +7,7 @@ import '../data/flashcards.dart';
 import '../data/study_repository.dart';
 import '../data/tyndale.dart';
 import '../data/user_data.dart';
+import '../sound/clip.dart';
 import '../settings_scope.dart';
 import '../tour/tour_target.dart';
 import 'commentary_view.dart';
@@ -264,6 +265,7 @@ class _LivingPanelState extends State<LivingPanel> {
             quote: _quote(),
             original: _verse()?.original,
             language: _verse()?.language,
+            onClip: () => openClip(context, repository, widget.passage),
           ),
         ),
       ],

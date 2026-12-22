@@ -1,6 +1,6 @@
 // Copies the shared files the site uses from the app's folders, so there is
 // one source for each (fonts, icons). The copies are not committed.
-import { cpSync, mkdirSync, existsSync } from 'node:fs';
+import { cpSync, mkdirSync, existsSync, readdirSync } from 'node:fs';
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -27,6 +27,7 @@ const copies = [
 for (const n of ['today', 'read', 'study', 'library', 'yours']) {
   for (const f of [`${n}.png`, `${n}-on.png`]) copies.push([`assets/brand/nav/${f}`, `brand/nav/${f}`]);
 }
+for (const f of readdirSync(join(root, 'assets/sounds'))) if (f.endsWith('.mp3')) copies.push([`assets/sounds/${f}`, `sounds/${f}`]);
 
 for (const [from, to] of copies) {
   const src = join(root, from);

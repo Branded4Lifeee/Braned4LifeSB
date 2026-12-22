@@ -12,14 +12,10 @@ import 'package:flutter/services.dart';
 
 import '../data/bible_repository.dart';
 import '../data/refs.dart';
+import '../sound/listening.dart' show Instrument;
 
 typedef Breath = ({String ref, String into, String out});
-typedef Sos = ({
-  String id,
-  String line,
-  List<String> refs,
-  String prayer,
-});
+typedef Sos = ({String id, String line, List<String> refs, String prayer});
 typedef TalkStep = ({String title, String ref, String ask, int seconds});
 typedef Price = ({
   String title,
@@ -61,7 +57,14 @@ typedef HistoryDay = ({
 /// An ancient measure: a length (m), a weight (g), an amount (l) or a day's
 /// pay (day). [one] is in metres, grams or litres; [money] in days of work.
 class Measure {
-  const Measure(this.id, this.match, this.kind, this.one, this.about, [this.money]);
+  const Measure(
+    this.id,
+    this.match,
+    this.kind,
+    this.one,
+    this.about, [
+    this.money,
+  ]);
 
   final String id;
   final String match;
@@ -291,8 +294,16 @@ class Moments {
     }
 
     final us = pick(switch (m.kind) {
-      'm' => [(1609, 'mile', 1609.34), (0.6, 'foot', 0.3048), (0, 'inch', 0.0254)],
-      'g' => [(907185, 'ton', 907185), (453, 'pound', 453.59), (0, 'ounce', 28.35)],
+      'm' => [
+        (1609, 'mile', 1609.34),
+        (0.6, 'foot', 0.3048),
+        (0, 'inch', 0.0254),
+      ],
+      'g' => [
+        (907185, 'ton', 907185),
+        (453, 'pound', 453.59),
+        (0, 'ounce', 28.35),
+      ],
       _ => [(3.7, 'gallon', 3.785), (0, 'cup', 0.2366)],
     });
     final metric = pick(switch (m.kind) {
@@ -339,14 +350,21 @@ class Moments {
 
 /// A piece of a verse, with what it measures if it can be tapped.
 class Tapped {
-  const Tapped(this.text, {this.measure, this.amount = 1, this.hour});
+  const Tapped(
+    this.text, {
+    this.measure,
+    this.amount = 1,
+    this.hour,
+    this.instrument,
+  });
 
   final String text;
   final Measure? measure;
   final double amount;
   final String? hour;
+  final Instrument? instrument;
 
-  bool get plain => measure == null && hour == null;
+  bool get plain => measure == null && hour == null && instrument == null;
 }
 
 /// A size in one unit: mile, foot, inch, ton, pound, ounce, gallon, cup, or
@@ -430,9 +448,7 @@ double? numberOf(String words) {
 /// The words of a verse named "PSA 23:1", on one line.
 String wordsAt(BibleRepository repository, String ref) {
   final p = resolveRef(repository, ref);
-  return p?.verse == null
-      ? ''
-      : oneLine(repository.verseText(p!));
+  return p?.verse == null ? '' : oneLine(repository.verseText(p!));
 }
 
 String oneLine(String text) => text.replaceAll(RegExp(r'\s+'), ' ').trim();
@@ -531,12 +547,8 @@ bool bookDone(Map<(int, int), int> read, Book book) => [
 /// Days from the first chapter read to the last, both counted. [read] holds
 /// day numbers.
 int bookDays(Map<(int, int), int> read, Book book) {
-  final days = [
-    for (var c = 1; c <= book.chapters; c++) ?read[(book.id, c)],
-  ];
-  return days.isEmpty
-      ? 0
-      : days.reduce(math.max) - days.reduce(math.min) + 1;
+  final days = [for (var c = 1; c <= book.chapters; c++) ?read[(book.id, c)]];
+  return days.isEmpty ? 0 : days.reduce(math.max) - days.reduce(math.min) + 1;
 }
 
 // The thank you jar.

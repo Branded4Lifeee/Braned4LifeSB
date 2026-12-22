@@ -8,6 +8,7 @@ import '../reading_font.dart';
 import '../data/sections.dart';
 import '../data/user_data.dart';
 import '../reader/book_picker.dart';
+import '../sound/clip.dart';
 import 'commentary_view.dart';
 import 'extras.dart';
 import 'grammar.dart';
@@ -172,6 +173,7 @@ class _StudyScreenState extends State<StudyScreen> {
               quote: '${verse.english}\n— $reference',
               original: verse.original,
               language: verse.language,
+              onClip: () => openClip(context, repository, passage),
             ),
             ListenableBuilder(
               listenable: userData,

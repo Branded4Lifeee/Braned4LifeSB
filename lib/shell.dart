@@ -65,6 +65,8 @@ import 'voice/audio.dart';
 import 'voice/car.dart';
 import 'siege/siege_screen.dart';
 import 'siege/siege_service.dart';
+import 'sound/listening.dart';
+import 'sound/sounds.dart';
 import 'voice/listen_screen.dart';
 import 'voice/mini_player.dart';
 import 'voice/player.dart';
@@ -83,6 +85,7 @@ class Shell extends StatefulWidget {
     this.speech,
     this.voiceStore,
     this.audio,
+    this.sounds,
     this.pictureStore,
     this.radioDirectory,
     this.webPage,
@@ -104,6 +107,7 @@ class Shell extends StatefulWidget {
   /// Null where no voices can be downloaded and played.
   final VoiceStore? voiceStore;
   final AudioOut? audio;
+  final SoundOut? sounds;
 
   /// Null where no pictures can be downloaded.
   final PictureStore? pictureStore;
@@ -184,6 +188,7 @@ class _ShellState extends State<Shell>
     speech: speech,
     store: widget.voiceStore,
     audio: widget.audio,
+    sounds: widget.sounds,
   )..onFinished = _finished;
 
   /// Radio carries on like reading aloud does; null where nothing can play it.
@@ -241,7 +246,9 @@ class _ShellState extends State<Shell>
 
   /// Ends whatever is playing, so that something else can be heard.
   void _quiet() {
-    player.stop();
+    player
+      ..stop()
+      ..playMusic(null);
     radio?.stop();
     klove.close();
   }
@@ -294,12 +301,17 @@ class _ShellState extends State<Shell>
     SiegeHooks.go = _read;
     MomentHooks.speech = speech;
     MomentHooks.quiet = _quiet;
+    MomentHooks.player = player;
     // Word of the day and the like join Today as soon as they are read.
     if (Moments.now == null) {
       Moments.load().then((_) {
         if (mounted) setState(() {});
       }).ignore();
     }
+    // So that a harp in the text can be heard.
+    Listening.load(widget.repository).then((_) {
+      if (mounted) setState(() {});
+    }).ignore();
     siege.lite = (question) => liteAnswer(widget.repository, question);
     siege.offline = (question) =>
         OfflineSiege.instance.answer(widget.repository, question);
@@ -374,6 +386,7 @@ class _ShellState extends State<Shell>
     if (MomentHooks.speech == speech) {
       MomentHooks.speech = null;
       MomentHooks.quiet = null;
+      MomentHooks.player = null;
     }
     if (widget.siege == null) siege.dispose();
     if (widget.sync == null) sync.dispose();

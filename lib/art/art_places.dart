@@ -34,6 +34,22 @@ Map<(int, int), List<PlacedArt>> _all(BibleRepository repository) =>
       return found;
     }();
 
+/// The engraving nearest a chapter in its own book, if the book has any.
+PlacedArt? nearestArt(BibleRepository repository, int book, int chapter) {
+  PlacedArt? best;
+  for (final list in _all(repository).values) {
+    for (final each in list) {
+      if (each.book == book &&
+          (best == null ||
+              (each.chapter - chapter).abs() <
+                  (best.chapter - chapter).abs())) {
+        best = each;
+      }
+    }
+  }
+  return best;
+}
+
 /// The art of a chapter, in the order of its verses.
 List<PlacedArt> artIn(BibleRepository repository, int book, int chapter) =>
     _all(repository)[(book, chapter)] ?? const [];

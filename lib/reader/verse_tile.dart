@@ -6,6 +6,7 @@ import '../data/layout.dart';
 import '../data/user_data.dart';
 import '../moments/moments.dart' show Moments, Tapped;
 import '../reading_font.dart';
+import '../sound/listening.dart';
 import '../study/mark_bar.dart';
 import '../i18n/i18n.dart';
 
@@ -342,7 +343,7 @@ class VerseTile extends StatelessWidget {
     final moments = Moments.now;
     if (open == null || moments == null) return [TextSpan(text: text)];
     return [
-      for (final piece in moments.measuresIn(text))
+      for (final piece in _tapped(moments, text))
         piece.plain
             ? TextSpan(text: piece.text)
             : TextSpan(
@@ -356,6 +357,20 @@ class VerseTile extends StatelessWidget {
                 ),
               ),
     ];
+  }
+
+  /// The measures and the instruments in [text], and the words between.
+  Iterable<Tapped> _tapped(Moments moments, String text) sync* {
+    for (final piece in moments.measuresIn(text)) {
+      final listening = Listening.now;
+      if (!piece.plain || listening == null) {
+        yield piece;
+        continue;
+      }
+      for (final (words, instrument) in listening.instrumentsIn(piece.text)) {
+        yield Tapped(words, instrument: instrument);
+      }
+    }
   }
 
   /// A small raised letter that opens the notes.

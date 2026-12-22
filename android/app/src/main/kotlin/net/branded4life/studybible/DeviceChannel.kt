@@ -43,6 +43,8 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
                 call.argument<String>("type"),
                 result,
             )
+            "clip" -> makeClip(call.arguments(), result)
+            "watch" -> watch(call.argument<String>("name"), result)
             "save" -> {
                 val create = Intent(Intent.ACTION_CREATE_DOCUMENT)
                     .addCategory(Intent.CATEGORY_OPENABLE)
@@ -80,6 +82,19 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
                 Reminder.set(activity.applicationContext, minutes)
                 result.success(null)
             }
+            "alarm" -> {
+                VerseAlarm.set(activity.applicationContext, call.argument<String>("plan"))
+                result.success(VerseAlarm.exact(activity))
+            }
+            "alarmNow" -> {
+                VerseAlarm.start(activity.applicationContext)
+                result.success(null)
+            }
+            "alarmExact" -> result.success(VerseAlarm.exact(activity))
+            "alarmSettings" -> {
+                VerseAlarm.openSettings(activity)
+                result.success(null)
+            }
             else -> result.notImplemented()
         }
     }
@@ -115,6 +130,40 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
             .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
         activity.startActivity(chooser)
         result.success(null)
+    }
+
+    // Films a verse into the share folder, for lib/sound/clip.dart.
+    private fun makeClip(plan: Map<String, Any?>?, result: MethodChannel.Result) {
+        val app = activity.applicationContext
+        thread(name = "clip") {
+            val made = runCatching {
+                val folder = ShareProvider.folder(app).apply { mkdirs() }
+                Clips.make(app, plan!!, java.io.File(folder, plan["name"] as String))
+            }
+            activity.runOnUiThread {
+                made.onSuccess { result.success(null) }.onFailure {
+                    android.util.Log.w("Clips", "No video", it)
+                    result.error("clip", it.message, null)
+                }
+            }
+        }
+    }
+
+    // Plays a clip in the phone's own video player.
+    private fun watch(name: String?, result: MethodChannel.Result) {
+        if (name == null || !java.io.File(ShareProvider.folder(activity), name).isFile) {
+            result.error("file", "No video to show", null)
+            return
+        }
+        val view = Intent(Intent.ACTION_VIEW)
+            .setDataAndType(ShareProvider.address(activity, name), "video/mp4")
+            .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+        try {
+            activity.startActivity(view)
+            result.success(null)
+        } catch (error: ActivityNotFoundException) {
+            result.error("app", "No app shows videos", null)
+        }
     }
 
     // A study file or a PDF left in the same folder as the verse pictures.

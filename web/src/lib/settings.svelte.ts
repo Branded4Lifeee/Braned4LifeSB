@@ -29,6 +29,8 @@ interface Stored {
   /** Who reads aloud (lib/voice/voices.dart ids), and how fast. */
   voice: string;
   speed: number;
+  /** Cinema audio: the sounds of the place under the reading. */
+  cinema: 'off' | 'subtle' | 'dramatic';
   /** Accessibility: easier reading for dyslexia (clear letters, more space), everywhere. */
   easy: boolean;
   /** Accessibility: no moving light, sparks or animation. */
@@ -62,6 +64,7 @@ const defaults: Stored = {
   prayerTraditional: false,
   voice: 'phone',
   speed: 1,
+  cinema: 'off',
   easy: false,
   calm: false,
   big: false,

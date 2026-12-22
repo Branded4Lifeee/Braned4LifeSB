@@ -4,7 +4,10 @@ import 'dart:math';
 import 'package:flutter/foundation.dart';
 
 import '../data/bible_repository.dart';
+import '../i18n/i18n.dart';
 import '../settings.dart';
+import '../sound/listening.dart';
+import '../sound/sounds.dart';
 import 'audio.dart';
 import 'original_speech.dart';
 import 'speech.dart';
@@ -22,8 +25,10 @@ class ReadingPlayer extends ChangeNotifier {
     required this.speech,
     this.store,
     this.audio,
+    SoundOut? sounds,
     int Function()? clock,
-  }) : _clock = clock {
+  }) : _clock = clock,
+       cinema = sounds == null ? null : Cinema(sounds, settings) {
     audio?.onCommand = _command;
   }
 
@@ -34,6 +39,9 @@ class ReadingPlayer extends ChangeNotifier {
   /// Null where nothing can be downloaded or played, leaving the phone voice.
   final VoiceStore? store;
   final AudioOut? audio;
+
+  /// The sounds under the reading; null where they can't be played.
+  final Cinema? cinema;
 
   final int Function()? _clock;
   final _watch = Stopwatch()..start();
@@ -64,6 +72,14 @@ class ReadingPlayer extends ChangeNotifier {
 
   /// The last of [verses] to read before going on, or null for all of them.
   int? _until;
+
+  /// What a page of the Listen room is playing, or null.
+  Session? session;
+  var _part = 0;
+  var _checked = 0;
+
+  /// The music playing by itself, or paused; null when there is none.
+  ({String id, String name, bool playing})? music;
 
   /// Told of each chapter that is read through to its end.
   void Function(Passage passage)? onFinished;
@@ -109,7 +125,7 @@ class ReadingPlayer extends ChangeNotifier {
   bool get active => state != PlayState.idle;
   bool get playing => state == PlayState.playing;
   bool get recorded => reader.kind != VoiceKind.phone;
-  double get speed => settings.voiceSpeed;
+  double get speed => session?.speed ?? settings.voiceSpeed;
 
   Book get book => repository.book(passage!.book);
   String get title => '${book.name} ${passage!.chapter}';
@@ -130,6 +146,7 @@ class ReadingPlayer extends ChangeNotifier {
 
   /// Reads [next] from the verse at [from] in its chapter.
   Future<void> start(Passage next, {int from = 0, bool play = true}) {
+    session = null;
     queue = null;
     _until = null;
     return _begin(next, from: from, play: play);
@@ -138,8 +155,97 @@ class ReadingPlayer extends ChangeNotifier {
   /// Reads each of [entries] in turn: a whole chapter, or one verse of it.
   Future<void> playAll(List<Passage> entries, {int at = 0}) async {
     if (entries.isEmpty) return;
+    session = null;
     queue = List.of(entries);
     await _playEntry(at.clamp(0, entries.length - 1));
+  }
+
+  /// Reads through the parts of [next].
+  Future<void> playSession(Session next) {
+    session = next;
+    queue = null;
+    return _playPart(0);
+  }
+
+  Future<void> _playPart(int at) async {
+    final part = session!.parts[at];
+    _part = at;
+    _until = part.to;
+    await _begin(part.passage, from: part.from ?? 0);
+  }
+
+  /// Plays a piece of music by itself; null ends it.
+  Future<void> playMusic(String? id, [String name = '']) async {
+    final was = music;
+    music = id == null ? null : (id: id, name: name, playing: true);
+    notifyListeners();
+    await cinema?.music(id);
+    if (id == null && was != null && !active) {
+      await audio?.stop();
+    } else {
+      await _holdMusic();
+    }
+  }
+
+  Future<void> toggleMusic() async {
+    final now = music;
+    if (now == null) return;
+    music = (id: now.id, name: now.name, playing: !now.playing);
+    notifyListeners();
+    await cinema?.music(now.playing ? null : now.id);
+    await _holdMusic();
+  }
+
+  /// Keeps the app awake, with controls, while only music plays.
+  Future<void> _holdMusic() async {
+    final now = music;
+    if (now == null || active) return;
+    try {
+      await audio?.hold(
+        title: now.name,
+        subtitle: now.id.startsWith('hymn-')
+            ? t('Hymn finder')
+            : t('Bible beats'),
+        playing: now.playing,
+      );
+    } catch (error) {
+      debugPrint('No controls: $error');
+    }
+  }
+
+  /// Once a second or so in a session: how loud to be as the sleep timer runs
+  /// out, and how fast so as to arrive on time.
+  Future<void> _keepTime() async {
+    final session = this.session;
+    if (session == null || (_now - _checked).abs() < 1000) return;
+    _checked = _now;
+    if (session.until case final until? when !DateTime.now().isBefore(until)) {
+      return stop();
+    }
+    await _setVolume(session.loudAt(DateTime.now()));
+    final arrive = session.arrive;
+    if (arrive == null || !recorded || length <= 0) return;
+    final rest =
+        (length - position) / 1000 +
+        session.parts
+            .skip(_part + 1)
+            .fold(0.0, (n, part) => n + Listening.now!.secondsFor(part));
+    final left = arrive.difference(DateTime.now()).inSeconds;
+    final wanted = left > 5 ? (rest / left).clamp(0.88, 1.15) : 1.15;
+    if ((wanted - speed).abs() < 0.01) return;
+    _position = position;
+    _at = _now;
+    session.speed = wanted;
+    await audio?.setSpeed(wanted);
+  }
+
+  Future<void> _setVolume(double volume) async {
+    try {
+      if (audio case final Volume out) await out.setVolume(volume);
+      if (speech case final Volume out) await out.setVolume(volume);
+    } catch (error) {
+      debugPrint('Volume stays: $error');
+    }
   }
 
   Future<void> _playEntry(int at, {bool play = true}) async {
@@ -160,6 +266,8 @@ class ReadingPlayer extends ChangeNotifier {
     final run = ++_run;
     await _quiet();
     if (run != _run) return;
+    await _setVolume(session?.loudAt(DateTime.now()) ?? 1);
+    if (run != _run) return;
     final chapter = repository.chapter(next);
     if (chapter.isEmpty) return stop();
     passage = Passage(next.book, next.chapter);
@@ -174,7 +282,7 @@ class ReadingPlayer extends ChangeNotifier {
     _heldFill = 0;
     // Reading the original needs the phone to have a voice for its language.
     _original = false;
-    if (settings.listenOriginal) {
+    if (settings.listenOriginal && session == null) {
       final needed = {
         for (final verse in chapter)
           if (speakableOriginal(verse) != null) speechLanguage(verse.language),
@@ -200,6 +308,8 @@ class ReadingPlayer extends ChangeNotifier {
     state = PlayState.preparing;
     reader = _original
         ? Voice.phone
+        : session?.whisper ?? false
+        ? Voice.whisper
         : Voice.byId(settings.voice).forBook(book.code);
     notifyListeners();
 
@@ -241,6 +351,11 @@ class ReadingPlayer extends ChangeNotifier {
       } catch (error) {
         if (run != _run) return;
         debugPrint('Cannot play: $error');
+        if (session case final now? when now.whisper) {
+          // Not every book is whispered; the usual voice reads softly.
+          now.whisper = false;
+          return _begin(next, from: from, play: play);
+        }
         problem =
             '${error is VoiceProblem ? error.message : "That reading couldn't be played."} '
             'Your phone is reading instead.';
@@ -259,15 +374,20 @@ class ReadingPlayer extends ChangeNotifier {
 
   /// Has the next chapter ready, so reading carries straight on.
   Future<void> _fetchAhead() async {
-    final next = switch (queue) {
-      final entries? => entries.elementAtOrNull(queueAt + 1),
-      null when passage == null || !settings.keepReading => null,
-      null => repository.adjacent(passage!, 1),
-    };
+    final session = this.session;
+    final next = session != null
+        ? session.parts.elementAtOrNull(_part + 1)?.passage
+        : switch (queue) {
+            final entries? => entries.elementAtOrNull(queueAt + 1),
+            null when passage == null || !settings.keepReading => null,
+            null => repository.adjacent(passage!, 1),
+          };
     final store = this.store;
     if (next == null || store == null) return;
     final code = repository.book(next.book).code;
-    final voice = Voice.byId(settings.voice).forBook(code);
+    final voice = session?.whisper ?? false
+        ? Voice.whisper
+        : Voice.byId(settings.voice).forBook(code);
     if (voice.kind == VoiceKind.phone) return;
     try {
       await store.chapter(voice, code, next.chapter);
@@ -306,6 +426,9 @@ class ReadingPlayer extends ChangeNotifier {
         final original = _original ? speakableOriginal(verses[i]) : null;
         final text = original ?? verses[i].english;
         if (text.trim().isEmpty) continue;
+        _sound(0);
+        await _keepTime();
+        if (run != _run) return;
         await speech.speak(
           text,
           speed: speed,
@@ -321,12 +444,14 @@ class ReadingPlayer extends ChangeNotifier {
                   _word = (start, end);
                   _wordAt = _now;
                   _heardWords = true;
+                  _sound(start / text.length);
                 },
         );
       }
     } catch (error) {
       debugPrint('Read aloud stopped: $error');
       if (run == _run) {
+        cinema?.rest();
         problem = "Your phone's voice couldn't read this.";
         state = PlayState.paused;
         notifyListeners();
@@ -350,6 +475,7 @@ class ReadingPlayer extends ChangeNotifier {
     if (now != state) {
       state = now;
       changed = true;
+      if (!playing) cinema?.rest();
     }
     final spoken = timings?.at(seen.position);
     if (spoken != null) {
@@ -363,7 +489,72 @@ class ReadingPlayer extends ChangeNotifier {
         changed = true;
       }
     }
+    if (playing) {
+      _soundHere();
+      await _keepTime();
+      if (run != _run) return;
+    }
     if (changed) notifyListeners();
+  }
+
+  /// Keeps the sounds under the reading in step with it, [part] of the way
+  /// through the verse being read.
+  void _sound(double part) {
+    final here = passage;
+    if (here == null || _holdSounds()) return;
+    cinema?.follow(book.code, here.chapter, current + part.clamp(0, 0.999));
+  }
+
+  /// A session with sounds of its own keeps to them.
+  bool _holdSounds() {
+    final session = this.session;
+    final beds = session?.beds;
+    if (beds == null) return false;
+    // Steps of a twentieth, so that a long fade is not sent every moment.
+    final fade = (session!.fadeAt(DateTime.now()) * 20).round() / 20;
+    cinema?.hold({
+      for (final MapEntry(:key, :value) in beds.entries) key: value * fade,
+    });
+    return true;
+  }
+
+  void _soundHere() {
+    if (_holdSounds()) return;
+    if (cinema == null || settings.cinema == 'off') {
+      cinema?.rest();
+      return;
+    }
+    if (timings != null) {
+      final characters = verses[current].english.runes.length;
+      _sound(characters == 0 ? 0 : filled() / characters);
+      return;
+    }
+    // With no timings, go by the length of the verses.
+    if (length <= 0) return;
+    final all = verses.fold(0, (n, verse) => n + verse.english.length);
+    var left = position / length * all;
+    var index = 0;
+    while (index < verses.length - 1 && left >= verses[index].english.length) {
+      left -= verses[index].english.length;
+      index++;
+    }
+    final here = verses[index].english.length;
+    cinema!.follow(
+      book.code,
+      passage!.chapter,
+      index + (here == 0 ? 0.0 : (left / here).clamp(0, 0.999)),
+    );
+  }
+
+  /// Takes up a choice of cinema audio.
+  void changeCinema(String mode) {
+    settings.cinema = mode;
+    if (mode == 'off') {
+      cinema?.rest();
+    } else if (playing) {
+      recorded ? _soundHere() : _sound(0);
+    }
+    notifyListeners();
   }
 
   /// How many characters of the verse being read have been said, with the
@@ -399,6 +590,7 @@ class ReadingPlayer extends ChangeNotifier {
 
   Future<void> pause() async {
     if (!playing) return;
+    cinema?.rest();
     if (recorded) {
       _position = position;
       state = PlayState.paused;
@@ -433,7 +625,7 @@ class ReadingPlayer extends ChangeNotifier {
   Future<void> seekVerse(int index) async {
     if (!active || index < 0 || index >= verses.length) return;
     // Choosing another verse carries on from there.
-    if (index != _until) _until = null;
+    if (index != _until && session == null) _until = null;
     if (recorded) {
       if (timings == null) return;
       current = index;
@@ -473,6 +665,11 @@ class ReadingPlayer extends ChangeNotifier {
 
   Future<void> skipChapter(int by) async {
     if (passage == null) return;
+    if (session case final session?) {
+      final at = _part + by;
+      if (at >= 0 && at < session.parts.length) await _playPart(at);
+      return;
+    }
     if (queue case final entries?) {
       final at = queueAt + by;
       if (at >= 0 && at < entries.length) await _playEntry(at);
@@ -485,6 +682,7 @@ class ReadingPlayer extends ChangeNotifier {
   Future<void> setSpeed(double value) async {
     final at = position;
     settings.voiceSpeed = value;
+    session?.speed = value;
     _position = at;
     _at = _now;
     notifyListeners();
@@ -501,6 +699,7 @@ class ReadingPlayer extends ChangeNotifier {
       notifyListeners();
       return;
     }
+    session?.whisper = false;
     await _begin(passage!, from: current, play: state != PlayState.paused);
   }
 
@@ -525,7 +724,16 @@ class ReadingPlayer extends ChangeNotifier {
   }
 
   Future<void> _ended() async {
-    if (passage case final done? when _until == null) onFinished?.call(done);
+    // Psalms heard while falling asleep are not chapters read.
+    if (passage case final done?
+        when _until == null && !(session?.round ?? false)) {
+      onFinished?.call(done);
+    }
+    if (session case final session?) {
+      if (stopAtEnd) return stop();
+      if (_part + 1 < session.parts.length) return _playPart(_part + 1);
+      return session.round ? _playPart(0) : stop();
+    }
     if (queue case final entries?) {
       return stopAtEnd || queueAt + 1 >= entries.length
           ? stop()
@@ -538,7 +746,21 @@ class ReadingPlayer extends ChangeNotifier {
     await start(next);
   }
 
+  /// Takes the notification's buttons while something else is being said
+  /// (lib/sound/telling.dart).
+  void Function(String command)? elsewhere;
+
   void _command(String command) {
+    if (elsewhere case final heard?) return heard(command);
+    if (!active && music != null) {
+      switch (command) {
+        case 'play' || 'pause':
+          if (music!.playing != (command == 'play')) toggleMusic();
+        case 'stop':
+          playMusic(null);
+      }
+      return;
+    }
     switch (command) {
       case 'play':
         resume();
@@ -570,6 +792,7 @@ class ReadingPlayer extends ChangeNotifier {
   Future<void> stop() async {
     final was = active;
     _run++;
+    cinema?.rest();
     _poll?.cancel();
     _poll = null;
     _sleep?.cancel();
@@ -577,6 +800,7 @@ class ReadingPlayer extends ChangeNotifier {
     stopAtEnd = false;
     state = PlayState.idle;
     passage = null;
+    session = null;
     queue = null;
     _until = null;
     downloading = null;
@@ -588,6 +812,7 @@ class ReadingPlayer extends ChangeNotifier {
     } catch (error) {
       debugPrint('Could not stop: $error');
     }
+    await _holdMusic();
   }
 
   @override
@@ -596,6 +821,7 @@ class ReadingPlayer extends ChangeNotifier {
     _poll?.cancel();
     _sleep?.cancel();
     if (active) {
+      cinema?.rest();
       speech.stop();
       audio?.stop();
     }

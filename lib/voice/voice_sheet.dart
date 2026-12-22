@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../data/bible_repository.dart';
+import '../i18n/i18n.dart';
 import 'player.dart';
 import 'speech.dart';
 import 'voice_store.dart';
@@ -177,6 +178,10 @@ class _VoiceSheetState extends State<VoiceSheet> {
           bottom: MediaQuery.paddingOf(context).bottom + 16,
         ),
         children: [
+          if (player.cinema != null) ...[
+            _cinema(theme),
+            const Divider(height: 24),
+          ],
           SwitchListTile(
             contentPadding: const EdgeInsets.symmetric(horizontal: 24),
             title: const Text('Read the Hebrew and Greek'),
@@ -242,6 +247,36 @@ class _VoiceSheetState extends State<VoiceSheet> {
       ),
     );
   }
+
+  /// The sounds of the place under the reading, and how strong they are.
+  Widget _cinema(ThemeData theme) => Padding(
+    padding: const EdgeInsets.symmetric(horizontal: 24),
+    child: Column(
+      crossAxisAlignment: CrossAxisAlignment.stretch,
+      children: [
+        Text(t('Cinema audio'), style: theme.textTheme.titleLarge),
+        const SizedBox(height: 4),
+        Text(
+          t('Waves, wind, fire and crowds that rise and fall with the verses.'),
+          style: theme.textTheme.bodySmall,
+        ),
+        const SizedBox(height: 12),
+        SegmentedButton<String>(
+          showSelectedIcon: false,
+          segments: [
+            ButtonSegment(value: 'off', label: Text(t('Off'))),
+            ButtonSegment(value: 'subtle', label: Text(t('Subtle'))),
+            ButtonSegment(value: 'dramatic', label: Text(t('Dramatic'))),
+          ],
+          selected: {player.settings.cinema},
+          onSelectionChanged: (chosen) {
+            HapticFeedback.selectionClick();
+            setState(() => player.changeCinema(chosen.first));
+          },
+        ),
+      ],
+    ),
+  );
 
   Widget _tile(Voice voice, Voice chosen) {
     final theme = Theme.of(context);

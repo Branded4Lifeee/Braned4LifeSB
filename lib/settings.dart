@@ -130,7 +130,12 @@ class Settings extends ChangeNotifier {
 
   set voiceSpeed(double value) => _save(_store.setDouble('voiceSpeed', value));
 
-  /// Whether reading carries on into the next chapter.
+  /// Cinema audio, the sounds of the place under the reading: "subtle" or
+  /// "dramatic", or "off".
+  String get cinema => _store.getString('cinema') ?? 'off';
+
+  set cinema(String value) => _save(_store.setString('cinema', value));
+
   /// Whether listening reads the Hebrew, Aramaic and Greek rather than English.
   bool get listenOriginal => _store.getBool('listenOriginal') ?? false;
 
@@ -221,9 +226,7 @@ class Settings extends ChangeNotifier {
   /// phone.
   double? get dayPay => _store.getDouble('dayPay');
   set dayPay(double? value) => _save(
-    value == null
-        ? _store.remove('dayPay')
-        : _store.setDouble('dayPay', value),
+    value == null ? _store.remove('dayPay') : _store.setDouble('dayPay', value),
   );
 
   /// The thank you jar, as written by writeThanks (lib/moments/moments.dart).
@@ -489,6 +492,25 @@ class Settings extends ChangeNotifier {
   bool get tourSeen => _store.getBool('tourSeen') ?? false;
 
   set tourSeen(bool value) => _save(_store.setBool('tourSeen', value));
+
+  /// The verse alarm: minutes after midnight, and the days from 1, Monday;
+  /// null when off.
+  ({int minutes, Set<int> days})? get verseAlarm {
+    final parts = _store.getString('verseAlarm')?.split('|');
+    final minutes = int.tryParse(parts?.first ?? '');
+    if (parts?.length != 2 || minutes == null) return null;
+    final days = parts!.last.split(',').map(int.tryParse).whereType<int>();
+    return (minutes: minutes, days: days.toSet());
+  }
+
+  set verseAlarm(({int minutes, Set<int> days})? alarm) => _save(
+    alarm == null
+        ? _store.remove('verseAlarm')
+        : _store.setString(
+            'verseAlarm',
+            '${alarm.minutes}|${(alarm.days.toList()..sort()).join(',')}',
+          ),
+  );
 
   /// When the daily reminder comes, in minutes after midnight; null when off.
   int? get reminderMinutes {

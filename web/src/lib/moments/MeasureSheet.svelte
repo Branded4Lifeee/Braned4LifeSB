@@ -4,12 +4,18 @@
   import Sheet from '../Sheet.svelte';
   import { reckon, tidy, type Tapped } from './moments';
   import { payWords, sized } from './say';
-  let { open = $bindable(false), tapped, book }: { open: boolean; tapped: Tapped | null; book: number } = $props();
+  import type { Book } from '../data';
+  import type { Place } from '../settings.svelte';
+  import type { Instrument } from '../sound/listen';
+  import InstrumentCard from '../sound/pages/InstrumentCard.svelte';
+  let { open = $bindable(false), tapped, book, books, go }: { open: boolean; tapped: (Tapped & { instrument?: Instrument }) | null; book: number; books: Book[]; go: (p: Place) => void } = $props();
   const now = $derived(tapped?.measure ? reckon(tapped.measure, tapped.amount ?? 1, book) : null);
 </script>
 
-<Sheet bind:open label={t('What this comes to')}>
-  {#if tapped}
+<Sheet bind:open label={tapped?.instrument ? t('Hear it') : t('What this comes to')}>
+  {#if tapped?.instrument}
+    <InstrumentCard instrument={tapped.instrument} {books} go={(p) => ((open = false), go(p))} />
+  {:else if tapped}
     <p class="was" lang="en">{tapped.text}</p>
     {#if tapped.hour}
       <p class="is" lang="en">{tapped.hour}</p>

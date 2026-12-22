@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../i18n/i18n.dart';
 import 'player.dart';
 
 /// What is being read, above the bar at the foot, wherever the reader goes.
@@ -15,6 +16,7 @@ class MiniPlayer extends StatelessWidget {
     return ListenableBuilder(
       listenable: player,
       builder: (context, _) {
+        if (!player.active && player.music != null) return _music(context);
         if (!player.active) return const SizedBox.shrink();
         final preparing = player.state == PlayState.preparing;
         return Padding(
@@ -43,7 +45,11 @@ class MiniPlayer extends StatelessWidget {
                   ),
                   Expanded(
                     child: Text(
-                      '${player.title}, ${player.reader.name}',
+                      [
+                        player.title,
+                        ?player.session?.name,
+                        player.reader.name,
+                      ].join(', '),
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,
                     ),
@@ -59,6 +65,43 @@ class MiniPlayer extends StatelessWidget {
           ),
         );
       },
+    );
+  }
+
+  /// The music playing by itself.
+  Widget _music(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    final music = player.music!;
+    return Padding(
+      padding: const EdgeInsets.fromLTRB(16, 0, 16, 8),
+      child: Material(
+        color: scheme.surfaceContainerHigh,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(22),
+          side: BorderSide(color: scheme.primary.withValues(alpha: 0.28)),
+        ),
+        child: Row(
+          children: [
+            IconButton(
+              tooltip: music.playing ? t('Pause') : t('Play'),
+              icon: Icon(music.playing ? Icons.pause : Icons.play_arrow),
+              onPressed: player.toggleMusic,
+            ),
+            Expanded(
+              child: Text(
+                '${music.name}, ${music.id.startsWith('hymn-') ? t('Hymn finder') : t('Bible beats')}',
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+              ),
+            ),
+            IconButton(
+              tooltip: t('Stop the music'),
+              icon: const Icon(Icons.close),
+              onPressed: () => player.playMusic(null),
+            ),
+          ],
+        ),
+      ),
     );
   }
 }

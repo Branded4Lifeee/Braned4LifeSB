@@ -4,6 +4,7 @@
   import { t as tr } from './i18n/index.svelte';
   import { flushSync } from 'svelte';
   import { newLook } from './preview';
+  import { clipOf } from './sound/clipAt';
   import { chapter as loadChapter, translated, warm, direction, engravings, skipped as loadSkipped, TRANSLATIONS, TRANSLATION_LANG, HeldError, type Book, type Verse, type Engraving, type Skipped } from './data';
   import { lines, letter, indent } from './layout';
   import ArtBlock from './ArtBlock.svelte';
@@ -14,6 +15,7 @@
   import { chapterMarks, chaptersRead, onChange, markRead, markUnread, isRead, type Mark } from './user/store';
   import { measuresIn, type Tapped } from './moments/moments';
   import { bookDone } from './moments/finish';
+  import { instrumentsIn, type Instrument } from './sound/listen';
   import MeasureSheet from './moments/MeasureSheet.svelte';
   import { saving } from './user/status.svelte';
   import { onMount } from 'svelte';
@@ -29,7 +31,8 @@
     place,
     go,
     held,
-  }: { books: Book[]; place: Place; go: (p: Place, from?: 'next' | 'prev' | 'pick') => void; held: string[] } = $props();
+    clip,
+  }: { books: Book[]; place: Place; go: (p: Place, from?: 'next' | 'prev' | 'pick') => void; held: string[]; clip?: () => void } = $props();
 
   let verses: Verse[] = $state([]);
   let other: Map<number, string> = $state(new Map());
@@ -41,10 +44,11 @@
   let swiping = $state(false);
   /** The book just finished, for its last page. */
   let ended: Book | null = $state(null);
-  let tapped: Tapped | null = $state(null);
+  let tapped: Tap | null = $state(null);
   let measuring = $state(false);
   // English text cut into plain pieces and measures to tap; only the Bible's own books use them.
-  const cut = (text: string): Tapped[] => (focus || !shown || shown.book > 83 ? [{ text }] : measuresIn(text));
+  type Tap = Tapped & { instrument?: Instrument };
+  const cut = (text: string): Tap[] => (focus || !shown || shown.book > 83 ? [{ text }] : measuresIn(text).flatMap((p): Tap[] => (p.measure || p.hour ? [p] : instrumentsIn(p.text))));
   let art: Engraving[] = $state([]);
   let skips: Skipped[] = $state([]);
   let opened: Set<number> = $state(new Set());
@@ -400,7 +404,7 @@
   {@const done = ended as Book}
   {#await import('./moments/LastPage.svelte') then { default: LastPage }}<LastPage {books} book={done} close={() => (ended = null)} go={(p) => { ended = null; swiping = false; go(p, 'pick'); }} />{/await}
 {/if}
-<MeasureSheet bind:open={measuring} {tapped} book={place.book} />
+<MeasureSheet bind:open={measuring} {tapped} book={place.book} {books} go={(p) => go(p, 'pick')} />
 
 {#if settings.ruler && rulerY > 0}
   <div class="ruler" aria-hidden="true" style="--y: {rulerY}px"></div>
@@ -492,7 +496,7 @@
               style:padding-left={poem ? `${indent(line.level) * 1.4 + (poem ? 1.6 : 0)}em` : undefined}
             >
               {#if li === 0 && v.label !== '0'}<sup class="num">{v.label}</sup>{/if}<span lang="en"
-                >{#each line.pieces as piece}{#if 'text' in piece}{#each cut(piece.text) as c}{#if c.measure || c.hour}<button class="measure" onclick={() => ((tapped = c), (measuring = true))}>{c.text}</button>{:else}{c.text}{/if}{/each}{:else}<button
+                >{#each line.pieces as piece}{#if 'text' in piece}{#each cut(piece.text) as c}{#if c.measure || c.hour || c.instrument}<button class="measure" onclick={() => ((tapped = c), (measuring = true))}>{c.text}</button>{:else}{c.text}{/if}{/each}{:else}<button
                       class="fn"
                       aria-label="Footnote {letter(piece.note)}"
                       aria-expanded={opened.has(i)}
@@ -552,6 +556,7 @@
         text={v.english}
         onclose={() => (selected = null)}
         onask={siege.on && b ? () => { openSiege({ ref: `${b.code}.${shown!.chapter}.${number(v)}`, name: `${b.name} ${shown!.chapter}:${v.label}` }); selected = null; } : undefined}
+        onclip={clip && (() => { clipOf({ book: shown!.book, chapter: shown!.chapter, verse: number(v) }); selected = null; clip!(); })}
         onstudy={() => {
           studied = { verse: number(v), label: v.label, lang: v.lang, text: v.english };
           studying = true;

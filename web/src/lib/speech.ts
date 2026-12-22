@@ -20,7 +20,7 @@ export function voiceFor(lang: string): SpeechSynthesisVoice | null {
 }
 
 /** Says [text] once, stopping anything already speaking. Resolves when it ends. */
-export function say(text: string, lang = 'en', rate = 1): Promise<void> {
+export function say(text: string, lang = 'en', rate = 1, pitch = 1): Promise<void> {
   if (!canSpeak) return Promise.resolve();
   speechSynthesis.cancel();
   return new Promise((resolve) => {
@@ -29,6 +29,7 @@ export function say(text: string, lang = 'en', rate = 1): Promise<void> {
     if (v) u.voice = v;
     u.lang = v?.lang ?? lang;
     u.rate = rate;
+    u.pitch = pitch;
     u.onend = u.onerror = () => resolve();
     speechSynthesis.speak(u);
   });

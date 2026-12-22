@@ -1,8 +1,10 @@
 // The quick wins, for Explore's two rooms, the jump menu and Moments.svelte.
 import { msg } from '../i18n/msg';
 
+export type Room = 'now' | 'discover' | 'listen';
+
 export interface MomentPage {
-  room: 'now' | 'discover';
+  room: Room;
   key: string;
   title: string;
   under: string;
@@ -14,6 +16,7 @@ export interface MomentPage {
 
 const now = (key: string, title: string, under: string, also: string, icon: string): MomentPage => ({ room: 'now', key, title, under, also, icon });
 const find = (key: string, title: string, under: string, also: string, icon: string): MomentPage => ({ room: 'discover', key, title, under, also, icon });
+const hear = (key: string, title: string, under: string, also: string, icon: string): MomentPage => ({ room: 'listen', key, title, under, also, icon });
 
 export const MOMENT_PAGES: MomentPage[] = [
   now('night', msg('3 a.m.'), msg('Awake in the dark: one psalm, one prayer'), 'night sleep insomnia cannot sleep dark', 'M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z'),
@@ -33,6 +36,21 @@ export const MOMENT_PAGES: MomentPage[] = [
   find('coloring', msg('Coloring pages'), msg('The old engravings, to color or print'), 'colouring kids draw print paint', 'M4 20l4-1L19 8l-3-3L5 16z M14 7l3 3'),
   find('stickers', msg('Verse stickers'), msg('To send in a chat'), 'whatsapp share image', 'M4 4h16v10l-6 6H4z M20 14h-6v6'),
   find('iphone', msg('Put it on an iPhone'), msg('Add it to the Home Screen'), 'ios ipad install safari app', 'M7 3h10v18H7z M11 18h2'),
+  hear('sleep', msg('Sleep psalms'), msg('Slow psalms over rain, then silence'), 'night rain bedtime insomnia relax', 'M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z M15 4h4l-4 5h4'),
+  hear('whisper', msg('Whisper mode'), msg('Hushed, beside someone sleeping'), 'quiet soft asmr night', 'M4 10v4h3l5 4V6L7 10z M16 10.5a2 2 0 0 1 0 3'),
+  hear('beats', msg('Bible beats'), msg('Music for studying, with no words'), 'instrumental lofi lo-fi focus study music', 'M9 18a3 3 0 1 1-3-3 3 3 0 0 1 3 3z M9 18V5l11-2v13 M20 16a3 3 0 1 1-3-3 3 3 0 0 1 3 3z'),
+  hear('commute', msg('Commute mode'), msg('Chapters that end as you arrive'), 'drive car bus train travel', 'M4 16v-4l2-6h12l2 6v4z M4 12h16 M7 16v3 M17 16v3'),
+  hear('workout', msg('Workout Word'), msg('Strong passages over a beat'), 'gym run running walk exercise fitness', 'M3 10v4 M6 7v10 M18 7v10 M21 10v4 M6 12h12'),
+  hear('battle', msg('Battle cry'), msg('One minute, before something hard'), 'courage strength fear fight', 'M12 3l7 3v6c0 5-3 8-7 9-4-1-7-4-7-9V6z'),
+  hear('drop', msg('Daily drop'), msg('Five minutes for this morning'), 'podcast episode devotional morning audio', 'M12 3c4 5 6 8 6 11a6 6 0 0 1-12 0c0-3 2-6 6-11z M12 17a3 3 0 0 0 3-3'),
+  hear('minute', msg('One-minute answer'), msg('Ask, and hear it answered'), 'siege question ai ask quick', 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16z M12 8v4l3 2'),
+  hear('echo', msg('Echo reading'), msg('It reads a phrase, you say it back'), 'repeat memorize speak aloud practice', 'M4 12h2 M8 8v8 M12 5v14 M16 8v8 M20 11v2'),
+  hear('original', msg('The original first'), msg('Hebrew or Greek, then English'), 'hebrew greek language hear pronounce', 'M5 4h14v16H5z M9 8h6 M9 12h6 M9 16h3'),
+  hear('hymns', msg('Hymn finder'), msg('Old hymns for the chapter you are in'), 'sing song music worship tune lyrics', 'M6 4h12v16H6z M10 15a1.5 1.5 0 1 1-1.5-1.5 M10 15V8l5-1v6'),
+  hear('pray', msg('Pray it with me'), msg('Bible prayers, a phrase at a time'), 'prayer guided lords prayer our father', 'M12 4l-4 9v6h4z M12 4l4 9v6h-4z'),
+  hear('theater', msg('Bedtime theater'), msg('A story in the dark, with voices'), 'kids children story night sleep', 'M4 5h16v9a8 8 0 0 1-16 0z M8 9h2 M14 9h2 M9 14c2 2 4 2 6 0'),
+  hear('clip', msg('Clip that'), msg('Verses as a video, with moving words'), 'share video reel shorts story tiktok instagram audio', 'M4 5h16v14H4z M10 9l5 3-5 3z'),
+  hear('instruments', msg('Sound of the shofar'), msg('Hear the instruments of the Bible'), 'horn trumpet harp lyre flute cymbals music', 'M4 17c8 1 14-4 15-13l2 1c0 11-7 17-17 15z'),
 ];
 
 /** What the menu says for one: "now/night". */

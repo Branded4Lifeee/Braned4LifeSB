@@ -21,7 +21,8 @@ import kotlin.concurrent.thread
  * same key as this app); passing words and taps between the app and its home
  * screen widgets (Widgets.kt), its long-press shortcuts, the quick settings
  * tile (VerseTile.kt) and words shared from other apps; sharing, files and the daily reminder
- * (DeviceChannel.kt); playing recordings and radio (Playback.kt); and
+ * (DeviceChannel.kt); playing recordings and radio (Playback.kt); the sounds under the reading
+ * (Sounds.kt); and
  * passkeys for the optional account (Passkeys.kt).
  */
 class MainActivity : FlutterActivity() {
@@ -113,6 +114,8 @@ class MainActivity : FlutterActivity() {
     private fun connectAudio(flutterEngine: FlutterEngine) {
         val channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/audio")
         channel.setMethodCallHandler(AudioChannel(applicationContext))
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/sound")
+            .setMethodCallHandler(SoundsChannel(applicationContext))
         Playback.onCommand = { command ->
             // A station's controls and the reading's are heard separately.
             // What is chosen in the car goes to its own listener.
@@ -130,6 +133,7 @@ class MainActivity : FlutterActivity() {
         // The app is closing for good, and its reading with it.
         if (isFinishing) {
             Playback.stop(applicationContext)
+            Sounds.stop()
             Playback.onCommand = null
         }
         super.onDestroy()

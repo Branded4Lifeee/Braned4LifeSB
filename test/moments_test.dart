@@ -20,6 +20,7 @@ import 'package:b4l_study_bible/moments/swipe.dart';
 import 'package:b4l_study_bible/moments/thanks.dart';
 import 'package:b4l_study_bible/reader/verse_tile.dart';
 import 'package:b4l_study_bible/settings.dart';
+import 'package:b4l_study_bible/sound/listening.dart';
 import 'package:b4l_study_bible/siege/siege_tools.dart';
 import 'package:b4l_study_bible/ui/urgent_help.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -249,6 +250,7 @@ void main() {
     addTearDown(tester.view.reset);
     tester.platformDispatcher.textScaleFactorTestValue = 1.6;
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
+    await tester.runAsync(() => Listening.load(repository));
     for (final groups in momentRooms.values) {
       for (final (_, cards) in groups) {
         for (final card in cards) {

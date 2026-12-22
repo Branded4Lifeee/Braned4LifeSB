@@ -32,7 +32,17 @@ abstract class Speech {
   Future<List<PhoneVoice>> voices();
 }
 
-class PhoneSpeech implements Speech {
+/// Something that can be turned down without touching the phone's volume.
+abstract interface class Volume {
+  Future<void> setVolume(double volume);
+}
+
+/// Something whose voice can be made higher or lower; 1 is its own.
+abstract interface class Pitch {
+  Future<void> setPitch(double pitch);
+}
+
+class PhoneSpeech implements Speech, Volume, Pitch {
   FlutterTts? _tts;
   void Function(int start, int end)? _onWord;
 
@@ -75,6 +85,16 @@ class PhoneSpeech implements Speech {
     }
     _onWord = onWord;
     await tts.speak(text);
+  }
+
+  @override
+  Future<void> setVolume(double volume) async {
+    await _engine.setVolume(volume);
+  }
+
+  @override
+  Future<void> setPitch(double pitch) async {
+    await _engine.setPitch(pitch);
   }
 
   @override

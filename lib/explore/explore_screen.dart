@@ -89,6 +89,14 @@ final exploreRooms = [
     'feelings',
   ], true),
   ExploreRoom(
+    'listen',
+    msg('Listen'),
+    msg('Sleep psalms, beats, battle cries'),
+    69,
+    const [],
+    true,
+  ),
+  ExploreRoom(
     'now',
     msg('For this moment'),
     msg('Awake, afraid, angry, thankful'),

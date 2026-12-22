@@ -8,6 +8,7 @@ import 'home_widgets/home_widgets.dart';
 import 'settings.dart';
 import 'settings_scope.dart';
 import 'shell.dart';
+import 'sound/sounds.dart';
 import 'stories/picture_store.dart';
 import 'theme.dart';
 import 'ui/access.dart';
@@ -29,6 +30,7 @@ class B4LStudyBibleApp extends StatelessWidget {
     this.speech,
     this.voiceStore,
     this.audio,
+    this.sounds,
     this.pictureStore,
     this.showTour = false,
   });
@@ -52,6 +54,9 @@ class B4LStudyBibleApp extends StatelessWidget {
   /// Null where no voices can be downloaded and played, as in most tests.
   final VoiceStore? voiceStore;
   final AudioOut? audio;
+
+  /// Null where nothing can be heard under the reading.
+  final SoundOut? sounds;
 
   /// Null where no pictures can be downloaded.
   final PictureStore? pictureStore;
@@ -108,6 +113,7 @@ class B4LStudyBibleApp extends StatelessWidget {
             speech: speech,
             voiceStore: voiceStore,
             audio: audio,
+            sounds: sounds,
             pictureStore: pictureStore,
             showTour: showTour,
           ),

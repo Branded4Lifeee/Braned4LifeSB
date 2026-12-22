@@ -27,6 +27,14 @@ class Device {
   Future<void> shareFile(String name, String type) =>
       channel.invokeMethod<void>('shareFile', {'name': name, 'type': type});
 
+  /// Films what [plan] says into the share folder. See lib/sound/clip.dart.
+  Future<void> makeClip(Map<String, Object?> plan) =>
+      channel.invokeMethod<void>('clip', plan);
+
+  /// Plays the video of that [name] in the share folder.
+  Future<void> watch(String name) =>
+      channel.invokeMethod<void>('watch', {'name': name});
+
   /// Asks where to keep a new file and writes it. False if the reader backed
   /// out.
   Future<bool> saveFile(String name, String text) async =>
@@ -62,6 +70,21 @@ class Device {
   /// A reminder every day, [minutes] after midnight; null turns it off.
   Future<void> setReminder(int? minutes) =>
       channel.invokeMethod<void>('reminder', {'minutes': minutes});
+
+  /// Sets the verse alarm (lib/sound/alarm_page.dart) to a [plan] in JSON;
+  /// null turns it off. False if the phone will not ring exactly on time.
+  Future<bool> setAlarm(String? plan) async =>
+      await channel.invokeMethod<bool>('alarm', {'plan': plan}) ?? true;
+
+  /// Rings the alarm that was set, now.
+  Future<void> ringAlarm() => channel.invokeMethod<void>('alarmNow');
+
+  /// Whether the phone lets the alarm ring exactly on time.
+  Future<bool> alarmExact() async =>
+      await channel.invokeMethod<bool>('alarmExact') ?? true;
+
+  Future<void> openAlarmSettings() =>
+      channel.invokeMethod<void>('alarmSettings');
 }
 
 /// Hands the [Device] to every screen; none where there is no phone to ask.

@@ -15,6 +15,8 @@ COMPUTER = {
     "af_bella": "Bella",
     "bf_emma": "Emma",
     "am_michael": "Michael",
+    # Whispers; used by whisper mode (notes/SOUND.md).
+    "af_nicole": "Whisper",
 }
 
 # The 66 books in the order the recordings number them, as the app's code and
