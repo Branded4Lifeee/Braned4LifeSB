@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.8.0 (2026-12-22)
+- For this moment, a new room in Explore: a dark 3 a.m. page with one psalm and one prayer, emergency verses for fear, anger, temptation and grief, a verse to breathe with, Burn it for what you want to let go of (never saved), two minutes before a hard talk, a thank you jar you can shake, and hospital mode with very large words.
+- Discover, another new room: a Hebrew or Greek word each day, today in Bible history, what Bible names mean, why some books are not in your Bible, alphabets hidden in the psalms, what things cost in days of work, the Bible's walks laid over your city, coloring pages and verse stickers to send.
+- A home screen widget with four buttons: fear, anger, temptation and grief.
+- Reading: go verse by verse on the full screen, with words lit at your own pace; tap a measure such as 300 cubits to see it in today's sizes; find books by how long they take; and a last page when you finish a book.
+- Siege: explain it four ways, is that in the Bible, where Christians differ, and a sermon stress test.
 ## 1.7.8 (2026-12-16)
 - Smoother everywhere: the sparks, Today's moving picture and large pictures take far less work to draw.
 - The app looks for an update every time it opens, and reminds you each time until you install or skip it.
