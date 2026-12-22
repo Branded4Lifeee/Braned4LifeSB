@@ -28,7 +28,7 @@ Started 2026-12-22. 25 ideas, on the website and in the app, speaker colors (C3)
 ## In the app
 `lib/page/`: `page.dart` (facts, speakers, bubbles, notes in the margin), `look.dart`, `sky.dart`, `heartbeat.dart`, `lens_sheet.dart` ("See it differently"), `aside_sheet.dart`, the full-page views (`chat_view.dart`, `scroll_view.dart`, `bare_view.dart`, `xray.dart`), and Explore's room (`pages.dart`, `look_page.dart`, `tree_page.dart`, `shelf_page.dart`, `siege_pages.dart`).
 - The reader draws the colors through `PageInk` in `lib/reader/verse_tile.dart`. A long press on a verse opens the X-ray.
-- The date of a note is kept in the `note_at` table; notes from before this have no date and don't come back in the margin.
+- The date of a note is kept in the `note_at` table; notes from before this count from the day the new version is first opened.
 - The verse detective skips empty words and tries this Bible's own word for some ("tired", "weary"). The two lists are in `siege_pages.dart` and `Detective.svelte`; keep them alike.
 
 ## To try on a phone
