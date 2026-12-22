@@ -1,0 +1,207 @@
+/// The games: one page the app carries (assets/games/index.html, built from
+/// web/src/games by `npm run games`), over the whole screen. It works without
+/// a connection, and asks for what only the app can do through `B4L`.
+/// See notes/GAMES.md.
+library;
+
+import 'dart:async';
+import 'dart:convert';
+
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:webview_flutter/webview_flutter.dart';
+
+import '../data/bible_repository.dart';
+import '../data/user_data.dart';
+import '../device/device.dart';
+import '../i18n/i18n.dart';
+import '../moments/stage.dart';
+import '../settings.dart';
+
+/// The page the games run in.
+abstract class GamesWindow {
+  Widget view();
+
+  /// Runs [script] in the page, and gives back its answer.
+  Future<Object?> run(String script);
+}
+
+class _PhoneWindow implements GamesWindow {
+  _PhoneWindow(void Function(String message) heard) {
+    controller
+      ..setJavaScriptMode(JavaScriptMode.unrestricted)
+      ..setBackgroundColor(const Color(0xFF0C0806))
+      ..setNavigationDelegate(
+        NavigationDelegate(
+          // The page never leads anywhere else.
+          onNavigationRequest: (request) => request.url.startsWith('file:')
+              ? NavigationDecision.navigate
+              : NavigationDecision.prevent,
+        ),
+      )
+      ..addJavaScriptChannel('B4L', onMessageReceived: (m) => heard(m.message))
+      ..loadFlutterAsset('assets/games/index.html');
+  }
+
+  final controller = WebViewController();
+
+  @override
+  Widget view() => WebViewWidget(controller: controller);
+
+  @override
+  Future<Object?> run(String script) =>
+      controller.runJavaScriptReturningResult(script);
+}
+
+class GamesPage extends StatefulWidget {
+  const GamesPage({
+    super.key,
+    required this.settings,
+    required this.userData,
+    this.open = _PhoneWindow.new,
+  });
+
+  final Settings settings;
+  final UserData userData;
+  final GamesWindow Function(void Function(String message) heard) open;
+
+  @override
+  State<GamesPage> createState() => _GamesPageState();
+}
+
+class _GamesPageState extends State<GamesPage> {
+  late final GamesWindow _window = widget.open(_heard);
+
+  @override
+  void initState() {
+    super.initState();
+    MomentHooks.quiet?.call();
+  }
+
+  @override
+  void dispose() {
+    unawaited(MomentHooks.speech?.stop());
+    super.dispose();
+  }
+
+  /// Whether a prayer was written, or a verse known by heart, this week.
+  (bool, bool) _week() {
+    final now = DateTime.now();
+    final since = now.subtract(const Duration(days: 7)).millisecondsSinceEpoch;
+    var prayed = false;
+    try {
+      prayed = (jsonDecode(widget.settings.prayers) as List).any(
+        (each) => each is Map && each['at'] is int && each['at'] as int > since,
+      );
+    } on FormatException {
+      // No prayers written yet.
+    }
+    final learned = widget.userData.memories().any(
+      (each) =>
+          each.box > 0 && each.due - memoryGaps[each.box] > dayNumber(now) - 7,
+    );
+    return (prayed, learned);
+  }
+
+  void _start() {
+    final (prayed, learned) = _week();
+    final state = widget.settings.games;
+    final from = {
+      'lang': Menus.code,
+      'state': state.isEmpty ? null : state,
+      'read': {
+        for (final MapEntry(key: (book, chapter), :value)
+            in widget.userData.chaptersRead().entries)
+          '$book.$chapter': value,
+      },
+      'prayed': prayed,
+      'learned': learned,
+      'calm': MediaQuery.disableAnimationsOf(context),
+      'key': null,
+    };
+    unawaited(_run('window.b4lStart(${jsonEncode(from)});1'));
+  }
+
+  Future<Object?> _run(String script) async {
+    try {
+      return await _window.run(script);
+    } on PlatformException catch (error) {
+      debugPrint('Games: $error');
+      return null;
+    }
+  }
+
+  void _heard(String message) {
+    if (!mounted) return;
+    final {'what': what, 'value': value} =
+        jsonDecode(message) as Map<String, Object?>;
+    switch ((what, value)) {
+      case ('ready', _):
+        _start();
+      case ('save', final String state):
+        widget.settings.games = state;
+      case ('open', {'book': final int book, 'chapter': final int chapter}):
+        final verse = (value as Map)['verse'];
+        Navigator.of(context)
+            .pop(Passage(book, chapter, verse is int ? verse : null));
+      case ('close', _):
+        Navigator.of(context).pop();
+      case ('say', {'text': final String text, 'lang': final String lang}):
+        final rate = (value as Map)['rate'];
+        unawaited(_say(text, lang, rate is num ? rate.toDouble() : 1));
+      case ('hush', _):
+        unawaited(MomentHooks.speech?.stop());
+      case ('share', final String text):
+        final all = '$text\nhttps://branded4life.net/StudyBible/games';
+        unawaited(
+          DeviceScope.of(context)?.share(all) ??
+              Clipboard.setData(ClipboardData(text: all)),
+        );
+      case ('buzz', final int ms):
+        unawaited(
+          ms > 60 ? HapticFeedback.heavyImpact() : HapticFeedback.lightImpact(),
+        );
+    }
+  }
+
+  Future<void> _say(String text, String lang, double rate) async {
+    try {
+      await MomentHooks.speech?.speak(
+        text,
+        speed: rate,
+        language: switch (lang) {
+          'he' => 'he-IL',
+          'el' => 'el-GR',
+          _ => null,
+        },
+      );
+    } on PlatformException catch (error) {
+      debugPrint('Games: $error');
+    }
+    if (mounted) await _run('window.b4lSaid();1');
+  }
+
+  /// A step back inside the games, or out of them from the hall.
+  Future<void> _back() async {
+    final inside = await _run('window.b4lBack()');
+    if (mounted && inside != true && inside != 'true') {
+      Navigator.of(context).pop();
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) => PopScope<Passage>(
+    canPop: false,
+    onPopInvokedWithResult: (popped, _) {
+      if (!popped) unawaited(_back());
+    },
+    child: AnnotatedRegion<SystemUiOverlayStyle>(
+      value: SystemUiOverlayStyle.light,
+      child: Scaffold(
+        backgroundColor: const Color(0xFF0C0806),
+        resizeToAvoidBottomInset: false,
+        body: SafeArea(child: _window.view()),
+      ),
+    ),
+  );
+}

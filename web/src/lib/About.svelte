@@ -10,6 +10,7 @@
   // Credits for parts only the website has.
   const WEB_ONLY: [string, string][] = [
     ['Resend', 'Sends the sign-in codes for accounts that use an email address.'],
+    ['three.js', 'The 3D temple and escape rooms, by the three.js authors. MIT License.'],
     ['SimpleWebAuthn', 'Passkey sign-in for the optional accounts, by Matthew Miller and contributors. MIT License.'],
   ];
   let list: [string, string][] | null = $state(null);

@@ -199,6 +199,10 @@ class AboutScreen extends StatelessWidget {
       'The word vectors are potion-base-8M from the Model2Vec project (MinishLab), MIT license, github.com/MinishLab/model2vec. It was made from BAAI bge-base-en-v1.5, MIT license. The index of verses was made from the texts in this app, and every search is worked out on the phone.',
     ),
     (
+      'The 3D temple and escape rooms',
+      'Drawn with three.js, by the three.js authors, MIT license.',
+    ),
+    (
       'PDF files',
       'Made with the pdf package for Dart and Flutter (David PHAM-VAN), Apache License 2.0, with the fonts above.',
     ),

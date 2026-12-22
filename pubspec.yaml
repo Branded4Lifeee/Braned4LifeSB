@@ -40,6 +40,7 @@ flutter:
     - assets/listen.json
     - assets/reading.json
     - assets/sounds/
+    - assets/games/
     - assets/study.db.gz
     - assets/translations.db.gz
     - assets/layout.db.gz

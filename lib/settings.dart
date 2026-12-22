@@ -1,3 +1,4 @@
+import 'dart:async';
 import 'dart:convert';
 import 'dart:math';
 
@@ -282,6 +283,10 @@ class Settings extends ChangeNotifier {
   /// The thank you jar, as written by writeThanks (lib/moments/moments.dart).
   String get thanks => _store.getString('thanks') ?? '';
   set thanks(String value) => _save(_store.setString('thanks', value));
+
+  /// How far the reader has come in the games, as the games wrote it.
+  String get games => _store.getString('games') ?? '';
+  set games(String value) => unawaited(_store.setString('games', value));
 
   /// The owner's Ko-fi page, as the server last gave it; empty until set.
   String get supportPage => _store.getString('supportPage') ?? '';
@@ -603,12 +608,14 @@ class Settings extends ChangeNotifier {
 
   static ReadingPlan? _ownPlan(String text) {
     try {
-      if (jsonDecode(text) case {
-        'key': String key,
-        'title': String title,
-        'days': int days,
-        'chapters': List<Object?> chapters,
-      } when key.startsWith('own.') && days > 0) {
+      if (jsonDecode(text)
+          case {
+            'key': String key,
+            'title': String title,
+            'days': int days,
+            'chapters': List<Object?> chapters,
+          }
+          when key.startsWith('own.') && days > 0) {
         return ReadingPlan.own(key, title, [
           for (final each in chapters)
             if (each case [int book, int chapter]) Passage(book, chapter),
