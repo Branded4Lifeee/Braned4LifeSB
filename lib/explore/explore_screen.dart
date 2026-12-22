@@ -97,6 +97,14 @@ final exploreRooms = [
     true,
   ),
   ExploreRoom(
+    'page',
+    msg('A smarter page'),
+    msg('Four Gospels at once, puns, voices, letters'),
+    91,
+    const [],
+    true,
+  ),
+  ExploreRoom(
     'now',
     msg('For this moment'),
     msg('Awake, afraid, angry, thankful'),

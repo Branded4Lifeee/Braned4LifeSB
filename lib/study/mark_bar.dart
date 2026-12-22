@@ -34,10 +34,14 @@ class MarkBar extends StatelessWidget {
     this.original,
     this.language,
     this.onClip,
+    this.onXray,
   });
 
   /// Opens the page that makes a video of the verse, where there is one.
   final VoidCallback? onClip;
+
+  /// Opens the layers under the verse.
+  final VoidCallback? onXray;
 
   final UserData userData;
   final Passage passage;
@@ -188,6 +192,12 @@ class MarkBar extends StatelessWidget {
                   }
                 },
               ),
+              if (onXray != null)
+                IconButton(
+                  tooltip: t('Verse X-ray'),
+                  icon: const Icon(Icons.layers_outlined),
+                  onPressed: onXray,
+                ),
               if (SiegeHooks.bible case final bible?)
                 AskSiegeButton(
                   from: (

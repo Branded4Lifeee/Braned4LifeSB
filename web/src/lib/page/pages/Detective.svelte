@@ -17,15 +17,19 @@
   let who: 'g' | 'j' | 'x' | null = $state(null);
   const PARTS = [['old', msg('Old Testament')], ['gospels', msg('The Gospels')], ['new', msg('After the Gospels')]] as const;
   const WHO = [['g', msg('God')], ['j', msg('Jesus')], ['x', msg('Someone else')]] as const;
+  // Words that say nothing about the verse, and words this Bible says another
+  // way (lib/page/siege_pages.dart in the app has the same).
+  const EMPTY = new Set(['something', 'someone', 'about', 'getting', 'verse', 'bible', 'thing', 'where', 'that', 'the', 'like', 'says', 'said', 'say']);
+  const OTHER: Record<string, string> = { tired: 'weary', scared: 'afraid', worry: 'anxious', worried: 'anxious', happy: 'joy', sad: 'sorrow', kid: 'children', kids: 'children', forever: 'eternal' };
   async function look() {
     looking = true;
     [part, who] = [null, null];
     // Any verse with some of the words counts, and more of them counts for more.
-    const mine = terms(words).filter((w) => w.length > 2).slice(0, 9);
+    const mine = [...new Set(terms(words).filter((w) => w.length > 2 && !EMPTY.has(w)).flatMap((w) => (OTHER[w] ? [w, OTHER[w]] : [w])))].slice(0, 10);
     const score = new Map<number, number>();
     await Promise.all(mine.map(async (w) => {
       const { ids } = await findVerses(w).catch(() => ({ ids: [] as number[] }));
-      const weight = 1 / Math.log2(8 + ids.length);
+      const weight = Math.log(60000 / (1 + ids.length));
       for (const id of ids) score.set(id, (score.get(id) ?? 0) + weight);
     }));
     const best = [...score].filter(([id]) => id < 82e7).sort((a, b) => b[1] - a[1]).slice(0, 60);

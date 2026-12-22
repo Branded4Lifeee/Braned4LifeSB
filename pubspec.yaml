@@ -38,6 +38,7 @@ flutter:
     - assets/moments.json
     - assets/scenes.json
     - assets/listen.json
+    - assets/reading.json
     - assets/sounds/
     - assets/study.db.gz
     - assets/translations.db.gz
@@ -48,6 +49,8 @@ flutter:
     - assets/i18n/
     - assets/prayerbook.db.gz
     - assets/peshitta.db.gz
+    - assets/page.db.gz
+    - assets/old.db.gz
     - assets/meaning.bin
     - assets/arcs.bin.gz
     - assets/charts.json.gz

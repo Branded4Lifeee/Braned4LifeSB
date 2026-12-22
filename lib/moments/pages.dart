@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 
 import '../data/bible_repository.dart';
 import '../i18n/i18n.dart';
+import '../page/pages.dart';
 import '../settings.dart';
 import '../sound/listen_pages.dart';
 import 'acrostics_page.dart';
@@ -154,6 +155,112 @@ final momentRooms = <String, List<(String?, List<MomentCard>)>>{
       ],
     ),
   ],
+  'page': [
+    (
+      msg('Read it another way'),
+      [
+        _card(
+          'chats',
+          msg('Chat view'),
+          msg('Bible talks as message threads'),
+          Icons.forum_outlined,
+        ),
+        _card(
+          'gospels',
+          msg('Four Gospels at once'),
+          msg('The same moment, side by side'),
+          Icons.view_column_outlined,
+        ),
+        _card(
+          'letters',
+          msg('Letters from Paul’s desk'),
+          msg('Who sent it, and what had gone wrong'),
+          Icons.mail_outline,
+        ),
+        _card(
+          'look',
+          msg('Bible in your colors'),
+          msg('A look made from any photo'),
+          Icons.palette_outlined,
+        ),
+      ],
+    ),
+    (
+      msg('Under the English'),
+      [
+        _card(
+          'untranslatable',
+          msg('The untranslatables'),
+          msg('Words no English word can carry'),
+          Icons.translate,
+        ),
+        _card(
+          'puns',
+          msg('Puns you missed'),
+          msg('Jokes that only work in Hebrew or Greek'),
+          Icons.sentiment_very_satisfied_outlined,
+        ),
+        _card(
+          'families',
+          msg('Family of a word'),
+          msg('One root, grown into a tree'),
+          Icons.park_outlined,
+        ),
+        _card(
+          'travel',
+          msg('Translation time travel'),
+          msg('One verse, from Greek to today'),
+          Icons.history_edu,
+        ),
+      ],
+    ),
+    (
+      msg('Beside the Bible'),
+      [
+        _card(
+          'josephus',
+          msg('Josephus was there'),
+          msg('His account beside the Bible’s'),
+          Icons.menu_book_outlined,
+        ),
+        _card(
+          'claims',
+          msg('Compare the claims'),
+          msg('Later gospels beside the four'),
+          Icons.balance_outlined,
+        ),
+        _card(
+          'canon',
+          msg('Switch my canon'),
+          msg('Jewish, Protestant, Catholic, Orthodox, Ethiopian'),
+          Icons.shelves,
+        ),
+      ],
+    ),
+    (
+      msg('With Siege'),
+      [
+        _card(
+          'witness',
+          msg('Interview the witness'),
+          msg('Ask Peter or Ruth, in their own words'),
+          Icons.mic_none,
+        ),
+        _card(
+          'detective',
+          msg('Verse detective'),
+          msg('Find a verse you half remember'),
+          Icons.search,
+        ),
+        _card(
+          'thread',
+          msg('The thread puller'),
+          msg('One theme from Genesis to Revelation'),
+          Icons.gesture,
+        ),
+      ],
+    ),
+  ],
   'listen': [
     (
       msg('Quiet'),
@@ -279,47 +386,56 @@ Widget momentPage(
   String key, {
   required BibleRepository repository,
   required Settings settings,
-}) => WithMoments(
-  builder: (context, moments) => switch (key) {
-    'night' => NightPage(repository: repository, moments: moments),
-    'breathe' => BreathePage(repository: repository, moments: moments),
-    'burn' => BurnPage(repository: repository),
-    'talk' => TalkPage(repository: repository, moments: moments),
-    'thanks' => ThanksPage(settings: settings),
-    'rest' => RestPage(repository: repository, moments: moments),
-    'word' => WordPage(repository: repository, moments: moments),
-    'history' => HistoryPage(repository: repository, moments: moments),
-    'names' => NamesPage(repository: repository, moments: moments),
-    'lost' => LostPage(repository: repository, moments: moments),
-    'acrostics' => AcrosticsPage(repository: repository, moments: moments),
-    'cost' => CostPage(
-      repository: repository,
-      moments: moments,
-      settings: settings,
-    ),
-    'city' => CityPage(
-      repository: repository,
-      moments: moments,
-      settings: settings,
-    ),
-    'coloring' => ColoringPage(repository: repository, moments: moments),
-    'stickers' => StickersPage(repository: repository, moments: moments),
-    'sleep' ||
-    'whisper' ||
-    'beats' ||
-    'commute' ||
-    'workout' ||
-    'battle' ||
-    'instruments' ||
-    'clip' ||
-    'echo' ||
-    'original' ||
-    'pray' ||
-    'theater' ||
-    'drop' ||
-    'alarm' ||
-    'minute' ||
-    'hymns' => ListenPage(key, repository: repository, settings: settings),
-    _ => SosPage(repository: repository, moments: moments),
-  },
-);
+}) => pageKeys.contains(key)
+    ? readingPage(key, repository: repository, settings: settings)
+    : WithMoments(
+        builder: (context, moments) => switch (key) {
+          'night' => NightPage(repository: repository, moments: moments),
+          'breathe' => BreathePage(repository: repository, moments: moments),
+          'burn' => BurnPage(repository: repository),
+          'talk' => TalkPage(repository: repository, moments: moments),
+          'thanks' => ThanksPage(settings: settings),
+          'rest' => RestPage(repository: repository, moments: moments),
+          'word' => WordPage(repository: repository, moments: moments),
+          'history' => HistoryPage(repository: repository, moments: moments),
+          'names' => NamesPage(repository: repository, moments: moments),
+          'lost' => LostPage(repository: repository, moments: moments),
+          'acrostics' => AcrosticsPage(
+            repository: repository,
+            moments: moments,
+          ),
+          'cost' => CostPage(
+            repository: repository,
+            moments: moments,
+            settings: settings,
+          ),
+          'city' => CityPage(
+            repository: repository,
+            moments: moments,
+            settings: settings,
+          ),
+          'coloring' => ColoringPage(repository: repository, moments: moments),
+          'stickers' => StickersPage(repository: repository, moments: moments),
+          'sleep' ||
+          'whisper' ||
+          'beats' ||
+          'commute' ||
+          'workout' ||
+          'battle' ||
+          'instruments' ||
+          'clip' ||
+          'echo' ||
+          'original' ||
+          'pray' ||
+          'theater' ||
+          'drop' ||
+          'alarm' ||
+          'minute' ||
+          'hymns' => ListenPage(
+            key,
+            repository: repository,
+            settings: settings,
+          ),
+          _ => SosPage(repository: repository, moments: moments),
+        },
+      );

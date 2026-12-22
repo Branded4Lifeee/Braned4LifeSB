@@ -13,6 +13,7 @@ import 'package:b4l_study_bible/moments/acrostics_page.dart';
 import 'package:b4l_study_bible/moments/last_page.dart';
 import 'package:b4l_study_bible/moments/moments.dart';
 import 'package:b4l_study_bible/moments/pages.dart';
+import 'package:b4l_study_bible/page/page.dart' show Reading;
 import 'package:b4l_study_bible/moments/say.dart';
 import 'package:b4l_study_bible/moments/stage.dart';
 import 'package:b4l_study_bible/moments/stickers_page.dart';
@@ -251,6 +252,9 @@ void main() {
     tester.platformDispatcher.textScaleFactorTestValue = 1.6;
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     await tester.runAsync(() => Listening.load(repository));
+    Reading.debugUse(
+      Reading.read(File('assets/reading.json').readAsStringSync()),
+    );
     for (final groups in momentRooms.values) {
       for (final (_, cards) in groups) {
         for (final card in cards) {

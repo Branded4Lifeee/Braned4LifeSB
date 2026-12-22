@@ -1,5 +1,7 @@
 import 'package:flutter/material.dart';
 
+import 'page/look.dart' show OwnLook;
+
 /// Every colour of the dark look: warm black, gold and the ember of the fire
 /// cross, as on the website. Change it here.
 abstract final class Night {
@@ -66,10 +68,14 @@ ThemeData appTheme(
   bool woodsy = false,
   bool easy = false,
   bool contrast = false,
+  OwnLook? own,
 }) {
   if (woodsy) brightness = Brightness.dark;
+  if (own != null) brightness = own.dark ? Brightness.dark : Brightness.light;
   var scheme = ColorScheme.fromSeed(
-    seedColor: woodsy
+    seedColor: own != null
+        ? own.accent
+        : woodsy
         ? const Color(0xFF5A7247)
         // Sepia keeps the blue it always had.
         : paper != null
@@ -78,7 +84,24 @@ ThemeData appTheme(
     brightness: brightness,
     surface: paper,
   );
-  if (woodsy) {
+  if (own != null) {
+    // Made from the reader's own picture.
+    scheme = scheme.copyWith(
+      primary: own.accent,
+      onPrimary: own.base,
+      secondaryContainer: own.raised,
+      onSecondaryContainer: own.accent,
+      surface: own.base,
+      onSurface: own.text,
+      onSurfaceVariant: own.muted,
+      surfaceContainerLowest: own.base,
+      surfaceContainerLow: own.surface,
+      surfaceContainer: own.surface,
+      surfaceContainerHigh: own.raised,
+      outline: Color.lerp(own.line, own.muted, 0.5),
+      outlineVariant: own.line,
+    );
+  } else if (woodsy) {
     scheme = scheme.copyWith(
       primary: Woodsy.ember,
       onPrimary: Woodsy.bark,

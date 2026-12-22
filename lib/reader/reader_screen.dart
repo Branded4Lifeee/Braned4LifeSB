@@ -20,6 +20,16 @@ import '../moments/last_page.dart';
 import '../moments/measure_sheet.dart';
 import '../moments/moments.dart' show Moments, bookDone;
 import '../moments/swipe.dart';
+import '../page/aside_sheet.dart';
+import '../page/bare_view.dart';
+import '../page/chat_view.dart';
+import '../page/heartbeat.dart';
+import '../page/lens_sheet.dart';
+import '../page/page.dart';
+import '../page/pages.dart';
+import '../page/scroll_view.dart';
+import '../page/sky.dart';
+import '../page/xray.dart';
 import '../marks_screen.dart';
 import '../search_screen.dart';
 import '../settings.dart';
@@ -93,6 +103,18 @@ class ReaderScreenState extends State<ReaderScreen> {
   /// Numbers of the verses on screen, which the map lights up.
   final inView = ValueNotifier<Set<int>>(const {});
 
+  // The smarter page (lib/page).
+
+  /// Who speaks in this chapter, and the rest of what is known about it.
+  late PageFacts facts;
+
+  /// Notes of the reader's own from a year or more ago.
+  late List<GhostAside> _ghosts;
+
+  /// The verse at the reading line, for the sky and the heartbeat.
+  final _middle = ValueNotifier<int>(1);
+  final _sky = ValueNotifier<String>('');
+
   /// Places to go back to after following links, newest last. The flag says
   /// whether its study panel was open.
   final _trail = <(Passage, bool)>[];
@@ -110,6 +132,8 @@ class ReaderScreenState extends State<ReaderScreen> {
     together.removeListener(_withFriends);
     _dwell?.cancel();
     inView.dispose();
+    _middle.dispose();
+    _sky.dispose();
     _rulerAt.dispose();
     super.dispose();
   }
@@ -259,8 +283,154 @@ class ReaderScreenState extends State<ReaderScreen> {
     open(next);
   }
 
+  /// Whether the chapter is one of the 66 books, which the facts cover.
+  bool get _known =>
+      passage.book <= 39 || (passage.book >= 55 && passage.book <= 81);
+
+  bool get _heart => widget.settings.heart && !_focus && facts.beats.length > 1;
+
+  /// Finds the verse a little above the middle of the screen.
+  void _lookMiddle() {
+    final sky = widget.settings.sky && !_focus
+        ? Reading.now?.sky(_code, passage.chapter) ?? const <(int, String)>[]
+        : const <(int, String)>[];
+    if (sky.isEmpty && !_heart) {
+      _sky.value = '';
+      return;
+    }
+    final page = pageKey.currentContext?.findRenderObject() as RenderBox?;
+    if (page == null || !page.attached) return;
+    final line = page.localToGlobal(Offset.zero).dy + page.size.height * 0.4;
+    double? top(int i) {
+      final box = verseKeys[i].currentContext?.findRenderObject() as RenderBox?;
+      return box == null || !box.attached
+          ? null
+          : box.localToGlobal(Offset.zero).dy;
+    }
+
+    var (low, high) = (0, verses.length - 1);
+    while (low < high) {
+      final middle = (low + high + 1) ~/ 2;
+      final at = top(middle);
+      if (at == null) return;
+      at <= line ? low = middle : high = middle - 1;
+    }
+    _middle.value = max(1, verses[low].number);
+    _sky.value = skyAt(sky, _middle.value);
+  }
+
+  String get _code => widget.repository.book(passage.book).code;
+
+  /// Goes to a verse of this chapter.
+  void _toVerse(int verse) {
+    final index = verses.indexWhere((v) => v.number == verse);
+    final target = index < 0 ? null : verseKeys[index].currentContext;
+    if (target == null) return;
+    Scrollable.ensureVisible(
+      target,
+      alignment: 0.3,
+      duration: MediaQuery.disableAnimationsOf(context)
+          ? Duration.zero
+          : const Duration(milliseconds: 500),
+      curve: Curves.easeOutCubic,
+    );
+  }
+
+  /// Every other way to look at this chapter.
+  Future<void> _differently() async {
+    final reading = await Reading.load();
+    if (!mounted) return;
+    final colors = _colors;
+    final moment = reading.momentAt(_code, passage.chapter);
+    final way = await showModalBottomSheet<Way>(
+      context: context,
+      showDragHandle: true,
+      useSafeArea: true,
+      isScrollControlled: true,
+      builder: (_) => LensSheet(
+        settings: widget.settings,
+        speakers: [
+          for (final MapEntry(:key, :value) in colors.entries)
+            (widget.repository.page.voices[key]?.name ?? '', value),
+        ],
+        plain: !_known,
+        moment: moment != null,
+        letter: reading.letters.any((l) => l.code == _code),
+      ),
+    );
+    if (!mounted || way == null) return;
+    final repository = widget.repository;
+    switch (way) {
+      case Way.chat:
+        await _openFrom(
+          ChatView(repository: repository, passage: passage),
+          (to) => _toVerse(to.verse ?? 1),
+        );
+      case Way.scroll:
+        await _openFrom(
+          ParchmentPage(repository: repository, passage: passage),
+          jump,
+        );
+      case Way.bare:
+        await _openFrom(BarePage(repository: repository, passage: passage));
+      case Way.gospels:
+        await _openFrom(
+          GospelsPage(repository: repository, reading: reading, at: moment!),
+        );
+      case Way.letter:
+        await _openFrom(
+          LettersPage(repository: repository, reading: reading, code: _code),
+        );
+    }
+  }
+
+  Map<int, Color> get _colors => voiceColors(
+    facts,
+    widget.repository.page.voices,
+    dark: Theme.of(context).brightness == Brightness.dark,
+  );
+
+  Future<void> _openAside(Aside aside) async {
+    final to = await showModalBottomSheet<Passage>(
+      context: context,
+      showDragHandle: true,
+      useSafeArea: true,
+      isScrollControlled: true,
+      builder: (_) => AsideSheet(
+        aside: aside,
+        repository: widget.repository,
+        at: Passage(passage.book, passage.chapter, aside.verse),
+        onStudy: () => setState(() => unfolded = aside.verse),
+      ),
+    );
+    if (to != null && mounted) follow(to);
+  }
+
+  /// What stands under each verse.
+  Map<int, List<Aside>> _asides() {
+    final reading = Reading.now;
+    if (reading == null || _focus) return const {};
+    final settings = widget.settings;
+    final out = asidesOf(
+      reading,
+      widget.repository.book(passage.book),
+      passage.chapter,
+      facts,
+      read: widget.userData.isRead,
+      margins: settings.margins,
+      lights: settings.lights,
+    );
+    if (settings.margins) {
+      for (final ghost in _ghosts) {
+        out.putIfAbsent(ghost.verse, () => []).add(ghost);
+      }
+    }
+    return out;
+  }
+
   /// Works out which verses are on screen, or takes the unfolded one.
   void _look() {
+    if (mounted) _lookMiddle();
     if (!mounted || !widget.settings.showMap || _focus) return;
     final seen = <int>{};
     final page = pageKey.currentContext?.findRenderObject() as RenderBox?;
@@ -339,6 +509,11 @@ class ReaderScreenState extends State<ReaderScreen> {
     super.initState();
     _load(widget.settings.lastPassage);
     together.addListener(_withFriends);
+    if (Reading.now == null) {
+      Reading.load().then((_) {
+        if (mounted) setState(() {});
+      }).ignore();
+    }
     if (Moments.now == null) {
       // Its measures can be tapped once they are known.
       Moments.load().then((_) {
@@ -429,6 +604,16 @@ class ReaderScreenState extends State<ReaderScreen> {
     notesOpen.clear();
     verseKeys = [for (final _ in verses) GlobalKey()];
     places = widget.repository.placesIn(next);
+    facts = widget.repository.page.facts(next.book, next.chapter);
+    final now = DateTime.now();
+    _ghosts = [
+      for (final (verse, note, at) in widget.userData.oldNotes(
+        next,
+        now.subtract(ghostAge),
+      ))
+        GhostAside(verse, note.trim(), yearsSince(at, now)),
+    ];
+    _middle.value = 1;
     inView.value = const {};
     _atEnd = false;
     widget.settings.rememberPassage(next);
@@ -539,7 +724,19 @@ class ReaderScreenState extends State<ReaderScreen> {
 
   /// The chapter, with the study of a verse beside it where there is room.
   Widget _arranged(BuildContext context) {
-    final chapter = _chapter(context);
+    final settings = widget.settings;
+    final chapter = settings.sky && !_focus
+        ? Stack(
+            fit: StackFit.expand,
+            children: [
+              ValueListenableBuilder<String>(
+                valueListenable: _sky,
+                builder: (context, sky, _) => SkyLayer(sky: sky),
+              ),
+              _chapter(context),
+            ],
+          )
+        : _chapter(context);
     if (MediaQuery.sizeOf(context).width < twoPanes) return chapter;
     final scheme = Theme.of(context).colorScheme;
     return Row(
@@ -639,6 +836,13 @@ class ReaderScreenState extends State<ReaderScreen> {
             onClose: () => _showMap(false),
           ),
         if (_trail.isNotEmpty) _wayBack(),
+        if (_heart)
+          Heartbeat(
+            key: ValueKey('heart.${passage.book}.${passage.chapter}'),
+            beats: facts.beats,
+            verse: _middle,
+            onGo: _toVerse,
+          ),
         Expanded(
           key: pageKey,
           child: TourTarget(
@@ -792,6 +996,21 @@ class ReaderScreenState extends State<ReaderScreen> {
         ? _lit!.$2
         : const <int>{};
     final ruler = settings.readingRuler;
+    final asides = _asides();
+    final marked = (
+      voices: settings.voices && !_focus,
+      kinds: settings.kinds && !_focus,
+      who: settings.who && !_focus,
+    );
+    final ink = marked.voices || marked.kinds || marked.who
+        ? (
+            facts: facts,
+            on: marked,
+            voices: widget.repository.page.voices,
+            colors: marked.voices ? _colors : const <int, Color>{},
+            onWho: _openAside,
+          )
+        : null;
     // A new key per chapter starts each one at the top and fades it in.
     final page = TweenAnimationBuilder<double>(
       key: ValueKey('${passage.book}.${passage.chapter}'),
@@ -817,6 +1036,7 @@ class ReaderScreenState extends State<ReaderScreen> {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 _heading(context),
+                if (marked.kinds && facts.kinds.isNotEmpty) _kindsKey(),
                 Padding(
                   padding: const EdgeInsets.symmetric(horizontal: 16),
                   child: Column(
@@ -856,6 +1076,30 @@ class ReaderScreenState extends State<ReaderScreen> {
                                     tapped,
                                     passage.book,
                                   ),
+                            ink: ink,
+                            margin: switch (asides[verse.number]) {
+                              final notes? when verse.label != '0' => AsideRow(
+                                asides: notes,
+                                repository: widget.repository,
+                                onOpen: _openAside,
+                              ),
+                              _ => null,
+                            },
+                            onLongPress: verse.label == '0'
+                                ? null
+                                : () {
+                                    HapticFeedback.mediumImpact();
+                                    _openFrom(
+                                      XrayPage(
+                                        repository: widget.repository,
+                                        passage: Passage(
+                                          passage.book,
+                                          passage.chapter,
+                                          verse.number,
+                                        ),
+                                      ),
+                                    );
+                                  },
                             inLines: layout.inLines,
                             numberChars: numberChars,
                             showNotes: settings.showNotes && !_focus,
@@ -937,6 +1181,39 @@ class ReaderScreenState extends State<ReaderScreen> {
       ),
     );
   }
+
+  /// What each tint means.
+  Widget _kindsKey() => Padding(
+    padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
+    child: Wrap(
+      alignment: WrapAlignment.center,
+      spacing: 16,
+      runSpacing: 6,
+      children: [
+        for (final (kind, name) in [
+          ('p', t('Promise')),
+          ('c', t('Command')),
+          ('q', t('Question')),
+          ('w', t('Warning')),
+        ])
+          Row(
+            mainAxisSize: MainAxisSize.min,
+            children: [
+              Container(
+                width: 11,
+                height: 11,
+                margin: const EdgeInsets.only(right: 6),
+                decoration: BoxDecoration(
+                  color: kindColors[kind],
+                  borderRadius: BorderRadius.circular(3),
+                ),
+              ),
+              Text(name, style: Theme.of(context).textTheme.bodySmall),
+            ],
+          ),
+      ],
+    ),
+  );
 
   Widget _wayBack() {
     final (place, _) = _trail.last;
@@ -1135,6 +1412,11 @@ class ReaderScreenState extends State<ReaderScreen> {
                 pill(Icons.headphones_outlined, t('Listen'), _sounds),
                 pill(Icons.group_outlined, t('With a friend'), openTogether),
                 pill(Icons.view_carousel_outlined, t('Verse by verse'), _swipe),
+                pill(
+                  Icons.auto_awesome_outlined,
+                  t('See it differently'),
+                  _differently,
+                ),
               ],
             ),
           ],
@@ -1180,6 +1462,7 @@ class ReaderScreenState extends State<ReaderScreen> {
 
   Widget _menu() {
     final screens = <String, VoidCallback>{
+      t('See it differently'): _differently,
       t('Verse by verse'): _swipe,
       t('With a friend'): openTogether,
       t('Notes and highlights'): () => _openFrom(

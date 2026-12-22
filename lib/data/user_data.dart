@@ -124,9 +124,40 @@ class UserData extends ChangeNotifier {
       'path TEXT, step INTEGER, done INTEGER NOT NULL, answer TEXT NOT NULL, '
       'PRIMARY KEY(path, step))',
     );
+    // When each note was written, so that it can come back a year later.
+    // Notes from before this, or from a backup, count from now.
+    _db.execute(
+      'CREATE TABLE IF NOT EXISTS note_at('
+      'book INTEGER, chapter INTEGER, verse INTEGER, at INTEGER NOT NULL, '
+      'PRIMARY KEY(book, chapter, verse))',
+    );
+    _db.execute(
+      'INSERT OR IGNORE INTO note_at '
+      "SELECT book, chapter, verse, ? FROM mark WHERE note <> ''",
+      [DateTime.now().millisecondsSinceEpoch],
+    );
   }
 
   final Database _db;
+
+  /// The notes of a chapter written before [before], with when.
+  List<(int verse, String note, DateTime at)> oldNotes(
+    Passage passage,
+    DateTime before,
+  ) => [
+    for (final row in _db.select(
+      'SELECT verse, note, at FROM mark JOIN note_at '
+      'USING (book, chapter, verse) '
+      "WHERE book = ? AND chapter = ? AND note <> '' AND at < ? "
+      'ORDER BY verse',
+      [passage.book, passage.chapter, before.millisecondsSinceEpoch],
+    ))
+      (
+        row['verse'] as int,
+        row['note'] as String,
+        DateTime.fromMillisecondsSinceEpoch(row['at'] as int),
+      ),
+  ];
 
   // Marks.
 
@@ -173,8 +204,19 @@ class UserData extends ChangeNotifier {
       row['folder'] as String,
   ];
 
-  void save(Passage passage, Mark mark) {
+  void save(Passage passage, Mark mark, {DateTime? at}) {
     final key = [passage.book, passage.chapter, passage.verse];
+    if (mark.note.isEmpty) {
+      _db.execute(
+        'DELETE FROM note_at WHERE book = ? AND chapter = ? AND verse = ?',
+        key,
+      );
+    } else if (mark.note != this.mark(passage).note) {
+      _db.execute('INSERT OR REPLACE INTO note_at VALUES(?, ?, ?, ?)', [
+        ...key,
+        (at ?? DateTime.now()).millisecondsSinceEpoch,
+      ]);
+    }
     if (mark.isEmpty) {
       _db.execute(
         'DELETE FROM mark WHERE book = ? AND chapter = ? AND verse = ?',

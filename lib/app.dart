@@ -5,6 +5,7 @@ import 'data/bible_repository.dart';
 import 'data/user_data.dart';
 import 'device/device.dart';
 import 'home_widgets/home_widgets.dart';
+import 'page/look.dart';
 import 'settings.dart';
 import 'settings_scope.dart';
 import 'shell.dart';
@@ -64,6 +65,12 @@ class B4LStudyBibleApp extends StatelessWidget {
   /// Whether to walk a newcomer through the app, once.
   final bool showTour;
 
+  /// The look made from the reader's picture, while it is worn.
+  OwnLook? get _own => switch (settings.own) {
+    final own? when settings.appearance == Appearance.mine => lookFrom(own),
+    _ => null,
+  };
+
   @override
   Widget build(BuildContext context) {
     return DeviceScope(
@@ -91,16 +98,20 @@ class B4LStudyBibleApp extends StatelessWidget {
             Appearance.system => ThemeMode.system,
             Appearance.dark || Appearance.woodsy => ThemeMode.dark,
             Appearance.light || Appearance.sepia => ThemeMode.light,
+            Appearance.mine =>
+              settings.own?.dark ?? true ? ThemeMode.dark : ThemeMode.light,
           },
           theme: appTheme(
             Brightness.light,
             paper: settings.appearance == Appearance.sepia ? sepiaPaper : null,
+            own: _own,
             easy: settings.easyReading,
             contrast: settings.strongContrast,
           ),
           darkTheme: appTheme(
             Brightness.dark,
             woodsy: settings.appearance == Appearance.woodsy,
+            own: _own,
             easy: settings.easyReading,
             contrast: settings.strongContrast,
           ),

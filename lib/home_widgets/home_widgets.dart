@@ -310,7 +310,11 @@ class HomeWidgets {
   String? _sent;
 
   Map<String, Object?> content() => {
-    'theme': settings.appearance.name,
+    'theme': switch (settings.appearance) {
+      // The widgets have no colours of the reader's own.
+      Appearance.mine => settings.own?.dark ?? true ? 'dark' : 'light',
+      final each => each.name,
+    },
     'looks': {
       for (final kind in WidgetKind.values)
         kind.id: settings.widgetLook(kind).name,

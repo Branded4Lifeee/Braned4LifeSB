@@ -4,6 +4,7 @@ import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:sqlite3/sqlite3.dart';
 
+import '../page/page.dart' show PageRepository;
 import 'layout.dart';
 import 'merge_writings.dart';
 import 'omitted_verses.dart';
@@ -183,12 +184,15 @@ class BibleRepository {
     Database? notes,
     Database? prayers,
     Database? peshitta,
+    Database? page,
+    Database? old,
   ]) : books = _loadBooks(_db),
        study = StudyRepository(_db),
        topics = TopicRepository(topics),
        tyndale = TyndaleRepository(notes),
        prayer = PrayerBookRepository(prayers),
-       peshitta = PeshittaRepository(peshitta);
+       peshitta = PeshittaRepository(peshitta),
+       page = PageRepository(page, old);
 
   /// The older translations; null where they were not unpacked.
   final Database? _translations;
@@ -214,6 +218,12 @@ class BibleRepository {
 
   /// Bump when peshitta.db.gz changes.
   static const peshittaVersion = 1;
+
+  /// Bump when page.db.gz changes.
+  static const pageVersion = 1;
+
+  /// Bump when old.db.gz changes.
+  static const oldVersion = 1;
 
   /// Bump when topics.db.gz changes.
   static const topicsVersion = 1;
@@ -241,6 +251,10 @@ class BibleRepository {
   /// The Syriac New Testament with Murdock's English; empty where the database
   /// was not unpacked.
   final PeshittaRepository peshitta;
+
+  /// Who speaks and the rest of the smarter page, and the oldest English
+  /// Bibles; empty where the databases were not unpacked.
+  final PageRepository page;
 
   static Future<BibleRepository> openBundled() async {
     final directory = await getApplicationSupportDirectory();
@@ -309,6 +323,18 @@ class BibleRepository {
       await _unpack('assets/peshitta.db.gz', partial);
       await partial.rename(syriac.path);
     }
+    final page = File('${directory.path}/page-$pageVersion.db');
+    if (!page.existsSync()) {
+      final partial = File('${page.path}.partial');
+      await _unpack('assets/page.db.gz', partial);
+      await partial.rename(page.path);
+    }
+    final old = File('${directory.path}/old-$oldVersion.db');
+    if (!old.existsSync()) {
+      final partial = File('${old.path}.partial');
+      await _unpack('assets/old.db.gz', partial);
+      await partial.rename(old.path);
+    }
     return BibleRepository(
       sqlite3.open(file.path, mode: OpenMode.readOnly),
       sqlite3.open(other.path, mode: OpenMode.readOnly),
@@ -318,6 +344,8 @@ class BibleRepository {
       sqlite3.open(notes.path, mode: OpenMode.readOnly),
       sqlite3.open(prayers.path, mode: OpenMode.readOnly),
       sqlite3.open(syriac.path, mode: OpenMode.readOnly),
+      sqlite3.open(page.path, mode: OpenMode.readOnly),
+      sqlite3.open(old.path, mode: OpenMode.readOnly),
     );
   }
 
@@ -853,5 +881,6 @@ class BibleRepository {
     tyndale.close();
     prayer.close();
     peshitta.close();
+    page.close();
   }
 }

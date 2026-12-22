@@ -7,6 +7,7 @@ import '../data/flashcards.dart';
 import '../data/study_repository.dart';
 import '../data/tyndale.dart';
 import '../data/user_data.dart';
+import '../page/xray.dart';
 import '../sound/clip.dart';
 import '../settings_scope.dart';
 import '../tour/tour_target.dart';
@@ -266,6 +267,15 @@ class _LivingPanelState extends State<LivingPanel> {
             original: _verse()?.original,
             language: _verse()?.language,
             onClip: () => openClip(context, repository, widget.passage),
+            onXray: () async {
+              final to = await Navigator.of(context).push<Passage>(
+                MaterialPageRoute(
+                  builder: (_) =>
+                      XrayPage(repository: repository, passage: widget.passage),
+                ),
+              );
+              if (to != null) widget.onGo(to);
+            },
           ),
         ),
       ],

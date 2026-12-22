@@ -7,9 +7,11 @@ import 'package:shared_preferences/shared_preferences.dart';
 import 'data/bible_repository.dart';
 import 'data/reading_plan.dart';
 import 'home_widgets/widget_look.dart';
+import 'page/look.dart';
 import 'radio/station.dart';
 
-enum Appearance { system, light, sepia, dark, woodsy }
+/// [mine] is made from the reader's own picture; see [Settings.own].
+enum Appearance { system, light, sepia, dark, woodsy, mine }
 
 /// The typeface for the text of the Bible: the app's serif, or Atkinson
 /// Hyperlegible, drawn so that letters are not mistaken for one another.
@@ -24,9 +26,57 @@ class Settings extends ChangeNotifier {
 
   final SharedPreferences _store;
 
-  Appearance get appearance =>
-      Appearance.values.asNameMap()[_store.getString('appearance')] ??
-      Appearance.dark;
+  Appearance get appearance {
+    final kept = Appearance.values.asNameMap()[_store.getString('appearance')];
+    return kept == null || (kept == Appearance.mine && own == null)
+        ? Appearance.dark
+        : kept;
+  }
+
+  /// The look made from a picture, for [Appearance.mine].
+  Recipe? get own => lookOf(_store.getString('ownLook') ?? '');
+
+  /// Wears a look made from a picture.
+  void wear(Recipe look) {
+    _store.setString('appearance', Appearance.mine.name);
+    _save(_store.setString('ownLook', lookCode(look)));
+  }
+
+  // The smarter page (lib/page).
+
+  /// Each voice in its own colour.
+  bool get voices => _store.getBool('voices') ?? false;
+  set voices(bool value) => _save(_store.setBool('voices', value));
+
+  /// Promises, commands, questions and warnings tinted.
+  bool get kinds => _store.getBool('kinds') ?? false;
+  set kinds(bool value) => _save(_store.setBool('kinds', value));
+
+  /// Tap "he" to see who.
+  bool get who => _store.getBool('who') ?? false;
+  set who(bool value) => _save(_store.setBool('who', value));
+
+  /// The weather of the chapter behind the page.
+  bool get sky => _store.getBool('sky') ?? false;
+  set sky(bool value) => _save(_store.setBool('sky', value));
+
+  /// The heartbeat along the top of the chapter.
+  bool get heart => _store.getBool('heart') ?? false;
+  set heart(bool value) => _save(_store.setBool('heart', value));
+
+  /// Small lights where people often have a question.
+  bool get lights => _store.getBool('lights') ?? false;
+  set lights(bool value) => _save(_store.setBool('lights', value));
+
+  /// Puns, echoes, Josephus and old notes beside the verses.
+  bool get margins => _store.getBool('margins') ?? true;
+  set margins(bool value) => _save(_store.setBool('margins', value));
+
+  /// The letter of the [Canon] that orders "Every book", or null for all.
+  String? get canon => _store.getString('canon');
+  set canon(String? letter) => _save(
+    letter == null ? _store.remove('canon') : _store.setString('canon', letter),
+  );
 
   double get textSize =>
       (_store.getDouble('textSize') ?? 19).clamp(minTextSize, maxTextSize);

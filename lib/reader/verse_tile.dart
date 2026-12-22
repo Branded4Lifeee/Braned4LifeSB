@@ -5,10 +5,21 @@ import '../data/bible_repository.dart';
 import '../data/layout.dart';
 import '../data/user_data.dart';
 import '../moments/moments.dart' show Moments, Tapped;
+import '../page/page.dart';
 import '../reading_font.dart';
 import '../sound/listening.dart';
 import '../study/mark_bar.dart';
 import '../i18n/i18n.dart';
+
+/// The smarter page's marks in the words: who speaks, what kind of sentence it
+/// is, and who a pronoun means.
+typedef PageInk = ({
+  PageFacts facts,
+  PageMarks on,
+  Map<int, Voice> voices,
+  Map<int, Color> colors,
+  ValueChanged<WhoAside> onWho,
+});
 
 class VerseTile extends StatelessWidget {
   const VerseTile({
@@ -31,6 +42,9 @@ class VerseTile extends StatelessWidget {
     this.onNotes,
     this.friendMarks = const [],
     this.onMeasure,
+    this.onLongPress,
+    this.ink,
+    this.margin,
   });
 
   final Verse verse;
@@ -74,6 +88,15 @@ class VerseTile extends StatelessWidget {
   /// plain words.
   final ValueChanged<Tapped>? onMeasure;
 
+  /// Held down: the verse X-ray.
+  final VoidCallback? onLongPress;
+
+  /// Marks in the words; null for plain words.
+  final PageInk? ink;
+
+  /// Notes that stand under the verse.
+  final Widget? margin;
+
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
@@ -116,6 +139,7 @@ class VerseTile extends StatelessWidget {
         InkWell(
           borderRadius: BorderRadius.circular(12),
           onTap: onTap,
+          onLongPress: onLongPress,
           child: Container(
             decoration: BoxDecoration(
               borderRadius: BorderRadius.circular(12),
@@ -195,6 +219,7 @@ class VerseTile extends StatelessWidget {
             ),
           ),
         ),
+        ?margin,
         AnimatedSize(
           duration: const Duration(milliseconds: 220),
           curve: Curves.easeOutCubic,
@@ -327,12 +352,71 @@ class VerseTile extends StatelessWidget {
           continue;
         }
         final cut = note.at.clamp(from, to);
-        if (cut > at) spans.addAll(_plain(theme, text.substring(at, cut), tap));
+        if (cut > at) {
+          spans.addAll(_inked(theme, text.substring(at, cut), at, tap));
+        }
         at = cut;
         spans.add(_mark(theme, n));
       }
     }
-    if (at < to) spans.addAll(_plain(theme, text.substring(at, to), tap));
+    if (at < to) {
+      spans.addAll(_inked(theme, text.substring(at, to), at, tap));
+    }
+    return spans;
+  }
+
+  /// Words without footnotes, from [at] in the verse, in the colour of who
+  /// speaks and the tint of what kind of sentence it is.
+  List<InlineSpan> _inked(ThemeData theme, String text, int at, _MakeTap tap) {
+    final ink = this.ink;
+    if (ink == null || verse.label == '0') return _plain(theme, text, tap);
+    final spans = <InlineSpan>[];
+    for (final part in partsOf(ink.facts, verse.number, text, at, ink.on)) {
+      final color = part.voice == null ? null : ink.colors[part.voice];
+      final kind = kindColors[part.kind];
+      if (part.opens) {
+        spans.add(
+          TextSpan(
+            text: '${ink.voices[part.voice]?.name.toUpperCase()}  ',
+            style: TextStyle(
+              fontFamily: 'Roboto',
+              fontSize: textSize * 0.6,
+              fontWeight: FontWeight.w700,
+              letterSpacing: 0.6,
+              color: color,
+            ),
+          ),
+        );
+      }
+      final style = TextStyle(
+        color: color,
+        backgroundColor: kind?.withValues(alpha: 0.2),
+      );
+      final who = part.who;
+      if (who != null) {
+        spans.add(
+          TextSpan(
+            text: part.text,
+            recognizer: tap(
+              () => ink.onWho(WhoAside(verse.number, part.text, who)),
+            ),
+            style: style.copyWith(
+              decoration: TextDecoration.underline,
+              decorationStyle: TextDecorationStyle.dotted,
+              decorationThickness: 1.5,
+              decorationColor: (color ?? theme.colorScheme.onSurface)
+                  .withValues(alpha: 0.6),
+            ),
+          ),
+        );
+      } else if (color == null && kind == null) {
+        spans.addAll(_plain(theme, part.text, tap));
+      } else {
+        spans.add(
+          TextSpan(style: style, children: _plain(theme, part.text, tap)),
+        );
+      }
+    }
     return spans;
   }
 

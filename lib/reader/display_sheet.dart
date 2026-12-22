@@ -144,11 +144,17 @@ class DisplaySheet extends StatelessWidget {
             spacing: 8,
             children: [
               for (final appearance in Appearance.values)
-                ChoiceChip(
-                  label: Text(appearance.name),
-                  selected: settings.appearance == appearance,
-                  onSelected: (_) => settings.appearance = appearance,
-                ),
+                // The reader's own is offered once it has been made.
+                if (appearance != Appearance.mine || settings.own != null)
+                  ChoiceChip(
+                    label: Text(
+                      appearance == Appearance.mine
+                          ? t('Yours')
+                          : appearance.name,
+                    ),
+                    selected: settings.appearance == appearance,
+                    onSelected: (_) => settings.appearance = appearance,
+                  ),
             ],
           ),
         ],

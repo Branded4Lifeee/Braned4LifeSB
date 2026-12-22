@@ -13,7 +13,7 @@ enum PictureTheme {
   /// The scheme for the app's appearance, where the phone is [platform].
   static PictureTheme of(Appearance appearance, Brightness platform) =>
       switch (appearance) {
-        Appearance.dark => dark,
+        Appearance.dark || Appearance.mine => dark,
         Appearance.light => light,
         Appearance.sepia => sepia,
         Appearance.woodsy => woodsy,

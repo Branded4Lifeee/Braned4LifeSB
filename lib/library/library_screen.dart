@@ -5,6 +5,7 @@ import '../data/bible_repository.dart';
 import '../data/progress.dart';
 import '../data/sections.dart';
 import '../data/user_data.dart';
+import '../page/page.dart' show Reading;
 import '../search_screen.dart';
 import '../settings.dart';
 import '../stories/story_data.dart';
@@ -42,7 +43,19 @@ class LibraryScreen extends StatefulWidget {
 }
 
 class _LibraryScreenState extends State<LibraryScreen> {
-  Canon? canon;
+  /// The chosen canon is kept, and orders the books as that church does.
+  Canon? get canon =>
+      Canon.values.where((c) => c.letter == widget.settings.canon).firstOrNull;
+
+  @override
+  void initState() {
+    super.initState();
+    if (Reading.now == null) {
+      Reading.load().then((_) {
+        if (mounted) setState(() {});
+      }).ignore();
+    }
+  }
 
   /// The book that is down from its shelf, while its cover is showing.
   int? _taken;
@@ -162,7 +175,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
                     showCheckmark: false,
                     onSelected: (_) {
                       HapticFeedback.selectionClick();
-                      setState(() => canon = each);
+                      widget.settings.canon = each?.letter;
                     },
                   ),
               ],
@@ -177,11 +190,33 @@ class _LibraryScreenState extends State<LibraryScreen> {
   Widget _index() {
     final theme = Theme.of(context);
     final books = widget.repository.books;
-    final sections = {for (final book in books) book.section};
+    final chosen = Reading.now?.canons
+        .where((c) => c.letter == canon?.letter)
+        .firstOrNull;
+    final sections = chosen == null
+        ? [
+            for (final section in {for (final book in books) book.section})
+              (
+                section,
+                sectionNotes[section] ?? '',
+                [...books.where((b) => b.section == section)],
+              ),
+          ]
+        : [
+            for (final (title, codes) in chosen.groups)
+              (
+                title,
+                '',
+                [
+                  for (final code in codes)
+                    ...books.where((b) => b.code == code),
+                ],
+              ),
+          ];
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        for (final section in sections)
+        for (final (section, note, shelf) in sections)
           Padding(
             padding: const EdgeInsets.fromLTRB(20, 18, 20, 0),
             child: DecoratedBox(
@@ -198,21 +233,17 @@ class _LibraryScreenState extends State<LibraryScreen> {
                 children: [
                   const SizedBox(height: 14),
                   Text(section, style: theme.textTheme.titleLarge),
-                  Text(
-                    sectionNotes[section] ?? '',
-                    style: theme.textTheme.bodySmall?.copyWith(
-                      color: theme.colorScheme.onSurfaceVariant,
+                  if (note.isNotEmpty)
+                    Text(
+                      note,
+                      style: theme.textTheme.bodySmall?.copyWith(
+                        color: theme.colorScheme.onSurfaceVariant,
+                      ),
                     ),
-                  ),
                   const SizedBox(height: 4),
                   Wrap(
                     spacing: 22,
-                    children: [
-                      for (final book in books.where(
-                        (b) => b.section == section,
-                      ))
-                        _name(book),
-                    ],
+                    children: [for (final book in shelf) _name(book)],
                   ),
                 ],
               ),
