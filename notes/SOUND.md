@@ -1,13 +1,13 @@
 # Sound (phase 2 of the owner's ideas list)
 
-Started 2026-12-22. 18 ideas, on the website and in the app. Status: pushed to main 2026-12-22 (the owner chose "All of phase 2" on 2026-12-22). The app part waits for a release the owner approves.
+Started 2026-12-22. 18 ideas, on the website and in the app. Status: pushed to main 2026-12-22 (the owner chose "All of phase 2" on 2026-12-22). The app part is in 1.9.0 (build 60), which the owner approved on 2026-12-22.
 
 | Idea | Website | App |
 |---|---|---|
-| F1 cinema audio (dramatic and subtle, both asked for by the owner) | pushed | pushed, not released, not tried on a phone |
-| F3 sleep psalms, F18 whisper mode, F9 commute mode, F14 workout Word, F15 battle cry, F17 shofar sounds, F5 Bible beats | pushed | pushed, not released, not tried on a phone |
-| F10 echo reading, F11 verse alarm (app only), F16 original first, F20 hymn finder, F13 daily drop, B19 one-minute answer, I3 pray it with me, J2 bedtime theater | pushed | pushed, not released, not tried on a phone |
-| F19 clip that, J1 verse to reel | pushed | pushed, not released, not tried on a phone |
+| F1 cinema audio (dramatic and subtle, both asked for by the owner) | live | 1.9.0, not tried on a phone |
+| F3 sleep psalms, F18 whisper mode, F9 commute mode, F14 workout Word, F15 battle cry, F17 shofar sounds, F5 Bible beats | live | 1.9.0, not tried on a phone |
+| F10 echo reading, F11 verse alarm (app only), F16 original first, F20 hymn finder, F13 daily drop, B19 one-minute answer, I3 pray it with me, J2 bedtime theater | live | 1.9.0, not tried on a phone |
+| F19 clip that, J1 verse to reel | live | 1.9.0, not tried on a phone |
 
 ## The sound layer
 - `tool/sounds/make_sounds.py` makes every sound in `assets/sounds/` from noise and simple waves: 15 loops (storm, waves, fire, crowds...), 12 single sounds (thunder, shofar, lyre...), 3 workout beats and 6 pieces of music named after places. No recordings, so nothing to credit. The two crowds are computer voices laid over each other and half of them backwards, so no words can be made out.

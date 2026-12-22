@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.9.0 (2026-12-22)
+- Cinema audio: the sounds of the place under the reading, such as wind, waves, fire and crowds. Choose subtle or dramatic under Voice and sound in the player.
+- The Listen room, new in Explore: sleep psalms, whisper mode, commute mode, workout Word, battle cry, Bible beats, the instruments of the Bible, echo reading, the original language first, pray it with me, bedtime theater, the daily drop and one-minute answers from Siege.
+- Hymn finder: old hymns for the chapter you are in, with their words and tunes.
+- Verse alarm: wake to birdsong and a verse.
+- Clip that: up to 30 seconds of a reading as a video, square or a tall reel, its words lighting up as they are said.
+- Tap an instrument in the text to hear it.
 ## 1.8.0 (2026-12-22)
 - For this moment, a new room in Explore: a dark 3 a.m. page with one psalm and one prayer, emergency verses for fear, anger, temptation and grief, a verse to breathe with, Burn it for what you want to let go of (never saved), two minutes before a hard talk, a thank you jar you can shake, and hospital mode with very large words.
 - Discover, another new room: a Hebrew or Greek word each day, today in Bible history, what Bible names mean, why some books are not in your Bible, alphabets hidden in the psalms, what things cost in days of work, the Bible's walks laid over your city, coloring pages and verse stickers to send.
