@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.11.0 (2026-12-22)
+- Games, a new room in Explore: 23 games to play with your hands, with sound, and without a connection.
+- Bible quest: drive the shadow off all 66 books, one after another.
+- Three escape rooms in 3D, all around you: the lions' den, the jail at Philippi and the great fish.
+- Build the temple in 3D from what you read in Kings and Chronicles.
+- Quick games: a new daily verse puzzle, sword drill, who said it, place it on the map, put it in order, guess the engraving, two truths and a myth, and prophet or king.
+- Grow as you read: cards and hidden scrolls found by reading, the armor of God, choose the road, arc hunter, and forty days in the wilderness.
+- Hebrew, Greek and Aramaic: build a verse, letters that began as pictures, your first Hebrew verse in seven days, a damaged scroll, Jesus' own Aramaic words, and the scribe's desk.
 ## 1.10.0 (2026-12-22)
 - See it differently, above every chapter: a color for each voice, promises, commands, questions and warnings tinted, who "he" is with a tap, the weather of the chapter, and its heartbeat.
 - New ways to open a chapter: as a chat, as one long scroll, as the first readers saw it, as four Gospels side by side, or as a letter with a seal to break.

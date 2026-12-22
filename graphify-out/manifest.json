@@ -186,9 +186,9 @@
     "semantic_hash": ""
   },
   "lib/app_info_screen.dart": {
-    "mtime": 1797976512.4018154,
-    "seen": 1797977224.7745693,
-    "ast_hash": "d778f315e640c0af335ba4f1bed31ef7",
+    "mtime": 1797979759.705753,
+    "seen": 1797979769.8105729,
+    "ast_hash": "649996cb7e9886ed31fb14c07f1ca52c",
     "semantic_hash": ""
   },
   "lib/art/art_block.dart": {
@@ -1308,9 +1308,9 @@
     "semantic_hash": ""
   },
   "pubspec.yaml": {
-    "mtime": 1797976809.0463927,
-    "seen": 1797977224.7791088,
-    "ast_hash": "07328fe6ce4ed9cf38216d65448925b5",
+    "mtime": 1797979759.7055507,
+    "seen": 1797979769.81636,
+    "ast_hash": "c07821f85583d29426a1df3adf8056eb",
     "semantic_hash": ""
   },
   "test/account_test.dart": {
@@ -3456,9 +3456,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1797976512.3698153,
-    "seen": 1797977224.7889454,
-    "ast_hash": "b6ee4a769d833c87f412e84534af0451",
+    "mtime": 1797979759.7071013,
+    "seen": 1797979769.828952,
+    "ast_hash": "369e506b0547dbf26a25f953bb18c3e8",
     "semantic_hash": ""
   },
   "README.md": {
@@ -3660,9 +3660,9 @@
     "semantic_hash": ""
   },
   "notes/HANDOFF.md": {
-    "mtime": 1797977207.019881,
-    "seen": 1797977224.789787,
-    "ast_hash": "39d21a9f86c28f5ff09ea546f02379be",
+    "mtime": 1797979759.7107856,
+    "seen": 1797979769.8297353,
+    "ast_hash": "3973de3f61a99f496cff9d20dc32ae74",
     "semantic_hash": ""
   },
   "notes/HELPLINES.md": {
@@ -7986,15 +7986,15 @@
     "semantic_hash": ""
   },
   "assets/games/index.html": {
-    "mtime": 1797976768.8418305,
-    "seen": 1797977224.7895937,
+    "mtime": 1797977225.8978577,
+    "seen": 1797979769.8295689,
     "ast_hash": "490ed96dd5ea1fd62dc9cd3687ff2e52",
     "semantic_hash": ""
   },
   "notes/GAMES.md": {
-    "mtime": 1797977206.9978566,
-    "seen": 1797977224.7897847,
-    "ast_hash": "1bc73daaa91e7e5ea6283ea197d82c34",
+    "mtime": 1797979759.707846,
+    "seen": 1797979769.829733,
+    "ast_hash": "6fb30e13787a5e744f2a1a4e0b9f6b0b",
     "semantic_hash": ""
   },
   "web/games.html": {

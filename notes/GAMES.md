@@ -1,6 +1,6 @@
 # Games (phase 4 of the owner's ideas list)
 
-Started 2026-12-22 ("these games should be fun, and fully immersive and active"). 23 games in one full-screen hall: Explore, Games, on the website (`/games`, `/games/<key>`) and in the app. The website part is live once pushed; the app part ships with the next release the owner approves. Not yet tried on a real phone.
+Started 2026-12-22 ("these games should be fun, and fully immersive and active"). 23 games in one full-screen hall: Explore, Games, on the website (`/games`, `/games/<key>`) and in the app. Live on the website; the owner approved the app part for 1.11.0 (build 62). Not yet tried on a real phone.
 
 | Kind | Games (idea, key) |
 |---|---|
