@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.1.0 (2026-12-23)
+- Pray with me now: choose up to five people you trust. One button rings them all like a phone call, and the first to answer prays with you, with the same psalm on both screens.
+- If no one can answer, your circle gets a prayer request, and the 3 a.m. page is one tap away.
+- Prayer pairs: a group's owner can turn them on, and members choose to join. Each Monday you get one person to pray for all week. They show on Today, with Prayed and Call.
+- Ask a real person: send one of Siege's answers to a pastor or friend. They can agree, add something or say let's talk, and what they say stays pinned to the answer.
+- Something's wrong: tell us what broke, from Settings or from a page that did not load. You see everything that is sent before it goes.
+
 ## 2.0.1 (2026-12-23)
 - Calls now ring like a phone call: your ringtone and vibration keep going for up to 45 seconds, even with the app closed, until someone answers, declines or hangs up.
 - Answering opens the call over the lock screen. On Android 14 and newer, the app asks once to allow full-screen calls.

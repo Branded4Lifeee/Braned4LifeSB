@@ -35,8 +35,8 @@ abstract final class Problems {
   /// The part of the app the reader was last in, such as `reader/43/3`.
   static String page = 'today';
 
-  /// Around the whole app, for a picture of a page that did not load.
-  static final picture = GlobalKey();
+  /// The whole app, for a picture of a page that did not load.
+  static BuildContext? _app;
 
   /// Begins keeping errors. What the app did with them before still happens.
   static void watch(SharedPreferences store) {
@@ -100,7 +100,7 @@ abstract final class Problems {
   /// The page as it is now, small enough to send; null if it can't be drawn.
   static Future<Uint8List?> shot() async {
     try {
-      final box = picture.currentContext?.findRenderObject();
+      final box = _app?.findRenderObject();
       if (box is! RenderRepaintBoundary) return null;
       final image = await box.toImage();
       final data = await image.toByteData(format: ui.ImageByteFormat.png);
@@ -144,4 +144,31 @@ abstract final class Problems {
     },
     wait: const Duration(seconds: 45),
   );
+}
+
+/// Around the whole app, so that a picture of it can be taken.
+class Pictured extends StatefulWidget {
+  const Pictured({super.key, required this.child});
+
+  final Widget child;
+
+  @override
+  State<Pictured> createState() => _PicturedState();
+}
+
+class _PicturedState extends State<Pictured> {
+  @override
+  void initState() {
+    super.initState();
+    Problems._app = context;
+  }
+
+  @override
+  void dispose() {
+    if (Problems._app == context) Problems._app = null;
+    super.dispose();
+  }
+
+  @override
+  Widget build(BuildContext context) => RepaintBoundary(child: widget.child);
 }

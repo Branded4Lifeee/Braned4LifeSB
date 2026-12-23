@@ -78,8 +78,7 @@ class B4LStudyBibleApp extends StatelessWidget {
       device: device,
       child: ListenableBuilder(
         listenable: settings,
-        builder: (context, _) => RepaintBoundary(
-          key: Problems.picture,
+        builder: (context, _) => Pictured(
           child: MaterialApp(
             // Above every page, so that art anywhere finds its downloads.
             builder: (context, child) => SettingsScope(
