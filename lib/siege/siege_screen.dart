@@ -8,14 +8,27 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 
 import '../data/bible_repository.dart';
+import '../device/device.dart';
 import '../i18n/i18n.dart';
 import '../study/sermons_screen.dart';
+import '../ui/cards.dart';
 import '../ui/urgent_help.dart';
 import 'siege_answer.dart';
 import 'siege_brain.dart';
 import 'offline_siege.dart';
 import 'siege_service.dart';
 import 'siege_tools.dart';
+import 'siege_courses.dart';
+import 'siege_engine.dart';
+import 'siege_library.dart';
+import 'siege_map.dart';
+import 'siege_see.dart';
+import 'siege_sermon.dart';
+import 'siege_spar.dart';
+import 'siege_study.dart';
+import 'siege_talk.dart';
+import 'siege_weigh.dart';
+import 'studio_parts.dart';
 import 'support_card.dart';
 
 /// Opens Siege over whatever is on screen.
@@ -25,13 +38,19 @@ Future<void> openSiege(
   required BibleRepository repository,
   required ValueChanged<Passage> onGo,
   ({String ref, String name})? from,
+  bool talk = false,
 }) {
   siege.open(from: from);
   siege.loadStatus().catchError((_) {});
   return Navigator.of(context).push(
     MaterialPageRoute<void>(
       builder: (_) =>
-          SiegeScreen(siege: siege, repository: repository, onGo: onGo),
+          SiegeScreen(
+            siege: siege,
+            repository: repository,
+            onGo: onGo,
+            talk: talk,
+          ),
     ),
   );
 }
@@ -40,6 +59,9 @@ Future<void> openSiege(
 abstract final class SiegeHooks {
   static BibleRepository? bible;
   static ValueChanged<Passage>? go;
+
+  /// Ends whatever is playing, so Siege can be heard.
+  static VoidCallback? quiet;
 }
 
 /// Opens the app's one Siege, if the shell made it; false when it can't.
@@ -114,15 +136,15 @@ class SiegeBible {
     return r == null || b == null ? null : Passage(b.id, r.c1, r.v1);
   }
 
-  /// The verses of a token, at most twelve, in the menus' language where the
+  /// The verses of a token, at most [most], in the menus' language where the
   /// app has it.
-  List<(int, String)> verses(String token) {
+  List<(int, String)> verses(String token, {int most = 12}) {
     final r = parseRef(token);
     final b = r == null ? null : _byCode[r.code];
     if (r == null || b == null) return const [];
     final translation = menuTranslations[Menus.code];
     final out = <(int, String)>[];
-    for (var c = r.c1; c <= r.c2 && out.length < 12; c++) {
+    for (var c = r.c1; c <= r.c2 && out.length < most; c++) {
       final verses = repository.chapter(Passage(b.id, c));
       Map<int, String> other = const {};
       if (translation != null) {
@@ -139,7 +161,7 @@ class SiegeBible {
         final end = r.v2 ?? r.v1;
         if (c == r.c2 && end != null && n > end) continue;
         out.add((n, other[n] ?? v.english));
-        if (out.length >= 12) break;
+        if (out.length >= most) break;
       }
     }
     return out;
@@ -171,11 +193,15 @@ class SiegeScreen extends StatefulWidget {
     required this.siege,
     required this.repository,
     required this.onGo,
+    this.talk = false,
   });
 
   final Siege siege;
   final BibleRepository repository;
   final ValueChanged<Passage> onGo;
+
+  /// Begins talking at once.
+  final bool talk;
 
   @override
   State<SiegeScreen> createState() => _SiegeScreenState();
@@ -191,9 +217,54 @@ class _SiegeScreenState extends State<SiegeScreen> {
   Timer? _flashTimer;
 
   Siege get siege => widget.siege;
+  final engine = SiegeEngine.shared;
+
+  /// The answer whose second language is open.
+  int? _other;
+
+  @override
+  void initState() {
+    super.initState();
+    if (widget.talk) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) unawaited(talkWithSiege(context, siege));
+      });
+    }
+  }
+
+  /// Opens one of the studio's pages. One that closes with a question asks
+  /// Siege; one that closes with a conversation opens it.
+  Future<void> _open(Widget page, {bool conversation = false}) async {
+    final chosen = await Navigator.of(
+      context,
+    ).push<Object?>(MaterialPageRoute(builder: (_) => page));
+    if (chosen is! String || !mounted) return;
+    if (conversation) {
+      siege.choose(chosen);
+    } else {
+      siege.newConversation();
+      unawaited(_send(chosen));
+    }
+  }
+
+  Future<void> _say(Said s) async {
+    if (engine.saying == s.at) return engine.hush();
+    if (!await readyToSpeak(context, engine)) return;
+    try {
+      await engine.say(s.at, s.content);
+    } on EngineLost {
+      if (!mounted) return;
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: Text(t('Siege’s voice could not start on this device.')),
+        ),
+      );
+    }
+  }
 
   @override
   void dispose() {
+    engine.close();
     _flashTimer?.cancel();
     _input.dispose();
     _scroll.dispose();
@@ -273,6 +344,15 @@ class _SiegeScreenState extends State<SiegeScreen> {
               Navigator.pop(context);
             },
           ),
+          if (siege.conversations.isNotEmpty)
+            ListTile(
+              leading: const Icon(Icons.bubble_chart_outlined),
+              title: Text(t('Your map')),
+              onTap: () {
+                Navigator.pop(context);
+                unawaited(_open(MapScreen(siege: siege), conversation: true));
+              },
+            ),
           for (final c in siege.conversations)
             ListTile(
               title: Text(
@@ -325,11 +405,17 @@ class _SiegeScreenState extends State<SiegeScreen> {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
+    final kids = siege.settings.kidsMode;
+    // Siege's voice speaks English for now.
+    final speaks = Menus.code == 'en';
     return ListenableBuilder(
       listenable: siege,
       builder: (context, _) {
         final c = siege.conversation;
         final from = siege.from;
+        final due = siege.study
+            ? dueNow(siege.conversations, DateTime.now()).length
+            : 0;
         final starters = from != null
             ? [
                 fill(t('Explain {ref}'), {'ref': from.name}),
@@ -354,7 +440,7 @@ class _SiegeScreenState extends State<SiegeScreen> {
                 icon: const Icon(Icons.history),
                 onPressed: _history,
               ),
-              IconButton(
+              if (!kids) IconButton(
                 tooltip: t('Plan a sermon'),
                 icon: const Icon(Icons.edit_note),
                 onPressed: () => Navigator.of(context).push(
@@ -429,6 +515,29 @@ class _SiegeScreenState extends State<SiegeScreen> {
                         ),
                       ],
                       const SizedBox(height: 16),
+                      if (speaks)
+                        _Band(
+                          icon: Icons.graphic_eq,
+                          title: t('Talk with Siege'),
+                          under: t(
+                            'Ask out loud and hear Siege answer in its own voice.',
+                          ),
+                          onTap: () => talkWithSiege(context, siege),
+                        ),
+                      if (due > 0 && !kids)
+                        _Band(
+                          icon: Icons.lightbulb_outline,
+                          title: due == 1
+                              ? t('1 thing to remember today')
+                              : fill(t('{n} things to remember today'), {
+                                  'n': due,
+                                }),
+                          under: t('From what you studied with Siege'),
+                          onTap: () => _open(
+                            StudyScreen(siege: siege, bible: bible, onGo: _go),
+                            conversation: true,
+                          ),
+                        ),
                       for (final s in starters)
                         Padding(
                           padding: const EdgeInsets.only(bottom: 8),
@@ -441,7 +550,7 @@ class _SiegeScreenState extends State<SiegeScreen> {
                             child: Text(s),
                           ),
                         ),
-                      const SizedBox(height: 8),
+                      if (!kids) ...[const SizedBox(height: 8),
                       Card(
                         child: ListTile(
                           leading: const Icon(Icons.edit_note),
@@ -463,13 +572,82 @@ class _SiegeScreenState extends State<SiegeScreen> {
                         ),
                       ),
                       const SizedBox(height: 12),
+                      CardGrid(
+                        padding: EdgeInsets.zero,
+                        children: [
+                          CardTile(
+                            icon: Icons.school_outlined,
+                            title: t('Build me a course'),
+                            under: t('A lesson a day, and a test at the end'),
+                            onTap: () => _open(
+                              CoursesScreen(
+                                siege: siege,
+                                bible: bible,
+                                onGo: _go,
+                              ),
+                            ),
+                          ),
+                          CardTile(
+                            icon: Icons.balance_outlined,
+                            title: t('Weigh it in Scripture'),
+                            under: t('Both views, with their verses'),
+                            onTap: () => _open(
+                              WeighScreen(
+                                siege: siege,
+                                bible: bible,
+                                onGo: _go,
+                              ),
+                            ),
+                          ),
+                          CardTile(
+                            icon: Icons.sports_martial_arts_outlined,
+                            title: t('Argue with me'),
+                            under: t('Practice against a skeptic'),
+                            onTap: () => _open(
+                              SparScreen(siege: siege, bible: bible, onGo: _go),
+                            ),
+                          ),
+                          CardTile(
+                            icon: Icons.photo_camera_outlined,
+                            title: t('Which verse is this?'),
+                            under: t('Show Siege a sign, a tattoo or a page'),
+                            onTap: () => _open(
+                              SeeScreen(siege: siege, bible: bible, onGo: _go),
+                            ),
+                          ),
+                          CardTile(
+                            icon: Icons.hearing_outlined,
+                            title: t('Listen to a sermon with me'),
+                            under: t('Your notes, made as it is preached'),
+                            onTap: () => _open(
+                              SermonListenScreen(
+                                siege: siege,
+                                bible: bible,
+                                onGo: _go,
+                              ),
+                            ),
+                          ),
+                          CardTile(
+                            icon: Icons.bubble_chart_outlined,
+                            title: t('Your map'),
+                            under: t(
+                              'Everything you have asked, grown into a mind',
+                            ),
+                            onTap: () => _open(
+                              MapScreen(siege: siege),
+                              conversation: true,
+                            ),
+                          ),
+                        ],
+                      ),
+                      const SizedBox(height: 12),
                       SiegeToolCards(
                         about: from?.name ?? '',
                         onQuestion: (question) {
                           siege.newConversation();
                           _send(question);
                         },
-                      ),
+                      )],
                     ] else ...[
                       for (final (i, s) in c.said.indexed)
                         if (s.mine)
@@ -519,6 +697,28 @@ class _SiegeScreenState extends State<SiegeScreen> {
                                 ),
                                 for (final p in s.proposals)
                                   _KeepCard(siege: siege, said: s, proposal: p),
+                                for (final MapEntry(key: kind, value: names)
+                                    in fromOutside(
+                                      s.refs,
+                                      bible.book,
+                                    ).entries)
+                                  Padding(
+                                    padding: const EdgeInsets.only(bottom: 8),
+                                    child: Text.rich(
+                                      TextSpan(
+                                        children: [
+                                          TextSpan(
+                                            text: '${names.join(', ')} ',
+                                            style: const TextStyle(
+                                              fontWeight: FontWeight.w700,
+                                            ),
+                                          ),
+                                          TextSpan(text: t(kind)),
+                                        ],
+                                      ),
+                                      style: softStyle(context),
+                                    ),
+                                  ),
                                 if (s.credits.isNotEmpty)
                                   Text(
                                     s.credits.join(' · '),
@@ -532,9 +732,57 @@ class _SiegeScreenState extends State<SiegeScreen> {
                                     questions: s.next,
                                     onAsk: (q) => _send(q),
                                   ),
+                                if (_other == s.at)
+                                  AnotherLanguage(
+                                    key: ValueKey('other${s.at}'),
+                                    siege: siege,
+                                    said: s,
+                                    bible: bible,
+                                    onGo: _go,
+                                    onClose: () =>
+                                        setState(() => _other = null),
+                                  ),
                                 Wrap(
                                   spacing: 8,
                                   children: [
+                                    if (speaks)
+                                      ListenableBuilder(
+                                        listenable: engine,
+                                        builder: (context, _) => TextButton.icon(
+                                        icon: Icon(
+                                          engine.saying == s.at
+                                              ? Icons.stop
+                                              : Icons.volume_up_outlined,
+                                          size: 18,
+                                        ),
+                                        label: Text(
+                                          engine.saying != s.at
+                                              ? t('Listen')
+                                              : engine.heard
+                                              ? t('Stop')
+                                              : engine.voice == 'fetching'
+                                              ? fill(
+                                                  t('Getting the voice, {n}%'),
+                                                  {
+                                                    'n': (engine.voiceGot * 100)
+                                                        .round(),
+                                                  },
+                                                )
+                                              : t('Getting ready…'),
+                                        ),
+                                        onPressed: () => _say(s),
+                                      ),
+                                      ),
+                                    if (!s.lite && _other != s.at)
+                                      TextButton.icon(
+                                        icon: const Icon(
+                                          Icons.translate,
+                                          size: 18,
+                                        ),
+                                        label: Text(t('Another language')),
+                                        onPressed: () =>
+                                            setState(() => _other = s.at),
+                                      ),
                                     TextButton.icon(
                                       icon: const Icon(Icons.copy, size: 18),
                                       label: Text(t('Copy')),
@@ -674,6 +922,14 @@ class _SiegeScreenState extends State<SiegeScreen> {
                             ),
                           ),
                           const SizedBox(width: 8),
+                          if (c != null && speaks)
+                            IconButton(
+                              tooltip: t('Talk with Siege'),
+                              icon: const Icon(Icons.mic_none),
+                              onPressed: siege.busy
+                                  ? null
+                                  : () => talkWithSiege(context, siege),
+                            ),
                           IconButton.filled(
                             tooltip: t('Send'),
                             icon: const Icon(Icons.arrow_forward),
@@ -704,6 +960,178 @@ class _SiegeScreenState extends State<SiegeScreen> {
           ),
         );
       },
+    );
+  }
+}
+
+/// Something Siege can do, across the page.
+class _Band extends StatelessWidget {
+  const _Band({
+    required this.icon,
+    required this.title,
+    required this.under,
+    required this.onTap,
+  });
+
+  final IconData icon;
+  final String title;
+  final String under;
+  final VoidCallback onTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final scheme = Theme.of(context).colorScheme;
+    return Padding(
+      padding: const EdgeInsets.only(bottom: 12),
+      child: Material(
+        borderRadius: BorderRadius.circular(22),
+        clipBehavior: Clip.antiAlias,
+        color: scheme.primary.withValues(alpha: 0.16),
+        child: InkWell(
+          onTap: onTap,
+          child: Padding(
+            padding: const EdgeInsets.all(18),
+            child: Row(
+              children: [
+                Icon(icon, size: 34, color: scheme.primary),
+                const SizedBox(width: 16),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      Text(
+                        title,
+                        style: Theme.of(context).textTheme.titleLarge?.copyWith(
+                          fontWeight: FontWeight.w700,
+                        ),
+                      ),
+                      const SizedBox(height: 2),
+                      Text(under, style: softStyle(context)),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// An answer in a second language, to read beside the first or to send to
+/// someone: the verses it quotes come from a real Bible in that language.
+class AnotherLanguage extends StatefulWidget {
+  const AnotherLanguage({
+    super.key,
+    required this.siege,
+    required this.said,
+    required this.bible,
+    required this.onGo,
+    required this.onClose,
+  });
+
+  final Siege siege;
+  final Said said;
+  final SiegeBible bible;
+  final ValueChanged<String> onGo;
+  final VoidCallback onClose;
+
+  @override
+  State<AnotherLanguage> createState() => _AnotherLanguageState();
+}
+
+class _AnotherLanguageState extends State<AnotherLanguage> {
+  bool busy = false;
+  Object? problem;
+
+  @override
+  void initState() {
+    super.initState();
+    // The language used last time comes by itself.
+    if (widget.siege.second case final last? when widget.said.other == null) {
+      WidgetsBinding.instance.addPostFrameCallback((_) {
+        if (mounted) unawaited(_put(last));
+      });
+    }
+  }
+
+  Future<void> _put(String to) async {
+    widget.siege.saveSettings(second: to);
+    if (busy || widget.said.other?.lang == to) return;
+    setState(() {
+      busy = true;
+      problem = null;
+    });
+    try {
+      await widget.siege.inAnother(widget.said, to);
+    } on StudioError catch (e) {
+      problem = e.why == SiegeError.limit
+          ? t('That is all the translating for today. Siege is back tomorrow.')
+          : e;
+    }
+    if (mounted) setState(() => busy = false);
+  }
+
+  /// The answer as plain words, with the quoted verses in that language.
+  String _words(InAnother other) => plainTextOf(
+    other.text.replaceAllMapped(
+      RegExp(r'\[\[q:([^\]\n]{1,40})\]\]'),
+      (m) => switch (other.verses[m[1]]) {
+        final verse? => '“$verse” (${widget.bible.name(m[1]!)})',
+        null => m[0]!,
+      },
+    ),
+    widget.bible.name,
+  );
+
+  @override
+  Widget build(BuildContext context) {
+    final other = widget.said.other;
+    return StudioCard(
+      children: [
+        Row(
+          children: [
+            Expanded(child: StudioHeading(t('In another language'))),
+            IconButton(
+              tooltip: t('Close'),
+              icon: const Icon(Icons.close),
+              onPressed: widget.onClose,
+            ),
+          ],
+        ),
+        Wrap(
+          spacing: 8,
+          children: [
+            for (final (code, name) in languages)
+              ChoiceChip(
+                label: Text(name),
+                showCheckmark: false,
+                selected: (other?.lang ?? widget.siege.second) == code,
+                onSelected: busy ? null : (_) => _put(code),
+              ),
+          ],
+        ),
+        if (busy)
+          Semantics(liveRegion: true, child: Text(t('Putting it into words…')))
+        else if (problem case final String said)
+          Text(said)
+        else if (problem case final e?)
+          StudioProblem(siege: widget.siege, error: e)
+        else if (other != null) ...[
+          SiegeAnswer(
+            text: other.text,
+            bible: widget.bible,
+            onGo: widget.onGo,
+            verses: other.verses,
+          ),
+          OutlinedButton.icon(
+            icon: const Icon(Icons.send_outlined, size: 18),
+            label: Text(t('Send it to someone')),
+            onPressed: () => const Device().share(_words(other)),
+          ),
+        ],
+      ],
     );
   }
 }
@@ -779,7 +1207,11 @@ class SiegeAnswer extends StatelessWidget {
     required this.text,
     required this.bible,
     required this.onGo,
+    this.verses = const {},
   });
+
+  /// Quoted verses in another language, by their token.
+  final Map<String, String> verses;
 
   final String text;
   final SiegeBible bible;
@@ -792,7 +1224,7 @@ class SiegeAnswer extends StatelessWidget {
     builder: (context) => Padding(
       padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
       child: SingleChildScrollView(
-        child: _Passage(ref: ref, bible: bible, onGo: onGo),
+        child: SiegePassage(ref: ref, bible: bible, onGo: onGo),
       ),
     ),
   );
@@ -876,7 +1308,12 @@ class SiegeAnswer extends StatelessWidget {
               margin: const EdgeInsets.only(bottom: 12),
               child: Padding(
                 padding: const EdgeInsets.all(14),
-                child: _Passage(ref: b.ref, bible: bible, onGo: onGo),
+                child: SiegePassage(
+                  ref: b.ref,
+                  bible: bible,
+                  onGo: onGo,
+                  words: verses[b.ref],
+                ),
               ),
             ),
             BlockKind.heading => Padding(
@@ -915,8 +1352,21 @@ class SiegeAnswer extends StatelessWidget {
 }
 
 /// A passage's real text, with Open in reader.
-class _Passage extends StatelessWidget {
-  const _Passage({required this.ref, required this.bible, required this.onGo});
+class SiegePassage extends StatelessWidget {
+  const SiegePassage({
+    super.key,
+    required this.ref,
+    required this.bible,
+    required this.onGo,
+    this.most = 12,
+    this.words,
+  });
+
+  /// The most verses shown.
+  final int most;
+
+  /// The passage in another language, to show instead.
+  final String? words;
   final String ref;
   final SiegeBible bible;
   final ValueChanged<String> onGo;
@@ -924,7 +1374,9 @@ class _Passage extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
-    final verses = bible.verses(ref);
+    final verses = words == null
+        ? bible.verses(ref, most: most)
+        : const <(int, String)>[];
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       mainAxisSize: MainAxisSize.min,
@@ -941,6 +1393,7 @@ class _Passage extends StatelessWidget {
                 ),
                 TextSpan(text: '$text '),
               ],
+              if (words case final words?) TextSpan(text: words),
             ],
           ),
           style: theme.textTheme.bodyLarge?.copyWith(height: 1.6),
@@ -1358,6 +1811,42 @@ class _SiegeSettingsScreenState extends State<SiegeSettingsScreen> {
               ],
               onChanged: (v) => siege.saveSettings(length: v),
             ),
+            const SizedBox(height: 16),
+            DropdownButtonFormField<String>(
+              initialValue: siege.library,
+              isExpanded: true,
+              decoration: InputDecoration(
+                labelText: t('Books Siege may use'),
+                helperText: t(
+                  'The whole library adds old writings such as Enoch, Josephus and the early church. Siege says what kind of book each one is.',
+                ),
+                helperMaxLines: 4,
+              ),
+              items: [
+                DropdownMenuItem(value: 'bible', child: Text(t('The 66 books'))),
+                DropdownMenuItem(
+                  value: 'apocrypha',
+                  child: Text(t('The 66 books and the Apocrypha')),
+                ),
+                DropdownMenuItem(
+                  value: 'all',
+                  child: Text(t('The whole library, 232 books')),
+                ),
+              ],
+              onChanged: (v) => siege.saveSettings(library: v),
+            ),
+            const SizedBox(height: 16),
+            SwitchListTile(
+              contentPadding: EdgeInsets.zero,
+              value: siege.study,
+              onChanged: (v) => siege.saveSettings(study: v),
+              title: Text(t('Ask me again about what I studied')),
+              subtitle: Text(
+                t(
+                  'Some answers leave one question. It comes back the next day, then less and less often.',
+                ),
+              ),
+            ),
             if (siege.signedIn) ...[
               const SizedBox(height: 16),
               SwitchListTile(
@@ -1406,6 +1895,30 @@ class _SiegeSettingsScreenState extends State<SiegeSettingsScreen> {
                 ),
               ],
             ],
+            ListenableBuilder(
+              listenable: SiegeEngine.shared,
+              builder: (context, _) {
+                final engine = SiegeEngine.shared;
+                if (!engine.voiceKept && !engine.earsKept)
+                  return const SizedBox.shrink();
+                final mb =
+                    (engine.voiceKept ? voiceMb : 0) +
+                    (engine.earsKept ? earsMb : 0);
+                return ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  title: Text(
+                    fill(
+                      t('Siege’s voice and hearing are kept on this device ({mb} MB).'),
+                      {'mb': mb},
+                    ),
+                  ),
+                  trailing: TextButton(
+                    onPressed: engine.remove,
+                    child: Text(t('Remove')),
+                  ),
+                );
+              },
+            ),
             const SizedBox(height: 24),
             const OfflineSiegeCard(),
             const SizedBox(height: 16),

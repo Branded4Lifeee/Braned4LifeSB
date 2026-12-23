@@ -1,3 +1,5 @@
+import 'dart:typed_data';
+
 import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:b4l_study_bible/data/bible_repository.dart';
@@ -24,6 +26,16 @@ class FakeServer implements SiegeServer {
     calls.add('$method $path');
     if (path == '/status') return (status: 200, body: Map<String, dynamic>.from(status));
     return (status: 200, body: <String, dynamic>{});
+  }
+
+  /// What a studio call answers, by its path.
+  Map<String, ({int status, Map<String, dynamic> body})> made = {};
+
+  @override
+  Future<({int status, Map<String, dynamic> body})?> post(String path, {Object? json, Uint8List? bytes, String type = '', Map<String, String>? query, String? token}) async {
+    calls.add('POST $path');
+    if (json != null) sent.add(json);
+    return made[path];
   }
 
   @override
@@ -408,6 +420,9 @@ void main() {
 }
 
 class _Offline implements SiegeServer {
+  @override
+  Future<({int status, Map<String, dynamic> body})?> post(String path, {Object? json, Uint8List? bytes, String type = '', Map<String, String>? query, String? token}) async => null;
+
   @override
   Future<({int status, Map<String, dynamic> body})?> call(String method, String path, {String? token, Object? body}) async => null;
 

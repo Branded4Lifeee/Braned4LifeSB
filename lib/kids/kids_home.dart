@@ -23,6 +23,7 @@ class KidsHome extends StatefulWidget {
     required this.onStory,
     required this.onBook,
     this.onAsk,
+    this.onTalk,
     this.now,
   });
 
@@ -33,6 +34,9 @@ class KidsHome extends StatefulWidget {
 
   /// Asks Siege a question; null where Siege is not on.
   final ValueChanged<String>? onAsk;
+
+  /// Talks with Siege out loud; null where it cannot.
+  final VoidCallback? onTalk;
   final DateTime? now;
 
   @override
@@ -363,6 +367,21 @@ class _KidsHomeState extends State<KidsHome>
                             ),
                         ],
                       ),
+                      if (widget.onTalk case final talk?)
+                        Padding(
+                          padding: const EdgeInsets.only(top: 14),
+                          child: FilledButton.icon(
+                            style: FilledButton.styleFrom(
+                              backgroundColor: const Color(0xFFFFC83D),
+                              foregroundColor: const Color(0xFF3A2400),
+                              minimumSize: const Size.fromHeight(60),
+                              textStyle: body.copyWith(fontSize: 20),
+                            ),
+                            icon: const Icon(Icons.mic, size: 28),
+                            label: Text(t('Say it out loud')),
+                            onPressed: talk,
+                          ),
+                        ),
                     ],
                   ),
                 ),

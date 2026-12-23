@@ -330,6 +330,7 @@ class _ShellState extends State<Shell>
     Siege.current = siege;
     SiegeHooks.bible = widget.repository;
     SiegeHooks.go = _read;
+    SiegeHooks.quiet = _quiet;
     MomentHooks.speech = speech;
     MomentHooks.quiet = _quiet;
     MomentHooks.player = player;
@@ -422,6 +423,7 @@ class _ShellState extends State<Shell>
       Siege.current = null;
       SiegeHooks.bible = null;
       SiegeHooks.go = null;
+      SiegeHooks.quiet = null;
     }
     if (MomentHooks.speech == speech) {
       MomentHooks.speech = null;
@@ -935,6 +937,21 @@ class _ShellState extends State<Shell>
                                     ),
                                   );
                                   unawaited(siege.ask(question));
+                                }
+                              : null,
+                          // Siege's voice speaks English for now.
+                          onTalk: siege.on && Menus.code == 'en'
+                              ? () {
+                                  siege.newConversation();
+                                  unawaited(
+                                    openSiege(
+                                      context,
+                                      siege: siege,
+                                      repository: widget.repository,
+                                      onGo: _read,
+                                      talk: true,
+                                    ),
+                                  );
                                 }
                               : null,
                         )

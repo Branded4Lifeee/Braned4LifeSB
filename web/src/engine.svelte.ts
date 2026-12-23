@@ -84,4 +84,16 @@ const engine = {
   remove: () => Promise.all([removeVoice(), removeEars()]),
 };
 (window as unknown as { siege: typeof engine }).siege = engine;
+
+/** What this page is made of is kept, so it opens with no connection too. */
+async function keepPage() {
+  await navigator.serviceWorker.register('/StudyBible/siege-sw.js', { scope: '/StudyBible/siege-engine' });
+  await navigator.serviceWorker.ready;
+  const cache = await caches.open('siege-engine-1');
+  const here = location.href.split('#')[0];
+  if (!(await cache.match(here))) await cache.add(here);
+  // The parts fetched before the worker was minding the page.
+  for (const { name } of performance.getEntriesByType('resource')) if (name.includes('/StudyBible/assets/') && !(await cache.match(name, { ignoreVary: true }))) await cache.add(name);
+}
+void keepPage().catch(() => {});
 tell({ open: true });

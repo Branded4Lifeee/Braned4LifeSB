@@ -150,3 +150,14 @@ Server: `web/worker/siege/extras.ts` and `library.ts`. Page: `web/src/lib/siege/
 - **Listen to a sermon with me (B8)**: listening is done on the device (`sermon/ears.ts`, 78 MB once, from `GET /voice/ears-*`), because writing down forty minutes on the server would take about a fifth of everyone's free day. `stretch.ts` cuts at pauses; if the device is slower than the preacher, it catches up after. Words are saved as they come (`siegeSermon`), sent once for the notes (`POST /outline`), and the notes can be saved to Sermon notes. Measured on one processor thread: about 7 seconds of work for 30 seconds of speech.
 - **Kids ask out loud (J5)**: a big button on the kids' Today opens Talk; answers follow kids mode. In kids mode Siege hides the grown-up tools.
 - **Your map (B14)**: everything asked, as clusters that grow in the order they were asked. Made on the device from the conversations (`map/map.ts`): a question joins a cluster when they share key words or chapters, else it begins a new one.
+
+## Phase 9 in the app (2026-12-23)
+
+Every page of phase 9 is a Flutter page in `lib/siege/`, asking the same server: `siege_courses.dart`, `siege_weigh.dart`, `siege_spar.dart`, `siege_see.dart`, `siege_study.dart`, `siege_map.dart`, `siege_library.dart`, `siege_sermon.dart`, `siege_talk.dart`, with what they share in `studio_parts.dart`. `Siege.make`, `show` and `inAnother` (siege_service.dart) do the calls and throw a `StudioError`. Conversations keep the same shape as the website's (`refs`, `card`, `other`), so study cards and translations follow the account. Tests: `test/siege_more_test.dart`.
+
+- **The voice and the ears are the website's own**, so the app stays small and there is one voice to look after. `siege_engine.dart` opens `/StudyBible/siege-engine` (`web/siege-engine.html`, `web/src/engine.svelte.ts`) in a web view one dot in size, laid over the app because a page that is nowhere on the screen is put to sleep. Dart calls `window.siege.say(...)`, `ask()`, `listen()` and so on; the page answers through the `App` channel in JSON (listed at the top of engine.svelte.ts). **Change that page with care: installed apps use it.**
+- The voice's 93 MB and the ears' 78 MB are kept in the web view. `web/public/siege-sw.js` minds only that page and keeps its parts, so a sermon can be written down with no signal once the files are there.
+- The phone is asked for the microphone by the app, then the page may use it. Kotlin's `stayOn` (DeviceChannel.kt) keeps the screen on while talking or listening to a sermon.
+- Leaving Siege closes the engine and frees its memory, unless a sermon is being heard. If the voice cannot start, Siege stays silent: the phone's own voice is never used.
+- Talking shows only with English menus, as on the website.
+- Not tried on a real phone yet: speed of the voice and of sermon listening, and the microphone inside the web view.

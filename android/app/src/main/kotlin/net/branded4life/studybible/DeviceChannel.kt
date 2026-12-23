@@ -12,6 +12,7 @@ import android.net.Uri
 import android.os.Build
 import android.provider.Settings
 import android.telephony.TelephonyManager
+import android.view.WindowManager
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
 import java.io.ByteArrayOutputStream
@@ -37,6 +38,13 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
                 result.success(null)
             }
             "region" -> result.success(region())
+            // While Siege listens: a phone that sleeps stops hearing.
+            "stayOn" -> {
+                val on = WindowManager.LayoutParams.FLAG_KEEP_SCREEN_ON
+                if (call.arguments == true) activity.window.addFlags(on)
+                else activity.window.clearFlags(on)
+                result.success(null)
+            }
             "sharePicture" -> sharePicture(call.argument<String>("name"), result)
             "shareFile" -> shareFile(
                 call.argument<String>("name"),

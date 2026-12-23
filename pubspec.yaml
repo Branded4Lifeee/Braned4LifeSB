@@ -16,6 +16,7 @@ dependencies:
   sqlite3: ^3.9.2
   url_launcher: ^6.3.3
   webview_flutter: ^4.14.1
+  webview_flutter_android: ^4.14.1
   pdf: ^3.13.1
   pointycastle: ^4.0.0
   llamadart: ^0.30.0

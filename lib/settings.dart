@@ -212,6 +212,10 @@ class Settings extends ChangeNotifier {
   set siegeConversations(String value) =>
       _store.setString('siege.conversations', value);
 
+  /// The courses Siege planned (lib/siege/siege_courses.dart).
+  String get siegeCourses => _store.getString('siege.courses') ?? '';
+  set siegeCourses(String value) => _store.setString('siege.courses', value);
+
   String get siegeSettings => _store.getString('siege.settings') ?? '';
   set siegeSettings(String value) => _store.setString('siege.settings', value);
 

@@ -14,6 +14,7 @@ import 'package:flutter/foundation.dart';
 import '../i18n/i18n.dart';
 import '../settings.dart';
 import 'siege_brain.dart';
+import 'siege_study.dart';
 
 /// One thing said in a conversation.
 /// Up to three suggested questions from a Siege answer.
@@ -21,6 +22,46 @@ List<String> nextQuestions(Object? json) => [
   for (final q in json is List ? json : const [])
     if (q is String && q.trim().isNotEmpty) q.trim(),
 ].take(3).toList();
+
+/// The texts in a list, whatever else is in it.
+List<String> stringsOf(Object? json) => [
+  for (final x in json is List ? json : const [])
+    if (x is String) x,
+];
+
+/// An answer put into another language, with the words of the verses it quotes.
+class InAnother {
+  const InAnother(this.lang, this.text, this.verses);
+  final String lang;
+  final String text;
+  final Map<String, String> verses;
+
+  Map<String, Object?> toJson() => {
+    'lang': lang,
+    'text': text,
+    'verses': verses,
+  };
+
+  static InAnother? fromJson(Object? json) {
+    if (json is! Map || json['lang'] is! String || json['text'] is! String)
+      return null;
+    final verses = json['verses'];
+    return InAnother(json['lang'] as String, json['text'] as String, {
+      if (verses is Map)
+        for (final MapEntry(:key, :value) in verses.entries)
+          if (value is String) '$key': value,
+    });
+  }
+}
+
+/// Why something made by Siege's studio did not come.
+class StudioError implements Exception {
+  const StudioError(this.why, {this.crisis = false});
+  final SiegeError why;
+
+  /// The words sounded like someone in danger: the helplines are shown.
+  final bool crisis;
+}
 
 class Said {
   Said({
@@ -34,6 +75,9 @@ class Said {
     this.next = const [],
     this.lite = false,
     this.device = false,
+    this.refs = const [],
+    this.card,
+    this.other,
   }) : proposals = proposals ?? [];
 
   final String role;
@@ -59,6 +103,15 @@ class Said {
   /// Written on the phone by offline Siege, the optional download.
   final bool device;
 
+  /// The passages it uses.
+  final List<String> refs;
+
+  /// A question about this answer, asked again another day (siege_study.dart).
+  StudyCard? card;
+
+  /// The answer in a second language.
+  InAnother? other;
+
   bool get mine => role == 'user';
 
   Map<String, Object?> toJson() => {
@@ -73,6 +126,9 @@ class Said {
     if (next.isNotEmpty) 'next': next,
     if (lite) 'lite': true,
     if (device) 'device': true,
+    if (refs.isNotEmpty) 'refs': refs,
+    'card': ?card?.toJson(),
+    'other': ?other?.toJson(),
   };
 
   static Said? fromJson(Object? json) {
@@ -101,6 +157,9 @@ class Said {
       next: nextQuestions(json['next']),
       lite: json['lite'] == true,
       device: json['device'] == true,
+      refs: stringsOf(json['refs']),
+      card: StudyCard.fromJson(json['card']),
+      other: InAnother.fromJson(json['other']),
     );
   }
 }
@@ -219,6 +278,17 @@ abstract class SiegeServer {
     Object? body,
   });
 
+  /// A call that Siege may need up to two minutes for, or one that sends a
+  /// file: [json], or [bytes] of that [type]. Null when it failed.
+  Future<({int status, Map<String, dynamic> body})?> post(
+    String path, {
+    Object? json,
+    Uint8List? bytes,
+    String type = 'application/octet-stream',
+    Map<String, String>? query,
+    String? token,
+  });
+
   /// A call that answers as events; the first item is the status code.
   Stream<Object> events(String path, Object body, {String? token});
 }
@@ -271,6 +341,53 @@ class HttpSiegeServer implements SiegeServer {
         token,
         body,
       )).close().timeout(const Duration(seconds: 30));
+      final text = await response.transform(utf8.decoder).join();
+      Object? decoded;
+      try {
+        decoded = jsonDecode(text);
+      } on FormatException {
+        decoded = null;
+      }
+      return (
+        status: response.statusCode,
+        body: decoded is Map<String, dynamic> ? decoded : <String, dynamic>{},
+      );
+    } on Exception {
+      return null;
+    } finally {
+      client.close(force: true);
+    }
+  }
+
+  @override
+  Future<({int status, Map<String, dynamic> body})?> post(
+    String path, {
+    Object? json,
+    Uint8List? bytes,
+    String type = 'application/octet-stream',
+    Map<String, String>? query,
+    String? token,
+  }) async {
+    final client = HttpClient()
+      ..userAgent = 'Branded4Life'
+      ..connectionTimeout = const Duration(seconds: 10);
+    try {
+      final request = await _open(
+        client,
+        'POST',
+        path,
+        token,
+        json,
+        query: query,
+      );
+      if (bytes != null) {
+        request.headers.set('content-type', type);
+        request.contentLength = bytes.length;
+        request.add(bytes);
+      }
+      final response = await request.close().timeout(
+        const Duration(minutes: 2),
+      );
       final text = await response.transform(utf8.decoder).join();
       Object? decoded;
       try {
@@ -479,6 +596,15 @@ class Siege extends ChangeNotifier {
   String length = 'normal';
   bool memory = true;
 
+  /// The books Siege may use: 'bible', 'apocrypha' or 'all'.
+  String library = 'bible';
+
+  /// Some answers leave a question to ask again another day.
+  bool study = true;
+
+  /// The second language answers were last put into.
+  String? second;
+
   /// Signed in: what Siege remembers, once loaded.
   List<({String id, String text})>? memories;
 
@@ -508,6 +634,9 @@ class Siege extends ChangeNotifier {
         tradition = s['tradition'] is String ? s['tradition'] as String : null;
         length = s['length'] is String ? s['length'] as String : 'normal';
         memory = s['memory'] != false;
+        library = s['library'] is String ? s['library'] as String : 'bible';
+        study = s['study'] != false;
+        second = s['second'] is String ? s['second'] as String : null;
       }
     } on FormatException {
       // Defaults.
@@ -528,16 +657,18 @@ class Siege extends ChangeNotifier {
     bool clearTradition = false,
     String? length,
     bool? memory,
+    String? library,
+    bool? study,
+    String? second,
   }) {
     if (clearTradition) this.tradition = null;
     if (tradition != null) this.tradition = tradition;
     if (length != null) this.length = length;
     if (memory != null) this.memory = memory;
-    settings.siegeSettings = jsonEncode({
-      'tradition': this.tradition,
-      'length': this.length,
-      'memory': this.memory,
-    });
+    if (library != null) this.library = library;
+    if (study != null) this.study = study;
+    if (second != null) this.second = second;
+    settings.siegeSettings = jsonEncode({..._settingsJson, 'second': this.second});
     notifyListeners();
   }
 
@@ -545,6 +676,8 @@ class Siege extends ChangeNotifier {
     'tradition': tradition,
     'length': length,
     'memory': memory,
+    'library': library,
+    'study': study,
   };
 
   Future<void> loadStatus() async {
@@ -711,6 +844,11 @@ class Siege extends ChangeNotifier {
                     ?Proposal.fromJson(p),
                 ],
                 next: nextQuestions(e['next']),
+                refs: stringsOf(e['refs']),
+                card: StudyCard.fresh(
+                  e['card'],
+                  DateTime.now().millisecondsSinceEpoch,
+                ),
               ),
             );
             left = _allowance(e['left']) ?? left;
@@ -795,6 +933,84 @@ class Siege extends ChangeNotifier {
     if (c == null || last == null || !last.mine) return;
     c.said.removeLast();
     await ask(last.content);
+  }
+
+  // The studio: courses, arguing, weighing, pictures and sermons.
+
+  /// Asks for one thing made by Siege. Throws a [StudioError].
+  Future<Map<String, dynamic>> make(
+    String what,
+    Map<String, Object?> body,
+  ) async => _made(
+    await server.post(
+      '/$what',
+      json: {...body, 'lang': Menus.code},
+      token: _token,
+    ),
+  );
+
+  /// Sends a picture or a sound. Throws a [StudioError].
+  Future<Map<String, dynamic>> show(
+    String what,
+    Uint8List bytes,
+    String type,
+  ) async => _made(
+    await server.post(
+      '/$what',
+      bytes: bytes,
+      type: type,
+      query: {'lang': Menus.code},
+      token: _token,
+    ),
+  );
+
+  Map<String, dynamic> _made(
+    ({int status, Map<String, dynamic> body})? answer,
+  ) {
+    if (answer == null) throw const StudioError(SiegeError.offline);
+    final b = answer.body;
+    if (_allowance(b['left']) case final now?) {
+      left = now;
+      notifyListeners();
+    }
+    if (answer.status == 200) return b;
+    throw StudioError(switch (b['error']) {
+      'limit' => SiegeError.limit,
+      'resting' => SiegeError.resting,
+      'empty' => SiegeError.empty,
+      _ => SiegeError.server,
+    }, crisis: b['error'] == 'crisis');
+  }
+
+  /// Puts an answer into another language, and keeps it with the answer.
+  /// Throws a [StudioError].
+  Future<void> inAnother(Said said, String to) async {
+    final d = _made(
+      await server.post(
+        '/translate',
+        json: {'text': said.content, 'to': to},
+        token: _token,
+      ),
+    );
+    said.other = InAnother.fromJson(d);
+    if (said.other == null) throw const StudioError(SiegeError.server);
+    _changed(said);
+  }
+
+  /// A question from an earlier answer was asked again.
+  void markCard(Said said, bool knew) {
+    said.card = said.card?.marked(knew, DateTime.now().millisecondsSinceEpoch);
+    _changed(said);
+  }
+
+  /// Something kept with [said] changed. Its conversation is a moment newer,
+  /// so other devices take it, but keeps its place in the list.
+  void _changed(Said said) {
+    final c = conversations.where((c) => c.said.contains(said)).firstOrNull;
+    if (c != null) c.at++;
+    _keep();
+    if (c != null) _push(c);
+    notifyListeners();
   }
 
   void _push(Conversation c) {
