@@ -133,14 +133,39 @@ interface Account {
 }
 let google: { token: string; until: number } | null = null;
 
-export const firebase = (env: PushEnv): Account | null => {
+/** The service account key, read the forgiving way: pasted on a phone it can
+ * come with real line breaks inside the private key, with quotes around it,
+ * or as base64. */
+function readAccount(raw: string): { account: Account | null; why: string } {
+  const text = raw.trim();
+  if (!text) return { account: null, why: 'not set' };
+  // Real line breaks are only allowed between the fields, not inside the key.
+  const keyLines = text.replace(/("private_key"\s*:\s*")([^"]*)"/, (_, start: string, key: string) => `${start}${key.replace(/\r?\n/g, '\\n')}"`);
+  const tries = [text, keyLines, text.replace(/^['"]|['"]$/g, '')];
   try {
-    const a = JSON.parse(env.FIREBASE_SERVICE_ACCOUNT ?? '') as Account;
-    return a.project_id && a.client_email && a.private_key ? a : null;
+    tries.push(atob(text.replace(/\s/g, '')));
   } catch {
-    return null;
+    /* Not base64. */
   }
-};
+  for (const t of tries) {
+    let got: unknown;
+    try {
+      got = JSON.parse(t);
+      if (typeof got === 'string') got = JSON.parse(got);
+    } catch {
+      continue;
+    }
+    if (!got || typeof got !== 'object') continue;
+    const a = got as Partial<Account> & { project_info?: unknown; type?: string };
+    if (a.project_info) return { account: null, why: 'it is google-services.json, not the service account key' };
+    if (a.project_id && a.client_email && a.private_key) return { account: a as Account, why: '' };
+    return { account: null, why: `it is missing ${['project_id', 'client_email', 'private_key'].filter((k) => !a[k as keyof Account]).join(', ')}` };
+  }
+  return { account: null, why: 'it is not JSON' };
+}
+
+export const firebase = (env: PushEnv): Account | null => readAccount(env.FIREBASE_SERVICE_ACCOUNT ?? '').account;
+export const firebaseProblem = (env: PushEnv): string => readAccount(env.FIREBASE_SERVICE_ACCOUNT ?? '').why;
 
 async function googleToken(a: Account, now: number): Promise<string> {
   if (google && google.until > now) return google.token;
@@ -261,7 +286,7 @@ export async function pushApi(request: Request, rest: string, env: PushEnv, now 
         try {
           if (d.kind === 'web') return { kind: d.kind, answer: (await sendWeb(db, d, note, now)) ? 'sent' : 'gone' };
           const a = firebase(env);
-          if (!a) return { kind: d.kind, answer: 'no-firebase' };
+          if (!a) return { kind: d.kind, answer: `the server's Firebase key cannot be used: ${firebaseProblem(env)}` };
           const r = await fetch(`https://fcm.googleapis.com/v1/projects/${a.project_id}/messages:send`, {
             method: 'POST',
             headers: { authorization: `Bearer ${await googleToken(a, now)}`, 'content-type': 'application/json' },
