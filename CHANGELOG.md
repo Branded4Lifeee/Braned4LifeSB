@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.15.0 (2026-12-23)
+- Smaller updates: from the next one on, the app downloads the file made for your kind of phone, about 147 MB on most phones instead of 183.
+- The release page and the website now have a file for newer phones (64-bit), one for older phones (32-bit), and one that works on any phone.
 ## 1.14.0 (2026-12-23)
 - Calls connect more reliably, also on mobile data, and no longer crash when a Bluetooth headset is paired.
 - A call now rings like a phone call, even with the app closed and the screen locked, with Answer and Decline. Turn on Notifications in Messages for it.

@@ -21,7 +21,7 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
-**One download for each kind of phone (built 2026-12-23, owner asked: "split the release to be download based on arch and universal and the updates come based on if its that arch"):** each release now carries `branded-4-life.apk` (universal), `branded-4-life-arm64-v8a.apk` and `branded-4-life-armeabi-v7a.apk`. How it works is in notes/ANDROID_BUILD.md, "Three APKs". Starts with the next release, which needs the owner's OK; until then the website's new links give the universal file. With that release, also put the three files and their sizes under "Install" in README.md.
+**One download for each kind of phone (built 2026-12-23, owner asked: "split the release to be download based on arch and universal and the updates come based on if its that arch"):** each release now carries `branded-4-life.apk` (universal), `branded-4-life-arm64-v8a.apk` and `branded-4-life-armeabi-v7a.apk`. How it works is in notes/ANDROID_BUILD.md, "Three APKs". Released as 1.15.0, build 66, owner approved 2026-12-23. Not yet tried on a real phone: installing the 64-bit file over the universal one.
 
 **Siege full unlock (built 2026-12-23, owner asked):** a third level with no daily limit for the owner and accounts the owner picks on the admin page; see "Full unlock" in notes/SIEGE.md. The app shows "No daily limit" from the next release; until then it says 999 questions left.
 
