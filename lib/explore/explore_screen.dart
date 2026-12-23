@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../account/account_service.dart';
 import '../data/bible_repository.dart';
 import '../data/user_data.dart';
 import '../games/games_page.dart';
@@ -52,7 +53,7 @@ final exploreRooms = [
   ExploreRoom(
     'games',
     msg('Games'),
-    msg('Quests, escape rooms, puzzles and 3D'),
+    msg('Run the Red Sea, sail the ark, bring down Jericho'),
     52,
     null,
     true,
@@ -142,6 +143,7 @@ class ExploreScreen extends StatelessWidget {
     required this.verse,
     this.storyBook,
     this.onUrgent,
+    this.account,
   });
 
   final BibleRepository repository;
@@ -153,11 +155,13 @@ class ExploreScreen extends StatelessWidget {
   final Passage Function() verse;
   final Widget Function(StoryBook book, Stories stories)? storyBook;
   final VoidCallback? onUrgent;
+  final Account? account;
 
   /// Opens a page that may return a passage to read.
   Future<void> _open(BuildContext context, WidgetBuilder page) async {
-    final picked = await Navigator.of(context)
-        .push<Passage>(MaterialPageRoute(builder: page));
+    final picked = await Navigator.of(
+      context,
+    ).push<Passage>(MaterialPageRoute(builder: page));
     if (picked != null && context.mounted) onGo(picked);
   }
 
@@ -166,7 +170,11 @@ class ExploreScreen extends StatelessWidget {
     final bands = room.bands;
     if (room.key == 'stories') return _stories(page);
     if (room.key == 'games') {
-      return GamesPage(settings: settings, userData: userData);
+      return GamesPage(
+        settings: settings,
+        userData: userData,
+        account: account,
+      );
     }
     if (momentRooms[room.key] case final groups?) {
       return _moments(page, room, groups);

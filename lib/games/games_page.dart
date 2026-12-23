@@ -11,11 +11,14 @@ import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
 import 'package:webview_flutter/webview_flutter.dart';
 
+import '../account/account_screen.dart';
+import '../account/account_service.dart';
 import '../data/bible_repository.dart';
 import '../data/user_data.dart';
 import '../device/device.dart';
 import '../i18n/i18n.dart';
 import '../moments/stage.dart';
+import '../page/look.dart';
 import '../settings.dart';
 
 /// The page the games run in.
@@ -65,11 +68,15 @@ class GamesPage extends StatefulWidget {
     super.key,
     required this.settings,
     required this.userData,
+    this.account,
     this.open = _PhoneWindow.new,
   });
 
   final Settings settings;
   final UserData userData;
+
+  /// Keeps the coins, when there is one.
+  final Account? account;
   final GamesWindow Function(void Function(String message) heard) open;
 
   @override
@@ -153,6 +160,11 @@ class _GamesPageState extends State<GamesPage> {
       'prayed': prayed,
       'learned': learned,
       'calm': MediaQuery.disableAnimationsOf(context),
+      'look':
+          widget.settings.appearance == Appearance.mine &&
+              widget.settings.own != null
+          ? lookCode(widget.settings.own!)
+          : null,
       'key': null,
     };
     unawaited(_run('window.b4lStart(${jsonEncode(from)});1'));
@@ -196,11 +208,42 @@ class _GamesPageState extends State<GamesPage> {
           DeviceScope.of(context)?.share(all) ??
               Clipboard.setData(ClipboardData(text: all)),
         );
+      case ('api', final Map<String, Object?> asked):
+        unawaited(_api(asked));
+      case ('signIn', _):
+        final account = widget.account;
+        if (account == null) return;
+        unawaited(
+          Navigator.of(context).push(
+            MaterialPageRoute<void>(
+              builder: (_) => AccountScreen(account: account),
+            ),
+          ),
+        );
+      case ('wear', final String code):
+        final look = lookOf(code);
+        if (look != null) widget.settings.wear(look);
+      case ('wear', null):
+        widget.settings.appearance = Appearance.dark;
       case ('buzz', final int ms):
         unawaited(
           ms > 60 ? HapticFeedback.heavyImpact() : HapticFeedback.lightImpact(),
         );
     }
+  }
+
+  /// Asks the server for the games, as whoever is signed in.
+  Future<void> _api(Map<String, Object?> asked) async {
+    final {'id': id, 'method': method, 'path': path, 'body': body} = asked;
+    if (id is! int || method is! String || path is! String) return;
+    final reply = await widget.account?.coins(
+      method,
+      path,
+      body is String ? jsonDecode(body) : null,
+    );
+    if (!mounted) return;
+    final data = jsonEncode(reply?.body);
+    await _run('window.b4lApi($id,${reply?.status ?? 401},$data);1');
   }
 
   Future<void> _say(String text, String lang, double rate) async {

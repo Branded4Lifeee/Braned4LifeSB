@@ -8,12 +8,13 @@ import lists from 'virtual:game-words';
 declare global {
   interface Window {
     B4L: { postMessage(text: string): void };
-    b4lStart(from: { lang: string; state: string | null; read: Record<string, number>; prayed: boolean; learned: boolean; calm: boolean; key: string | null }): void;
+    b4lStart(from: { lang: string; state: string | null; read: Record<string, number>; prayed: boolean; learned: boolean; calm: boolean; look: string | null; key: string | null }): void;
     b4lBack(): boolean;
     b4lSaid(): void;
     b4lSound(name: string, mp3: string): void;
     b4lStill(on: boolean): void;
     b4lEnd(): void;
+    b4lApi(id: number, status: number, data: unknown): void;
   }
 }
 const tell = (what: string, value: unknown = null) => window.B4L?.postMessage(JSON.stringify({ what, value }));
@@ -21,6 +22,9 @@ let games: Mounted | null = null;
 let said: (() => void) | null = null;
 /** Recordings asked of the app: a page in a file may not read other files. */
 const waiting = new Map<string, (mp3: ArrayBuffer) => void>();
+/** Questions to the site's server, which the app asks with its account. */
+const asked = new Map<number, (r: { status: number; data: unknown }) => void>();
+let asks = 0;
 
 window.b4lStart = (from) => {
   if (games) return;
@@ -49,6 +53,12 @@ window.b4lStart = (from) => {
     hush: () => tell('hush'),
     share: async (text) => (tell('share', text), false),
     buzz: (ms) => tell('buzz', ms),
+    api: (method, path, body) => new Promise((give) => {
+      asked.set(++asks, give);
+      tell('api', { id: asks, method, path, body: body === undefined ? null : JSON.stringify(body) });
+    }),
+    signIn: () => tell('signIn'),
+    wear: (code) => tell('wear', code),
   };
   document.documentElement.lang = from.lang;
   games = mountGames(document.body, host, from.key);
@@ -61,6 +71,10 @@ window.b4lSaid = () => {
 window.b4lSound = (name, mp3) => {
   waiting.get(name)?.(Uint8Array.from(atob(mp3), (x) => x.charCodeAt(0)).buffer);
   waiting.delete(name);
+};
+window.b4lApi = (id, status, data) => {
+  asked.get(id)?.({ status, data });
+  asked.delete(id);
 };
 window.b4lStill = still;
 window.b4lEnd = silence;

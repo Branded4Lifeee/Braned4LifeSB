@@ -1,7 +1,8 @@
 // What is won, shared by every game: light (the points), cards, building
 // materials, armor, scrolls and each game's best. Kept as one piece of text.
-import { BANK, readKey, today } from './bank';
+import { BANK, readKey } from './bank';
 import { host } from './host';
+import type { Purse, Run } from './run/rules';
 
 export interface State {
   v: 1;
@@ -24,15 +25,26 @@ export interface State {
   course: number;
   daily: { day: number; tries: string[]; won: boolean } | null;
   streak: number;
+  /** The runner's purse, and runs the account has not counted yet (run/purse.ts). */
+  purse?: Purse;
+  runs: Run[];
+  /** Other things that brought coins, not counted by the account yet. */
+  made: { what: string; key: string; day: number }[];
+  /** Chapters read up to this moment have brought their coins (run/coins.ts). */
+  gathered?: number;
+  /** The code of the look made from the reader's own picture, while a bought one is worn. */
+  ownLook?: string;
+  /** Stars in each chapter of the ark. */
+  ark: Record<string, number>;
   muted: boolean;
 }
-const NEW: State = { v: 1, light: 0, best: {}, plays: {}, cards: {}, scrolls: {}, armor: {}, won: { stone: 0, cedar: 0, gold: 0 }, built: 0, quest: {}, roads: {}, rooms: {}, camp: 0, campDay: 0, course: 0, daily: null, streak: 0, muted: false };
+const NEW: State = { v: 1, light: 0, best: {}, plays: {}, cards: {}, scrolls: {}, armor: {}, won: { stone: 0, cedar: 0, gold: 0 }, built: 0, quest: {}, roads: {}, rooms: {}, camp: 0, campDay: 0, course: 0, daily: null, streak: 0, runs: [], made: [], ark: {}, muted: false };
 
 export let state: State = structuredClone(NEW);
 export function readState(text: string | null): State {
   try {
     const got = JSON.parse(text ?? '{}');
-    return got && typeof got === 'object' ? { ...structuredClone(NEW), ...got, won: { ...NEW.won, ...got.won } } : structuredClone(NEW);
+    return got && typeof got === 'object' ? { ...structuredClone(NEW), ...got, won: { ...NEW.won, ...got.won }, runs: Array.isArray(got.runs) ? got.runs : [], made: Array.isArray(got.made) ? got.made : [] } : structuredClone(NEW);
   } catch {
     return structuredClone(NEW);
   }
@@ -85,7 +97,3 @@ export const wasRead = (ref: string) => readKey(ref) in host.read;
 export const bookRead = (id: number) => Object.keys(host.read).some((k) => k.startsWith(`${id}.`));
 /** Cards whose chapter has been read and that have not been opened yet. */
 export const sealed = () => BANK.cards.filter((c) => wasRead(c[2]) && !(c[1] in state.cards));
-
-export const ARMOR = ['belt', 'plate', 'shoes', 'shield', 'helmet', 'sword'] as const;
-/** A piece stays on for a week. */
-export const worn = (piece: string) => today() - (state.armor[piece] ?? -99) < 7;

@@ -36,7 +36,7 @@ export const PAGES: Page[] = [
   { view: 'journal', title: msg('Prayer journal'), part: 'bible', also: 'pray requests answered' },
   { view: 'radio', title: msg('Christian radio'), part: 'bible', also: 'music worship stations' },
   { view: 'explore', title: msg('Explore'), part: 'study', also: 'browse discover' },
-  { view: 'games', title: msg('Games'), part: 'study', also: 'play quiz quest escape room puzzle daily cards temple trivia fun' },
+  { view: 'games', title: msg('Games'), part: 'study', also: 'play run red sea ark noah jericho david sling goliath escape room puzzle daily cards temple coins shop themes looks fun' },
   { view: 'study', title: msg('Study'), part: 'study' },
   { view: 'search', title: msg('Search'), part: 'study', also: 'find words' },
   { view: 'guides', title: msg('Book guides'), part: 'study', also: 'introduction author' },

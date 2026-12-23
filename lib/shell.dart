@@ -943,6 +943,7 @@ class _ShellState extends State<Shell>
                   verse: () => reader.currentState!.focus,
                   storyBook: _storyBook,
                   onUrgent: _endTour,
+                  account: widget.account,
                 ),
               ),
               when(

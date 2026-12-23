@@ -78,6 +78,16 @@ void main() {
     window.tell('save', '{"v":1}');
     expect(settings.games, '{"v":1}');
 
+    // Nobody is signed in, so there is no purse to ask for.
+    window.tell('api', {
+      'id': 1,
+      'method': 'GET',
+      'path': '/coins',
+      'body': null,
+    });
+    await tester.pump();
+    expect(window.ran.last, 'window.b4lApi(1,401,null);1');
+
     // Back steps out of a game first.
     await tester.binding.handlePopRoute();
     await tester.pumpAndSettle();

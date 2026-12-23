@@ -27,6 +27,14 @@ export interface Host {
   hush(): void;
   share(text: string): Promise<boolean>;
   buzz(ms: number): void;
+  /** Asks the site's server, as the account signed in here (worker/coins.ts). */
+  api(method: 'GET' | 'POST', path: string, body?: unknown): Promise<{ status: number; data: unknown }>;
+  /** Opens the page where one signs in or up. */
+  signIn(): void;
+  /** The code of the look worn, when it is made from a picture or bought; null for the app's own looks. */
+  look: string | null;
+  /** Wears the look of a code; null for the dark one. */
+  wear(code: string | null): void;
   calm: boolean;
 }
 

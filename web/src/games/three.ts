@@ -1,5 +1,6 @@
 // What the two 3D places share: the picture, the light, and what a tap hits.
 import * as THREE from 'three';
+import { mergeGeometries } from 'three/addons/utils/BufferGeometryUtils.js';
 import { h, type Arena } from './kit';
 
 export { THREE };
@@ -108,6 +109,51 @@ export function surface(kind: 'rock' | 'block' | 'cedar' | 'skin', base: string,
   map.repeat.set(repeat, repeat);
   map.colorSpace = THREE.SRGBColorSpace;
   return new THREE.MeshStandardMaterial({ map, bumpMap: map, bumpScale: 1.6, roughness: kind === 'skin' ? 0.45 : 0.92 });
+}
+type P3 = [number, number, number];
+/** A plain rough color. */
+export const mat = (color: number, more: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.95, ...more });
+export function put(g: THREE.BufferGeometry, m: THREE.Material, x = 0, y = 0, z = 0) {
+  const o = new THREE.Mesh(g, m);
+  o.position.set(x, y, z);
+  o.castShadow = true;
+  return o;
+}
+export function limb(r: number, m: THREE.Material, from: P3, to: P3) {
+  const [a, b] = [new THREE.Vector3(...from), new THREE.Vector3(...to)];
+  const o = put(new THREE.CapsuleGeometry(r, a.distanceTo(b), 4, 10), m);
+  o.position.copy(a).add(b).multiplyScalar(0.5);
+  o.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.sub(a).normalize());
+  return o;
+}
+export const turned = (points: [number, number][], m: THREE.Material) => put(new THREE.LatheGeometry(points.map(([x, y]) => new THREE.Vector2(x, y)), 22), m);
+/** A part that swings from its top. */
+export function hinge(x: number, y: number, z: number, ...kids: THREE.Object3D[]) {
+  const g = new THREE.Group();
+  g.position.set(x, y, z);
+  g.add(...kids);
+  return g;
+}
+/** Many small parts as one mesh, each keeping its color, so a crowded place stays quick to draw. */
+export function melt(o: THREE.Object3D, m: THREE.Material): THREE.Mesh {
+  o.updateMatrixWorld(true);
+  const parts: THREE.BufferGeometry[] = [];
+  o.traverse((x) => {
+    const p = x as THREE.Mesh;
+    if (!p.isMesh) return;
+    const g = p.geometry.index ? p.geometry.toNonIndexed() : p.geometry.clone();
+    g.applyMatrix4(p.matrixWorld);
+    const { color } = p.material as THREE.MeshStandardMaterial;
+    const n = g.getAttribute('position').count;
+    const c = new Float32Array(n * 3);
+    for (let i = 0; i < n; i++) color.toArray(c, i * 3);
+    g.setAttribute('color', new THREE.BufferAttribute(c, 3));
+    g.deleteAttribute('uv');
+    parts.push(g);
+  });
+  const all = new THREE.Mesh(mergeGeometries(parts), m);
+  all.castShadow = true;
+  return all;
 }
 export const ease = (p: number) => 1 - (1 - p) ** 3;
 /** Runs [f] from 0 to 1 over some seconds. */

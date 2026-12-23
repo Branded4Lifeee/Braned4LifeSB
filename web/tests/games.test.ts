@@ -4,7 +4,12 @@ import { readFileSync } from 'node:fs';
 // @ts-expect-error A plain script, without types.
 import { OUT, stamp } from '../scripts/games.mjs';
 import { GAME_LIST } from '../src/games/hub';
-import bank from '../src/games/bank.json';
+import { setHost, type Host } from '../src/games/host';
+import { gather } from '../src/games/run/coins';
+import { codeOf, LOOKS } from '../src/games/run/looks';
+import { SHOP } from '../src/games/run/rules';
+import { loadState } from '../src/games/state';
+import { lookOf } from '../src/lib/page/look';
 
 describe('the games', () => {
   it('the app has the newest build (else: npm run games)', () => {
@@ -16,10 +21,20 @@ describe('the games', () => {
   });
   it('each game has its own key', () => {
     expect(new Set(GAME_LIST.map((g) => g.key)).size).toBe(GAME_LIST.length);
-    expect(GAME_LIST.length).toBe(24);
+    expect(GAME_LIST.length).toBe(13);
   });
-  it('every book of the quest has verses and questions', () => {
-    expect(bank.books.length).toBe(66);
-    for (const [, code] of bank.books as [number, string, string][]) expect((bank.verses as unknown as Record<string, unknown[]>)[code]?.length, code).toBeGreaterThan(0);
+  it('every look for sale has a price, and a code the reader understands', () => {
+    for (const [key, l] of Object.entries(LOOKS)) {
+      expect(SHOP[key]?.kind, key).toBe('look');
+      expect(lookOf(codeOf(key))?.dark, key).toBe(l.recipe.dark);
+    }
+    expect(Object.values(SHOP).filter((x) => x.kind === 'look').length).toBe(Object.keys(LOOKS).length);
+  });
+  it('chapters read bring coins once', () => {
+    const read = { '1.1': Date.now() - 1000, '1.2': Date.now() - 500, '40.1': Date.now() - 90 * 864e5 };
+    setHost({ read, state: null, save: () => {}, api: async () => ({ status: 0, data: null }) } as unknown as Host);
+    loadState();
+    expect(gather()).toBeGreaterThanOrEqual(20);
+    expect(gather()).toBe(0);
   });
 });

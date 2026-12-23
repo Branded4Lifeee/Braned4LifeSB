@@ -22,7 +22,7 @@
 
   const ROOMS: Room[] = [
     { key: 'books', title: msg('Every book'), under: msg('All 232, by tradition and age'), art: '063', wide: true, view: 'library' },
-    { key: 'games', title: msg('Games'), under: msg('Quests, escape rooms, puzzles and 3D'), art: '052', wide: true, view: 'games' },
+    { key: 'games', title: msg('Games'), under: msg('Run the Red Sea, sail the ark, bring down Jericho'), art: '052', wide: true, view: 'games' },
     { key: 'stories', title: msg('Stories'), under: msg('Seven picture books'), art: '057', view: 'stories' },
     {
       key: 'study',

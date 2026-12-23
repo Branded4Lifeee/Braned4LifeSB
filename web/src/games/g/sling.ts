@@ -3,33 +3,12 @@
 // Saul about, then Goliath, who throws back.
 import { host, msg, t } from '../host';
 import { flyIn, goRead, h, pill, wait, type Arena } from '../kit';
+import { coin } from '../run/camp';
+import { earned } from '../run/purse';
 import { bed, play, sfx } from '../sound';
-import { over, stage3, surface, THREE } from '../three';
+import { hinge, limb, mat, over, put, stage3, surface, THREE, turned } from '../three';
 
 type O = THREE.Object3D;
-type P3 = [number, number, number];
-const mat = (color: number, more: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({ color, roughness: 0.95, ...more });
-function put(g: THREE.BufferGeometry, m: THREE.Material, x = 0, y = 0, z = 0) {
-  const o = new THREE.Mesh(g, m);
-  o.position.set(x, y, z);
-  o.castShadow = true;
-  return o;
-}
-function limb(r: number, m: THREE.Material, from: P3, to: P3) {
-  const [a, b] = [new THREE.Vector3(...from), new THREE.Vector3(...to)];
-  const o = put(new THREE.CapsuleGeometry(r, a.distanceTo(b), 4, 10), m);
-  o.position.copy(a).add(b).multiplyScalar(0.5);
-  o.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), b.sub(a).normalize());
-  return o;
-}
-const turned = (points: [number, number][], m: THREE.Material) => put(new THREE.LatheGeometry(points.map(([x, y]) => new THREE.Vector2(x, y)), 22), m);
-/** A part that swings from its top. */
-function hinge(x: number, y: number, z: number, ...kids: O[]) {
-  const g = new THREE.Group();
-  g.position.set(x, y, z);
-  g.add(...kids);
-  return g;
-}
 
 interface Beast {
   o: THREE.Group;
@@ -714,7 +693,8 @@ export function sling(a: Arena) {
     a.root.classList.remove('film');
     a.picture(31);
     scene.visible = false;
-    a.finish({ score: a.score, share: Math.min(1, 0.45 + health * 0.12 + left * 0.08), line: t('The giant is down'), tell: t('I brought Goliath down with {n} stones left. Can you?', { n: left }), extra: [h('blockquote', {}, t('“The battle is the LORD’s.”')), goRead('1SA 17', t('Read {place}', { place: '1 Samuel 17' }))] });
+    const coins = earned('game', 'sling');
+    a.finish({ score: a.score, share: Math.min(1, 0.45 + health * 0.12 + left * 0.08), line: t('The giant is down'), tell: t('I brought Goliath down with {n} stones left. Can you?', { n: left }), extra: [coins > 0 && coin(`+${coins}`), h('blockquote', {}, t('“The battle is the LORD’s.”')), goRead('1SA 17', t('Read {place}', { place: '1 Samuel 17' }))] });
   };
   void beasts();
 }

@@ -227,6 +227,8 @@ out['map'] = {k: [t for t in map(thin, lands[k]) if t and len(t) > 7] for k in (
 if BAD:
     print('\n'.join(BAD))
     raise SystemExit(f'{len(BAD)} mistakes; nothing written')
+# The rest was for the quizzes, which are gone.
+out = {k: out[k] for k in ('books', 'verses', 'art', 'cards', 'temple', 'rooms', 'sayings', 'heard', 'puzzles')}
 with open(OUT, 'w', encoding='utf-8') as f:
     json.dump(out, f, ensure_ascii=False, separators=(',', ':'))
 print({k: len(v) for k, v in out.items()}, os.path.getsize(OUT))

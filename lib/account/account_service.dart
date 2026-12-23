@@ -102,7 +102,11 @@ class HttpAccountServer implements AccountServer {
     try {
       final request = await client.openUrl(
         method,
-        Uri.https(host, '/StudyBible/api/account$path'),
+        // "/coins" and the like are the account's too, beside its own pages.
+        Uri.parse(
+          'https://$host/StudyBible/api'
+          '${path.startsWith('/../') ? path.substring(3) : '/account$path'}',
+        ),
       );
       request.headers
         ..set('x-b4l', '1')
@@ -314,6 +318,26 @@ class Account extends ChangeNotifier {
       );
     }
     return reply.body;
+  }
+
+  /// Asks for the account's coins, for the games (worker/coins.ts). Answers
+  /// 401 when nobody is signed in, and 0 without a connection.
+  Future<AccountReply> coins(String method, String path, Object? body) async {
+    const none = <String, dynamic>{};
+    if (!RegExp(r'^/coins(/[a-z]+)?(\?zone=-?\d+)?$').hasMatch(path)) {
+      return (status: 404, body: none);
+    }
+    if (settings.accountToken.isEmpty) return (status: 401, body: none);
+    try {
+      return await server.call(
+        method,
+        '/..$path',
+        token: settings.accountToken,
+        body: body,
+      );
+    } on Object {
+      return (status: 0, body: none);
+    }
   }
 
   void _signedIn(Map<String, dynamic> body) {

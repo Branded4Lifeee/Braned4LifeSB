@@ -94,6 +94,17 @@ export const sfx = {
     tone(f * 1.5, 0.05, 0.6, 0.16);
     tone(f * 2, 0.1, 0.8, 0.1);
   },
+  /** Small and bright, climbing as they are picked up in a row. */
+  coin(n = 1) {
+    const f = SCALE[4 + (n % 5)] * 2;
+    tone(f, 0, 0.12, 0.1, 'triangle');
+    tone(f * 1.5, 0.04, 0.16, 0.07);
+  },
+  /** One blast of a ram's horn. */
+  horn() {
+    tone(196, 0, 0.5, 0.3, 'sawtooth', 220);
+    tone(294, 0.03, 0.5, 0.16, 'sawtooth', 330);
+  },
   bad() {
     tone(165, 0, 0.22, 0.4, 'triangle', 110);
     tone(110, 0.12, 0.4, 0.4, 'triangle', 82);

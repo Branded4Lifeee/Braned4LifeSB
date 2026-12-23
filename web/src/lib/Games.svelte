@@ -2,7 +2,8 @@
   // The games (src/games), over the whole screen. The app shows the same ones.
   import { onMount, untrack } from 'svelte';
   import { mountGames, type Mounted } from '../games/hub';
-  import type { Place } from './settings.svelte';
+  import { settings, type Place } from './settings.svelte';
+  import { lookCode, lookOf } from './page/look';
   import type { Prayer } from './user/store';
   import { chaptersRead, getValue, memories, MEMORY_GAPS, setValue } from './user/store';
   import { dayNumber } from './user/backup';
@@ -11,7 +12,7 @@
   import { calm } from './motion';
   import { hush, say } from './speech';
 
-  let { game, go, close, went }: { game: string | null; go: (p: Place) => void; close: () => void; went: (key: string | null) => void } = $props();
+  let { game, go, close, went, signIn }: { signIn: () => void; game: string | null; go: (p: Place) => void; close: () => void; went: (key: string | null) => void } = $props();
   const WEEK = 7;
   let box: HTMLElement;
   let games: Mounted | null = null;
@@ -58,6 +59,17 @@
           },
           buzz: (ms) => void navigator.vibrate?.(ms),
           calm: calm(),
+          async api(method, path, body) {
+            const r = await fetch(at(`api${path}`), { method, credentials: 'same-origin', headers: { 'x-b4l': '1', ...(body === undefined ? {} : { 'content-type': 'application/json' }) }, body: body === undefined ? undefined : JSON.stringify(body) });
+            return { status: r.status, data: await r.json().catch(() => null) };
+          },
+          signIn,
+          look: settings.theme === 'mine' && settings.own ? lookCode(settings.own) : null,
+          wear(code) {
+            const look = code ? lookOf(code) : null;
+            if (look) settings.own = look;
+            settings.theme = look ? 'mine' : 'dark';
+          },
         },
         game,
       );

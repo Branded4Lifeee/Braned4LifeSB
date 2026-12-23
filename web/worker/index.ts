@@ -18,6 +18,7 @@ import { pushApi, sendQueued } from './push';
 import { liveApi, daily, noon } from './things';
 import { roomsApi } from './rooms';
 import { publicStudies } from './public';
+import { coinsApi } from './coins';
 
 export { Room } from './room';
 export { LiveRoom } from './liveroom';
@@ -147,6 +148,7 @@ export default {
     if (path === `${APP}api/push` || path.startsWith(`${APP}api/push/`)) return pushApi(request, path.slice(`${APP}api/push`.length), env as never);
     if (path === `${APP}api/rooms` || path.startsWith(`${APP}api/rooms/`)) return roomsApi(request, path.slice(`${APP}api/rooms`.length), env as never, (p) => ctx.waitUntil(p));
     if (path.startsWith(`${APP}api/live/`)) return liveApi(request, path.slice(`${APP}api/live`.length), env as never, (p) => ctx.waitUntil(p));
+    if (path === `${APP}api/coins` || path.startsWith(`${APP}api/coins/`)) return coinsApi(request, path.slice(`${APP}api/coins`.length), env as never);
     if (path === `${APP}api/account` || path.startsWith(`${APP}api/account/`)) return account(request, path.slice(`${APP}api/account`.length), env);
     if (path === `${APP}api/shares` && request.method === 'POST' && (await tooMany(env, 'share', request))) return TOO_MANY();
     if (path === `${APP}api/shares` || path.startsWith(`${APP}api/shares/`)) return shares(request, path.slice(`${APP}api/shares`.length), env as never);
