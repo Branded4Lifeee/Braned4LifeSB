@@ -149,10 +149,12 @@ const LOOKS: Record<string, { bg: string; text: string; soft: string; accent: st
   fire: { bg: '#0a0604', text: '#f6ecdc', soft: '#d9c6ab', accent: '#f3c46a', line: '#4a2a16', glow: 'rgb(255 122 26 / 0.28)' },
   light: { bg: '#fffdf8', text: '#231a12', soft: '#5f4d3c', accent: '#a4400c', line: '#e6d9c6', glow: 'rgb(255 122 26 / 0.10)' },
   sepia: { bg: '#f4ead5', text: '#3b2b1a', soft: '#6b5640', accent: '#9a3d0c', line: '#dbc9a6', glow: 'rgb(255 122 26 / 0.10)' },
+  sea: { bg: '#0c2436', text: '#eaf4fa', soft: '#a9c6d8', accent: '#8fd0f0', line: '#23475f', glow: 'rgb(110 200 255 / 0.18)' },
+  forest: { bg: '#14261b', text: '#eef5e9', soft: '#b3c9b0', accent: '#d8c06a', line: '#2c4a36', glow: 'rgb(180 220 120 / 0.14)' },
   dark: { bg: '#17171a', text: '#eeeae2', soft: '#b9b3a8', accent: '#f3c46a', line: '#34343a', glow: 'rgb(255 122 26 / 0.14)' },
 };
 
-/** GET /embed/verse?look=fire|light|sepia|dark&header=off&align=center: a page made to sit in an iframe. */
+/** GET /embed/verse?look=fire|light|sepia|dark|sea|forest&header=off&align=center&ref=John 3:16&by=Grace Church: a page made to sit in an iframe. [ref] keeps it to one passage; [by] adds a line of the site's own. */
 export async function embed(request: Request, env: Env): Promise<Response> {
   const url = new URL(request.url);
   const origin = secure(url.origin);
@@ -164,8 +166,18 @@ export async function embed(request: Request, env: Env): Promise<Response> {
   const center = url.searchParams.get('align') === 'center';
   const day = utcDay();
   // Yesterday, today and tomorrow by UTC; the page shows the one for the reader's own date.
-  const near = [day - 1, day, day + 1].map((d) => card(daily[d % daily.length], origin, d));
-  const shown = near[1];
+  let near = [day - 1, day, day + 1].map((d) => card(daily[d % daily.length], origin, d));
+  let shown = near[1];
+  const ref = url.searchParams.get('ref');
+  if (ref) {
+    const got = await passage(new Request(`${url.origin}${APP}api/verse?ref=${encodeURIComponent(ref)}`), env);
+    if (got.ok) {
+      const one = (await got.json()) as { reference: string; text: string; link: string };
+      shown = { ...shown, ...one };
+      near = [];
+    }
+  }
+  const by = (url.searchParams.get('by') ?? '').replace(/\s+/g, ' ').trim().slice(0, 60);
   const font = (file: string, weight: number) => `@font-face{font-family:Spectral;src:url('${APP}fonts/${file}') format('truetype');font-weight:${weight};font-display:swap}`;
   const html = `<!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
@@ -183,7 +195,7 @@ blockquote{position:relative;margin:0;font-size:1.2rem;line-height:1.5}
 .foot a{color:inherit}
 </style></head><body>
 <div class="box">
-${header ? `<div class="top"><img src="${APP}brand/mark.webp" alt="" width="28" height="28">Verse of the day</div>` : ''}
+${header ? `<div class="top"><img src="${APP}brand/mark.webp" alt="" width="28" height="28">${esc(by || (near.length ? 'Verse of the day' : 'From the Bible'))}</div>` : ''}
 <blockquote id="t">${esc(shown.text)}</blockquote>
 <a class="ref" id="r" href="${esc(shown.link)}" target="_blank" rel="noopener">${esc(shown.reference)}</a>
 <div class="foot"><a href="${origin}/" target="_blank" rel="noopener">Branded 4 Life Study Bible</a>: free for everyone, always.</div>

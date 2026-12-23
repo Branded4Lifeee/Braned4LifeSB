@@ -6,13 +6,13 @@
   let sort = $state('time');
   let open = $state<string | null>(null);
   const reign = (k: (typeof kings)[number]) => k.b - k.a;
-  const list = $derived(kings.filter((k) => who === 'all' || k.k === who || (who === 'good' && k.good > 0)).toSorted((a, b) => (sort === 'time' ? a.a - b.a : reign(b) - reign(a))));
+  const list = $derived([...kings].filter((k) => who === 'all' || k.k === who || (who === 'good' && k.good > 0)).sort((a, b) => (sort === 'time' ? a.a - b.a : reign(b) - reign(a))));
   const most = Math.max(...kings.map(reign));
   const HOUSE: Record<string, string> = { one: t('All Israel'), judah: t('Judah'), israel: t('Israel') };
   const color = (g: number) => (g > 0 ? '#5fae7a' : g < 0 ? '#c9603f' : '#d9a441');
 </script>
 
-<div class="hero"><img src={host.art(36, true)} alt="" /><h2>{t('Forty-two rulers. {n} did right.', { n: kings.filter((k) => k.good > 0).length })}</h2></div>
+<div class="hero"><img src={host.art(36, true)} alt="" /><h2>{t('{all} rulers. {n} did right.', { all: kings.length, n: kings.filter((k) => k.good > 0).length })}</h2></div>
 <div class="seg">{#each [['all', t('Everyone')], ['one', t('All Israel')], ['judah', t('Judah')], ['israel', t('Israel')], ['good', t('The good ones')]] as [k, n]}<button aria-pressed={who === k} onclick={() => (who = k)}>{n}</button>{/each}</div>
 <div class="seg"><button aria-pressed={sort === 'time'} onclick={() => (sort = 'time')}>{t('In order of time')}</button><button aria-pressed={sort === 'long'} onclick={() => (sort = 'long')}>{t('Longest reign first')}</button></div>
 <ol lang="en">

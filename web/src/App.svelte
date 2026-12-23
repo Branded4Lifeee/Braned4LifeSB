@@ -51,7 +51,7 @@
   let failed = $state(false);
   // The welcome tour waits while someone is reading the privacy notice, the
   // terms or the credits, or is on a page for a hard moment (/now), so a first visit to those pages shows the page.
-  const READING_ONLY = /^\/(privacy|terms|about|(now|live)(\/.*)?)\/?$/;
+  const READING_ONLY = /^\/(privacy|terms|about|(now|live|life|home)(\/.*)?)\/?$/;
   let touring = $state((() => { try { if (inApp) return false; return localStorage.getItem('b4l.tour') === 'again' || (!READING_ONLY.test(local(location.pathname)) && !localStorage.getItem('b4l.toured') && !localStorage.getItem('b4l.settings')); } catch { return false; } })());
   // a study sent as a link: /mine#b4l-study:... (or any address with
   // that hash). A /s/ link to a list, notes or a plan comes here as #s=<id>.
@@ -61,10 +61,10 @@
   const syncCode = sent.startsWith('sync=') ? sent.slice(5) : '';
   if (incoming) history.replaceState(null, '', at('settings'));
   if (syncCode) history.replaceState(null, '', at('settings/account'));
-  type View = 'today' | 'read' | 'search' | 'mine' | 'plans' | 'guide' | 'prayer' | 'feasts' | 'light' | 'paths' | 'memory' | 'connections' | 'glance' | 'maps' | 'timeline' | 'charts' | 'about' | 'privacy' | 'terms' | 'study' | 'kinds' | 'compare' | 'retold' | 'variants' | 'quotes' | 'guides' | 'topics' | 'dictionary' | 'articles' | 'connect' | 'learn' | 'aramaic' | 'library' | 'shelf' | 'stories' | 'prayerbook' | 'group' | 'sermons' | 'journal' | 'recap' | 'notebook' | 'radio' | 'shared' | 'explore' | 'settings' | 'packs' | 'studies' | 'together' | 'devotional' | 'church' | 'gallery' | 'messages' | 'now' | 'discover' | 'listen' | 'page' | 'games' | 'live';
+  type View = 'today' | 'read' | 'search' | 'mine' | 'plans' | 'guide' | 'prayer' | 'feasts' | 'light' | 'paths' | 'memory' | 'connections' | 'glance' | 'maps' | 'timeline' | 'charts' | 'about' | 'privacy' | 'terms' | 'study' | 'kinds' | 'compare' | 'retold' | 'variants' | 'quotes' | 'guides' | 'topics' | 'dictionary' | 'articles' | 'connect' | 'learn' | 'aramaic' | 'library' | 'shelf' | 'stories' | 'prayerbook' | 'group' | 'sermons' | 'journal' | 'recap' | 'notebook' | 'radio' | 'shared' | 'explore' | 'settings' | 'packs' | 'studies' | 'together' | 'devotional' | 'church' | 'gallery' | 'messages' | 'now' | 'discover' | 'listen' | 'page' | 'games' | 'live' | 'world' | 'life' | 'home';
   function viewAt(path: string): View {
     const p = local(path);
-    for (const v of ['read', 'search', 'mine', 'plans', 'guide', 'prayer', 'feasts', 'light', 'paths', 'memory', 'connections', 'glance', 'maps', 'timeline', 'charts', 'about', 'privacy', 'terms', 'study', 'kinds', 'compare', 'retold', 'variants', 'quotes', 'guides', 'topics', 'dictionary', 'articles', 'connect', 'learn', 'aramaic', 'library', 'shelf', 'stories', 'prayerbook', 'group', 'sermons', 'journal', 'recap', 'notebook', 'radio', 'shared', 'explore', 'settings', 'packs', 'studies', 'together', 'devotional', 'church', 'gallery', 'messages', 'now', 'discover', 'listen', 'page', 'games', 'live'] as const) if (p === `/${v}` || p.startsWith(`/${v}/`)) return v;
+    for (const v of ['read', 'search', 'mine', 'plans', 'guide', 'prayer', 'feasts', 'light', 'paths', 'memory', 'connections', 'glance', 'maps', 'timeline', 'charts', 'about', 'privacy', 'terms', 'study', 'kinds', 'compare', 'retold', 'variants', 'quotes', 'guides', 'topics', 'dictionary', 'articles', 'connect', 'learn', 'aramaic', 'library', 'shelf', 'stories', 'prayerbook', 'group', 'sermons', 'journal', 'recap', 'notebook', 'radio', 'shared', 'explore', 'settings', 'packs', 'studies', 'together', 'devotional', 'church', 'gallery', 'messages', 'now', 'discover', 'listen', 'page', 'games', 'live', 'world', 'life', 'home'] as const) if (p === `/${v}` || p.startsWith(`/${v}/`)) return v;
     return 'today';
   }
   const planAt = (path: string) => /^\/plans\/([^/]+)/.exec(local(path))?.[1] ?? null;
@@ -77,7 +77,7 @@
   let pathRoute = $state(pathAt(location.pathname));
   /** The item open in a view that has one: a place on the map, a chart. */
   const subAt = (path: string) => {
-    const m = /^\/(?:settings|explore|maps|charts|kinds|compare|retold|guides|topics|articles|learn|aramaic|stories|prayerbook|group|sermons|shared|packs|studies|church|now|discover|listen|page|games|live)\/([^/]+)/.exec(local(path))?.[1];
+    const m = /^\/(?:settings|explore|maps|charts|kinds|compare|retold|guides|topics|articles|learn|aramaic|stories|prayerbook|group|sermons|shared|packs|studies|church|now|discover|listen|page|games|live|world|life|home)\/([^/]+)/.exec(local(path))?.[1];
     return m ? decodeURIComponent(m) : null;
   };
   let subKey: string | null = $state(subAt(location.pathname));
@@ -94,7 +94,7 @@
     else swap();
     history.pushState(null, '', at(key ? `${v}/${encodeURIComponent(key)}` : v));
   }
-  const TITLES: Record<View, string> = { today: msg('Today'), read: '', search: msg('Search'), mine: msg('You'), plans: msg('Reading plans'), guide: msg('How are you?'), prayer: msg('Daily prayer'), feasts: msg('Feasts and seasons'), light: msg('Daily Light'), paths: msg('Study paths'), memory: msg('Learn by heart'), connections: msg('Every connection'), glance: msg('Your Bible at a glance'), maps: msg('Maps'), timeline: msg('Timeline'), charts: msg('Charts and family trees'), about: msg('Sources and credits'), privacy: msg('Privacy'), terms: msg('Terms of use'), study: msg('Study'), kinds: msg('Browse by kind'), compare: msg('Side by side'), retold: msg('Told again'), variants: msg('Where the copies differ'), quotes: msg('The Old Testament in the New'), guides: msg('Book guides'), topics: msg('Topics'), dictionary: msg('Dictionary'), articles: msg('Themes and people'), connect: msg('Connections'), learn: msg('Learn Hebrew and Greek'), aramaic: msg('Aramaic'), library: msg('Library'), shelf: msg('Your bookshelf'), stories: msg('Story books'), prayerbook: msg('Prayer book'), group: msg('Reading plan'), sermons: msg('Sermon notes'), journal: msg('Prayer journal'), recap: msg('Your year'), notebook: msg('Your notes as a book'), radio: msg('Christian radio'), shared: msg('Shared with you'), explore: msg('Explore'), settings: msg('Settings'), packs: msg('Study packs'), studies: msg('Your studies'), together: msg('Together'), devotional: msg('Today’s devotional'), church: msg('Church mode'), gallery: msg('Public studies'), messages: msg('Messages'), now: msg('For this moment'), discover: msg('Discover'), listen: msg('Listen'), page: msg('A smarter page'), games: msg('Games'), live: msg('Live together') };
+  const TITLES: Record<View, string> = { today: msg('Today'), read: '', search: msg('Search'), mine: msg('You'), plans: msg('Reading plans'), guide: msg('How are you?'), prayer: msg('Daily prayer'), feasts: msg('Feasts and seasons'), light: msg('Daily Light'), paths: msg('Study paths'), memory: msg('Learn by heart'), connections: msg('Every connection'), glance: msg('Your Bible at a glance'), maps: msg('Maps'), timeline: msg('Timeline'), charts: msg('Charts and family trees'), about: msg('Sources and credits'), privacy: msg('Privacy'), terms: msg('Terms of use'), study: msg('Study'), kinds: msg('Browse by kind'), compare: msg('Side by side'), retold: msg('Told again'), variants: msg('Where the copies differ'), quotes: msg('The Old Testament in the New'), guides: msg('Book guides'), topics: msg('Topics'), dictionary: msg('Dictionary'), articles: msg('Themes and people'), connect: msg('Connections'), learn: msg('Learn Hebrew and Greek'), aramaic: msg('Aramaic'), library: msg('Library'), shelf: msg('Your bookshelf'), stories: msg('Story books'), prayerbook: msg('Prayer book'), group: msg('Reading plan'), sermons: msg('Sermon notes'), journal: msg('Prayer journal'), recap: msg('Your year'), notebook: msg('Your notes as a book'), radio: msg('Christian radio'), shared: msg('Shared with you'), explore: msg('Explore'), settings: msg('Settings'), packs: msg('Study packs'), studies: msg('Your studies'), together: msg('Together'), devotional: msg('Today’s devotional'), church: msg('Church mode'), gallery: msg('Public studies'), messages: msg('Messages'), now: msg('For this moment'), discover: msg('Discover'), listen: msg('Listen'), page: msg('A smarter page'), games: msg('Games'), live: msg('Live together'), world: msg('Time and place'), life: msg('Guided paths'), home: msg('Family and sharing') };
   const addressOf = (v: View) => (v === 'read' ? href(place, books) : v === 'today' ? at('') : at(v));
 
   // A copy of everything once a day, kept in the browser (see Yours).
@@ -124,6 +124,13 @@
   document.addEventListener('visibilitychange', () => {
     if (document.hidden) void snapshot().catch(() => {});
   });
+
+  // A Sabbath (rooms/pages/Sabbath.svelte): until it ends, only reading,
+  // prayer and help for a hard moment are here.
+  const QUIET: View[] = ['read', 'prayer', 'prayerbook', 'journal', 'light', 'now', 'privacy', 'terms', 'about'];
+  let minute = $state(Date.now());
+  setInterval(() => (minute = Date.now()), 30_000);
+  const resting = $derived(!inApp && settings.sabbath > minute);
 
   // The five places of the dock, in order, so moving between them can slide
   // the way the finger would expect.
@@ -267,6 +274,7 @@
   }
   $effect(() => {
     void view;
+    void resting;
     void tr('Today');
     void tick().then(placeEmber);
   });
@@ -371,7 +379,7 @@
     <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
   </button>
   {/if}
-  {#if siege.on}
+  {#if siege.on && !resting}
     <button class="tool" class:on={siege.open} onclick={() => (siege.open ? (siege.open = false) : openSiege())} aria-label={tr('Ask Siege')} aria-expanded={siege.open}>
       <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" /><path d="M12 7.5v6M9.5 9.5h5" /></svg>
     </button>
@@ -379,6 +387,12 @@
   <button class="tool type" onclick={() => (display = true)} aria-label={tr('Reading display')} aria-haspopup="dialog">Aa</button>
 </header>
 {/if}
+
+{#snippet room(key: string)}
+  {#await import('./lib/Rooms.svelte') then { default: Rooms }}
+    {#key key}<Rooms page={key} {books} {country} go={(p) => go(p, 'pick')} back={() => (view === 'today' ? show('explore') : openSub('explore', view === 'home' && settings.kids ? null : view))} visit={(v) => (v.includes('/') ? openSub(v.split('/')[0] as View, v.split('/')[1]) : show(v as View))} sabbath={(until) => { settings.sabbath = until ?? 0; minute = Date.now(); }} />{/key}
+  {/await}
+{/snippet}
 
 <p class="heard" aria-live="polite" aria-atomic="true">{heard}</p>
 <main id="main" tabindex="-1">
@@ -389,7 +403,11 @@
       <button class="retry" onclick={() => location.reload()}>{tr('Try again')}</button>
     </div>
   {:else if books.length}
-    {#if view === 'mine' || view === 'settings'}
+    {#if resting && !QUIET.includes(view)}
+      {@render room('sabbath')}
+    {:else if (view === 'world' || view === 'life' || view === 'home') && subKey}
+      {@render room(subKey)}
+    {:else if view === 'mine' || view === 'settings'}
       <Mine part={view === 'settings' ? 'settings' : 'yours'} sub={view === 'settings' ? subKey : null} openSettings={(k) => openSub('settings', k)} {books} go={(p) => go(p, 'pick')} {incoming} {syncCode} openMemory={() => show('memory')} openPaths={() => openPath(null)} openPlans={() => openPlan(null)} openView={(v) => (v === 'studies' ? openSub('studies', null) : show(v))} />
     {:else if view === 'together'}
       {#await import('./lib/Together.svelte') then { default: Together }}<Together read={() => show('read')} openPlan={(k) => openPlan(k)} openStudy={(id) => openSub('studies', id)} openMessages={() => show('messages')} openLive={(k) => openSub('live', k)} />{/await}
@@ -402,10 +420,10 @@
       {#await import('./lib/moments/Moments.svelte') then { default: Moments }}<Moments {room} page={subKey} {books} {country} go={(p) => go(p, 'pick')} back={() => openSub('explore', room)} />{/await}
     {:else if view === 'games'}
       {#await import('./lib/Games.svelte') then { default: Games }}<Games game={subKey} go={(p) => go(p, 'pick')} close={() => show('explore')} signIn={() => openSub('settings', 'account')} went={(k) => ((subKey = k), history.pushState(null, '', at(k ? `games/${k}` : 'games')))} />{/await}
-    {:else if view === 'explore' || view === 'study' || view === 'now' || view === 'discover' || view === 'listen' || view === 'page'}
+    {:else if view === 'world' || view === 'life' || view === 'home' || view === 'explore' || view === 'study' || view === 'now' || view === 'discover' || view === 'listen' || view === 'page'}
       <Explore {country} {held} opened={view === 'explore' ? subKey : view} onopen={(k) => openSub('explore', k)} open={(v, k) => (v === 'paths' ? openPath(null) : v === 'plans' ? openPlan(null) : k ? openSub(v as View, k) : show(v as View))} />
     {:else if view === 'today' && settings.kids}
-      {#await import('./lib/KidsHome.svelte') then { default: KidsHome }}<KidsHome {books} go={(p) => go(p, 'pick')} openStory={(k) => openSub('stories', k)} />{/await}
+      {#await import('./lib/KidsHome.svelte') then { default: KidsHome }}<KidsHome {books} go={(p) => go(p, 'pick')} openStory={(k) => openSub('stories', k)} openTapes={() => openSub('home', 'tonight')} />{/await}
     {:else if view === 'today'}
       <Today
         {books}
@@ -532,15 +550,21 @@
   <button class:on={view === 'read'} aria-current={view === 'read' ? 'page' : undefined} onclick={() => show('read')}>
     <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M2 5c3-1.5 7-1.5 10 1 3-2.5 7-2.5 10-1v14c-3-1.5-7-1.5-10 1-3-2.5-7-2.5-10-1z" /><path d="M12 6v14" /></svg>{tr('Bible')}
   </button>
-  <button class:on={['explore', 'study', 'library', 'shelf', 'stories', 'kinds', 'compare', 'retold', 'variants', 'quotes', 'guides', 'topics', 'dictionary', 'articles', 'connect', 'learn', 'aramaic', 'prayerbook', 'radio', 'packs', 'paths', 'memory', 'connections', 'feasts', 'charts', 'prayer', 'maps', 'timeline', 'guide', 'glance', 'light', 'plans', 'search', 'games'].includes(view)} aria-current={view === 'explore' ? 'page' : undefined} onclick={() => show('explore')}>
+  {#if !resting}
+  <button class:on={['explore', 'study', 'library', 'shelf', 'stories', 'kinds', 'compare', 'retold', 'variants', 'quotes', 'guides', 'topics', 'dictionary', 'articles', 'connect', 'learn', 'aramaic', 'prayerbook', 'radio', 'packs', 'paths', 'memory', 'connections', 'feasts', 'charts', 'prayer', 'maps', 'timeline', 'guide', 'glance', 'light', 'plans', 'search', 'games', 'world', 'life', 'home'].includes(view)} aria-current={view === 'explore' ? 'page' : undefined} onclick={() => show('explore')}>
     <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="m15.5 8.5-2 5-5 2 2-5z" /></svg>{tr('Explore')}
   </button>
+  {/if}
+  {#if !resting}
   <button class:on={['together', 'group', 'shared', 'gallery', 'messages'].includes(view)} aria-current={view === 'together' ? 'page' : undefined} onclick={() => show('together')}>
     <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="9" cy="8" r="3.2" /><circle cx="17" cy="9" r="2.5" /><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5M15 14.2c3 0 5.5 1.8 5.5 4.8" /></svg>{tr('Together')}{#if unread.count}<span class="unread" aria-label={tr('{n} unread messages', { n: unread.count })}>{unread.count > 99 ? '99+' : unread.count}</span>{/if}
   </button>
+  {/if}
+  {#if !resting}
   <button class:on={['mine', 'settings', 'studies', 'sermons', 'church', 'journal', 'recap', 'notebook', 'about', 'privacy', 'terms'].includes(view)} aria-current={view === 'mine' ? 'page' : undefined} onclick={() => show('mine')}>
     <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7" /></svg>{tr('You')}
   </button>
+  {/if}
   {#key status.saves}
     <span class="saved" class:show={status.state === 'saved'} class:failed={status.state === 'failed'} role="status">
       {status.state === 'failed' ? tr('Not saved') : tr('Saved on this device')}
@@ -554,7 +578,7 @@
 {/if}
 <DisplaySheet bind:open={display} {held} />
 <ListenBar {books} />
-{#if books.length && siege.on}
+{#if books.length && siege.on && !resting}
   <Siege {books} {country} go={(p) => go(p, 'pick')} openAccount={() => openSub('settings', 'account')} openSermon={(id) => openSub('sermons', id)} />
 {/if}
 

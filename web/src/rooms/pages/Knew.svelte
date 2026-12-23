@@ -13,7 +13,7 @@
   let asked = $state(false);
   let typed = $state('');
   const all = $derived(near.get(me) ?? []);
-  const ring = $derived(all.slice(0, 14).map((x, i, l) => { const a = (i / l.length) * Math.PI * 2 - Math.PI / 2; const r = l.length > 8 && i % 2 ? 27 : 38; return { ...x, x: 50 + r * Math.cos(a), y: 50 + r * 1.08 * Math.sin(a) }; }));
+  const ring = $derived(all.slice(0, 12).map((x, i, l) => { const a = (i / l.length) * Math.PI * 2 - Math.PI / 2; const r = l.length > 7 && i % 2 ? 25 : 40; return { ...x, x: Math.max(16, Math.min(84, 50 + r * Math.cos(a))), y: 50 + r * 1.08 * Math.sin(a) }; }));
   const path = $derived.by(() => {
     const was = new Map<string, string | null>([[from, null]]);
     const line = [from];
@@ -45,7 +45,7 @@
 {:else}<p class="lead">{t('No road between them in this web.')}</p>{/if}
 
 <style>
-  .web { position: relative; aspect-ratio: 0.92; margin: 14px calc(-1 * var(--space-5)) 0; background: radial-gradient(circle, color-mix(in srgb, var(--glow) 22%, transparent), transparent 62%); }
+  .web { position: relative; overflow: clip; aspect-ratio: 0.92; margin: 14px calc(-1 * var(--space-5)) 0; background: radial-gradient(circle, color-mix(in srgb, var(--glow) 22%, transparent), transparent 62%); }
   svg { position: absolute; inset: 0; width: 100%; height: 100%; }
   line { stroke: var(--accent); stroke-opacity: 0.5; stroke-width: 1.4; vector-effect: non-scaling-stroke; }
   .web button, .web strong { position: absolute; transform: translate(-50%, -50%); }

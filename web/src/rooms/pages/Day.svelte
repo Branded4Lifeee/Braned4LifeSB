@@ -22,7 +22,7 @@
 {:else}
   <div class="full" style="--a:{sky(s[0])[0]};--b:{sky(s[0])[1]}" lang="en">
     <button class="shut" onclick={() => (who = null)} aria-label={t('Close')}>✕</button>
-    <i class="sun" class:moon={s[0] < 6 || s[0] >= 19} style="left:{((s[0] % 24) / 24) * 100}%;top:{12 + Math.abs((s[0] % 24) - 13) * 3}%"></i>
+    <i class="sun" class:moon={s[0] < 6 || s[0] >= 19} style="left:{((s[0] % 24) / 24) * 100}%;top:{10 + Math.abs((s[0] % 24) - 13) * 1.3}%"></i>
     {#key i}
       <article>
         <span class="eyebrow">{clock(s[0])} · {i + 1}/{life.scenes.length}</span>

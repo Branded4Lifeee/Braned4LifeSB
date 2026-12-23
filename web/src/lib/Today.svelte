@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { season } from '../rooms/easter';
   import { MOMENTS, historyFor, smallHours } from './moments/moments';
   import { dayNumber as kidDay } from './kids';
   import { siege, openSiege } from './siege/siege.svelte';
@@ -48,7 +49,7 @@
     openPrayer: () => void;
     openFeasts: () => void;
     openLight: () => void;
-    openMoment: (room: 'now' | 'discover', key: string) => void;
+    openMoment: (room: 'now' | 'discover' | 'home' | 'life', key: string) => void;
     openPath: (id: string | null, step?: number | null) => void;
     openMemory: () => void;
     openYours: () => void;
@@ -56,6 +57,9 @@
     openDevotional: () => void;
     held?: string[];
   } = $props();
+
+  /** Advent or Holy Week: a door a day (src/rooms/pages/Doors.svelte). */
+  const doors = season();
 
   /** Engravings that head Today on days whose reading has none of its own. */
   const TURNS = [57, 68, 78, 36, 91, 92, 63];
@@ -344,6 +348,13 @@
   <section class="for" aria-labelledby="for-title">
     <h2 id="for-title">{t('For today')}</h2>
     <div class="cards">
+      {#if doors}
+        <button class="card" onclick={() => openMoment('home', 'doors')}>
+          <small>{doors.kind === 'advent' ? t('Christmas') : t('Easter')}</small>
+          <strong>{t('Door {n} is open', { n: doors.day })}</strong>
+          <span>{t('A scene behind each door, one a day')}</span>
+        </button>
+      {/if}
       {#if smallHours(now)}
         <button class="card" onclick={() => openMoment('now', 'night')}>
           <small>{t('Awake?')}</small>

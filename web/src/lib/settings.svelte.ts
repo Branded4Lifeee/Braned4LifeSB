@@ -60,6 +60,8 @@ interface Stored {
   contrast: boolean;
   /** Kids mode: a brighter, simpler home of picture stories, and Siege answering for children. */
   kids: boolean;
+  /** Until when the site rests (rooms/pages/Sabbath.svelte); 0 when it does not. */
+  sabbath: number;
 }
 
 const KEY = 'b4l.settings';
@@ -98,6 +100,7 @@ const defaults: Stored = {
   big: false,
   contrast: false,
   kids: false,
+  sabbath: 0,
 };
 
 /** Puts the accessibility choices on <html>, where app.css reads them. */

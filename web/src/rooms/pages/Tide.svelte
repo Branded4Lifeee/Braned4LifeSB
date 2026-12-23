@@ -9,7 +9,7 @@
   const LO = data.tides[0].y, HI = data.tides.at(-1)!.y + 40;
   let y = $state(-1000);
   let timer = $state<ReturnType<typeof setInterval> | null>(null);
-  const near = $derived(data.tides.findLast((x) => x.y <= y) ?? data.tides[0]);
+  const near = $derived(data.tides.filter((x) => x.y <= y).at(-1) ?? data.tides[0]);
   /** Seen fully inside its years, and washing in and out over forty. */
   const seen = (f: Frame) => Math.max(0, Math.min(1, (y - f[0] + 40) / 40, (f[1] - y + 40) / 40));
   const d = (f: Frame) => { const p = f[2].map(([a, o]) => project(a, o)); const m = p.map((q, i) => { const r = p[(i + 1) % p.length]; return [(q[0] + r[0]) / 2, (q[1] + r[1]) / 2]; }); return `M${m.at(-1)!.join(' ')}` + p.map((q, i) => `Q${q.join(' ')} ${m[i].join(' ')}`).join('') + 'Z'; };

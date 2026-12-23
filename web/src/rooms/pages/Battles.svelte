@@ -31,7 +31,7 @@
       {:else if g[0] === 'town'}<rect x={g[1] - 4} y={g[2] - 4} width="8" height="8" rx="1" fill="#3b2f20" stroke="#c9b187" stroke-width="1" />
       {:else if g[0] === 'spring'}<circle cx={g[1]} cy={g[2]} r="1.8" fill="#6fb3d9" />
       {:else if g[0] === 'trees'}{#each [[-3, 0], [0, -2], [3, 1], [-1, 3]] as [x, y]}<circle cx={g[1] + x} cy={g[2] + y} r="2.2" fill="#4a6b3a" />{/each}{/if}
-      {#if typeof g.at(-1) === 'string' && g[0] !== 'river' && g[0] !== 'valley' && g[0] !== 'cliff'}<text x={g[1]} y={g[2] + (typeof g[3] === 'number' ? Math.min(g[3], 12) : 4) + 5} text-anchor="middle">{g.at(-1)}</text>{/if}
+      {#if typeof g.at(-1) === 'string' && g[0] !== 'river' && g[0] !== 'valley' && g[0] !== 'cliff' && !units.some((u) => u[2] === g.at(-1))}<text x={g[1]} y={g[2] + (typeof g[3] === 'number' ? Math.min(g[3], 12) : 4) + 5} text-anchor="middle">{g.at(-1)}</text>{/if}
     {/each}
   </svg>
   {#each units as u, k (B.k + u[0])}

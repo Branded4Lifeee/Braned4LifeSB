@@ -9,10 +9,11 @@
   import { siege, openSiege, ask, newConversation } from './siege/siege.svelte';
   import { KID_QUESTIONS, storyOfDay, verseOfDay } from './kids';
   import { calm } from './motion';
+  import { getValue } from './user/store';
   import { canVoice, unlockSound } from './siege/voice/voice.svelte';
   import { canHear } from './siege/voice/ear';
 
-  let { books, go, openStory }: { books: Book[]; go: (p: Place) => void; openStory: (key: string | null) => void } = $props();
+  let { books, go, openStory, openTapes }: { books: Book[]; go: (p: Place) => void; openStory: (key: string | null) => void; openTapes: () => void } = $props();
 
   type Story = { id: string; title: string; from: string; frames: string[] };
   type Data = { books: { number: number; title: string; first: number; last: number }[]; stories: Story[] };
@@ -26,6 +27,10 @@
   loadChapter(vb, vc)
     .then((list) => (verseText = list.find((v) => v.label === String(vv))?.english ?? ''))
     .catch(() => {});
+
+  // Stories a relative has recorded (src/rooms/pages/Tonight.svelte).
+  let tapes = $state<{ by: string; story: string }[]>([]);
+  getValue<string>('rooms').then((x) => (tapes = JSON.parse(x ?? '{}').tonight?.tapes ?? [])).catch(() => {});
 
   function askSiege(q: string) {
     newConversation();
@@ -59,6 +64,15 @@
       <span class="label">{t('Story of the day')}</span>
       <strong>{today.title}</strong>
       <span class="go">{t('Read the story')} →</span>
+    </button>
+  {/if}
+
+  {#if tapes.length}
+    <button class="story pop" style="--d:1" onclick={openTapes}>
+      <img src={at(`data/stories/story-${tapes[0].story}.webp`)} alt="" />
+      <span class="label">{t('A voice you know')}</span>
+      <strong>{t('{name} reads', { name: tapes[0].by })}</strong>
+      <span class="go">{t('Listen')} →</span>
     </button>
   {/if}
 

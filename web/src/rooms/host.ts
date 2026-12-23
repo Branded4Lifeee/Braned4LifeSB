@@ -26,6 +26,10 @@ export interface Host {
   /** Inside the Android app. */
   app: boolean;
   calm: boolean;
+  /** Kids mode is on. */
+  kids: boolean;
+  /** What came after # in the link that opened the page, if anything. */
+  link: string | null;
   country: string | null;
   books: BookName[];
   /** The numbered verses of a chapter, each on one line. */
@@ -45,7 +49,7 @@ export interface Host {
   storyArt(id: string): string;
   stories(): Promise<Story[]>;
   /** Prayers answered in the prayer journal, newest last. */
-  answered(): Promise<{ text: string; at: number }[]>;
+  answered(): Promise<{ text: string; day: string }[]>;
   share(text: string): Promise<boolean>;
   shareFile(file: Blob, name: string): Promise<void>;
   say(text: string, lang?: string, rate?: number): Promise<void>;
@@ -63,9 +67,15 @@ export interface Host {
   /** A recording someone sent, by its address on the server. */
   fetchFile(path: string): Promise<Blob | null>;
   sabbath(until: number | null): void;
+  /** Until when it rests; 0 when it does not. */
+  resting: number;
   /** The site's own address, ending in /StudyBible/. */
   site: string;
 }
+
+/** The engravings there is a large copy of. */
+const LARGE = new Set([6, 15, 31, 36, 38, 44, 46, 52, 57, 58, 59, 61, 63, 64, 68, 69, 75, 78, 82, 84, 88, 91, 92, 93]);
+export const artPath = (n: number, large = false) => `art/${large && LARGE.has(n) ? 'hero' : 'thumb'}/${String(n).padStart(3, '0')}.webp`;
 
 export let host: Host;
 let state: Record<string, unknown> = {};

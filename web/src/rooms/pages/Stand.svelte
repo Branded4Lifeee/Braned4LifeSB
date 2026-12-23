@@ -17,7 +17,19 @@
   const shown = $derived(names.filter((n) => n.toLowerCase().includes(typed.trim().toLowerCase())));
   const list = $derived(place ? by[place] : person ? data.events.filter((e) => e.who.includes(person!)) : []);
   const pt = (n: string) => project(PLACES[n][0], PLACES[n][1]);
-  const view = $derived(place ? { x: pt(place)[0], y: pt(place)[1], span: 3 } : person ? around(list.map((e) => pt(e.at)), 2.4, 1.5) : far ? { x: 19, y: 11, span: 36 } : { x: 21.4, y: 13.9, span: 6 });
+  const view = $derived(place ? { x: pt(place)[0], y: pt(place)[1], span: 3 } : person ? around(list.map((e) => pt(e.at)), 2.4, 1.5) : far ? { x: 19, y: 11, span: 36 } : { x: 21.4, y: 13.9, span: 4.6 });
+  /** The places with room for their names, the busiest first. */
+  const labelled = $derived.by(() => {
+    const out: string[] = [], at: [number, number][] = [];
+    for (const n of names) {
+      const [x, y] = pt(n);
+      if (at.some(([a, b]) => Math.abs(a - x) < view.span / 6 && Math.abs(b - y) < view.span / 20)) continue;
+      out.push(n);
+      at.push([x, y]);
+      if (out.length > 13) break;
+    }
+    return out;
+  });
   const top = () => scrollTo({ top: 0, behavior: host.calm ? 'auto' : 'smooth' });
   function stand(n: string) { place = n; person = null; top(); }
   function follow(n: string) { person = n; place = null; top(); }
@@ -32,7 +44,7 @@
       <g onclick={() => stand(n)} style="cursor:pointer">
         <circle cx={x} cy={y} r={span / 28} fill="transparent" />
         <circle cx={x} cy={y} r={(span / 130) * Math.min(3.2, 1 + by[n].length / 6)} fill={on ? '#ffe3a3' : '#d59a45'} opacity={on || (!place && !person) ? 0.95 : 0.35} />
-        {#if on || (!place && !person && by[n].length > (far ? 7 : 3))}<text {x} y={y - span / 34} text-anchor="middle" font-size={span / 27} font-weight="600" stroke-width={span / 120}>{n}</text>{/if}
+        {#if on || (!place && !person && labelled.includes(n))}<text {x} y={y - span / 34} text-anchor="middle" font-size={span / 27} font-weight="600" stroke-width={span / 120}>{n}</text>{/if}
       </g>
     {/each}
   {/snippet}
@@ -49,7 +61,7 @@
         {#if person}<button class="link" onclick={() => stand(e.at)}>{e.at}</button>{/if}
         <h3>{e.t}</h3>
         <p>{e.x}</p>
-        <Ref at={e.ref} />
+        {#if e.ref}<Ref at={e.ref} />{/if}
         <div class="who">{#each e.who as w}<button onclick={() => follow(w)} aria-pressed={w === person}>{w}</button>{/each}</div>
       </li>
     {/each}

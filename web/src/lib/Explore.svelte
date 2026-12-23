@@ -5,6 +5,7 @@
   import { at } from './base';
   import { newLook } from './preview';
   import { MOMENT_PAGES, viewOf, type Room as MomentRoom } from './moments/pages';
+  import { ROOM_PAGES, WINGS, type Wing } from '../rooms/list';
 
   let {
     open,
@@ -19,6 +20,15 @@
   type Room = { key: string; title: string; under: string; art: string; wide?: boolean; view?: string; groups?: [string, Item[]][] };
 
   const moments = (room: MomentRoom, keys: string[]): Item[] => MOMENT_PAGES.filter((p) => p.room === room && keys.includes(p.key)).map((p) => [viewOf(p), p.title, p.under]);
+
+  const wing = (key: Wing, under: string, art: string): Room => ({
+    key,
+    title: WINGS[key].title,
+    under,
+    art,
+    wide: true,
+    groups: WINGS[key].groups.map(([label, keys]) => [label, keys.map((k) => ROOM_PAGES.find((p) => p.key === k)!).map((p): Item => [`${key}/${p.key}`, p.title, p.under])]),
+  });
 
   const ROOMS: Room[] = [
     { key: 'books', title: msg('Every book'), under: msg('All 232, by tradition and age'), art: '063', wide: true, view: 'library' },
@@ -79,6 +89,7 @@
         ]],
       ],
     },
+    wing('world', msg('Stand where it happened, watch empires rise, follow the ark'), '038'),
     {
       key: 'now',
       title: msg('For this moment'),
@@ -124,6 +135,8 @@
         [msg('With Siege'), moments('page', ['witness', 'detective', 'thread'])],
       ],
     },
+    wing('life', msg('New believer, freedom, grief, letters to God'), '075'),
+    wing('home', msg('Family altar, Grandma reads, street mode, the doors'), '082'),
     {
       key: 'pray',
       title: msg('Pray'),
@@ -175,6 +188,7 @@
   };
 
   for (const p of MOMENT_PAGES) ICON[viewOf(p)] = p.icon;
+  for (const p of ROOM_PAGES) ICON[`${p.wing}/${p.key}`] = p.icon;
   const go = (v: string) => {
     const [view, key] = v.split('/');
     open(view, key ?? null);

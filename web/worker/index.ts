@@ -17,6 +17,7 @@ import { tidyMedia } from './media';
 import { pushApi, sendQueued } from './push';
 import { liveApi, daily, noon } from './things';
 import { roomsApi } from './rooms';
+import { talesApi, tidyTales } from './tales';
 import { publicStudies } from './public';
 import { coinsApi } from './coins';
 
@@ -157,6 +158,7 @@ export default {
     if (path === `${APP}api/messages` || path.startsWith(`${APP}api/messages/`)) return messagesApi(request, path.slice(`${APP}api/messages`.length), env as never, Date.now(), (p) => ctx.waitUntil(p));
     if (path === `${APP}api/push` || path.startsWith(`${APP}api/push/`)) return pushApi(request, path.slice(`${APP}api/push`.length), env as never);
     if (path === `${APP}api/rooms` || path.startsWith(`${APP}api/rooms/`)) return roomsApi(request, path.slice(`${APP}api/rooms`.length), env as never, (p) => ctx.waitUntil(p));
+    if (path === `${APP}api/tales` || path.startsWith(`${APP}api/tales/`)) return talesApi(request, path.slice(`${APP}api/tales`.length), env as never);
     if (path.startsWith(`${APP}api/live/`)) return liveApi(request, path.slice(`${APP}api/live`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/coins` || path.startsWith(`${APP}api/coins/`)) return coinsApi(request, path.slice(`${APP}api/coins`.length), env as never);
     if (path === `${APP}api/account` || path.startsWith(`${APP}api/account/`)) return account(request, path.slice(`${APP}api/account`.length), env);
@@ -211,6 +213,7 @@ export default {
     await sendQueued(db, env as never, event.scheduledTime);
     if (at.getUTCMinutes() % 30 === 0) await noon(db, env as never, event.scheduledTime);
     if (at.getUTCHours() === 16 && at.getUTCMinutes() === 7) {
+      if (env.FILES) await tidyTales(db, env.FILES as never, event.scheduledTime);
       await daily(db, env as never, event.scheduledTime);
       if (env.FILES) await tidyVoices(db, env.FILES as never, event.scheduledTime);
       if (env.FILES) await tidyMedia(db as never, env.FILES as never, event.scheduledTime);

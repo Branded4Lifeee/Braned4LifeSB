@@ -1,8 +1,9 @@
 /* Branded 4 Life: the verse of the day for any website.
    Paste where the box should go:
    <script src="https://branded4life.net/embed/verse.js" data-look="fire" async></script>
-   data-look: fire (default), light, sepia or dark. data-header="off" hides the title line.
-   data-align="center" centres the words. data-width sets the widest it gets (default 560px). */
+   data-look: fire (default), light, sepia, dark, sea or forest. data-header="off" hides the title line.
+   data-align="center" centres the words. data-width sets the widest it gets (default 560px).
+   data-ref="John 3:16" keeps it to one passage. data-by="Grace Church" puts your name on it. */
 (function () {
   var script = document.currentScript;
   if (!script) return;
@@ -11,6 +12,8 @@
   var query = '?look=' + encodeURIComponent(d.look || 'fire');
   if (d.header === 'off') query += '&header=off';
   if (d.align === 'center') query += '&align=center';
+  if (d.ref) query += '&ref=' + encodeURIComponent(d.ref);
+  if (d.by) query += '&by=' + encodeURIComponent(d.by);
   var frame = document.createElement('iframe');
   frame.src = origin + '/embed/verse' + query;
   frame.title = 'Verse of the day';

@@ -16,7 +16,8 @@
 .rm .hero { position: relative; display: grid; align-content: end; min-height: min(68vw, 380px); margin: 0 calc(-1 * var(--space-5)) var(--space-4); padding: var(--space-5); overflow: hidden; color: #f6ecd8; background: #0b0908; isolation: isolate; }
 .rm .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; animation: rm-drift 24s ease-in-out infinite alternate; }
 .rm .hero::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(to top, rgb(11 9 8 / 0.94) 6%, rgb(11 9 8 / 0.5) 46%, rgb(11 9 8 / 0.1)); }
-.rm .hero h2 { margin: 4px 0; padding: 0; border: 0; font-family: var(--reading-font); font-size: clamp(1.7rem, 7.4vw, 2.7rem); font-weight: 600; line-height: 1.08; letter-spacing: -0.01em; text-transform: none; color: inherit; text-wrap: balance; animation: none; }
+.pg.rm .hero h2, .pg.rm .hero h2:last-child { margin: 4px 0; padding: 0; border: 0; font-family: var(--reading-font); font-size: clamp(1.7rem, 7.4vw, 2.7rem); font-weight: 600; line-height: 1.08; letter-spacing: -0.01em; text-transform: none; color: inherit; text-wrap: balance; animation: none; }
+.pg.rm .hero h2::before { content: none; }
 .rm .hero p { margin: 4px 0 0; color: #ddcfb6; font-family: var(--reading-font); line-height: 1.5; }
 .rm .hero .eyebrow { color: #e8c37a; }
 @keyframes rm-drift { from { transform: scale(1.04); } to { transform: scale(1.14) translate(-1.6%, -1.4%); } }

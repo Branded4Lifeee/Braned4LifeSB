@@ -15,7 +15,7 @@
   const start = $derived(addDays(addDays(thisYear, 1) < now ? easter(now.getFullYear() + 1) : thisYear, -7));
   const live = $derived(now >= start);
   const upto = $derived(live ? Math.floor((+now - +start) / 60_000) : -1);
-  const liveAt = $derived(week.findLastIndex((e) => mins(e) <= upto));
+  const liveAt = $derived(week.filter((e) => mins(e) <= upto).length - 1);
   let picked = $state<number | null>(null);
   let playing = $state<ReturnType<typeof setInterval> | null>(null);
   const i = $derived(picked ?? Math.max(0, liveAt));

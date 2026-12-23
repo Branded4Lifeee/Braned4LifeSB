@@ -525,13 +525,13 @@ export async function exportThings(db: D1Database, user: string) {
 
 /** Once a day: friends of anyone quiet for a week, and what has run out. */
 export async function daily(db: D1Database, env: LiveEnv, now: number) {
-  await db.prepare('DELETE FROM things WHERE until IS NOT NULL AND until < ?').bind(now - 30 * DAY).run();
+  await db.prepare("DELETE FROM things WHERE until IS NOT NULL AND until < ? AND kind != 'tale'").bind(now - 30 * DAY).run();
   await db.prepare('DELETE FROM push_queue WHERE at < ?').bind(now - DAY).run();
   // Accounts unused for two years are deleted elsewhere (account.ts, tidy).
   await db.batch([
     db.prepare('DELETE FROM push_devices WHERE user NOT IN (SELECT id FROM users)'),
     db.prepare('DELETE FROM push_prefs WHERE user NOT IN (SELECT id FROM users)'),
-    db.prepare("DELETE FROM things WHERE kind NOT IN ('hour', 'pass') AND user NOT IN (SELECT id FROM users)"),
+    db.prepare("DELETE FROM things WHERE kind NOT IN ('hour', 'pass', 'tale') AND user NOT IN (SELECT id FROM users)"),
   ]);
   const quiet = await db
     .prepare(

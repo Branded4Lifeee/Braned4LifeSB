@@ -3,6 +3,7 @@
 // type for it. The names are the pages' own titles, so they are translated.
 import { msg } from './i18n/msg';
 import { MOMENT_PAGES, viewOf } from './moments/pages';
+import { ROOM_PAGES } from '../rooms/list';
 
 export type Part = 'bible' | 'study' | 'library' | 'together' | 'you';
 
@@ -73,6 +74,7 @@ export const PAGES: Page[] = [
   { view: 'privacy', title: msg('Privacy'), part: 'you' },
   { view: 'terms', title: msg('Terms of use'), part: 'you' },
   ...MOMENT_PAGES.map((p): Page => ({ view: viewOf(p), title: p.title, part: p.key === 'iphone' ? 'you' : p.room === 'now' ? 'bible' : 'study', also: p.also })),
+  ...ROOM_PAGES.map((p): Page => ({ view: `${p.wing}/${p.key}`, title: p.title, part: 'study', also: p.also })),
 ];
 
 /** Lower case, without accents, so "génesis" finds "Genesis". */
