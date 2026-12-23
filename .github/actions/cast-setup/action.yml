@@ -15,8 +15,13 @@ runs:
     - shell: bash
       run: pip install -q -r tool/voices/cast-requirements.txt
     - uses: actions/cache@v5
+      id: model
       with:
         path: |
           ~/.cache/huggingface
           ~/.cache/torch
         key: cast-model-1
+    # Many jobs asking for the model at once are turned away.
+    - if: steps.model.outputs.cache-hit == 'true'
+      shell: bash
+      run: echo "HF_HUB_OFFLINE=1" >> "$GITHUB_ENV"

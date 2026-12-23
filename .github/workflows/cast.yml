@@ -1,5 +1,5 @@
 # A book read by a cast, and the lines for "Sight and sound" (tool/voices/cast.py).
-# "Run workflow" with `book` records a book, one job to a chapter, and publishes
+# "Run workflow" with `book` records a book, one job to a dozen verses, and publishes
 # it with the other voices. With `lines` it records the lines of
 # tool/sight/lines.json and leaves them on the release named there, for
 # tool/sight to mix.
@@ -17,7 +17,10 @@ on:
         description: "Its code, such as MRK"
         default: MRK
       chapters:
-        description: "Only these chapters, such as 4,5; nothing is published then"
+        description: "Only these chapters, such as 4,5; nothing is published then, unless the next is filled in"
+        default: ""
+      earlier:
+        description: "The number of an earlier run whose chapters go with these"
         default: ""
       release:
         description: "Lines: the release to leave them on"
@@ -61,21 +64,30 @@ jobs:
           CHAPTER: ${{ matrix.chapter }}
       - uses: actions/upload-artifact@v7
         with:
-          name: made-${{ matrix.chapter }}
+          name: made-${{ strategy.job-index }}-${{ github.run_id }}
           path: ${{ runner.temp }}/out
           retention-days: 14
 
   publish:
     needs: chapter
-    if: inputs.chapters == ''
+    if: inputs.chapters == '' || inputs.earlier != ''
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      actions: read
     steps:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/cast-setup
       - uses: actions/download-artifact@v8
         with:
+          pattern: made-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/made
+      - if: inputs.earlier != ''
+        uses: actions/download-artifact@v8
+        with:
+          run-id: ${{ inputs.earlier }}
+          github-token: ${{ github.token }}
           pattern: made-*
           merge-multiple: true
           path: ${{ runner.temp }}/made

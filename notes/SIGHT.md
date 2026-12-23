@@ -16,7 +16,7 @@ Owner 2026-12-23: "Start phase 13". Samples came first. On the first voices: "Th
 - No British or white American voices for these. Jesus, the films, the paintings and the psalms: `deep`. The cast's narrator: `m0`, an East African voice. The others: Damascus and East African voices.
 - `tool/voices/cast/`: a short recording for each voice, what is said in it (said.json), and who has which voice in each book (MRK.json). `deep` was designed from a description; `a1` to `a4` are from the Arabic Speech Corpus by Nawar Halabi (CC BY 4.0, name it in the credits); `m` and `f` are from the Swahili recordings of Google's WAXAL corpus (CC BY-SA 4.0, name it too; the short clips here stay under that licence). All are computer voices made by Qwen3-TTS (Apache 2.0) and the pages say so.
 - `tool/voices/cast.py` speaks a chapter. It listens to each line with the matcher and makes a poor one again. Who speaks comes from assets/page.db.gz; a wrong speaker is corrected in `BY_HAND` of tool/page/build_page.py.
-- Workflow "Cast": `book` records a book, one job to a chapter, and publishes it as the voice `cast` in the release `audio-cast`. With `chapters` filled in it publishes nothing and leaves the sound as an artifact. `lines` records tool/sight/lines.json.
+- Workflow "Cast": `book` records a book, one job to a dozen verses, and publishes it as the voice `cast` in the release `audio-cast`. With `chapters` filled in it publishes nothing and leaves the sound as artifacts, unless `earlier` gives the number of a run that holds the other chapters. `lines` records tool/sight/lines.json.
 
 ## Pages
 

@@ -1,7 +1,7 @@
 """A book read by a cast: a voice for everyone who speaks, and a narrator.
 
-    python cast.py plan MRK [each]                             >> "$GITHUB_OUTPUT"
-    python cast.py make --book MRK --chapters 4 --out out
+    python cast.py plan MRK [4,5]                              >> "$GITHUB_OUTPUT"
+    python cast.py make --book MRK --chapters 4:1/3 --out out  (the first third of it)
     python cast.py lines --file ../sight/lines.json --part 1/8 --out out
     python cast.py pack --book MRK --made made --out out --release audio-cast
 
@@ -175,24 +175,28 @@ def part(words, how):
     return sound, sure
 
 
-def chapter_sound(book, chapter, cast):
-    """(sound at 24 kHz, timed verses), as make.spoken_chapter gives them."""
+def chapter_sound(book, chapter, cast, n=1, of=1):
+    """(sound at 24 kHz, timed verses), as make.spoken_chapter gives them, of
+    the [n]th part of [of] of a chapter. Parts are laid end to end by joined()."""
     import torchaudio
     from align import RATE as MATCH_RATE
     from align import align
     from make import silence, title
 
     said = speakers(book.id, chapter)
-    first, _ = say(for_speech(title(book, chapter)), cast["narrator"])
-    parts = [silence(0.25), first, silence(0.7)]
+    parts = []
+    if n == 1:
+        first, _ = say(for_speech(title(book, chapter)), cast["narrator"])
+        parts = [silence(0.25), first, silence(0.7)]
     length = sum(map(len, parts))
     timed, before = [], None
-    for verse in book.chapters[chapter]:
+    verses = book.chapters[chapter]
+    for verse in verses[len(verses) * (n - 1) // of:len(verses) * n // of]:
         spans = said.get(int(re.match(r"\d*", verse.label)[0] or 0), [])
         lines = pieces(verse.text, spans)
         if not lines:
             continue
-        if verse.heading and timed:
+        if verse.heading and (timed or n > 1):
             parts.append(silence(0.45))
             length += len(parts[-1])
         sounds, sures = [], []
@@ -220,6 +224,31 @@ def chapter_sound(book, chapter, cast):
     return _cat(parts), timed
 
 
+def joined(folder, book, chapter):
+    """(ogg, timed verses) of a chapter from its files in [folder], or None if it is not all there."""
+    whole = folder / f"{book}-{chapter}.json"
+    if whole.exists():
+        return whole.with_suffix(".ogg").read_bytes(), json.loads(whole.read_text())
+    parts = {}
+    for path in folder.glob(f"{book}-{chapter}_*.json"):
+        n, of = map(int, path.stem.split("_")[1].split("-"))
+        parts.setdefault(of, {})[n] = path
+    for of, paths in parts.items():
+        if len(paths) != of:
+            continue
+        raw, timed = b"", []
+        for n in range(1, of + 1):
+            shift = round(len(raw) / 2 / RATE * 100)
+            for entry in json.loads(paths[n].read_text()):
+                timed.append({**entry, "s": entry["s"] + shift, "e": entry["e"] + shift})
+            raw += subprocess.run(["ffmpeg", "-v", "error", "-i", str(paths[n].with_suffix(".flac")), "-f", "s16le", "-ar", str(RATE), "-ac", "1", "pipe:1"],
+                                  check=True, capture_output=True).stdout
+        made = subprocess.run(["ffmpeg", "-v", "error", "-f", "s16le", "-ar", str(RATE), "-ac", "1", "-i", "pipe:0", "-c:a", "libopus", "-b:a", "40k", "-f", "ogg", "pipe:1"],
+                              input=raw, check=True, capture_output=True).stdout
+        return made, timed
+    return None
+
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("what", choices=["plan", "make", "lines", "pack"])
@@ -238,18 +267,26 @@ def main():
     if args.what == "plan":
         book = book_text.load()[args.chosen[0]]
         chosen = args.chosen[1].split(",") if len(args.chosen) > 1 and args.chosen[1] else map(str, sorted(book.chapters))
-        print("chapters=" + json.dumps(list(chosen)))
+        # A dozen verses to a job: a machine may be taken away within the hour.
+        jobs = []
+        for chapter in chosen:
+            of = max(1, round(len(book.chapters[int(chapter)]) / 12))
+            jobs += [f"{chapter}:{n}/{of}" for n in range(1, of + 1)]
+        print("chapters=" + json.dumps(jobs))
     elif args.what == "make":
         from make import encode
 
         book = book_text.load()[args.book]
         cast = json.loads((HERE / f"{args.book}.json").read_text())
-        for chapter in map(int, args.chapters.split(",")):
+        for job in args.chapters.split(","):
             began = time.time()
-            sound, timed = chapter_sound(book, chapter, cast)
-            encode(sound, args.out / f"{args.book}-{chapter}.ogg", ("-c:a", "libopus", "-b:a", "40k"))
-            (args.out / f"{args.book}-{chapter}.json").write_text(json.dumps(timed))
-            print(f"{args.book} {chapter}: {len(sound) / RATE:.0f}s of sound in {time.time() - began:.0f}s", flush=True)
+            chapter, _, piece = job.partition(":")
+            n, of = map(int, (piece or "1/1").split("/"))
+            sound, timed = chapter_sound(book, int(chapter), cast, n, of)
+            name = f"{args.book}-{chapter}_{n}-{of}"
+            encode(sound, args.out / f"{name}.flac", ("-c:a", "flac", "-sample_fmt", "s16"))
+            (args.out / f"{name}.json").write_text(json.dumps(timed))
+            print(f"{args.book} {job}: {len(sound) / RATE:.0f}s of sound in {time.time() - began:.0f}s", flush=True)
     elif args.what == "lines":
         from make import encode
 
@@ -264,9 +301,8 @@ def main():
         import pack
         from make import assets, gh
 
-        chapters = {int(p.stem.split("-")[1]): (p.with_suffix(".ogg").read_bytes(), json.loads(p.read_text()))
-                    for p in args.made.glob(f"{args.book}-*.json")}
-        missing = set(book_text.load()[args.book].chapters) - set(chapters)
+        chapters = {c: joined(args.made, args.book, c) for c in book_text.load()[args.book].chapters}
+        missing = {c for c, made in chapters.items() if not made}
         if missing:
             raise SystemExit(f"No sound for chapters {sorted(missing)}")
         paths = pack.write(args.out, args.book, chapters)
