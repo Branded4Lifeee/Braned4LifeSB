@@ -36,5 +36,5 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(request.url);
   if (request.method !== 'GET' || url.origin !== location.origin) return;
   if (request.mode === 'navigate') event.respondWith(page(request));
-  else if (url.pathname.startsWith('/StudyBible/assets/')) event.respondWith(part(request));
+  else if (/^\/StudyBible\/(assets\/|data\/books\.json)/.test(url.pathname)) event.respondWith(part(request));
 });
