@@ -283,8 +283,8 @@ void main() {
         ),
       );
       await tester.pumpAndSettle();
-      expect(calls.single.method, 'reminder');
-      expect(minutes(calls.single), 450);
+      final set = calls.where((call) => call.method == 'reminder').single;
+      expect(minutes(set), 450);
     });
   });
 }

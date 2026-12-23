@@ -28,7 +28,7 @@
       "/StudyBible/page", "/StudyBible/page/*",
       "/StudyBible/games", "/StudyBible/games/*",
       "/StudyBible/live", "/StudyBible/live/*",
-      "/StudyBible/world", "/StudyBible/world/*", "/StudyBible/life", "/StudyBible/life/*", "/StudyBible/home", "/StudyBible/home/*",
+      "/StudyBible/world", "/StudyBible/world/*", "/StudyBible/life", "/StudyBible/life/*", "/StudyBible/home", "/StudyBible/home/*", "/StudyBible/daily", "/StudyBible/daily/*",
       "/StudyBible/data/held/*",
       "/StudyBible/api/*",
       "/StudyBible/read/*",
