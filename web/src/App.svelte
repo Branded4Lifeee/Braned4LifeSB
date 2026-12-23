@@ -32,6 +32,7 @@
   import { startSync } from './lib/user/sync.svelte';
   import { loadAccount, accountState } from './lib/user/account.svelte';
   import { unread, watchUnread, refreshUnread } from './lib/messages.svelte';
+  import RingBanner from './lib/RingBanner.svelte';
   import { t as tr, msg } from './lib/i18n/index.svelte';
 
   persistSettings();
@@ -521,6 +522,7 @@
 
 {#if !inApp}
 <div class="dock-fade" aria-hidden="true"></div>
+{#if accountState.status === 'in'}<RingBanner open={() => { view = 'messages'; subKey = null; }} />{/if}
 <nav class="dock" aria-label={tr('Sections')} bind:this={dockEl}>
   <span class="ember" class:on={newLook && ember.on} class:ready={ember.ready} style:translate={`${ember.x}px ${ember.y}px`} style:width={`${ember.w}px`} style:height={`${ember.h}px`} aria-hidden="true"></span>
   <a class="home" href={at('')} onclick={(e) => { e.preventDefault(); show('today'); }} aria-hidden="true" tabindex="-1"><img src={at('brand/mark.webp')} alt="" width="34" height="34" /><span>Branded 4 Life</span></a>

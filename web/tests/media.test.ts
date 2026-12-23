@@ -20,7 +20,7 @@ function files() {
       const f = m.get(k);
       if (!f) return null;
       const bytes = o?.range ? f.bytes.slice(o.range.offset, o.range.offset + (o.range.length ?? f.bytes.length)) : f.bytes;
-      return { body: new Response(bytes).body, size: f.bytes.length, httpMetadata: { contentType: f.type } };
+      return { body: new Response(bytes as BodyInit).body, size: f.bytes.length, httpMetadata: { contentType: f.type } };
     },
     delete: async (k: string | string[]) => void [k].flat().forEach((x) => m.delete(x)),
     list: async ({ prefix }: { prefix: string }) => ({ objects: [...m.keys()].filter((k) => k.startsWith(prefix)).map((key) => ({ key, uploaded: m.get(key)!.uploaded })), truncated: false }),

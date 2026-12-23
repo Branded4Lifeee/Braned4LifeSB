@@ -14,10 +14,12 @@
   import Sheet from './Sheet.svelte';
   import VoicePlay from './live/VoicePlay.svelte';
   import VoiceRecord from './live/VoiceRecord.svelte';
+  import Call from './Call.svelte';
   import { accountState, COLOURS } from './user/account.svelte';
   import {
     inbox, openConvo, send, takeBack, praying, report, change, newInvite, stopInvite, setRole, removeMember, makeGroup, peekInvite, joinGroup,
     directByCode, directTo, myLink, blockedList, block, unblock, inviteLink, messageLink, codeFrom, refreshUnread, when, MessagesError,
+    sendMedia, preparePhoto, videoSize, mediaUrl, linkImageUrl, linkify, declineCall,
     type Summary, type Message, type Member, type Opened, type Person,
   } from './messages.svelte';
 
@@ -216,7 +218,14 @@
       const got = await openConvo(id, first ? 0 : last());
       if (route.kind !== 'convo' || route.id !== id) return;
       convoProblem = '';
-      if (got.convo) convo = got.convo;
+      if (got.convo) {
+        convo = got.convo;
+        if (first && new URLSearchParams(location.search).get('call')) {
+          const video = new URLSearchParams(location.search).get('call') === 'video';
+          history.replaceState(null, '', at(`messages/${id}`));
+          calling = { video };
+        }
+      }
       if (got.members) members = got.members;
       if (got.messages.length) {
         const near = !list || list.scrollHeight - list.scrollTop - list.clientHeight < 160;
@@ -391,6 +400,74 @@
     } catch (x) {
       sheetProblem = err(x);
     }
+  }
+
+  // Photos, GIFs and videos.
+  let picker: HTMLInputElement | undefined = $state();
+  let uploading = $state<{ name: string; done: number } | null>(null);
+  let viewing: Message | null = $state(null);
+
+  async function attach(file: File | null | undefined) {
+    if (!file || route.kind !== 'convo' || uploading) return;
+    const id = route.id;
+    convoProblem = '';
+    const kind = file.type === 'image/gif' ? 'gif' : file.type.startsWith('video/') ? 'video' : file.type.startsWith('image/') ? 'image' : null;
+    if (!kind) {
+      convoProblem = tr('That kind of file cannot be sent. Send a photo, a GIF or a video.');
+      return;
+    }
+    if (file.size > (kind === 'video' ? 60_000_000 : 12_000_000)) {
+      convoProblem = kind === 'video' ? tr('That video is too big. Send one under 60 MB.') : tr('That picture is too big. Send one under 12 MB.');
+      return;
+    }
+    uploading = { name: file.name, done: 0 };
+    try {
+      let blob: Blob = file;
+      let size = { w: 0, h: 0 };
+      if (kind === 'image') ({ blob, ...size } = await preparePhoto(file));
+      else if (kind === 'video') size = await videoSize(file);
+      else {
+        const b = await createImageBitmap(file).catch(() => null);
+        if (b) size = { w: b.width, h: b.height };
+      }
+      const caption = text.trim();
+      const { message } = await sendMedia(id, blob, { ...size, text: caption, prayer }, (done) => uploading && (uploading.done = done));
+      text = '';
+      prayer = false;
+      fresh = new Set([message.n]);
+      messages = [...messages.filter((x) => x.n !== message.n), message].sort((a, b) => a.n - b.n);
+      await scrollDown(true);
+    } catch (x) {
+      convoProblem = err(x);
+    } finally {
+      uploading = null;
+      if (picker) picker.value = '';
+    }
+  }
+
+  function pasteFile(e: ClipboardEvent) {
+    const file = [...(e.clipboardData?.files ?? [])].find((f) => /^(image|video)\//.test(f.type));
+    if (file) {
+      e.preventDefault();
+      void attach(file);
+    }
+  }
+
+  // The words a message shows under its picture: the caption, without the "📷 Photo: " label.
+  function caption(m: Message) {
+    if (!m.media) return m.text;
+    const i = m.text.indexOf(': ');
+    return i >= 0 && i < 12 ? m.text.slice(i + 2) : '';
+  }
+
+  const shortTime = (s: number) => `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`;
+
+  // Calls.
+  let calling = $state<{ video: boolean } | null>(null);
+  function call(video: boolean) {
+    if (!convo || convo.blocked) return;
+    details = false;
+    calling = { video };
   }
 
   function keys(e: KeyboardEvent) {
@@ -609,6 +686,10 @@
         <p class="kicker">{convo?.kind === 'direct' ? tr('Private') : tr('{n} members', { n: members.length })}</p>
         <h2>{convo?.title ?? ''}</h2>
       </button>
+      {#if convo && !convo.blocked}
+        <button class="more" onclick={() => call(false)} aria-label={tr('Voice call')} title={tr('Voice call')}>📞</button>
+        <button class="more" onclick={() => call(true)} aria-label={tr('Video call')} title={tr('Video call')}>🎥</button>
+      {/if}
       <button class="more" onclick={() => { sheetProblem = ''; renaming = false; details = true; }} aria-label={tr('About this conversation')}>⋯</button>
     </header>
 
@@ -623,10 +704,42 @@
         {@const sameAsAbove = i > 0 && messages[i - 1].from.id === m.from.id && m.at - messages[i - 1].at < 300_000}
         <li class="m" class:mine={m.mine} class:prayer={m.prayer} class:fresh={fresh.has(m.n)} class:tight={sameAsAbove}>
           {#if !sameAsAbove}<p class="who" style="--c: {COLOURS[m.from.colour]}">{m.mine ? tr('You') : m.from.name} <time>{when(m.at)}</time></p>{/if}
+          {#if m.call}
+            <p class="callnote" class:missed={m.call.missed}>
+              <span aria-hidden="true">{m.call.video ? '🎥' : '📞'}</span>
+              {m.call.missed ? (m.call.video ? tr('Missed video call') : tr('Missed voice call')) : (m.call.video ? tr('Video call') : tr('Voice call'))}{m.call.seconds ? ` · ${shortTime(m.call.seconds)}` : ''}
+              {#if convo && !convo.blocked}<button class="link" onclick={() => call(!!m.call?.video)}>{tr('Call back')}</button>{/if}
+            </p>
+          {:else}
+          {#if m.media}
+            {@const src = mediaUrl((route as { id: string }).id, m.n)}
+            <div class="media" style={m.media.w && m.media.h ? `aspect-ratio: ${m.media.w} / ${m.media.h}` : ''}>
+              {#if m.media.kind === 'video'}
+                <!-- svelte-ignore a11y_media_has_caption -->
+                <video {src} controls playsinline preload="metadata"></video>
+              {:else}
+                <button class="pic" onclick={() => (viewing = m)} aria-label={tr('Open the picture')}>
+                  <img {src} alt={m.media.kind === 'gif' ? 'GIF' : tr('Photo from {name}', { name: m.mine ? tr('You') : m.from.name })} loading="lazy" decoding="async" />
+                  {#if m.media.kind === 'gif'}<span class="gifmark">GIF</span>{/if}
+                </button>
+              {/if}
+            </div>
+          {/if}
+          {#if !m.media || caption(m) || m.prayer}
           <button class="bubble" onclick={() => { picked = m; pickOpen = true; }} aria-label={tr('Message from {name}. Tap for more.', { name: m.mine ? tr('You') : m.from.name })}>
             {#if m.prayer}<span class="tag">{tr('Prayer request')}</span>{/if}
-            <span class="text">{m.voice === null || m.voice === undefined ? m.text : tr('Voice note')}</span>
+            <span class="text">{#if m.voice !== null && m.voice !== undefined}{tr('Voice note')}{:else}{#each linkify(caption(m)) as part, k (k)}{#if part.href}<a href={part.href} target="_blank" rel="noopener noreferrer nofollow" onclick={(e) => e.stopPropagation()}>{part.text}</a>{:else}{part.text}{/if}{/each}{/if}</span>
           </button>
+          {:else}
+            <button class="more-dot" onclick={() => { picked = m; pickOpen = true; }} aria-label={tr('Message from {name}. Tap for more.', { name: m.mine ? tr('You') : m.from.name })}>⋯</button>
+          {/if}
+          {#if m.link}
+            <a class="card-link" href={m.link.url} target="_blank" rel="noopener noreferrer nofollow">
+              {#if m.link.image}<img src={linkImageUrl((route as { id: string }).id, m.n)} alt="" loading="lazy" />{/if}
+              <span><small>{m.link.site}</small><strong>{m.link.title}</strong>{#if m.link.about}<em>{m.link.about}</em>{/if}</span>
+            </a>
+          {/if}
+          {/if}
           {#if m.voice}<VoicePlay convo={(route as { id: string }).id} n={m.n} seconds={m.voice} />{/if}
           {#if m.prayer}
             <button class="pray" class:on={m.iPray} aria-pressed={m.iPray} onclick={() => pray(m)}>
@@ -639,6 +752,9 @@
     </ol>
 
     {#if convoProblem}<p class="problem" role="alert">{convoProblem}</p>{/if}
+    {#if uploading}
+      <p class="sending" role="status"><span class="track"><span style="inline-size: {Math.round(uploading.done * 100)}%"></span></span>{tr('Sending… {n}%', { n: Math.round(uploading.done * 100) })}</p>
+    {/if}
 
     {#if convo?.blocked}
       <p class="blockbar">{tr('You blocked {name}.', { name: convo.title })} <button class="link" onclick={() => convo?.with && toggleBlock(convo.with, false)}>{tr('Unblock')}</button></p>
@@ -647,10 +763,26 @@
         <button type="button" class="kind" class:on={prayer} aria-pressed={prayer} onclick={() => (prayer = !prayer)} title={tr('Ask for prayer')}>
           <span aria-hidden="true">🙏</span><span class="sr">{tr('Ask for prayer')}</span>
         </button>
-        <textarea bind:value={text} rows="1" maxlength="1000" placeholder={prayer ? tr('What should they pray for?') : tr('Write a message')} aria-label={tr('Message')} onkeydown={keys}></textarea>
+        <button type="button" class="kind attach" disabled={!!uploading} onclick={() => picker?.click()} title={tr('Send a photo, GIF or video')}>
+          <span aria-hidden="true">＋</span><span class="sr">{tr('Send a photo, GIF or video')}</span>
+        </button>
+        <input type="file" class="sr" accept="image/*,video/*" bind:this={picker} onchange={(e) => attach((e.currentTarget as HTMLInputElement).files?.[0])} tabindex="-1" aria-hidden="true" />
+        <textarea onpaste={pasteFile} bind:value={text} rows="1" maxlength="1000" placeholder={prayer ? tr('What should they pray for?') : tr('Write a message')} aria-label={tr('Message')} onkeydown={keys}></textarea>
         {#if text.trim() || sending}<button class="go round" disabled={sending} aria-label={tr('Send')}>↑</button>
         {:else}<VoiceRecord convo={(route as { id: string }).id} {prayer} failed={(why) => (convoProblem = why)} sent={(message) => { prayer = false; convoProblem = ''; fresh = new Set([message.n]); messages = [...messages.filter((x) => x.n !== message.n), message].sort((a, b) => a.n - b.n); void scrollDown(true); }} />{/if}
       </form>
+    {/if}
+
+    {#if viewing?.media}
+      <div class="lightbox" role="dialog" aria-modal="true" aria-label={tr('Picture')} tabindex="-1" onclick={() => (viewing = null)} onkeydown={(e) => e.key === 'Escape' && (viewing = null)}>
+        <img src={mediaUrl((route as { id: string }).id, viewing.n)} alt="" />
+        {#if caption(viewing)}<p>{caption(viewing)}</p>{/if}
+        <button class="close" onclick={() => (viewing = null)} aria-label={tr('Close')}>✕</button>
+      </div>
+    {/if}
+
+    {#if calling && convo}
+      <Call convo={convo.id} title={convo.title} video={calling.video} done={() => { calling = null; if (route.kind === 'convo') void pull(route.id); }} />
     {/if}
 
     <Sheet bind:open={pickOpen} label={tr('Message')}>
@@ -861,5 +993,27 @@
   .kind { flex: none; inline-size: 48px; block-size: 48px; border-radius: 50%; border: 1px solid var(--line); background: transparent; font-size: 1.2rem; cursor: pointer; filter: grayscale(1); opacity: 0.7; transition: filter 0.2s, opacity 0.2s, border-color 0.2s, background 0.2s; }
   .kind.on { filter: none; opacity: 1; border-color: var(--accent); background: color-mix(in srgb, var(--accent) 20%, transparent); }
   .go.round { flex: none; inline-size: 48px; block-size: 48px; padding: 0; border-radius: 50%; font-size: 1.3rem; font-weight: 800; }
+  .media { inline-size: min(300px, 70vw); max-block-size: 380px; border-radius: 18px; overflow: hidden; background: color-mix(in srgb, var(--surface) 80%, #000); box-shadow: 0 18px 50px -24px #000; margin-bottom: 4px; }
+  .media video, .media img { display: block; inline-size: 100%; block-size: 100%; object-fit: cover; }
+  .pic { position: relative; display: block; inline-size: 100%; block-size: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; }
+  .gifmark { position: absolute; inset-inline-start: 8px; inset-block-end: 8px; padding: 2px 8px; border-radius: 6px; background: rgb(0 0 0 / 0.6); color: #fff; font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em; }
+  .more-dot { min-block-size: 28px; padding: 0 10px; border: 0; background: none; color: var(--muted); cursor: pointer; }
+  .text a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+  .card-link { display: grid; grid-template-columns: auto 1fr; margin-top: 6px; inline-size: min(320px, 75vw); border-radius: 16px; overflow: hidden; border: 1px solid var(--line); background: var(--surface); color: var(--text); text-decoration: none; }
+  .card-link img { inline-size: 88px; block-size: 100%; min-block-size: 88px; object-fit: cover; }
+  .card-link span { display: grid; gap: 2px; padding: 10px 12px; min-inline-size: 0; }
+  .card-link small { font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); }
+  .card-link strong { font-size: 0.92rem; line-height: 1.25; overflow: hidden; display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; }
+  .card-link em { font-style: normal; font-size: 0.8rem; color: var(--muted); overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
+  .callnote { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0; padding: 10px 14px; border-radius: 16px; border: 1px solid color-mix(in srgb, var(--accent) 40%, transparent); background: color-mix(in srgb, var(--accent) 10%, var(--surface)); }
+  .callnote.missed { border-color: color-mix(in srgb, #e5484d 60%, transparent); }
+  .sending { display: flex; align-items: center; gap: 10px; margin: 0; padding: 6px 16px; color: var(--muted); font-size: 0.85rem; }
+  .track { flex: 1; block-size: 4px; border-radius: 2px; background: var(--line); overflow: hidden; }
+  .track span { display: block; block-size: 100%; background: var(--accent); transition: inline-size 0.2s; }
+  .lightbox { position: fixed; inset: 0; z-index: 50; display: grid; place-items: center; align-content: center; gap: 12px; padding: 16px; background: rgb(0 0 0 / 0.92); animation: rise 260ms cubic-bezier(0.22, 1, 0.36, 1); }
+  .lightbox img { max-inline-size: 100%; max-block-size: 82dvh; object-fit: contain; border-radius: 8px; }
+  .lightbox p { margin: 0; color: #fff; text-align: center; max-inline-size: 40em; }
+  .lightbox .close { position: absolute; inset-inline-end: 16px; inset-block-start: max(env(safe-area-inset-top), 16px); color: #fff; }
+  .attach { filter: none; opacity: 1; font-size: 1.4rem; }
   .sr { position: absolute; inline-size: 1px; block-size: 1px; overflow: hidden; clip-path: inset(50%); }
 </style>
