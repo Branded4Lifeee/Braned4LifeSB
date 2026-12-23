@@ -94,6 +94,7 @@ class _VoiceSheetState extends State<VoiceSheet> {
     try {
       kept = await store.kept(reads);
       if (reads.kind == VoiceKind.person) {
+        if (reads != voice) note = 'Not made yet: ${reads.name} reads it. ';
         final megabytes = (_sizes[reads.id] as Map?)?[book.code] as num?;
         bytes = ((megabytes ?? 0) * 1024 * 1024).round();
       } else {

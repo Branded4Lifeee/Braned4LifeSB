@@ -759,11 +759,13 @@ class _VoiceDownloadsScreenState extends State<VoiceDownloadsScreen>
 
   Voice get voice => widget.voice;
 
-  /// A person reads only the books they recorded.
+  /// A person reads only the books they recorded, and the cast its own.
   late final _books = [
     for (final book in widget.repository.books)
-      if (voice.kind != VoiceKind.person ||
-          recordedBooks.containsKey(book.code))
+      if (voice == Voice.cast
+          ? castBooks.contains(book.code)
+          : voice.kind != VoiceKind.person ||
+                recordedBooks.containsKey(book.code))
         book,
   ];
 
@@ -898,8 +900,10 @@ class _VoiceDownloadsScreenState extends State<VoiceDownloadsScreen>
                 padding: const EdgeInsets.fromLTRB(20, 0, 20, 10),
                 child: Text(voice.about),
               ),
-              _group('New Testament', later),
-              _group('Old Testament', old),
+              if (voice != Voice.cast) ...[
+                _group('New Testament', later),
+                _group('Old Testament', old),
+              ],
               if ((_here.values.fold(0, (sum, each) => sum + each.bytes)) > 0)
                 Align(
                   alignment: Alignment.centerLeft,

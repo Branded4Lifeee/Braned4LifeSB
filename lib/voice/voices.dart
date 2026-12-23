@@ -62,6 +62,15 @@ class Voice {
     'A computer voice, British. Reads every book.',
   );
 
+  /// Everyone who speaks has a voice of their own, in the [castBooks].
+  static const cast = Voice(
+    'cast',
+    'Full cast',
+    VoiceKind.computer,
+    'Computer voices, a different one for each person. Mark for now; Barry '
+        'Hays reads the other books.',
+  );
+
   /// Stands in for the men where there is no recording of them.
   static const michael = Voice(
     'am_michael',
@@ -79,17 +88,33 @@ class Voice {
   );
 
   /// The voices to choose from.
-  static const choices = [phone, barry, bob, jordan, hannah, bella, emma];
+  static const choices = [
+    phone,
+    barry,
+    bob,
+    jordan,
+    cast,
+    hannah,
+    bella,
+    emma,
+  ];
 
   static Voice byId(String? id) =>
       choices.firstWhere((voice) => voice.id == id, orElse: () => phone);
 
   /// Who actually reads the book with [code] when this voice is chosen.
-  Voice forBook(String code) =>
-      kind == VoiceKind.person && !recordedBooks.containsKey(code)
-      ? michael
-      : this;
+  Voice forBook(String code) {
+    if (id == cast.id) {
+      return castBooks.contains(code) ? this : barry.forBook(code);
+    }
+    return kind == VoiceKind.person && !recordedBooks.containsKey(code)
+        ? michael
+        : this;
+  }
 }
+
+/// The books the cast reads, as published by the workflow "Cast".
+const castBooks = {'MRK'};
 
 /// The books people have recorded, in their order, with the short names the
 /// recordings use for them.

@@ -66,7 +66,7 @@ void main() {
           for (final card in cards)
             '$wing/${card.key}': (card.title, card.under),
     };
-    expect(ours.length, 50);
+    expect(ours.length, 51);
     expect(ours, theirs);
   });
 

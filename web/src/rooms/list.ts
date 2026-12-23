@@ -27,6 +27,7 @@ export const ROOM_PAGES: RoomPage[] = [
   daily('teach', msg('Teach it back'), msg('Explain a passage aloud, and see what you caught'), 'explain retell speak recall test understanding', 'M5 5h14v10H11l-5 4v-4H5z M9 9h6 M9 12h4'),
   daily('around', msg('Read around it'), msg('A hundred famous verses, with what stands around them'), 'context out of context misquoted verses background', 'M4 6h16 M4 10h4 M16 10h4 M9 13h6 M4 16h4 M16 16h4 M4 20h16'),
   daily('check', msg('Check this teaching'), msg('Is that post really in the Bible?'), 'fact check false teaching post screenshot meme claim discern', 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14z M16 16l5 5 M8.5 11l2 2 3.5-4'),
+  sight('films', msg('Word films'), msg('Ten passages as moving words, with sound'), 'video movie watch genesis flood red sea jericho resurrection', 'M4 5h16v14H4z M4 9h16 M4 15h16 M8 5v4 M16 5v4 M8 15v4 M16 15v4'),
   sight('paintings', msg('Walk the painting'), msg('66 paintings, one detail at a time'), 'art museum gallery caravaggio rembrandt el greco masterpiece', 'M4 4h16v13H4z M4 14l5-5 4 4 2-2 5 5 M9 21h6'),
   sight('then', msg('Then and now'), msg('86 old photographs of the places, and the map beneath them'), 'photographs photos old holy land jerusalem galilee matson history', 'M4 7h4l2-2h4l2 2h4v12H4z M12 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6z'),
   world('stand', msg('Stand here'), msg('Choose a place and see all that happened there'), 'place history events jerusalem map', 'M12 21c5-5 7-8 7-11a7 7 0 1 0-14 0c0 3 2 6 7 11z M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z'),
@@ -84,7 +85,10 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
   },
   sight: {
     title: msg('Sight and sound'),
-    groups: [[msg('To look at'), ['paintings', 'then']]],
+    groups: [
+      [msg('To watch'), ['films']],
+      [msg('To look at'), ['paintings', 'then']],
+    ],
   },
   world: {
     title: msg('Time and place'),

@@ -5,22 +5,22 @@ Owner 2026-12-23: "Start phase 13". Samples came first. On the first voices: "Th
 | Part | What | State |
 |---|---|---|
 | F2 | The Gospel of Mark read by a cast, then Ruth, Jonah and John | tool written, recording |
-| F8 | Listen in 3D: ten scenes for headphones | planned |
-| K6 | Word films: ten passages as moving words | planned |
+| F8 | Listen in 3D: ten scenes for headphones | page and mixing tool written, being recorded |
+| K6 | Word films: ten passages as moving words | on the website |
 | K4 | Walk the painting: 66 paintings | on the website, to read; the voice is still to come |
 | K5 | Then and now: 86 old photographs of Bible places | on the website |
-| F4 | Ten psalms spoken over music (no computer singing) | planned |
+| F4 | Ten psalms spoken over music (no computer singing) | page and mixing tool written, being recorded |
 
 ## Voices
 
 - No British or white American voices for these. Jesus, the films, the paintings and the psalms: `deep`. The cast's narrator: `m0`, an East African voice. The others: Damascus and East African voices.
-- `tool/voices/cast/`: a short recording for each voice, what is said in it (said.json), and who has which voice in each book (MRK.json). `deep` was designed from a description; `a1` to `a4` are from the Arabic Speech Corpus by Nawar Halabi (CC BY 4.0, name it in the credits); `m` and `f` are from Google's WAXAL recordings of Swahili (name it too). All are computer voices made by Qwen3-TTS (Apache 2.0) and the pages say so.
+- `tool/voices/cast/`: a short recording for each voice, what is said in it (said.json), and who has which voice in each book (MRK.json). `deep` was designed from a description; `a1` to `a4` are from the Arabic Speech Corpus by Nawar Halabi (CC BY 4.0, name it in the credits); `m` and `f` are from the Swahili recordings of Google's WAXAL corpus (CC BY-SA 4.0, name it too; the short clips here stay under that licence). All are computer voices made by Qwen3-TTS (Apache 2.0) and the pages say so.
 - `tool/voices/cast.py` speaks a chapter. It listens to each line with the matcher and makes a poor one again. Who speaks comes from assets/page.db.gz; a wrong speaker is corrected in `BY_HAND` of tool/page/build_page.py.
 - Workflow "Cast": `book` records a book, one job to a chapter, and publishes it as the voice `cast` in the release `audio-cast`. With `chapters` filled in it publishes nothing and leaves the sound as an artifact. `lines` records tool/sight/lines.json.
 
 ## Pages
 
-- A new room in Explore, "Sight and sound" (`sight` in web/src/rooms/list.ts): `then` and `paintings` so far. Everything else about rooms is in notes/ROOMS.md.
+- A new room in Explore, "Sight and sound" (`sight` in web/src/rooms/list.ts): `films`, `scenes`, `psalms`, `paintings` and `then`. Everything else about rooms is in notes/ROOMS.md.
 - The pictures are in web/public/pictures, with a small copy of each (`-s.webp`), and the website serves them itself. Pages ask for one by name with `host.sight(name)`. The app fetches it from the website the first time and keeps it (RoomsStore.sight), so the APK does not grow.
 - A painting plays by itself with or without its voice. When paintings.json has `long` for one, the page plays `painting-<id>.mp3` and follows the `s` (seconds) of each stop.
 
@@ -29,3 +29,15 @@ Owner 2026-12-23: "Start phase 13". Samples came first. On the first voices: "Th
 - `tool/sight/paintings.txt` and `paintings.py`: the Metropolitan Museum's paintings, only ones its list calls public domain. Every stop was looked at against the picture.
 
 - `tool/sight/photos.txt` and `photos.py`: the Library of Congress's Matson photographs. The tool reads each one's record and stops unless it says "No known restrictions".
+
+## Sound
+
+- What is said is in films.txt, psalms.txt, scenes.txt and paintings.txt; `tool/sight/lines.py` turns them into lines.json, and the workflow "Cast" with `lines` speaks them and leaves `lines-<1..12>.tar` on the release `sight-lines` (made by the workflow, never by hand).
+- Unpack those into one folder. Then `films.py`, `psalms.py`, `scenes.py` and `walks.py <lines folder> web/public/pictures [ids]` lay them over music and sounds and write both the mp3 files and the pages' lists (`web/src/rooms/content/films.json`, `psalms.json`, `scenes3d.json`; walks.py adds to `paintings.json`, so run it again after paintings.py). They skip anything with a line missing, and several can run at once. They need numpy, scipy, soundfile, onnxruntime and ffmpeg.
+- `ASR_MODEL` is a wav2vec2-base-960h letter model in ONNX form with its vocab.json beside it. It finds when each word is said, which is what lights the words up. A copy is not kept here.
+- `mix.py` is the workshop: every sound is made from noise and waves there. `under()` keeps the music and noise well below the voice while someone speaks. After mixing, the letter model still read 93 to 99 percent of the words of each film. Nobody has judged the music by ear yet.
+- 3D: third-order ambisonics through hrir.npz (Omnitone and SADIE, both named in the credits). Each scene has a version for headphones (`-h`) and one for loudspeakers.
+
+## Word films
+
+- web/src/rooms/films: kit.ts (letters and drawing), film.ts (what a line does: rise, break, drown, burn, soar and so on), scenes.ts (what is behind each film). Everything is drawn on a canvas from the clock of the sound, so a film can stop, jump back and be saved as a video on the device.

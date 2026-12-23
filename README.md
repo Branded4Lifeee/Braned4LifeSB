@@ -315,6 +315,7 @@ Not as an app. On an iPhone, open [the website](https://branded4life.net/StudyBi
 - Story books: [unfoldingWord® Open Bible Stories](https://www.openbiblestories.org), CC BY-SA 4.0, with the words unchanged. Pictures © [Sweet Publishing](https://sweetpublishing.com), CC BY-SA 3.0, made smaller for phones
 - Engravings: Gustave Doré (1832–1883), from The Doré Gallery of Bible Illustrations, Project Gutenberg eBook 8710 (public domain)
 - Computer voices, and Siege's voice: Kokoro-82M (Apache License 2.0), run on the website with ONNX Runtime (MIT) and phonemizer.js (Apache License 2.0)
+- Voices of the word films, paintings, psalms, scenes and full cast: Qwen3-TTS (Apache License 2.0), some built on the [Arabic Speech Corpus](http://en.arabicspeechcorpus.com) by Nawar Halabi (CC BY 4.0) and the Swahili recordings of Google's WAXAL corpus (CC BY-SA 4.0). 3D sound: [Omnitone](https://github.com/GoogleChrome/omnitone) (Apache License 2.0) with the SADIE measurements of the University of York
 - King James Version (public domain except in the United Kingdom, where the rights are the Crown's) and American Standard Version of 1901 (public domain)
 - Radio station list: [Radio Browser](https://www.radio-browser.info); stations play from their broadcasters
 

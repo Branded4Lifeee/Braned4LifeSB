@@ -259,6 +259,9 @@ void main() {
   test('men read what they recorded; a computer voice reads the rest', () {
     expect(Voice.barry.forBook('JHN'), Voice.barry);
     expect(Voice.barry.forBook('1EN'), Voice.michael);
+    expect(Voice.cast.forBook('MRK'), Voice.cast);
+    expect(Voice.cast.forBook('JHN'), Voice.barry);
+    expect(Voice.cast.forBook('1EN'), Voice.michael);
     expect(Voice.emma.forBook('1EN'), Voice.emma);
     expect(Voice.phone.forBook('1EN'), Voice.phone);
     expect(Voice.byId('nobody'), Voice.phone);

@@ -99,6 +99,14 @@ class AboutScreen extends StatelessWidget {
       'Hannah, Bella, Emma and Michael are made with Kokoro-82M, Apache License 2.0. github.com/hexgrad/kokoro',
     ),
     (
+      'Voices of the word films, paintings, psalms, scenes and full cast',
+      "Computer voices made with Qwen3-TTS, Apache License 2.0. Some are built on the Arabic Speech Corpus by Nawar Halabi, CC BY 4.0, en.arabicspeechcorpus.com, and on the Swahili recordings of Google's WAXAL corpus, CC BY-SA 4.0. None of them is the voice of the person recorded.",
+    ),
+    (
+      '3D sound',
+      'Placed around the listener with the head measurements of the SADIE project, University of York, as packaged in Omnitone by Google, Apache License 2.0. The music, wind, water and crowds are made by the app.',
+    ),
+    (
       'Christian radio',
       "Stations are found through Radio Browser (radio-browser.info), a free list kept by volunteers, and played from the broadcasters' own streams. Playing one tells Radio Browser it was chosen, and it and the station see your internet address, as any website does. Not offered in the United Kingdom.",
     ),
