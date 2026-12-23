@@ -19,20 +19,30 @@ RoomFile? readRoomFile(Object? value) => switch (value) {
   ),
   _ => null,
 };
-Map<String, String>? writeRoomFile(RoomFile? file) => file == null
-    ? null
-    : {'type': file.type, 'data': base64Encode(file.bytes)};
+Map<String, String>? writeRoomFile(RoomFile? file) =>
+    file == null ? null : {'type': file.type, 'data': base64Encode(file.bytes)};
 
 class RoomsStore {
-  const RoomsStore({this.folder = _folder, this.host = 'branded4life.net'});
+  const RoomsStore({
+    this.folder = _folder,
+    this.host = 'branded4life.net',
+    this.token = '',
+  });
 
   final Future<Directory> Function() folder;
   final String host;
 
+  /// Who is signed in, so that Siege knows how many questions are left.
+  final String token;
+
   static Future<Directory> _folder() async =>
       Directory('${(await getApplicationSupportDirectory()).path}/rooms');
 
-  static const _ends = {'audio/mp4': 'm4a', 'audio/webm': 'webm'};
+  static const _ends = {
+    'audio/mp4': 'm4a',
+    'audio/webm': 'webm',
+    'image/jpeg': 'jpg',
+  };
   static final _name = RegExp(r'^[a-z0-9.-]{1,80}$');
 
   Future<List<File>> _files(String name) async {
@@ -72,8 +82,11 @@ class RoomsStore {
     }
   }
 
-  /// Only the pages that carry a story from one house to another.
-  static final _path = RegExp(r'^/tales(/[a-z0-9]{16}(/\w+)?)?(\?[^#\s]*)?$');
+  /// Only the pages that carry a story from one house to another, the parts
+  /// of Siege the rooms use, and making a link.
+  static final _path = RegExp(
+    r'^/(tales(/[a-z0-9]{16}(/\w+)?)?|siege/(status|hear|check|teach)|shares)(\?[^#\s]*)?$',
+  );
 
   Future<(int, RoomFile?)> _ask(
     String method,
@@ -93,6 +106,9 @@ class RoomsStore {
       request.headers
         ..set('x-b4l', '1')
         ..set('x-b4l-client', 'app');
+      if (token.isNotEmpty && path.startsWith('/siege/')) {
+        request.headers.set('authorization', 'Bearer $token');
+      }
       final body = file?.bytes ?? (json == null ? null : utf8.encode(json));
       if (body != null) {
         request.headers.contentType = ContentType.parse(

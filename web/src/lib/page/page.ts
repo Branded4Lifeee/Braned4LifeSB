@@ -187,6 +187,7 @@ export type Aside =
   | { kind: 'josephus'; verse: number; story: Reading['josephus'][number] }
   | { kind: 'question'; verse: number; question: string }
   | { kind: 'echo'; verse: number; to: Place; last: number; read: boolean }
+  | { kind: 'around'; verse: number }
   | { kind: 'ghost'; verse: number; note: string; years: number }
   | { kind: 'who'; verse: number; word: string; sure: boolean; names: Person[] };
 

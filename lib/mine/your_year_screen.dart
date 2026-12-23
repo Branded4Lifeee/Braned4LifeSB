@@ -6,6 +6,7 @@ import '../data/user_data.dart';
 import '../device/device.dart';
 import '../i18n/i18n.dart';
 import '../prayer/prayer_journal_screen.dart';
+import '../rooms/daily.dart';
 import '../settings.dart';
 import '../study/sermons_screen.dart';
 import '../ui/gallery.dart';
@@ -63,6 +64,7 @@ class YearInBible {
           ..sort((a, b) => a.answered.compareTo(b.answered));
     answered = answeredPrayers.length;
     learning = userData.memories().length;
+    done = deedsIn(settings, year);
     final marks = userData.all();
     notes = marks.where((m) => m.$2.note.isNotEmpty).length;
     highlights = marks.where((m) => m.$2.highlight != null).length;
@@ -80,6 +82,9 @@ class YearInBible {
   /// The prayers answered this year, the earliest first.
   var answeredPrayers = <Prayer>[];
   var learning = 0;
+
+  /// Things done because of a chapter (web/src/rooms/pages/Deed.svelte).
+  var done = 0;
   var notes = 0;
   var highlights = 0;
 
@@ -145,6 +150,8 @@ class _YourYearScreenState extends State<YourYearScreen> {
         '${y.sermons} ${y.sermons == 1 ? 'set' : 'sets'} of sermon notes',
       if (y.answered > 0)
         '${y.answered} answered ${y.answered == 1 ? 'prayer' : 'prayers'}',
+      if (y.done > 0)
+        '${y.done} ${y.done == 1 ? 'thing' : 'things'} done because of a chapter',
       if (y.notes > 0)
         '${y.notes} verse ${y.notes == 1 ? 'note' : 'notes'} kept in all',
       if (y.highlights > 0)
@@ -361,7 +368,8 @@ class _YourYearScreenState extends State<YourYearScreen> {
     );
   }
 
-  int _run(int year) => bestRunIn(readingDays(widget.settings, widget.userData), year);
+  int _run(int year) =>
+      bestRunIn(readingDays(widget.settings, widget.userData), year);
 
   List<(String, int)> _topBooks(YearInBible y) =>
       (y.byBook.entries.toList()..sort((a, b) => b.value.compareTo(a.value)))
@@ -374,9 +382,22 @@ class _YourYearScreenState extends State<YourYearScreen> {
     final top = _topBooks(y);
     final days = y.days.length;
     return [
-      StorySlide(eyebrow: 'Your ${y.year}', line: 'A year in the Bible', sub: 'Tap to go on. Hold to pause.'),
-      StorySlide(eyebrow: 'Chapters read', number: y.chapters, line: 'chapters read, on $days ${days == 1 ? 'day' : 'days'}'),
-      if (run > 1) StorySlide(eyebrow: 'Your longest streak', number: run, line: 'days in a row with the Bible open'),
+      StorySlide(
+        eyebrow: 'Your ${y.year}',
+        line: 'A year in the Bible',
+        sub: 'Tap to go on. Hold to pause.',
+      ),
+      StorySlide(
+        eyebrow: 'Chapters read',
+        number: y.chapters,
+        line: 'chapters read, on $days ${days == 1 ? 'day' : 'days'}',
+      ),
+      if (run > 1)
+        StorySlide(
+          eyebrow: 'Your longest streak',
+          number: run,
+          line: 'days in a row with the Bible open',
+        ),
       StorySlide(
         eyebrow: 'Your busiest month',
         word: _months[y.busiest],
@@ -395,7 +416,9 @@ class _YourYearScreenState extends State<YourYearScreen> {
         StorySlide(
           eyebrow: 'Books finished',
           number: y.finished.length,
-          line: y.finished.length == 1 ? 'book read from start to end' : 'books read from start to end',
+          line: y.finished.length == 1
+              ? 'book read from start to end'
+              : 'books read from start to end',
           list: y.finished.take(6).toList(),
         ),
       if (y.notes + y.highlights > 0)
@@ -404,8 +427,10 @@ class _YourYearScreenState extends State<YourYearScreen> {
           number: y.notes + y.highlights,
           line: 'notes and highlights',
           sub: [
-            if (y.notes > 0) '${y.notes} verse ${y.notes == 1 ? 'note' : 'notes'}',
-            if (y.highlights > 0) '${y.highlights} ${y.highlights == 1 ? 'verse' : 'verses'} highlighted',
+            if (y.notes > 0)
+              '${y.notes} verse ${y.notes == 1 ? 'note' : 'notes'}',
+            if (y.highlights > 0)
+              '${y.highlights} ${y.highlights == 1 ? 'verse' : 'verses'} highlighted',
           ].join(' · '),
         ),
       if (y.answered > 0)
@@ -417,7 +442,11 @@ class _YourYearScreenState extends State<YourYearScreen> {
           quoteSub: 'Answered ${y.answeredPrayers.last.answered}',
         ),
       if (y.sermons > 0)
-        StorySlide(eyebrow: 'Sermon notes', number: y.sermons, line: 'sets of sermon notes kept'),
+        StorySlide(
+          eyebrow: 'Sermon notes',
+          number: y.sermons,
+          line: 'sets of sermon notes kept',
+        ),
       StorySlide(
         eyebrow: 'Your ${y.year}',
         line: 'Your word is a lamp to my feet and a light to my path.',
@@ -437,10 +466,20 @@ class _YourYearScreenState extends State<YourYearScreen> {
       rows: [
         if (run > 1) ('$run', 'days in a row, my longest streak'),
         if (y.finished.isNotEmpty)
-          ('${y.finished.length}', y.finished.length == 1 ? 'book read from start to end' : 'books read from start to end'),
+          (
+            '${y.finished.length}',
+            y.finished.length == 1
+                ? 'book read from start to end'
+                : 'books read from start to end',
+          ),
         if (top.isNotEmpty) ('★', 'Most time in ${top.first.$1}'),
-        if (y.answered > 0) ('${y.answered}', y.answered == 1 ? 'prayer answered' : 'prayers answered'),
-        if (y.notes + y.highlights > 0) ('${y.notes + y.highlights}', 'notes and highlights'),
+        if (y.answered > 0)
+          (
+            '${y.answered}',
+            y.answered == 1 ? 'prayer answered' : 'prayers answered',
+          ),
+        if (y.notes + y.highlights > 0)
+          ('${y.notes + y.highlights}', 'notes and highlights'),
       ],
     );
   }
@@ -457,13 +496,18 @@ class _PlayYear extends StatefulWidget {
   State<_PlayYear> createState() => _PlayYearState();
 }
 
-class _PlayYearState extends State<_PlayYear> with SingleTickerProviderStateMixin {
-  late final _pulse = AnimationController(vsync: this, duration: const Duration(milliseconds: 2400));
+class _PlayYearState extends State<_PlayYear>
+    with SingleTickerProviderStateMixin {
+  late final _pulse = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 2400),
+  );
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
-    final still = (MediaQuery.maybeDisableAnimationsOf(context) ?? false) ||
+    final still =
+        (MediaQuery.maybeDisableAnimationsOf(context) ?? false) ||
         const bool.fromEnvironment('FLUTTER_TEST');
     if (!still && !_pulse.isAnimating) _pulse.repeat();
   }
@@ -488,10 +532,20 @@ class _PlayYearState extends State<_PlayYear> with SingleTickerProviderStateMixi
           gradient: RadialGradient(
             center: Alignment.bottomLeft,
             radius: 2,
-            colors: [fire.withValues(alpha: 0.32), theme.colorScheme.surfaceContainer],
+            colors: [
+              fire.withValues(alpha: 0.32),
+              theme.colorScheme.surfaceContainer,
+            ],
             stops: const [0, 0.6],
           ),
-          boxShadow: [BoxShadow(color: fire.withValues(alpha: 0.35), blurRadius: 50, spreadRadius: -24, offset: const Offset(0, 20))],
+          boxShadow: [
+            BoxShadow(
+              color: fire.withValues(alpha: 0.35),
+              blurRadius: 50,
+              spreadRadius: -24,
+              offset: const Offset(0, 20),
+            ),
+          ],
         ),
         child: InkWell(
           borderRadius: BorderRadius.circular(22),
@@ -503,7 +557,9 @@ class _PlayYearState extends State<_PlayYear> with SingleTickerProviderStateMixi
                 AnimatedBuilder(
                   animation: _pulse,
                   builder: (context, child) {
-                    final v = Curves.easeOutQuint.transform((_pulse.value / 0.7).clamp(0.0, 1.0));
+                    final v = Curves.easeOutQuint.transform(
+                      (_pulse.value / 0.7).clamp(0.0, 1.0),
+                    );
                     return Container(
                       width: 56,
                       height: 56,
@@ -511,13 +567,20 @@ class _PlayYearState extends State<_PlayYear> with SingleTickerProviderStateMixi
                         shape: BoxShape.circle,
                         color: gold,
                         boxShadow: [
-                          BoxShadow(color: gold.withValues(alpha: 0.6 * (1 - v)), spreadRadius: 18 * v),
+                          BoxShadow(
+                            color: gold.withValues(alpha: 0.6 * (1 - v)),
+                            spreadRadius: 18 * v,
+                          ),
                         ],
                       ),
                       child: child,
                     );
                   },
-                  child: Icon(Icons.play_arrow_rounded, size: 30, color: theme.colorScheme.onPrimary),
+                  child: Icon(
+                    Icons.play_arrow_rounded,
+                    size: 30,
+                    color: theme.colorScheme.onPrimary,
+                  ),
                 ),
                 const SizedBox(width: 16),
                 Expanded(
@@ -526,12 +589,17 @@ class _PlayYearState extends State<_PlayYear> with SingleTickerProviderStateMixi
                     children: [
                       Text(
                         'Play your ${widget.year}',
-                        style: theme.textTheme.titleLarge?.copyWith(fontFamily: 'Spectral', fontWeight: FontWeight.w600),
+                        style: theme.textTheme.titleLarge?.copyWith(
+                          fontFamily: 'Spectral',
+                          fontWeight: FontWeight.w600,
+                        ),
                       ),
                       const SizedBox(height: 2),
                       Text(
                         'Your year as a story, with a picture to share at the end.',
-                        style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.onSurfaceVariant),
+                        style: theme.textTheme.bodySmall?.copyWith(
+                          color: theme.colorScheme.onSurfaceVariant,
+                        ),
                       ),
                     ],
                   ),

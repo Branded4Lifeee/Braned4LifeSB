@@ -2,7 +2,7 @@
 // shown by lib/rooms/rooms_page.dart, which answers through `B4L`.
 import { mount } from 'svelte';
 import Rooms from './Rooms.svelte';
-import { artPath, flush, setHost, type BookName, type Host, type Story } from './host';
+import { artPath, flush, setHost, type BookName, type Given, type Host, type Story } from './host';
 import { setWords } from 'virtual:room-words';
 import { themeOf, type ThemeName } from '../lib/themes';
 import type { Recipe } from '../lib/page/look';
@@ -21,6 +21,7 @@ interface From {
   access: ('easy' | 'calm' | 'big' | 'contrast')[];
   /** The bigger letters the phone itself is set to, 1 for none. */
   scale: number;
+  given: (Omit<Given, 'picture'> & { picture?: { type: string; data: string } }) | null;
 }
 declare global {
   interface Window {
@@ -93,6 +94,18 @@ window.b4lRooms = (from) => {
     fetchFile: async (path) => unpacked(await ask('file', path)),
     sabbath: (until) => tell('sabbath', until),
     resting: from.resting,
+    given: from.given && { ...from.given, picture: unpacked(from.given.picture ?? null) ?? undefined },
+    verse: () => ask('verse'),
+    reading: () => ask('reading'),
+    read: (place) => ask('read', place),
+    due: () => ask('due'),
+    practised: (place, knew) => ask('practised', { ...place, knew }),
+    learn: (places) => ask('learn', places),
+    praying: () => ask('praying'),
+    streak: () => ask('streak'),
+    remember: (title, cards) => ask('remember', { title, cards }),
+    photo: async (where) => unpacked(await ask('photo', where)),
+    awake: (on) => tell('awake', on),
     site: 'https://branded4life.net/StudyBible/',
   };
   setHost(host);

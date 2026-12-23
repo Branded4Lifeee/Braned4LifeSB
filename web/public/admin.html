@@ -47,7 +47,7 @@
 <body>
 <main>
   <h1>Admin</h1>
-  <nav id="tabs" hidden><button data-tab="reports">Reports</button><button data-tab="siege">Siege</button><button data-tab="studies">Studies</button></nav>
+  <nav id="tabs" hidden><button data-tab="reports">Reports</button><button data-tab="siege">Siege</button><button data-tab="studies">Studies</button><button data-tab="check">Checks</button></nav>
   <p class="quiet" data-for="siege" hidden>Everyone can ask Siege. Unlocked accounts get Siege's deepest answers, Go deeper and sermon plans, within the daily limits. Full accounts have no daily limit. Only you can make an account Full: nobody gets it by signing up or giving.</p>
   <div id="app"><p class="quiet">Loading…</p></div>
 </main>
@@ -108,6 +108,33 @@
       for (const a of accounts) listEl.append(card(a));
     } catch (e) {
       listEl.innerHTML = `<p class="error">${esc(e.message)}</p>`;
+    }
+  }
+
+  const VERDICT = { scripture: 'In Scripture', context: 'Out of context', absent: 'Not in the Bible', debated: 'Christians differ', unsure: 'Not settled' };
+  async function showCheck(box, body) {
+    try {
+      const { open, samples } = await call('check', body);
+      box.innerHTML = `<p><strong>${open ? 'Open to everyone.' : 'Closed. Only you can use it.'}</strong></p><div class="row"><button class="primary" data-run>Run the ten samples</button><button data-open>${open ? 'Close it again' : 'Open it to everyone'}</button></div><p class="error" hidden></p><ol>${samples.map((s) => `<li><p>${esc(s)}</p><div></div></li>`).join('')}</ol>`;
+      box.querySelector('[data-open]').onclick = () => showCheck(box, { open: !open });
+      box.querySelector('[data-run]').onclick = async (e) => {
+        e.target.disabled = true;
+        const places = box.querySelectorAll('ol div');
+        for (const [i, text] of samples.entries()) {
+          places[i].innerHTML = '<p class="quiet">Weighing…</p>';
+          try {
+            const r = await fetch('/StudyBible/api/siege/check', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json', 'x-b4l': '1' }, body: JSON.stringify({ text, lang: 'en' }) });
+            const d = await r.json().catch(() => ({}));
+            if (!r.ok) throw new Error(d.error || 'No answer');
+            places[i].innerHTML = d.claims.map((c) => `<p><strong>${VERDICT[c.verdict]}</strong>: ${esc(c.claim)}<br>${esc(c.why)}<br><span class="quiet">${esc(c.refs.join(', '))}</span></p>`).join('') || '<p class="quiet">Nothing to look up in it.</p>';
+          } catch (err) {
+            places[i].innerHTML = `<p class="error">${esc(err.message)}</p>`;
+          }
+        }
+        e.target.disabled = false;
+      };
+    } catch (e) {
+      box.innerHTML = `<p class="error">${esc(e.message)}</p>`;
     }
   }
 
@@ -251,6 +278,11 @@
       <h2>Public studies</h2>
       <p class="quiet">Studies people listed in the public gallery, newest first. Three reports hide one on their own; take down anything that should not be there.</p>
       <ul id="studies"></ul>
+      </section>
+      <section data-for="check">
+      <h2>Check this teaching</h2>
+      <p class="quiet">Ten sample posts. Run them, read what Siege says, and open it to everyone when you are happy with it.</p>
+      <div id="check"></div>
       </section>`;
     const tabs = document.getElementById('tabs');
     tabs.hidden = false;
@@ -264,6 +296,7 @@
         showProblems(document.getElementById('problems'));
         showReported(document.getElementById('reported'));
       } else if (tab === 'studies') showStudies(document.getElementById('studies'));
+      else if (tab === 'check') showCheck(document.getElementById('check'));
       else show(list, '');
     };
     const list = document.getElementById('list');

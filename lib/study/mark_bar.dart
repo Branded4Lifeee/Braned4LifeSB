@@ -9,6 +9,7 @@ import '../siege/siege_screen.dart';
 import 'art_studio.dart';
 import 'verse_picture.dart';
 import '../i18n/i18n.dart';
+import '../page/around.dart';
 
 /// Highlight colours, translucent so text stays readable in every theme.
 const highlightColors = [
@@ -25,7 +26,7 @@ String _colorHighlight(int index) => switch (index) {
 };
 
 /// Highlight, bookmark and note controls for one verse.
-class MarkBar extends StatelessWidget {
+class MarkBar extends StatefulWidget {
   const MarkBar({
     super.key,
     required this.userData,
@@ -35,6 +36,7 @@ class MarkBar extends StatelessWidget {
     this.language,
     this.onClip,
     this.onXray,
+    this.ref,
   });
 
   /// Opens the page that makes a video of the verse, where there is one.
@@ -53,8 +55,31 @@ class MarkBar extends StatelessWidget {
   /// The verse with its reference, as copied or shared.
   final String quote;
 
+  /// The verse as "JER 29:11": what stands around it can go along when it is
+  /// one of the hundred quoted by themselves.
+  final String? ref;
+
+  @override
+  State<MarkBar> createState() => _MarkBarState();
+}
+
+class _MarkBarState extends State<MarkBar> {
+  var _withAround = false;
+
+  UserData get userData => widget.userData;
+  Passage get passage => widget.passage;
+  String? get original => widget.original;
+  OriginalLanguage? get language => widget.language;
+  VoidCallback? get onClip => widget.onClip;
+  VoidCallback? get onXray => widget.onXray;
+
   @override
   Widget build(BuildContext context) {
+    final ref = widget.ref;
+    final around = ref == null ? null : AroundIt.now.value?.of(ref);
+    final quote = around != null && _withAround
+        ? '${widget.quote}\n\n${aroundText(around)}'
+        : widget.quote;
     final device = DeviceScope.of(context);
     return ListenableBuilder(
       listenable: userData,
@@ -113,6 +138,14 @@ class MarkBar extends StatelessWidget {
                   onPressed: () => save(highlight: index),
                 ),
             ]),
+            if (around != null)
+              CheckboxListTile(
+                dense: true,
+                controlAffinity: ListTileControlAffinity.leading,
+                value: _withAround,
+                onChanged: (on) => setState(() => _withAround = on ?? false),
+                title: Text(t('Include the context when I share it')),
+              ),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 4),
               child: Row(

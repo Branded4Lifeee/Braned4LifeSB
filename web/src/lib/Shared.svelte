@@ -9,6 +9,9 @@
   import { fetchShare, markPublic, type Share } from './shares';
   import { follow, readBody, getStudy, stepName } from './studies';
 
+  import Claims from '../rooms/parts/Claims.svelte';
+  import { partsOf, type Checked } from '../rooms/parts/claims';
+  import { chapter as loadChapter } from './data';
   import SharedSermon from './SharedSermon.svelte';
   import SharedService from './SharedService.svelte';
   import type { Place } from './settings.svelte';
@@ -31,6 +34,23 @@
     const s = await follow(books, share);
     busy = false;
     openStudy(s.id);
+  }
+  const bookOf = (code: string) => books.find((b) => b.code === code);
+  const nameOf = (ref: string) => {
+    const p = partsOf(ref);
+    return p ? `${bookOf(p.code)?.name.replace(/^Psalms$/, 'Psalm') ?? p.code} ${p.chapter}${p.from ? `:${p.from}${p.to! > p.from ? `–${p.to}` : ''}` : ''}` : ref;
+  };
+  async function wordsOf(ref: string) {
+    const p = partsOf(ref);
+    const b = p && bookOf(p.code);
+    if (!p || !b) return '';
+    const n = (label: string) => parseInt(label, 10);
+    return (await loadChapter(b.id, p.chapter)).filter((v) => n(v.label) >= (p.from ?? 1) && n(v.label) <= (p.to ?? 3)).map((v) => v.english).join(' ');
+  }
+  function openRef(ref: string) {
+    const p = partsOf(ref);
+    const b = p && bookOf(p.code);
+    if (p && b) go({ book: b.id, chapter: p.chapter, verse: p.from });
   }
   let share: Share | null = $state(null);
   let problem = $state('');
@@ -78,6 +98,10 @@
     <SharedSermon {id} title={share.title} body={share.body as { date: string; text: string }} {books} {go} {openSermon} />
   {:else if share && share.kind === 'service'}
     <SharedService {id} title={share.title} body={share.body} {books} {go} />
+  {:else if share && share.kind === 'check'}
+    <h1>{share.title}</h1>
+    <Claims claims={(share.body as { claims: Checked[] }).claims} words={wordsOf} name={nameOf} open={openRef} />
+    <p class="quiet">{t('Siege, an AI trained on the Bible, weighed these claims. It can be mistaken: open the verses and read around them.')}</p>
   {:else if share && share.kind !== 'friend'}
     <h1>{share.title}</h1>
     <p class="quiet">{t('This version of the site cannot open this kind of link yet. Reload the page to get the newest version.')}</p>

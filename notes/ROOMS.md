@@ -8,6 +8,8 @@ Built 2026-12-23. Owner: "I want all of 7 and 8 and then the version to be 2.0.0
 | Guided paths | `life` | first, letters, answered, swap, freedom, grief, fast, marriage, money, sabbath, walkpray, hand (C11) |
 | Family and sharing | `home` | altar, school, youth, draw, voice (F6), tonight (F7), street (J14), kit (J16), card (J17), doors (J19) |
 
+A fourth, Every day (`daily`: begin, deed, house, teach, around, check), came with phase 12: notes/DAILY.md.
+
 The address on the website is /StudyBible/<room>/<page>.
 
 ## One set of pages, two places

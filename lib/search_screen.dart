@@ -11,6 +11,8 @@ import 'data/user_data.dart';
 import 'guide/guide_content.dart';
 import 'i18n/i18n.dart';
 import 'offline/extras.dart';
+import 'page/around.dart';
+import 'page/aside_sheet.dart';
 import 'study/dictionary_screen.dart';
 import 'study/name_screen.dart';
 import 'ui/panels.dart';
@@ -497,6 +499,26 @@ class _SearchScreenState extends State<SearchScreen> {
     ]),
   ];
 
+  /// [snippet], with the way to what stands around a verse quoted by itself.
+  Widget _withAround(Passage at, Widget snippet) {
+    final around = AroundIt.now.value?.of(
+      '${widget.repository.book(at.book).code} ${at.chapter}:${at.verse}',
+    );
+    if (around == null) return snippet;
+    return Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        snippet,
+        TextButton.icon(
+          style: TextButton.styleFrom(padding: EdgeInsets.zero),
+          onPressed: () => showAround(context, widget.repository, at, around),
+          icon: const Icon(Icons.wrap_text, size: 18),
+          label: Text(t('Read around it')),
+        ),
+      ],
+    );
+  }
+
   /// The verse text with the searched words picked out, starting close enough
   /// to the first of them to be seen.
   Widget _snippet(String text) {
@@ -640,7 +662,7 @@ class _SearchScreenState extends State<SearchScreen> {
                 return ListTile(
                   contentPadding: const EdgeInsets.symmetric(horizontal: 4),
                   title: Text(result.label),
-                  subtitle: _snippet(result.text),
+                  subtitle: _withAround(result.target, _snippet(result.text)),
                   onTap: () => _go(result.target),
                 );
               },

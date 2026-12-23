@@ -14,6 +14,8 @@
   import { onChange, memories } from './user/store';
   import { saving } from './user/status.svelte';
   import BackupNudge from './BackupNudge.svelte';
+  import DayStart from './DayStart.svelte';
+  import { aroundOf, aroundText } from './page/around.svelte';
   import PairCard from './PairCard.svelte';
   import Streak from './Streak.svelte';
   import DevotionalCard from './DevotionalCard.svelte';
@@ -50,7 +52,7 @@
     openPrayer: () => void;
     openFeasts: () => void;
     openLight: () => void;
-    openMoment: (room: 'now' | 'discover' | 'home' | 'life', key: string) => void;
+    openMoment: (room: 'now' | 'discover' | 'home' | 'life' | 'daily', key: string) => void;
     openPath: (id: string | null, step?: number | null) => void;
     openMemory: () => void;
     openYours: () => void;
@@ -212,7 +214,7 @@
   async function shareVerse() {
     const v = verse;
     if (!v) return;
-    const text = `“${v.text}” ${v.ref}`;
+    const text = `“${v.text}” ${v.ref}${around && aroundOpen ? `\n\n${aroundText(around)}` : ''}`;
     const url = `${location.origin}${at('')}`;
     try {
       if (navigator.share) await navigator.share({ text, url });
@@ -222,6 +224,14 @@
       }
     } catch {}
   }
+
+  /** "JER 29:11", when it is one of the hundred verses quoted by themselves. */
+  const around = $derived.by(() => {
+    const p = verse?.place;
+    const code = p && books.find((b) => b.id === p.book)?.code;
+    return code ? aroundOf(`${code} ${p.chapter}:${p.verse}`) : null;
+  });
+  let aroundOpen = $state(false);
 
   const inGroup = $derived(following.some((k) => k.startsWith('own.g-')));
 
@@ -253,15 +263,21 @@
         <div class="vod-foot">
           <span>{v.ref}</span>
           <span class="acts">
+            {#if around}<button class="soft" aria-expanded={aroundOpen} onclick={() => (aroundOpen = !aroundOpen)}>{t('Read around it')}</button>{/if}
             {#if v.place}<button class="soft" onclick={() => v.place && go(v.place)}>{t('Read in context')}</button>{/if}
             <button class="soft round" onclick={shareVerse} aria-label={sharedVerse ? t('Copied') : t('Share the verse')}>
               <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" /></svg>
             </button>
           </span>
         </div>
+        {#if around && aroundOpen}
+          <dl class="around"><dt>{t('Who is speaking, and to whom')}</dt><dd>{around[0]}</dd><dt>{t('Just before')}</dt><dd>{around[1]}</dd><dt>{t('Just after')}</dt><dd>{around[2]}</dd></dl>
+        {/if}
       </div>
     </section>
   {/if}
+
+  <DayStart open={(key) => openMoment('daily', key)} />
 
   <section class="next" aria-labelledby="next-title">
     {#if today}
@@ -500,6 +516,9 @@
     color: color-mix(in srgb, var(--text) 80%, var(--muted));
     font-size: 0.92rem;
   }
+  .around { margin: var(--space-4) 0 0; }
+  .around dt { font: 600 0.78rem var(--ui-font); color: var(--accent); }
+  .around dd { margin: 2px 0 var(--space-3); line-height: 1.5; }
   .acts {
     display: flex;
     gap: var(--space-2);

@@ -39,6 +39,8 @@ import 'offline/extras.dart';
 import 'offline/offline_screen.dart';
 import 'radio/directory.dart';
 import 'rooms/rest_screen.dart';
+import 'page/around.dart';
+import 'rooms/daily.dart';
 import 'rooms/rooms_page.dart';
 import 'radio/klove.dart';
 import 'radio/radio_bar.dart';
@@ -370,6 +372,8 @@ class _ShellState extends State<Shell>
       widget.homeWidgets?.listen(_openFromWidget);
       _takeFromWidgets();
       _keepReminder();
+      _takeDeed();
+      unawaited(AroundIt.load());
       _sendCar();
       _lookForUpdate(opening: true);
       unawaited(_fetchBibles());
@@ -407,6 +411,10 @@ class _ShellState extends State<Shell>
       siege.loadStatus().catchError((_) {});
     });
   }
+
+  /// The evening's answer to Do one thing, tapped on its notification.
+  void _takeDeed() =>
+      takeDeedAnswer(widget.settings, DeviceScope.of(context)).ignore();
 
   /// Sets the saved reminder again, in case the phone has dropped it.
   Future<void> _keepReminder() async {
@@ -497,6 +505,7 @@ class _ShellState extends State<Shell>
       _lookAround();
       _lookForUpdate();
       _takeFromWidgets();
+      _takeDeed();
       sync.resumed();
       unread.refresh();
     } else if (state != AppLifecycleState.detached) {
@@ -732,6 +741,8 @@ class _ShellState extends State<Shell>
         _search();
       case WidgetOpen.signin:
         break;
+      case WidgetOpen.picture:
+        _checkTeaching(RoomGiven(picture: target.picture));
       case WidgetOpen.shared:
         // A live room, a church page, a verse passed on.
         if (livePathIn(target.text!) case final path?) {
@@ -780,12 +791,74 @@ class _ShellState extends State<Shell>
         // The first verse the words name, as in "see John 3:16"; otherwise
         // the words are searched for.
         final found = findRefs(widget.repository, target.text!);
+        // More than a reference: a post, which may want weighing.
+        final words = target.text!.trim();
+        if (words.length > 80 || Uri.tryParse(words)?.scheme == 'https') {
+          unawaited(_sharedPost(words, found.firstOrNull?.passage));
+          return;
+        }
         if (found.isNotEmpty) {
           _read(found.first.passage);
         } else {
           _search(target.text);
         }
     }
+  }
+
+  /// What to do with a post another app shared: check it, or open the verse
+  /// it names.
+  Future<void> _sharedPost(String words, Passage? at) async {
+    final book = at == null ? null : widget.repository.book(at.book);
+    final check = await showModalBottomSheet<bool>(
+      context: context,
+      showDragHandle: true,
+      useSafeArea: true,
+      builder: (sheet) => Column(
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          ListTile(
+            leading: const Icon(Icons.fact_check_outlined),
+            title: Text(t('Check this teaching')),
+            subtitle: Text(t('Is that post really in the Bible?')),
+            onTap: () => Navigator.of(sheet).pop(true),
+          ),
+          ListTile(
+            leading: Icon(at == null ? Icons.search : Icons.menu_book_outlined),
+            title: Text(
+              at == null
+                  ? t('Search')
+                  : '${book!.name} ${at.chapter}'
+                        '${at.verse == null ? '' : ':${at.verse}'}',
+            ),
+            onTap: () => Navigator.of(sheet).pop(false),
+          ),
+          const SizedBox(height: 16),
+        ],
+      ),
+    );
+    if (check == null || !mounted) return;
+    if (check) {
+      _checkTeaching(RoomGiven(text: words));
+    } else if (at != null) {
+      _read(at);
+    } else {
+      _search(words);
+    }
+  }
+
+  Future<void> _checkTeaching(RoomGiven given) async {
+    final to = await Navigator.of(context).push<Passage>(
+      MaterialPageRoute(
+        builder: (_) => RoomsPage(
+          'check',
+          repository: widget.repository,
+          settings: widget.settings,
+          userData: widget.userData,
+          given: given,
+        ),
+      ),
+    );
+    if (to != null && mounted) _read(to);
   }
 
   Future<void> _openShare(String id) async {

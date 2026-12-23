@@ -1,4 +1,4 @@
-/// The rooms of phases 7 and 8, for Explore. The website has the same list in
+/// The rooms, for Explore. The website has the same list in
 /// web/src/rooms/list.ts; test/rooms_test.dart checks that they match.
 library;
 
@@ -13,6 +13,20 @@ RoomCard _room(String key, String title, String under, IconData icon) =>
 
 /// Each wing's rooms, under the headings they have there.
 final roomWings = <String, List<(String?, List<RoomCard>)>>{
+  'daily': [
+    (msg('Today'), [
+      _room('begin', msg('Start my day'), msg('Five, ten or twenty minutes that play by themselves'), Icons.play_circle_outline),
+      _room('deed', msg('Do one thing'), msg('One small thing from today’s chapter'), Icons.task_alt),
+    ]),
+    (msg('Make it stay'), [
+      _room('house', msg('Memory house'), msg('Leave verses in the rooms of your own home'), Icons.home_outlined),
+      _room('teach', msg('Teach it back'), msg('Explain a passage aloud, and see what you caught'), Icons.record_voice_over_outlined),
+    ]),
+    (msg('Read it right'), [
+      _room('around', msg('Read around it'), msg('A hundred famous verses, with what stands around them'), Icons.wrap_text),
+      _room('check', msg('Check this teaching'), msg('Is that post really in the Bible?'), Icons.fact_check_outlined),
+    ]),
+  ],
   'world': [
     (msg('On the map'), [
       _room('stand', msg('Stand here'), msg('Choose a place and see all that happened there'), Icons.location_on_outlined),

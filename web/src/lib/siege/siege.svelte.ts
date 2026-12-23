@@ -534,6 +534,23 @@ function rememberPlan(a: SermonPlanAsk, text: string, refs: string[], credits: s
   pushConversation(c);
 }
 
+/** Questions from elsewhere (Teach it back) go into the history too, each asked again from tomorrow. */
+export function keepCards(title: string, cards: { q: string; a: string; ref: string }[]) {
+  const now = Date.now();
+  const c: Conversation = {
+    id: newId(),
+    title: title.slice(0, 80),
+    said: cards.flatMap(({ q, a, ref }, i): Said[] => [
+      { role: 'user', content: q, at: now + i * 2 },
+      { role: 'assistant', content: `${a} [[${ref.replace(/[ :]/g, '.')}]]`, refs: [ref.replace(/[ :]/g, '.')], card: newCard({ q, a, ref: ref.replace(/[ :]/g, '.') }, now), at: now + i * 2 + 1 },
+    ]),
+    at: now,
+  };
+  siege.conversations = [c, ...siege.conversations];
+  keep();
+  pushConversation(c);
+}
+
 export async function planSermon(a: SermonPlanAsk) {
   if (sermonPlan.busy || (!a.topic.trim() && !a.passage.trim())) return;
   if (!navigator.onLine) {

@@ -26,7 +26,7 @@ export interface Env {
 
 // list, notes and plan bodies are the study file of web/src/lib/user/share.ts
 // (book codes), the same as the app's lib/data/study_share.dart.
-export const KINDS = ['study', 'plan', 'verse', 'pack', 'sermon', 'friend', 'list', 'notes', 'service'] as const;
+export const KINDS = ['study', 'plan', 'verse', 'pack', 'sermon', 'friend', 'list', 'notes', 'service', 'check'] as const;
 export type Kind = (typeof KINDS)[number];
 export const SHARE_ID = /^[a-z0-9]{10}$/;
 /** A study of 5,000 noted verses fits; anything larger is not a share. */
@@ -93,6 +93,19 @@ export function checkedShare(raw: unknown): { kind: Kind; title: string; body: u
       items.push({ kind: i.kind, title: i.title, text: i.text });
     }
     return { kind: 'service', title: title.trim(), body: { date: b.date, items } };
+  }
+  if (kind === 'check') {
+    // A teaching checked claim by claim (worker/siege/daily.ts). The post itself is not sent.
+    const verdicts = new Set(['scripture', 'context', 'absent', 'debated', 'unsure']);
+    const { claims } = body as Record<string, unknown>;
+    if (!Array.isArray(claims) || !claims.length || claims.length > 5) return 'A checked teaching needs its claims.';
+    const clean = [];
+    for (const raw of claims) {
+      const c = (raw ?? {}) as Record<string, unknown>;
+      if (!verdicts.has(c.verdict as string) || typeof c.claim !== 'string' || !c.claim.trim() || c.claim.length > 400 || typeof c.why !== 'string' || c.why.length > 900 || !Array.isArray(c.refs) || c.refs.length > 4 || !c.refs.every((r) => typeof r === 'string' && /^[A-Z0-9]{2,7}\.\d+(\.\d+)?(-\d+(\.\d+)?)?$/.test(r))) return 'A checked teaching needs its claims.';
+      clean.push({ claim: c.claim, verdict: c.verdict, why: c.why, refs: c.refs });
+    }
+    return { kind: 'check', title: title.trim(), body: { claims: clean } };
   }
   return { kind: kind as Kind, title: title.trim(), body };
 }
@@ -177,6 +190,7 @@ const WHAT: Record<Kind, string> = {
   list: 'A reading list',
   notes: 'Notes and highlights',
   service: 'Order of service',
+  check: 'A teaching checked against the Bible',
 };
 
 /**

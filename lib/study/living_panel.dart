@@ -294,6 +294,9 @@ class _LivingPanelState extends State<LivingPanel> {
             quote: _quote(),
             original: _verse()?.original,
             language: _verse()?.language,
+            ref:
+                '${repository.book(widget.passage.book).code} '
+                '${widget.passage.chapter}:${widget.passage.verse}',
             onClip: () => openClip(context, repository, widget.passage),
             onXray: () async {
               final to = await Navigator.of(context).push<Passage>(

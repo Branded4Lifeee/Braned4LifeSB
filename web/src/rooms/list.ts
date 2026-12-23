@@ -2,7 +2,7 @@
 // same list (lib/rooms/rooms.dart; test/rooms_test.dart checks they match).
 import { msg } from '../lib/i18n/msg';
 
-export type Wing = 'world' | 'life' | 'home';
+export type Wing = 'daily' | 'world' | 'life' | 'home';
 export interface RoomPage {
   wing: Wing;
   key: string;
@@ -14,11 +14,18 @@ export interface RoomPage {
   icon: string;
 }
 const at = (wing: Wing) => (key: string, title: string, under: string, also: string, icon: string): RoomPage => ({ wing, key, title, under, also, icon });
+const daily = at('daily');
 const world = at('world');
 const life = at('life');
 const home = at('home');
 
 export const ROOM_PAGES: RoomPage[] = [
+  daily('begin', msg('Start my day'), msg('Five, ten or twenty minutes that play by themselves'), 'morning routine session hands free devotion quiet time', 'M8 5l11 7-11 7z M4 5v14'),
+  daily('deed', msg('Do one thing'), msg('One small thing from today’s chapter'), 'action apply obey challenge serve evening', 'M4 12.5l5 5L20 6.5'),
+  daily('house', msg('Memory house'), msg('Leave verses in the rooms of your own home'), 'memorize memory palace photos rooms by heart', 'M4 11l8-7 8 7v9H4z M10 20v-6h4v6'),
+  daily('teach', msg('Teach it back'), msg('Explain a passage aloud, and see what you caught'), 'explain retell speak recall test understanding', 'M5 5h14v10H11l-5 4v-4H5z M9 9h6 M9 12h4'),
+  daily('around', msg('Read around it'), msg('A hundred famous verses, with what stands around them'), 'context out of context misquoted verses background', 'M4 6h16 M4 10h4 M16 10h4 M9 13h6 M4 16h4 M16 16h4 M4 20h16'),
+  daily('check', msg('Check this teaching'), msg('Is that post really in the Bible?'), 'fact check false teaching post screenshot meme claim discern', 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14z M16 16l5 5 M8.5 11l2 2 3.5-4'),
   world('stand', msg('Stand here'), msg('Choose a place and see all that happened there'), 'place history events jerusalem map', 'M12 21c5-5 7-8 7-11a7 7 0 1 0-14 0c0 3 2 6 7 11z M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z'),
   world('kings', msg('Kings scoreboard'), msg('Every king, his years and his verdict'), 'kings of israel judah reign list', 'M4 18V8l4 4 4-7 4 7 4-4v10z'),
   world('ark', msg('Follow the ark'), msg('From Sinai to the temple, stop by stop'), 'ark of the covenant journey', 'M4 11h16v7H4z M3 11h18 M8 11V7h8v4 M2 15h20'),
@@ -62,8 +69,16 @@ export const ROOM_PAGES: RoomPage[] = [
   home('card', msg('Verse card for any site'), msg('A daily verse for a church or a blog'), 'embed widget website html code', 'M8 7l-5 5 5 5 M16 7l5 5-5 5 M13 5l-2 14'),
   home('doors', msg('Christmas and Easter doors'), msg('A scene behind each door, one a day'), 'advent calendar christmas easter lent holiday', 'M5 21V6a7 4 0 0 1 14 0v15z M12 3v18 M9.5 12v2 M14.5 12v2'),
 ];
-/** The three wings, as Explore names them. */
+/** The wings, as Explore names them. */
 export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }> = {
+  daily: {
+    title: msg('Every day'),
+    groups: [
+      [msg('Today'), ['begin', 'deed']],
+      [msg('Make it stay'), ['house', 'teach']],
+      [msg('Read it right'), ['around', 'check']],
+    ],
+  },
   world: {
     title: msg('Time and place'),
     groups: [

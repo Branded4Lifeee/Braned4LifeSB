@@ -181,6 +181,9 @@ class _StudyScreenState extends State<StudyScreen> {
               quote: '${verse.english}\n— $reference',
               original: verse.original,
               language: verse.language,
+              ref:
+                  '${repository.book(passage.book).code} '
+                  '${passage.chapter}:${passage.verse}',
               onClip: () => openClip(context, repository, passage),
             ),
             ListenableBuilder(

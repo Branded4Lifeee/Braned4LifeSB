@@ -137,6 +137,23 @@ class Device {
         'words': words,
       });
 
+  /// What was tapped on the evening's question of Do one thing, and when; read
+  /// only once.
+  Future<(String, DateTime)?> deedAnswer() async {
+    try {
+      final got = await channel.invokeMapMethod<String, Object>('deedAnswer');
+      return switch (got) {
+        {'answer': final String answer, 'at': final int at} => (
+          answer,
+          DateTime.fromMillisecondsSinceEpoch(at),
+        ),
+        _ => null,
+      };
+    } on MissingPluginException {
+      return null;
+    }
+  }
+
   Future<void> openAlarmSettings() =>
       channel.invokeMethod<void>('alarmSettings');
 }

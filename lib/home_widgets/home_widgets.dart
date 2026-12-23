@@ -13,10 +13,20 @@ import 'widget_look.dart';
 /// What a tap on a home screen widget, a long-press shortcut or the quick
 /// settings tile asks the app to show, words shared from another app, or the
 /// way back from signing in with another site.
-enum WidgetOpen { passage, resume, today, memory, search, shared, signin, sos }
+enum WidgetOpen {
+  passage,
+  resume,
+  today,
+  memory,
+  search,
+  shared,
+  picture,
+  signin,
+  sos,
+}
 
 class WidgetTarget {
-  const WidgetTarget(this.open, [this.passage, this.text]);
+  const WidgetTarget(this.open, [this.passage, this.text, this.picture]);
 
   final WidgetOpen open;
 
@@ -27,6 +37,9 @@ class WidgetTarget {
   /// when it is [WidgetOpen.signin], or which of the four emergency buttons
   /// was tapped when it is [WidgetOpen.sos].
   final String? text;
+
+  /// The shared picture, when [open] is [WidgetOpen.picture].
+  final Uint8List? picture;
 
   /// Reads what Android passes on, or null if it makes no sense.
   static WidgetTarget? read(Object? from, BibleRepository repository) {
@@ -41,6 +54,12 @@ class WidgetTarget {
       final text = from['text'];
       return text is String && text.trim().isNotEmpty
           ? WidgetTarget(open, null, text)
+          : null;
+    }
+    if (open == WidgetOpen.picture) {
+      final picture = from['picture'];
+      return picture is Uint8List && picture.isNotEmpty
+          ? WidgetTarget(open, null, null, picture)
           : null;
     }
     if (open == WidgetOpen.sos) return null;

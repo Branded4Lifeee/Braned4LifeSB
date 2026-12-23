@@ -14,6 +14,7 @@ import '../siege/siege_screen.dart';
 import '../siege/siege_service.dart';
 import '../ui/film.dart';
 import '../ui/gallery.dart';
+import 'around.dart';
 import 'page.dart';
 
 /// Asks Siege [question] in a conversation of its own.
@@ -130,6 +131,7 @@ class AsideRow extends StatelessWidget {
           padding: const EdgeInsets.symmetric(horizontal: 13, vertical: 10),
           child: Text(
             switch (aside) {
+              AroundAside() => t('Read around it'),
               PunAside() => t('A pun you missed'),
               JosephusAside() => t('Josephus was there'),
               EchoAside(:final from) => fill(t('Echo of {place}'), {
@@ -252,6 +254,7 @@ class AsideSheet extends StatelessWidget {
   final VoidCallback onStudy;
 
   String get _title => switch (aside) {
+    AroundAside() => t('Read around it'),
     PunAside() => t('A pun you missed'),
     JosephusAside() => t('Josephus was there'),
     QuestionAside() => t('People often ask'),
@@ -297,6 +300,14 @@ class AsideSheet extends StatelessWidget {
         Text(_title, style: quiet.copyWith(fontSize: 16)),
         const SizedBox(height: 8),
         ...switch (aside) {
+          AroundAside(:final around) => [
+            here,
+            for (final (head, line) in aroundLines(around)) ...[
+              gap,
+              label(head),
+              Text(line, style: prose),
+            ],
+          ],
           PunAside(:final pun) => [
             big('${pun.one} · ${pun.two}', scheme.primary),
             gap,
@@ -423,3 +434,22 @@ class AsideSheet extends StatelessWidget {
     );
   }
 }
+
+/// Read around it, for a verse shown somewhere else than its own page.
+Future<void> showAround(
+  BuildContext context,
+  BibleRepository repository,
+  Passage at,
+  Around around,
+) => showModalBottomSheet<void>(
+  context: context,
+  showDragHandle: true,
+  useSafeArea: true,
+  isScrollControlled: true,
+  builder: (_) => AsideSheet(
+    aside: AroundAside(at.verse!, around),
+    repository: repository,
+    at: at,
+    onStudy: () {},
+  ),
+);

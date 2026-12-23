@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { aroundOf } from './page/around.svelte';
   import { t as tr, msg } from './i18n/index.svelte';
   // One search for everything, as lib/search_screen.dart. Nothing typed here is saved or sent.
   import { onMount } from 'svelte';
@@ -58,6 +59,7 @@
   });
 
   const bookName = (id: number) => books.find((b) => b.id === id)?.name ?? '';
+  const refOf = (p: Place) => `${books.find((b) => b.id === p.book)?.code} ${p.chapter}:${p.verse}`;
   const refName = (p: Place) => `${bookName(p.book)} ${p.chapter}${p.verse ? ':' + p.verse : ''}`;
 
   function typing() {
@@ -415,6 +417,7 @@
                     {#each snippet(texts.get(id) ?? '') as part}{#if part.hit}<mark>{part.text}</mark>{:else}{part.text}{/if}{/each}
                   {:else}…{/if}
                 </span>
+                {#if aroundOf(refOf(p))}<small class="around">{tr('Read around it')}: {aroundOf(refOf(p))![0]}</small>{/if}
               </button>
             </li>
           {/each}
@@ -436,6 +439,7 @@
 </div>
 
 <style>
+  .around { display: block; margin-top: 4px; color: var(--accent); font-size: 0.84rem; line-height: 1.4; }
   .search {
     max-width: 720px;
     margin: 0 auto;

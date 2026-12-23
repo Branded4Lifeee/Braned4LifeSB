@@ -10,6 +10,8 @@
 //   POST /trial, /spar, /course, /lesson, /exam   Siege's studio (studio.ts)
 //   POST /translate, /see, /outline   an answer in another language, a picture
 //                     looked at, the notes of a sermon heard (extras.ts)
+//   POST /check, /teach   a post weighed claim by claim, and a passage taught
+//                     back (daily.ts)
 //   GET  /job/<id>    the rest of that stream, after a lost connection (job.ts)
 //   /admin/...        the owner's list of unlocked accounts (access.ts)
 //
@@ -19,6 +21,7 @@
 // Nothing a person asks is stored: the conversation is kept on their device
 // and sent with each question. Only daily counts are kept, for fair use.
 import { splitCard, splitNext } from './next';
+import { checkAdmin, checkOpen, daily, DAILY } from './daily';
 import { extras } from './extras';
 import { libraryOf } from './library';
 import { readPathBody, pathNote, parsePath } from './path';
@@ -89,7 +92,7 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
       const unlocked = tier !== 'free';
       const left = await allowance(env.DB!, who, !!u, now, tier === 'full');
       const open = siteOpen(await siteUsed(env.DB!, now), !!u, tier === 'full');
-      return Response.json({ on: list.length > 0, bible: true, signedIn: !!u, unlocked, left, resting: !open, rich: unlocked && richReady(env), support: supportPage(env) }, { headers: { 'cache-control': 'no-store' } });
+      return Response.json({ on: list.length > 0, bible: true, signedIn: !!u, unlocked, left, resting: !open, rich: unlocked && richReady(env), check: (await checkOpen(env.FILES)) || (await isAdmin(env.DB!, env, u)), support: supportPage(env) }, { headers: { 'cache-control': 'no-store' } });
     } catch (e) {
       console.error('siege status', e);
       return Response.json({ on: false, bible: false, support: supportPage(env) });
@@ -108,12 +111,17 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
     if (!ready(env)) return Response.json({ error: 'off' }, { status: 503 });
     return extras(request, path, { ...env, AI: env.AI!, DB: env.DB!, BIBLE: env.BIBLE as unknown as Db }, await user(env, request, now), now, ctx);
   }
+  if (DAILY.has(path) && request.method === 'POST') {
+    if (!ready(env)) return Response.json({ error: 'off' }, { status: 503 });
+    return daily(request, path, { ...env, AI: env.AI!, DB: env.DB!, BIBLE: env.BIBLE as unknown as Db }, await user(env, request, now), now, ctx);
+  }
   if (path === '/path' && request.method === 'POST') return buildPath(request, env, ctx, now);
   if (path === '/sermon' && request.method === 'POST') return sermon(request, env, ctx, now);
   if (path.startsWith('/job/') && request.method === 'GET') return resume(env, jobId(path.slice(5)), Number(new URL(request.url).searchParams.get('from')));
   const parts = path.split('/').filter(Boolean);
   if (parts[0] === 'admin') {
     if (!env.DB) return Response.json({ error: 'off' }, { status: 503 });
+    if (parts[1] === 'check') return checkAdmin(request, { ...env, DB: env.DB }, await user(env, request, now));
     return adminRoutes(request, parts, env.DB, env, await user(env, request, now), now);
   }
   if (parts[0] === 'memory' || parts[0] === 'convs') {

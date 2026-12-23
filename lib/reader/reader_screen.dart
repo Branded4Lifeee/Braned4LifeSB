@@ -1,5 +1,6 @@
 import '../together/together.dart';
 import '../together/together_sheet.dart';
+
 import 'dart:async';
 import 'dart:math';
 
@@ -32,6 +33,9 @@ import '../page/sky.dart';
 import '../page/xray.dart';
 import '../marks_screen.dart';
 import '../search_screen.dart';
+import '../page/around.dart';
+import '../rooms/daily.dart';
+import '../rooms/rooms_page.dart';
 import '../settings.dart';
 import '../study/chapter_map.dart';
 import '../study/living_panel.dart';
@@ -509,6 +513,11 @@ class ReaderScreenState extends State<ReaderScreen> {
     super.initState();
     _load(widget.settings.lastPassage);
     together.addListener(_withFriends);
+    if (AroundIt.now.value == null) {
+      AroundIt.load().then((_) {
+        if (mounted) setState(() {});
+      }).ignore();
+    }
     if (Reading.now == null) {
       Reading.load().then((_) {
         if (mounted) setState(() {});
@@ -1508,7 +1517,7 @@ class ReaderScreenState extends State<ReaderScreen> {
     }
 
     final read = widget.userData.isRead(passage.book, passage.chapter);
-    return Padding(
+    final bar = Padding(
       padding: const EdgeInsets.all(20),
       child: Row(
         mainAxisAlignment: MainAxisAlignment.spaceBetween,
@@ -1530,6 +1539,48 @@ class ReaderScreenState extends State<ReaderScreen> {
         ],
       ),
     );
+    return Column(
+      children: [
+        // A chapter that was read asks for something: to do it, or tell it.
+        Padding(
+          padding: const EdgeInsets.fromLTRB(20, 12, 20, 0),
+          child: Wrap(
+            alignment: WrapAlignment.center,
+            spacing: 10,
+            runSpacing: 8,
+            children: [
+              OutlinedButton.icon(
+                onPressed: () => _daily('deed'),
+                icon: const Icon(Icons.task_alt),
+                label: Text(t('Do one thing')),
+              ),
+              OutlinedButton.icon(
+                onPressed: () => _daily('teach'),
+                icon: const Icon(Icons.record_voice_over_outlined),
+                label: Text(t('Teach it back')),
+              ),
+            ],
+          ),
+        ),
+        bar,
+      ],
+    );
+  }
+
+  /// One of the Every day rooms, for this chapter.
+  Future<void> _daily(String key) async {
+    final to = await Navigator.of(context).push<Passage>(
+      MaterialPageRoute(
+        builder: (_) => RoomsPage(
+          key,
+          repository: widget.repository,
+          settings: widget.settings,
+          userData: widget.userData,
+          given: RoomGiven(place: Passage(passage.book, passage.chapter)),
+        ),
+      ),
+    );
+    if (to != null && mounted) follow(to);
   }
 }
 

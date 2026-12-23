@@ -5,4 +5,7 @@
     <string name="reminder_reading">Today\'s reading: %1$s</string>
     <string name="reminder_verse">Verse of the day: %1$s</string>
     <string name="reminder_open">Open Branded 4 Life to read.</string>
+    <string name="deed_done">Done</string>
+    <string name="deed_tomorrow">Tomorrow</string>
+    <string name="deed_drop">Let it go</string>
 </resources>

@@ -12,6 +12,7 @@ import 'package:sqlite3/sqlite3.dart';
 
 import '../data/bible_repository.dart';
 import '../data/refs.dart';
+import 'around.dart';
 
 /// Someone who speaks. [kind] is g for God, j for Jesus, f for a woman and m
 /// for anyone else.
@@ -611,6 +612,12 @@ sealed class Aside {
   final int verse;
 }
 
+class AroundAside extends Aside {
+  const AroundAside(super.verse, this.around);
+
+  final Around around;
+}
+
 class PunAside extends Aside {
   const PunAside(super.verse, this.pun);
 
@@ -673,6 +680,13 @@ Map<int, List<Aside>> asidesOf(
     }
   }
   if (margins) {
+    if (AroundIt.now.value case final all?) {
+      for (var verse = 1; verse <= 180; verse++) {
+        if (all.of('$start$verse') case final around?) {
+          add(AroundAside(verse, around));
+        }
+      }
+    }
     for (final q in facts.quoting) {
       add(EchoAside(q.verse, q.from, read: read(q.from.book, q.from.chapter)));
     }

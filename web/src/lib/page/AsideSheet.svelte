@@ -9,6 +9,7 @@
   import Words from '../moments/Words.svelte';
   import { siege, openSiege, newConversation, ask } from '../siege/siege.svelte';
   import { READING, type Aside } from './page';
+  import { aroundOf } from './around.svelte';
 
   let { open = $bindable(false), aside, book, chapter, books, go, study }: { open: boolean; aside: Aside | null; book: Book; chapter: number; books: Book[]; go: (p: Place) => void; study: (verse: number) => void } = $props();
   const here = $derived(aside ? `${book.code} ${chapter}:${aside.verse}` : '');
@@ -21,14 +22,18 @@
     void ask(READING.siege.margin.replace('{ref}', () => named).replace('{words}', () => question));
   }
   const TITLE = $derived(
-    !aside ? '' : aside.kind === 'pun' ? t('A pun you missed') : aside.kind === 'josephus' ? t('Josephus was there') : aside.kind === 'question' ? t('People often ask') : aside.kind === 'echo' ? t('A long-distance echo') : aside.kind === 'ghost' ? (aside.years === 1 ? t('About a year ago, you wrote') : t('About {n} years ago, you wrote', { n: aside.years })) : t('Who is “{word}”?', { word: aside.word }),
+    !aside ? '' : aside.kind === 'around' ? t('Read around it') : aside.kind === 'pun' ? t('A pun you missed') : aside.kind === 'josephus' ? t('Josephus was there') : aside.kind === 'question' ? t('People often ask') : aside.kind === 'echo' ? t('A long-distance echo') : aside.kind === 'ghost' ? (aside.years === 1 ? t('About a year ago, you wrote') : t('About {n} years ago, you wrote', { n: aside.years })) : t('Who is “{word}”?', { word: aside.word }),
   );
 </script>
 
 <Sheet bind:open label={TITLE}>
   {#if aside}
     <h2>{TITLE}</h2>
-    {#if aside.kind === 'pun'}
+    {#if aside.kind === 'around'}
+      {@const said = aroundOf(here)}
+      <Words ref={here} {books} />
+      {#if said}<dl><dt>{t('Who is speaking, and to whom')}</dt><dd>{said[0]}</dd><dt>{t('Just before')}</dt><dd>{said[1]}</dd><dt>{t('Just after')}</dt><dd>{said[2]}</dd></dl>{/if}
+    {:else if aside.kind === 'pun'}
       <p class="pair" lang="en"><b>{aside.pun.one}</b><i>·</i><b>{aside.pun.two}</b></p>
       <p class="text" lang="en">{aside.pun.about}</p>
       <Words ref={here} {books} />
@@ -75,6 +80,7 @@
 <style>
   h2 { font-family: var(--reading-font); font-weight: 400; font-size: 1.6rem; margin: 0 0 var(--space-3); }
   h3 { margin: 0; font: 600 0.8rem var(--ui-font); color: var(--accent); }
+  dl { margin: var(--space-4) 0 0; } dt { font: 600 0.8rem var(--ui-font); color: var(--accent); } dd { margin: 2px 0 var(--space-4); font-family: var(--reading-font); font-size: 1.07rem; line-height: 1.55; }
   .pair { display: flex; align-items: baseline; gap: 0.5em; margin: 0; font: 500 clamp(1.7rem, 8vw, 2.4rem) / 1.1 var(--reading-font); color: var(--accent); }
   .pair i { color: var(--muted); }
   .ask { margin: 0; font: 500 clamp(1.4rem, 6vw, 2rem) / 1.25 var(--reading-font); text-wrap: balance; }

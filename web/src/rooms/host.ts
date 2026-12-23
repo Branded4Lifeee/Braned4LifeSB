@@ -3,6 +3,7 @@
 // Nothing else in this folder may reach for the network or the page around it.
 export { t } from '../lib/i18n/index.svelte';
 export { msg } from '../lib/i18n/msg';
+import type { Checked } from './parts/claims';
 
 export interface Place {
   book: number;
@@ -21,6 +22,15 @@ export interface Story {
   title: string;
   from: string;
   frames: string[];
+}
+/** What a room was opened with: a picture or words shared from another app, a chapter, or how long there is. */
+export interface Given {
+  text?: string;
+  picture?: Blob;
+  place?: Place;
+  minutes?: number;
+  /** A teaching someone else had checked. */
+  claims?: Checked[];
 }
 export interface Host {
   /** Inside the Android app. */
@@ -69,6 +79,27 @@ export interface Host {
   sabbath(until: number | null): void;
   /** Until when it rests; 0 when it does not. */
   resting: number;
+  given: Given | null;
+  // What Every day fills a session from (notes/DAILY.md).
+  /** The place of the verse of the day. */
+  verse(): Promise<string | null>;
+  /** Today's part of the plan being read, or the chapter the reader was last in. */
+  reading(): Promise<{ plan: string | null; chapters: Place[] }>;
+  /** Ticks a chapter as read, and the plan's day when that completes it. */
+  read(place: Place): Promise<void>;
+  /** Verses learned by heart that wait for practice, the longest waiting first. */
+  due(): Promise<Place[]>;
+  practised(place: Place, knew: boolean): Promise<void>;
+  learn(places: Place[]): Promise<void>;
+  /** Prayers still waiting for an answer. */
+  praying(): Promise<string[]>;
+  /** Counts today as a day with the Bible; days in a row, today included. */
+  streak(): Promise<number>;
+  /** Leaves questions for Siege's "Things to remember", from tomorrow on. */
+  remember(title: string, cards: { q: string; a: string; ref: string }[]): Promise<void>;
+  photo(from: 'camera' | 'album'): Promise<Blob | null>;
+  /** Keeps the screen from sleeping. */
+  awake(on: boolean): void;
   /** The site's own address, ending in /StudyBible/. */
   site: string;
 }
@@ -121,6 +152,20 @@ export async function wordsOf(ref: string): Promise<string> {
   const all = await host.verses(p.book, p.chapter);
   return all.find((v) => v.n === (p.verse ?? 1))?.text ?? '';
 }
+/** "Psalm 23:1-6" or "Rom 8.28", as typed, to a place and the verse it ends on. */
+export function typed(text: string): (Place & { to?: number }) | null {
+  const m = /^\s*(\d?\s*\p{L}[\p{L}\s]*?)\.?\s*(\d+)(?:\s*[:.,]\s*(\d+)(?:\s*[-–]\s*(\d+))?)?\s*$/u.exec(text);
+  if (!m) return null;
+  const tight = (s: string) => s.toLowerCase().replace(/\s+/g, '');
+  const name = tight(m[1]);
+  const book = host.books.find((b) => tight(b.name) === name || b.code.toLowerCase() === name) ?? host.books.find((b) => name.length > 1 && tight(b.name).startsWith(name));
+  const chapter = Number(m[2]);
+  if (!book || chapter < 1 || chapter > book.chapters) return null;
+  const verse = m[3] ? Number(m[3]) : undefined;
+  return { book: book.id, chapter, verse, to: m[4] ? Math.max(Number(m[4]), verse!) : verse };
+}
+/** A place as "PSA 23:1". */
+export const refAt = (p: Place) => `${host.books.find((b) => b.id === p.book)?.code} ${p.chapter}${p.verse ? `:${p.verse}` : ''}`;
 export const openRef = (ref: string) => {
   const p = placeOf(ref);
   if (p) host.open(p);

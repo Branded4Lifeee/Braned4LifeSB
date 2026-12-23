@@ -53,6 +53,14 @@ final exploreRooms = [
     true,
   ),
   ExploreRoom(
+    'daily',
+    msg('Every day'),
+    msg('Start my day, one thing to do, a memory house'),
+    93,
+    [],
+    true,
+  ),
+  ExploreRoom(
     'games',
     msg('Games'),
     msg('Daily puzzle, sword drill, cards and the scribe’s desk'),
@@ -210,7 +218,12 @@ class ExploreScreen extends StatelessWidget {
         page,
         room,
         groups,
-        (key) => RoomsPage(key, repository: repository, settings: settings),
+        (key) => RoomsPage(
+          key,
+          repository: repository,
+          settings: settings,
+          userData: userData,
+        ),
       );
     }
     if (bands == null) {

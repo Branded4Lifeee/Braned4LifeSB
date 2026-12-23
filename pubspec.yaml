@@ -44,6 +44,7 @@ flutter:
     - assets/scenes.json
     - assets/listen.json
     - assets/reading.json
+    - assets/around.json
     # Short sounds. The rest are fetched when first wanted
     # (lib/offline/extras.dart).
     - assets/sounds/bells.mp3

@@ -10,6 +10,7 @@ import android.content.Intent
 import android.net.Uri
 import android.os.Build
 import org.json.JSONObject
+import java.util.Calendar
 
 /**
  * Single notes at a time to come, for the rooms (lib/rooms/): a letter that
@@ -18,7 +19,12 @@ import org.json.JSONObject
  */
 object RoomNotes {
     const val DUE = "net.branded4life.studybible.ROOM_NOTE"
+    const val ANSWER = "net.branded4life.studybible.DEED_ANSWER"
+
+    /** The evening's question of Do one thing, which can be answered in place. */
+    private const val DEED = "deed"
     private const val STORE = "b4l_room_notes"
+    private const val ANSWERS = "b4l_deed_answer"
     private const val CHANNEL = "reading"
 
     /** Without a [title], or in the past, the note of that [key] is called off. */
@@ -67,7 +73,55 @@ object RoomNotes {
             .setStyle(Notification.BigTextStyle().bigText(words))
             .setContentIntent(Widgets.appIntent(context, 11, "today", null))
             .setAutoCancel(true)
+        if (key == DEED) {
+            answer(context, builder, "done", R.string.deed_done, 21, note)
+            answer(context, builder, "tomorrow", R.string.deed_tomorrow, 22, note)
+            answer(context, builder, "drop", R.string.deed_drop, 23, note)
+        }
         manager.notify(key, 1, builder.build())
+    }
+
+    private fun answer(
+        context: Context,
+        builder: Notification.Builder,
+        what: String,
+        label: Int,
+        code: Int,
+        note: JSONObject,
+    ) {
+        val tapped = PendingIntent.getBroadcast(
+            context,
+            code,
+            Intent(context, ReminderReceiver::class.java).setAction(ANSWER)
+                .putExtra("answer", what)
+                .putExtra("title", note.optString("title"))
+                .putExtra("words", note.optString("words")),
+            PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+        )
+        @Suppress("DEPRECATION")
+        builder.addAction(Notification.Action.Builder(0, context.getString(label), tapped).build())
+    }
+
+    /** Keeps the answer until the app is next open; Tomorrow asks again then. */
+    fun onAnswer(context: Context, intent: Intent) {
+        val answer = intent.getStringExtra("answer") ?: return
+        val now = System.currentTimeMillis()
+        context.getSharedPreferences(ANSWERS, Context.MODE_PRIVATE).edit()
+            .putString("answer", answer).putLong("at", now).apply()
+        (context.getSystemService(Context.NOTIFICATION_SERVICE) as? NotificationManager)?.cancel(DEED, 1)
+        if (answer == "tomorrow") {
+            val at = Calendar.getInstance().apply { add(Calendar.DAY_OF_YEAR, 1) }.timeInMillis
+            set(context, DEED, at, intent.getStringExtra("title") ?: "", intent.getStringExtra("words") ?: "")
+        }
+    }
+
+    /** What was answered, and when; only once. */
+    fun takeAnswer(context: Context): Map<String, Any>? {
+        val store = context.getSharedPreferences(ANSWERS, Context.MODE_PRIVATE)
+        val answer = store.getString("answer", null) ?: return null
+        val at = store.getLong("at", 0)
+        store.edit().clear().apply()
+        return mapOf("answer" to answer, "at" to at)
     }
 
     private fun read(context: Context, key: String): JSONObject? = runCatching {

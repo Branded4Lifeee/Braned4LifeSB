@@ -15,11 +15,16 @@
   let sermons: Sermon[] = $state([]);
   let prayers: Prayer[] = $state([]);
   let learning = $state(0);
+  let deeds: { day: string }[] = $state([]);
   let ready = $state(false);
   let dayset: Set<string> = $state(new Set());
   let playing = $state(false);
 
-  Promise.all([chaptersRead(), allMarks(), getValue<Sermon[]>('sermons'), getValue<Prayer[]>('prayers'), memories(), readingDays()]).then(([r, m, s, p, l, d]) => {
+  Promise.all([chaptersRead(), allMarks(), getValue<Sermon[]>('sermons'), getValue<Prayer[]>('prayers'), memories(), readingDays(), getValue<string>('rooms')]).then(([r, m, s, p, l, d, rooms]) => {
+    // Do one thing (src/rooms/pages/Deed.svelte) keeps its list with the rooms.
+    try {
+      deeds = JSON.parse(rooms ?? '{}').deed?.done ?? [];
+    } catch {}
     dayset = d;
     read = r;
     marks = m;
@@ -51,6 +56,7 @@
   const notes = $derived(marks.filter((m) => inYear(m.at) && m.note).length);
   const lights = $derived(marks.filter((m) => inYear(m.at) && m.highlight !== null).length);
   const answeredList = $derived(prayers.filter((p) => p.answered.startsWith(String(year))).sort((a, b) => a.answered.localeCompare(b.answered)));
+  const did = $derived(deeds.filter((d) => d.day.startsWith(String(year))).length);
   const answered = $derived(answeredList.length);
   const day = (iso: string) => {
     const d = new Date(`${iso}T12:00:00`);
@@ -191,6 +197,7 @@
       {#if lights}<li>{lights === 1 ? tr('1 verse highlighted') : tr('{n} verses highlighted', { n: lights })}</li>{/if}
       {#if preached}<li>{tr('{n} sets of sermon notes', { n: preached })}</li>{/if}
       {#if answered}<li>{answered === 1 ? tr('1 answered prayer') : tr('{n} answered prayers', { n: answered })}</li>{/if}
+      {#if did}<li>{did === 1 ? tr('1 thing done because of a chapter') : tr('{n} things done because of a chapter', { n: did })}</li>{/if}
       {#if learning}<li>{learning === 1 ? tr('1 verse being learned by heart') : tr('{n} verses being learned by heart', { n: learning })}</li>{/if}
     </ul>
     <button class="go" onclick={share}>{tr('Share my year')}</button>

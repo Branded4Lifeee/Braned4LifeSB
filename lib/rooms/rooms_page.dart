@@ -1,4 +1,4 @@
-/// The rooms of phases 7 and 8: one page the app carries
+/// The rooms: one page the app carries
 /// (assets/rooms/index.html, built from web/src/rooms by `npm run rooms`). It
 /// works without a connection, and asks for what only the app can do through
 /// `B4L`. See notes/ROOMS.md.
@@ -16,12 +16,15 @@ import 'package:webview_flutter/webview_flutter.dart';
 import 'package:webview_flutter_android/webview_flutter_android.dart';
 
 import '../data/bible_repository.dart';
+import '../data/user_data.dart';
 import '../device/device.dart';
 import '../i18n/i18n.dart';
 import '../moments/stage.dart';
 import '../prayer/prayer_journal_screen.dart';
 import '../settings.dart';
 import '../stories/story_data.dart';
+import '../siege/siege_engine.dart';
+import 'daily.dart';
 import 'rooms_store.dart';
 
 /// The page the rooms run in.
@@ -88,8 +91,7 @@ class _PhoneWindow implements RoomsWindow {
 /// What the app's shell does for the rooms.
 abstract final class RoomHooks {
   /// Opens a picture story by its place in the list, from 0.
-  static void Function(BuildContext context, Stories stories, int index)?
-  story;
+  static void Function(BuildContext context, Stories stories, int index)? story;
 }
 
 class RoomsPage extends StatefulWidget {
@@ -98,8 +100,10 @@ class RoomsPage extends StatefulWidget {
     super.key,
     required this.repository,
     required this.settings,
+    this.userData,
+    this.given,
     this.kids = false,
-    this.store = const RoomsStore(),
+    this.store,
     this.open = _PhoneWindow.new,
   });
 
@@ -110,7 +114,11 @@ class RoomsPage extends StatefulWidget {
 
   /// Shows only what a child is meant to see.
   final bool kids;
-  final RoomsStore store;
+
+  /// The reader's marks and memory verses, for the Every day rooms.
+  final UserData? userData;
+  final RoomGiven? given;
+  final RoomsStore? store;
   final RoomsWindow Function(void Function(String message) heard, Color ground)
   open;
 
@@ -120,6 +128,8 @@ class RoomsPage extends StatefulWidget {
 
 class _RoomsPageState extends State<RoomsPage> {
   RoomsWindow? _made;
+  late final RoomsStore _store =
+      widget.store ?? RoomsStore(token: widget.settings.accountToken);
   late final AppLifecycleListener _life;
 
   RoomsWindow _window(BuildContext context) =>
@@ -136,6 +146,7 @@ class _RoomsPageState extends State<RoomsPage> {
   void dispose() {
     _life.dispose();
     unawaited(_end());
+    if (widget.room == 'begin') unawaited(SiegeEngine.stayOn(false));
     unawaited(MomentHooks.speech?.stop());
     super.dispose();
   }
@@ -160,7 +171,10 @@ class _RoomsPageState extends State<RoomsPage> {
     }
   }
 
-  void _start() {
+  Future<void> _start() async {
+    // What was tapped on the evening's note belongs to what the page shows.
+    await takeDeedAnswer(widget.settings, DeviceScope.of(context));
+    if (!mounted) return;
     final settings = widget.settings;
     final own = settings.own;
     final dark = Theme.of(context).brightness == Brightness.dark;
@@ -181,6 +195,7 @@ class _RoomsPageState extends State<RoomsPage> {
       'country': View.of(context).platformDispatcher.locale.countryCode,
       'kids': widget.kids,
       'resting': settings.sabbath,
+      'given': widget.given?.toJson(),
       'theme': settings.appearance == Appearance.system
           ? (dark ? 'dark' : 'light')
           : settings.appearance.name,
@@ -226,12 +241,14 @@ class _RoomsPageState extends State<RoomsPage> {
     final device = DeviceScope.of(context);
     switch ((what, value)) {
       case ('ready', _):
-        _start();
+        unawaited(_start());
       case ('open', {'book': final int book, 'chapter': final int chapter}):
         final verse = (value as Map)['verse'];
         unawaited(_leave(Passage(book, chapter, verse is int ? verse : null)));
       case ('visit', final String view):
         unawaited(_visit(view));
+      case ('awake', final bool on):
+        unawaited(SiegeEngine.stayOn(on));
       case ('close', _):
         unawaited(_leave());
       case ('hush', _):
@@ -250,6 +267,7 @@ class _RoomsPageState extends State<RoomsPage> {
   }
 
   Future<void> _visit(String view) async {
+    if (view == 'today') return _leave();
     if (view == 'read') return _leave(widget.settings.lastPassage);
     if (view == 'journal') {
       final picked = await Navigator.of(context).push<Passage>(
@@ -301,7 +319,19 @@ class _RoomsPageState extends State<RoomsPage> {
 
   Future<Object?> _found(String what, Object? value) async {
     final device = DeviceScope.of(context);
-    final store = widget.store;
+    final store = _store;
+    if (dailyAsks.contains(what)) {
+      final data = widget.userData;
+      return data == null
+          ? null
+          : dailyFound(
+              what,
+              value,
+              repository: widget.repository,
+              settings: widget.settings,
+              userData: data,
+            );
+    }
     switch ((what, value)) {
       case ('verses', {'book': final int book, 'chapter': final int chapter}):
         return [
@@ -356,7 +386,11 @@ class _RoomsPageState extends State<RoomsPage> {
         return await device?.apps() ?? const [];
       case (
         'remind',
-        {'key': final String key, 'at': final num at, 'title': final String title},
+        {
+          'key': final String key,
+          'at': final num at,
+          'title': final String title,
+        },
       ):
         if (device == null) return false;
         final allowed = title.isEmpty || await device.allowNotifications();
@@ -404,10 +438,7 @@ class _RoomsPageState extends State<RoomsPage> {
   try {
     if (jsonDecode(state) case {
       'tonight': {
-        'tapes': [
-          {'by': final String by, 'story': final String story},
-          ...,
-        ],
+        'tapes': [{'by': final String by, 'story': final String story}, ...],
       },
     }) {
       return (by, story);

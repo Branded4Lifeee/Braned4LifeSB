@@ -300,6 +300,9 @@ class Settings extends ChangeNotifier {
   String get rooms => _store.getString('rooms') ?? '';
   set rooms(String value) => unawaited(_store.setString('rooms', value));
 
+  /// The same, changed outside a room, so that what shows it is drawn again.
+  void changeRooms(String value) => _save(_store.setString('rooms', value));
+
   /// Until when the app rests (the Sabbath switch), in milliseconds since
   /// 1970; 0 when it does not.
   int get sabbath => _store.getInt('sabbath') ?? 0;

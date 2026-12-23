@@ -7,4 +7,7 @@
     <string name="sos_anger">Giận dữ</string>
     <string name="sos_temptation">Cám dỗ</string>
     <string name="sos_grief">Đau buồn</string>
+    <string name="deed_done">Đã làm</string>
+    <string name="deed_tomorrow">Ngày mai</string>
+    <string name="deed_drop">Bỏ qua</string>
 </resources>

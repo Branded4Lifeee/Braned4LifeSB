@@ -67,6 +67,10 @@ object Reminder {
             RoomNotes.onDue(context, intent)
             return
         }
+        if (intent.action == RoomNotes.ANSWER) {
+            RoomNotes.onAnswer(context, intent)
+            return
+        }
         // A restart or a new time zone drops or misplaces the verse alarm too.
         if (intent.action != DUE) {
             VerseAlarm.schedule(context)

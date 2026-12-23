@@ -132,6 +132,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
             "here" -> senses.here(result)
             "apps" -> senses.apps(result)
             "launchApp" -> result.success(senses.launch(call.arguments as? String))
+            "deedAnswer" -> result.success(RoomNotes.takeAnswer(activity.applicationContext))
             "note" -> {
                 RoomNotes.set(
                     activity.applicationContext,

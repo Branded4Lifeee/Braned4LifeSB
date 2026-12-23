@@ -3,6 +3,9 @@ import 'package:flutter/material.dart';
 import '../moments/moments.dart';
 import '../moments/pages.dart';
 import '../moments/word_page.dart' show wordOfDay;
+import '../page/around.dart';
+import '../page/aside_sheet.dart';
+import '../rooms/daily.dart';
 import '../rooms/rooms_page.dart';
 import '../rooms/season.dart';
 import '../ui/reveal_words.dart';
@@ -33,6 +36,7 @@ import '../study/paths_content.dart';
 import '../study/paths_screen.dart';
 import '../tour/tour_target.dart';
 import 'daily_light_screen.dart';
+import 'day_start.dart';
 import 'devotional.dart';
 import 'streak_card.dart';
 import '../ui/gallery.dart';
@@ -124,6 +128,7 @@ class TodayScreen extends StatelessWidget {
       listenable: Listenable.merge([
         settings,
         userData,
+        AroundIt.now,
         ?pictureStore,
         ?updates,
         ?updates?.installer,
@@ -158,6 +163,20 @@ class TodayScreen extends StatelessWidget {
                 child: RiseLetters(_greeting(time)),
               ),
               _verseOfDay(context, time, today),
+              DayStart(
+                settings: settings,
+                now: time,
+                onOpen: (key, {minutes}) => _open(
+                  context,
+                  RoomsPage(
+                    key,
+                    repository: repository,
+                    settings: settings,
+                    userData: userData,
+                    given: minutes == null ? null : RoomGiven(minutes: minutes),
+                  ),
+                ),
+              ),
               Padding(
                 padding: const EdgeInsets.symmetric(horizontal: 16),
                 child: _next(context, today),
@@ -250,6 +269,9 @@ class TodayScreen extends StatelessWidget {
     final height = (screen.height * 0.74).clamp(460.0, 720.0);
     final size = (screen.width * 0.086).clamp(30.0, 46.0);
     final device = DeviceScope.of(context);
+    final around = AroundIt.now.value?.of(
+      '${repository.book(at.book).code} ${at.chapter}:${at.verse}',
+    );
 
     return SizedBox(
       height: height,
@@ -380,6 +402,24 @@ class TodayScreen extends StatelessWidget {
                     Row(
                       mainAxisSize: MainAxisSize.min,
                       children: [
+                        if (around != null) ...[
+                          Flexible(
+                            child: _Glass(
+                              onTap: () =>
+                                  showAround(context, repository, at, around),
+                              child: Text(
+                                t('Read around it'),
+                                maxLines: 1,
+                                overflow: TextOverflow.ellipsis,
+                                style: const TextStyle(
+                                  fontSize: 14,
+                                  fontWeight: FontWeight.w700,
+                                ),
+                              ),
+                            ),
+                          ),
+                          const SizedBox(width: 8),
+                        ],
                         Flexible(
                           child: _Glass(
                             onTap: () => onGo(at),

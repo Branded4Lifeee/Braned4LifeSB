@@ -3,6 +3,9 @@ package net.branded4life.studybible
 import android.app.PendingIntent
 import android.content.Intent
 import android.content.pm.PackageInstaller
+import android.graphics.Bitmap
+import android.graphics.BitmapFactory
+import android.graphics.ImageDecoder
 import android.net.Uri
 import android.os.Build
 import android.os.Bundle
@@ -11,6 +14,7 @@ import io.flutter.embedding.android.FlutterActivity
 import io.flutter.embedding.engine.FlutterEngine
 import io.flutter.plugin.common.EventChannel
 import io.flutter.plugin.common.MethodChannel
+import java.io.ByteArrayOutputStream
 import java.io.File
 import kotlin.concurrent.thread
 
@@ -82,8 +86,16 @@ class MainActivity : FlutterActivity() {
     private fun takeTarget(intent: Intent): Map<String, Any>? {
         if (intent.action == Intent.ACTION_SEND) {
             val text = intent.getCharSequenceExtra(Intent.EXTRA_TEXT)?.toString()
+            @Suppress("DEPRECATION")
+            val stream = intent.getParcelableExtra<Uri>(Intent.EXTRA_STREAM)
+            val picture = intent.type?.startsWith("image/") == true
             intent.action = null
             intent.removeExtra(Intent.EXTRA_TEXT)
+            intent.removeExtra(Intent.EXTRA_STREAM)
+            // A screenshot of a teaching, to be checked.
+            if (picture && stream != null) {
+                sharedPicture(stream)?.let { return mapOf("open" to "picture", "picture" to it) }
+            }
             if (text.isNullOrBlank()) return null
             // Long pastes are cut: a reference is near the start.
             return mapOf("open" to "shared", "text" to text.take(4000))
@@ -108,6 +120,36 @@ class MainActivity : FlutterActivity() {
             "verse" to intent.getIntExtra(Widgets.EXTRA_VERSE, 0),
         )
     }
+
+    /** A shared picture, made small enough to read and send. */
+    private fun sharedPicture(uri: Uri): ByteArray? = runCatching {
+        // Only what another app handed over, never a file of this one.
+        if (uri.scheme != "content" || uri.authority?.startsWith(packageName) == true) return null
+        val most = 1600
+        val bitmap = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) {
+            ImageDecoder.decodeBitmap(ImageDecoder.createSource(contentResolver, uri)) { decoder, info, _ ->
+                decoder.allocator = ImageDecoder.ALLOCATOR_SOFTWARE
+                val long = maxOf(info.size.width, info.size.height)
+                if (long > most) {
+                    decoder.setTargetSize(
+                        maxOf(1, info.size.width * most / long),
+                        maxOf(1, info.size.height * most / long),
+                    )
+                }
+            }
+        } else {
+            val size = BitmapFactory.Options().apply { inJustDecodeBounds = true }
+            contentResolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, size) }
+            val options = BitmapFactory.Options()
+            options.inSampleSize = maxOf(1, maxOf(size.outWidth, size.outHeight) / most)
+            contentResolver.openInputStream(uri)?.use { BitmapFactory.decodeStream(it, null, options) }
+        } ?: return null
+        ByteArrayOutputStream().use { out ->
+            bitmap.compress(Bitmap.CompressFormat.JPEG, 85, out)
+            bitmap.recycle()
+            out.toByteArray()
+        }
+    }.getOrNull()
 
     private fun connectWidgets(flutterEngine: FlutterEngine) {
         val channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/widgets")

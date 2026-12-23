@@ -8,6 +8,8 @@ import 'package:path_provider/path_provider.dart';
 import '../data/bible_repository.dart';
 import '../data/study_share.dart';
 import '../data/user_data.dart';
+import '../rooms/daily.dart';
+import '../rooms/rooms_page.dart';
 import '../settings.dart';
 import '../device/device.dart';
 import '../share/share_links.dart';
@@ -379,6 +381,22 @@ Future<Passage?> openSharedLink(
       found: found,
     );
     return null;
+  }
+  // A teaching someone had checked (web/src/rooms/pages/Check.svelte).
+  if (share.kind == 'check') {
+    if (share.body case {'claims': final List<Object?> claims}) {
+      return Navigator.of(context).push<Passage>(
+        MaterialPageRoute(
+          builder: (_) => RoomsPage(
+            'check',
+            repository: repository,
+            settings: settings,
+            userData: userData,
+            given: RoomGiven(claims: claims),
+          ),
+        ),
+      );
+    }
   }
   return Navigator.of(context).push<Passage>(
     MaterialPageRoute(

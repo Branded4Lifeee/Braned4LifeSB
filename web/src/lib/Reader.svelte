@@ -11,6 +11,8 @@
   import MarkBar from './MarkBar.svelte';
   import StudyPanel from './StudyPanel.svelte';
   import { chapterRead } from './plans';
+  import { aroundOf } from './page/around.svelte';
+  import { give } from './daily';
   import { noteReadingDay } from './streak';
   import { chapterMarks, chaptersRead, onChange, markRead, markUnread, isRead, type Mark } from './user/store';
   import { measuresIn, type Tapped } from './moments/moments';
@@ -39,7 +41,8 @@
     held,
     clip,
     openPage,
-  }: { books: Book[]; place: Place; go: (p: Place, from?: 'next' | 'prev' | 'pick') => void; held: string[]; clip?: () => void; openPage?: (key: string) => void } = $props();
+    openDaily,
+  }: { books: Book[]; place: Place; go: (p: Place, from?: 'next' | 'prev' | 'pick') => void; held: string[]; clip?: () => void; openPage?: (key: string) => void; openDaily?: (key: string) => void } = $props();
 
   let verses: Verse[] = $state([]);
   let other: Map<number, string> = $state(new Map());
@@ -77,6 +80,7 @@
   const asides = $derived.by(() => {
     if (focus || !shown || !bookNow) return new Map<number, Aside[]>();
     const out = asidesOf(bookNow, (shown as Place).chapter, facts, readBefore, { margins: settings.margins, lights: settings.lights });
+    if (settings.margins) for (const v of verses) if (aroundOf(`${bookNow.code} ${(shown as Place).chapter}:${number(v)}`)) out.set(number(v), [{ kind: 'around', verse: number(v) }, ...(out.get(number(v)) ?? [])]);
     if (settings.margins) for (const g of ghosts) out.set(g.verse, [...(out.get(g.verse) ?? []), g]);
     return out;
   });
@@ -132,7 +136,7 @@
     asideOpen = true;
   }
   const sayAside = (a: Aside) =>
-    a.kind === 'pun' ? tr('A pun you missed') : a.kind === 'josephus' ? tr('Josephus was there') : a.kind === 'question' ? tr('People often ask') : a.kind === 'echo' ? tr('Echo of {place}', { place: `${books.find((b) => b.id === a.to.book)?.name} ${a.to.chapter}:${a.to.verse}` }) : a.kind === 'ghost' ? a.note : '';
+    a.kind === 'pun' ? tr('A pun you missed') : a.kind === 'josephus' ? tr('Josephus was there') : a.kind === 'question' ? tr('People often ask') : a.kind === 'echo' ? tr('Echo of {place}', { place: `${books.find((b) => b.id === a.to.book)?.name} ${a.to.chapter}:${a.to.verse}` }) : a.kind === 'ghost' ? a.note : a.kind === 'around' ? tr('Read around it') : '';
   function way(w: Way) {
     if (w === 'gospels') {
       startPage.moment = moment ?? 0;
@@ -671,6 +675,11 @@
         <span aria-hidden="true">{read ? '✓' : '○'}</span>
         {read ? tr('Read') : tr('Mark as read')}
       </button>
+      {#if openDaily && shown}
+        {@const here = { book: shown.book, chapter: shown.chapter }}
+        <button class="read" onclick={() => { give({ place: here }); openDaily('deed'); }}><span aria-hidden="true">→</span> {tr('Do one thing')}</button>
+        <button class="read" onclick={() => { give({ place: here }); openDaily('teach'); }}><span aria-hidden="true">◌</span> {tr('Teach it back')}</button>
+      {/if}
     </div>
 
     {#if selected !== null && verses[selected] && shown}
@@ -683,6 +692,7 @@
         verse={number(v)}
         title="{b?.name} {shown.chapter}:{v.label}"
         text={v.english}
+        ref={b ? `${b.code} ${shown.chapter}:${number(v)}` : ''}
         onclose={() => (selected = null)}
         onask={siege.on && b ? () => { openSiege({ ref: `${b.code}.${shown!.chapter}.${number(v)}`, name: `${b.name} ${shown!.chapter}:${v.label}` }); selected = null; } : undefined}
         onclip={clip && (() => { clipOf({ book: shown!.book, chapter: shown!.chapter, verse: number(v) }); selected = null; clip!(); })}

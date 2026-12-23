@@ -7,4 +7,7 @@
     <string name="sos_anger">Colère</string>
     <string name="sos_temptation">Tentation</string>
     <string name="sos_grief">Deuil</string>
+    <string name="deed_done">Fait</string>
+    <string name="deed_tomorrow">Demain</string>
+    <string name="deed_drop">Laisser tomber</string>
 </resources>

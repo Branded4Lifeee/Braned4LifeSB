@@ -4,6 +4,7 @@
   // once; a note is saved a moment after typing stops, and on leaving.
   import { onDestroy } from 'svelte';
   import { getMark, saveMark, NO_MARK, learn, forget, isLearning, lists, createList, addItem, type Mark } from './user/store';
+  import { aroundOf, aroundText } from './page/around.svelte';
   import { saving } from './user/status.svelte';
 
   let {
@@ -12,12 +13,18 @@
     verse,
     title,
     text,
+    ref = '',
     onclose,
     onstudy,
     onask,
     onclip,
     onxray,
-  }: { book: number; chapter: number; verse: number; title: string; text: string; onclose: () => void; onstudy: () => void; onask?: () => void; onclip?: () => void; onxray?: () => void } = $props();
+  }: { book: number; chapter: number; verse: number; title: string; text: string; ref?: string; onclose: () => void; onstudy: () => void; onask?: () => void; onclip?: () => void; onxray?: () => void } = $props();
+
+  /** One of the hundred verses quoted by themselves: what stands around it can go along. */
+  const around = $derived(ref ? aroundOf(ref) : null);
+  let withContext = $state(false);
+  const extra = $derived(around && withContext ? `\n\n${aroundText(around)}` : '');
 
   // Highlight colours as in the app (lib/study/mark_bar.dart).
   const HIGHLIGHT_NAMES = ['Yellow', 'Green', 'Blue', 'Pink'];
@@ -110,7 +117,7 @@
 
   async function share() {
     try {
-      await navigator.share({ text: `${text}\n— ${title}` });
+      await navigator.share({ text: `${text}\n— ${title}${extra}` });
     } catch {}
   }
 
@@ -131,7 +138,7 @@
 
   async function copy() {
     try {
-      await navigator.clipboard.writeText(`${text}\n${title}`);
+      await navigator.clipboard.writeText(`${text}\n${title}${extra}`);
       copied = true;
       setTimeout(() => (copied = false), 1600);
     } catch {}
@@ -174,6 +181,7 @@
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z" /></svg>{t('Bookmark')}
       </button>
     </div>
+    {#if around}<label class="with"><input type="checkbox" bind:checked={withContext} />{t('Include the context when I share it')}</label>{/if}
     <div class="row">
       {#if onask}<button class="tool" onclick={() => { flush(); onask(); }}>{t('Ask Siege')}</button>{/if}
       <button class="tool" class:on={learning} aria-pressed={learning} onclick={toggleLearn}>{t('Learn')}</button>
@@ -233,6 +241,8 @@
 {/if}
 
 <style>
+  .with { display: flex; align-items: center; gap: 10px; min-height: 44px; margin-bottom: var(--space-2); font-size: 0.95rem; }
+  .with input { width: 20px; height: 20px; accent-color: var(--accent); }
   .panel { display: grid; gap: var(--space-2); margin-top: var(--space-3); max-height: 40vh; overflow-y: auto; }
   .pick { display: flex; justify-content: space-between; align-items: center; min-height: 44px; padding: 0 var(--space-3); border-radius: 12px; border: 1px solid var(--line); background: none; color: var(--text); font: inherit; cursor: pointer; text-align: left; }
   .pick small { color: var(--muted); }

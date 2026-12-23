@@ -572,7 +572,9 @@ class Siege extends ChangeNotifier {
 
   Map<String, int> _readPaths() {
     try {
-      final kept = jsonDecode(settings.siegePaths.isEmpty ? '{}' : settings.siegePaths);
+      final kept = jsonDecode(
+        settings.siegePaths.isEmpty ? '{}' : settings.siegePaths,
+      );
       return {
         if (kept is Map)
           for (final MapEntry(:key, :value) in kept.entries)
@@ -585,7 +587,8 @@ class Siege extends ChangeNotifier {
 
   void keepPaths() {
     final now = jsonEncode(paths);
-    if (now != settings.siegePaths && paths.isNotEmpty) settings.siegePaths = now;
+    if (now != settings.siegePaths && paths.isNotEmpty)
+      settings.siegePaths = now;
   }
 
   bool crisis = false;
@@ -668,7 +671,10 @@ class Siege extends ChangeNotifier {
     if (library != null) this.library = library;
     if (study != null) this.study = study;
     if (second != null) this.second = second;
-    settings.siegeSettings = jsonEncode({..._settingsJson, 'second': this.second});
+    settings.siegeSettings = jsonEncode({
+      ..._settingsJson,
+      'second': this.second,
+    });
     notifyListeners();
   }
 
@@ -704,7 +710,11 @@ class Siege extends ChangeNotifier {
     if (json is! Map) return null;
     final a = json['asks'];
     final s = json['sermons'];
-    return (asks: a is int ? a : 0, sermons: s is int ? s : 0, unlimited: json['unlimited'] == true);
+    return (
+      asks: a is int ? a : 0,
+      sermons: s is int ? s : 0,
+      unlimited: json['unlimited'] == true,
+    );
   }
 
   void open({({String ref, String name})? from}) {
@@ -1240,6 +1250,39 @@ class Siege extends ChangeNotifier {
       planStatus = null;
       notifyListeners();
     }
+  }
+
+  /// Questions from Teach it back go into the history too, each asked again
+  /// from tomorrow.
+  void keepCards(String title, List<({String q, String a, String ref})> cards) {
+    if (cards.isEmpty) return;
+    final now = DateTime.now().millisecondsSinceEpoch;
+    final c = Conversation(
+      id: newId(),
+      title: title.length > 80 ? title.substring(0, 80) : title,
+      at: now,
+    );
+    for (final (i, card) in cards.indexed) {
+      c.said
+        ..add(Said(role: 'user', content: card.q, at: now + i * 2))
+        ..add(
+          Said(
+            role: 'assistant',
+            content: '${card.a} [[${card.ref}]]',
+            at: now + i * 2 + 1,
+            refs: [card.ref],
+            card: StudyCard.fresh({
+              'q': card.q,
+              'a': card.a,
+              'ref': card.ref,
+            }, now),
+          ),
+        );
+    }
+    conversations.insert(0, c);
+    _keep();
+    _push(c);
+    notifyListeners();
   }
 
   void clearPlan() {
