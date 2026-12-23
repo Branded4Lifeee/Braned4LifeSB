@@ -615,6 +615,10 @@ async function makeInStudio(request: Request, path: string, env: SiegeEnv, ctx: 
     const weighed = path === '/trial' ? studio.readTrial(raw) : null;
     const sort = async () => {
       if (!weighed) return;
+      if (studio.plainlyCore(weighed.question)) {
+        what.note = studio.confessedNote(weighed);
+        return;
+      }
       try {
         const r = await runLoop({ ai: env.AI!, model: everyday, messages: [{ role: 'user', content: studio.sortNote(weighed) }], tools, books: list, rounds: 0, maxTokens: 12, events: { ...quiet, looked: () => {} } });
         ctx?.waitUntil(addSiteUse(db, r.neurons, now));

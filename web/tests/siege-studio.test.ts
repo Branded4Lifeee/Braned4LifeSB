@@ -32,6 +32,8 @@ describe('two views on a question', () => {
   });
   it('sorts by one word', () => {
     expect([s.isCore('CORE'), s.isCore('OPEN'), s.isCore('CORE or OPEN'), s.isCore('')]).toEqual([true, false, false, false]);
+    for (const q of ['Did Jesus really rise from the dead?', 'Is Jesus God?', 'Does God exist?', 'Did the resurrection happen?']) expect(s.plainlyCore(q), q).toBe(true);
+    for (const q of ['Can a saved person ever be lost?', 'If God is good, why is there suffering?', 'Does God still do miracles today?', 'Do we choose God, or does God choose us?', 'Did Jesus drink wine?']) expect(s.plainlyCore(q), q).toBe(false);
   });
   it('puts the checked lines in place, and drops a passage that does not fit', () => {
     const e = (ref: string) => ({ ref, says: 'An old line.' });

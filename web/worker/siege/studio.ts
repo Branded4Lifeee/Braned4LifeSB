@@ -122,10 +122,14 @@ export function readTrial(raw: unknown): TrialBody | null {
 export function sortNote(b: TrialBody): string {
   return [
     'All Christians confess these: God is real, the Trinity, Jesus is God and man, He was born of a virgin, died for sins, rose bodily and will come again, salvation is by grace, Scripture is true.',
+    'Examples. Did Jesus really rise from the dead? CORE. Is God real? CORE. Was Jesus just a good teacher? CORE. Can I trust the Bible? CORE. Can a saved person be lost? OPEN. Why is there suffering? OPEN. Should Christians go to war? OPEN. When will Jesus return? OPEN.',
     `Question: ${b.question}`,
     'Does the question ask WHETHER one of these is true? Then answer CORE. If it asks how, when or why, or about anything Christians differ on (such as losing salvation, war, election, baptism, gifts, suffering), answer OPEN. One word only.',
   ].join('\n');
 }
+/** The plainest of them, known without asking. */
+export const plainlyCore = (q: string) =>
+  /^(did|was|is|has|really|do we know)\b.*\b(jesus|christ|he)\b.*\b(rise|risen|rose|raised|resurrect\w*|virgin|god|divine|messiah|sinless|real|exist)\b/i.test(q) || /^(did the resurrection|was the resurrection|is the resurrection|is god real|does god (really )?exist|is there (really )?a god|is the trinity)\b/i.test(q);
 export const isCore = (text: string) => /\bCORE\b/.test(text) && !/\bOPEN\b/.test(text);
 
 export function confessedNote(b: TrialBody): string {
