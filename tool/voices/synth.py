@@ -1,7 +1,6 @@
 """Reads text aloud with the Kokoro speech engine."""
 
 import torch
-from kokoro import KPipeline
 
 RATE = 24000
 _pipelines = {}
@@ -9,6 +8,9 @@ _pipelines = {}
 
 def speak(text, voice):
     """Mono sound at 24 kHz. The first letter of [voice] is its English."""
+    # Only here, so that the cast (cast.py) needs nothing of Kokoro's.
+    from kokoro import KPipeline
+
     accent = voice[0]
     if accent not in _pipelines:
         _pipelines[accent] = KPipeline(lang_code=accent, repo_id="hexgrad/Kokoro-82M")

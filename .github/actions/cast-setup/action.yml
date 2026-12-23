@@ -1,0 +1,22 @@
+name: Cast tools
+description: Python, ffmpeg and the speech model used by tool/voices/cast.py
+runs:
+  using: composite
+  steps:
+    - uses: actions/setup-python@v6
+      with:
+        python-version: "3.11"
+        cache: pip
+        cache-dependency-path: tool/voices/cast-requirements.txt
+    - shell: bash
+      run: |
+        sudo apt-get update -qq
+        sudo apt-get install -y -qq ffmpeg sox > /dev/null
+    - shell: bash
+      run: pip install -q -r tool/voices/cast-requirements.txt
+    - uses: actions/cache@v5
+      with:
+        path: |
+          ~/.cache/huggingface
+          ~/.cache/torch
+        key: cast-model-1

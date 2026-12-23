@@ -232,7 +232,7 @@ class BibleRepository {
   static const peshittaVersion = 1;
 
   /// Bump when page.db.gz changes.
-  static const pageVersion = 1;
+  static const pageVersion = 2;
 
   /// Bump when topics.db.gz changes.
   static const topicsVersion = 1;

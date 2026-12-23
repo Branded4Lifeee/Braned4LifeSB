@@ -146,7 +146,14 @@ changed = nobody = 0
 BY_HAND = {('JHN 1:42', 0): 'Jesus', ('NUM 14:2', 0): 'Israelites', ('NUM 16:3', 0): 'Korah', ('NUM 16:12', 0): 'Dathan', ('1SA 3:6', 1): 'Samuel', ('1KI 12:12', 0): 'Rehoboam',
            ('2CH 10:12', 0): 'Rehoboam', ('1KI 20:13', 0): 'prophet', ('2CH 24:20', 0): 'Zechariah', ('MAT 26:17', 0): 'disciples', ('1SA 18:23', 0): 'David',
            ('GEN 27:1', 0): 'Isaac (old)', ('JHN 18:22', 0): 'officials of high priest', ('1KI 18:24', 0): 'Israelites',
-           ('LUK 24:19', 0): 'Jesus', ('LUK 24:19', 1): 'Cleopas', ('LUK 24:19', 2): 'Cleopas', ('LUK 24:34', 0): 'disciples'}
+           ('LUK 24:19', 0): 'Jesus', ('LUK 24:19', 1): 'Cleopas', ('LUK 24:19', 2): 'Cleopas', ('LUK 24:34', 0): 'disciples',
+           # Every speaker in Mark, checked by eye for the cast's reading (tool/voices/cast.py).
+           ('MRK 1:37', 0): 'Peter', ('MRK 5:9', 1): 'Demons', ('MRK 5:9', 2): 'Demons', ('MRK 6:22', 0): 'Herod Antipas',
+           ('MRK 6:24', 0): 'Herodias’ daughter', ('MRK 6:37', 1): 'Disciples', ('MRK 8:20', 0): 'Jesus', ('MRK 9:11', 0): 'Disciples',
+           ('MRK 9:17', 0): 'Father of demon-possessed boy', ('MRK 9:26', 0): 'Crowd', ('MRK 9:28', 0): 'Disciples', ('MRK 10:37', 0): 'John',
+           ('MRK 10:39', 0): 'John', ('MRK 10:48', 0): 'Bartimaeus', ('MRK 10:49', 0): 'Jesus', ('MRK 12:16', 1): 'Spies', ('MRK 13:1', 0): 'Disciples',
+           ('MRK 14:12', 0): 'Disciples', ('MRK 14:18', 0): 'Jesus', ('MRK 14:22', 0): 'Jesus', ('MRK 14:32', 0): 'Jesus', ('MRK 14:63', 0): 'Caiaphas',
+           ('MRK 14:70', 0): 'People', ('MRK 15:2', 0): 'Pilate', ('MRK 15:14', 0): 'Pilate', ('MRK 15:14', 1): 'Pilate'}
 CODE_OF = {i: c for c, i in CODES.items()}
 odd = collections.Counter()
 

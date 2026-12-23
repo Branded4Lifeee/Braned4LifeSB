@@ -1,0 +1,111 @@
+# A book read by a cast, and the lines for "Sight and sound" (tool/voices/cast.py).
+# "Run workflow" with `book` records a book, one job to a chapter, and publishes
+# it with the other voices. With `lines` it records the lines of
+# tool/sight/lines.json and leaves them on the release named there, for
+# tool/sight to mix.
+name: Cast
+
+on:
+  workflow_dispatch:
+    inputs:
+      what:
+        description: What to record
+        type: choice
+        default: book
+        options: [book, lines]
+      book:
+        description: "Its code, such as MRK"
+        default: MRK
+      chapters:
+        description: "Only these chapters, such as 4,5; nothing is published then"
+        default: ""
+      release:
+        description: "Lines: the release to leave them on"
+        default: sight-lines
+
+permissions:
+  contents: read
+
+jobs:
+  plan:
+    if: inputs.what == 'book'
+    runs-on: ubuntu-latest
+    outputs:
+      chapters: ${{ steps.plan.outputs.chapters }}
+    steps:
+      - uses: actions/checkout@v7
+      - id: plan
+        run: python3 cast.py plan "$BOOK" "$CHAPTERS" >> "$GITHUB_OUTPUT"
+        working-directory: tool/voices
+        env:
+          BOOK: ${{ inputs.book }}
+          CHAPTERS: ${{ inputs.chapters }}
+
+  chapter:
+    needs: plan
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      max-parallel: 18
+      matrix:
+        chapter: ${{ fromJSON(needs.plan.outputs.chapters) }}
+    name: ${{ inputs.book }} ${{ matrix.chapter }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/cast-setup
+      - run: python cast.py make --book "$BOOK" --chapters "$CHAPTER" --out "$RUNNER_TEMP/out"
+        working-directory: tool/voices
+        env:
+          BOOK: ${{ inputs.book }}
+          CHAPTER: ${{ matrix.chapter }}
+      - uses: actions/upload-artifact@v7
+        with:
+          name: made-${{ matrix.chapter }}
+          path: ${{ runner.temp }}/out
+          retention-days: 14
+
+  publish:
+    needs: chapter
+    if: inputs.chapters == ''
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/cast-setup
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: made-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/made
+      - run: python cast.py pack --book "$BOOK" --made "$RUNNER_TEMP/made" --out "$RUNNER_TEMP/out" --release audio-cast
+        working-directory: tool/voices
+        env:
+          BOOK: ${{ inputs.book }}
+          GH_TOKEN: ${{ github.token }}
+
+  lines:
+    if: inputs.what == 'lines'
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+    name: lines ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/cast-setup
+      - run: |
+          python cast.py lines --file ../sight/lines.json --part "$PART/12" --out "$RUNNER_TEMP/out"
+          tar -cf "$RUNNER_TEMP/lines-$PART.tar" -C "$RUNNER_TEMP/out" .
+          gh release view "$RELEASE" > /dev/null 2>&1 || gh release create "$RELEASE" --prerelease --latest=false --title "Sight and sound: lines" --notes "Spoken lines, before they are mixed (tool/sight)." || gh release view "$RELEASE" > /dev/null
+          gh release upload "$RELEASE" "$RUNNER_TEMP/lines-$PART.tar" --clobber
+        working-directory: tool/voices
+        env:
+          PART: ${{ matrix.part }}
+          RELEASE: ${{ inputs.release }}
+          GH_TOKEN: ${{ github.token }}

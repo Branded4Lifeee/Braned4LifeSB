@@ -22,6 +22,8 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
+**Sight and sound, phase 13 of the ideas list (being built since 2026-12-23; owner: "Start phase 13", then "Build it, psalms spoken" and yes to putting each part on the website as it is finished):** a voice cast for Mark, 3D sound, word films, walk the painting, then and now, psalms over music. Tracker, voices and rules are in notes/SIGHT.md; read it first. The app release waits for the owner.
+
 **Every day, phase 12 of the ideas list (on the website since 2026-12-23, in the app as 2.2.0, build 71; owner 2026-12-23: "Start phase 12"):** start my day, do one thing, memory house, teach it back, read around it, check this teaching. Tracker, design and what was not tried are in notes/DAILY.md; read it first. Website, server and app are built with tests passing. Waiting for the owner's look at ten sample checks.
 
 **People beside you, phase 11 of the ideas list (released as 2.1.0; owner 2026-12-23: "Start phase 11"):** tell us what broke, pray with me now, prayer pairs, ask a real person. Tracker, design and what is left are in notes/BESIDE.md; read it first. Server, website and app are built with tests passing; the website was looked at in a phone-sized browser with stand-in answers. The owner said to release it on 2026-12-23: website and app go out together as 2.1.0, build 70. Never tried between two real phones.
