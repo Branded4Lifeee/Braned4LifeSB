@@ -12,9 +12,14 @@ import type { D1Database } from '../account';
 
 // One fixed version of the voice, so every device gets the same files.
 const FROM = 'https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231';
+const EARS = 'https://huggingface.co/onnx-community/whisper-base/resolve/27a07b4b52b3a4c5886134bb4320e93e1a4bbc7c';
 const VOICE_FILES: Record<string, { from: string; bytes: number }> = {
   'model-1': { from: `${FROM}/onnx/model_quantized.onnx`, bytes: 92_361_116 },
   'fenrir-1': { from: `${FROM}/voices/am_fenrir.bin`, bytes: 522_240 },
+  // The ears that write a sermon down on the person's own device (src/lib/siege/sermon).
+  'ears-read-1': { from: `${EARS}/onnx/encoder_model_quantized.onnx`, bytes: 23_201_314 },
+  'ears-write-1': { from: `${EARS}/onnx/decoder_model_merged_quantized.onnx`, bytes: 53_693_315 },
+  'ears-words-1': { from: `${EARS}/vocab.json`, bytes: 1_036_584 },
 };
 
 interface VoiceFiles {

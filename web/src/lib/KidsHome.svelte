@@ -9,6 +9,8 @@
   import { siege, openSiege, ask, newConversation } from './siege/siege.svelte';
   import { KID_QUESTIONS, storyOfDay, verseOfDay } from './kids';
   import { calm } from './motion';
+  import { canVoice, unlockSound } from './siege/voice/voice.svelte';
+  import { canHear } from './siege/voice/ear';
 
   let { books, go, openStory }: { books: Book[]; go: (p: Place) => void; openStory: (key: string | null) => void } = $props();
 
@@ -29,6 +31,14 @@
     newConversation();
     openSiege();
     void ask(t(q));
+  }
+
+  /** Asked out loud: Siege listens, and answers in its own voice in a child's words. */
+  function talk() {
+    unlockSound();
+    newConversation();
+    openSiege();
+    siege.talk = true;
   }
 
   const still = calm();
@@ -63,6 +73,13 @@
   {#if siege.on}
     <section class="askme pop" style="--d:2" aria-labelledby="kids-ask">
       <h2 id="kids-ask">{t('Ask Siege a question')}</h2>
+      {#if canVoice() && canHear()}
+        <button class="aloud" onclick={talk}>
+          <svg viewBox="0 0 24 24" width="44" height="44" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM6 11a6 6 0 0 0 12 0M12 17v4" /></svg>
+          <strong>{t('Say it out loud')}</strong>
+          <span>{t('Tap, ask, and Siege talks back')}</span>
+        </button>
+      {/if}
       <div class="bubbles">
         {#each KID_QUESTIONS as q, i (q)}
           <button class="bubble" style={`--i:${i}`} onclick={() => askSiege(q)}>{t(q)}</button>
@@ -154,6 +171,11 @@
   .ref { min-height: 44px; padding: 0 18px; border: 0; border-radius: 999px; background: var(--cream); color: var(--sky); font-weight: 700; font-size: 1rem; }
 
   .askme { background: linear-gradient(150deg, #19a385, #0f6b5a); box-shadow: 0 14px 0 -6px #094438; }
+  .aloud { display: grid; justify-items: center; gap: 6px; width: 100%; margin-bottom: 14px; padding: 20px 16px 22px; border: 0; border-radius: 28px; background: #ffd34d; color: #3a2500; font: inherit; cursor: pointer; box-shadow: 0 9px 0 -1px #b98500; transition: transform 120ms, box-shadow 120ms; }
+  .aloud:active { transform: translateY(6px); box-shadow: 0 3px 0 -1px #b98500; }
+  .aloud:focus-visible { outline: 4px solid #fff; outline-offset: 3px; }
+  .aloud svg { fill: none; stroke: currentColor; stroke-width: 1.9; stroke-linecap: round; }
+  .aloud strong { font-size: 1.5rem; line-height: 1.1; }
   .bubbles { display: flex; flex-wrap: wrap; gap: 10px; }
   .bubble {
     min-height: 48px;

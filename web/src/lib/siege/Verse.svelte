@@ -5,7 +5,7 @@
   import { chapter, translated, TRANSLATION_LANG, type Book } from '../data';
   import { parseToken } from './answer';
 
-  let { ref, name, byCode, quote = false, most = 12, open }: { ref: string; name: string; byCode: Map<string, Book>; quote?: boolean; most?: number; open: () => void } = $props();
+  let { ref, name, byCode, quote = false, most = 12, words = '', open }: { ref: string; name: string; byCode: Map<string, Book>; quote?: boolean; most?: number; words?: string; open: () => void } = $props();
 
   async function load(): Promise<{ n: number; text: string }[]> {
     const p = parseToken(ref);
@@ -27,10 +27,11 @@
     return out;
   }
 
-  const verses = $derived(load());
+  const verses = $derived(words ? Promise.resolve([]) : load());
 </script>
 
 <figure class:quote>
+  {#if words}<blockquote>{words}</blockquote>{:else}
   {#await verses}
     <p class="quiet">{t('Opening {ref}…', { ref: name })}</p>
   {:then vs}
@@ -40,6 +41,7 @@
   {:catch}
     <p class="quiet">{t('This passage needs a connection the first time.')}</p>
   {/await}
+  {/if}
   <figcaption><span>{name}</span><button onclick={open}>{t('Open in reader')}</button></figcaption>
 </figure>
 

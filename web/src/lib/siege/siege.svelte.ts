@@ -5,6 +5,7 @@ import { firedBy, type Fired } from './brain';
 import { at } from '../base';
 import { lang } from '../i18n/index.svelte';
 import { msg } from '../i18n/msg';
+import { marked, newCard, type Card } from './more/study';
 import { settings as appSettings } from '../settings.svelte';
 
 export interface Said {
@@ -21,6 +22,10 @@ export interface Said {
   proposals?: { id: string; text: string; state?: 'kept' | 'dropped' }[];
   /** Questions Siege suggests asking next, shown as buttons under the answer. */
   next?: string[];
+  /** A question about this answer, asked again another day (more/study.ts). */
+  card?: Card;
+  /** The answer in a second language, with the words of the verses it quotes. */
+  other?: { lang: string; text: string; verses: Record<string, string> };
   /** Answered offline by Siege lite, from what is on this device. */
   lite?: boolean;
   at: number;
@@ -38,6 +43,12 @@ export interface SiegeSettings {
   length: 'short' | 'normal' | 'long';
   /** Signed in: let Siege propose facts to remember, and use the kept ones. */
   memory: boolean;
+  /** Which books Siege may use: the 66, those and the Apocrypha, or every old writing here. */
+  library: 'bible' | 'apocrypha' | 'all';
+  /** Ask again later about what was studied. */
+  study: boolean;
+  /** The second language answers were last put into. */
+  second: string | null;
 }
 
 export const TRADITION_NAMES: [string, string][] = [
@@ -114,6 +125,8 @@ export const siege = $state({
   /** The owner's Ko-fi page, once set: gifts there unlock Siege's fuller answers. */
   support: '',
   open: false,
+  /** Open straight into talking. */
+  talk: false,
   /** The passage Siege was opened from, as a token, and its name. */
   from: null as { ref: string; name: string } | null,
   conversations: readList(),
@@ -127,7 +140,7 @@ export const siege = $state({
   partial: '',
   crisis: false,
   error: null as null | 'limit' | 'locked' | 'resting' | 'offline' | 'server' | 'empty',
-  settings: read<SiegeSettings>(SETTINGS_KEY, { tradition: null, length: 'normal', memory: true }),
+  settings: read<SiegeSettings>(SETTINGS_KEY, { tradition: null, length: 'normal', memory: true, library: 'bible', study: true, second: null }),
   /** Signed in: what Siege remembers, once loaded. */
   memories: null as { id: string; text: string }[] | null,
 });
@@ -266,6 +279,33 @@ export async function answerProposal(s: Said, id: string, yes: boolean) {
   if (yes && ok) siege.memories = null;
 }
 
+/** How a question from an earlier answer went: it comes back sooner or later. */
+export function markCard(c: Conversation, s: Said, knew: boolean) {
+  if (!s.card) return;
+  s.card = marked(s.card, knew, Date.now());
+  // Just newer than the copy in the account, so it is taken, without looking like a new conversation.
+  c.at += 1;
+  keep();
+  pushConversation(c);
+}
+
+/** Puts an answer into another language, and keeps it with the answer. Gives back what went wrong, if anything. */
+export async function inAnother(s: Said, to: string): Promise<'' | 'limit' | 'resting' | 'offline' | 'server'> {
+  if (!navigator.onLine) return 'offline';
+  try {
+    const r = await fetch(at('api/siege/translate'), { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ text: s.content, to }) });
+    const d = await r.json().catch(() => ({}));
+    if (!r.ok) return d.error === 'limit' || d.error === 'resting' ? d.error : 'server';
+    s.other = { lang: d.lang, text: d.text, verses: d.verses ?? {} };
+    keep();
+    const c = siege.conversations.find((x) => x.said.includes(s));
+    if (c) pushConversation(c);
+    return '';
+  } catch {
+    return navigator.onLine ? 'server' : 'offline';
+  }
+}
+
 const newId = () => Array.from(crypto.getRandomValues(new Uint8Array(6)), (b) => (b % 36).toString(36)).join('');
 
 /** Reads a stream of server-sent events, one JSON object each. */
@@ -387,7 +427,7 @@ export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask', spok
         siege.status = null;
         siege.partial += String(ev.text ?? '');
       } else if (ev.type === 'done') {
-        c.said.push({ role: 'assistant', content: String(ev.text ?? siege.partial), refs: ev.refs ?? [], credits: ev.credits ?? [], crisis, proposals: ev.proposals?.length ? ev.proposals : undefined, next: Array.isArray(ev.next) && ev.next.length ? ev.next.filter((q: unknown) => typeof q === 'string').slice(0, 3) : undefined, at: Date.now() });
+        c.said.push({ role: 'assistant', content: String(ev.text ?? siege.partial), refs: ev.refs ?? [], credits: ev.credits ?? [], crisis, proposals: ev.proposals?.length ? ev.proposals : undefined, next: Array.isArray(ev.next) && ev.next.length ? ev.next.filter((q: unknown) => typeof q === 'string').slice(0, 3) : undefined, card: ev.card ? newCard(ev.card, Date.now()) : undefined, at: Date.now() });
         if (ev.left) siege.left = ev.left;
         keep();
         pushConversation(c);

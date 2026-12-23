@@ -6,14 +6,14 @@
   import Verse from './Verse.svelte';
   import Word from './Word.svelte';
 
-  let { text, nameOf, byCode, open }: { text: string; nameOf: (ref: string) => string; byCode: Map<string, Book>; open: (ref: string) => void } = $props();
+  let { text, nameOf, byCode, open, verses = {} }: { text: string; nameOf: (ref: string) => string; byCode: Map<string, Book>; open: (ref: string) => void; /** Verse words to show instead of the page's own, by token. */ verses?: Record<string, string> } = $props();
   let openRef: string | null = $state(null);
   const all = $derived(blocks(text));
 </script>
 
 {#each all as b, n}
   {#if b.kind === 'quote'}
-    <Verse ref={b.ref} name={nameOf(b.ref)} {byCode} quote open={() => open(b.ref)} />
+    <Verse ref={b.ref} name={nameOf(b.ref)} {byCode} quote words={verses[b.ref]} open={() => open(b.ref)} />
   {:else}
     <svelte:element this={b.kind === 'h' ? 'h3' : 'p'} class:li={b.kind === 'li'}>
       {#each b.parts as p}

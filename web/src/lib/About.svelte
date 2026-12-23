@@ -95,6 +95,9 @@
         <li>With an account, your conversations and any short facts you chose to keep (you tap Keep each time) are stored in your account until you delete them, in Siege's settings or by deleting the account. They are in your account download too.</li>
         <li>Siege is never asked to keep anything about health, relationships, money or other private matters, and nothing at all from a message where you may be in danger.</li>
         <li>If you talk with Siege, the recording of your question is sent to be turned into words and is then dropped. It is not kept. Siege's own voice is made on your device, so the answer it speaks is not sent anywhere.</li>
+        <li>If you show Siege a picture, it is made smaller, sent to be read and then dropped. It is not kept, and the place it was taken is not sent with it.</li>
+        <li>If you let Siege listen to a sermon, the listening is done on your device. The sound is never kept or sent. The words are kept on your device until you throw them away, and are sent once, when you ask for the notes. They are not kept on the server.</li>
+        <li>If you ask for an answer in another language, that answer is sent to be translated and is not kept there.</li>
         <li>With no connection, Siege lite answers on your device from the Bible and study notes already there. Nothing is sent.</li>
         <li>In the Android app you can choose to download offline Siege (about 1.1 GB) in Siege's settings. The file comes from an outside site that hosts such files, which sees your internet address like any download. After that, offline answers are written on your phone and nothing you ask leaves it. Remove frees the space.</li>
       </ul>

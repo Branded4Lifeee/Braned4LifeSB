@@ -2,7 +2,7 @@
 // the phone or browser comes with: if it cannot speak here, Siege stays silent
 // and the answer is read instead. The files are fetched once, when asked for,
 // and kept on the device.
-import { at } from '../../base';
+import { hasFiles, keepFiles, openFiles } from './files';
 import { lang } from '../../i18n/index.svelte';
 import { listen, pause as pauseListen } from '../../listen.svelte';
 import type { Piece } from './spoken';
@@ -34,35 +34,15 @@ export const voice = $state({
 /** Siege speaks English for now, in browsers that can make sound this way. */
 export const canVoice = () => lang.code === 'en' && typeof Worker !== 'undefined' && typeof AudioContext !== 'undefined' && typeof WebAssembly !== 'undefined' && typeof caches !== 'undefined';
 
-const url = (f: string) => at(`api/siege/voice/${f}`);
-
 export async function lookForVoice() {
   if (!canVoice() || voice.kept) return;
   try {
-    const c = await caches.open(CACHE);
-    voice.kept = (await Promise.all(FILES.map((f) => c.match(url(f))))).every(Boolean);
+    voice.kept = await hasFiles(CACHE, FILES);
   } catch {}
 }
 
 async function fetchFiles() {
-  const c = await caches.open(CACHE);
-  let got = 0;
-  for (const f of FILES) {
-    if (await c.match(url(f))) continue;
-    const r = await fetch(url(f));
-    if (!r.ok || !r.body) throw new Error(`voice file ${r.status}`);
-    const count = new TransformStream<Uint8Array, Uint8Array>({
-      transform(chunk, out) {
-        got += chunk.length;
-        voice.got = Math.min(1, got / BYTES);
-        out.enqueue(chunk);
-      },
-    });
-    const whole = await new Response(r.body.pipeThrough(count)).blob();
-    if (whole.size !== Number(r.headers.get('content-length') ?? whole.size)) throw new Error('voice file cut short');
-    await c.put(url(f), new Response(whole));
-  }
-  void navigator.storage?.persist?.().catch(() => {});
+  await keepFiles(CACHE, FILES, BYTES, (n) => (voice.got = n));
   voice.kept = true;
 }
 
@@ -118,8 +98,7 @@ export function wakeVoice(): Promise<void> {
       voice.got = 0;
       await fetchFiles();
       voice.state = 'waking';
-      const c = await caches.open(CACHE);
-      const [model, sound] = await Promise.all(FILES.map(async (f) => (await c.match(url(f)))!.blob()));
+      const [model, sound] = await openFiles(CACHE, FILES);
       makers = [await start(model, sound)];
       voice.state = 'ready';
       // The others join when they are ready; the voice does not wait for them.

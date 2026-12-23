@@ -17,6 +17,14 @@
   import Weigh from './studio/Weigh.svelte';
   import Spar from './studio/Spar.svelte';
   import Courses from './studio/Courses.svelte';
+  import Listen from './sermon/Listen.svelte';
+  import See from './more/See.svelte';
+  import Study from './more/Study.svelte';
+  import Other from './more/Other.svelte';
+  import Map_ from './map/Map.svelte';
+  import { dueNow } from './more/study';
+  import { fromOutside } from './more/library';
+  import { settings as appSettings } from '../settings.svelte';
   import Talk from './voice/Talk.svelte';
   import { canVoice, hushSiege, lookForVoice, removeVoice, sayPieces, unlockSound, voice, VOICE_MB } from './voice/voice.svelte';
   import { canHear } from './voice/ear';
@@ -25,7 +33,17 @@
 
   let { books, country = null, go, openAccount, openSermon }: { books: Book[]; country?: string | null; go: (p: Place) => void; openAccount: () => void; openSermon: (id: string) => void } = $props();
 
-  let view: 'chat' | 'history' | 'settings' | 'sermon' | 'tool' | 'talk' | 'weigh' | 'spar' | 'course' = $state('chat');
+  let view: 'chat' | 'history' | 'settings' | 'sermon' | 'tool' | 'talk' | 'weigh' | 'spar' | 'course' | 'listen' | 'see' | 'study' | 'map' = $state('chat');
+  /** The answer whose second language is open. */
+  let other: number | null = $state(null);
+  const due = $derived(siege.open && siege.settings.study ? dueNow(siege.conversations, Date.now()).length : 0);
+  /** Kids mode keeps to asking and talking. */
+  const kids = $derived(appSettings.kids);
+  function show(id: string) {
+    siege.current = id;
+    siege.from = null;
+    view = 'chat';
+  }
   let tool: Tool = $state('four');
   let draft = $state('');
   let list: HTMLElement | undefined = $state();
@@ -120,6 +138,12 @@
       });
   }
 
+  $effect(() => {
+    if (!siege.open || !siege.talk) return;
+    siege.talk = false;
+    void lookForVoice().then(() => wantVoice({ kind: 'talk' }));
+  });
+
   const starters = $derived(
     siege.from
       ? [t('Explain {ref}', { ref: siege.from.name }), t('What are the original words in {ref}?', { ref: siege.from.name }), t('How do different traditions read {ref}?', { ref: siege.from.name })]
@@ -186,12 +210,21 @@
       <Spar {byCode} {nameOf} {country} open={openInReader} back={() => (view = 'chat')} />
     {:else if view === 'course'}
       <Courses {byCode} {nameOf} {country} open={openInReader} back={() => (view = 'chat')} />
+    {:else if view === 'listen'}
+      <Listen {byCode} {nameOf} open={openInReader} openSermon={(id) => { siege.open = false; openSermon(id); }} back={() => (view = 'chat')} />
+    {:else if view === 'see'}
+      <See {byCode} {nameOf} open={openInReader} back={() => (view = 'chat')} talkOver={(q) => { newConversation(); void send(q); }} />
+    {:else if view === 'study'}
+      <Study {byCode} {nameOf} open={openInReader} back={() => (view = 'chat')} {show} />
+    {:else if view === 'map'}
+      <Map_ {nameOf} back={() => (view = 'chat')} {show} begin={() => { newConversation(); view = 'chat'; }} />
     {:else if view === 'tool'}
       <SiegeTools {tool} about={siege.from?.name ?? ''} busy={siege.busy} send={(text) => { newConversation(); void send(text); }} back={() => (view = 'chat')} />
     {:else if view === 'history'}
       <div class="scroll">
         <button class="newchat" onclick={() => { newConversation(); view = 'chat'; }}>{t('New conversation')}</button>
-        <button class="newchat" onclick={() => (view = 'sermon')}>{t('Plan a sermon')}</button>
+        {#if !kids}<button class="newchat" onclick={() => (view = 'sermon')}>{t('Plan a sermon')}</button>{/if}
+        {#if siege.conversations.length}<button class="newchat" onclick={() => (view = 'map')}>{t('Your map')}</button>{/if}
         {#if siege.conversations.length}
           <ul class="history">
             {#each siege.conversations as c (c.id)}
@@ -226,6 +259,19 @@
             <option value="normal">{t('Normal')}</option>
             <option value="long">{t('Long')}</option>
           </select>
+        </label>
+        <label class="field">
+          <span>{t('Books Siege may use')}</span>
+          <select bind:value={siege.settings.library} onchange={saveSettings}>
+            <option value="bible">{t('The 66 books')}</option>
+            <option value="apocrypha">{t('The 66 books and the Apocrypha')}</option>
+            <option value="all">{t('The whole library, 232 books')}</option>
+          </select>
+          <small>{t('The whole library adds old writings such as Enoch, Josephus and the early church. Siege says what kind of book each one is.')}</small>
+        </label>
+        <label class="toggle">
+          <input type="checkbox" bind:checked={siege.settings.study} onchange={saveSettings} />
+          <span>{t('Ask me again about what I studied')}<small>{t('Some answers leave one question. It comes back the next day, then less and less often.')}</small></span>
         </label>
         {#if siege.signedIn}
           <label class="toggle">
@@ -271,9 +317,16 @@
                 <span>{t('Ask out loud and hear Siege answer in its own voice.')}</span>
               </button>
             {/if}
+            {#if due && !kids}
+              <button class="plan again" onclick={() => (view = 'study')}>
+                <strong>{due === 1 ? t('1 thing to remember today') : t('{n} things to remember today', { n: due })}</strong>
+                <span>{t('From what you studied with Siege')}</span>
+              </button>
+            {/if}
             <div class="starters">
               {#each starters as s}<button onclick={() => send(s)}>{s}</button>{/each}
             </div>
+            {#if !kids}
             <button class="plan" onclick={() => (view = 'sermon')}>
               <strong>{t('Plan a sermon')}</strong>
               <span>{t('Siege studies the passage and drafts a full plan you can save to your sermon notes.')}</span>
@@ -283,11 +336,15 @@
                 <button class="course" onclick={() => (view = 'course')}><strong>{t('Build me a course')}</strong><span>{t('A lesson a day, and a test at the end')}</span></button>
                 <button class="weigh" onclick={() => (view = 'weigh')}><strong>{t('Weigh it in Scripture')}</strong><span>{t('Both views, with their verses')}</span></button>
                 <button class="spar" onclick={() => (view = 'spar')}><strong>{t('Argue with me')}</strong><span>{t('Practice against a skeptic')}</span></button>
+                <button class="see" onclick={() => (view = 'see')}><strong>{t('Which verse is this?')}</strong><span>{t('Show Siege a sign, a tattoo or a page')}</span></button>
+                <button class="listen" onclick={() => (view = 'listen')}><strong>{t('Listen to a sermon with me')}</strong><span>{t('Your notes, made as it is preached')}</span></button>
+                <button class="map" onclick={() => (view = 'map')}><strong>{t('Your map')}</strong><span>{t('Everything you have asked, grown into a mind')}</span></button>
               </div>
             {/if}
             <div class="tools">
               {#each TOOLS as x (x.id)}<button class="plan" onclick={() => ((tool = x.id), (view = 'tool'))}><strong>{t(x.title)}</strong><span>{t(x.under)}</span></button>{/each}
             </div>
+            {/if}
           </div>
         {:else}
           {#each conversation.said as s, i (s.at + s.role)}
@@ -308,6 +365,9 @@
                     {/if}
                   </div>
                 {/each}
+                {#each fromOutside(s.refs ?? [], byCode) as x (x.kind)}
+                  <p class="outside"><b>{x.names.join(', ')}</b> {t(x.kind)}</p>
+                {/each}
                 {#if s.credits?.length}<p class="credits">{s.credits.join(' · ')}</p>{/if}
                 {#if s.next?.length && i === conversation.said.length - 1 && !siege.busy}
                   <div class="next" role="group" aria-label={t('Ask next')}>
@@ -316,9 +376,11 @@
                     {/each}
                   </div>
                 {/if}
+                {#if other === s.at}<Other {s} {nameOf} {byCode} open={openInReader} close={() => (other = null)} />{/if}
                 <div class="after">
                   {#if canVoice()}<button onclick={() => wantVoice({ kind: 'say', s })} aria-pressed={voice.saying === s.at}>{voice.saying !== s.at ? t('Listen') : voice.heard ? t('Stop') : voice.state === 'fetching' ? t('Getting the voice, {n}%', { n: Math.round(voice.got * 100) }) : t('Getting ready…')}</button>{/if}
                   <button onclick={() => copy(s, i)}>{copied === i ? t('Copied') : t('Copy')}</button>
+                  {#if !s.lite && other !== s.at}<button onclick={() => (other = s.at)}>{t('Another language')}</button>{/if}
                   {#if i === conversation.said.length - 1 && !siege.busy && siege.unlocked}<button onclick={() => send(t('Please go deeper.'), 'deeper')}>{t('Go deeper')}</button>{/if}
                 </div>
               </article>
@@ -420,6 +482,10 @@
   .studios .course { grid-column: 1 / -1; }
   .studios .weigh { --c: #7fb8e6; }
   .studios .spar { --c: #e0705c; }
+  .studios .see { --c: #5fc9a8; }
+  .studios .listen { --c: #c98cf0; }
+  .studios .map { --c: #ffd750; grid-column: 1 / -1; }
+  .plan.again { width: 100%; }
   .studios strong { font: 500 1.35rem / 1.15 var(--reading-font); }
   .studios span { color: color-mix(in srgb, var(--text) 78%, transparent); font-size: 0.9rem; }
   .plan strong { color: var(--accent); }
@@ -446,7 +512,9 @@
   @media (prefers-reduced-motion: reduce) { .litebar i, .litetag i { animation: none; } }
   @keyframes nextIn { from { opacity: 0; transform: translateY(10px) scale(0.96); } }
   @media (prefers-reduced-motion: reduce) { .next button { animation: none; transition: none; } }
-  .after { display: flex; gap: var(--space-2); }
+  .outside { margin: 0 0 8px; padding: 10px 14px; border-radius: 14px; background: color-mix(in srgb, #c98cf0 14%, transparent); font-family: var(--ui-font); font-size: 0.86rem; line-height: 1.45; }
+  .outside b { display: block; }
+  .after { display: flex; flex-wrap: wrap; gap: var(--space-2); }
   .after button { min-height: 36px; padding: 0 var(--space-3); border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--muted); font: inherit; font-family: var(--ui-font); font-size: 0.85rem; cursor: pointer; }
   .after button:hover { color: var(--text); }
   .status { color: var(--muted); font-style: italic; font-size: 0.92rem; }
