@@ -2,6 +2,7 @@
 // the fuse, the end. A game gets an Arena and puts its own things in `body`.
 import { host, t } from './host';
 import { HEROES, named, placeOf, type Mc } from './bank';
+import { earned } from './run/purse';
 import { reward, save, state } from './state';
 import { bed, muted, sfx } from './sound';
 
@@ -263,10 +264,10 @@ export class Arena {
     this.snuff();
     this.root.classList.remove('hot');
     const won = reward(this.game.key, e.score, e.share);
+    const coins = e.share >= 0.5 ? earned('game', this.game.key) : 0;
     const flames = e.share >= 0.9 ? 3 : e.share >= 0.55 ? 2 : e.share > 0.15 ? 1 : 0;
     (flames ? sfx.win : sfx.tap)();
     if (flames > 1) this.fx.rain();
-    const STUFF: Record<string, string> = { stone: t('A stone for the temple'), cedar: t('Cedar for the temple'), gold: t('Gold for the temple') };
     this.hud.replaceChildren();
     this.scene(
       h('div', { class: 'end' },
@@ -274,7 +275,7 @@ export class Arena {
         h('h2', {}, e.line),
         e.score > 0 && h('p', { class: 'big' }, String(e.score)),
         won.best && e.score > 0 && h('p', { class: 'gold' }, t('Your best yet')),
-        h('div', { class: 'won' }, h('span', {}, t('+{n} light', { n: won.light })), won.level && h('span', { class: 'hot' }, t('Level {n}', { n: won.level })), won.stuff && h('span', {}, STUFF[won.stuff])),
+        h('div', { class: 'won' }, h('span', {}, t('+{n} light', { n: won.light })), won.level && h('span', { class: 'hot' }, t('Level {n}', { n: won.level })), coins > 0 && h('span', { class: 'purse' }, `+${coins}`)),
         ...(e.extra ?? []),
         h('div', { class: 'pills' },
           e.again !== false && h('button', { class: 'pill main', onclick: () => this.restart() }, t('Play again')),

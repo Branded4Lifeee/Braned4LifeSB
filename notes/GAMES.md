@@ -1,5 +1,7 @@
 # Games (phase 4 of the owner's ideas list)
 
+**Paused 2026-12-23:** the owner did not like the 3D games ("cheap poor poly rubbish") or a realistic trial, and said "Pause the 3d games and remove the list i actually just want the 2d games for now". Only the six flat ones are shown: daily puzzle, sword drill, guess the engraving, cards, say it like Jesus, scribe's desk. The 3D ones (sea, ark, jericho, sling, rooms, temple) keep their code; `web/src/games/paused.ts` lists them and says how to bring them back. Coins now come from reading and from a game finished well.
+
 Started 2026-12-22 ("these games should be fun, and fully immersive and active"). The first 23 were mostly timed quizzes; the owner called many of them bad and chose "Fewer, real action games". Since 2026-12-23 there are 12 in one full-screen hall: Explore, Games, on the website (`/games`, `/games/<key>`) and in the app from the release after 1.13.0. Not yet tried on a real phone.
 
 | Kind | Games (key) |

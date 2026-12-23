@@ -53,7 +53,7 @@ final exploreRooms = [
   ExploreRoom(
     'games',
     msg('Games'),
-    msg('Run the Red Sea, sail the ark, bring down Jericho'),
+    msg('Daily puzzle, sword drill, cards and the scribe’s desk'),
     52,
     null,
     true,

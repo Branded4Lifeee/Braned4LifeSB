@@ -57,7 +57,7 @@ export async function wants(a: Arena, item: string, b: HTMLButtonElement, then: 
   const price = priceOf(purse(), item);
   if (price === null) return;
   if (wallet.signedIn === false) return sign();
-  if (purse().coins < price) return a.bad(b), note(t('{n} more coins for that. Run, read or meet a challenge.', { n: price - purse().coins }));
+  if (purse().coins < price) return a.bad(b), note(t('{n} more coins for that. Read a chapter or play a game.', { n: price - purse().coins }));
   b.disabled = true;
   const ok = await purchase(item);
   if (a.gone) return;
@@ -67,7 +67,7 @@ export async function wants(a: Arena, item: string, b: HTMLButtonElement, then: 
   sfx.win();
   then();
 }
-const home = () => [h('h2', {}, t('Your coins need a home')), h('p', {}, t('Coins, unlocks and your place on the board are kept with your free account, so they follow you between the app and the website. What you have run so far comes with you.')), h('div', { class: 'pills' }, pill(t('Sign in or sign up'), () => host.signIn(), true))];
+const home = () => [h('h2', {}, t('Your coins need a home')), h('p', {}, t('Your coins and looks are kept with your free account, so they follow you between the app and the website.')), h('div', { class: 'pills' }, pill(t('Sign in or sign up'), () => host.signIn(), true))];
 /** One thing in the shop, with its button. */
 export function ware(a: Arena, item: keyof typeof GIFT_WORDS, then: () => void) {
   const p = purse();

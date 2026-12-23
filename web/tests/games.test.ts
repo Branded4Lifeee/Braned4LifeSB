@@ -21,7 +21,7 @@ describe('the games', () => {
   });
   it('each game has its own key', () => {
     expect(new Set(GAME_LIST.map((g) => g.key)).size).toBe(GAME_LIST.length);
-    expect(GAME_LIST.length).toBe(13);
+    expect(GAME_LIST.length).toBe(7);
   });
   it('every look for sale has a price, and a code the reader understands', () => {
     for (const [key, l] of Object.entries(LOOKS)) {

@@ -35,8 +35,7 @@ export function gather(): number {
 const WAYS: [string, string][] = [
   [msg('A chapter read'), 'chapter'],
   [msg('A day with reading in it'), 'day'],
-  [msg('A chapter of the ark finished'), 'ark'],
-  [msg('A battle won, at Jericho or in the valley'), 'game'],
+  [msg('A game finished well'), 'game'],
 ];
 export function coins(a: Arena) {
   const held = h('div', { class: 'held' });
@@ -76,12 +75,12 @@ export function coins(a: Arena) {
   root.append(
     held,
     h('p', { class: 'soft' }, t('Kept for good. Coins are earned, never bought with money.')),
-    ...(wallet.signedIn === false ? [h('p', {}, t('Coins, unlocks and your place on the board are kept with your free account, so they follow you between the app and the website. What you have run so far comes with you.')), h('div', { class: 'pills' }, pill(t('Sign in or sign up'), () => host.signIn(), true))] : []),
+    ...(wallet.signedIn === false ? [h('p', {}, t('Your coins and looks are kept with your free account, so they follow you between the app and the website.')), h('div', { class: 'pills' }, pill(t('Sign in or sign up'), () => host.signIn(), true))] : []),
     h('h2', {}, t('Looks for the whole app')),
     note,
     looks,
     h('h2', {}, t('What brings coins')),
-    h('ul', { class: 'ways' }, h('li', {}, h('span', {}, t('Gold gathered in the Red Sea run')), coin('+1')), ...WAYS.map(([text, what]) => h('li', {}, h('span', {}, t(text), ' ', h('small', { class: 'soft' }, t('up to {n} a day', { n: EARN[what][1] }))), coin(`+${EARN[what][0]}`)))),
+    h('ul', { class: 'ways' }, ...WAYS.map(([text, what]) => h('li', {}, h('span', {}, t(text), ' ', h('small', { class: 'soft' }, t('up to {n} a day', { n: EARN[what][1] }))), coin(`+${EARN[what][0]}`)))),
   );
   a.scene(root);
   paint();

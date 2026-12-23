@@ -3,6 +3,7 @@
 import { BANK, named, nameOf, placeOf, shuffled, some, today, type Mc } from '../bank';
 import { host, msg, t } from '../host';
 import { duel, goRead, h, pill, sheet, shake, type Arena, type Game } from '../kit';
+import { earned } from '../run/purse';
 import { save, state } from '../state';
 import { sfx } from '../sound';
 
@@ -266,6 +267,7 @@ function daily(a: Arena) {
       const n = d.tries.length - 1;
       d.won = typed === word;
       if (d.won) {
+        earned('game', 'daily');
         state.streak++;
         state.light += 40 - n * 5;
         state.best.daily = Math.max(state.best.daily ?? 0, state.streak);
