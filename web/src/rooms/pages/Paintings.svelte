@@ -21,7 +21,7 @@
     return n < 0 ? PART.length - 1 : n;
   };
   let seen = $state<string[]>(recall('paintings', []));
-  let open = $state<Painting | null>(null);
+  let open = $state.raw<Painting | null>(null);
   let stop = $state(0);
   let going = $state(false);
   let free = $state(false);
