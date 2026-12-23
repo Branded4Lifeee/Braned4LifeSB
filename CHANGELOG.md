@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.2.0 (2026-12-23)
+- Start my day: one button on Today, and 5, 10 or 20 minutes of verse, reading, memory, prayer and a closing thought play by themselves.
+- Do one thing: at the end of a chapter, one small thing to do because of it. If you ask for it, one reminder in the evening, with Done, Tomorrow and Let it go.
+- Memory house: put Bible verses in up to ten photos of your own rooms, then walk through and say them. The photos never leave your phone.
+- Teach it back: say in your own words what a chapter teaches. Siege shows what you caught and what you missed, and asks again the next day.
+- Read around it: for a hundred verses often quoted by themselves, who is speaking, and what comes before and after. You can take it along when you share the verse.
+- Check this teaching: share a post or a screenshot from any app, and see what Scripture says for and against each claim. It opens to everyone soon.
+
 ## 2.1.0 (2026-12-23)
 - Pray with me now: choose up to five people you trust. One button rings them all like a phone call, and the first to answer prays with you, with the same psalm on both screens.
 - If no one can answer, your circle gets a prayer request, and the 3 a.m. page is one tap away.

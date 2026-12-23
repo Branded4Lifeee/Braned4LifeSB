@@ -13,7 +13,7 @@ Asked for by the owner on 2026-12-23 ("Start phase 12"). Release 2.2.0.
 | K8 | Read around it (`around`) | built, tested | built, tested |
 | K7 | Check this teaching (`check`) | built, tested | built, tested |
 
-Done when a five-minute session runs from start to finish without touching the screen. On the website since 2026-12-23 (owner: "Put it live"). Needs from the owner: a look at ten sample checks (admin page, Checks tab) before it opens to everyone, and the word to release the app.
+Done when a five-minute session runs from start to finish without touching the screen. On the website since 2026-12-23 (owner: "Put it live"). Released in the app as 2.2.0, build 71 (owner: "Release"). Needs from the owner: a look at ten sample checks (admin page, Checks tab) before it opens to everyone.
 
 Not tried yet: a whole session with its voice on a real phone, Siege's live answers to `/check` and `/teach`, sharing a screenshot into the app, the evening notification and its three buttons.
 
