@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.13.0 (2026-12-23)
+- Messages can now carry photos, videos and GIFs. Tap the picture button, take a photo or a video, or use the GIF button on your keyboard. Tap a photo or video to see it full screen.
+- Links show a card with the page's title and picture.
+- Voice notes: tap the microphone, speak for up to a minute and a half, and send.
+- Voice and video calls, with one person or up to 8 in a group. Mute, camera, flip, speaker and hang up. When someone calls, Answer or Decline shows wherever you are in the app.
+- David's sling, a new 3D game.
+- Sound in the games works again, and the games hall is quiet.
 ## 1.12.0 (2026-12-22)
 - Live together, new under Together: open a room, share its 5-letter code, and every phone is in it.
 - Watch parties, sermons that every phone follows with polls and questions, a living room game show, a memory duel and debate night. Put it on a TV with the big screen.
