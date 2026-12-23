@@ -49,20 +49,29 @@ interface Env {
 
 // The Android app in R2, kept current by .github/workflows/apk-to-r2.yml.
 const APK_KEY = 'android/branded-4-life.apk';
+// The smaller files, one for each kind of phone.
+const APK_KINDS: Record<string, string> = { arm64: 'arm64-v8a', arm32: 'armeabi-v7a' };
 const RELEASES = 'https://github.com/Branded4Lifeee/Braned4LifeSB/releases/latest/download/branded-4-life.apk';
 
-async function apk(request: Request, env: Env): Promise<Response> {
+async function apk(request: Request, env: Env, kind?: string): Promise<Response> {
   if (request.method !== 'GET' && request.method !== 'HEAD') return new Response(null, { status: 405 });
-  const object =
+  const fetchFile = (key: string) =>
     request.method === 'HEAD'
-      ? await env.FILES.head(APK_KEY)
-      : await env.FILES.get(APK_KEY, { range: request.headers, onlyIf: request.headers });
+      ? env.FILES.head(key)
+      : env.FILES.get(key, { range: request.headers, onlyIf: request.headers });
+  let name = kind ? `branded-4-life-${kind}.apk` : 'branded-4-life.apk';
+  let object = await fetchFile(`android/${name}`);
+  // A release without the smaller files still has the one for every phone.
+  if (!object && kind) {
+    name = 'branded-4-life.apk';
+    object = await fetchFile(APK_KEY);
+  }
   // Not copied yet: send people to the release page instead.
   if (!object) return Response.redirect(RELEASES, 302);
   const headers = new Headers();
   object.writeHttpMetadata(headers);
   headers.set('content-type', 'application/vnd.android.package-archive');
-  headers.set('content-disposition', 'attachment; filename="branded-4-life.apk"');
+  headers.set('content-disposition', `attachment; filename="${name}"`);
   headers.set('etag', object.httpEtag);
   headers.set('accept-ranges', 'bytes');
   headers.set('cache-control', 'public, max-age=600');
@@ -114,6 +123,7 @@ export default {
 
     if (path === '/.well-known/assetlinks.json') return assetLinks();
     if (path === '/download/android' || path === '/download/branded-4-life.apk') return apk(request, env);
+    if (path.startsWith('/download/android/') && Object.hasOwn(APK_KINDS, path.slice(18))) return apk(request, env, APK_KINDS[path.slice(18)]);
     if (path.startsWith('/download/')) return new Response('Not found', { status: 404 });
 
     if (path === `${APP}api/region`) {

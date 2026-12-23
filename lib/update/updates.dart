@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:convert';
+import 'dart:ffi' show Abi;
 import 'dart:io';
 
 import 'package:flutter/foundation.dart';
@@ -13,6 +14,15 @@ const releasesAddress =
 
 /// Published beside every release; the address always leads to the latest.
 final updateAddress = Uri.parse('$releasesAddress/latest/download/update.json');
+
+/// The kind of phone this copy of the app runs as, by Android's name for it, or
+/// null where only the universal APK will do.
+String? get phoneKind {
+  final abi = Abi.current();
+  if (abi == Abi.androidArm64) return 'arm64-v8a';
+  if (abi == Abi.androidArm) return 'armeabi-v7a';
+  return null;
+}
 
 /// A published version newer than the one installed.
 class Update {
@@ -36,16 +46,20 @@ class Update {
   /// The whole changelog, newest first.
   final List<Release> releases;
 
-  /// Reads update.json. Throws if it is not what a release publishes.
-  factory Update.read(String text) {
+  /// Reads update.json, choosing the smaller APK made for [kind] of phone when
+  /// there is one and the universal APK otherwise. Throws if it is not what a
+  /// release publishes.
+  factory Update.read(String text, {String? kind}) {
     final data = jsonDecode(text) as Map<String, dynamic>;
-    final download = Uri.parse(data['apk'] as String);
+    final kinds = data['kinds'] as Map<String, dynamic>?;
+    final file = kinds?[kind] as Map<String, dynamic>? ?? data;
+    final download = Uri.parse(file['apk'] as String);
     // Only ever send the reader to this project's own releases.
     if (!download.toString().startsWith('$releasesAddress/download/')) {
       throw const FormatException('Unexpected download address');
     }
-    final size = data['size'] as int;
-    final sha256 = data['sha256'] as String;
+    final size = file['size'] as int;
+    final sha256 = file['sha256'] as String;
     if (size <= 0 || !RegExp(r'^[0-9a-f]{64}$').hasMatch(sha256)) {
       throw const FormatException('Unexpected size or checksum');
     }
@@ -72,15 +86,17 @@ class Updates extends ChangeNotifier {
     Future<String> Function(Uri)? fetch,
     DateTime Function()? now,
     Uri? address,
+    String? kind,
     this.installer,
-  }) : _address = address ?? updateAddress,
+  }) : _kind = kind ?? phoneKind,
+       _address = address ?? updateAddress,
        _fetch = fetch ?? _get,
        _now = now ?? DateTime.now {
     // What was found last time is still known without a connection.
     final saved = _store.getString(_manifest);
     if (saved != null) {
       try {
-        _keepIfNewer(Update.read(saved));
+        _keepIfNewer(Update.read(saved, kind: _kind));
       } catch (_) {
         _store.remove(_manifest);
       }
@@ -103,6 +119,7 @@ class Updates extends ChangeNotifier {
   final int installedBuild;
   final Future<String> Function(Uri) _fetch;
   final Uri _address;
+  final String? _kind;
   final DateTime Function() _now;
 
   Update? _latest;
@@ -166,7 +183,7 @@ class Updates extends ChangeNotifier {
   Future<Checked> _check() async {
     try {
       final text = await _fetch(_address).timeout(const Duration(seconds: 20));
-      final update = Update.read(text);
+      final update = Update.read(text, kind: _kind);
       await _store.setString(_manifest, text);
       await _store.setInt(_checked, _now().millisecondsSinceEpoch);
       _keepIfNewer(update);

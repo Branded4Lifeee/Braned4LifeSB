@@ -21,6 +21,8 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
+**One download for each kind of phone (built 2026-12-23, owner asked: "split the release to be download based on arch and universal and the updates come based on if its that arch"):** each release now carries `branded-4-life.apk` (universal), `branded-4-life-arm64-v8a.apk` and `branded-4-life-armeabi-v7a.apk`. How it works is in notes/ANDROID_BUILD.md, "Three APKs". Starts with the next release, which needs the owner's OK; until then the website's new links give the universal file. With that release, also put the three files and their sizes under "Install" in README.md.
+
 **Siege full unlock (built 2026-12-23, owner asked):** a third level with no daily limit for the owner and accounts the owner picks on the admin page; see "Full unlock" in notes/SIEGE.md. The app shows "No daily limit" from the next release; until then it says 999 questions left.
 
 **Bigger Siege, phase 9 of the ideas list (in progress, owner said "I wana work on bigger siege, i dont want to use the trash phone voice" 2026-12-22):** first piece: Siege's own voice and hands-free talking (B1). Design and rules in notes/SIEGE.md, "Siege's voice". Second piece: courses (B13), courtroom (B2) and argue with me (B9), same notes file. Website and server are written and tested in a browser with stand-in answers. Live on the website since 2026-12-23 (owner: "Put them on the website"). Next: try it all with the real models and on a real phone, then the same in the app. Waiting on the owner: what is free and what is for supporters, and a monthly budget.
@@ -473,6 +475,7 @@ All voices were started on 2026-12-05. If parts fail, run it again (see "Make th
 - The internet permission is used for updates (lib/update/), downloading voices and radio. Reading and study work with no connection. The install-packages permission is only for updates; the notification and start-after-restart permissions are for the reminder and playback controls.
 - It asks for `releases/latest/download/update.json` after opening or returning, at most once a day after a successful answer. No connection, no release or a bad answer does nothing.
 - The message opens by itself once per version and only on Today; after that a card stays on Today until the version is installed or skipped. About has "Check for updates" and a switch to turn the automatic check off.
+- update.json names the universal APK at the top (all that apps up to 1.14.0 read) and the smaller ones under `kinds`; the app takes the one for its own kind of phone.
 - Nothing is downloaded until the reader taps. The APK goes to the app's cache, its size and SHA-256 are compared with update.json, then it is handed to Android's installer, which asks the reader to confirm (and, the first time, to allow installs). A browser download is offered if that fails.
 - Only addresses under this project's releases are accepted, and Android refuses an APK signed with a different key.
 - Google Play does not allow apps to update themselves. A Play build would need this removed.

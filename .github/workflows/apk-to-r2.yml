@@ -1,6 +1,6 @@
 name: Android app to the website
 
-# Copies the APK of the latest GitHub release into the website's R2 bucket, so
+# Copies the APKs of the latest GitHub release into the website's R2 bucket, so
 # branded4life.net/download/android gives the current app directly. Runs after
 # each Build (which publishes releases), once a day, and by hand. It does
 # nothing when the bucket already holds the latest release.
@@ -36,7 +36,7 @@ jobs:
       - uses: actions/setup-node@v7
         with:
           node-version: '22'
-      - name: Copy the latest release's APK if it is new
+      - name: Copy the latest release's APKs if they are new
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
             echo "::notice::Cloudflare secrets are not set, so nothing was copied."
@@ -44,8 +44,8 @@ jobs:
           fi
           npm install --no-save --silent wrangler@4
           tag=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq .tag_name)
-          asset=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '[.assets[] | select(.name | endswith(".apk"))][0].name')
-          assetid=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '[.assets[] | select(.name | endswith(".apk"))][0].id')
+          asset=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '[.assets[] | select(.name == "branded-4-life.apk")][0].name')
+          assetid=$(gh api "repos/$GITHUB_REPOSITORY/releases/latest" --jq '[.assets[] | select(.name == "branded-4-life.apk")][0].id')
           if [ -z "$asset" ] || [ "$asset" = "null" ]; then
             echo "::notice::Release $tag has no APK."
             exit 0
@@ -57,6 +57,16 @@ jobs:
             exit 0
           fi
           npx wrangler r2 bucket create "$BUCKET" >/dev/null 2>&1 || true
+          # The smaller APKs, one for each kind of phone (releases after 1.14.0 have them).
+          for kind in arm64-v8a armeabi-v7a; do
+            rm -f kind.apk
+            if gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "branded-4-life-$kind.apk" --output kind.apk; then
+              npx wrangler r2 object put "$BUCKET/android/branded-4-life-$kind.apk" --remote --file kind.apk \
+                --content-type application/vnd.android.package-archive
+            else
+              npx wrangler r2 object delete "$BUCKET/android/branded-4-life-$kind.apk" --remote || true
+            fi
+          done
           gh release download "$tag" --repo "$GITHUB_REPOSITORY" --pattern "$asset" --output app.apk
           size=$(stat -c %s app.apk)
           npx wrangler r2 object put "$BUCKET/android/branded-4-life.apk" --remote --file app.apk \

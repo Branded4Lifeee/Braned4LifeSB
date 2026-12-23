@@ -68,12 +68,14 @@ jobs:
       - run: flutter analyze --no-fatal-infos
       - run: flutter test
       - run: flutter build apk --release --target-platform android-arm,android-arm64
-      - run: |
-          kinds=$(unzip -Z1 build/app/outputs/flutter-apk/app-release.apk 'lib/*' | cut -d/ -f2 | sort -u | tr '\n' ' ')
-          echo "$kinds"
-          test "$kinds" = "arm64-v8a armeabi-v7a "
+      # out/ gets the universal APK and one for each kind of phone.
+      - name: Make the smaller APKs
+        run: |
+          mkdir out
+          cp build/app/outputs/flutter-apk/app-release.apk out/branded-4-life.apk
+          tool/split_apk.sh out/branded-4-life.apk
       # Re-sign with the owner's key when its secrets exist (notes/SIGNING.md).
-      # Without them the APK keeps a throwaway key.
+      # Without them the universal APK keeps a throwaway key and is the only one.
       - name: Sign with the permanent key
         env:
           KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
@@ -86,18 +88,21 @@ jobs:
               exit 1
             fi
             echo "::warning::No signing key set; this APK cannot update an older install."
+            rm out/branded-4-life-*.apk
             exit 0
           fi
           echo "$KEYSTORE" | base64 --decode > "$RUNNER_TEMP/release.keystore"
           signer=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
-          "$signer" sign --ks "$RUNNER_TEMP/release.keystore" --ks-key-alias b4l \
-            --ks-pass env:KEYSTORE_PASSWORD build/app/outputs/flutter-apk/app-release.apk
-          "$signer" verify build/app/outputs/flutter-apk/app-release.apk
+          for apk in out/*.apk; do
+            "$signer" sign --ks "$RUNNER_TEMP/release.keystore" --ks-key-alias b4l \
+              --ks-pass env:KEYSTORE_PASSWORD "$apk"
+            "$signer" verify "$apk"
+          done
           rm "$RUNNER_TEMP/release.keystore"
       - uses: actions/upload-artifact@v7
         with:
           name: b4l-study-bible-apk
-          path: build/app/outputs/flutter-apk/app-release.apk
+          path: out/*.apk
 
   # Publishes the version in pubspec.yaml: run this workflow by hand on main
   # with "publish" ticked, or push a tag such as v0.14.0.
@@ -117,9 +122,8 @@ jobs:
           version=$(sed -n 's/^version: \([0-9.]*\)+.*/\1/p' pubspec.yaml)
           tag="v$version"
           if [ "$GITHUB_REF_TYPE" = tag ]; then tag="$GITHUB_REF_NAME"; fi
-          mv out/app-release.apk out/branded-4-life.apk
           python3 tool/release_info.py "$tag" out
-          gh release create "$tag" out/branded-4-life.apk out/update.json --target "$GITHUB_SHA" --latest --title "Branded 4 Life Study Bible $version" --notes-file out/notes.md
+          gh release create "$tag" out/*.apk out/update.json --target "$GITHUB_SHA" --latest --title "Branded 4 Life Study Bible $version" --notes-file out/notes.md
         env:
           GH_TOKEN: ${{ github.token }}
 

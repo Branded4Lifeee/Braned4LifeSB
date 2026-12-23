@@ -103,6 +103,11 @@ void main() {
     },
   );
 
+  test('a release with only the universal APK is offered to any phone', () {
+    final update = Update.read(manifest('1.1.0', 11), kind: 'arm64-v8a');
+    expect(update.download.pathSegments.last, 'branded-4-life.apk');
+  });
+
   test('what was found is remembered without a connection', () async {
     await updates(manifest('1.1.0', 11)).check();
     expect(updates(null).offered!.version, '1.1.0');
@@ -167,21 +172,34 @@ void main() {
   test('the app can read what a release publishes', () async {
     final folder = Directory.systemTemp.createTempSync('release');
     addTearDown(() => folder.deleteSync(recursive: true));
-    final apk = utf8.encode('not really an APK');
-    File('${folder.path}/branded-4-life.apk').writeAsBytesSync(apk);
+    final files = {
+      null: ('branded-4-life.apk', utf8.encode('not really an APK')),
+      'arm64-v8a': ('branded-4-life-arm64-v8a.apk', utf8.encode('64-bit')),
+      'armeabi-v7a': ('branded-4-life-armeabi-v7a.apk', utf8.encode('32 bit')),
+    };
+    for (final (name, apk) in files.values) {
+      File('${folder.path}/$name').writeAsBytesSync(apk);
+    }
     final run = Process.runSync(
       'python3',
       ['tool/release_info.py', 'v$appVersion', folder.path],
       environment: {'PYTHONDONTWRITEBYTECODE': '1'},
     );
     expect(run.exitCode, 0, reason: '${run.stderr}');
-    final update = Update.read(
-      File('${folder.path}/update.json').readAsStringSync(),
+    final text = File('${folder.path}/update.json').readAsStringSync();
+    for (final MapEntry(key: kind, value: (name, apk)) in files.entries) {
+      final update = Update.read(text, kind: kind);
+      expect(update.version, appVersion);
+      expect(update.build, appBuild);
+      expect(update.download.pathSegments.last, name);
+      expect(update.size, apk.length);
+      expect(update.sha256, sha256.convert(apk).toString());
+      expect(update.releases.first.version, appVersion);
+    }
+    // A kind of phone with no APK of its own gets the universal one.
+    expect(
+      Update.read(text, kind: 'riscv64').download.pathSegments.last,
+      'branded-4-life.apk',
     );
-    expect(update.version, appVersion);
-    expect(update.build, appBuild);
-    expect(update.size, apk.length);
-    expect(update.sha256, sha256.convert(apk).toString());
-    expect(update.releases.first.version, appVersion);
   });
 }

@@ -41,5 +41,15 @@ The "Check the Android project" step in build.yml fails if any of these go.
 4. done: Build is green on main (run 49670629482 on efe8fb4: check, analyze,
    test, APK with ARM-only libraries, signed with the b4l key).
 
+## Three APKs
+- Every build makes one universal APK (both kinds of ARM phone), then
+  tool/split_apk.sh copies it twice, each time leaving out the other kind's
+  native code: `-arm64-v8a` (most phones) and `-armeabi-v7a` (older 32-bit).
+- All three have the same build number and key, so any installs over any other.
+  Do not switch to Flutter's `--split-per-abi`: it adds 1000 or 2000 to the
+  build number, and phones would then refuse the universal APK as older.
+- The universal one must stay in every release under the name
+  `branded-4-life.apk`: apps up to 1.14.0 only know that one.
+
 ## Open questions
 - None. No release is made here; v1.7.2 stays the owner's call.
