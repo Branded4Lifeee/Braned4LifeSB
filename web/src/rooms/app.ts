@@ -3,7 +3,7 @@
 import { mount } from 'svelte';
 import Rooms from './Rooms.svelte';
 import { artPath, flush, setHost, type BookName, type Host, type Story } from './host';
-import { setWords } from '../lib/i18n/index.svelte';
+import { setWords } from 'virtual:room-words';
 import { themeOf, type ThemeName } from '../lib/themes';
 import type { Recipe } from '../lib/page/look';
 

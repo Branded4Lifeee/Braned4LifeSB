@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.0.0 (2026-12-23)
+- Three new rooms in Explore, with 42 new pages. They work with no connection.
+- Time and place: stand where it happened, a scoreboard of every king, follow the ark, Holy Week hour by hour, the tide of empires, battle maps, the night sky, a Bible kitchen, the vault of lost books, a guided descent through Enoch, and more.
+- Walk it for real: your phone counts your steps and moves you along a Bible road.
+- Guided paths: 30 days for a new believer, a private freedom path, a year of grief, marriage nights, money and work, and a fasting guide.
+- Letters to God that seal until the day you choose, a sky with a star for every answered prayer, a prayer walk, and a book in your own handwriting.
+- Habit swap: a verse first, when you reach for that app. The Sabbath switch makes the whole app quiet for a day.
+- Family and sharing: the family altar, fifty Sunday school lessons, youth nights, and Draw the story, where a child draws the scenes and gets a book.
+- Grandma reads tonight: send a link, and someone far away records a bedtime story that plays here and in kids mode. My voice Bible keeps your family's voices.
+- Street mode shares the good news in a few swipes. The Christmas and Easter doors open one a day, also from Today.
 ## 1.16.0 (2026-12-23)
 - Talk with Siege: ask out loud and hear Siege answer in its own voice. It gets the voice once (93 MB), then speaks on your phone. In English for now.
 - Listen to a sermon with me: lay your phone down in church, and Siege writes the sermon down on your phone, then makes your notes. It gets 78 MB the first time, so do that at home.

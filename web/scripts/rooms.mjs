@@ -40,7 +40,7 @@ const alone = {
   name: 'alone',
   enforce: 'pre',
   resolveId(id, from) {
-    if (id.endsWith('i18n/index.svelte')) return '\0words';
+    if (id === 'virtual:room-words' || id.endsWith('i18n/index.svelte')) return '\0words';
     if (from?.endsWith('visual/map.ts') && (id === '../base' || id === '../search')) return '\0nothing';
     return null;
   },

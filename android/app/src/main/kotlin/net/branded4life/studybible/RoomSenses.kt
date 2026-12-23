@@ -80,7 +80,6 @@ class RoomSenses(private val activity: Activity) {
             if (told) return
             told = true
             places.removeUpdates(listener)
-            main.removeCallbacksAndMessages(listener)
             result.success(found?.let(::pair))
         }
         listener = object : LocationListener {
@@ -131,8 +130,8 @@ private object StepCount : SensorEventListener {
 
     fun read(context: Context, main: Handler, result: MethodChannel.Result) {
         val sensors = context.getSystemService(Context.SENSOR_SERVICE) as? SensorManager
-        val sensor = sensors?.getDefaultSensor(Sensor.TYPE_STEP_COUNTER)
-        if (sensor == null) return result.success(null)
+            ?: return result.success(null)
+        val sensor = sensors.getDefaultSensor(Sensor.TYPE_STEP_COUNTER) ?: return result.success(null)
         if (!listening) listening = sensors.registerListener(this, sensor, SensorManager.SENSOR_DELAY_NORMAL)
         latest?.let { return result.success(it) }
         waiting += result

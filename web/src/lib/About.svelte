@@ -33,6 +33,8 @@
       <ul>
         <li>Your notes, highlights, bookmarks, lists, reading plans, study answers, verses you are learning and settings are kept in this browser on this device. Unless you keep them in your account or turn on sync with a code, they are kept nowhere else.</li>
         <li>What you type in the Guide is not saved at all.</li>
+        <li><strong>Time and place, Guided paths, and Family and sharing.</strong> Your letters to God, grief dates, days of freedom, fasting, handwriting, drawings, family recordings and steps stay on this device only. They are not in your backup, your account or sync, so removing the app or clearing the browser removes them.</li>
+        <li><strong>Where you are, your steps and your apps.</strong> The night sky and the prayer walk ask for your location only when you tap for it, and a walk in the app asks to count your steps. Habit swap in the Android app lists the apps on your phone so you can pick one. None of this leaves your device.</li>
         <li>A backup file is made only when you ask for one, and it goes where you put it. It is the same kind of file as the Android app's, so either can open it.</li>
         <li>A study someone sends you is read in your browser. Opening one sends nothing back.</li>
       </ul>
@@ -74,6 +76,7 @@
         <li><strong>Christian radio.</strong> The list of stations is fetched by this site's server from a public list of radio stations. When you play a station, your device connects to that station directly, so the station can see your internet address. The Android app asks the station list directly, so the list can see it too. Radio is not offered in the United Kingdom.</li>
         <li><strong>Group reading plans.</strong> A plan you share is saved on this site under a random link, with its title, passages and start date. Each device that ticks a day sends the plan and day with a random code made on that device, so the plan can show how many have read. If you choose to give a first name for a group, it is kept with that plan and shown to anyone with the link beside the days you finished; clear it to take it off. Anyone who has the link can see the plan.</li>
         <li><strong>Reading with a friend.</strong> Your highlights in the chapter you are on, the name you give and where you are reading pass through this site's server to the others in your room, locked on your device with a key made from the room code. The code stays in the link after the # sign, which browsers never send to a server, so the server cannot read what passes through. Nothing is kept once everyone has left.</li>
+        <li><strong>Grandma reads tonight.</strong> When you make a link for someone to read a story, this site keeps the child's first name and the story you chose. Their recording, the name they give and the story wait here until your device fetches them, and are then deleted. Whatever is left is deleted after 30 days, or at once when you stop the link. Only the device that made the link can fetch a recording.</li>
         <li><strong>Share links.</strong> Something you share by a branded4life.net/s/ link (a study, or an invitation to read together) is saved on this site under a random address, so anyone with the link can open it. Your device keeps a key that lets you change or delete it; only a scrambled form of that key is kept on the server. An invitation to read together holds only the chapter, never the room code.</li>
       </ul>
 
@@ -113,7 +116,7 @@
 
       <h2>Questions</h2>
       <p>Write to <a href="mailto:help@branded4life.net">help@branded4life.net</a>.</p>
-      <p class="quiet">Last changed December 22, 2026, to match what the site and app do today.</p>
+      <p class="quiet">Last changed December 23, 2026, to match what the site and app do today.</p>
     </article>
   {:else if page === 'terms'}
     <article>
