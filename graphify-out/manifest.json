@@ -114,32 +114,32 @@
     "semantic_hash": ""
   },
   "assets/i18n/de.json": {
-    "mtime": 1798059550.243043,
-    "seen": 1798059578.3873765,
+    "mtime": 1798059755.391055,
+    "seen": 1798059813.4940295,
     "ast_hash": "332893d9a19fca082feccda2dd5b67f1",
     "semantic_hash": ""
   },
   "assets/i18n/es.json": {
-    "mtime": 1798059550.1272223,
-    "seen": 1798059578.3873782,
+    "mtime": 1798059755.3990552,
+    "seen": 1798059813.494032,
     "ast_hash": "859144ad0b3e2c67d9bb5b6bd6b9c7d5",
     "semantic_hash": ""
   },
   "assets/i18n/fr.json": {
-    "mtime": 1798059550.3951275,
-    "seen": 1798059578.3873796,
+    "mtime": 1798059755.4030552,
+    "seen": 1798059813.4940505,
     "ast_hash": "058a0418f30e350949f0f2d9fcffe2b2",
     "semantic_hash": ""
   },
   "assets/i18n/it.json": {
-    "mtime": 1798059550.5377498,
-    "seen": 1798059578.387381,
+    "mtime": 1798059755.4070551,
+    "seen": 1798059813.4940534,
     "ast_hash": "0c22dfdf60ee25d4f561e3d1b9b69d3a",
     "semantic_hash": ""
   },
   "assets/i18n/vi.json": {
-    "mtime": 1798059550.683043,
-    "seen": 1798059578.387382,
+    "mtime": 1798059755.411055,
+    "seen": 1798059813.494056,
     "ast_hash": "0273de0ac64b17b75439e7d1f4b61456",
     "semantic_hash": ""
   },
@@ -2556,33 +2556,33 @@
     "semantic_hash": ""
   },
   "web/src/lib/i18n/lists/de.json": {
-    "mtime": 1798059465.7870378,
-    "seen": 1798059578.396566,
-    "ast_hash": "a6e9378d2dee482d35ec33e4082289f5",
+    "mtime": 1798059755.4718287,
+    "seen": 1798059813.505567,
+    "ast_hash": "c7bea1465b2e76d2fcd5f235e3826766",
     "semantic_hash": ""
   },
   "web/src/lib/i18n/lists/es.json": {
-    "mtime": 1798059465.7838993,
-    "seen": 1798059578.3965678,
-    "ast_hash": "38d684fea30112f45eb95b38be8c46f1",
+    "mtime": 1798059755.4590552,
+    "seen": 1798059813.5055685,
+    "ast_hash": "9f950829803e09a2b1554aa632eff1d7",
     "semantic_hash": ""
   },
   "web/src/lib/i18n/lists/fr.json": {
-    "mtime": 1798059465.795038,
-    "seen": 1798059578.3965695,
-    "ast_hash": "3ac3ef3bc6b1b0d1aa5df6a8af4a59ef",
+    "mtime": 1798059755.4750552,
+    "seen": 1798059813.5055697,
+    "ast_hash": "a173e098b7b13c68171348933262086a",
     "semantic_hash": ""
   },
   "web/src/lib/i18n/lists/it.json": {
-    "mtime": 1798059465.8053718,
-    "seen": 1798059578.3965712,
-    "ast_hash": "8c071d49f2db284db59c1ae0f55b56fd",
+    "mtime": 1798059755.484865,
+    "seen": 1798059813.5055716,
+    "ast_hash": "ac7d042b3e762d71dc9a833bf32e8aee",
     "semantic_hash": ""
   },
   "web/src/lib/i18n/lists/vi.json": {
-    "mtime": 1798059465.811038,
-    "seen": 1798059578.3965776,
-    "ast_hash": "4a6ff6f2a1fe732d0cd11c829dbb23d2",
+    "mtime": 1798059755.4934132,
+    "seen": 1798059813.5055726,
+    "ast_hash": "bbefe2c35d930d63600568e24445bd5b",
     "semantic_hash": ""
   },
   "web/src/lib/i18n/msg.ts": {
@@ -8586,8 +8586,8 @@
     "semantic_hash": ""
   },
   "lib/rooms/rooms.dart": {
-    "mtime": 1798059465.7790005,
-    "seen": 1798059578.3897731,
+    "mtime": 1798059755.415055,
+    "seen": 1798059813.4970949,
     "ast_hash": "41b2a08204e6d918c9d204ce04b5c106",
     "semantic_hash": ""
   },
@@ -8676,8 +8676,8 @@
     "semantic_hash": ""
   },
   "test/rooms_test.dart": {
-    "mtime": 1798059465.77933,
-    "seen": 1798059578.3927982,
+    "mtime": 1798059755.4190552,
+    "seen": 1798059813.500556,
     "ast_hash": "9ec4f88e48cbb7289e994343c2925ed4",
     "semantic_hash": ""
   },
@@ -8832,8 +8832,8 @@
     "semantic_hash": ""
   },
   "web/src/rooms/Rooms.svelte": {
-    "mtime": 1798059465.7787814,
-    "seen": 1798059578.4001715,
+    "mtime": 1798059755.4230552,
+    "seen": 1798059813.5104804,
     "ast_hash": "1fb9d1080a479b01ade10438228a77eb",
     "semantic_hash": ""
   },
@@ -9066,8 +9066,8 @@
     "semantic_hash": ""
   },
   "web/src/rooms/list.ts": {
-    "mtime": 1798059465.7783551,
-    "seen": 1798059578.4002457,
+    "mtime": 1798059755.4270551,
+    "seen": 1798059813.511416,
     "ast_hash": "3d6a376bad9e08b2a6047946e5a06a29",
     "semantic_hash": ""
   },
@@ -9390,8 +9390,8 @@
     "semantic_hash": ""
   },
   "web/tests/rooms.test.ts": {
-    "mtime": 1798059465.7791483,
-    "seen": 1798059578.4010003,
+    "mtime": 1798059755.4326804,
+    "seen": 1798059813.5135171,
     "ast_hash": "bb0615fbc590a1a52adb8ab9cdd88f75",
     "semantic_hash": ""
   },
@@ -9426,9 +9426,9 @@
     "semantic_hash": ""
   },
   "assets/rooms/index.html": {
-    "mtime": 1798059468.175038,
-    "seen": 1798059578.4026651,
-    "ast_hash": "73733860de19d5e457ef38b868ca20fb",
+    "mtime": 1798059757.4190552,
+    "seen": 1798059813.515806,
+    "ast_hash": "b1b80acc176010ca93c70865192faff5",
     "semantic_hash": ""
   },
   "notes/ROOMS.md": {
@@ -9930,9 +9930,9 @@
     "semantic_hash": ""
   },
   "notes/SIGHT.md": {
-    "mtime": 1798059102.9101017,
-    "seen": 1798059578.4028587,
-    "ast_hash": "38f7c89fff26a59d7077fa6ccb5b6095",
+    "mtime": 1798059755.5034728,
+    "seen": 1798059813.5161471,
+    "ast_hash": "b88205336d246535ae5357a0f70c6f0e",
     "semantic_hash": ""
   },
   "tool/sight/films.txt": {
@@ -11853,6 +11853,36 @@
     "mtime": 1798059362.4540765,
     "seen": 1798059578.410802,
     "ast_hash": "dc38c6dce820655ebee734adbef8df1a",
+    "semantic_hash": ""
+  },
+  "web/src/rooms/content/psalms.json": {
+    "mtime": 1798058587.0,
+    "seen": 1798059813.5110123,
+    "ast_hash": "06bf3ba0336e4bdb56c123f2d06b5560",
+    "semantic_hash": ""
+  },
+  "web/src/rooms/content/scenes3d.json": {
+    "mtime": 1798058588.0,
+    "seen": 1798059813.5110142,
+    "ast_hash": "3128282c8f9564ee2950fab614154038",
+    "semantic_hash": ""
+  },
+  "web/src/rooms/pages/Psalms.svelte": {
+    "mtime": 1798059386.0,
+    "seen": 1798059813.5120702,
+    "ast_hash": "a7c32b05e3bacd68b44415d015f42b0e",
+    "semantic_hash": ""
+  },
+  "web/src/rooms/pages/Scenes.svelte": {
+    "mtime": 1798059386.0,
+    "seen": 1798059813.512111,
+    "ast_hash": "6d095ff6ccf15ffb586fd484f2fc8de0",
+    "semantic_hash": ""
+  },
+  "web/src/rooms/parts/Hear.svelte": {
+    "mtime": 1798059730.8493555,
+    "seen": 1798059813.5125182,
+    "ast_hash": "2190347881ccbac12899e6c5ff0684db",
     "semantic_hash": ""
   },
   "web/package-lock.json": {

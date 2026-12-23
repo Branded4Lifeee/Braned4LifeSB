@@ -5,11 +5,11 @@ Owner 2026-12-23: "Start phase 13". Samples came first. On the first voices: "Th
 | Part | What | State |
 |---|---|---|
 | F2 | The Gospel of Mark read by a cast, then Ruth, Jonah and John | tool written, recording |
-| F8 | Listen in 3D: ten scenes for headphones | page and mixing tool written, being recorded |
+| F8 | Listen in 3D: ten scenes for headphones | page and mixing tool written; the page is not listed in Explore (web/src/rooms/list.ts) until it is recorded, and its list of times is a stand-in until then |
 | K6 | Word films: ten passages as moving words | on the website |
 | K4 | Walk the painting: 66 paintings | on the website, to read; the voice is still to come |
 | K5 | Then and now: 86 old photographs of Bible places | on the website |
-| F4 | Ten psalms spoken over music (no computer singing) | page and mixing tool written, being recorded |
+| F4 | Ten psalms spoken over music (no computer singing) | page and mixing tool written; the page is not listed in Explore (web/src/rooms/list.ts) until it is recorded, and its list of times is a stand-in until then |
 
 ## Voices
 
