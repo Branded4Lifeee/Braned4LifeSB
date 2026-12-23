@@ -240,12 +240,14 @@ img.bw { filter: var(--rm-bw); }
 /* A little larger than its frame, so the edges of an old canvas stay out of sight. */
 .rm-hero > img { transform: scale(1.05); }
 
+[data-room='scene-candle'] .rm-words p { padding-right: 60px; }
+
 /* Rows of posters. */
 .rm-row { position: relative; padding-top: 24px; }
 [data-room^='scene-'] .rm-row { padding-top: 32px; }
 .rm-row > h2 { display: flex; align-items: center; gap: 14px; margin: 0; padding: 0 var(--rm-gap, 18px) 10px; font: var(--rm-tw) calc(28px * var(--rm-ts)) / 1.1 var(--rm-tf); text-shadow: var(--rm-cut); }
 [data-room^='scene-'] .rm-row > h2::after { content: ''; flex: 1; height: 14px; max-width: 420px; background: var(--rm-orn); opacity: 0.8; -webkit-mask: linear-gradient(90deg, #000 45%, #0000); mask: linear-gradient(90deg, #000 45%, #0000); }
-.rm-reel { display: flex; gap: 10px; overflow-x: auto; padding: 4px var(--rm-gap, 18px); scroll-snap-type: x proximity; scroll-padding-left: var(--rm-gap, 18px); scrollbar-width: none; overscroll-behavior-x: contain; }
+.rm-reel { display: flex; align-items: flex-start; gap: 10px; overflow-x: auto; padding: 4px var(--rm-gap, 18px); scroll-snap-type: x proximity; scroll-padding-left: var(--rm-gap, 18px); scrollbar-width: none; overscroll-behavior-x: contain; }
 .rm-reel::-webkit-scrollbar, .rm-chips::-webkit-scrollbar { display: none; }
 .rm-arrows { display: none; }
 /* Pages leave room for the tabs at their end; this row can sit in it. */
@@ -289,7 +291,7 @@ dialog .rm-row { --rm-gap: var(--space-5); margin-inline: calc(-1 * var(--space-
 .rm-line input::placeholder { color: var(--base); opacity: 0.75; }
 .rm-line:focus-within { outline: 2px solid var(--accent); outline-offset: 3px; }
 .rm-wide { width: 100%; max-width: 720px; margin-top: 14px; padding-block: 10px; }
-.rm-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 18px 11px; margin-top: 22px; }
+.rm-grid { display: grid; align-items: start; grid-template-columns: repeat(auto-fill, minmax(100px, 1fr)); gap: 18px 11px; margin-top: 22px; }
 .rm-grid .rm-poster, [data-room^='scene-'] .rm-grid .rm-poster { width: auto; }
 .rm-grid .rm-im img, [data-room^='scene-'] .rm-grid .rm-im img { height: 150px; }
 .rm-doors { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 10px; }
