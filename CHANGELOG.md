@@ -1,5 +1,17 @@
 # Changelog
 
+## 1.16.0 (2026-12-23)
+- Talk with Siege: ask out loud and hear Siege answer in its own voice. It gets the voice once (93 MB), then speaks on your phone. In English for now.
+- Listen to a sermon with me: lay your phone down in church, and Siege writes the sermon down on your phone, then makes your notes. It gets 78 MB the first time, so do that at home.
+- Build me a course: name a book or a topic for a lesson a day, questions that come back, and a test at the end.
+- Weigh it in Scripture: a hard question with both views, their verses, and what they share.
+- Argue with me: practice your answer against a skeptic, and see how you did on Scripture and kindness.
+- Which verse is this? Take a picture of a sign, a tattoo or an old page, and Siege finds the verse.
+- Things to remember: Siege asks you again about what you studied, the next day and then less and less often.
+- Your map: everything you have asked Siege, grown into a glowing mind.
+- Put any answer from Siege into another language, with verses from a real Bible in that language.
+- Siege can use the Apocrypha or the whole library of 232 books, and says what kind of book each one is. Choose it in Siege settings.
+- Children can ask Siege out loud.
 ## 1.15.0 (2026-12-23)
 - A much smaller app. The books are packed tighter, and the longer sounds, most of the other translations, the study notes, the fuller commentary, Smith's dictionary, the oldest English Bibles and search by meaning now download the first time you use them, then work with no connection.
 - Offline downloads, under You, can fetch all of it ahead of time.

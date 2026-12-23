@@ -7,8 +7,8 @@ import 'update/update_views.dart';
 import 'update/updates.dart';
 
 /// Keep both in step with the version in pubspec.yaml.
-const appVersion = '1.15.0';
-const appBuild = 66;
+const appVersion = '1.16.0';
+const appBuild = 67;
 
 /// The app's name, version and updates.
 class AppInfoScreen extends StatelessWidget {
