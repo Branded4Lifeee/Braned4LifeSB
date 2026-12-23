@@ -612,7 +612,19 @@ async function makeInStudio(request: Request, path: string, env: SiegeEnv, ctx: 
     const known = new Set<string>();
     const events = { ...quiet, looked: (_name: string, r: unknown) => collect(r, seen, credits, known) };
     const tools = { db: bible, country: null };
-    const research = researchNote(await runThreads(plan(what.about, null, list, what.deep), tools, list, events));
+    const weighed = path === '/trial' ? studio.readTrial(raw) : null;
+    const sort = async () => {
+      if (!weighed) return;
+      try {
+        const r = await runLoop({ ai: env.AI!, model: everyday, messages: [{ role: 'user', content: studio.sortNote(weighed) }], tools, books: list, rounds: 0, maxTokens: 12, events: { ...quiet, looked: () => {} } });
+        ctx?.waitUntil(addSiteUse(db, r.neurons, now));
+        if (studio.isCore(r.text)) what.note = studio.confessedNote(weighed);
+      } catch (e) {
+        if (e instanceof Resting) throw e;
+      }
+    };
+    const [looked] = await Promise.all([runThreads(plan(what.about, null, list, what.deep), tools, list, events), sort()]);
+    const research = researchNote(looked);
     const unlocked = tier !== 'free';
     // The passages a view rests on are read, and each line about them written again with their words in view.
     const proveTrial = async (made: object) => {

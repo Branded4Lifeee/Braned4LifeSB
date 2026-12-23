@@ -118,11 +118,33 @@ export function readTrial(raw: unknown): TrialBody | null {
   return question.length < 4 ? null : { question, lang: langOf(b.lang) };
 }
 
+/** Asked first, since a model told both rules at once still set the resurrection out as two views. */
+export function sortNote(b: TrialBody): string {
+  return [
+    'All Christians confess these: God is real, the Trinity, Jesus is God and man, He was born of a virgin, died for sins, rose bodily and will come again, salvation is by grace, Scripture is true.',
+    `Question: ${b.question}`,
+    'Does the question ask WHETHER one of these is true? Then answer CORE. If it asks how, when or why, or about anything Christians differ on (such as losing salvation, war, election, baptism, gifts, suffering), answer OPEN. One word only.',
+  ].join('\n');
+}
+export const isCore = (text: string) => /\bCORE\b/.test(text) && !/\bOPEN\b/.test(text);
+
+export function confessedNote(b: TrialBody): string {
+  return [
+    `Answer this question from Scripture, as what Christians everywhere confess, warmly and without hedging, for someone who may honestly doubt it: ${b.question}`,
+    PLAIN,
+    'QUESTION: the question, short',
+    'CORE: 60 to 90 words on what the Bible teaches and why Christians are sure of it',
+    'PROOF: [[BOOK.C.V-V]] | one sentence on what this passage says, true to its actual words',
+    'STAKE: one sentence on why it matters for how a person lives',
+    'Give exactly three PROOF lines, each a different passage of one to six verses.',
+    write(b.lang),
+  ].join('\n');
+}
+
 export function trialNote(b: TrialBody): string {
   return [
     `Lay out this question from Scripture, with two views side by side: ${b.question}`,
     'For a question Christians answer differently, take the two main Christian views and present each as its best teachers would, fairly, never hinting which is right. This is study, not a contest: no court, jury, winner or verdict in your words.',
-    'What all Christians confess (God, the Trinity, Jesus as God and man, His death and bodily resurrection, salvation by grace, the truth of Scripture) is never an open question with two views. If the question asks whether one of these is true, write only these lines instead: QUESTION: the question. CORE: 60 to 90 words on what the Bible teaches and why Christians are sure of it. Three PROOF: lines shaped like the EVIDENCE lines. STAKE: as below.',
     'If the question asks you to argue for hatred, cruelty, abuse or harm to anyone, or is not about the Bible, faith or how to live, write only this line: REFUSE: one kind sentence saying why, and what to ask instead.',
     PLAIN,
     'QUESTION: the question, short and neutral',

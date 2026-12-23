@@ -30,6 +30,9 @@ describe('two views on a question', () => {
   it('answers what all Christians confess instead of weighing it', () => {
     expect(s.parseTrial('QUESTION: Did Jesus rise?\nCORE: Yes, bodily.\nPROOF: [[JHN.20.27]] | He shows His hands.\nSTAKE: Hope.', books)).toEqual({ question: 'Did Jesus rise?', core: 'Yes, bodily.', evidence: [{ ref: 'JHN.20.27', says: 'He shows His hands.' }], stake: 'Hope.' });
   });
+  it('sorts by one word', () => {
+    expect([s.isCore('CORE'), s.isCore('OPEN'), s.isCore('CORE or OPEN'), s.isCore('')]).toEqual([true, false, false, false]);
+  });
   it('puts the checked lines in place, and drops a passage that does not fit', () => {
     const e = (ref: string) => ({ ref, says: 'An old line.' });
     const out = s.readProof('1: The eleven worshiped, and some doubted.\n2: DROP\n**3:** DROP', [[e('MAT.28.17'), e('ACT.9.3')], [e('JHN.3.16')]], books);
