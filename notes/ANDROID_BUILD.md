@@ -52,8 +52,8 @@ The "Check the Android project" step in build.yml fails if any of these go.
   `branded-4-life.apk`: apps up to 1.14.0 only know that one.
 
 ## Keeping the APK small (2026-12-23, owner: "Do all 3 and i need more ways of making it smaller")
-- 1.14.0 was 183 MB. Measured on 2026-12-23 (a1e8ba5): 76 MB for 64-bit
-  phones, 68 MB for 32-bit, 92 MB universal.
+- 1.14.0 was 183 MB. Measured on 2026-12-23 (e704716): 59 MB for 64-bit
+  phones, 52 MB for 32-bit, 76 MB universal.
 - Native code is compressed in the APK (`useLegacyPackaging` in
   android/app/build.gradle.kts); Android unpacks it as it installs.
 - tool/pack_assets.sh packs the databases again with xz just before the build.

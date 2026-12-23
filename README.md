@@ -250,7 +250,7 @@ The rest are old writings that are not in any of these five Bibles. They are her
 
 For Android 7.0 or newer. Not on the Google Play store.
 
-1. On your phone, tap [**Download Branded 4 Life**](https://github.com/Branded4Lifeee/Braned4LifeSB/releases/latest/download/branded-4-life.apk) (about 76 MB, works on any phone). Or take a smaller one: [newer phones, 64-bit](https://github.com/Branded4Lifeee/Braned4LifeSB/releases/latest/download/branded-4-life-arm64-v8a.apk) (about 60 MB) or [older phones, 32-bit](https://github.com/Branded4Lifeee/Braned4LifeSB/releases/latest/download/branded-4-life-armeabi-v7a.apk) (about 52 MB).
+1. On your phone, tap [**Download Branded 4 Life**](https://github.com/Branded4Lifeee/Braned4LifeSB/releases/latest/download/branded-4-life.apk) (76 MB, works on any phone). Or take a smaller one: [newer phones, 64-bit](https://github.com/Branded4Lifeee/Braned4LifeSB/releases/latest/download/branded-4-life-arm64-v8a.apk) (59 MB) or [older phones, 32-bit](https://github.com/Branded4Lifeee/Braned4LifeSB/releases/latest/download/branded-4-life-armeabi-v7a.apk) (52 MB).
 2. Open the file when it finishes.
 3. If Android asks, allow installs from your browser.
 4. Open Branded 4 Life. A short tour shows you around.
