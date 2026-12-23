@@ -5,11 +5,11 @@ Owner 2026-12-23: "Start phase 13". Samples came first. On the first voices: "Th
 | Part | What | State |
 |---|---|---|
 | F2 | The Gospel of Mark read by a cast, then Ruth, Jonah and John | tool written, recording |
-| F8 | Listen in 3D: ten scenes for headphones | page and mixing tool written; the page is not listed in Explore (web/src/rooms/list.ts) until it is recorded, and its list of times is a stand-in until then |
+| F8 | Listen in 3D: ten scenes for headphones | on the website |
 | K6 | Word films: ten passages as moving words | on the website |
 | K4 | Walk the painting: 66 paintings | on the website, to read; the voice is still to come |
 | K5 | Then and now: 86 old photographs of Bible places | on the website |
-| F4 | Ten psalms spoken over music (no computer singing) | page and mixing tool written; the page is not listed in Explore (web/src/rooms/list.ts) until it is recorded, and its list of times is a stand-in until then |
+| F4 | Ten psalms spoken over music (no computer singing) | on the website |
 
 ## Voices
 
@@ -35,7 +35,7 @@ Owner 2026-12-23: "Start phase 13". Samples came first. On the first voices: "Th
 - What is said is in films.txt, psalms.txt, scenes.txt and paintings.txt; `tool/sight/lines.py` turns them into lines.json, and the workflow "Cast" with `lines` speaks them and leaves `lines-<1..12>.tar` on the release `sight-lines` (made by the workflow, never by hand).
 - Unpack those into one folder. Then `films.py`, `psalms.py`, `scenes.py` and `walks.py <lines folder> web/public/pictures [ids]` lay them over music and sounds and write both the mp3 files and the pages' lists (`web/src/rooms/content/films.json`, `psalms.json`, `scenes3d.json`; walks.py adds to `paintings.json`, so run it again after paintings.py). They skip anything with a line missing, and several can run at once. They need numpy, scipy, soundfile, onnxruntime and ffmpeg.
 - `ASR_MODEL` is a wav2vec2-base-960h letter model in ONNX form with its vocab.json beside it. It finds when each word is said, which is what lights the words up. A copy is not kept here.
-- `mix.py` is the workshop: every sound is made from noise and waves there. `under()` keeps the music and noise well below the voice while someone speaks. After mixing, the letter model still read 93 to 99 percent of the words of each film. Nobody has judged the music by ear yet.
+- `mix.py` is the workshop: every sound is made from noise and waves there. `under()` keeps the music and noise well below the voice while someone speaks. After mixing, the letter model still read 93 to 99 percent of the words of each film and psalm, and 84 to 98 of each scene (what it loses are crowds shouting together). Nobody has judged the music by ear yet.
 - 3D: third-order ambisonics through hrir.npz (Omnitone and SADIE, both named in the credits). Each scene has a version for headphones (`-h`) and one for loudspeakers.
 
 ## Word films

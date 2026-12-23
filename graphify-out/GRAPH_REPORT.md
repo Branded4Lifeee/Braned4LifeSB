@@ -1,17 +1,17 @@
 # Graph Report - Gecko-Bible  (2026-12-23)
 
 ## Corpus Check
-- 1252 files · ~1,960,380 words
+- 1252 files · ~1,964,396 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 288 file(s) not represented in the graph (top: .xml 223, .gz 21, .ttf 13)
 
 ## Summary
-- 19803 nodes · 38317 edges · 486 communities (448 shown, 38 thin omitted)
+- 19803 nodes · 38319 edges · 486 communities (448 shown, 38 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 731 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `2ea41b45`
+- Built from commit: `3f049135`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -335,7 +335,7 @@
 - daily_verses.dart
 - Teach.svelte
 - greek_marks.dart
-- rooms/Rooms.svelte
+- Vault.svelte
 - atlas_screen.dart
 - HELPLINES.md
 - daily_light_screen.dart
@@ -362,7 +362,7 @@
 - aramaic_screen.dart
 - package:flutter/material.dart
 - speech.dart
-- Hear.svelte
+- rooms/Rooms.svelte
 - access.dart
 - tour_steps.dart
 - App vs website: layout and feature gaps (v1.7.5, 2026-12-16)
@@ -472,7 +472,7 @@
 - siege-brain.test.ts
 - region.dart
 - School.svelte
-- Answered.svelte
+- Street.svelte
 - VerseTile.kt
 - sample
 - plan
@@ -489,7 +489,7 @@
 - PrayerJournalScreen
 
 ## God Nodes (most connected - your core abstractions)
-1. `t()` - 423 edges
+1. `t()` - 422 edges
 2. `BibleRepository` - 180 edges
 3. `Book` - 171 edges
 4. `at()` - 148 edges
@@ -513,11 +513,11 @@
   notes/SOUND.md → web/src/lib/listen.svelte.ts
 
 ## Import Cycles
-- 2-file cycle: `web/worker/account.ts -> web/worker/push.ts -> web/worker/account.ts`
 - 2-file cycle: `web/worker/account.ts -> web/worker/things.ts -> web/worker/account.ts`
 - 2-file cycle: `web/worker/account.ts -> web/worker/coins.ts -> web/worker/account.ts`
 - 2-file cycle: `web/worker/account.ts -> web/worker/messages.ts -> web/worker/account.ts`
 - 2-file cycle: `web/worker/account.ts -> web/worker/oauth.ts -> web/worker/account.ts`
+- 2-file cycle: `web/worker/account.ts -> web/worker/push.ts -> web/worker/account.ts`
 - 3-file cycle: `web/worker/account.ts -> web/worker/things.ts -> web/worker/push.ts -> web/worker/account.ts`
 - 3-file cycle: `web/worker/account.ts -> web/worker/messages.ts -> web/worker/push.ts -> web/worker/account.ts`
 - 3-file cycle: `web/worker/siege/mind.ts -> web/worker/siege/model.ts -> web/worker/siege/threads.ts -> web/worker/siege/mind.ts`
@@ -877,8 +877,8 @@ Cohesion: 0.05
 Nodes (41): build, checking, _clear, _count, covered, createState, done, _finished (+33 more)
 
 ### Community 88 - "rooms/host.ts"
-Cohesion: 0.06
-Nodes (35): api(), ask(), From, keep(), packed(), send(), sight(), tell() (+27 more)
+Cohesion: 0.05
+Nodes (40): api(), ask(), From, keep(), packed(), send(), sight(), tell() (+32 more)
 
 ### Community 89 - "mark_bar.dart"
 Cohesion: 0.03
@@ -1771,9 +1771,9 @@ Nodes (31): agreed, ask, _begin, bible, build, busy, createState, engine (+23 mo
 Cohesion: 0.11
 Nodes (22): toWav(), wav(), all, at, busy, caught, choose(), got (+14 more)
 
-### Community 320 - "rooms/Rooms.svelte"
-Cohesion: 0.03
-Nodes (37): COLOR, kind, list, NAMES, open, open, r, ticked (+29 more)
+### Community 320 - "Vault.svelte"
+Cohesion: 0.14
+Nodes (11): all, b, books, facts, HUE, open, own, SECT (+3 more)
 
 ### Community 321 - "atlas_screen.dart"
 Cohesion: 0.03
@@ -1879,9 +1879,9 @@ Nodes (238): build, _group, _open, ParallelsScreen, _pictured, repository, _stor
 Cohesion: 0.10
 Nodes (19): AndroidAudio, canSpeak, _language, locale, name, PhoneSpeech, PhoneVoice, Pitch (+11 more)
 
-### Community 359 - "Hear.svelte"
-Cohesion: 0.09
-Nodes (21): all, ART, open, all, ART, open, backdrop(), ended (+13 more)
+### Community 359 - "rooms/Rooms.svelte"
+Cohesion: 0.04
+Nodes (42): all, open, rand(), stars, year, years, open, r (+34 more)
 
 ### Community 360 - "access.dart"
 Cohesion: 0.15
@@ -2287,9 +2287,9 @@ Nodes (8): british, _countries, network, phoneSeemsInUk, seemsInUk, sim, ukHeldT
 Cohesion: 0.28
 Nodes (7): l, name(), open, share(), shown, stories, typed
 
-### Community 471 - "Answered.svelte"
-Cohesion: 0.25
-Nodes (6): all, open, rand(), stars, year, years
+### Community 471 - "Street.svelte"
+Cohesion: 0.18
+Nodes (6): ART, i, k, l, last, TAG
 
 ### Community 473 - "sample"
 Cohesion: 0.29
@@ -2336,7 +2336,7 @@ Cohesion: 0.67
 Nodes (3): RoomLine, _Socket, FakeLine
 
 ## Knowledge Gaps
-- **7830 isolated node(s):** `arrived`, `autoplay`, `_before`, `build`, `cam` (+7825 more)
+- **7830 isolated node(s):** `RoomCard`, `roomWings`, `_room`, `ran`, `inside` (+7825 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 12816 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **38 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -2344,16 +2344,16 @@ Nodes (3): RoomLine, _Socket, FakeLine
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `Open decisions` connect `Studies.svelte` to `books`, `Branded 4 Life Study Bible handoff`, `Widgets.kt`, `MainActivity.kt`, `Callback`, `data.ts`, `PlanBuilder.svelte`, `VerseTile.kt`?**
-  _High betweenness centrality (0.166) - this node is a cross-community bridge._
-- **What connects `arrived`, `autoplay`, `_before` to the rest of the system?**
+  _High betweenness centrality (0.181) - this node is a cross-community bridge._
+- **What connects `RoomCard`, `roomWings`, `_room` to the rest of the system?**
   _7830 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `journey_screen.dart` be split into smaller, more focused modules?**
   _Cohesion score 0.027777777777777776 - nodes in this community are weakly interconnected._
 - **Why does `New in 0.33.0` connect `ShareProvider` to `Branded 4 Life Study Bible handoff`, `meaning.ts`?**
-  _High betweenness centrality (0.148) - this node is a cross-community bridge._
+  _High betweenness centrality (0.165) - this node is a cross-community bridge._
 - **Should `Today.svelte` be split into smaller, more focused modules?**
   _Cohesion score 0.03258145363408521 - nodes in this community are weakly interconnected._
 - **Why does `ShareProvider` connect `ShareProvider` to `.onMethodCall`?**
-  _High betweenness centrality (0.148) - this node is a cross-community bridge._
+  _High betweenness centrality (0.165) - this node is a cross-community bridge._
 - **Should `books` be split into smaller, more focused modules?**
   _Cohesion score 0.014884462151394422 - nodes in this community are weakly interconnected._

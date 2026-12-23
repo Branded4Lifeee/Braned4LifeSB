@@ -19,18 +19,18 @@ from mix import R, Mix, band, boom, choir, curve, horn, noise, save, sway, unit
 from words import times
 
 OUT = Path(__file__).parents[2] / "web/src/rooms/content/scenes3d.json"
-# Where people stand, and how much of the room is heard with them.
+# Where people stand, and how much of the room is heard with them. More than 0.25 drowns the words.
 PLACE = {
-    "sea": {"Egyptians": (150, 0.35), "God": (0, 0.6)},
-    "jericho": {"Joshua": (35, 0.3)},
-    "carmel": {"Elijah": (0, 0.3), "People": (170, 0.45)},
-    "furnace": {"Nebuchadnezzar": (-40, 0.35), "Advisers to king": (110, 0.3)},
-    "lions": {"Darius": (0, 0.45), "Daniel": (15, 0.7)},
-    "shepherds": {"Angel": (0, 0.6), "Great company of heavenly host": (0, 0.8), "Shepherds outside Bethlehem": (-70, 0.15)},
+    "sea": {"Egyptians": (150, 0.12), "God": (0, 0.14)},
+    "jericho": {"Joshua": (35, 0.12)},
+    "carmel": {"Elijah": (0, 0.1), "People": (170, 0.14)},
+    "furnace": {"Nebuchadnezzar": (-40, 0.08), "Advisers to king": (110, 0.08)},
+    "lions": {"Darius": (0, 0.16), "Daniel": (15, 0.24)},
+    "shepherds": {"Angel": (0, 0.1), "Great company of heavenly host": (0, 0.18), "Shepherds outside Bethlehem": (-70, 0.08)},
     "storm": {"Jesus": (0, 0.2), "Disciples": (100, 0.12)},
-    "garden": {"Angels in white": (30, 0.6), "Mary Magdalene": (-25, 0.08), "Jesus": (150, 0.1)},
+    "garden": {"Angels in white": (30, 0.1), "Mary Magdalene": (-25, 0.08), "Jesus": (150, 0.1)},
     "pentecost": {},
-    "prison": {"Paul": (60, 0.6), "Jailer in Philippi": (-50, 0.4)},
+    "prison": {"Paul": (60, 0.3), "Jailer in Philippi": (-50, 0.22)},
 }
 UP = {"God": 50, "Angel": 40, "Great company of heavenly host": 45, "Darius": 55}
 # Longer silences before a line, for what happens there.
@@ -40,7 +40,7 @@ WAIT = {("sea", 2): 3.4, ("sea", 11): 1.6, ("jericho", 2): 3.0, ("jericho", 4): 
         ("garden", 9): 1.4, ("garden", 15): 1.8, ("garden", 16): 1.6, ("pentecost", 2): 1.6, ("pentecost", 3): 4.2, ("pentecost", 4): 2.4,
         ("pentecost", 5): 1.4, ("prison", 2): 2.4, ("prison", 3): 5.0, ("prison", 6): 1.4}
 FIRST = {"shepherds": 3.4, "storm": 2.6, "garden": 3.6, "prison": 4.4, "sea": 3.0, "lions": 2.2, "jericho": 3.0}
-RINGS = {"furnace": 0.25, "lions": 0.3, "prison": 0.25, "pentecost": 0.18}  # rooms of stone
+RINGS = {"furnace": 0.16, "lions": 0.2, "prison": 0.25, "pentecost": 0.18}  # rooms of stone
 
 
 def wind(b, points, loud, high=20):
@@ -347,7 +347,7 @@ def main():
         on = {k: x[0] for k, x in enumerate(made, 1)}
         off = {k: x[0] + len(x[1]) / R for k, x in enumerate(made, 1)}
         around(name, bed, on, off, end)
-        m.under(voice, bed, 0.4)
+        m.under(voice, bed, 0.4, 0.2)
         plain, head_mix = voice.out(2.0 if stone > 0.1 else 1.4)
         save(plain, out / f"scene-{name}.mp3", rate="112k")
         save(head_mix, out / f"scene-{name}-h.mp3", rate="160k")

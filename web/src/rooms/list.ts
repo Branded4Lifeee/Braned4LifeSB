@@ -30,6 +30,8 @@ export const ROOM_PAGES: RoomPage[] = [
   sight('films', msg('Word films'), msg('Ten passages as moving words, with sound'), 'video movie watch genesis flood red sea jericho resurrection', 'M4 5h16v14H4z M4 9h16 M4 15h16 M8 5v4 M16 5v4 M8 15v4 M16 15v4'),
   sight('paintings', msg('Walk the painting'), msg('66 paintings, one detail at a time'), 'art museum gallery caravaggio rembrandt el greco masterpiece', 'M4 4h16v13H4z M4 14l5-5 4 4 2-2 5 5 M9 21h6'),
   sight('then', msg('Then and now'), msg('86 old photographs of the places, and the map beneath them'), 'photographs photos old holy land jerusalem galilee matson history', 'M4 7h4l2-2h4l2 2h4v12H4z M12 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6z'),
+  sight('scenes', msg('Stand inside it'), msg('Ten scenes in 3D sound, for headphones'), '3d audio spatial listen headphones storm jericho lions den', 'M4 15v-3a8 8 0 0 1 16 0v3 M4 14h3v6H4z M17 14h3v6h-3z'),
+  sight('psalms', msg('Psalms over music'), msg('Ten psalms, spoken over harp and strings'), 'psalm music song calm sleep pray harp 23 91 121', 'M9 18V6l10-2v12 M9 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z M19 16a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z'),
   world('stand', msg('Stand here'), msg('Choose a place and see all that happened there'), 'place history events jerusalem map', 'M12 21c5-5 7-8 7-11a7 7 0 1 0-14 0c0 3 2 6 7 11z M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z'),
   world('kings', msg('Kings scoreboard'), msg('Every king, his years and his verdict'), 'kings of israel judah reign list', 'M4 18V8l4 4 4-7 4 7 4-4v10z'),
   world('ark', msg('Follow the ark'), msg('From Sinai to the temple, stop by stop'), 'ark of the covenant journey', 'M4 11h16v7H4z M3 11h18 M8 11V7h8v4 M2 15h20'),
@@ -87,6 +89,7 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
     title: msg('Sight and sound'),
     groups: [
       [msg('To watch'), ['films']],
+      [msg('To hear'), ['scenes', 'psalms']],
       [msg('To look at'), ['paintings', 'then']],
     ],
   },

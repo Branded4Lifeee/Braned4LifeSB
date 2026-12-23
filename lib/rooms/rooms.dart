@@ -31,6 +31,10 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
     (msg('To watch'), [
       _room('films', msg('Word films'), msg('Ten passages as moving words, with sound'), Icons.movie_outlined),
     ]),
+    (msg('To hear'), [
+      _room('scenes', msg('Stand inside it'), msg('Ten scenes in 3D sound, for headphones'), Icons.headphones_outlined),
+      _room('psalms', msg('Psalms over music'), msg('Ten psalms, spoken over harp and strings'), Icons.music_note_outlined),
+    ]),
     (msg('To look at'), [
       _room('paintings', msg('Walk the painting'), msg('66 paintings, one detail at a time'), Icons.palette_outlined),
       _room('then', msg('Then and now'), msg('86 old photographs of the places, and the map beneath them'), Icons.photo_camera_outlined),
