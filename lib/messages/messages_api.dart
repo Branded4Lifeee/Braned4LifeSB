@@ -74,6 +74,10 @@ class Message {
     this.mine = false,
     this.praying = 0,
     this.iPray = false,
+    this.voice,
+    this.media,
+    this.link,
+    this.call,
   });
 
   final int n;
@@ -84,6 +88,25 @@ class Message {
   final bool mine;
   int praying;
   bool iPray;
+
+  /// Seconds of speech, for a voice note.
+  final int? voice;
+
+  /// A photo, GIF or video.
+  final Media? media;
+
+  /// A card for the first link in the words.
+  final LinkCard? link;
+
+  /// A call that has ended, said in the conversation.
+  final CallNote? call;
+
+  /// The words under a photo or video, without the "📷 Photo: " label.
+  String get caption {
+    if (media == null) return text;
+    final i = text.indexOf(': ');
+    return i >= 0 && i < 12 ? text.substring(i + 2) : '';
+  }
 
   static Message? fromJson(Object? json) {
     if (json is! Map || json['n'] is! int || json['text'] is! String) {
@@ -100,6 +123,120 @@ class Message {
       mine: json['mine'] == true,
       praying: json['praying'] is int ? json['praying'] as int : 0,
       iPray: json['iPray'] == true,
+      voice: json['voice'] is int ? json['voice'] as int : null,
+      media: Media.fromJson(json['media']),
+      link: LinkCard.fromJson(json['link']),
+      call: CallNote.fromJson(json['call']),
+    );
+  }
+}
+
+enum MediaKind { image, gif, video }
+
+class Media {
+  const Media(this.kind, {this.width, this.height});
+
+  final MediaKind kind;
+  final int? width;
+  final int? height;
+
+  double? get ratio =>
+      width != null && height != null && width! > 0 && height! > 0
+      ? width! / height!
+      : null;
+
+  static Media? fromJson(Object? json) {
+    if (json is! Map) return null;
+    final kind = switch (json['kind']) {
+      'image' => MediaKind.image,
+      'gif' => MediaKind.gif,
+      'video' => MediaKind.video,
+      _ => null,
+    };
+    if (kind == null) return null;
+    return Media(
+      kind,
+      width: json['w'] is int ? json['w'] as int : null,
+      height: json['h'] is int ? json['h'] as int : null,
+    );
+  }
+}
+
+class LinkCard {
+  const LinkCard({
+    required this.url,
+    required this.title,
+    this.about = '',
+    this.site = '',
+    this.image = false,
+  });
+
+  final String url;
+  final String title;
+  final String about;
+  final String site;
+  final bool image;
+
+  static LinkCard? fromJson(Object? json) {
+    if (json is! Map || json['url'] is! String || json['title'] is! String) {
+      return null;
+    }
+    return LinkCard(
+      url: json['url'] as String,
+      title: json['title'] as String,
+      about: json['about'] as String? ?? '',
+      site: json['site'] as String? ?? '',
+      image: json['image'] == true,
+    );
+  }
+}
+
+class CallNote {
+  const CallNote({required this.video, this.seconds, this.missed = false});
+
+  final bool video;
+  final int? seconds;
+  final bool missed;
+
+  static CallNote? fromJson(Object? json) {
+    if (json is! Map) return null;
+    return CallNote(
+      video: json['video'] == true,
+      seconds: json['seconds'] is int ? json['seconds'] as int : null,
+      missed: json['missed'] == true,
+    );
+  }
+}
+
+/// A call someone is ringing you with now.
+class Ringing {
+  const Ringing({
+    required this.convo,
+    required this.title,
+    required this.group,
+    required this.video,
+    required this.started,
+    required this.from,
+  });
+
+  final String convo;
+  final String title;
+  final bool group;
+  final bool video;
+  final int started;
+  final Person from;
+
+  String get key => '$convo-$started';
+
+  static Ringing? fromJson(Object? json) {
+    if (json is! Map || json['convo'] is! String) return null;
+    return Ringing(
+      convo: json['convo'] as String,
+      title: json['title'] as String? ?? '',
+      group: json['group'] == true,
+      video: json['video'] == true,
+      started: json['started'] is int ? json['started'] as int : 0,
+      from: Person.fromJson(json['from']),
     );
   }
 }
@@ -186,6 +323,9 @@ class MessagesException implements Exception {
 abstract class MessagesApi {
   Future<({List<Summary> convos, int unread})> inbox();
   Future<int> unread();
+
+  /// Unread messages and the calls ringing now, in one ask.
+  Future<({int unread, List<Ringing> calls})> check();
   Future<({List<Message> messages, List<Member>? members, Convo? convo})> open(
     String id, {
     int after = 0,
@@ -212,6 +352,39 @@ abstract class MessagesApi {
   Future<String> myLink({bool fresh = false});
   Future<List<Person>> blocked();
   Future<void> block(String user, {required bool on});
+
+  /// Sends a photo, GIF or video; [progress] goes from 0 to 1.
+  Future<Message> sendMedia(
+    String id,
+    List<int> bytes,
+    String type, {
+    int? width,
+    int? height,
+    String text = '',
+    bool prayer = false,
+    void Function(double)? progress,
+  });
+
+  /// Sends a voice note (AAC in MP4).
+  Future<Message> sendVoice(
+    String id,
+    List<int> bytes,
+    int seconds, {
+    bool prayer = false,
+  });
+
+  /// Starts a call, or finds the one going on.
+  Future<({bool video, bool mine})> startCall(String id, {required bool video});
+  Future<void> declineCall(String id);
+  Future<List<Map<String, Object?>>> iceServers();
+
+  /// Where a message's photo, video, voice note or link picture is, and the
+  /// header it needs.
+  Uri fileUri(String id, int n, String what);
+  Map<String, String> get fileHeaders;
+
+  /// The call room's address, opened as a WebSocket.
+  Uri callUri(String id, {required bool video});
 }
 
 // What the server can answer, so the reader sees it in their language.
@@ -242,6 +415,17 @@ final serverTexts = [
   msg('That is your own message.'),
   msg('This conversation is not open to you.'),
   msg('They are not in this conversation.'),
+  msg('Photos and videos are not on yet.'),
+  msg('Too many photos and videos. Wait a while and try again.'),
+  msg('That file is empty.'),
+  msg('That kind of file cannot be sent. Send a photo, a GIF or a video.'),
+  msg('That video is too big. Send one under 60 MB.'),
+  msg('That picture is too big. Send one under 12 MB.'),
+  msg('That recording cannot be sent.'),
+  msg('Calls are not on yet.'),
+  msg('Too many calls. Wait a while and try again.'),
+  msg('This call has ended.'),
+  msg('Calls are for groups of up to 50 members, with 8 on a call at once.'),
 ];
 
 class SiteMessages implements MessagesApi {
@@ -254,6 +438,10 @@ class SiteMessages implements MessagesApi {
     String path, {
     Object? body,
     Map<String, String>? query,
+    List<int>? bytes,
+    String? type,
+    void Function(double)? progress,
+    Duration wait = const Duration(seconds: 15),
   }) async {
     final client = HttpClient()
       ..userAgent = 'Branded4Life'
@@ -273,13 +461,30 @@ class SiteMessages implements MessagesApi {
         if (token.isNotEmpty) {
           request.headers.set('authorization', 'Bearer $token');
         }
-        if (body != null) {
+        if (bytes != null) {
+          request.headers.set(
+            'content-type',
+            type ?? 'application/octet-stream',
+          );
+          request.contentLength = bytes.length;
+          const step = 64 * 1024;
+          for (var at = 0; at < bytes.length; at += step) {
+            request.add(
+              bytes.sublist(
+                at,
+                at + step > bytes.length ? bytes.length : at + step,
+              ),
+            );
+            await request.flush();
+            progress?.call((at + step).clamp(0, bytes.length) / bytes.length);
+          }
+        } else if (body != null) {
           final bytes = utf8.encode(jsonEncode(body));
           request.headers.contentType = ContentType.json;
           request.contentLength = bytes.length;
           request.add(bytes);
         }
-        response = await request.close().timeout(const Duration(seconds: 15));
+        response = await request.close().timeout(wait);
         text = await response.transform(utf8.decoder).join();
       } on Object {
         throw MessagesException(
@@ -321,6 +526,112 @@ class SiteMessages implements MessagesApi {
   @override
   Future<int> unread() async =>
       (await _call('GET', '/unread'))['unread'] as int? ?? 0;
+
+  @override
+  Future<({int unread, List<Ringing> calls})> check() async {
+    final data = await _call('GET', '/unread');
+    return (
+      unread: data['unread'] as int? ?? 0,
+      calls: [
+        for (final c in (data['calls'] as List?) ?? const [])
+          ?Ringing.fromJson(c),
+      ],
+    );
+  }
+
+  Message _message(Map data) =>
+      Message.fromJson(data['message']) ??
+      (throw MessagesException(msg('That did not work. Try again.')));
+
+  @override
+  Future<Message> sendMedia(
+    String id,
+    List<int> bytes,
+    String type, {
+    int? width,
+    int? height,
+    String text = '',
+    bool prayer = false,
+    void Function(double)? progress,
+  }) async => _message(
+    await _call(
+      'POST',
+      '/c/$id/media',
+      bytes: bytes,
+      type: type,
+      progress: progress,
+      wait: const Duration(minutes: 3),
+      query: {
+        if (width != null && height != null && width > 0 && height > 0) ...{
+          'w': '$width',
+          'h': '$height',
+        },
+        if (text.isNotEmpty) 'text': text,
+        if (prayer) 'prayer': '1',
+      },
+    ),
+  );
+
+  @override
+  Future<Message> sendVoice(
+    String id,
+    List<int> bytes,
+    int seconds, {
+    bool prayer = false,
+  }) async => _message(
+    await _call(
+      'POST',
+      '/c/$id/voice',
+      bytes: bytes,
+      type: 'audio/mp4',
+      wait: const Duration(minutes: 1),
+      query: {'seconds': '$seconds', 'prayer': prayer ? '1' : '0'},
+    ),
+  );
+
+  @override
+  Future<({bool video, bool mine})> startCall(
+    String id, {
+    required bool video,
+  }) async {
+    final c = (await _call(
+      'POST',
+      '/c/$id/call',
+      body: {'video': video},
+    ))['call'];
+    return (
+      video: c is Map && c['video'] == true,
+      mine: c is Map && c['mine'] == true,
+    );
+  }
+
+  @override
+  Future<void> declineCall(String id) => _call('DELETE', '/c/$id/call');
+
+  @override
+  Future<List<Map<String, Object?>>> iceServers() async => [
+    for (final s
+        in ((await _call('GET', '/ice'))['iceServers'] as List?) ?? const [])
+      if (s is Map) s.cast<String, Object?>(),
+  ];
+
+  @override
+  Uri fileUri(String id, int n, String what) =>
+      Uri.https(_host, '/StudyBible/api/messages/c/$id/m/$n/$what');
+
+  @override
+  Map<String, String> get fileHeaders => {
+    if (settings.accountToken.isNotEmpty)
+      'authorization': 'Bearer ${settings.accountToken}',
+  };
+
+  @override
+  Uri callUri(String id, {required bool video}) => Uri(
+    scheme: 'wss',
+    host: _host,
+    path: '/StudyBible/api/messages/c/$id/call',
+    query: video ? 'video=1' : null,
+  );
 
   @override
   Future<({List<Message> messages, List<Member>? members, Convo? convo})> open(
@@ -490,13 +801,21 @@ String? codeFrom(String text) => RegExp(
   ).firstMatch(text);
   if (m != null) return (m[1]!, m[2]!);
   final c = RegExp(
-    r'branded4life\.net/StudyBible/messages/([a-z0-9]{12})\b',
+    r'(?:^|/)messages/([a-z0-9]{12})(?:\?call=(\w+))?(?:$|[/#&\s])',
   ).firstMatch(text);
-  return c == null ? null : ('c', c[1]!);
+  if (c == null) return null;
+  return (
+    c[2] == null
+        ? 'c'
+        : c[2] == 'video'
+        ? 'video'
+        : 'call',
+    c[1]!,
+  );
 }
 
-/// Unread messages, for the count on Together. Asked once a minute while
-/// the app is open and signed in, and when it comes back.
+/// Unread messages, for the count on Together, and calls ringing now. Asked
+/// every 15 seconds while the app is open and signed in, and when it comes back.
 class Unread extends ChangeNotifier {
   Unread(this.api, {required this.signedIn});
 
@@ -504,18 +823,25 @@ class Unread extends ChangeNotifier {
   final bool Function() signedIn;
   int count = 0;
 
+  /// Calls ringing now.
+  List<Ringing> calls = const [];
+
   Future<void> refresh() async {
     if (!signedIn()) {
-      if (count != 0) {
+      if (count != 0 || calls.isNotEmpty) {
         count = 0;
+        calls = const [];
         notifyListeners();
       }
       return;
     }
     try {
-      final now = await api.unread();
-      if (now != count) {
-        count = now;
+      final now = await api.check();
+      final ringing = [for (final c in now.calls) c.key].join(',');
+      if (now.unread != count ||
+          ringing != [for (final c in calls) c.key].join(',')) {
+        count = now.unread;
+        calls = now.calls;
         notifyListeners();
       }
     } on Object {

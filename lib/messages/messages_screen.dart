@@ -190,12 +190,13 @@ class _MessagesScreenState extends State<MessagesScreen> {
     }
   }
 
-  Future<void> _open(String id) async {
+  Future<void> _open(String id, {bool? call}) async {
     await Navigator.of(context).push(
       MaterialPageRoute<void>(
         builder: (_) => ConversationScreen(
           api: api,
           id: id,
+          callOnOpen: call,
           onOpenOther: (other) => _replace(other),
         ),
       ),
@@ -218,7 +219,10 @@ class _MessagesScreenState extends State<MessagesScreen> {
 
   Future<void> _openLink((String, String) link) async {
     final (kind, code) = link;
-    if (kind == 'c') return _open(code);
+    if (kind == 'c' || kind == 'call' || kind == 'video') {
+      await _open(code, call: kind == 'c' ? null : kind == 'video');
+      return;
+    }
     if (kind == 'u') {
       try {
         final id = await api.directByCode(code);
@@ -883,6 +887,111 @@ class _ConvoRow extends StatelessWidget {
                   ],
                 ),
               ],
+            ),
+          ),
+        ),
+      ),
+    );
+  }
+}
+
+/// Someone is calling: shown over the app. Pops true to answer, false to
+/// decline.
+class IncomingCall extends StatelessWidget {
+  const IncomingCall({super.key, required this.call});
+
+  final Ringing call;
+
+  @override
+  Widget build(BuildContext context) {
+    final gold = Theme.of(context).colorScheme.primary;
+    final what = call.video
+        ? t('Incoming video call')
+        : t('Incoming voice call');
+    return SafeArea(
+      child: Align(
+        alignment: Alignment.topCenter,
+        child: Padding(
+          padding: const EdgeInsets.all(10),
+          child: Material(
+            color: Colors.transparent,
+            child: Semantics(
+              liveRegion: true,
+              label: what,
+              child: Container(
+                constraints: const BoxConstraints(maxWidth: 520),
+                padding: const EdgeInsets.fromLTRB(14, 12, 12, 12),
+                decoration: BoxDecoration(
+                  borderRadius: BorderRadius.circular(24),
+                  gradient: LinearGradient(
+                    colors: [
+                      Color.lerp(gold, const Color(0xFF0B0A12), 0.55)!,
+                      const Color(0xFF0B0A12),
+                    ],
+                  ),
+                  border: Border.all(color: gold.withValues(alpha: 0.5)),
+                  boxShadow: const [
+                    BoxShadow(
+                      color: Colors.black54,
+                      blurRadius: 40,
+                      offset: Offset(0, 18),
+                    ),
+                  ],
+                ),
+                child: Row(
+                  children: [
+                    Avatar(name: call.from.name, colour: call.from.colour),
+                    const SizedBox(width: 12),
+                    Expanded(
+                      child: Column(
+                        crossAxisAlignment: CrossAxisAlignment.start,
+                        mainAxisSize: MainAxisSize.min,
+                        children: [
+                          Text(
+                            what.toUpperCase(),
+                            style: const TextStyle(
+                              color: Colors.white70,
+                              fontSize: 11,
+                              letterSpacing: 1.6,
+                            ),
+                          ),
+                          Text(
+                            call.group
+                                ? '${call.from.name} · ${call.title}'
+                                : call.from.name,
+                            maxLines: 1,
+                            overflow: TextOverflow.ellipsis,
+                            style: const TextStyle(
+                              color: Colors.white,
+                              fontWeight: FontWeight.w700,
+                              fontSize: 16,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                    IconButton.filled(
+                      tooltip: t('Decline'),
+                      style: IconButton.styleFrom(
+                        backgroundColor: const Color(0xFFE5484D),
+                        foregroundColor: Colors.white,
+                      ),
+                      onPressed: () => Navigator.of(context).pop(false),
+                      icon: const Icon(Icons.call_end),
+                    ),
+                    const SizedBox(width: 8),
+                    IconButton.filled(
+                      tooltip: t('Answer'),
+                      style: IconButton.styleFrom(
+                        backgroundColor: const Color(0xFF30A46C),
+                        foregroundColor: Colors.white,
+                      ),
+                      onPressed: () => Navigator.of(context).pop(true),
+                      icon: Icon(call.video ? Icons.videocam : Icons.call),
+                    ),
+                  ],
+                ),
+              ),
             ),
           ),
         ),

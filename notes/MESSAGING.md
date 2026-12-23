@@ -31,7 +31,7 @@ All under /StudyBible/api/messages.
 | Call | What it does |
 | --- | --- |
 | GET / | conversations, newest first, with unread counts; `unread` total |
-| GET /unread | `{ unread }` only |
+| GET /unread | `{ unread, calls }`: the total and the calls ringing for you now |
 | GET /me | your message link code (made on first ask) |
 | POST /me | a new message link code |
 | POST /groups `{title, about}` | makes a group; returns it with its invite |
@@ -51,7 +51,28 @@ All under /StudyBible/api/messages.
 | PUT /c/<id>/members/<user> `{role}` | owner makes someone admin or member |
 | DELETE /c/<id>/members/<user> | leave (yourself) or remove (owner/admin) |
 | GET /blocked, PUT /blocked/<user>, DELETE /blocked/<user> | blocks |
+| POST /c/<id>/media?w=&h=&text=&prayer= (body: the file) | sends a photo (JPEG, PNG, WebP, HEIC, 12 MB), GIF (12 MB) or video (MP4, WebM, MOV, 3GP, 60 MB); the first bytes are checked |
+| GET /c/<id>/m/<n>/media | the file, with Range for video |
+| GET /c/<id>/m/<n>/link-image | the link card's picture, fetched through the server |
+| POST /c/<id>/voice?seconds=&prayer= (body: audio) | a voice note (phase 6) |
+| POST /c/<id>/call `{video}` | starts a call, or finds the one going on; rings the others by push |
+| GET /c/<id>/call?video=1 (WebSocket) | joins the call room |
+| DELETE /c/<id>/call | declines (a private call only) |
+| GET /ice | STUN and, when set, Cloudflare TURN servers |
 
 ## Where it stands (2026-12-16)
 
 All built and pushed: server, website, app, links. The app part reaches phones with the next release. Since 2026-12-22 (migration 0012): notifications, voice notes (kept in R2 under `voice/<conversation>/`, 90 seconds and 2 MB at most, deleted with the message) and prayer requests marked answered. Not done: a page to read reports (read the `reports` table in D1 for now), and the graphify graph was not rebuilt in this pass.
+
+
+## Photos, GIFs, videos, links and calls (2026-12-23)
+
+Owner asked: "overhaul the messaging to allow videos, messages, gifs, links, video call voice call etc".
+
+- Server: worker/media.ts (file checks, ranges, link previews with an SSRF guard), worker/calls.ts (call notes, ICE servers), worker/callroom.ts (CallRoom Durable Object, binding CALLS, migration tag v4), migration 0013_media.sql (media, link and call columns, a `calls` table). Files are in R2 under media/<convo>/, removed with the message and tidied daily. Limits: 120 photos and videos an hour, 30 calls an hour.
+- Link previews: the first web address in a message is looked up when it is sent (4 seconds at most, http and https only, no addresses inside a network). The card shows the page's title, words, site and picture.
+- Calls: everyone connects to everyone (WebRTC mesh), 8 people at most, in groups of up to 50. The room only passes connection details. When the room empties a note is written in the conversation (the length, or "Missed"). Some strict networks need a relay: set the secrets CALLS_TURN_KEY_ID and CALLS_TURN_TOKEN (a Cloudflare Calls TURN key) and /ice gives them out; without them only STUN is used.
+- Ringing: a push (phase 6's notify) opens `messages/<id>?call=video|voice`; the website and app also see `calls` on the 15-second unread check and show Answer and Decline.
+- Website: web/src/lib/Messages.svelte (attach, paste, lightbox, link cards, call notes), web/src/lib/Call.svelte, web/src/lib/RingBanner.svelte. Photos are made smaller (2048 px JPEG) before sending.
+- App: lib/messages/media_widgets.dart, lib/messages/call_screen.dart, conversation_screen.dart, IncomingCall in messages_screen.dart. Packages image_picker, video_player (videos and voice notes), flutter_webrtc, record. GIFs come from the phone keyboard (Gboard's GIF button), through the text box's content insertion. Android permissions CAMERA, RECORD_AUDIO and others for calls were added.
+- Not done: GIF search inside the app (would need a GIPHY or Tenor key), trying calls between two phones on a real network.

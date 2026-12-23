@@ -90,6 +90,83 @@ class FakeMessages implements MessagesApi {
   @override
   Future<int> unread() async => unreadCount;
 
+  var ringing = <Ringing>[];
+
+  @override
+  Future<({int unread, List<Ringing> calls})> check() async =>
+      (unread: unreadCount, calls: ringing);
+
+  @override
+  Future<Message> sendMedia(
+    String id,
+    List<int> bytes,
+    String type, {
+    int? width,
+    int? height,
+    String text = '',
+    bool prayer = false,
+    void Function(double)? progress,
+  }) async {
+    progress?.call(1);
+    final m = Message(
+      n: next++,
+      from: ann,
+      text: text.isEmpty ? '📷 Photo' : '📷 Photo: $text',
+      at: DateTime(2026, 12, 16, 9),
+      mine: true,
+      media: Media(MediaKind.image, width: width, height: height),
+    );
+    all.add(m);
+    return m;
+  }
+
+  @override
+  Future<Message> sendVoice(
+    String id,
+    List<int> bytes,
+    int seconds, {
+    bool prayer = false,
+  }) async {
+    final m = Message(
+      n: next++,
+      from: ann,
+      text: '🎙 Voice note',
+      at: DateTime(2026, 12, 16, 9),
+      mine: true,
+      voice: seconds,
+    );
+    all.add(m);
+    return m;
+  }
+
+  final calls = <String>[];
+
+  @override
+  Future<({bool video, bool mine})> startCall(
+    String id, {
+    required bool video,
+  }) async {
+    calls.add('start $video');
+    return (video: video, mine: true);
+  }
+
+  @override
+  Future<void> declineCall(String id) async => calls.add('decline');
+
+  @override
+  Future<List<Map<String, Object?>>> iceServers() async => const [];
+
+  @override
+  Uri fileUri(String id, int n, String what) =>
+      Uri.parse('https://example.invalid/$id/$n/$what');
+
+  @override
+  Map<String, String> get fileHeaders => const {};
+
+  @override
+  Uri callUri(String id, {required bool video}) =>
+      Uri.parse('wss://example.invalid/$id');
+
   @override
   Future<({List<Message> messages, List<Member>? members, Convo? convo})> open(
     String id, {
@@ -222,6 +299,20 @@ void main() {
       ('u', 'k2k2k2k2k2'),
     );
     expect(messagesLinkIn('branded4life.net/StudyBible/group/abc'), isNull);
+    expect(
+      messagesLinkIn(
+        'https://branded4life.net/StudyBible/messages/group0000001',
+      ),
+      ('c', 'group0000001'),
+    );
+    expect(messagesLinkIn('messages/group0000001?call=video'), (
+      'video',
+      'group0000001',
+    ));
+    expect(messagesLinkIn('messages/group0000001?call=voice'), (
+      'call',
+      'group0000001',
+    ));
     expect(codeFrom(' https://x/messages/join/abcdefghij/ '), 'abcdefghij');
     expect(codeFrom('nothing'), isNull);
   });
@@ -354,5 +445,103 @@ void main() {
     signedIn = true;
     await unread.refresh();
     expect(unread.count, 3);
+  });
+
+  test('rings when a call comes, once', () async {
+    final api = FakeMessages();
+    final unread = Unread(api, signedIn: () => true);
+    var told = 0;
+    unread.addListener(() => told++);
+    api.ringing = [
+      Ringing.fromJson({
+        'convo': 'group0000001',
+        'title': 'Tuesday study',
+        'group': true,
+        'video': true,
+        'started': 5,
+        'from': {'id': 'ben', 'name': 'Ben', 'colour': 3},
+      })!,
+    ];
+    await unread.refresh();
+    await unread.refresh();
+    expect(told, 1);
+    expect(unread.calls.single.from.name, 'Ben');
+    expect(unread.calls.single.video, isTrue);
+    api.ringing = [];
+    await unread.refresh();
+    expect(unread.calls, isEmpty);
+  });
+
+  test('reads photos, links and calls in messages', () {
+    final m = Message.fromJson({
+      'n': 4,
+      'text': '📷 Photo: Our study',
+      'at': 0,
+      'from': {'id': 'ann', 'name': 'Ann'},
+      'media': {'kind': 'image', 'w': 800, 'h': 600},
+      'link': {
+        'url': 'https://x.org',
+        'title': 'X',
+        'site': 'x.org',
+        'image': true,
+      },
+    })!;
+    expect(m.media!.kind, MediaKind.image);
+    expect(m.media!.ratio, closeTo(1.333, 0.01));
+    expect(m.caption, 'Our study');
+    expect(m.link!.image, isTrue);
+    final c = Message.fromJson({
+      'n': 5,
+      'text': '📞 Missed voice call',
+      'at': 0,
+      'call': {'video': false, 'seconds': null, 'missed': true},
+    })!;
+    expect(c.call!.missed, isTrue);
+    expect(c.caption, '📞 Missed voice call');
+  });
+
+  testWidgets('shows a call that ended and a link card', (tester) async {
+    tester.view.physicalSize = const Size(500, 1400);
+    tester.view.devicePixelRatio = 1;
+    addTearDown(tester.view.reset);
+    final api = FakeMessages();
+    api.all.add(
+      Message(
+        n: api.next++,
+        from: ben,
+        text: '📞 Missed video call',
+        at: DateTime(2026, 12, 16, 9),
+        call: const CallNote(video: true, missed: true),
+      ),
+    );
+    api.all.add(
+      Message(
+        n: api.next++,
+        from: ben,
+        text: 'Read this https://bible.org/john',
+        at: DateTime(2026, 12, 16, 9),
+        link: const LinkCard(
+          url: 'https://bible.org/john',
+          title: 'John 3',
+          site: 'bible.org',
+        ),
+      ),
+    );
+    await tester.pumpWidget(
+      MaterialApp(
+        home: ConversationScreen(
+          api: api,
+          id: 'group0000001',
+          every: const Duration(hours: 1),
+        ),
+      ),
+    );
+    await tester.pumpAndSettle();
+    expect(find.text('Missed video call'), findsOneWidget);
+    expect(find.text('Call back'), findsOneWidget);
+    expect(find.text('John 3'), findsOneWidget);
+    expect(find.byTooltip('Video call'), findsOneWidget);
+    expect(find.byTooltip('Send a photo, GIF or video'), findsOneWidget);
+    expect(find.byTooltip('Record a voice note'), findsOneWidget);
   });
 }

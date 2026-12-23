@@ -12,6 +12,7 @@ import 'live/live_page.dart';
 import 'live/push.dart';
 import 'messages/messages_api.dart';
 import 'messages/messages_screen.dart';
+import 'i18n/i18n.dart';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -348,7 +349,8 @@ class _ShellState extends State<Shell>
         }
       });
       account.addListener(_accountForUnread);
-      _unreadTimer = Timer.periodic(const Duration(minutes: 1), (_) {
+      unread.addListener(_ringing);
+      _unreadTimer = Timer.periodic(const Duration(seconds: 15), (_) {
         if (WidgetsBinding.instance.lifecycleState ==
             AppLifecycleState.resumed) {
           unread.refresh();
@@ -384,6 +386,7 @@ class _ShellState extends State<Shell>
     player.dispose();
     _unreadTimer?.cancel();
     account.removeListener(_accountForUnread);
+    unread.removeListener(_ringing);
     unread.dispose();
     if (widget.account == null) account.dispose();
     if (Siege.current == siege) {
@@ -539,6 +542,36 @@ class _ShellState extends State<Shell>
         if (mounted && account.signedIn) await openLive(path);
       case null:
         break;
+    }
+  }
+
+  /// Calls already shown, answered or declined.
+  final _rung = <String>{};
+  bool _ringShowing = false;
+
+  /// Someone is calling: a full-width banner with Answer and Decline.
+  Future<void> _ringing() async {
+    final call = unread.calls.where((c) => !_rung.contains(c.key)).firstOrNull;
+    if (call == null || _ringShowing || !mounted) return;
+    _rung.add(call.key);
+    _ringShowing = true;
+    final answer = await showGeneralDialog<bool>(
+      context: context,
+      barrierDismissible: true,
+      barrierLabel: t('Decline'),
+      pageBuilder: (context, _, _) => IncomingCall(call: call),
+    );
+    _ringShowing = false;
+    if (!mounted) return;
+    if (answer == true) {
+      _show(_together);
+      await openMessages((call.video ? 'video' : 'call', call.convo));
+    } else if (answer == false && !call.group) {
+      unawaited(
+        SiteMessages(
+          widget.settings,
+        ).declineCall(call.convo).catchError((_) {}),
+      );
     }
   }
 

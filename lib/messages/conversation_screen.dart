@@ -4,11 +4,17 @@
 library;
 
 import 'dart:async';
+import 'dart:io';
+import 'dart:typed_data';
+import 'dart:ui' as ui;
 
 import 'package:flutter/material.dart';
+import 'package:image_picker/image_picker.dart';
 
 import '../live/push.dart';
 import '../i18n/i18n.dart';
+import 'call_screen.dart';
+import 'media_widgets.dart';
 import 'messages_api.dart';
 import 'messages_screen.dart';
 
@@ -19,10 +25,14 @@ class ConversationScreen extends StatefulWidget {
     required this.id,
     this.onOpenOther,
     this.every = const Duration(seconds: 4),
+    this.callOnOpen,
   });
 
   final MessagesApi api;
   final String id;
+
+  /// Joins the call when it opens: true for video, false for voice.
+  final bool? callOnOpen;
 
   /// Opens another conversation in this one's place.
   final ValueChanged<String>? onOpenOther;
@@ -45,6 +55,9 @@ class _ConversationScreenState extends State<ConversationScreen> {
   String problem = '';
   Set<int> fresh = {};
   Timer? _timer;
+
+  /// How far a photo or video has gone, while it is sent.
+  double? uploading;
 
   int get last => messages.isEmpty ? 0 : messages.last.n;
 
@@ -101,6 +114,9 @@ class _ConversationScreenState extends State<ConversationScreen> {
         }
       });
       if (got.messages.isNotEmpty && (first || near)) _toBottom();
+      if (first && widget.callOnOpen != null && convo != null) {
+        _call(widget.callOnOpen!);
+      }
     } on Object catch (e) {
       if (!mounted || !first) return;
       setState(() {
@@ -126,18 +142,181 @@ class _ConversationScreenState extends State<ConversationScreen> {
       final m = await api.send(widget.id, text, prayer: prayer);
       if (!mounted) return;
       field.clear();
-      setState(() {
-        prayer = false;
-        fresh = {m.n};
-        messages = [...messages.where((x) => x.n != m.n), m]
-          ..sort((a, b) => a.n.compareTo(b.n));
-      });
-      _toBottom();
+      _add(m);
     } on Object catch (e) {
       if (mounted) setState(() => problem = errorText(e));
     } finally {
       if (mounted) setState(() => sending = false);
     }
+  }
+
+  void _add(Message m) {
+    setState(() {
+      prayer = false;
+      fresh = {m.n};
+      messages = [...messages.where((x) => x.n != m.n), m]
+        ..sort((a, b) => a.n.compareTo(b.n));
+    });
+    _toBottom();
+  }
+
+  /// Sends a photo, GIF or video, with the words in the box as its caption.
+  Future<void> _sendFile(List<int> bytes, String type) async {
+    if (uploading != null) return;
+    final video = type.startsWith('video/');
+    if (bytes.length > (video ? 60000000 : 12000000)) {
+      setState(
+        () => problem = video
+            ? t('That video is too big. Send one under 60 MB.')
+            : t('That picture is too big. Send one under 12 MB.'),
+      );
+      return;
+    }
+    int? width;
+    int? height;
+    if (!video) {
+      try {
+        final codec = await ui.instantiateImageCodec(
+          bytes is Uint8List ? bytes : Uint8List.fromList(bytes),
+        );
+        final frame = await codec.getNextFrame();
+        width = frame.image.width;
+        height = frame.image.height;
+        frame.image.dispose();
+        codec.dispose();
+      } on Object {
+        // Sent without its size.
+      }
+    }
+    setState(() {
+      uploading = 0;
+      problem = '';
+    });
+    try {
+      final m = await api.sendMedia(
+        widget.id,
+        bytes,
+        type,
+        width: width,
+        height: height,
+        text: field.text.trim(),
+        prayer: prayer,
+        progress: (done) {
+          if (mounted) setState(() => uploading = done);
+        },
+      );
+      if (!mounted) return;
+      field.clear();
+      _add(m);
+    } on Object catch (e) {
+      if (mounted) setState(() => problem = errorText(e));
+    } finally {
+      if (mounted) setState(() => uploading = null);
+    }
+  }
+
+  Future<void> _attach() async {
+    final how = await showModalBottomSheet<String>(
+      context: context,
+      showDragHandle: true,
+      builder: (context) => SafeArea(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            ListTile(
+              leading: const Icon(Icons.photo_library_outlined),
+              title: Text(t('Photo or video from the phone')),
+              onTap: () => Navigator.of(context).pop('pick'),
+            ),
+            ListTile(
+              leading: const Icon(Icons.photo_camera_outlined),
+              title: Text(t('Take a photo')),
+              onTap: () => Navigator.of(context).pop('photo'),
+            ),
+            ListTile(
+              leading: const Icon(Icons.videocam_outlined),
+              title: Text(t('Record a video')),
+              onTap: () => Navigator.of(context).pop('video'),
+            ),
+            ListTile(
+              leading: const Icon(Icons.gif_box_outlined),
+              title: Text(t('GIFs: use the GIF button on your keyboard')),
+              onTap: () => Navigator.of(context).pop(),
+            ),
+          ],
+        ),
+      ),
+    );
+    if (how == null) return;
+    final picker = ImagePicker();
+    XFile? file;
+    try {
+      file = switch (how) {
+        'photo' => await picker.pickImage(
+          source: ImageSource.camera,
+          maxWidth: 2048,
+          maxHeight: 2048,
+          imageQuality: 85,
+        ),
+        'video' => await picker.pickVideo(
+          source: ImageSource.camera,
+          maxDuration: const Duration(minutes: 3),
+        ),
+        _ => await picker.pickMedia(
+          maxWidth: 2048,
+          maxHeight: 2048,
+          imageQuality: 85,
+        ),
+      };
+    } on Object {
+      if (mounted) {
+        setState(
+          () => problem = t(
+            'The camera is not allowed. Allow it in the phone’s settings and try again.',
+          ),
+        );
+      }
+      return;
+    }
+    if (file == null) return;
+    final type = file.mimeType ?? mediaType(file.path) ?? mediaType(file.name);
+    if (type == null) {
+      setState(
+        () => problem = t(
+          'That kind of file cannot be sent. Send a photo, a GIF or a video.',
+        ),
+      );
+      return;
+    }
+    await _sendFile(await File(file.path).readAsBytes(), type);
+  }
+
+  Future<void> _sendVoice(List<int> bytes, int seconds) async {
+    setState(() {
+      sending = true;
+      problem = '';
+    });
+    try {
+      final m = await api.sendVoice(widget.id, bytes, seconds, prayer: prayer);
+      if (mounted) _add(m);
+    } on Object catch (e) {
+      if (mounted) setState(() => problem = errorText(e));
+    } finally {
+      if (mounted) setState(() => sending = false);
+    }
+  }
+
+  Future<void> _call(bool video) async {
+    final c = convo;
+    if (c == null || c.blocked) return;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        fullscreenDialog: true,
+        builder: (_) =>
+            CallScreen(api: api, convo: c.id, title: c.title, video: video),
+      ),
+    );
+    if (mounted) _pull();
   }
 
   Future<void> _pray(Message m) async {
@@ -386,6 +565,18 @@ class _ConversationScreenState extends State<ConversationScreen> {
           ),
         ),
         actions: [
+          if (c != null && !c.blocked) ...[
+            IconButton(
+              tooltip: t('Voice call'),
+              onPressed: () => _call(false),
+              icon: const Icon(Icons.call_outlined),
+            ),
+            IconButton(
+              tooltip: t('Video call'),
+              onPressed: () => _call(true),
+              icon: const Icon(Icons.videocam_outlined),
+            ),
+          ],
           IconButton(
             tooltip: t('About this conversation'),
             onPressed: _details,
@@ -429,6 +620,11 @@ class _ConversationScreenState extends State<ConversationScreen> {
                           m.at.difference(above.at).inMinutes < 5;
                       return _Bubble(
                         key: ValueKey(m.n),
+                        api: api,
+                        convo: widget.id,
+                        onCallBack: c == null || c.blocked
+                            ? null
+                            : () => _call(m.call?.video ?? false),
                         message: m,
                         tight: tight,
                         fresh: fresh.contains(m.n),
@@ -439,6 +635,26 @@ class _ConversationScreenState extends State<ConversationScreen> {
                     },
                   ),
           ),
+          if (uploading != null)
+            Padding(
+              padding: const EdgeInsets.fromLTRB(16, 4, 16, 0),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: LinearProgressIndicator(
+                      value: uploading,
+                      borderRadius: BorderRadius.circular(2),
+                    ),
+                  ),
+                  const SizedBox(width: 10),
+                  Text(
+                    fill(t('Sending… {n}%'), {
+                      'n': ((uploading ?? 0) * 100).round(),
+                    }),
+                  ),
+                ],
+              ),
+            ),
           if (problem.isNotEmpty)
             Padding(
               padding: const EdgeInsets.fromLTRB(16, 4, 16, 4),
@@ -489,10 +705,29 @@ class _ConversationScreenState extends State<ConversationScreen> {
           icon: const Icon(Icons.volunteer_activism_outlined),
           selectedIcon: Icon(Icons.volunteer_activism, color: gold),
         ),
-        const SizedBox(width: 8),
+        const SizedBox(width: 4),
+        IconButton(
+          tooltip: t('Send a photo, GIF or video'),
+          onPressed: uploading == null ? _attach : null,
+          icon: const Icon(Icons.add_photo_alternate_outlined),
+        ),
         Expanded(
           child: TextField(
             controller: field,
+            // GIFs and stickers from the keyboard (Gboard and others).
+            contentInsertionConfiguration: ContentInsertionConfiguration(
+              allowedMimeTypes: const [
+                'image/gif',
+                'image/png',
+                'image/jpeg',
+                'image/webp',
+              ],
+              onContentInserted: (content) {
+                final data = content.data;
+                if (data == null || data.isEmpty) return;
+                _sendFile(data, content.mimeType);
+              },
+            ),
             minLines: 1,
             maxLines: 5,
             maxLength: 1000,
@@ -514,11 +749,17 @@ class _ConversationScreenState extends State<ConversationScreen> {
           ),
         ),
         const SizedBox(width: 8),
-        IconButton.filled(
-          tooltip: t('Send'),
-          onPressed: sending || field.text.trim().isEmpty ? null : _send,
-          icon: const Icon(Icons.arrow_upward),
-        ),
+        if (field.text.trim().isEmpty && !sending)
+          VoiceRecorder(
+            onDone: _sendVoice,
+            onFail: (why) => setState(() => problem = why),
+          )
+        else
+          IconButton.filled(
+            tooltip: t('Send'),
+            onPressed: sending || field.text.trim().isEmpty ? null : _send,
+            icon: const Icon(Icons.arrow_upward),
+          ),
       ],
     );
   }
@@ -961,6 +1202,9 @@ class _Empty extends StatelessWidget {
 class _Bubble extends StatelessWidget {
   const _Bubble({
     super.key,
+    required this.api,
+    required this.convo,
+    this.onCallBack,
     required this.message,
     required this.tight,
     required this.fresh,
@@ -969,6 +1213,9 @@ class _Bubble extends StatelessWidget {
     required this.onTap,
   });
 
+  final MessagesApi api;
+  final String convo;
+  final VoidCallback? onCallBack;
   final Message message;
   final bool tight;
   final bool fresh;
@@ -1036,13 +1283,16 @@ class _Bubble extends StatelessWidget {
                     ),
                   ),
                 ),
-              Text(
-                m.text,
-                style: theme.textTheme.bodyLarge?.copyWith(
-                  color: mine ? scheme.onPrimary : null,
-                  height: 1.4,
+              if (m.voice != null)
+                VoiceNote(api: api, convo: convo, message: m, light: mine)
+              else
+                LinkedText(
+                  m.caption,
+                  style: theme.textTheme.bodyLarge?.copyWith(
+                    color: mine ? scheme.onPrimary : null,
+                    height: 1.4,
+                  ),
                 ),
-              ),
             ],
           ),
         ),
@@ -1075,12 +1325,34 @@ class _Bubble extends StatelessWidget {
               ),
             ),
           ),
-        ConstrainedBox(
-          constraints: BoxConstraints(
-            maxWidth: MediaQuery.sizeOf(context).width * 0.82,
-          ),
-          child: bubble,
-        ),
+        if (m.call case final call?)
+          CallNoteView(call: call, onCallBack: onCallBack)
+        else ...[
+          if (m.media != null)
+            Padding(
+              padding: const EdgeInsets.only(bottom: 4),
+              child: MediaView(api: api, convo: convo, message: m),
+            ),
+          if (m.media == null || m.caption.isNotEmpty || m.prayer)
+            ConstrainedBox(
+              constraints: BoxConstraints(
+                maxWidth: MediaQuery.sizeOf(context).width * 0.82,
+              ),
+              child: bubble,
+            )
+          else
+            IconButton(
+              tooltip: t('More'),
+              visualDensity: VisualDensity.compact,
+              onPressed: onTap,
+              icon: const Icon(Icons.more_horiz, size: 18),
+            ),
+          if (m.link != null)
+            Padding(
+              padding: const EdgeInsets.only(top: 6),
+              child: LinkCardView(api: api, convo: convo, message: m),
+            ),
+        ],
         if (m.prayer)
           Padding(
             padding: const EdgeInsets.only(top: 6),

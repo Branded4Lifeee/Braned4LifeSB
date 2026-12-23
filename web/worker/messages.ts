@@ -628,7 +628,7 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
           title: convo.kind === 'group' ? convo.title : name,
           body: convo.kind === 'group' ? `${name} started a ${what}` : `Incoming ${what}`,
           plain: `Incoming ${what}`,
-          open: `messages/${convo.id}?call=1`,
+          open: `messages/${convo.id}?call=${video ? 'video' : 'voice'}`,
           tag: `call-${convo.id}`,
         }, now),
       );
