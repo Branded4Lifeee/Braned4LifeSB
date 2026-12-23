@@ -1,5 +1,6 @@
 import 'dart:async';
 import 'dart:io' show Platform;
+
 import 'account/account_screen.dart';
 import 'account/account_service.dart';
 import 'together/together.dart';
@@ -13,6 +14,7 @@ import 'live/push.dart';
 import 'messages/messages_api.dart';
 import 'messages/messages_screen.dart';
 import 'i18n/i18n.dart';
+
 import 'dart:math';
 
 import 'package:flutter/material.dart';
@@ -36,6 +38,8 @@ import 'offline/downloads.dart';
 import 'offline/extras.dart';
 import 'offline/offline_screen.dart';
 import 'radio/directory.dart';
+import 'rooms/rest_screen.dart';
+import 'rooms/rooms_page.dart';
 import 'radio/klove.dart';
 import 'radio/radio_bar.dart';
 import 'radio/radio_player.dart';
@@ -270,9 +274,8 @@ class _ShellState extends State<Shell>
   Future<void> _openRadio() async {
     final radio = this.radio;
     if (radio == null) return;
-    await Navigator.of(
-      context,
-    ).push<void>(MaterialPageRoute(builder: (_) => _radioScreen(radio)));
+    await Navigator.of(context)
+        .push<void>(MaterialPageRoute(builder: (_) => _radioScreen(radio)));
   }
 
   /// Ends whatever is playing, so that something else can be heard.
@@ -334,6 +337,9 @@ class _ShellState extends State<Shell>
     MomentHooks.speech = speech;
     MomentHooks.quiet = _quiet;
     MomentHooks.player = player;
+    RoomHooks.story = _openStory;
+    widget.settings.addListener(_rested);
+    _rested();
     // Word of the day and the like join Today as soon as they are read.
     if (Moments.now == null) {
       Moments.load().then((_) {
@@ -394,17 +400,50 @@ class _ShellState extends State<Shell>
   Future<void> _keepReminder() async {
     if (!mounted) return;
     try {
-      await DeviceScope.of(
-        context,
-      )?.setReminder(widget.settings.reminderMinutes);
+      await DeviceScope.of(context)
+          ?.setReminder(widget.settings.reminderMinutes);
     } catch (_) {
       // The app works without it.
     }
   }
 
+  /// Whether the Sabbath switch is on, and what ends it on time.
+  bool _resting = false;
+  Timer? _restEnds;
+
+  void _rested() {
+    final rests = resting(widget.settings);
+    _restEnds?.cancel();
+    if (rests) {
+      final left =
+          widget.settings.sabbath - DateTime.now().millisecondsSinceEpoch;
+      _restEnds = Timer(Duration(milliseconds: left + 500), _rested);
+    }
+    if (rests == _resting) return;
+    if (!mounted) return;
+    setState(() => _resting = rests);
+  }
+
+  void _openStory(BuildContext context, Stories stories, int index) =>
+      Navigator.of(context).push<void>(
+        MaterialPageRoute(
+          builder: (_) => StoryScreen(
+            repository: widget.repository,
+            stories: stories.all,
+            index: index,
+            store: widget.pictureStore,
+            speech: speech,
+            voice: player.phoneVoice,
+            beforeSpeaking: _quiet,
+          ),
+        ),
+      );
+
   @override
   void dispose() {
     _enter.dispose();
+    _restEnds?.cancel();
+    widget.settings.removeListener(_rested);
     widget.settings.removeListener(_syncWidgets);
     widget.userData.removeListener(_syncWidgets);
     WidgetsBinding.instance.removeObserver(this);
@@ -429,6 +468,7 @@ class _ShellState extends State<Shell>
       MomentHooks.speech = null;
       MomentHooks.quiet = null;
       MomentHooks.player = null;
+      RoomHooks.story = null;
     }
     if (widget.siege == null) siege.dispose();
     if (widget.sync == null) sync.dispose();
@@ -438,6 +478,7 @@ class _ShellState extends State<Shell>
   @override
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
+      _rested();
       _lookAround();
       _lookForUpdate();
       _takeFromWidgets();
@@ -599,9 +640,9 @@ class _ShellState extends State<Shell>
       await openMessages((call.video ? 'video' : 'call', call.convo));
     } else if (answer == false && !call.group) {
       unawaited(
-        SiteMessages(
-          widget.settings,
-        ).declineCall(call.convo).catchError((_) {}),
+        SiteMessages(widget.settings)
+            .declineCall(call.convo)
+            .catchError((_) {}),
       );
     }
   }
@@ -770,7 +811,9 @@ class _ShellState extends State<Shell>
     if (updates == null) return;
     // The message opens only on Today, never over reading, the tour or another
     // page.
-    if (!mounted || tab != _today || _tour != null || klove.shown) return;
+    if (!mounted || tab != _today || _tour != null || klove.shown || _resting) {
+      return;
+    }
     if (!ModalRoute.of(context)!.isCurrent) return;
     final update = updates.announce();
     if (update != null) await showUpdate(context, updates, update);
@@ -784,9 +827,8 @@ class _ShellState extends State<Shell>
     final at = widget.settings.lastPassage;
     final book = widget.repository.book(at.book);
     Future<void> pick(Widget screen) async {
-      final picked = await Navigator.of(
-        context,
-      ).push<Passage>(MaterialPageRoute(builder: (_) => screen));
+      final picked = await Navigator.of(context)
+          .push<Passage>(MaterialPageRoute(builder: (_) => screen));
       if (picked != null && mounted) _read(picked);
     }
 
@@ -906,21 +948,20 @@ class _ShellState extends State<Shell>
                           repository: widget.repository,
                           onGo: _read,
                           onStory: (stories, index) =>
-                              Navigator.of(context).push<void>(
-                                MaterialPageRoute(
-                                  builder: (_) => StoryScreen(
-                                    repository: widget.repository,
-                                    stories: stories.all,
-                                    index: index,
-                                    store: widget.pictureStore,
-                                    speech: speech,
-                                    voice: player.phoneVoice,
-                                    beforeSpeaking: _quiet,
-                                  ),
-                                ),
+                              _openStory(context, stories, index),
+                          tape: lastTape(widget.settings.rooms),
+                          onTapes: () => Navigator.of(context).push<void>(
+                            MaterialPageRoute(
+                              builder: (_) => RoomsPage(
+                                'tonight',
+                                repository: widget.repository,
+                                settings: widget.settings,
+                                kids: true,
                               ),
-                          onBook: (stories, book) =>
-                              Navigator.of(context).push<void>(
+                            ),
+                          ),
+                          onBook: (stories, book) => Navigator.of(context)
+                              .push<void>(
                                 MaterialPageRoute(
                                   builder: (_) => _storyBook(book, stories),
                                 ),
@@ -1044,18 +1085,28 @@ class _ShellState extends State<Shell>
           if (radio case final radio?)
             RadioBar(radio: radio, onOpen: _openRadio),
           KLoveBar(klove: klove),
-          TourTarget(
-            id: 'navbar',
-            child: GalleryNav(
-              index: tab,
-              counts: unread,
-              onChanged: (next) {
-                // Choosing a tab starts afresh from there.
-                _cameFrom = null;
-                _show(next);
-              },
+          if (_resting)
+            SafeArea(
+              top: false,
+              child: TextButton.icon(
+                onPressed: () => _show(_today),
+                icon: const Icon(Icons.bedtime_outlined),
+                label: Text(t('It is quiet now')),
+              ),
+            )
+          else
+            TourTarget(
+              id: 'navbar',
+              child: GalleryNav(
+                index: tab,
+                counts: unread,
+                onChanged: (next) {
+                  // Choosing a tab starts afresh from there.
+                  _cameFrom = null;
+                  _show(next);
+                },
+              ),
             ),
-          ),
         ],
       ),
     );
@@ -1081,6 +1132,15 @@ class _ShellState extends State<Shell>
             // Sparks rise over the dark look, except while reading.
             if (dark && tab != _reader)
               Embers(colour: Theme.of(context).colorScheme.primary),
+            // The Sabbath switch: only reading and prayer.
+            if (_resting && tab != _reader)
+              Material(
+                child: RestScreen(
+                  repository: widget.repository,
+                  settings: widget.settings,
+                  onRead: () => _show(_reader),
+                ),
+              ),
             if (_tour case final index?)
               TourOverlay(
                 steps: _steps,

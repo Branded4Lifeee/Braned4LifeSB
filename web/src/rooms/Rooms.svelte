@@ -53,7 +53,7 @@
 </script>
 
 <div class="pg rm" class:app={host.app}>
-  {#if !host.link && !host.kids}<button class="back noprint" onclick={back}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{info ? t(WINGS[info.wing].title) : t('Back')}</button>{/if}
+  {#if !host.link && (!host.kids || host.app)}<button class="back noprint" onclick={back}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{info ? t(WINGS[info.wing].title) : t('Back')}</button>{/if}
   {#if info && Page}
     <h1>{t(info.title)}</h1>
     {#key page}<Page />{/key}

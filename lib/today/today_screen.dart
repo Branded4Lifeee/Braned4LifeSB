@@ -3,6 +3,8 @@ import 'package:flutter/material.dart';
 import '../moments/moments.dart';
 import '../moments/pages.dart';
 import '../moments/word_page.dart' show wordOfDay;
+import '../rooms/rooms_page.dart';
+import '../rooms/season.dart';
 import '../ui/reveal_words.dart';
 import '../ui/cards.dart';
 import '../ui/film.dart';
@@ -593,6 +595,21 @@ class TodayScreen extends StatelessWidget {
             momentPage(key, repository: repository, settings: settings),
           ),
         );
+    // Advent or Holy Week: a door a day.
+    if (seasonAt(time) case (final christmas, final door)?) {
+      cards.add(
+        CardTile(
+          minHeight: 118,
+          label: christmas ? t('Christmas') : t('Easter'),
+          title: fill(t('Door {n} is open'), {'n': door}),
+          under: t('A scene behind each door, one a day'),
+          onTap: () => _open(
+            context,
+            RoomsPage('doors', repository: repository, settings: settings),
+          ),
+        ),
+      );
+    }
     if (smallHours(time)) {
       cards.add(
         moment(

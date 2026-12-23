@@ -8,6 +8,8 @@ import '../i18n/i18n.dart';
 import '../library/library_screen.dart';
 import '../moments/pages.dart';
 import '../moments/stage.dart' show openOver;
+import '../rooms/rooms.dart';
+import '../rooms/rooms_page.dart';
 import '../search_screen.dart';
 import '../settings.dart';
 import '../stories/story_data.dart';
@@ -93,12 +95,30 @@ final exploreRooms = [
     59,
     ['maps', 'timeline', 'charts', 'web'],
   ),
+  ExploreRoom(
+    'world',
+    msg('Time and place'),
+    msg('Stand where it happened, watch empires rise, follow the ark'),
+    38,
+  ),
   ExploreRoom('pray', msg('Pray'), msg('Daily prayer, seasons, comfort'), 84, [
     'prayer',
     'journal',
     'calendar',
     'feelings',
   ], true),
+  ExploreRoom(
+    'life',
+    msg('Guided paths'),
+    msg('New believer, freedom, grief, letters to God'),
+    75,
+  ),
+  ExploreRoom(
+    'home',
+    msg('Family and sharing'),
+    msg('Family altar, Grandma reads, street mode, the doors'),
+    82,
+  ),
   ExploreRoom(
     'listen',
     msg('Listen'),
@@ -178,7 +198,20 @@ class ExploreScreen extends StatelessWidget {
       );
     }
     if (momentRooms[room.key] case final groups?) {
-      return _moments(page, room, groups);
+      return _cards(
+        page,
+        room,
+        groups,
+        (key) => momentPage(key, repository: repository, settings: settings),
+      );
+    }
+    if (roomWings[room.key] case final groups?) {
+      return _cards(
+        page,
+        room,
+        groups,
+        (key) => RoomsPage(key, repository: repository, settings: settings),
+      );
     }
     if (bands == null) {
       return Scaffold(
@@ -215,10 +248,11 @@ class ExploreScreen extends StatelessWidget {
   }
 
   /// The small pages for one moment or one question, as cards.
-  Widget _moments(
+  Widget _cards(
     BuildContext page,
     ExploreRoom room,
     List<(String?, List<MomentCard>)> groups,
+    Widget Function(String key) open,
   ) => GalleryScaffold(
     title: t(room.title),
     plain: true,
@@ -236,14 +270,7 @@ class ExploreScreen extends StatelessWidget {
                     icon: card.icon,
                     title: t(card.title),
                     under: t(card.under),
-                    onTap: () => openOver(
-                      page,
-                      momentPage(
-                        card.key,
-                        repository: repository,
-                        settings: settings,
-                      ),
-                    ),
+                    onTap: () => openOver(page, open(card.key)),
                   ),
               ],
             ),

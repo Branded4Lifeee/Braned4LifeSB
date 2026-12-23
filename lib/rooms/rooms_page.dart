@@ -1,0 +1,420 @@
+/// The rooms of phases 7 and 8: one page the app carries
+/// (assets/rooms/index.html, built from web/src/rooms by `npm run rooms`). It
+/// works without a connection, and asks for what only the app can do through
+/// `B4L`. See notes/ROOMS.md.
+library;
+
+import 'dart:async';
+import 'dart:convert';
+import 'dart:io';
+
+import 'package:flutter/material.dart';
+import 'package:flutter/services.dart';
+import 'package:path_provider/path_provider.dart';
+import 'package:url_launcher/url_launcher.dart';
+import 'package:webview_flutter/webview_flutter.dart';
+import 'package:webview_flutter_android/webview_flutter_android.dart';
+
+import '../data/bible_repository.dart';
+import '../device/device.dart';
+import '../i18n/i18n.dart';
+import '../moments/stage.dart';
+import '../page/look.dart';
+import '../prayer/prayer_journal_screen.dart';
+import '../settings.dart';
+import '../stories/story_data.dart';
+import 'rooms_store.dart';
+
+/// The page the rooms run in.
+abstract class RoomsWindow {
+  Widget view();
+
+  /// Runs [script] in the page, and gives back its answer.
+  Future<Object?> run(String script);
+
+  /// Empties the page, so that nothing in it goes on.
+  Future<void> close();
+}
+
+class _PhoneWindow implements RoomsWindow {
+  _PhoneWindow(void Function(String message) heard, Color ground) {
+    controller
+      ..setJavaScriptMode(JavaScriptMode.unrestricted)
+      ..setBackgroundColor(ground)
+      ..setNavigationDelegate(
+        NavigationDelegate(
+          onNavigationRequest: (request) {
+            final to = Uri.tryParse(request.url);
+            if (to == null || to.scheme == 'file' || request.url == _empty) {
+              return NavigationDecision.navigate;
+            }
+            // A helpline's number, or a page elsewhere.
+            if (to.scheme == 'tel' || to.scheme == 'https') {
+              unawaited(launchUrl(to, mode: LaunchMode.externalApplication));
+            }
+            return NavigationDecision.prevent;
+          },
+        ),
+      )
+      ..addJavaScriptChannel('B4L', onMessageReceived: (m) => heard(m.message))
+      ..loadFlutterAsset('assets/rooms/index.html');
+    if (controller.platform case final AndroidWebViewController android) {
+      unawaited(android.setMediaPlaybackRequiresUserGesture(false));
+    }
+  }
+
+  static const _empty = 'about:blank';
+
+  // Only this page asks, for the microphone, and the phone asks first.
+  final controller = WebViewController(
+    onPermissionRequest: (request) => unawaited(_allow(request)),
+  );
+
+  static Future<void> _allow(WebViewPermissionRequest request) async =>
+      await const Device().allowCall(video: false)
+      ? request.grant()
+      : request.deny();
+
+  @override
+  Widget view() => WebViewWidget(controller: controller);
+
+  @override
+  Future<Object?> run(String script) =>
+      controller.runJavaScriptReturningResult(script);
+
+  @override
+  Future<void> close() => controller.loadRequest(Uri.parse(_empty));
+}
+
+/// What the app's shell does for the rooms.
+abstract final class RoomHooks {
+  /// Opens a picture story by its place in the list, from 0.
+  static void Function(BuildContext context, Stories stories, int index)?
+  story;
+}
+
+class RoomsPage extends StatefulWidget {
+  const RoomsPage(
+    this.room, {
+    super.key,
+    required this.repository,
+    required this.settings,
+    this.kids = false,
+    this.store = const RoomsStore(),
+    this.open = _PhoneWindow.new,
+  });
+
+  /// Which room, by its key in lib/rooms/rooms.dart.
+  final String room;
+  final BibleRepository repository;
+  final Settings settings;
+
+  /// Shows only what a child is meant to see.
+  final bool kids;
+  final RoomsStore store;
+  final RoomsWindow Function(void Function(String message) heard, Color ground)
+  open;
+
+  @override
+  State<RoomsPage> createState() => _RoomsPageState();
+}
+
+class _RoomsPageState extends State<RoomsPage> {
+  RoomsWindow? _made;
+  late final AppLifecycleListener _life;
+
+  RoomsWindow _window(BuildContext context) =>
+      _made ??= widget.open(_heard, Theme.of(context).colorScheme.surface);
+
+  @override
+  void initState() {
+    super.initState();
+    MomentHooks.quiet?.call();
+    _life = AppLifecycleListener(onHide: () => unawaited(_flush()));
+  }
+
+  @override
+  void dispose() {
+    _life.dispose();
+    unawaited(_end());
+    unawaited(MomentHooks.speech?.stop());
+    super.dispose();
+  }
+
+  Future<void> _flush() => _run('window.b4lFlush();1');
+
+  Future<void> _end() async {
+    await _flush();
+    try {
+      await _made?.close();
+    } on PlatformException catch (error) {
+      debugPrint('Rooms: $error');
+    }
+  }
+
+  Future<Object?> _run(String script) async {
+    try {
+      return await _made?.run(script);
+    } on PlatformException catch (error) {
+      debugPrint('Rooms: $error');
+      return null;
+    }
+  }
+
+  void _start() {
+    final settings = widget.settings;
+    final own = settings.own;
+    final dark = Theme.of(context).brightness == Brightness.dark;
+    final from = {
+      'page': widget.room,
+      'lang': Menus.code,
+      'state': settings.rooms.isEmpty ? null : settings.rooms,
+      'books': [
+        for (final book in widget.repository.books)
+          {
+            'id': book.id,
+            'code': book.code,
+            'name': book.name,
+            'section': book.section,
+            'chapters': book.chapters,
+          },
+      ],
+      'country': View.of(context).platformDispatcher.locale.countryCode,
+      'kids': widget.kids,
+      'resting': settings.sabbath,
+      'theme': settings.appearance == Appearance.system
+          ? (dark ? 'dark' : 'light')
+          : settings.appearance.name,
+      'own': own == null
+          ? null
+          : {
+              'page': own.page,
+              'light': own.light,
+              'strength': own.strength,
+              'dark': own.dark,
+            },
+      'access': [
+        if (settings.easyReading) 'easy',
+        if (settings.calmMotion || MediaQuery.disableAnimationsOf(context))
+          'calm',
+        if (settings.biggerText) 'big',
+        if (settings.strongContrast) 'contrast',
+      ],
+      'scale': MediaQuery.textScalerOf(context).scale(16) / 16,
+    };
+    unawaited(_run('window.b4lRooms(${jsonEncode(from)});1'));
+  }
+
+  /// Leaves the room, with a [passage] to read if one was chosen.
+  Future<void> _leave([Passage? passage]) async {
+    await _flush();
+    if (mounted) Navigator.of(context).pop(passage);
+  }
+
+  void _heard(String message) {
+    final {'what': what, 'value': value, 'id': id} =
+        jsonDecode(message) as Map<String, Object?>;
+    // What was written as the room closed is kept as well.
+    if (what == 'save' && value is String) {
+      widget.settings.rooms = value;
+      return;
+    }
+    if (!mounted) return;
+    if (id is int) {
+      unawaited(_answer(id, what! as String, value));
+      return;
+    }
+    final device = DeviceScope.of(context);
+    switch ((what, value)) {
+      case ('ready', _):
+        _start();
+      case ('open', {'book': final int book, 'chapter': final int chapter}):
+        final verse = (value as Map)['verse'];
+        unawaited(_leave(Passage(book, chapter, verse is int ? verse : null)));
+      case ('visit', final String view):
+        unawaited(_visit(view));
+      case ('close', _):
+        unawaited(_leave());
+      case ('hush', _):
+        unawaited(MomentHooks.speech?.stop());
+      case ('share', final String text):
+        unawaited(
+          device?.share(text) ?? Clipboard.setData(ClipboardData(text: text)),
+        );
+      case ('shareFile', final Map<String, Object?> file):
+        unawaited(_shareFile(file));
+      case ('launch', final String app):
+        unawaited(device?.launchApp(app));
+      case ('sabbath', final int? until):
+        widget.settings.sabbath = until ?? 0;
+    }
+  }
+
+  Future<void> _visit(String view) async {
+    if (view == 'read') return _leave(widget.settings.lastPassage);
+    if (view == 'journal') {
+      final picked = await Navigator.of(context).push<Passage>(
+        MaterialPageRoute(
+          builder: (_) => PrayerJournalScreen(
+            repository: widget.repository,
+            settings: widget.settings,
+          ),
+        ),
+      );
+      if (picked != null) await _leave(picked);
+      return;
+    }
+    if (RegExp(r'^stories/s(\d+)$').firstMatch(view) case final match?) {
+      final stories = await Stories.load();
+      final index = int.parse(match[1]!) - 1;
+      if (mounted && index < stories.all.length) {
+        RoomHooks.story?.call(context, stories, index);
+      }
+    }
+  }
+
+  /// Puts the file where the phone's list of apps can take it from.
+  Future<void> _shareFile(Map<String, Object?> asked) async {
+    final file = readRoomFile(asked);
+    final device = DeviceScope.of(context);
+    if (file == null || device == null) return;
+    final name = '${asked['name']}'.replaceAll(RegExp(r'[\\/:*?"<>|]+'), ' ');
+    try {
+      final folder = Directory('${(await getTemporaryDirectory()).path}/share');
+      await folder.create(recursive: true);
+      await File('${folder.path}/$name').writeAsBytes(file.bytes);
+      await device.shareFile(name, file.type);
+    } on Object catch (error) {
+      debugPrint('Rooms: $error');
+    }
+  }
+
+  /// Whatever goes wrong, the page is always answered, or it would wait on.
+  Future<void> _answer(int id, String what, Object? value) async {
+    Object? answer;
+    try {
+      answer = await _found(what, value);
+    } on Object catch (error) {
+      debugPrint('Rooms: $what: $error');
+    }
+    if (mounted) await _run('window.b4lAnswer($id,${jsonEncode(answer)});1');
+  }
+
+  Future<Object?> _found(String what, Object? value) async {
+    final device = DeviceScope.of(context);
+    final store = widget.store;
+    switch ((what, value)) {
+      case ('verses', {'book': final int book, 'chapter': final int chapter}):
+        return [
+          for (final verse in widget.repository.chapter(Passage(book, chapter)))
+            if (int.tryParse(verse.label.split(RegExp(r'\D')).first)
+                case final n? when n > 0 && verse.english.trim().isNotEmpty)
+              {
+                'n': n,
+                'text': verse.english.replaceAll(RegExp(r'\s+'), ' ').trim(),
+              },
+        ];
+      case ('stories', _):
+        return [
+          for (final story in (await Stories.load()).all)
+            {
+              'id': story.id,
+              'title': story.title,
+              'from': story.from,
+              'frames': story.frames,
+            },
+        ];
+      case ('answered', _):
+        final all = jsonDecode(widget.settings.prayers) as List;
+        return [
+          for (final each in all.whereType<Map<String, dynamic>>())
+            if (each['answered'] case final String day when day.isNotEmpty)
+              {'text': '${each['text']}', 'day': day},
+        ];
+      case ('keep', {'name': final String name}):
+        final file = readRoomFile(value);
+        if (file == null) return false;
+        await store.keep(name, file);
+        return true;
+      case ('kept', final String name):
+        return writeRoomFile(await store.kept(name));
+      case ('drop', final String name):
+        await store.drop(name);
+        return true;
+      case ('say', {'text': final String text, 'lang': final String lang}):
+        final rate = (value as Map)['rate'];
+        await MomentHooks.speech?.speak(
+          text,
+          speed: rate is num ? rate.toDouble() : 1,
+          language: lang.startsWith('en') ? null : lang,
+        );
+        return true;
+      case ('here', _):
+        return device?.here();
+      case ('steps', _):
+        return device?.steps();
+      case ('apps', _):
+        return await device?.apps() ?? const [];
+      case (
+        'remind',
+        {'key': final String key, 'at': final num at, 'title': final String title},
+      ):
+        if (device == null) return false;
+        final allowed = title.isEmpty || await device.allowNotifications();
+        if (allowed) {
+          final words = (value as Map)['words'];
+          await device.setNote(key, at.toInt(), title, '${words ?? ''}');
+        }
+        return allowed;
+      case ('api', {'method': final String method, 'path': final String path}):
+        final asked = value as Map;
+        return store.api(
+          method,
+          path,
+          body: asked['body'] as String?,
+          file: readRoomFile(asked['file']),
+        );
+      case ('file', final String path):
+        return writeRoomFile(await store.fetch(path));
+    }
+    return null;
+  }
+
+  /// A step back inside the room, or out of it.
+  Future<void> _back() async {
+    final inside = await _run('window.b4lInside()');
+    if (mounted && inside != true && inside != 'true') await _leave();
+  }
+
+  @override
+  Widget build(BuildContext context) => PopScope<Passage>(
+    canPop: false,
+    onPopInvokedWithResult: (popped, _) {
+      if (!popped) unawaited(_back());
+    },
+    child: Scaffold(
+      backgroundColor: Theme.of(context).colorScheme.surface,
+      body: SafeArea(child: _window(context).view()),
+    ),
+  );
+}
+
+/// Who recorded a story last and which, from what the rooms keep ([state]).
+(String by, String story)? lastTape(String state) {
+  if (state.isEmpty) return null;
+  try {
+    if (jsonDecode(state) case {
+      'tonight': {
+        'tapes': [
+          {'by': final String by, 'story': final String story},
+          ...,
+        ],
+      },
+    }) {
+      return (by, story);
+    }
+  } on FormatException {
+    // Nothing recorded.
+  }
+  return null;
+}

@@ -60,6 +60,7 @@ flutter:
     - assets/sounds/thunder.mp3
     - assets/sounds/trumpet.mp3
     - assets/games/
+    - assets/rooms/
     - assets/kjv.db.gz
     - assets/layout.db.gz
     - assets/topics.db.gz

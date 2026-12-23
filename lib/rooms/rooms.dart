@@ -1,0 +1,86 @@
+/// The rooms of phases 7 and 8, for Explore. The website has the same list in
+/// web/src/rooms/list.ts; test/rooms_test.dart checks that they match.
+library;
+
+import 'package:flutter/material.dart';
+
+import '../i18n/i18n.dart';
+
+typedef RoomCard = ({String key, String title, String under, IconData icon});
+
+RoomCard _room(String key, String title, String under, IconData icon) =>
+    (key: key, title: title, under: under, icon: icon);
+
+/// Each wing's rooms, under the headings they have there.
+final roomWings = <String, List<(String?, List<RoomCard>)>>{
+  'world': [
+    (msg('On the map'), [
+      _room('stand', msg('Stand here'), msg('Choose a place and see all that happened there'), Icons.location_on_outlined),
+      _room('week', msg('Holy Week, hour by hour'), msg('Live, as it happens in the week before Easter'), Icons.hourglass_bottom),
+      _room('ark', msg('Follow the ark'), msg('From Sinai to the temple, stop by stop'), Icons.inventory_2_outlined),
+      _room('road', msg('The road of a letter'), msg('Romans, from Corinth to Rome'), Icons.mail_outline),
+      _room('kings', msg('Kings scoreboard'), msg('Every king, his years and his verdict'), Icons.emoji_events_outlined),
+      _room('temples', msg('The temple through time'), msg('Four floor plans, one on top of the other'), Icons.account_balance_outlined),
+      _room('found', msg('Found in the ground'), msg('Discoveries that touch the Bible'), Icons.terrain_outlined),
+      _room('meanwhile', msg('Meanwhile, elsewhere'), msg('What the rest of the world was doing'), Icons.public),
+    ]),
+    (msg('Their daily life'), [
+      _room('day', msg('A day in the life'), msg('Be a shepherd, a priest, a fisherman or a soldier'), Icons.accessibility_new),
+      _room('kitchen', msg('Bible kitchen'), msg('Cook what they ate'), Icons.soup_kitchen_outlined),
+      _room('seasons', msg('Weather and seasons'), msg('Rain, harvest and feasts, month by month'), Icons.wb_sunny_outlined),
+      _room('sky', msg('The night sky'), msg('The stars the Bible names, in your sky tonight'), Icons.auto_awesome_outlined),
+      _room('walk', msg('Walk it for real'), msg('Your steps take you along a Bible road'), Icons.directions_walk),
+    ]),
+    (msg('The big picture'), [
+      _room('tide', msg('The tide of empires'), msg('Borders rising and falling across two thousand years'), Icons.waves),
+      _room('battles', msg('Battle maps'), msg('Watch the armies move'), Icons.shield_outlined),
+      _room('knew', msg('Who knew whom'), msg('A web of people, one tap at a time'), Icons.hub_outlined),
+      _room('prophecy', msg('Prophecy lines'), msg('The promise, and where it lands'), Icons.timeline),
+      _room('silent', msg('The 400 silent years'), msg('What happened between Malachi and Matthew'), Icons.auto_stories_outlined),
+    ]),
+    (msg('Lost books'), [
+      _room('vault', msg('The vault of lost books'), msg('Each book as an artifact'), Icons.lock_outline),
+      _room('descent', msg('Enoch, a guided descent'), msg('Down through the book that Jude quotes'), Icons.south),
+    ]),
+  ],
+  'life': [
+    (msg('Day by day'), [
+      _room('first', msg('New believer, 30 days'), msg('Where to begin, one small step a day'), Icons.spa_outlined),
+      _room('freedom', msg('Freedom path'), msg('Day by day, and grace when you fall'), Icons.lock_open_outlined),
+      _room('grief', msg('A year of grief'), msg('Gentle readings that know the hard dates'), Icons.favorite_border),
+      _room('money', msg('Money and work'), msg('Fourteen days of plain wisdom'), Icons.work_outline),
+      _room('marriage', msg('Marriage nights'), msg('One passage, one question, one prayer'), Icons.all_inclusive),
+    ]),
+    (msg('Prayer'), [
+      _room('letters', msg('Letters to God'), msg('Write it, seal it, choose when it opens'), Icons.drafts_outlined),
+      _room('answered', msg('Answered prayer sky'), msg('A star for every prayer that was answered'), Icons.star_border),
+      _room('walkpray', msg('Prayer walk'), msg('What to pray for as you pass each place'), Icons.route_outlined),
+      _room('fast', msg('Fasting guide'), msg('A plan, prayer times and when not to'), Icons.schedule),
+    ]),
+    (msg('Slow down'), [
+      _room('swap', msg('Habit swap'), msg('A verse first, when you reach for that app'), Icons.swap_horiz),
+      _room('sabbath', msg('Sabbath switch'), msg('The app goes quiet for a day'), Icons.bedtime_outlined),
+      _room('hand', msg('Handwriting mode'), msg('Copy Scripture by hand, into a book of your own'), Icons.draw_outlined),
+    ]),
+  ],
+  'home': [
+    (msg('For the season'), [
+      _room('doors', msg('Christmas and Easter doors'), msg('A scene behind each door, one a day'), Icons.door_front_door_outlined),
+    ]),
+    (msg('At home'), [
+      _room('altar', msg('Family altar'), msg('Ten minutes together, with a part for every age'), Icons.local_fire_department_outlined),
+      _room('tonight', msg('Grandma reads tonight'), msg('A relative records a story, wherever they live'), Icons.nights_stay_outlined),
+      _room('voice', msg('My voice Bible'), msg('Record chapters for the people you love'), Icons.mic_none),
+      _room('draw', msg('Draw the story'), msg('A child draws the scenes and gets a book'), Icons.brush_outlined),
+    ]),
+    (msg('For a group'), [
+      _room('school', msg('Sunday school in a box'), msg('A lesson, craft and game from any story'), Icons.school_outlined),
+      _room('youth', msg('Youth night kit'), msg('A whole evening, ready to go'), Icons.celebration_outlined),
+      _room('kit', msg('Creator kit'), msg('Studies and series with your own name on them'), Icons.dashboard_customize_outlined),
+    ]),
+    (msg('To share'), [
+      _room('street', msg('Street mode'), msg('The good news in a few swipes, in their language'), Icons.forum_outlined),
+      _room('card', msg('Verse card for any site'), msg('A daily verse for a church or a blog'), Icons.code),
+    ]),
+  ],
+};

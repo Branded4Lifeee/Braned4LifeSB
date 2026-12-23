@@ -296,6 +296,15 @@ class Settings extends ChangeNotifier {
   String get games => _store.getString('games') ?? '';
   set games(String value) => unawaited(_store.setString('games', value));
 
+  /// What the rooms of phases 7 and 8 keep (web/src/rooms), as they wrote it.
+  String get rooms => _store.getString('rooms') ?? '';
+  set rooms(String value) => unawaited(_store.setString('rooms', value));
+
+  /// Until when the app rests (the Sabbath switch), in milliseconds since
+  /// 1970; 0 when it does not.
+  int get sabbath => _store.getInt('sabbath') ?? 0;
+  set sabbath(int value) => _save(_store.setInt('sabbath', value));
+
   /// The owner's Ko-fi page, as the server last gave it; empty until set.
   String get supportPage => _store.getString('supportPage') ?? '';
   set supportPage(String value) =>

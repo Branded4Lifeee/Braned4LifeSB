@@ -27,6 +27,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
     private var waiting: MethodChannel.Result? = null
     private var toWrite: String? = null
     private val lock = NoteLock(activity)
+    private val senses = RoomSenses(activity)
 
     override fun onMethodCall(call: MethodCall, result: MethodChannel.Result) {
         when (call.method) {
@@ -102,6 +103,20 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
             "alarmExact" -> result.success(VerseAlarm.exact(activity))
             "alarmSettings" -> {
                 VerseAlarm.openSettings(activity)
+                result.success(null)
+            }
+            "steps" -> senses.steps(result)
+            "here" -> senses.here(result)
+            "apps" -> senses.apps(result)
+            "launchApp" -> result.success(senses.launch(call.arguments as? String))
+            "note" -> {
+                RoomNotes.set(
+                    activity.applicationContext,
+                    call.argument<String>("key") ?: "",
+                    call.argument<Number>("at")?.toLong() ?: 0L,
+                    call.argument<String>("title") ?: "",
+                    call.argument<String>("words") ?: "",
+                )
                 result.success(null)
             }
             else -> result.notImplemented()
@@ -322,6 +337,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
 
     /** Returns false if the answer is someone else's. */
     fun onPermission(code: Int, grants: IntArray): Boolean {
+        if (senses.onPermission(code, grants)) return true
         if (code == CALL) {
             val result = callWaiting ?: return true
             callWaiting = null

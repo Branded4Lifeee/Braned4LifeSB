@@ -93,6 +93,31 @@ class Device {
   Future<bool> alarmExact() async =>
       await channel.invokeMethod<bool>('alarmExact') ?? true;
 
+  /// Steps counted since the phone was started; null where it cannot count,
+  /// or may not. Asks the first time.
+  Future<int?> steps() => channel.invokeMethod<int>('steps');
+
+  /// Where the phone is, or null. Asks the first time.
+  Future<Map<String, double>?> here() =>
+      channel.invokeMapMethod<String, double>('here');
+
+  /// The apps on this phone, by name.
+  Future<List<Map<Object?, Object?>>> apps() async =>
+      await channel.invokeListMethod<Map<Object?, Object?>>('apps') ?? const [];
+
+  Future<void> launchApp(String id) =>
+      channel.invokeMethod<void>('launchApp', id);
+
+  /// One notification at [at], in milliseconds since 1970. An empty [title]
+  /// or a time gone by calls off the note of that [key].
+  Future<void> setNote(String key, int at, String title, String words) =>
+      channel.invokeMethod<void>('note', {
+        'key': key,
+        'at': at,
+        'title': title,
+        'words': words,
+      });
+
   Future<void> openAlarmSettings() =>
       channel.invokeMethod<void>('alarmSettings');
 }

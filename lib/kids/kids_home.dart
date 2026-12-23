@@ -24,6 +24,8 @@ class KidsHome extends StatefulWidget {
     required this.onBook,
     this.onAsk,
     this.onTalk,
+    this.tape,
+    this.onTapes,
     this.now,
   });
 
@@ -37,6 +39,11 @@ class KidsHome extends StatefulWidget {
 
   /// Talks with Siege out loud; null where it cannot.
   final VoidCallback? onTalk;
+
+  /// Who recorded a story last, and which (the room "tonight"); null where
+  /// nobody has.
+  final (String by, String story)? tape;
+  final VoidCallback? onTapes;
   final DateTime? now;
 
   @override
@@ -277,6 +284,52 @@ class _KidsHomeState extends State<KidsHome>
                                     style: body.copyWith(color: _sun),
                                   ),
                                 ),
+                              ),
+                            ],
+                          ),
+                        ),
+                      ],
+                    ),
+                  ),
+                ),
+              ),
+            if (widget.tape case (final by, final story)?)
+              _pop(
+                1,
+                _card(
+                  colour: const Color(0xFFFF8F5A),
+                  shadow: const Color(0xFFA9481F),
+                  padding: EdgeInsets.zero,
+                  child: InkWell(
+                    key: const ValueKey('kids.tapes'),
+                    onTap: widget.onTapes,
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        AspectRatio(
+                          aspectRatio: 16 / 9,
+                          child: Image.asset(
+                            'assets/stories/story-$story.webp',
+                            fit: BoxFit.cover,
+                            errorBuilder: (_, _, _) =>
+                                const ColoredBox(color: Color(0xFFE07A48)),
+                          ),
+                        ),
+                        Padding(
+                          padding: const EdgeInsets.fromLTRB(20, 16, 20, 20),
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                t('A voice you know'),
+                                style: body.copyWith(
+                                  color: _ink,
+                                  fontSize: 14,
+                                ),
+                              ),
+                              _heading(
+                                fill(t('{name} reads'), {'name': by}),
+                                colour: _ink,
                               ),
                             ],
                           ),

@@ -1,0 +1,143 @@
+/// The recordings the rooms keep on this phone, and what they ask of
+/// branded4life.net (web/worker/tales.ts).
+library;
+
+import 'dart:convert';
+import 'dart:io';
+import 'dart:typed_data';
+
+import 'package:path_provider/path_provider.dart';
+
+/// A recording or a picture, with its kind such as audio/webm.
+typedef RoomFile = ({String type, Uint8List bytes});
+
+/// As the page writes a file: its kind, and its bytes in base64.
+RoomFile? readRoomFile(Object? value) => switch (value) {
+  {'type': final String type, 'data': final String data} => (
+    type: type,
+    bytes: base64Decode(data),
+  ),
+  _ => null,
+};
+Map<String, String>? writeRoomFile(RoomFile? file) => file == null
+    ? null
+    : {'type': file.type, 'data': base64Encode(file.bytes)};
+
+class RoomsStore {
+  const RoomsStore({this.folder = _folder, this.host = 'branded4life.net'});
+
+  final Future<Directory> Function() folder;
+  final String host;
+
+  static Future<Directory> _folder() async =>
+      Directory('${(await getApplicationSupportDirectory()).path}/rooms');
+
+  static const _ends = {'audio/mp4': 'm4a', 'audio/webm': 'webm'};
+  static final _name = RegExp(r'^[a-z0-9.-]{1,80}$');
+
+  Future<List<File>> _files(String name) async {
+    if (!_name.hasMatch(name)) throw const FormatException('A bad name');
+    final at = (await folder()).path;
+    return [
+      for (final end in [..._ends.values, 'bin']) File('$at/$name.$end'),
+    ];
+  }
+
+  Future<void> keep(String name, RoomFile file) async {
+    await drop(name);
+    final end = _ends[file.type] ?? 'bin';
+    final to = (await _files(name)).firstWhere((f) => f.path.endsWith(end));
+    await to.parent.create(recursive: true);
+    await to.writeAsBytes(file.bytes, flush: true);
+  }
+
+  Future<RoomFile?> kept(String name) async {
+    for (final file in await _files(name)) {
+      if (!await file.exists()) continue;
+      final type = _ends.entries
+          .where((e) => file.path.endsWith('.${e.value}'))
+          .firstOrNull
+          ?.key;
+      return (
+        type: type ?? 'application/octet-stream',
+        bytes: await file.readAsBytes(),
+      );
+    }
+    return null;
+  }
+
+  Future<void> drop(String name) async {
+    for (final file in await _files(name)) {
+      if (await file.exists()) await file.delete();
+    }
+  }
+
+  /// Only the pages that carry a story from one house to another.
+  static final _path = RegExp(r'^/tales(/[a-z0-9]{16}(/\w+)?)?(\?[^#\s]*)?$');
+
+  Future<(int, RoomFile?)> _ask(
+    String method,
+    String path, {
+    RoomFile? file,
+    String? json,
+  }) async {
+    if (!_path.hasMatch(path)) return (404, null);
+    final client = HttpClient()
+      ..userAgent = 'Branded4Life'
+      ..connectionTimeout = const Duration(seconds: 10);
+    try {
+      final request = await client.openUrl(
+        method,
+        Uri.parse('https://$host/StudyBible/api$path'),
+      );
+      request.headers
+        ..set('x-b4l', '1')
+        ..set('x-b4l-client', 'app');
+      final body = file?.bytes ?? (json == null ? null : utf8.encode(json));
+      if (body != null) {
+        request.headers.contentType = ContentType.parse(
+          file?.type ?? 'application/json',
+        );
+        request.contentLength = body.length;
+        request.add(body);
+      }
+      final reply = await request.close().timeout(const Duration(minutes: 2));
+      final bytes = BytesBuilder(copy: false);
+      await reply.forEach(bytes.add);
+      return (
+        reply.statusCode,
+        (
+          type: reply.headers.contentType?.mimeType ?? '',
+          bytes: bytes.takeBytes(),
+        ),
+      );
+    } on Object {
+      return (0, null);
+    } finally {
+      client.close(force: true);
+    }
+  }
+
+  /// The server's answer; status 0 without a connection.
+  Future<Map<String, Object?>> api(
+    String method,
+    String path, {
+    String? body,
+    RoomFile? file,
+  }) async {
+    final (status, reply) = await _ask(method, path, file: file, json: body);
+    Object? data;
+    try {
+      data = reply == null ? null : jsonDecode(utf8.decode(reply.bytes));
+    } on FormatException {
+      // Not an answer from the site itself.
+    }
+    return {'status': status, 'data': data};
+  }
+
+  /// A recording someone sent.
+  Future<RoomFile?> fetch(String path) async {
+    final (status, reply) = await _ask('GET', path);
+    return status == 200 ? reply : null;
+  }
+}
