@@ -24,6 +24,9 @@ abstract class GamesWindow {
 
   /// Runs [script] in the page, and gives back its answer.
   Future<Object?> run(String script);
+
+  /// Empties the page, so that nothing in it goes on.
+  Future<void> close();
 }
 
 class _PhoneWindow implements GamesWindow {
@@ -34,7 +37,8 @@ class _PhoneWindow implements GamesWindow {
       ..setNavigationDelegate(
         NavigationDelegate(
           // The page never leads anywhere else.
-          onNavigationRequest: (request) => request.url.startsWith('file:')
+          onNavigationRequest: (request) =>
+              request.url.startsWith('file:') || request.url == 'about:blank'
               ? NavigationDecision.navigate
               : NavigationDecision.prevent,
         ),
@@ -51,6 +55,9 @@ class _PhoneWindow implements GamesWindow {
   @override
   Future<Object?> run(String script) =>
       controller.runJavaScriptReturningResult(script);
+
+  @override
+  Future<void> close() => controller.loadRequest(Uri.parse('about:blank'));
 }
 
 class GamesPage extends StatefulWidget {
@@ -71,15 +78,22 @@ class GamesPage extends StatefulWidget {
 
 class _GamesPageState extends State<GamesPage> {
   late final GamesWindow _window = widget.open(_heard);
+  late final AppLifecycleListener _life;
 
   @override
   void initState() {
     super.initState();
     MomentHooks.quiet?.call();
+    _life = AppLifecycleListener(
+      onHide: () => unawaited(_run('window.b4lStill(true);1')),
+      onShow: () => unawaited(_run('window.b4lStill(false);1')),
+    );
   }
 
   @override
   void dispose() {
+    _life.dispose();
+    unawaited(_end());
     unawaited(MomentHooks.speech?.stop());
     super.dispose();
   }
@@ -101,6 +115,28 @@ class _GamesPageState extends State<GamesPage> {
           each.box > 0 && each.due - memoryGaps[each.box] > dayNumber(now) - 7,
     );
     return (prayed, learned);
+  }
+
+  /// The page can outlive its place on the screen, and so can its sounds.
+  Future<void> _end() async {
+    await _run('window.b4lEnd();1');
+    try {
+      await _window.close();
+    } on PlatformException catch (error) {
+      debugPrint('Games: $error');
+    }
+  }
+
+  /// Hands the page one of the app's recordings.
+  Future<void> _sound(String name) async {
+    if (!RegExp(r'^[a-z0-9-]+$').hasMatch(name)) return;
+    try {
+      final mp3 = await rootBundle.load('assets/sounds/$name.mp3');
+      final text = base64Encode(Uint8List.sublistView(mp3));
+      if (mounted) await _run('window.b4lSound("$name","$text");1');
+    } on FlutterError catch (error) {
+      debugPrint('Games: $error');
+    }
   }
 
   void _start() {
@@ -142,13 +178,16 @@ class _GamesPageState extends State<GamesPage> {
         widget.settings.games = state;
       case ('open', {'book': final int book, 'chapter': final int chapter}):
         final verse = (value as Map)['verse'];
-        Navigator.of(context)
-            .pop(Passage(book, chapter, verse is int ? verse : null));
+        Navigator.of(
+          context,
+        ).pop(Passage(book, chapter, verse is int ? verse : null));
       case ('close', _):
         Navigator.of(context).pop();
       case ('say', {'text': final String text, 'lang': final String lang}):
         final rate = (value as Map)['rate'];
         unawaited(_say(text, lang, rate is num ? rate.toDouble() : 1));
+      case ('sound', final String name):
+        unawaited(_sound(name));
       case ('hush', _):
         unawaited(MomentHooks.speech?.stop());
       case ('share', final String text):
@@ -169,11 +208,7 @@ class _GamesPageState extends State<GamesPage> {
       await MomentHooks.speech?.speak(
         text,
         speed: rate,
-        language: switch (lang) {
-          'he' => 'he-IL',
-          'el' => 'el-GR',
-          _ => null,
-        },
+        language: lang.startsWith('en') ? null : lang,
       );
     } on PlatformException catch (error) {
       debugPrint('Games: $error');

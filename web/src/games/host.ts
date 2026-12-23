@@ -9,7 +9,8 @@ export interface Host {
   t(text: string, vars?: Record<string, string | number>): string;
   /** An engraving's address. */
   art(n: number, large: boolean): string;
-  sound(name: string): string;
+  /** One of the app's recordings (assets/sounds), as its mp3. */
+  sound(name: string): Promise<ArrayBuffer>;
   /** What was saved, as text; null at first. */
   state: string | null;
   save(state: string): void;

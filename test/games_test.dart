@@ -16,6 +16,10 @@ class _Window implements GamesWindow {
   final void Function(String message) heard;
   final ran = <String>[];
   var inside = true;
+  var closed = false;
+
+  @override
+  Future<void> close() async => closed = true;
 
   void tell(String what, [Object? value]) =>
       heard(jsonEncode({'what': what, 'value': value}));
@@ -79,9 +83,18 @@ void main() {
     await tester.pumpAndSettle();
     expect(find.byType(GamesPage), findsOneWidget);
 
+    window.tell('sound', 'stone');
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 200)),
+    );
+    expect(window.ran.last, startsWith('window.b4lSound("stone","'));
+
     window.tell('open', {'book': 1, 'chapter': 6, 'verse': 14});
     await tester.pumpAndSettle();
     expect(find.byType(GamesPage), findsNothing);
+    // Nothing goes on sounding behind the reader.
+    expect(window.ran.last, startsWith('window.b4lEnd()'));
+    expect(window.closed, isTrue);
     expect((picked?.book, picked?.chapter, picked?.verse), (1, 6, 14));
   });
 }

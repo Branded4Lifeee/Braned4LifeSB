@@ -2,6 +2,7 @@
 // shown by lib/games/games_page.dart, which answers through `B4L`.
 import { mountGames, type Mounted } from './hub';
 import type { Host } from './host';
+import { silence, still } from './sound';
 import lists from 'virtual:game-words';
 
 declare global {
@@ -10,11 +11,16 @@ declare global {
     b4lStart(from: { lang: string; state: string | null; read: Record<string, number>; prayed: boolean; learned: boolean; calm: boolean; key: string | null }): void;
     b4lBack(): boolean;
     b4lSaid(): void;
+    b4lSound(name: string, mp3: string): void;
+    b4lStill(on: boolean): void;
+    b4lEnd(): void;
   }
 }
 const tell = (what: string, value: unknown = null) => window.B4L?.postMessage(JSON.stringify({ what, value }));
 let games: Mounted | null = null;
 let said: (() => void) | null = null;
+/** Recordings asked of the app: a page in a file may not read other files. */
+const waiting = new Map<string, (mp3: ArrayBuffer) => void>();
 
 window.b4lStart = (from) => {
   if (games) return;
@@ -27,7 +33,10 @@ window.b4lStart = (from) => {
     },
     // Only the pictures and sounds the app carries.
     art: (n, large) => `../art/${large && HERO.has(n) ? 'hero' : 'thumb'}/${String(n).padStart(3, '0')}.webp`,
-    sound: (name) => `../sounds/${name}.mp3`,
+    sound: (name) => new Promise((give) => {
+      waiting.set(name, give);
+      tell('sound', name);
+    }),
     save: (state) => tell('save', state),
     open: (place) => tell('open', place),
     close: () => tell('close'),
@@ -49,5 +58,11 @@ window.b4lSaid = () => {
   said?.();
   said = null;
 };
+window.b4lSound = (name, mp3) => {
+  waiting.get(name)?.(Uint8Array.from(atob(mp3), (x) => x.charCodeAt(0)).buffer);
+  waiting.delete(name);
+};
+window.b4lStill = still;
+window.b4lEnd = silence;
 const HERO = new Set([6, 15, 31, 36, 38, 44, 46, 52, 57, 58, 59, 61, 63, 64, 68, 69, 75, 78, 82, 84, 88, 91, 92, 93]);
 tell('ready');

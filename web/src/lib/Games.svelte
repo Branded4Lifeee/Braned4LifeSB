@@ -31,7 +31,7 @@
         {
           t,
           art: (n, large) => at(`data/art/${large ? 'hero' : 'thumb'}/${String(n).padStart(3, '0')}.webp`),
-          sound: (name) => at(`sounds/${name}.mp3`),
+          sound: (name) => fetch(at(`sounds/${name}.mp3`)).then((r) => (r.ok ? r.arrayBuffer() : Promise.reject(new Error(name)))),
           state: state ?? null,
           save: (s) => void setValue('games', s).catch(() => {}),
           read: Object.fromEntries(read),

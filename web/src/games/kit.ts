@@ -3,7 +3,7 @@
 import { host, t } from './host';
 import { HEROES, named, placeOf, type Mc } from './bank';
 import { reward, save, state } from './state';
-import { bed, sfx } from './sound';
+import { bed, muted, sfx } from './sound';
 
 type Kid = Node | string | number | null | undefined | false;
 type Props = Record<string, unknown> & { class?: string };
@@ -140,7 +140,8 @@ export class Arena {
       state.muted = !state.muted;
       save();
       mute.setAttribute('aria-pressed', String(!state.muted));
-      bed(state.muted ? null : (game.sound ?? 'fire'));
+      muted(state.muted);
+      if (!state.muted) bed(game.sound ?? null);
     } }, svg('M4 9v6h4l5 4V5L8 9z M16 9a4 4 0 0 1 0 6'));
     this.root.append(this.back, this.fx.canvas, h('header', { class: 'bar' }, h('button', { class: 'round', 'aria-label': t('Close'), onclick: () => leave() }, svg('M6 6l12 12M18 6L6 18')), this.hud, mute), this.body);
     mount.append(this.root);

@@ -7,7 +7,7 @@ import { SMALL } from './g/small';
 import { REWARDS } from './g/rewards';
 import { WORDS } from './g/words';
 import { ARMOR, levelOf, lightFor, loadState, sealed, state, stores, worn } from './state';
-import { bed, sfx, still } from './sound';
+import { bed, sfx, silence, still } from './sound';
 
 const BIG: Game[] = [
   { key: 'quest', title: msg('Bible quest'), under: msg('Drive the shadow off all 66 books'), how: '', straight: true, icon: 'M5 20c0-6 14-4 14-9S9 9 9 5 M9 5a1.500 1.500 0 1 0 0-.1 M5 20a1.500 1.500 0 1 0 0 .1', art: 6, sound: 'wind', play: (a) => void import('./g/quest').then((m) => !a.gone && m.quest(a)) },
@@ -80,7 +80,8 @@ export function mountGames(into: HTMLElement, from: Host, first: string | null):
     );
     root.append(hallEl);
     hallEl.focus({ preventScroll: true });
-    bed('fire', 0.22);
+    // The hall itself is quiet.
+    bed(null);
   };
   const show = (key: string | null) => {
     const g = all.find((x) => x.key === key);
@@ -104,7 +105,7 @@ export function mountGames(into: HTMLElement, from: Host, first: string | null):
     show,
     destroy() {
       arena?.end();
-      bed(null);
+      silence();
       document.removeEventListener('visibilitychange', seen);
       root.remove();
       style.remove();

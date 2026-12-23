@@ -5,7 +5,7 @@ import { host, msg, t } from '../host';
 import { askMc, draggable, flyIn, goRead, h, inside, pill, pop, shake, sheet, wait, type Arena, type Game } from '../kit';
 import { between, LETTERS } from '../letters';
 import { save, state } from '../state';
-import { sfx } from '../sound';
+import { sfx, speak } from '../sound';
 
 const HE = "'Noto Serif Hebrew', NotoSerifHebrew, serif";
 
@@ -37,7 +37,7 @@ async function build(a: Arena) {
         slots[at].replaceChildren(el);
         slots[at].classList.add('full');
         a.good(el, 3);
-        void host.say(tiles[at][0], lang === 'he' ? 'he-IL' : 'el-GR', 0.8);
+        void speak(tiles[at][0], lang === 'he' ? 'he-IL' : 'el-GR', 0.8);
         if (tiles[at][2] !== '·') eng.append(h('span', { class: 'w in' }, `${tiles[at][2]} `));
         at++;
         slots[at]?.classList.add('now');
@@ -45,7 +45,7 @@ async function build(a: Arena) {
           if (slips < 3) right++;
           state.best.buildStep = Math.max(state.best.buildStep ?? 0, BANK.build.findIndex((b) => b[0] === ref) + 1);
           a.fx.at(line, 60);
-          void wait(700).then(() => host.say(tiles.map((x) => x[0]).join(' '), lang === 'he' ? 'he-IL' : 'el-GR', 0.7));
+          void wait(700).then(() => speak(tiles.map((x) => x[0]).join(' '), lang === 'he' ? 'he-IL' : 'el-GR', 0.7));
           page.append(h('blockquote', {}, text), h('div', { class: 'pills' }, goRead(ref), pill(t('Next'), () => next(), true)));
           hint.remove();
           page.lastElementChild!.scrollIntoView({ block: 'end', behavior: host.calm ? 'auto' : 'smooth' });
@@ -97,7 +97,7 @@ function letters(a: Arena) {
     name.textContent = `${LETTERS[i].name} (${LETTERS[i].say})`;
     picture.textContent = LETTERS[i].picture;
     sfx.stone();
-    void host.say(LETTERS[i].char, 'he-IL', 0.8);
+    void speak(LETTERS[i].char, 'he-IL', 0.8);
   };
   year.addEventListener('input', () => {
     const was = years;
@@ -202,7 +202,7 @@ function course(a: Arena) {
     const all = words.map((w) => w[0]).join(' ');
     a.scene(h('div', { class: 'ask center' }, h('p', { class: 'gold' }, t('Day {n}', { n: i + 1 })), h('p', { class: `giant he ${words.length > 2 ? 'long' : ''}`, dir: 'rtl', lang: 'he' }, all), h('p', {}, t(d.about)), h('div', { class: 'said' })));
     flyIn([a.body.querySelector('.giant')!], 'scale(0.5)');
-    const hear = () => void host.say(all, 'he-IL', 0.6);
+    const hear = () => void speak(all, 'he-IL', 0.6);
     hear();
     await beats(a, d.beats, hear);
     if (a.gone) return;
@@ -332,7 +332,7 @@ function sayings(a: Arena) {
   const learn = async (s: (typeof BANK.sayings)[number]) => {
     a.scene(h('div', { class: 'ask center' }, h('p', { class: `giant he ${s[1].length > 9 ? 'long' : ''}`, dir: 'rtl', lang: 'arc' }, s[1]), h('h2', {}, s[0]), h('p', {}, `“${s[3]}”`), h('div', { class: 'said' }), h('p', { class: 'soft' }, s[5]), goRead(s[4])));
     // A phone has a Hebrew voice at best, the nearest there is.
-    const hear = () => void host.say(s[1], 'he-IL', 0.6);
+    const hear = () => void speak(s[1], 'he-IL', 0.6);
     hear();
     await beats(a, s[2].split(' '), hear);
     if (a.gone) return;
@@ -489,10 +489,10 @@ function scribe(a: Arena) {
 }
 
 export const WORDS: Game[] = [
-  { key: 'build', title: msg('Build a verse'), under: msg('Hebrew and Greek, stone by stone'), how: msg('Drag the word stones into the line in the right order, or tap them. Under each one is how it sounds and what it means.'), icon: 'M3 19h18v-5H3z M5 14V9h7v5 M12 14V9h7v5 M8 9V4h8v5', art: 38, sound: 'birds', play: (a) => void build(a) },
-  { key: 'letters', title: msg('Letter pictures'), under: msg('Watch an ox’s head become a letter'), how: '', straight: true, icon: 'M7 8l5 11 5-11z M7 8L4 4 M17 8l3-4', art: 46, sound: 'wind', play: letters },
-  { key: 'course', title: msg('Read your first verse'), under: msg('Seven days to Genesis 1:1 in Hebrew'), how: '', straight: true, icon: 'M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z M9 8h6 M9 12h6 M9 16h3', art: 61, sound: 'heaven', play: course },
-  { key: 'torn', title: msg('Damaged scroll'), under: msg('Brush off the sand, fill the holes'), how: msg('Brush the sand away with your finger. Words have been torn out: drag in the pieces that belong, and leave the others.'), icon: 'M5 4h14v7l-3 2 3 2v5H5v-6l3-2-3-2z', art: 46, sound: 'wind', play: (a) => void torn(a) },
-  { key: 'jesus', title: msg('Say it like Jesus'), under: msg('His own Aramaic words, beat by beat'), how: '', straight: true, icon: 'M4 9v6h3l5 4V5L7 9z M16 9a4 4 0 0 1 0 6 M18.500 6.500a8 8 0 0 1 0 11', art: 72, sound: 'lapping', play: sayings },
-  { key: 'scribe', title: msg('Scribe’s desk'), under: msg('Dip the pen and copy a line by hand'), how: msg('Dip your reed pen and write over the faint letters without straying. Then count them, as the scribes did, and find your pupil’s mistake.'), icon: 'M20 4C12 5 7 10 6 18l-2 3 M6 18c6 0 11-4 14-14', art: 46, sound: 'fire', play: scribe },
+  { key: 'build', title: msg('Build a verse'), under: msg('Hebrew and Greek, stone by stone'), how: msg('Drag the word stones into the line in the right order, or tap them. Under each one is how it sounds and what it means.'), icon: 'M3 19h18v-5H3z M5 14V9h7v5 M12 14V9h7v5 M8 9V4h8v5', art: 38, play: (a) => void build(a) },
+  { key: 'letters', title: msg('Letter pictures'), under: msg('Watch an ox’s head become a letter'), how: '', straight: true, icon: 'M7 8l5 11 5-11z M7 8L4 4 M17 8l3-4', art: 46, play: letters },
+  { key: 'course', title: msg('Read your first verse'), under: msg('Seven days to Genesis 1:1 in Hebrew'), how: '', straight: true, icon: 'M5 4h12a2 2 0 0 1 2 2v14H7a2 2 0 0 1-2-2z M9 8h6 M9 12h6 M9 16h3', art: 61, play: course },
+  { key: 'torn', title: msg('Damaged scroll'), under: msg('Brush off the sand, fill the holes'), how: msg('Brush the sand away with your finger. Words have been torn out: drag in the pieces that belong, and leave the others.'), icon: 'M5 4h14v7l-3 2 3 2v5H5v-6l3-2-3-2z', art: 46, play: (a) => void torn(a) },
+  { key: 'jesus', title: msg('Say it like Jesus'), under: msg('His own Aramaic words, beat by beat'), how: '', straight: true, icon: 'M4 9v6h3l5 4V5L7 9z M16 9a4 4 0 0 1 0 6 M18.500 6.500a8 8 0 0 1 0 11', art: 72, play: sayings },
+  { key: 'scribe', title: msg('Scribe’s desk'), under: msg('Dip the pen and copy a line by hand'), how: msg('Dip your reed pen and write over the faint letters without straying. Then count them, as the scribes did, and find your pupil’s mistake.'), icon: 'M20 4C12 5 7 10 6 18l-2 3 M6 18c6 0 11-4 14-14', art: 46, play: scribe },
 ];
