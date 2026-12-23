@@ -183,6 +183,8 @@ jobs:
           if [ -f "$RUNNER_TEMP/secrets.json" ]; then vars+=(--secrets-file "$RUNNER_TEMP/secrets.json"); fi
           if [ "$BRANCH" = "main" ] || ! npx wrangler deployments list >/dev/null 2>&1; then
             # main, or the very first publish (a preview needs the site to exist).
+            # A publish that is refused must fail here, not pass unseen.
+            set -o pipefail
             npx wrangler deploy "${vars[@]}" | tee publish.log
           else
             alias=$(echo "$BRANCH" | tr -c 'a-zA-Z0-9\n' '-' | tr 'A-Z' 'a-z' | cut -c1-40 | sed 's/-*$//')
