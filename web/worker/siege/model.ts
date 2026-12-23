@@ -79,6 +79,70 @@ export function readTurn(out: unknown): Turn {
   return { text: typeof o.response === 'string' ? o.response : '', calls, tokensIn, tokensOut };
 }
 
+/**
+ * Reads an answer sent as it is written (server-sent events, either shape),
+ * giving each new piece of text to `heard`, and returns the whole turn. Words
+ * that come after a tool call has started are kept but not passed on.
+ */
+export async function readStream(body: ReadableStream<Uint8Array>, heard: (piece: string) => void): Promise<Turn> {
+  const reader = body.getReader();
+  const dec = new TextDecoder();
+  const calls = new Map<number, { id: string; name: string; args: string }>();
+  let text = '';
+  let rest = '';
+  let usage: Record<string, any> = {};
+  const line = (raw: string) => {
+    if (!raw.startsWith('data:')) return;
+    const data = raw.slice(5).trim();
+    if (!data || data === '[DONE]') return;
+    let o: Record<string, any>;
+    try {
+      o = JSON.parse(data);
+    } catch {
+      return;
+    }
+    if (o.error || o.errors?.length) throw new Error(JSON.stringify(o.error ?? o.errors));
+    if (o.usage) usage = o.usage;
+    const d = o.choices?.[0]?.delta ?? {};
+    const piece = typeof d.content === 'string' ? d.content : typeof o.response === 'string' ? o.response : '';
+    for (const c of d.tool_calls ?? []) {
+      const i = Number(c.index ?? calls.size);
+      const kept = calls.get(i) ?? { id: '', name: '', args: '' };
+      if (c.id) kept.id = String(c.id);
+      if (c.function?.name) kept.name = String(c.function.name);
+      if (c.function?.arguments) kept.args += typeof c.function.arguments === 'string' ? c.function.arguments : JSON.stringify(c.function.arguments);
+      calls.set(i, kept);
+    }
+    if (piece) {
+      text += piece;
+      if (!calls.size) heard(piece);
+    }
+  };
+  for (;;) {
+    const { done, value } = await reader.read();
+    rest += done ? dec.decode() : dec.decode(value, { stream: true });
+    const lines = rest.split(/\r?\n/);
+    rest = done ? '' : lines.pop()!;
+    lines.forEach(line);
+    if (done) break;
+  }
+  return {
+    text,
+    calls: [...calls].map(([i, c]) => ({ id: c.id || `call_${i}`, name: c.name, input: parseArgs(c.args) })),
+    tokensIn: Number(usage.prompt_tokens ?? 0),
+    // Without a count, about four letters to a token.
+    tokensOut: Number(usage.completion_tokens ?? Math.ceil(text.length / 4)),
+  };
+}
+
+/**
+ * The models reason silently before they answer unless told not to, which took
+ * most of a minute for a simple question. `think` leaves that on, for sermon
+ * plans and "go deeper".
+ */
+export const quickly = (model: string): Record<string, unknown> =>
+  /gpt-oss/.test(model) ? { reasoning_effort: 'low' } : /gemma-4|qwen3/.test(model) ? { chat_template_kwargs: { enable_thinking: false } } : {};
+
 /** status: the line to show; looked: a lookup's answer, kept to check the verses quoted; thread: a lookup starts or ends. */
 export type LoopEvents = ThreadEvents;
 
@@ -86,6 +150,8 @@ export interface LoopResult {
   text: string;
   neurons: number;
   rounds: number;
+  /** Tokens written, all rounds together. */
+  wrote: number;
 }
 
 /**
@@ -101,32 +167,53 @@ export async function runLoop(o: {
   rounds: number;
   maxTokens: number;
   events: LoopEvents;
+  /** Reason at length before answering: better for long work, much slower. */
+  think?: boolean;
+  /** Given each piece of the answer as it is written. */
+  heard?: (piece: string) => void;
 }): Promise<LoopResult> {
   const messages = [...o.messages];
   const functions = specsFor(o.tools).map((t) => ({ type: 'function', function: { name: t.name, description: t.description, parameters: t.input_schema } }));
   let used = 0;
+  let wrote = 0;
+  let quick = o.think ? {} : quickly(o.model);
   for (let round = 1; ; round++) {
     const last = round > o.rounds;
     o.events.status(phase(last));
     let out: unknown;
     try {
-      out = await o.ai.run(o.model, {
-        messages,
-        ...(last ? {} : { tools: functions }),
-        max_tokens: o.maxTokens,
-      });
+      const ask = () =>
+        o.ai.run(o.model, {
+          messages,
+          ...(last ? {} : { tools: functions }),
+          max_tokens: o.maxTokens,
+          ...quick,
+          ...(o.heard ? { stream: true, stream_options: { include_usage: true } } : {}),
+        });
+      try {
+        out = await ask();
+      } catch (e) {
+        // A model that does not take the setting is asked without it.
+        if (!Object.keys(quick).length || !/5006|chat_template|reasoning_effort|additional propert/i.test(String((e as Error)?.message ?? e))) throw e;
+        console.error('siege quick setting refused', o.model, String((e as Error)?.message ?? e).slice(0, 200));
+        quick = {};
+        out = await ask();
+      }
+      if (out instanceof ReadableStream) out = await readStream(out, o.heard ?? (() => {}));
+      else out = readTurn(out);
     } catch (e) {
       const text = String((e as Error)?.message ?? e);
       // 3036: the account's daily free allocation is used up; 5035/403: the plan does not allow the model.
       if (/3036|allocation|neurons|capacity|429|5035|403/i.test(text)) throw new Resting(text);
       throw e;
     }
-    const turn = readTurn(out);
+    const turn = out as Turn;
+    wrote += turn.tokensOut;
     used += neurons(o.model, turn.tokensIn, turn.tokensOut);
     const calls = turn.calls.filter((c) => c.name);
     if (!calls.length || last) {
-      if (turn.text.trim()) return { text: turn.text, neurons: used, rounds: round };
-      if (last) return { text: '', neurons: used, rounds: round };
+      if (turn.text.trim()) return { text: turn.text, neurons: used, rounds: round, wrote };
+      if (last) return { text: '', neurons: used, rounds: round, wrote };
     }
     messages.push({
       role: 'assistant',

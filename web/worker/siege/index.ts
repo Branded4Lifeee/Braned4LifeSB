@@ -274,7 +274,28 @@ export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits
     // follow-up such as "go deeper" studies the passages already talked about.
     const research = researchNote(await runThreads(plan(question, body.from, list, deeper, body.messages.slice(0, -1).map((m) => m.content).join('\n')), tools, list, events));
     if (research) messages.splice(messages.length - 1, 0, { role: 'system', content: research });
-    let result: { text: string; neurons: number } = { text: '', neurons: 0 };
+    // Each paragraph is checked and sent as soon as it is written; `done` then
+    // carries the whole answer, checked again as one.
+    let written = '';
+    let shown = false;
+    let sending: Promise<unknown> = Promise.resolve();
+    const heard = (piece: string) => {
+      written += piece;
+      const end = written.lastIndexOf('\n\n');
+      if (end < 0) return;
+      const ready = written.slice(0, end);
+      written = written.slice(end + 2);
+      if (!ready.trim() || /(^|\n)\W*NEXT\s*:/i.test(ready)) return;
+      sending = sending
+        .then(async () => {
+          const { text } = check(ready, list, seen, await lastVerses(ready, list, bible), words);
+          if (!text) return;
+          shown = true;
+          await send('delta', { text: `${text}\n\n` });
+        })
+        .catch(() => {});
+    };
+    let result: { text: string; neurons: number; rounds?: number; wrote?: number } = { text: '', neurons: 0 };
     let failed: unknown = null;
     for (const model of models) {
       try {
@@ -284,11 +305,13 @@ export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits
           messages,
           tools,
           books: list,
-          rounds: deeper ? 8 : 5,
+          rounds: deeper ? 8 : 3,
           maxTokens: deeper ? 5000 : 3000,
           events,
+          think: deeper,
+          heard,
         });
-        result = { text: r.text, neurons: result.neurons + r.neurons };
+        result = { ...r, neurons: result.neurons + r.neurons };
         if (r.text.trim()) break;
       } catch (e) {
         if (e instanceof Resting) throw e;
@@ -302,11 +325,12 @@ export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits
       await send('error', { code: 'empty' });
       return;
     }
-    await send('status', { text: 'Checking every verse…', values: {} });
+    await sending;
+    if (!shown) await send('status', { text: 'Checking every verse…', values: {} });
     const { text: answer, next } = splitNext(result.text);
     const checked = check(answer, list, seen, await lastVerses(answer, list, bible), words);
-    // The answer goes out in pieces, so it appears as it is read.
-    for (const piece of checked.text.match(/[\s\S]{1,160}(?:\s|$)/g) ?? [checked.text]) await send('delta', { text: piece });
+    // An answer that came all at once goes out in pieces, so it appears as it is read.
+    if (!shown) for (const piece of checked.text.match(/[\s\S]{1,160}(?:\s|$)/g) ?? [checked.text]) await send('delta', { text: piece });
     await send('done', {
       text: checked.text,
       refs: checked.refs,
@@ -314,6 +338,7 @@ export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits
       left: await allowance(db, who, !!u, now, full),
       proposals,
       next,
+      took: { ms: Date.now() - now, rounds: result.rounds, wrote: result.wrote },
     });
     if (checked.dropped || checked.swapped || checked.removed)
       console.log('siege check', { dropped: checked.dropped, swapped: checked.swapped, removed: checked.removed, models });
@@ -421,6 +446,7 @@ export async function runSermon(env: SiegeEnv, job: SermonJob, send: Send, ctx?:
           rounds: 8,
           maxTokens: 4000,
           events,
+          think: true,
         });
         ctx?.waitUntil(addSiteUse(db, r.neurons, now));
         text = r.text;
@@ -480,7 +506,7 @@ async function buildPath(request: Request, env: SiegeEnv, ctx: Waits | undefined
     const everyday = env.SIEGE_MODEL ?? '@cf/google/gemma-4-26b-a4b-it';
     for (const model of [...new Set((unlocked ? [env.SIEGE_MODEL_DEEP, everyday] : [everyday]).filter((m): m is string => !!m))]) {
       try {
-        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'user', content: note }], tools, books: list, rounds: 5, maxTokens: 3000, events });
+        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'user', content: note }], tools, books: list, rounds: 2, maxTokens: 3000, events });
         ctx?.waitUntil(addSiteUse(db, r.neurons, now));
         const built = parsePath(check(r.text, list, seen, await lastVerses(r.text, list, bible), words).text, list);
         if (built.steps.length >= 2) {
@@ -585,10 +611,10 @@ async function makeInStudio(request: Request, path: string, env: SiegeEnv, ctx: 
     const unlocked = tier !== 'free';
     for (const model of [...new Set((unlocked ? [env.SIEGE_MODEL_DEEP, everyday] : [everyday]).filter((m): m is string => !!m))]) {
       try {
-        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'user', content: note }], tools, books: list, rounds: 5, maxTokens: what.most, events });
+        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'user', content: note }], tools, books: list, rounds: what.deep ? 1 : 0, maxTokens: what.most, events });
         ctx?.waitUntil(addSiteUse(db, r.neurons, now));
         const made = what.read(check(r.text, list, seen, await lastVerses(r.text, list, bible), known).text);
-        if (made) return Response.json({ ...made, credits: [...credits], left: await allowance(db, who, !!u, now, full) }, noStore);
+        if (made) return Response.json({ ...made, took: { ms: Date.now() - now, rounds: r.rounds, wrote: r.wrote }, credits: [...credits], left: await allowance(db, who, !!u, now, full) }, noStore);
       } catch (e) {
         if (e instanceof Resting) throw e;
         console.error('siege studio', path, model, String((e as Error)?.message ?? e).slice(0, 300));
@@ -642,7 +668,7 @@ async function devotional(request: Request, env: SiegeEnv, ctx: Waits | undefine
     const ask = research ? `${note}\n\n${research}` : note;
     for (const model of [env.SIEGE_MODEL_DEEP, env.SIEGE_MODEL].filter((m): m is string => !!m)) {
       try {
-        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'user', content: ask }], tools, books: list, rounds: 5, maxTokens: 2500, events });
+        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'user', content: ask }], tools, books: list, rounds: 5, maxTokens: 2500, events, think: true });
         ctx?.waitUntil(addSiteUse(db, r.neurons, now));
         text = splitNext(r.text).text;
         if (text.trim()) break;

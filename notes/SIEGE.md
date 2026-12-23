@@ -126,3 +126,7 @@ Server: `web/worker/siege/studio.ts` (what is asked for, and how the answer is r
 - **Courses** (`POST /course`, `/lesson`, `/exam`): 5 to 21 days. Each day's lesson is written when it is opened, with three questions. A question answered wrong comes back the next day, any other after a week (a first part of B10). Kept on the device (`siegeCourses`), not synced yet.
 - Each trial, course plan, lesson, test and score counts as one of the day's questions. Everyone can use all three; supporters get the heavy model, as with questions. The owner has not decided on another split.
 - Only tried with stand-in answers so far: try each once with the real models after the first deploy and tune the wording in `studio.ts`.
+
+## Speed (owner, 2026-12-23: "siege is slow really all around")
+
+A simple question took 48 seconds on the live site and a trial over 100, because the models reason silently before they answer. `quickly()` in `model.ts` turns that off (asked again without the setting if a model refuses it); "Go deeper", sermon plans and the devotional keep it (`think`). Ordinary answers use at most three rounds of lookups, a study path two, a trial or test one, a lesson, course plan or score none, since the likely lookups are already done first. Answers are streamed: each paragraph goes through `check` and out as a `delta` once written, and `done` still carries the whole checked answer. `took` in `done` and in the studio's answers has the milliseconds, rounds and tokens written, for timing the live site.
