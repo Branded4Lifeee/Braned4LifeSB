@@ -145,7 +145,7 @@
   {#if crisis}<UrgentHelp {country} />{/if}
   <button class="face" style:--level={now === 'listening' ? level : 0} onclick={tap} aria-label={now === 'listening' ? t('Finish my question') : now === 'speaking' ? t('Stop Siege speaking') : title} disabled={now === 'waking' || now === 'hearing' || now === 'thinking'}>
     <span class="ring" aria-hidden="true"></span>
-    <Brain {stage} size="large" />
+    <Brain {stage} fired={siege.fired} size="large" />
   </button>
   <h3 aria-live={now === 'waking' ? 'off' : 'polite'}>{title}</h3>
   <div class="words">

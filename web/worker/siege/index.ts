@@ -19,8 +19,9 @@
 import { splitNext } from './next';
 import { readPathBody, pathNote, parsePath } from './path';
 import { devotionalNote, passageFor, splitTitle, type Devotional } from './devotional';
-import { books, type Book, type Db } from './tools';
-import { plan, researchNote, runThreads } from './threads';
+import { books, ToolError, type Book, type Db } from './tools';
+import { plan, researchNote, runThreads, swarm, working } from './threads';
+import { differsOn, think, THINKERS, understand, type Area } from './mind';
 import { runLoop, Resting, type AiBinding, type Message } from './model';
 import { check, lastVerses } from './check';
 import { systemPrompt, requestNote, sermonNote, groupNote, AUDIENCES, type Settings, type SermonAsk, type Audience } from './prompt';
@@ -30,7 +31,7 @@ import { currentSession, type D1Database } from '../account';
 import { hear, voiceFile } from './hear';
 import * as studio from './studio';
 import { inDangerText } from './danger';
-import { adminRoutes, tierOf, type AccessEnv } from './access';
+import { adminRoutes, isAdmin, tierOf, type AccessEnv } from './access';
 import { memoryRoutes, propose, memoriesFor, recentTitles, REMEMBER_SPEC, type MemoryFiles } from './memory';
 
 export interface SiegeEnv extends PaidEnv, AccessEnv {
@@ -213,15 +214,15 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
   if (left.asks <= 0) return Response.json({ error: 'limit', signedIn: !!u, left }, { status: 429 });
   if (!siteOpen(await siteUsed(db, now), !!u, full)) return Response.json({ error: 'resting', left }, { status: 429 });
 
-  return start(env, request, { kind: 'ask', body, u, unlocked, full, who, now, country: ((request as { cf?: { country?: string } }).cf?.country) ?? null }, ctx);
+  return start(env, request, { kind: 'ask', body, u, unlocked, full, owner: full && (await isAdmin(db, env, u)), who, now, country: ((request as { cf?: { country?: string } }).cf?.country) ?? null }, ctx);
 }
 
 /** A question, ready to run here or in a SiegeJob (job.ts): only plain data, so it can be stored. */
-export interface AskJob { kind: 'ask'; body: AskBody; u: string | null; unlocked: boolean; full?: boolean; who: string; now: number; country: string | null }
+export interface AskJob { kind: 'ask'; body: AskBody; u: string | null; unlocked: boolean; full?: boolean; /** One of the owner's own accounts: the five thinkers work only for these. */ owner?: boolean; who: string; now: number; country: string | null }
 
 /** Answers a question, telling `send` each event. */
 export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits): Promise<void> {
-  const { body, u, unlocked, full, who, now, country } = job;
+  const { body, u, unlocked, full, owner, who, now, country } = job;
   const db = env.DB!;
   const question = body.messages[body.messages.length - 1].content;
   const bible = env.BIBLE as unknown as Db;
@@ -238,9 +239,22 @@ export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits
       { role: 'system', content: systemPrompt(list) },
       ...body.messages.map((m) => ({ role: m.role, content: m.content }) as Message),
     ];
+    const seen = new Map<string, string>();
+    const credits = new Set<string>();
+    const words = new Set<string>();
+    await count(db, who, 'asks', now);
+    const events = {
+      status: (line: { text: string; values: Record<string, string> }) => void send('status', line),
+      thread: (id: string, state: 'start' | 'end', line: { text: string; values: Record<string, string> }, mind: { from?: string[]; areas?: Area[] } = {}) => void send('thread', { id, state, ...line, ...(mind.from?.length ? { from: mind.from } : {}), ...(mind.areas ? { areas: mind.areas } : {}) }),
+      looked: (_name: string, r: unknown) => collect(r, seen, credits, words),
+    };
+    // What is really asked, and how the person feels, from the question itself.
+    const heardAs = await working(events, ['ask', 'feel'], [], () => understand(question));
+    const differs = differsOn(question) ? await working(events, ['differ'], [heardAs.id], () => differsOn(question)) : null;
     // Memory: signed in, with memory on, and never while someone may be in danger.
     const remembering = !!u && body.settings!.memory !== false && !inDanger(question);
-    const memories = remembering ? await memoriesFor(db, u!, now) : [];
+    const recalled = remembering ? await working(events, ['remember'], [heardAs.id], () => memoriesFor(db, u!, now)) : null;
+    const memories = recalled?.result ?? [];
     const recent = remembering ? await recentTitles(db, u!) : [];
     const proposals: { id: string; text: string }[] = [];
     const extra = remembering
@@ -259,21 +273,33 @@ export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits
       : undefined;
     // The note for this request goes just before the newest question.
     const note = requestNote({ lang: body.lang!, settings: body.settings!, from: body.from, deeper, today: new Date(now).toISOString().slice(0, 10), memories, recent, canRemember: remembering });
-    messages.splice(messages.length - 1, 0, { role: 'system', content: note });
-    const seen = new Map<string, string>();
-    const credits = new Set<string>();
-    const words = new Set<string>();
-    await count(db, who, 'asks', now);
-    const events = {
-      status: (line: { text: string; values: Record<string, string> }) => void send('status', line),
-      thread: (id: string, state: 'start' | 'end', line: { text: string; values: Record<string, string> }) => void send('thread', { id, state, ...line }),
-      looked: (_name: string, r: unknown) => collect(r, seen, credits, words),
-    };
-    const tools = { db: bible, country, extra };
-    // The lookups the question plainly needs run side by side first. A
-    // follow-up such as "go deeper" studies the passages already talked about.
-    const research = researchNote(await runThreads(plan(question, body.from, list, deeper, body.messages.slice(0, -1).map((m) => m.content).join('\n')), tools, list, events));
+    const sense = [
+      heardAs.result.asks,
+      heardAs.result.feels ? `They sound ${heardAs.result.feels}: let that shape your first words, without naming a feeling they did not name.` : null,
+      differs?.result ? `Faithful Christians differ on ${differs.result}: say what they share, then give the main views fairly.` : null,
+    ].filter(Boolean);
+    messages.splice(messages.length - 1, 0, { role: 'system', content: [note, ...sense].join(' ') });
+    const tools = { db: sparing(bible, deeper ? 90 : 38), country, extra };
+    let thinkers = 0;
+    // The swarm looks into the question from every area first. A follow-up
+    // such as "go deeper" studies the passages already talked about.
+    const before = body.messages.slice(0, -1).map((m) => m.content).join('\n');
+    const found = await swarm(question, body.from, tools, list, events, deeper, before, [heardAs.id]);
+    const research = researchNote(found);
     if (research) messages.splice(messages.length - 1, 0, { role: 'system', content: research });
+    // The five thinkers, for the owner's own accounts only, all at once on the same research.
+    if (owner && found.length && !inDanger(question)) {
+      const ids = THINKERS.map((_, i) => `th${i}`);
+      const line = { text: 'Thinking…', values: {} };
+      const minds = await think({
+        ai: env.AI!, model: everyday, question, before, research, tools: { db: bible, country }, books: list,
+        started: (i) => events.thread(ids[i], 'start', line, { from: found.slice(-1).map((d) => d.id), areas: [THINKERS[i].area, ...THINKERS[i].with] }),
+        ended: (i) => events.thread(ids[i], 'end', line),
+      });
+      ctx?.waitUntil(addSiteUse(db, minds.neurons, now));
+      if (minds.note) messages.splice(messages.length - 1, 0, { role: 'system', content: minds.note });
+      thinkers = minds.heard;
+    }
     // Each paragraph is checked and sent as soon as it is written; `done` then
     // carries the whole answer, checked again as one.
     let written = '';
@@ -338,7 +364,7 @@ export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits
       left: await allowance(db, who, !!u, now, full),
       proposals,
       next,
-      took: { ms: Date.now() - now, rounds: result.rounds, wrote: result.wrote },
+      took: { ms: Date.now() - now, rounds: result.rounds, wrote: result.wrote, lookups: found.length, thinkers },
     });
     if (checked.dropped || checked.swapped || checked.removed)
       console.log('siege check', { dropped: checked.dropped, swapped: checked.swapped, removed: checked.removed, models });
@@ -408,7 +434,7 @@ export async function runSermon(env: SiegeEnv, job: SermonJob, send: Send, ctx?:
   const words = new Set<string>();
   const events = {
     status: (line: { text: string; values: Record<string, string> }) => void send('status', line),
-    thread: (id: string, state: 'start' | 'end', line: { text: string; values: Record<string, string> }) => void send('thread', { id, state, ...line }),
+    thread: (id: string, state: 'start' | 'end', line: { text: string; values: Record<string, string> }, mind: { from?: string[]; areas?: Area[] } = {}) => void send('thread', { id, state, ...line, ...(mind.from?.length ? { from: mind.from } : {}), ...(mind.areas ? { areas: mind.areas } : {}) }),
     looked: (_name: string, r: unknown) => collect(r, seen, credits, words),
   };
   const system = systemPrompt(list);
@@ -417,8 +443,8 @@ export async function runSermon(env: SiegeEnv, job: SermonJob, send: Send, ctx?:
   const tools = { db: bible, country };
   try {
     await count(db, who, 'sermons', now);
-    // A sermon always gets the deep set of lookups, side by side, first.
-    const research = researchNote(await runThreads(plan(`${body.ask.passage ?? ''} ${body.ask.topic}`, null, list, true), tools, list, events));
+    // A sermon always gets the deep swarm first.
+    const research = researchNote(await swarm(`${body.ask.passage ?? ''} ${body.ask.topic}`, null, tools, list, events, true));
     if (research) note = `${note}\n\n${research}`;
     let text = '';
     if (paid) {
@@ -734,6 +760,17 @@ async function devotional(request: Request, env: SiegeEnv, ctx: Waits | undefine
 }
 
 /** Keeps the text of every verse a lookup returned, and the credits to show. */
+/** The Bible for one question's lookups: past `most` reads a lookup fails on its own, so there is always room to finish the answer. */
+function sparing(db: Db, most: number): Db {
+  let used = 0;
+  return {
+    prepare: (sql) => {
+      if (++used > most) throw new ToolError('Enough has been looked up. Answer with what you have.');
+      return db.prepare(sql);
+    },
+  };
+}
+
 function collect(result: unknown, seen: Map<string, string>, credits: Set<string>, words?: Set<string>) {
   if (!result || typeof result !== 'object') return;
   const r = result as Record<string, unknown>;

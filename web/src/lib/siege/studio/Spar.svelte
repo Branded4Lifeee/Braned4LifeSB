@@ -87,7 +87,7 @@
     <button class="main" onclick={begin}>{t('Try it again')}</button>
     <button class="side" onclick={() => ((ring.started = false), (ring.score = null))}>{t('Another challenge')}</button>
   {:else if ring.busy === 'score'}
-    <div class="working"><Brain stage="checking" also={['reading']} size="large" /><h3>{t('Siege is scoring you')}</h3></div>
+    <div class="working"><Brain stage="deciding" size="large" /><h3>{t('Siege is scoring you')}</h3></div>
   {:else}
     <button class="backlink" onclick={() => (ring.started = false)}>‹ {t('Back')}</button>
     <p class="topic"><span>{t('Practice')}</span> {ring.topic}</p>

@@ -46,7 +46,7 @@
 
 <div class="studio" bind:this={top}>
   {#if views.busy}
-    <div class="working"><Brain stage="searching" also={['reading', 'deciding']} size="large" /><h3>{t('Siege is gathering the passages')}</h3><p class="soft">{t('This takes up to a minute.')}</p></div>
+    <div class="working"><Brain stage="deciding" size="large" /><h3>{t('Siege is gathering the passages')}</h3><p class="soft">{t('This takes up to a minute.')}</p></div>
   {:else if views.sure}
     <button class="backlink" onclick={() => (views.sure = null)}>‹ {t('Back')}</button>
     <h3>{views.sure.question || views.question}</h3>

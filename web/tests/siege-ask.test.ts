@@ -252,3 +252,21 @@ describe('the brain follows what Siege is doing', () => {
     expect(stageOf('Writing the answer…')).toBe('writing');
   });
 });
+
+describe('the five thinkers', () => {
+  it("work only for the owner's own accounts", async () => {
+    const { runAsk } = await import('../worker/siege/index');
+    const go = async (owner: boolean) => {
+      const ai = fakeAi([...Array(8)].map(() => say('Forgive as you were forgiven [[EPH.4.32]].')));
+      const events: any[] = [];
+      const e = env(ai);
+      await runAsk(e as never, { kind: 'ask', body: { messages: [{ role: 'user', content: 'How do I forgive someone?' }], mode: 'ask', from: null, lang: 'en', settings: { tradition: null, length: 'normal', memory: false, kids: false } } as never, u: null, unlocked: false, owner, who: 'ip:x', now: Date.now(), country: null }, async (type, data) => void events.push({ type, ...data }));
+      return { asked: ai.sent.length, minds: events.filter((x) => x.type === 'thread' && x.state === 'start' && /^th/.test(x.id)).length, done: events.find((x) => x.type === 'done'), last: ai.sent.at(-1) };
+    };
+    const mine = await go(true);
+    expect([mine.asked, mine.minds, mine.done.took.thinkers]).toEqual([6, 5, 5]);
+    expect(JSON.stringify(mine.last.messages)).toContain('NOTES FROM 5 THINKERS');
+    const theirs = await go(false);
+    expect([theirs.asked, theirs.minds, theirs.done.took.thinkers]).toEqual([1, 0, 0]);
+  }, 60_000);
+});

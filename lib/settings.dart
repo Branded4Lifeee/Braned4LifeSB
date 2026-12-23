@@ -215,6 +215,10 @@ class Settings extends ChangeNotifier {
   String get siegeSettings => _store.getString('siege.settings') ?? '';
   set siegeSettings(String value) => _store.setString('siege.settings', value);
 
+  /// How often Siege has used each path of its brain on this phone.
+  String get siegePaths => _store.getString('siege.paths') ?? '';
+  set siegePaths(String value) => _store.setString('siege.paths', value);
+
   /// The edit key of a share link this phone made (lib/share/share_links.dart).
   String? shareKey(String id) => _store.getString('shareKey.$id');
 

@@ -78,7 +78,7 @@
 
 <div class="studio" bind:this={top}>
   {#if desk.busy}
-    <div class="working"><Brain stage={desk.busy === 'exam' ? 'checking' : 'reading'} also={['searching', 'words']} size="large" /><h3>{desk.busy === 'course' ? t('Planning your course') : desk.busy === 'lesson' ? t('Preparing today’s lesson') : t('Writing your test')}</h3><p class="soft">{t('This takes up to a minute.')}</p></div>
+    <div class="working"><Brain stage="deciding" size="large" /><h3>{desk.busy === 'course' ? t('Planning your course') : desk.busy === 'lesson' ? t('Preparing today’s lesson') : t('Writing your test')}</h3><p class="soft">{t('This takes up to a minute.')}</p></div>
   {:else if !c}
     <button class="backlink" onclick={back}>‹ {t('Back')}</button>
     <h3>{t('Build me a course')}</h3>

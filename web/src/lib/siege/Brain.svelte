@@ -1,70 +1,101 @@
+<script module lang="ts">
+  // The paths Siege has used on this device, so they show a little stronger each time.
+  const KEY = 'siege-paths';
+  let paths: Record<string, number> | null = null;
+  function known(): Record<string, number> {
+    if (paths) return paths;
+    try {
+      const kept = JSON.parse(localStorage.getItem(KEY) ?? '{}');
+      paths = kept && typeof kept === 'object' && !Array.isArray(kept) ? Object.fromEntries(Object.entries(kept).filter((e): e is [string, number] => typeof e[1] === 'number')) : {};
+    } catch {
+      paths = {};
+    }
+    return paths;
+  }
+  function keep() {
+    try {
+      localStorage.setItem(KEY, JSON.stringify(known()));
+    } catch {}
+  }
+</script>
+
 <script lang="ts">
   import { calm } from '../motion';
-  // Siege's brain over the conversation: its parts light in the colour of what
-  // Siege is doing. Drawn with WebGL (brainGL.ts); it stops drawing while the
-  // tab is hidden or the brain is off screen, and stands still for people who
-  // ask for less motion.
-  import { onMount } from 'svelte';
+  // Siege's brain over the conversation: its areas light in their own colours
+  // while Siege really works in them, and sparks run where one piece of work
+  // set off another. What lights it is in brain.ts, the drawing in brainGL.ts.
+  // It stops drawing while the tab is hidden or the brain is off screen, and
+  // stands still for people who ask for less motion.
+  import { onMount, untrack } from 'svelte';
   import { t } from '../i18n/index.svelte';
-  import { msg } from '../i18n/msg';
-  import { COLOURS, type Stage } from './brain';
+  import { AREAS, LIT, Mind, type Fired, type Stage } from './brain';
   import { BrainRenderer, guessQuality } from './brainGL';
 
-  let { stage = 'idle', also = [], size = 'large' }: { stage?: Stage; also?: Stage[]; size?: 'large' | 'medium' | 'small' } = $props();
+  let { stage = 'idle', fired = [], size = 'large' }: { stage?: Stage; fired?: Fired[]; size?: 'full' | 'large' | 'medium' | 'small' } = $props();
 
   let canvas: HTMLCanvasElement | undefined = $state();
-  let renderer: BrainRenderer | null = null;
+  let renderer: BrainRenderer | null = $state.raw(null);
   let failed = $state(false);
-
-  const LABELS: Record<Stage, string> = {
-    idle: '',
-    deciding: msg('brain|Thinking'),
-    reading: msg('brain|Reading'),
-    searching: msg('brain|Searching'),
-    words: msg('brain|Original words'),
-    checking: msg('brain|Checking'),
-    writing: msg('brain|Writing'),
-    done: '',
-  };
+  /** The areas at work, by their place in AREAS. */
+  let lit: number[] = $state([]);
 
   onMount(() => {
     if (!canvas) return;
-    const still = calm();
+    const mind = new Mind(known());
+    let r: BrainRenderer;
     try {
-      renderer = new BrainRenderer(canvas, guessQuality(), still);
-    } catch {
+      r = new BrainRenderer(canvas, guessQuality(), calm(), mind);
+    } catch (e) {
+      console.warn('brain', e);
       failed = true;
       return;
     }
-    renderer.setStage(stage, also);
+    renderer = r;
     let seen = true;
-    const run = () => (seen && !document.hidden ? renderer?.start() : renderer?.stop());
+    const run = () => (seen && !document.hidden ? r.start() : r.stop());
     const watch = new IntersectionObserver(([e]) => { seen = e.isIntersecting; run(); });
     watch.observe(canvas);
     document.addEventListener('visibilitychange', run);
     run();
+    const names = setInterval(() => {
+      const now = working ? mind.lit().slice(0, 6).sort((a, b) => a - b) : [];
+      if (now.join() !== lit.join()) lit = now;
+    }, 220);
     return () => {
+      clearInterval(names);
       watch.disconnect();
       document.removeEventListener('visibilitychange', run);
-      renderer?.dispose();
+      r.dispose();
       renderer = null;
+      keep();
     };
   });
 
+  const working = $derived(stage !== 'idle' && stage !== 'done');
   $effect(() => {
-    renderer?.setStage(stage, [...also]);
+    renderer?.setStage(stage);
+    if (!working) untrack(keep);
   });
 
-  // Every step running at once, each named in its own colour.
-  const running = $derived([...new Set([stage, ...also])].filter((s) => LABELS[s]).slice(0, 3));
-  const label = $derived(running.length > 0);
+  // Each thread is told once; a shorter list is a new question.
+  let told = 0;
+  $effect(() => {
+    const all = fired;
+    const count = all.length;
+    if (!renderer) return;
+    if (count < told) (told = 0), renderer.mind.forget();
+    while (told < count) renderer.fire(all[told++]);
+  });
+
+  // Without the drawing the names still say what is going on.
+  const names = $derived(failed ? LIT[stage].map((c) => AREAS.findIndex((a) => a.code === c)) : lit);
 </script>
 
-<div class="brain {size}" class:failed aria-hidden={!label} role={label ? 'status' : undefined}>
+<div class="brain {size}" class:failed aria-hidden={!working}>
   <canvas bind:this={canvas}></canvas>
-  {#if label}
+  {#if working && size !== 'small'}
     <span class="label">
-      {#each running as s, i (s)}{#if i > 0}<b>·</b>{/if}<span style:color={`rgb(${COLOURS[s].join(',')})`}>{t(LABELS[s])}</span>{/each}
+      {#each names as i (i)}<span style:color={`rgb(${AREAS[i].colour.join(',')})`}><i></i>{t(AREAS[i].label)}</span>{/each}
     </span>
   {/if}
 </div>
@@ -73,29 +104,37 @@
   .brain {
     position: relative;
     flex: none;
-    height: 210px;
-    background: radial-gradient(ellipse 55% 60% at 50% 48%, color-mix(in srgb, var(--accent) 10%, transparent), transparent 70%);
+    display: flex;
+    flex-direction: column;
+    height: 230px;
+    /* The glow is light added to dark, so it keeps a dark ground on light themes. */
+    background: radial-gradient(ellipse 50% 50%, #0b0806 50%, transparent 100%);
     transition: height var(--dur-calm, 0.4s) var(--ease-out, ease);
     overflow: hidden;
   }
-  .brain.medium { height: 150px; }
+  .brain.full { height: min(46vh, 400px); }
+  .brain.medium { height: 190px; }
   .brain.small { height: 64px; }
-  .brain.failed { display: none; }
-  canvas { display: block; width: 100%; height: calc(100% - 20px); }
-  .small canvas { height: 100%; }
+  .brain.failed { height: 48px; background: none; }
+  .failed canvas { display: none; }
+  canvas { display: block; width: 100%; flex: 1; min-height: 0; }
   .label {
-    position: absolute;
-    left: 50%;
-    bottom: 3px;
-    transform: translateX(-50%);
+    flex: none;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: flex-start;
+    gap: 2px 14px;
+    height: 44px;
+    padding: 0 12px;
+    overflow: hidden;
     font-family: var(--ui-font);
-    font-size: 0.72rem;
-    letter-spacing: 0.18em;
-    text-transform: uppercase;
-    white-space: nowrap;
+    font-size: 0.82rem;
+    line-height: 20px;
   }
-  .label span { text-shadow: 0 0 12px currentColor; }
-  .label b { margin: 0 0.6em; color: var(--muted); font-weight: 400; }
-  .small .label { display: none; }
-  @media (prefers-reduced-motion: reduce) { .brain { transition: none; } }
+  .label span { white-space: nowrap; animation: come 0.5s var(--ease-out, ease) both; }
+  .label i { display: inline-block; width: 6px; height: 6px; margin-right: 6px; border-radius: 50%; background: currentColor; vertical-align: 2px; }
+  :global(html[style*='color-scheme: light']) .label span { filter: brightness(0.55) saturate(1.3); }
+  @keyframes come { from { opacity: 0; } }
+  @media (prefers-reduced-motion: reduce) { .brain { transition: none; } .label span { animation: none; } }
 </style>

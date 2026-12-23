@@ -13,6 +13,7 @@ import 'package:flutter/foundation.dart';
 
 import '../i18n/i18n.dart';
 import '../settings.dart';
+import 'siege_brain.dart';
 
 /// One thing said in a conversation.
 /// Up to three suggested questions from a Siege answer.
@@ -441,11 +442,35 @@ class Siege extends ChangeNotifier {
   ({String text, Map<String, String> values})? status;
   String partial = '';
 
-  /// The lookups running side by side right now: each lights its own part of Siege's brain.
-  List<({String id, String text})> threads = const [];
+  /// Everything Siege did for this question, in order: each thread lights its
+  /// own areas of the brain.
+  List<Fired> fired = [];
 
   /// The same for a sermon being planned.
-  List<({String id, String text})> planThreads = const [];
+  List<Fired> planFired = [];
+
+  /// How often Siege has used each path of its brain on this phone, so worn
+  /// paths show stronger.
+  late final Map<String, int> paths = _readPaths();
+
+  Map<String, int> _readPaths() {
+    try {
+      final kept = jsonDecode(settings.siegePaths.isEmpty ? '{}' : settings.siegePaths);
+      return {
+        if (kept is Map)
+          for (final MapEntry(:key, :value) in kept.entries)
+            if (value is int) '$key': value,
+      };
+    } on FormatException {
+      return {};
+    }
+  }
+
+  void keepPaths() {
+    final now = jsonEncode(paths);
+    if (now != settings.siegePaths && paths.isNotEmpty) settings.siegePaths = now;
+  }
+
   bool crisis = false;
   SiegeError? error;
 
@@ -542,21 +567,6 @@ class Siege extends ChangeNotifier {
     if (signedIn) unawaited(pullConversations());
   }
 
-  /// A lookup thread starts or ends.
-  static List<({String id, String text})> _thread(
-    List<({String id, String text})> list,
-    Map e,
-  ) {
-    final id = '${e['id'] ?? ''}';
-    final rest = [
-      for (final x in list)
-        if (x.id != id) x,
-    ];
-    return e['state'] == 'start'
-        ? [...rest, (id: id, text: '${e['text'] ?? ''}')]
-        : rest;
-  }
-
   static Allowance? _allowance(Object? json) {
     if (json is! Map) return null;
     final a = json['asks'];
@@ -632,6 +642,7 @@ class Siege extends ChangeNotifier {
     _keep();
     busy = true;
     status = null;
+    fired = [];
     partial = '';
     crisis = false;
     error = null;
@@ -669,7 +680,7 @@ class Siege extends ChangeNotifier {
         }
         switch (e['type']) {
           case 'thread':
-            threads = _thread(threads, e);
+            fired.add(Fired.of(e));
           case 'crisis':
             crisis = gotCrisis = true;
           case 'status':
@@ -734,7 +745,6 @@ class Siege extends ChangeNotifier {
     } finally {
       busy = false;
       status = null;
-      threads = const [];
       partial = '';
       notifyListeners();
     }
@@ -940,7 +950,7 @@ class Siege extends ChangeNotifier {
     planCredits = const [];
     planError = null;
     planStatus = null;
-    planThreads = const [];
+    planFired = [];
     notifyListeners();
     var refused = false;
     var partialPlan = '';
@@ -977,7 +987,7 @@ class Siege extends ChangeNotifier {
         }
         switch (e['type']) {
           case 'thread':
-            planThreads = _thread(planThreads, e);
+            planFired.add(Fired.of(e));
           case 'status':
             planStatus = (
               text: '${e['text'] ?? ''}',
@@ -1012,7 +1022,6 @@ class Siege extends ChangeNotifier {
     } finally {
       planning = false;
       planStatus = null;
-      planThreads = const [];
       notifyListeners();
     }
   }

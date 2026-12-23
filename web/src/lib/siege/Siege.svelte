@@ -48,7 +48,7 @@
     wasBusy = busy;
   });
   const stage: Stage = $derived(siege.busy ? stageOf(siege.status?.text, !!siege.partial) : flash ? 'done' : 'idle');
-  const brainSize = $derived(!conversation || (siege.busy && !siege.partial) ? 'large' : siege.busy ? 'medium' : 'small');
+  const brainSize = $derived(siege.busy && !siege.partial ? 'full' : !conversation ? 'large' : siege.busy ? 'medium' : 'small');
 
   function nameOf(tok: string): string {
     const p = parseToken(tok);
@@ -257,7 +257,7 @@
         <p class="quiet small">{siege.signedIn ? t('Your conversations and the facts you keep are stored in your account until you delete them. Deleting your account removes them.') : t('What you ask is sent to answer it and is not stored on the server. Only a count of questions is kept, for fair use.')}</p>
       </div>
     {:else}
-      <Brain {stage} also={siege.threads.map((x) => stageOf(x.text))} size={brainSize} />
+      <Brain {stage} fired={siege.fired} size={brainSize} />
       <div class="scroll" bind:this={list} aria-live="polite">
         {#if !conversation}
           <div class="welcome">

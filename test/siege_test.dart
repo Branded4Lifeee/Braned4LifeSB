@@ -111,28 +111,77 @@ void main() {
       expect(brainStageOf('Reading {ref}…', writing: true), BrainStage.writing);
     });
 
-    test('is the same brain as on the website, with every part', () {
-      final points = brainPoints(3000);
-      expect(points, hasLength(3000));
-      expect(points.map((p) => p.region).toSet(), BrainRegion.values.toSet());
-      // The website's generator gives this first point for seed 7 (tests/siege-brain.test.ts).
-      final again = brainPoints(3000);
-      expect(again[1234].x, points[1234].x);
-      final net = brainNetwork(points, 200, 2);
-      expect(net.pairs.length, greaterThan(net.nodes.length * 0.8));
+    test('is the same brain as on the website', () {
+      // What the website's code gives for the same seeds (web/src/lib/siege/brain.ts).
+      final r = brainRandom(7);
+      late ({Vec p, Vec n, double groove}) place;
+      for (var i = 0; i <= 1234; i++) {
+        place = brainPlace(r);
+        r();
+      }
+      expect(place.p.$1, closeTo(-0.95386057, 1e-6));
+      expect(place.p.$2, closeTo(0.25982969, 1e-6));
+      expect(place.p.$3, closeTo(-0.10225046, 1e-6));
+      final (area, weight, _, _) = brainAreasAt(place.p);
+      expect(brainAreas[area].code, 'read');
+      expect(weight, closeTo(0.51922475, 1e-6));
+      final net = brainNeurons(320, 45);
+      expect(net.nodes, hasLength(491));
+      expect(net.branches.map((b) => b.links.length).take(6), [45, 45, 21, 28, 28, 38]);
+      expect(brainTracts(), hasLength(69));
+      expect(brainRoute(3, 19), [0, 39, 7]);
     });
 
-    testWidgets('shows every thread running at once', (tester) async {
+    test('lights only the areas that work, and lets them fade', () {
+      final mind = Mind()..setStage(BrainStage.deciding);
+      String lit() => [for (final i in mind.lit(20)) brainAreas[i].code].join(' ');
+      var now = 0.0;
+      void run(double seconds) {
+        for (final end = now + seconds; now < end; now += 0.05) {
+          mind.step(now);
+        }
+      }
+
+      run(1);
+      expect(lit(), 'think');
+      mind.fire(const Fired('t1', start: true, areas: ['words', 'grammar']));
+      run(1.5);
+      expect(lit(), 'think words grammar');
+      mind.fire(const Fired('t2', start: true, areas: ['connect'], from: ['t1']));
+      mind.fire(const Fired('t1', start: false));
+      run(4);
+      expect(lit(), 'think connect');
+      expect(mind.used, isNotEmpty);
+      mind
+        ..fire(const Fired('t2', start: false))
+        ..setStage(BrainStage.idle);
+      run(6);
+      expect(lit(), isEmpty);
+    });
+
+    test('an older server names no areas, so its line says which', () {
+      expect(Fired.of({'id': 't1', 'state': 'start', 'text': 'Looking at the Hebrew of {ref}…'}).areas, ['words', 'grammar']);
+      expect(Fired.of({'id': 't1', 'state': 'start', 'areas': ['whole', 'nothing']}).areas, ['whole']);
+    });
+
+    testWidgets('names every area at work', (tester) async {
       await tester.pumpWidget(
         const MaterialApp(
           home: Scaffold(
-            body: SiegeBrain(stage: BrainStage.reading, also: [BrainStage.checking, BrainStage.words]),
+            body: SiegeBrain(
+              stage: BrainStage.deciding,
+              fired: [
+                Fired('t1', start: true, areas: ['read']),
+                Fired('t2', start: true, areas: ['connect'], from: ['t1']),
+              ],
+            ),
           ),
         ),
       );
-      await tester.pump(const Duration(milliseconds: 100));
-      await tester.pump(const Duration(milliseconds: 100));
-      expect(find.bySemanticsLabel('Reading · Checking · Original words'), findsOneWidget);
+      for (var i = 0; i < 30; i++) {
+        await tester.pump(const Duration(milliseconds: 100));
+      }
+      expect(find.bySemanticsLabel('Thinking · Reading · Connecting'), findsOneWidget);
       await tester.pumpWidget(const MaterialApp(home: Scaffold(body: SiegeBrain(stage: BrainStage.idle))));
       await tester.pump(const Duration(milliseconds: 500));
       expect(find.bySemanticsLabel(RegExp('Reading')), findsNothing);
@@ -198,22 +247,30 @@ void main() {
       expect((server.sent.single as Map)['kind'], 'group');
     });
 
-    test('lookups running side by side are tracked until they end', () async {
+    test('keeps what each thread did, for the brain', () async {
       final settings = await freshSettings();
       final server = FakeServer()
         ..answer = [
           200,
           {'type': 'thread', 'id': 't1', 'state': 'start', 'text': 'Reading {ref}…'},
-          {'type': 'thread', 'id': 't2', 'state': 'start', 'text': 'Checking cross-references for {ref}…'},
+          {'type': 'thread', 'id': 't2', 'state': 'start', 'text': '', 'areas': ['connect', 'whole'], 'from': ['t1']},
           {'type': 'thread', 'id': 't1', 'state': 'end'},
           {'type': 'done', 'text': 'Yes.'},
         ];
       final siege = Siege(settings: settings, server: server);
-      final seen = <List<String>>[];
-      siege.addListener(() => seen.add([for (final x in siege.threads) x.id]));
       await siege.ask('Two at once?');
-      expect(seen, containsAllInOrder([['t1'], ['t1', 't2'], ['t2']]));
-      expect(siege.threads, isEmpty);
+      expect([for (final f in siege.fired) (f.id, f.start)], [('t1', true), ('t2', true), ('t1', false)]);
+      expect(siege.fired[0].areas, ['read']);
+      expect(siege.fired[1].areas, ['connect', 'whole']);
+      expect(siege.fired[1].from, ['t1']);
+
+      // The paths it used are kept on the phone.
+      siege.paths['read-think'] = 3;
+      siege.keepPaths();
+      expect(Siege(settings: settings, server: server).paths, {'read-think': 3});
+      final first = siege.fired;
+      await siege.ask('And again?');
+      expect(identical(siege.fired, first), isFalse);
     });
 
     test('a refusal at the limit says so', () async {

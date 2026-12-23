@@ -386,8 +386,12 @@ class _SiegeScreenState extends State<SiegeScreen> {
                     : _flash
                     ? BrainStage.done
                     : BrainStage.idle,
-                also: [for (final x in siege.threads) brainStageOf(x.text)],
-                size: c == null || (siege.busy && siege.partial.isEmpty)
+                fired: siege.fired,
+                paths: siege.paths,
+                onRest: siege.keepPaths,
+                size: siege.busy && siege.partial.isEmpty
+                    ? BrainSize.full
+                    : c == null
                     ? BrainSize.large
                     : siege.busy
                     ? BrainSize.medium
@@ -1243,9 +1247,9 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
                 const SizedBox(height: 12),
                 SiegeBrain(
                   stage: brainStageOf(siege.planStatus?.text),
-                  also: [
-                    for (final x in siege.planThreads) brainStageOf(x.text),
-                  ],
+                  fired: siege.planFired,
+                  paths: siege.paths,
+                  onRest: siege.keepPaths,
                   size: BrainSize.medium,
                 ),
               ],

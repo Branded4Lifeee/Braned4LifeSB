@@ -4,6 +4,8 @@
 - A much smaller app. The books are packed tighter, and the longer sounds, most of the other translations, the study notes, the fuller commentary, Smith's dictionary, the oldest English Bibles and search by meaning now download the first time you use them, then work with no connection.
 - Offline downloads, under You, can fetch all of it ahead of time.
 - From the next update on, the app downloads the smaller file made for your kind of phone.
+- Siege's brain now shows what Siege is really doing. It has 20 areas, from reading and original words to connecting and checking, and each lights only while Siege works in it. The paths it uses most grow brighter over time.
+- Siege looks in more places before it answers, and looks again when something is missing.
 - The release page and the website now have a file for newer phones (64-bit), one for older phones (32-bit), and one that works on any phone.
 ## 1.14.0 (2026-12-23)
 - Calls connect more reliably, also on mobile data, and no longer crash when a Bluetooth headset is paired.
