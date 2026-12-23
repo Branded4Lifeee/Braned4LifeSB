@@ -78,6 +78,8 @@ class Message {
     this.media,
     this.link,
     this.call,
+    this.ask,
+    this.re,
   });
 
   final int n;
@@ -100,6 +102,12 @@ class Message {
 
   /// A call that has ended, said in the conversation.
   final CallNote? call;
+
+  /// A Siege answer someone wants a person's word on.
+  final SiegeAsk? ask;
+
+  /// The Siege answer this replies to, and the quick reply chosen.
+  final ({int n, ReKind? kind})? re;
 
   /// The words under a photo or video, without the "📷 Photo: " label.
   String get caption {
@@ -127,7 +135,109 @@ class Message {
       media: Media.fromJson(json['media']),
       link: LinkCard.fromJson(json['link']),
       call: CallNote.fromJson(json['call']),
+      ask: SiegeAsk.fromJson(json['ask']),
+      re: switch (json['re']) {
+        {'n': final int n, 'kind': final Object? kind} => (
+          n: n,
+          kind: ReKind.of(kind),
+        ),
+        _ => null,
+      },
     );
+  }
+}
+
+/// The quick replies to a Siege answer.
+enum ReKind {
+  agree,
+  add,
+  talk;
+
+  /// In English; t() it.
+  String get label => switch (this) {
+    agree => msg('I agree'),
+    add => msg('I’d add'),
+    talk => msg('Let’s talk'),
+  };
+
+  static ReKind? of(Object? name) =>
+      values.where((k) => k.name == name).firstOrNull;
+}
+
+/// A Siege answer sent to someone: "Is this right?" (notes/BESIDE.md).
+class SiegeAsk {
+  const SiegeAsk({
+    required this.key,
+    required this.question,
+    required this.answer,
+    this.refs = const [],
+  });
+
+  /// The conversation with Siege and the answer in it.
+  final String key;
+  final String question;
+  final String answer;
+  final List<String> refs;
+
+  Map<String, Object?> toJson() => {
+    'key': key,
+    'q': question,
+    'a': answer,
+    'refs': refs,
+  };
+
+  static SiegeAsk? fromJson(Object? json) {
+    if (json is! Map || json['q'] is! String || json['a'] is! String) {
+      return null;
+    }
+    return SiegeAsk(
+      key: json['key'] as String? ?? '',
+      question: json['q'] as String,
+      answer: json['a'] as String,
+      refs: [
+        for (final r in (json['refs'] as List?) ?? const [])
+          if (r is String) r,
+      ],
+    );
+  }
+}
+
+typedef AskReply = ({String from, ReKind? kind, String text, DateTime at});
+
+/// A Siege answer I sent, and what people said.
+class Asked {
+  const Asked(this.key, this.convo, this.replies);
+
+  final String key;
+  final String convo;
+  final List<AskReply> replies;
+
+  Map<String, Object?> toJson() => {
+    'key': key,
+    'convo': convo,
+    'replies': [
+      for (final r in replies)
+        {
+          'from': r.from,
+          'kind': r.kind?.name,
+          'text': r.text,
+          'at': r.at.millisecondsSinceEpoch,
+        },
+    ],
+  };
+
+  static Asked? fromJson(Object? json) {
+    if (json is! Map || json['key'] is! String) return null;
+    return Asked(json['key'] as String, json['convo'] as String? ?? '', [
+      for (final r in (json['replies'] as List?) ?? const [])
+        if (r is Map)
+          (
+            from: r['from'] as String? ?? '',
+            kind: ReKind.of(r['kind']),
+            text: r['text'] as String? ?? '',
+            at: DateTime.fromMillisecondsSinceEpoch(r['at'] as int? ?? 0),
+          ),
+    ]);
   }
 }
 
@@ -217,8 +327,11 @@ class Ringing {
     required this.video,
     required this.started,
     required this.from,
+    this.pray = false,
   });
 
+  /// Someone is ringing their prayer circle.
+  final bool pray;
   final String convo;
   final String title;
   final bool group;
@@ -237,6 +350,7 @@ class Ringing {
       video: json['video'] == true,
       started: json['started'] is int ? json['started'] as int : 0,
       from: Person.fromJson(json['from']),
+      pray: json['pray'] == true,
     );
   }
 }
@@ -294,6 +408,7 @@ class Convo {
       muted = json['muted'] == true,
       invite = json['invite'] as String?,
       blocked = json['blocked'] == true,
+      circle = json['circle'] as String?,
       other = json['with'] == null ? null : Member.fromJson(json['with']);
 
   final String id;
@@ -304,6 +419,10 @@ class Convo {
   bool muted;
   String? invite;
   bool blocked;
+
+  /// A prayer circle's call: the private conversation to go to afterwards,
+  /// empty for the one who rang.
+  final String? circle;
   final Member? other;
 
   bool get lead => role == Role.owner || role == Role.admin;
@@ -330,7 +449,17 @@ abstract class MessagesApi {
     String id, {
     int after = 0,
   });
-  Future<Message> send(String id, String text, {bool prayer = false});
+  Future<Message> send(
+    String id,
+    String text, {
+    bool prayer = false,
+    SiegeAsk? ask,
+    int? re,
+    ReKind? kind,
+  });
+
+  /// The Siege answers I sent to people, and what they said.
+  Future<List<Asked>> asks();
   Future<void> takeBack(String id, int n);
   Future<({int praying, bool iPray})> pray(String id, int n);
   Future<void> report(String id, int n, String reason);
@@ -428,6 +557,85 @@ final serverTexts = [
   msg('Calls are for groups of up to 50 members, with 8 on a call at once.'),
 ];
 
+/// Asks the site, at `/StudyBible/api` and [path]. Throws a
+/// [MessagesException] with words for the reader.
+Future<Map> siteCall(
+  String method,
+  String path, {
+  String token = '',
+  Map<String, String> headers = const {},
+  Object? body,
+  Map<String, String>? query,
+  List<int>? bytes,
+  String? type,
+  void Function(double)? progress,
+  Duration wait = const Duration(seconds: 15),
+}) async {
+  final client = HttpClient()
+    ..userAgent = 'Branded4Life'
+    ..connectionTimeout = const Duration(seconds: 8);
+  try {
+    final HttpClientResponse response;
+    final String text;
+    try {
+      final request = await client.openUrl(
+        method,
+        Uri.https(_host, '/StudyBible/api$path', query),
+      );
+      request.headers
+        ..set('x-b4l', '1')
+        ..set('x-b4l-client', 'app');
+      headers.forEach(request.headers.set);
+      if (token.isNotEmpty) {
+        request.headers.set('authorization', 'Bearer $token');
+      }
+      if (bytes != null) {
+        request.headers.set('content-type', type ?? 'application/octet-stream');
+        request.contentLength = bytes.length;
+        const step = 64 * 1024;
+        for (var at = 0; at < bytes.length; at += step) {
+          request.add(
+            bytes.sublist(
+              at,
+              at + step > bytes.length ? bytes.length : at + step,
+            ),
+          );
+          await request.flush();
+          progress?.call((at + step).clamp(0, bytes.length) / bytes.length);
+        }
+      } else if (body != null) {
+        final bytes = utf8.encode(jsonEncode(body));
+        request.headers.contentType = ContentType.json;
+        request.contentLength = bytes.length;
+        request.add(bytes);
+      }
+      response = await request.close().timeout(wait);
+      text = await response.transform(utf8.decoder).join();
+    } on Object {
+      throw MessagesException(
+        msg('This needs a connection. Try again when you are online.'),
+      );
+    }
+    Object? data;
+    try {
+      data = text.isEmpty ? null : jsonDecode(text);
+    } on FormatException {
+      data = null;
+    }
+    if (response.statusCode >= 400) {
+      throw MessagesException(
+        data is Map && data['error'] is String
+            ? data['error'] as String
+            : msg('That did not work. Try again.'),
+        response.statusCode,
+      );
+    }
+    return data is Map ? data : const {};
+  } finally {
+    client.close(force: true);
+  }
+}
+
 class SiteMessages implements MessagesApi {
   SiteMessages(this.settings);
 
@@ -442,74 +650,17 @@ class SiteMessages implements MessagesApi {
     String? type,
     void Function(double)? progress,
     Duration wait = const Duration(seconds: 15),
-  }) async {
-    final client = HttpClient()
-      ..userAgent = 'Branded4Life'
-      ..connectionTimeout = const Duration(seconds: 8);
-    try {
-      final HttpClientResponse response;
-      final String text;
-      try {
-        final request = await client.openUrl(
-          method,
-          Uri.https(_host, '/StudyBible/api/messages$path', query),
-        );
-        request.headers
-          ..set('x-b4l', '1')
-          ..set('x-b4l-client', 'app');
-        final token = settings.accountToken;
-        if (token.isNotEmpty) {
-          request.headers.set('authorization', 'Bearer $token');
-        }
-        if (bytes != null) {
-          request.headers.set(
-            'content-type',
-            type ?? 'application/octet-stream',
-          );
-          request.contentLength = bytes.length;
-          const step = 64 * 1024;
-          for (var at = 0; at < bytes.length; at += step) {
-            request.add(
-              bytes.sublist(
-                at,
-                at + step > bytes.length ? bytes.length : at + step,
-              ),
-            );
-            await request.flush();
-            progress?.call((at + step).clamp(0, bytes.length) / bytes.length);
-          }
-        } else if (body != null) {
-          final bytes = utf8.encode(jsonEncode(body));
-          request.headers.contentType = ContentType.json;
-          request.contentLength = bytes.length;
-          request.add(bytes);
-        }
-        response = await request.close().timeout(wait);
-        text = await response.transform(utf8.decoder).join();
-      } on Object {
-        throw MessagesException(
-          msg('This needs a connection. Try again when you are online.'),
-        );
-      }
-      Object? data;
-      try {
-        data = text.isEmpty ? null : jsonDecode(text);
-      } on FormatException {
-        data = null;
-      }
-      if (response.statusCode >= 400) {
-        throw MessagesException(
-          data is Map && data['error'] is String
-              ? data['error'] as String
-              : msg('That did not work. Try again.'),
-          response.statusCode,
-        );
-      }
-      return data is Map ? data : const {};
-    } finally {
-      client.close(force: true);
-    }
-  }
+  }) => siteCall(
+    method,
+    '/messages$path',
+    token: settings.accountToken,
+    body: body,
+    query: query,
+    bytes: bytes,
+    type: type,
+    progress: progress,
+    wait: wait,
+  );
 
   @override
   Future<({List<Summary> convos, int unread})> inbox() async {
@@ -656,11 +807,31 @@ class SiteMessages implements MessagesApi {
   }
 
   @override
-  Future<Message> send(String id, String text, {bool prayer = false}) async {
+  Future<List<Asked>> asks() async => [
+    for (final a
+        in ((await _call('GET', '/asks'))['asks'] as List?) ?? const [])
+      ?Asked.fromJson(a),
+  ];
+
+  @override
+  Future<Message> send(
+    String id,
+    String text, {
+    bool prayer = false,
+    SiegeAsk? ask,
+    int? re,
+    ReKind? kind,
+  }) async {
     final data = await _call(
       'POST',
       '/c/$id',
-      body: {'text': text, 'prayer': prayer},
+      body: {
+        'text': text,
+        'prayer': prayer,
+        'ask': ?ask?.toJson(),
+        're': ?re,
+        'kind': ?kind?.name,
+      },
     );
     final m = Message.fromJson(data['message']);
     if (m == null) {

@@ -46,6 +46,7 @@ import 'radio/radio_player.dart';
 import 'radio/radio_screen.dart';
 import 'reader/reader_screen.dart';
 import 'search_screen.dart';
+import 'report/problems.dart';
 import 'settings.dart';
 import 'stories/picture_store.dart';
 import 'kids/kids_home.dart';
@@ -274,8 +275,9 @@ class _ShellState extends State<Shell>
   Future<void> _openRadio() async {
     final radio = this.radio;
     if (radio == null) return;
-    await Navigator.of(context)
-        .push<void>(MaterialPageRoute(builder: (_) => _radioScreen(radio)));
+    await Navigator.of(
+      context,
+    ).push<void>(MaterialPageRoute(builder: (_) => _radioScreen(radio)));
   }
 
   /// Ends whatever is playing, so that something else can be heard.
@@ -333,6 +335,8 @@ class _ShellState extends State<Shell>
     Siege.current = siege;
     SiegeHooks.bible = widget.repository;
     SiegeHooks.go = _read;
+    LiveHooks.open = openLive;
+    LiveHooks.messages = openMessages;
     SiegeHooks.quiet = _quiet;
     MomentHooks.speech = speech;
     MomentHooks.quiet = _quiet;
@@ -408,8 +412,9 @@ class _ShellState extends State<Shell>
   Future<void> _keepReminder() async {
     if (!mounted) return;
     try {
-      await DeviceScope.of(context)
-          ?.setReminder(widget.settings.reminderMinutes);
+      await DeviceScope.of(
+        context,
+      )?.setReminder(widget.settings.reminderMinutes);
     } catch (_) {
       // The app works without it.
     }
@@ -470,6 +475,8 @@ class _ShellState extends State<Shell>
       Siege.current = null;
       SiegeHooks.bible = null;
       SiegeHooks.go = null;
+      LiveHooks.open = null;
+      LiveHooks.messages = null;
       SiegeHooks.quiet = null;
     }
     if (MomentHooks.speech == speech) {
@@ -610,8 +617,8 @@ class _ShellState extends State<Shell>
     switch (choice) {
       case LiveRead(:final passage):
         _read(passage);
-      case LiveMessages(:final id):
-        await openMessages(('c', id));
+      case LiveMessages(:final link):
+        await openMessages(link);
       case LiveAccount():
         await Navigator.of(context).push(
           MaterialPageRoute<void>(
@@ -648,9 +655,9 @@ class _ShellState extends State<Shell>
       await openMessages((call.video ? 'video' : 'call', call.convo));
     } else if (answer == false && !call.group) {
       unawaited(
-        SiteMessages(widget.settings)
-            .declineCall(call.convo)
-            .catchError((_) {}),
+        SiteMessages(
+          widget.settings,
+        ).declineCall(call.convo).catchError((_) {}),
       );
     }
   }
@@ -835,8 +842,9 @@ class _ShellState extends State<Shell>
     final at = widget.settings.lastPassage;
     final book = widget.repository.book(at.book);
     Future<void> pick(Widget screen) async {
-      final picked = await Navigator.of(context)
-          .push<Passage>(MaterialPageRoute(builder: (_) => screen));
+      final picked = await Navigator.of(
+        context,
+      ).push<Passage>(MaterialPageRoute(builder: (_) => screen));
       if (picked != null && mounted) _read(picked);
     }
 
@@ -902,9 +910,22 @@ class _ShellState extends State<Shell>
     );
   }
 
+  /// Where the reader was, for a problem report from Settings.
+  void _tellPage() {
+    final at = widget.settings.lastPassage;
+    Problems.page = tab == _reader
+        ? 'reader/${at.book}/${at.chapter}'
+        : tab == _explore
+        ? 'explore'
+        : tab == _together
+        ? 'together'
+        : 'today';
+  }
+
   void _show(int next) {
     if (next == tab) return;
     setState(() {
+      if (tab != _mine) _tellPage();
       _cameFromTab = tab;
       tab = next;
     });
@@ -968,8 +989,8 @@ class _ShellState extends State<Shell>
                               ),
                             ),
                           ),
-                          onBook: (stories, book) => Navigator.of(context)
-                              .push<void>(
+                          onBook: (stories, book) =>
+                              Navigator.of(context).push<void>(
                                 MaterialPageRoute(
                                   builder: (_) => _storyBook(book, stories),
                                 ),

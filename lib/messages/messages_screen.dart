@@ -905,7 +905,9 @@ class IncomingCall extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final gold = Theme.of(context).colorScheme.primary;
-    final what = call.video
+    final what = call.pray
+        ? t('Asks you to pray with them now')
+        : call.video
         ? t('Incoming video call')
         : t('Incoming voice call');
     return SafeArea(

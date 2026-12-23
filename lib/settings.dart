@@ -448,6 +448,10 @@ class Settings extends ChangeNotifier {
   // Sync between devices (lib/sync). These are written without telling
   // listeners, so that keeping track of a sync does not start another.
 
+  /// Siege answers sent to people and their replies (lib/siege/person.dart).
+  String get siegeAsks => _store.getString('siege.asks') ?? '[]';
+  set siegeAsks(String value) => _store.setString('siege.asks', value);
+
   /// The optional account's session (lib/account/). Kept only on this phone.
   String get accountToken => _store.getString('account.token') ?? '';
   set accountToken(String value) => value.isEmpty

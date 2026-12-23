@@ -14,6 +14,12 @@ import 'package:webview_flutter/webview_flutter.dart';
 import '../data/bible_repository.dart';
 import '../device/device.dart';
 import '../i18n/i18n.dart';
+import '../messages/call_screen.dart';
+import '../messages/messages_api.dart';
+import '../messages/pray_panel.dart' show ringSeconds;
+import '../prayer/prayer_journal_screen.dart'
+    show Prayer, prayersIn, savePrayers;
+import '../report/report_sheet.dart';
 import '../settings.dart';
 import 'push.dart';
 
@@ -24,6 +30,13 @@ String? livePathIn(String text) => RegExp(
   r'branded4life\.net/(?:StudyBible/)?(live(?:/[\w-]{1,60})?)\b',
 ).firstMatch(text)?[1];
 
+/// Opens a live page or a conversation from anywhere in the app; set by the
+/// shell.
+abstract final class LiveHooks {
+  static ValueChanged<String>? open;
+  static ValueChanged<(String, String)>? messages;
+}
+
 /// What the reader chose there: a place in the Bible, a conversation, or
 /// their account.
 sealed class LiveChoice {}
@@ -33,9 +46,17 @@ class LiveRead extends LiveChoice {
   final Passage passage;
 }
 
+/// A conversation: its id, `<id>?call=voice` to call there, or nothing for
+/// the list.
 class LiveMessages extends LiveChoice {
   LiveMessages(this.id);
   final String id;
+
+  (String, String)? get link {
+    final [convo, ...rest] = id.split('?');
+    if (convo.isEmpty) return null;
+    return (rest.isEmpty ? 'c' : 'call', convo);
+  }
 }
 
 class LiveAccount extends LiveChoice {}
@@ -77,7 +98,10 @@ class _PhoneWindow implements LiveWindow {
           },
         ),
       )
-      ..addJavaScriptChannel('B4L', onMessageReceived: (m) => heard(m.message));
+      ..addJavaScriptChannel('B4L', onMessageReceived: (m) => heard(m.message))
+      // Tells the pages that this app knows `pray`, `answered` and calls
+      // (appKnows in web/src/lib/live/api.ts).
+      ..addJavaScriptChannel('B4LPray', onMessageReceived: (_) {});
   }
 
   final controller = WebViewController();
@@ -168,6 +192,11 @@ class _LivePageState extends State<LivePage> {
         Navigator.of(context).pop(LiveMessages(id));
       case ('account', _):
         Navigator.of(context).pop(LiveAccount());
+      case ('pray', {'convo': final String convo, 'title': final String title}):
+        final psalm = (value as Map)['psalm'];
+        unawaited(_pray(convo, title, psalm is int ? psalm : 23));
+      case ('answered', {'text': final String text, 'note': final String note}):
+        _keepAnswered(text, note);
       case ('notify', _):
         unawaited(_flipPush());
       case ('share', final String text):
@@ -176,6 +205,47 @@ class _LivePageState extends State<LivePage> {
               Clipboard.setData(ClipboardData(text: text)),
         );
     }
+  }
+
+  /// Rings the prayer circle, then tells the page whether anyone answered.
+  Future<void> _pray(String convo, String title, int psalm) async {
+    var answered = false;
+    await Navigator.of(context).push(
+      MaterialPageRoute<void>(
+        fullscreenDialog: true,
+        builder: (_) => CallScreen(
+          api: SiteMessages(widget.settings),
+          convo: convo,
+          title: title,
+          video: false,
+          psalm: psalm.clamp(1, 150),
+          giveUp: const Duration(seconds: ringSeconds),
+          onAnswered: () => answered = true,
+        ),
+      ),
+    );
+    if (!mounted) return;
+    await _window.run(
+      "window.dispatchEvent(new CustomEvent('b4lprayed',{detail:{answered:$answered}}))",
+    );
+  }
+
+  /// A pair's request that was answered goes into the prayer list.
+  void _keepAnswered(String text, String note) {
+    if (text.trim().isEmpty) return;
+    final now = DateTime.now();
+    final today = now.toIso8601String().substring(0, 10);
+    savePrayers(widget.settings, [
+      Prayer(
+        id: 'pair-${now.microsecondsSinceEpoch}',
+        text: text.trim(),
+        date: today,
+        answered: today,
+        note: note.trim(),
+        at: now.millisecondsSinceEpoch,
+      ),
+      ...prayersIn(widget.settings),
+    ]);
   }
 
   Future<void> _flipPush() async {
@@ -234,6 +304,8 @@ class _LivePageState extends State<LivePage> {
                       onPressed: () => unawaited(_load()),
                       child: Text(t('Try again')),
                     ),
+                    const SizedBox(height: 8),
+                    SomethingWrong(page: widget.path.split('-').first),
                   ],
                 ),
               ),

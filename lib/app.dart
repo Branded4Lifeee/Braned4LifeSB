@@ -6,6 +6,7 @@ import 'data/user_data.dart';
 import 'device/device.dart';
 import 'home_widgets/home_widgets.dart';
 import 'page/look.dart';
+import 'report/problems.dart';
 import 'settings.dart';
 import 'settings_scope.dart';
 import 'shell.dart';
@@ -77,56 +78,61 @@ class B4LStudyBibleApp extends StatelessWidget {
       device: device,
       child: ListenableBuilder(
         listenable: settings,
-        builder: (context, _) => MaterialApp(
-          // Above every page, so that art anywhere finds its downloads.
-          builder: (context, child) => SettingsScope(
-            settings: settings,
-            child: Access(
+        builder: (context, _) => RepaintBoundary(
+          key: Problems.picture,
+          child: MaterialApp(
+            // Above every page, so that art anywhere finds its downloads.
+            builder: (context, child) => SettingsScope(
               settings: settings,
-              child: Pictures(
-                store: pictureStore,
-                child: WoodGrain(
-                  on: settings.appearance == Appearance.woodsy,
-                  child: child!,
+              child: Access(
+                settings: settings,
+                child: Pictures(
+                  store: pictureStore,
+                  child: WoodGrain(
+                    on: settings.appearance == Appearance.woodsy,
+                    child: child!,
+                  ),
                 ),
               ),
             ),
-          ),
-          debugShowCheckedModeBanner: false,
-          title: 'Branded 4 Life Study Bible',
-          themeMode: switch (settings.appearance) {
-            Appearance.system => ThemeMode.system,
-            Appearance.dark || Appearance.woodsy => ThemeMode.dark,
-            Appearance.light || Appearance.sepia => ThemeMode.light,
-            Appearance.mine =>
-              settings.own?.dark ?? true ? ThemeMode.dark : ThemeMode.light,
-          },
-          theme: appTheme(
-            Brightness.light,
-            paper: settings.appearance == Appearance.sepia ? sepiaPaper : null,
-            own: _own,
-            easy: settings.easyReading,
-            contrast: settings.strongContrast,
-          ),
-          darkTheme: appTheme(
-            Brightness.dark,
-            woodsy: settings.appearance == Appearance.woodsy,
-            own: _own,
-            easy: settings.easyReading,
-            contrast: settings.strongContrast,
-          ),
-          home: Shell(
-            repository: repository,
-            settings: settings,
-            userData: userData,
-            updates: updates,
-            homeWidgets: homeWidgets,
-            speech: speech,
-            voiceStore: voiceStore,
-            audio: audio,
-            sounds: sounds,
-            pictureStore: pictureStore,
-            showTour: showTour,
+            debugShowCheckedModeBanner: false,
+            title: 'Branded 4 Life Study Bible',
+            themeMode: switch (settings.appearance) {
+              Appearance.system => ThemeMode.system,
+              Appearance.dark || Appearance.woodsy => ThemeMode.dark,
+              Appearance.light || Appearance.sepia => ThemeMode.light,
+              Appearance.mine =>
+                settings.own?.dark ?? true ? ThemeMode.dark : ThemeMode.light,
+            },
+            theme: appTheme(
+              Brightness.light,
+              paper: settings.appearance == Appearance.sepia
+                  ? sepiaPaper
+                  : null,
+              own: _own,
+              easy: settings.easyReading,
+              contrast: settings.strongContrast,
+            ),
+            darkTheme: appTheme(
+              Brightness.dark,
+              woodsy: settings.appearance == Appearance.woodsy,
+              own: _own,
+              easy: settings.easyReading,
+              contrast: settings.strongContrast,
+            ),
+            home: Shell(
+              repository: repository,
+              settings: settings,
+              userData: userData,
+              updates: updates,
+              homeWidgets: homeWidgets,
+              speech: speech,
+              voiceStore: voiceStore,
+              audio: audio,
+              sounds: sounds,
+              pictureStore: pictureStore,
+              showTour: showTour,
+            ),
           ),
         ),
       ),

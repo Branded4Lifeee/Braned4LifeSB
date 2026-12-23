@@ -24,6 +24,7 @@ import '../account/account_screen.dart';
 import 'accessibility_screen.dart';
 import '../account/account_service.dart';
 import '../sync/sync_service.dart';
+import '../report/report_sheet.dart';
 import '../settings.dart';
 import '../siege/support_card.dart';
 import '../tour/tour_target.dart';
@@ -370,6 +371,12 @@ class MineScreen extends StatelessWidget {
                       tour();
                     },
                   ),
+                GalleryRow(
+                  leading: const Icon(Icons.report_problem_outlined),
+                  title: t('Something’s wrong'),
+                  under: t('Tell us what broke'),
+                  onTap: () => openReport(context),
+                ),
                 GalleryRow(
                   leading: const Icon(Icons.info_outline),
                   title: t('About'),

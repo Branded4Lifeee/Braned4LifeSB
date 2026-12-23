@@ -30,6 +30,7 @@ import 'siege_talk.dart';
 import 'siege_weigh.dart';
 import 'studio_parts.dart';
 import 'support_card.dart';
+import 'person.dart';
 
 /// Opens Siege over whatever is on screen.
 Future<void> openSiege(
@@ -219,12 +220,15 @@ class _SiegeScreenState extends State<SiegeScreen> {
   Siege get siege => widget.siege;
   final engine = SiegeEngine.shared;
 
+  late final asks = Asks(siege.settings);
+
   /// The answer whose second language is open.
   int? _other;
 
   @override
   void initState() {
     super.initState();
+    unawaited(asks.load());
     if (widget.talk) {
       WidgetsBinding.instance.addPostFrameCallback((_) {
         if (mounted) unawaited(talkWithSiege(context, siege));
@@ -362,6 +366,7 @@ class _SiegeScreenState extends State<SiegeScreen> {
               ),
               subtitle: Text(
                 [
+                  if (asks.replied(c)) t('Someone replied'),
                   if (c.said.isNotEmpty && c.said.first.sermon)
                     t('Plan a sermon'),
                   MaterialLocalizations.of(
@@ -742,9 +747,31 @@ class _SiegeScreenState extends State<SiegeScreen> {
                                     onClose: () =>
                                         setState(() => _other = null),
                                   ),
+                                Pinned(asks: asks, of: askKey(c.id, s.at)),
                                 Wrap(
                                   spacing: 8,
                                   children: [
+                                    if (!kids)
+                                      TextButton.icon(
+                                        icon: const Icon(
+                                          Icons.forward_to_inbox_outlined,
+                                          size: 18,
+                                        ),
+                                        label: Text(t('Ask a real person')),
+                                        onPressed: () => askAPerson(
+                                          context,
+                                          asks: asks,
+                                          key: askKey(c.id, s.at),
+                                          question: i > 0
+                                              ? c.said[i - 1].content
+                                              : c.title,
+                                          said: s,
+                                          plain: plainTextOf(
+                                            s.content,
+                                            bible.name,
+                                          ),
+                                        ),
+                                      ),
                                     if (speaks)
                                       ListenableBuilder(
                                         listenable: engine,

@@ -192,8 +192,22 @@ class FakeMessages implements MessagesApi {
   );
 
   @override
-  Future<Message> send(String id, String text, {bool prayer = false}) async {
+  Future<List<Asked>> asks() async => asked;
+
+  var asked = <Asked>[];
+  final about = <(int?, ReKind?, SiegeAsk?)>[];
+
+  @override
+  Future<Message> send(
+    String id,
+    String text, {
+    bool prayer = false,
+    SiegeAsk? ask,
+    int? re,
+    ReKind? kind,
+  }) async {
     sent.add(text);
+    about.add((re, kind, ask));
     return add(ann, text, prayer: prayer);
   }
 

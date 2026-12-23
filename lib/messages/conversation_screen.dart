@@ -11,7 +11,9 @@ import 'dart:ui' as ui;
 import 'package:flutter/material.dart';
 import 'package:image_picker/image_picker.dart';
 
+import '../live/live_page.dart' show LiveHooks;
 import '../live/push.dart';
+import '../siege/siege_screen.dart';
 import '../i18n/i18n.dart';
 import 'call_screen.dart';
 import 'media_widgets.dart';
@@ -46,6 +48,10 @@ class _ConversationScreenState extends State<ConversationScreen> {
   MessagesApi get api => widget.api;
   final scroll = ScrollController();
   final field = TextEditingController();
+  final writing = FocusNode();
+
+  /// The Siege answer being replied to.
+  ({int n, ReKind kind})? replying;
   List<Message> messages = [];
   List<Member> members = [];
   Convo? convo;
@@ -75,6 +81,7 @@ class _ConversationScreenState extends State<ConversationScreen> {
     _timer?.cancel();
     scroll.dispose();
     field.dispose();
+    writing.dispose();
     super.dispose();
   }
 
@@ -114,8 +121,12 @@ class _ConversationScreenState extends State<ConversationScreen> {
         }
       });
       if (got.messages.isNotEmpty && (first || near)) _toBottom();
-      if (first && widget.callOnOpen != null && convo != null) {
-        _call(widget.callOnOpen!);
+      if (first && convo != null) {
+        if (widget.callOnOpen case final video?) {
+          _call(video);
+        } else if (convo!.circle != null) {
+          _leaveCircle();
+        }
       }
     } on Object catch (e) {
       if (!mounted || !first) return;
@@ -139,9 +150,16 @@ class _ConversationScreenState extends State<ConversationScreen> {
       problem = '';
     });
     try {
-      final m = await api.send(widget.id, text, prayer: prayer);
+      final m = await api.send(
+        widget.id,
+        text,
+        prayer: prayer,
+        re: replying?.n,
+        kind: replying?.kind,
+      );
       if (!mounted) return;
       field.clear();
+      replying = null;
       _add(m);
     } on Object catch (e) {
       if (mounted) setState(() => problem = errorText(e));
@@ -316,7 +334,40 @@ class _ConversationScreenState extends State<ConversationScreen> {
             CallScreen(api: api, convo: c.id, title: c.title, video: video),
       ),
     );
-    if (mounted) _pull();
+    if (!mounted) return;
+    c.circle == null ? _pull() : _leaveCircle();
+  }
+
+  /// A prayer circle has only its call; after it, its friend and owner go on
+  /// in their private conversation.
+  void _leaveCircle() {
+    final to = convo?.circle ?? '';
+    if (to.isNotEmpty && widget.onOpenOther != null) {
+      widget.onOpenOther!(to);
+    } else {
+      Navigator.of(context).maybePop();
+    }
+  }
+
+  /// Agree goes at once; the other two open the writing box first.
+  Future<void> _quick(Message m, ReKind kind) async {
+    if (kind != ReKind.agree) {
+      setState(() => replying = (n: m.n, kind: kind));
+      writing.requestFocus();
+      return;
+    }
+    setState(() => problem = '');
+    try {
+      final sent = await api.send(
+        widget.id,
+        t(kind.label),
+        re: m.n,
+        kind: kind,
+      );
+      if (mounted) _add(sent);
+    } on Object catch (e) {
+      if (mounted) setState(() => problem = errorText(e));
+    }
   }
 
   Future<void> _pray(Message m) async {
@@ -631,6 +682,7 @@ class _ConversationScreenState extends State<ConversationScreen> {
                         time: whenText(context, m.at),
                         onPray: () => _pray(m),
                         onTap: () => _picked(m),
+                        onQuick: (kind) => _quick(m, kind),
                       );
                     },
                   ),
@@ -661,6 +713,19 @@ class _ConversationScreenState extends State<ConversationScreen> {
               child: Text(
                 problem,
                 style: TextStyle(color: theme.colorScheme.error),
+              ),
+            ),
+          if (replying case final re?)
+            Padding(
+              padding: const EdgeInsets.fromLTRB(18, 4, 8, 0),
+              child: Row(
+                children: [
+                  Expanded(child: _About(re.kind)),
+                  TextButton(
+                    onPressed: () => setState(() => replying = null),
+                    child: Text(t('Cancel')),
+                  ),
+                ],
               ),
             ),
           SafeArea(
@@ -714,6 +779,7 @@ class _ConversationScreenState extends State<ConversationScreen> {
         Expanded(
           child: TextField(
             controller: field,
+            focusNode: writing,
             // GIFs and stickers from the keyboard (Gboard and others).
             contentInsertionConfiguration: ContentInsertionConfiguration(
               allowedMimeTypes: const [
@@ -958,6 +1024,18 @@ class _DetailsState extends State<_Details> {
               style: label,
             ),
             for (final p in members) _memberRow(context, p),
+            if (LiveHooks.open case final open?)
+              ListTile(
+                contentPadding: EdgeInsets.zero,
+                leading: const Icon(Icons.volunteer_activism_outlined),
+                title: Text(t('Prayer pairs')),
+                subtitle: Text(t('Someone to pray for, new each week')),
+                trailing: const Icon(Icons.chevron_right),
+                onTap: () {
+                  Navigator.of(context).pop();
+                  open('live/pairs');
+                },
+              ),
           ] else ...[
             Text(c.title, style: theme.textTheme.headlineSmall),
             const SizedBox(height: 6),
@@ -1211,8 +1289,10 @@ class _Bubble extends StatelessWidget {
     required this.time,
     required this.onPray,
     required this.onTap,
+    required this.onQuick,
   });
 
+  final ValueChanged<ReKind> onQuick;
   final MessagesApi api;
   final String convo;
   final VoidCallback? onCallBack;
@@ -1325,7 +1405,14 @@ class _Bubble extends StatelessWidget {
               ),
             ),
           ),
-        if (m.call case final call?)
+        if (m.re case final re?)
+          Padding(
+            padding: const EdgeInsets.fromLTRB(6, 0, 6, 4),
+            child: _About(re.kind),
+          ),
+        if (m.ask case final ask?)
+          _AskCard(ask: ask, mine: m.mine, onQuick: onQuick, onMore: onTap)
+        else if (m.call case final call?)
           CallNoteView(call: call, onCallBack: onCallBack)
         else ...[
           if (m.media != null)
@@ -1397,6 +1484,150 @@ class _Bubble extends StatelessWidget {
         ),
       ),
       child: row,
+    );
+  }
+}
+
+/// What a reply is about: "About Siege's answer · I'd add".
+class _About extends StatelessWidget {
+  const _About(this.kind);
+
+  final ReKind? kind;
+
+  @override
+  Widget build(BuildContext context) => Text.rich(
+    TextSpan(
+      text: t('About Siege’s answer'),
+      children: [
+        if (kind case final kind?)
+          TextSpan(
+            text: ' · ${t(kind.label)}',
+            style: TextStyle(
+              color: Theme.of(context).colorScheme.primary,
+              fontWeight: FontWeight.w700,
+            ),
+          ),
+      ],
+    ),
+    style: Theme.of(context).textTheme.bodySmall,
+  );
+}
+
+/// A Siege answer in a conversation, for a person's word on it: the question,
+/// the answer and its verses, and three quick replies.
+class _AskCard extends StatefulWidget {
+  const _AskCard({
+    required this.ask,
+    required this.mine,
+    required this.onQuick,
+    required this.onMore,
+  });
+
+  final SiegeAsk ask;
+  final bool mine;
+  final ValueChanged<ReKind> onQuick;
+  final VoidCallback onMore;
+
+  @override
+  State<_AskCard> createState() => _AskCardState();
+}
+
+class _AskCardState extends State<_AskCard> {
+  bool whole = false;
+  late final bible = switch (SiegeHooks.bible) {
+    final repository? => SiegeBible(repository),
+    null => null,
+  };
+
+  void _go(String token) {
+    final passage = bible?.passage(token);
+    final go = SiegeHooks.go;
+    if (passage == null || go == null) return;
+    Navigator.of(context).popUntil((route) => route.isFirst);
+    go(passage);
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    final theme = Theme.of(context);
+    final gold = theme.colorScheme.primary;
+    final long = widget.ask.answer.length > 420;
+    final answer = switch (bible) {
+      final bible? => SiegeAnswer(
+        text: widget.ask.answer,
+        bible: bible,
+        onGo: _go,
+      ),
+      null => Text(widget.ask.answer),
+    };
+    return Container(
+      constraints: const BoxConstraints(maxWidth: 460),
+      padding: const EdgeInsets.fromLTRB(18, 16, 18, 8),
+      decoration: BoxDecoration(
+        borderRadius: BorderRadius.circular(24),
+        border: Border.all(color: gold.withValues(alpha: 0.45)),
+        gradient: RadialGradient(
+          center: Alignment.topRight,
+          radius: 1.3,
+          colors: [
+            Color.alphaBlend(
+              gold.withValues(alpha: 0.2),
+              theme.colorScheme.surfaceContainerHigh,
+            ),
+            theme.colorScheme.surfaceContainerHigh,
+          ],
+        ),
+      ),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            t('Siege said this. Is it right?'),
+            style: TextStyle(color: gold, fontWeight: FontWeight.w700),
+          ),
+          const SizedBox(height: 6),
+          Text(
+            widget.ask.question,
+            style: theme.textTheme.titleLarge?.copyWith(fontFamily: 'Spectral'),
+          ),
+          const SizedBox(height: 8),
+          if (long && !whole)
+            SizedBox(
+              height: 210,
+              child: ClipRect(
+                child: OverflowBox(
+                  alignment: Alignment.topLeft,
+                  maxHeight: double.infinity,
+                  child: answer,
+                ),
+              ),
+            )
+          else
+            answer,
+          if (long)
+            TextButton(
+              onPressed: () => setState(() => whole = !whole),
+              child: Text(whole ? t('Show less') : t('Read all of it')),
+            ),
+          Wrap(
+            spacing: 8,
+            crossAxisAlignment: WrapCrossAlignment.center,
+            children: [
+              if (!widget.mine)
+                for (final kind in ReKind.values)
+                  OutlinedButton(
+                    onPressed: () => widget.onQuick(kind),
+                    child: Text(t(kind.label)),
+                  ),
+              IconButton(
+                tooltip: t('More about this message'),
+                onPressed: widget.onMore,
+                icon: const Icon(Icons.more_horiz),
+              ),
+            ],
+          ),
+        ],
+      ),
     );
   }
 }

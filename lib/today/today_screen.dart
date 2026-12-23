@@ -39,6 +39,7 @@ import '../ui/gallery.dart';
 import '../update/update_views.dart';
 import '../update/updates.dart';
 import '../i18n/i18n.dart';
+import '../live/pairs.dart';
 
 /// Where the app opens: today's reading over its picture, and under it only
 /// what is waiting for the reader.
@@ -163,6 +164,7 @@ class TodayScreen extends StatelessWidget {
               ),
               if (streak.current > 0 || streak.best > 0)
                 StreakCard(streak: streak, now: time),
+              PairCard(settings: settings),
               DevotionalCard(settings: settings),
               if (onTogether case final together?
                   when settings.followed.any(
@@ -900,11 +902,7 @@ class TodayScreen extends StatelessWidget {
             style: Theme.of(context).textTheme.titleLarge,
           ),
           const SizedBox(height: 4),
-          Text(
-            t(
-              'Save a backup somewhere else in case this phone is lost.',
-            ),
-          ),
+          Text(t('Save a backup somewhere else in case this phone is lost.')),
           const SizedBox(height: 8),
           Wrap(
             spacing: 8,

@@ -14,8 +14,10 @@ import 'package:flutter_webrtc/flutter_webrtc.dart';
 
 import '../device/device.dart';
 import '../i18n/i18n.dart';
+import '../siege/siege_screen.dart' show SiegeHooks;
 import 'messages_api.dart';
 import 'messages_screen.dart';
+import 'pray_panel.dart';
 
 class CallScreen extends StatefulWidget {
   const CallScreen({
@@ -24,7 +26,19 @@ class CallScreen extends StatefulWidget {
     required this.convo,
     required this.title,
     required this.video,
+    this.psalm,
+    this.giveUp,
+    this.onAnswered,
   });
+
+  /// Pray with me now: the psalm to open on both screens.
+  final int? psalm;
+
+  /// Stops ringing after this long.
+  final Duration? giveUp;
+
+  /// Someone is on the call.
+  final VoidCallback? onAnswered;
 
   final MessagesApi api;
   final String convo;
@@ -75,12 +89,33 @@ class _CallScreenState extends State<CallScreen> {
   Timer? _tick;
   bool _left = false;
 
+  /// The psalm on both screens; either of the two may turn to another.
+  late int? psalm = widget.psalm;
+  DateTime? _rang;
+
+  void _turnTo(int n) {
+    setState(() => psalm = n);
+    for (final r in remotes) {
+      _send({
+        'type': 'signal',
+        'to': r.peer,
+        'data': {'psalm': n},
+      });
+    }
+  }
+
   @override
   void initState() {
     super.initState();
     _begin();
     _tick = Timer.periodic(const Duration(seconds: 1), (_) {
       if (phase == _Phase.on && mounted) setState(() {});
+      if (widget.giveUp case final most?
+          when phase == _Phase.ringing &&
+              _rang != null &&
+              DateTime.now().difference(_rang!) >= most) {
+        _hangUp();
+      }
     });
   }
 
@@ -168,6 +203,11 @@ class _CallScreenState extends State<CallScreen> {
       (data) => queue = queue.then((_) => _message(data)).catchError((_) {}),
       onDone: () {
         if (ws?.closeCode == 4009) problem = t('This call is full.');
+        if (ws?.closeCode == 4010) {
+          problem = t(
+            'Someone is already praying with them. Thank you for coming.',
+          );
+        }
         _hangUp();
       },
       onError: (_) => _hangUp(),
@@ -263,6 +303,10 @@ class _CallScreenState extends State<CallScreen> {
 
   // The "perfect negotiation" pattern: both sides may offer; the polite one gives way.
   Future<void> _signal(String from, Map data) async {
+    if (data['psalm'] case final int n when n >= 1 && n <= 150) {
+      if (mounted) setState(() => psalm = n);
+      return;
+    }
     final r = remotes.where((x) => x.peer == from).firstOrNull;
     if (r == null) return;
     final pc = r.pc;
@@ -340,13 +384,22 @@ class _CallScreenState extends State<CallScreen> {
         me = m['you'] as String? ?? '';
         final peers = (m['peers'] as List?) ?? const [];
         setState(() => phase = peers.isEmpty ? _Phase.ringing : _Phase.on);
-        if (peers.isNotEmpty) began = DateTime.now();
+        if (peers.isNotEmpty) {
+          began = DateTime.now();
+          widget.onAnswered?.call();
+        } else {
+          _rang = DateTime.now();
+        }
         // The one who arrives makes the offers.
         for (final p in peers) {
           if (p is Map) await _connect(p, polite: false);
         }
       case 'joined':
-        if (m['peer'] case final Map p) await _connect(p, polite: true);
+        if (m['peer'] case final Map p) {
+          widget.onAnswered?.call();
+          await _connect(p, polite: true);
+          if (psalm case final n?) _turnTo(n);
+        }
       case 'signal':
         if (m['data'] case final Map d) {
           await _signal(m['from'] as String? ?? '', d);
@@ -468,6 +521,7 @@ class _CallScreenState extends State<CallScreen> {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final gold = theme.colorScheme.primary;
+    final bible = psalm == null ? null : SiegeHooks.bible;
     final status = switch (phase) {
       _Phase.starting => t('Connecting…'),
       _Phase.ringing => t('Ringing…'),
@@ -494,7 +548,7 @@ class _CallScreenState extends State<CallScreen> {
               children: [
                 Column(
                   children: [
-                    const SizedBox(height: 24),
+                    SizedBox(height: bible == null ? 24 : 10),
                     Text(
                       (camera ? t('Video call') : t('Voice call'))
                           .toUpperCase(),
@@ -511,10 +565,14 @@ class _CallScreenState extends State<CallScreen> {
                         textAlign: TextAlign.center,
                         maxLines: 2,
                         overflow: TextOverflow.ellipsis,
-                        style: theme.textTheme.displaySmall?.copyWith(
-                          color: Colors.white,
-                          fontWeight: FontWeight.w700,
-                        ),
+                        style:
+                            (bible == null
+                                    ? theme.textTheme.displaySmall
+                                    : theme.textTheme.titleLarge)
+                                ?.copyWith(
+                                  color: Colors.white,
+                                  fontWeight: FontWeight.w700,
+                                ),
                       ),
                     ),
                     const SizedBox(height: 4),
@@ -525,7 +583,18 @@ class _CallScreenState extends State<CallScreen> {
                         fontFeatures: [FontFeature.tabularFigures()],
                       ),
                     ),
-                    Expanded(child: _tiles(gold)),
+                    if (bible == null)
+                      Expanded(child: _tiles(gold))
+                    else ...[
+                      _faces(),
+                      Expanded(
+                        child: PrayPanel(
+                          bible: bible,
+                          psalm: psalm!,
+                          onChoose: _turnTo,
+                        ),
+                      ),
+                    ],
                     if (problem.isNotEmpty)
                       Padding(
                         padding: const EdgeInsets.symmetric(horizontal: 24),
@@ -561,6 +630,41 @@ class _CallScreenState extends State<CallScreen> {
       ),
     );
   }
+
+  /// Who is on the call, in a row above the psalm.
+  Widget _faces() => SizedBox(
+    height: remotes.isEmpty ? 12 : 104,
+    child: Row(
+      mainAxisAlignment: MainAxisAlignment.center,
+      children: [
+        for (final r in remotes)
+          Padding(
+            padding: const EdgeInsets.all(8),
+            child: Column(
+              children: [
+                ClipOval(
+                  child: SizedBox.square(
+                    dimension: 62,
+                    child: r.video && r.stream != null
+                        ? RTCVideoView(
+                            r.renderer,
+                            objectFit: RTCVideoViewObjectFit
+                                .RTCVideoViewObjectFitCover,
+                          )
+                        : Avatar(name: r.name, colour: r.colour),
+                  ),
+                ),
+                const SizedBox(height: 4),
+                Text(
+                  r.muted ? '${r.name} · ${t('Muted')}' : r.name,
+                  style: const TextStyle(color: Colors.white70),
+                ),
+              ],
+            ),
+          ),
+      ],
+    ),
+  );
 
   Widget _tiles(Color gold) {
     if (remotes.isEmpty) {

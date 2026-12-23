@@ -1,5 +1,6 @@
 import 'dart:io';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -15,6 +16,8 @@ import 'device/device.dart';
 import 'home_widgets/home_widgets.dart';
 import 'offline/extras.dart';
 import 'plans/group_plans.dart';
+import 'report/broken_part.dart';
+import 'report/problems.dart';
 import 'settings.dart';
 import 'sound/sounds.dart';
 import 'stories/picture_store.dart';
@@ -38,6 +41,9 @@ Future<void> main() async {
     final device = Platform.isAndroid ? const Device() : null;
     if (device != null) repository.inUk = await phoneSeemsInUk(device);
     final preferences = await SharedPreferences.getInstance();
+    Problems.watch(preferences);
+    // A part of a page that breaks says so, with a way to tell us.
+    if (kReleaseMode) ErrorWidget.builder = (_) => const BrokenPart();
     final settings = Settings(preferences);
     await Menus.use(settings.language);
     connectGroups(settings);

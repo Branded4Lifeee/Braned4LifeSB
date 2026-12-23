@@ -10,6 +10,7 @@ import '../i18n/i18n.dart';
 import '../messages/messages_api.dart' show Unread;
 import '../plans/group_plans.dart';
 import '../plans_screen.dart';
+import '../live/live_page.dart' show LiveHooks;
 import '../settings.dart';
 import '../study/my_studies.dart';
 import '../study/studies_screen.dart';
@@ -92,6 +93,20 @@ class TogetherHub extends StatelessWidget {
               ),
               onTap: open,
             ),
+          if (LiveHooks.open case final open?) ...[
+            GalleryRow(
+              leading: const Icon(Icons.ring_volume_outlined),
+              title: t('Pray with me now'),
+              under: t('One button rings the people you trust'),
+              onTap: () => open('live/pray'),
+            ),
+            GalleryRow(
+              leading: const Icon(Icons.volunteer_activism_outlined),
+              title: t('Prayer pairs'),
+              under: t('Someone to pray for, new each week'),
+              onTap: () => open('live/pairs'),
+            ),
+          ],
           _FriendCard(onFriend: onFriend),
           _Label(t('Your groups')),
           if (groups.isEmpty)

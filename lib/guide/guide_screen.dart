@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 
 import '../data/bible_repository.dart';
 import '../data/user_data.dart';
+import '../i18n/i18n.dart';
+import '../live/live_page.dart' show LiveHooks;
 import '../settings.dart';
 import '../study/paths_content.dart';
 import '../study/paths_screen.dart';
@@ -106,6 +108,15 @@ class _GuideScreenState extends State<GuideScreen> {
               ],
             ),
             if (_showsHelp) const UrgentHelpCard(),
+            if (LiveHooks.open case final open? when chosen.isNotEmpty)
+              Padding(
+                padding: const EdgeInsets.only(top: 12),
+                child: OutlinedButton.icon(
+                  icon: const Icon(Icons.ring_volume_outlined),
+                  label: Text(t('Pray with me now')),
+                  onPressed: () => open('live/pray'),
+                ),
+              ),
             if (unmatched)
               const Padding(
                 padding: EdgeInsets.only(top: 16),
