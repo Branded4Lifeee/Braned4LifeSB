@@ -118,8 +118,8 @@
   // messages between the people in it and keeps nothing (worker/room.ts).
   // Siege's questions and sermon plans each run in a SiegeJob, so they finish
   // even when the phone leaves the app (worker/siege/job.ts).
-  "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }, { "name": "SIEGE_JOBS", "class_name": "SiegeJob" }, { "name": "LIVE", "class_name": "LiveRoom" }] },
-  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }, { "tag": "v2", "new_sqlite_classes": ["SiegeJob"] }, { "tag": "v3", "new_sqlite_classes": ["LiveRoom"] }],
+  "durable_objects": { "bindings": [{ "name": "ROOMS", "class_name": "Room" }, { "name": "SIEGE_JOBS", "class_name": "SiegeJob" }, { "name": "LIVE", "class_name": "LiveRoom" }, { "name": "CALLS", "class_name": "CallRoom" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Room"] }, { "tag": "v2", "new_sqlite_classes": ["SiegeJob"] }, { "tag": "v3", "new_sqlite_classes": ["LiveRoom"] }, { "tag": "v4", "new_sqlite_classes": ["CallRoom"] }],
   // Notifications waiting to go, the prayer hour, and tidying (worker/index.ts, scheduled).
   "triggers": { "crons": ["* * * * *"] },
   // Siege's models on Cloudflare Workers AI (notes/SIEGE.md). Change them here

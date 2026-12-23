@@ -13,6 +13,7 @@ import { siege } from './siege/index';
 import { kofi } from './siege/kofi';
 import { groupChat } from './chat';
 import { messagesApi, tidyVoices } from './messages';
+import { tidyMedia } from './media';
 import { pushApi, sendQueued } from './push';
 import { liveApi, daily, noon } from './things';
 import { roomsApi } from './rooms';
@@ -20,6 +21,7 @@ import { publicStudies } from './public';
 
 export { Room } from './room';
 export { LiveRoom } from './liveroom';
+export { CallRoom } from './callroom';
 export { SiegeJob } from './siege/job';
 
 interface Env {
@@ -31,6 +33,8 @@ interface Env {
   ROOMS?: DurableObjectNamespace;
   /** Live rooms (worker/liveroom.ts). */
   LIVE?: DurableObjectNamespace;
+  /** Calls in messages (worker/callroom.ts). */
+  CALLS?: DurableObjectNamespace;
   /** Sends notifications to the Android app (worker/push.ts). */
   FIREBASE_SERVICE_ACCOUNT?: string;
   /** Siege's Bible database (worker/siege). Missing until the Website workflow has loaded it. */
@@ -197,6 +201,7 @@ export default {
     if (at.getUTCHours() === 16 && at.getUTCMinutes() === 7) {
       await daily(db, env as never, event.scheduledTime);
       if (env.FILES) await tidyVoices(db, env.FILES as never, event.scheduledTime);
+      if (env.FILES) await tidyMedia(db as never, env.FILES as never, event.scheduledTime);
     }
   },
 } satisfies ExportedHandler<Env>;

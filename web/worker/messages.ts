@@ -6,6 +6,8 @@
 // There is no search of accounts. New messages are fetched by polling.
 import { notify } from './push';
 import { currentSession, fail, json, overLimit, readBody, type D1Database } from './account';
+import { takeMedia, serveMedia, firstLink, linkPreview, linkImage, type MediaFiles, type Link } from './media';
+import { iceServers, CALL_QUIET_MS } from './calls';
 
 export interface MessagesEnv {
   DB?: D1Database;
@@ -17,6 +19,67 @@ export interface MessagesEnv {
     list(options: { prefix: string; cursor?: string; limit?: number }): Promise<{ objects: { key: string; uploaded: Date }[]; truncated: boolean; cursor?: string }>;
   };
   FIREBASE_SERVICE_ACCOUNT?: string;
+  /** Calls: one CallRoom per conversation (worker/calls.ts). */
+  CALLS?: { idFromName(name: string): unknown; get(id: unknown): { fetch(request: Request): Promise<Response> } };
+  CALLS_TURN_KEY_ID?: string;
+  CALLS_TURN_TOKEN?: string;
+}
+
+/** What a message carries besides words: a picture, GIF or video, a link's preview, or a call. */
+export interface Attached {
+  media: { kind: 'image' | 'gif' | 'video'; w: number | null; h: number | null } | null;
+  link: Omit<Link, 'image'> & { image: boolean } | null;
+  call: { video: boolean; seconds: number | null; missed: boolean } | null;
+}
+
+/** A call ringing for someone. */
+export interface Ringing {
+  convo: string;
+  title: string;
+  group: boolean;
+  from: Person;
+  video: boolean;
+  started: number;
+}
+
+const parseJson = <T>(s: string | null): T | null => {
+  if (!s) return null;
+  try {
+    return JSON.parse(s) as T;
+  } catch {
+    return null;
+  }
+};
+
+function attached(r: { media: string | null; media_kind: string | null; media_w: number | null; media_h: number | null; link: string | null; call: string | null }): Attached {
+  const link = parseJson<Link>(r.link);
+  return {
+    media: r.media ? { kind: (r.media_kind as 'image' | 'gif' | 'video') ?? 'image', w: r.media_w, h: r.media_h } : null,
+    link: link ? { url: link.url, title: link.title, about: link.about, site: link.site, image: !!link.image } : null,
+    call: parseJson(r.call),
+  };
+}
+
+/** Calls ringing for [me] now: in their conversations, started by someone else, not muted or blocked. */
+export async function ringing(db: D1Database, me: string, now: number): Promise<Ringing[]> {
+  type Row = { convo: string; kind: string; title: string; by: string; name: string | null; colour: number | null; video: number; started: number; pair: string | null };
+  const rows = await db
+    .prepare(
+      `SELECT k.convo, c.kind, c.title, c.pair, k.by, u.name, u.colour, k.video, k.started FROM calls k
+       JOIN convo_members m ON m.convo = k.convo AND m.user = ?
+       JOIN convos c ON c.id = k.convo LEFT JOIN users u ON u.id = k.by
+       WHERE k.by != ? AND k.seen > ? AND m.muted = 0 AND k.by NOT IN (SELECT blocked FROM blocks WHERE user = ?)`,
+    )
+    .bind(me, me, now - CALL_QUIET_MS, me)
+    .all<Row>();
+  return rows.results.map((r) => ({
+    convo: r.convo,
+    title: r.kind === 'group' ? r.title : r.name ?? 'Someone',
+    group: r.kind === 'group',
+    from: { id: r.by, name: r.name ?? 'Someone', colour: r.colour ?? 0 },
+    video: !!r.video,
+    started: r.started,
+  }));
 }
 
 /** Voice notes: a minute and a half at most, in what phones record. */
@@ -80,6 +143,9 @@ export interface Message {
   /** Seconds of speech, for a voice note. */
   voice: number | null;
   answered: boolean;
+  media: Attached['media'];
+  link: Attached['link'];
+  call: Attached['call'];
 }
 
 /** One row on the list of conversations. */
@@ -136,12 +202,12 @@ async function members(db: D1Database, convo: string, me: string): Promise<Membe
 }
 
 async function messages(db: D1Database, convo: string, me: string, after: number): Promise<Message[]> {
-  const select = `SELECT c.n, c.user, u.name, u.colour, c.text, c.prayer, c.at, c.voice, c.seconds, c.answered,
+  const select = `SELECT c.n, c.user, u.name, u.colour, c.text, c.prayer, c.at, c.voice, c.seconds, c.answered, c.media, c.media_kind, c.media_w, c.media_h, c.link, c.call,
     (SELECT count(*) FROM convo_praying p WHERE p.n = c.n) AS praying,
     (SELECT count(*) FROM convo_praying p WHERE p.n = c.n AND p.user = ?) AS mine_praying
     FROM convo_messages c LEFT JOIN users u ON u.id = c.user
     WHERE c.convo = ? AND c.user NOT IN (SELECT blocked FROM blocks WHERE user = ?)`;
-  type Row = { n: number; user: string; name: string | null; colour: number | null; text: string; prayer: number; at: number; praying: number; mine_praying: number; voice: string | null; seconds: number | null; answered: number | null };
+  type Row = { n: number; user: string; name: string | null; colour: number | null; text: string; prayer: number; at: number; praying: number; mine_praying: number; voice: string | null; seconds: number | null; answered: number | null; media: string | null; media_kind: string | null; media_w: number | null; media_h: number | null; link: string | null; call: string | null };
   const rows = after
     ? (await db.prepare(`${select} AND c.n > ? ORDER BY c.n LIMIT ${PAGE}`).bind(me, convo, me, after).all<Row>()).results
     : (await db.prepare(`${select} ORDER BY c.n DESC LIMIT ${FIRST}`).bind(me, convo, me).all<Row>()).results.reverse();
@@ -156,6 +222,7 @@ async function messages(db: D1Database, convo: string, me: string, after: number
     iPray: !!r.mine_praying,
     voice: r.voice ? r.seconds ?? 0 : null,
     answered: !!r.answered,
+    ...attached(r),
   }));
 }
 
@@ -354,7 +421,8 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
   const me = session.user;
 
   if (parts.length === 0 && method === 'GET') return json(await list(db, me));
-  if (parts[0] === 'unread' && parts.length === 1 && method === 'GET') return json({ unread: await unreadCount(db, me) });
+  if (parts[0] === 'unread' && parts.length === 1 && method === 'GET') return json({ unread: await unreadCount(db, me), calls: await ringing(db, me, now).catch(() => []) });
+  if (parts[0] === 'ice' && parts.length === 1 && method === 'GET') return json({ iceServers: await iceServers(env) });
 
   if (parts[0] === 'me' && parts.length === 1 && (method === 'GET' || method === 'POST')) {
     return json({ code: await linkCode(db, me, method === 'POST') });
@@ -448,7 +516,10 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
   }
 
   const voicePost = sub[0] === 'voice' && sub.length === 1 && method === 'POST';
-  if ((!sub.length && method === 'POST') || voicePost) {
+  const mediaPost = sub[0] === 'media' && sub.length === 1 && method === 'POST';
+  if ((!sub.length && method === 'POST') || voicePost || mediaPost) {
+    let media: Awaited<ReturnType<typeof takeMedia>> | null = null;
+    let link: Link | null = null;
     let text = '';
     let prayer = 0;
     let voice: string | null = null;
@@ -466,14 +537,29 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
       voice = `voice/${convo.id}/${newCode(16)}`;
       // What an app from before voice notes shows.
       text = `🎙 ${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+    } else if (mediaPost) {
+      if (!env.FILES) return fail('Photos and videos are not on yet.', 503);
+      const asked = new URL(request.url).searchParams;
+      prayer = asked.get('prayer') === '1' ? 1 : 0;
+      text = clean(asked.get('text'), LONGEST);
     } else {
       const body = await readBody(request);
       text = clean(body?.text, LONGEST);
       if (!text) return fail('Write something first.', 400);
       prayer = body?.prayer === true ? 1 : 0;
     }
+    if (other && (await blockedEither(db, me, other))) return fail('You cannot message this person.', 403);
+    if (mediaPost) {
+      if (await overLimit(db, 'media', request, now, me)) return fail('Too many photos and videos. Wait a while and try again.', 429);
+      media = await takeMedia(request, convo.id, env.FILES as unknown as MediaFiles, `media/${convo.id}/${newCode(16)}`);
+      if (typeof media === 'string') return fail(media, 400);
+      // What an app from before photos shows, and the list of conversations.
+      const label = media.kind === 'video' ? '🎞 Video' : media.kind === 'gif' ? 'GIF' : '📷 Photo';
+      text = text ? `${label}: ${text}` : label;
+    }
+    const linkAt = !voicePost ? firstLink(text) : null;
+    if (linkAt) link = await linkPreview(linkAt);
     if (other) {
-      if (await blockedEither(db, me, other)) return fail('You cannot message this person.', 403);
       // They may have left the conversation: bring them back so they see it.
       await db.prepare('INSERT OR IGNORE INTO convo_members (convo, user, role, joined) VALUES (?, ?, ?, ?)').bind(convo.id, other, 'member', now).run();
     }
@@ -482,7 +568,11 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
       if (await overLimit(db, 'voice', request, now, me)) return fail('Too many messages. Wait a while and try again.', 429);
       await env.FILES!.put(voice, sound!, { httpMetadata: { contentType: type } });
     }
-    const row = await db.prepare('INSERT INTO convo_messages (convo, user, text, prayer, at, voice, seconds) VALUES (?, ?, ?, ?, ?, ?, ?) RETURNING n').bind(convo.id, me, text, prayer, now, voice, seconds).first<{ n: number }>();
+    const m = media && typeof media !== 'string' ? media : null;
+    const row = await db
+      .prepare('INSERT INTO convo_messages (convo, user, text, prayer, at, voice, seconds, media, media_kind, media_w, media_h, link) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) RETURNING n')
+      .bind(convo.id, me, text, prayer, now, voice, seconds, m?.key ?? null, m?.kind ?? null, m?.w ?? null, m?.h ?? null, link ? JSON.stringify(link) : null)
+      .first<{ n: number }>();
     await db.batch([
       db.prepare('UPDATE convos SET last = ? WHERE id = ?').bind(now, convo.id),
       db.prepare('UPDATE convo_members SET seen = ? WHERE convo = ? AND user = ?').bind(row!.n, convo.id, me),
@@ -491,7 +581,10 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
     const me_ = await db.prepare('SELECT id, name, colour FROM users WHERE id = ?').bind(me).first<Person>();
     const from = me_ ?? { id: me, name: 'You', colour: 0 };
     later(tellMembers(db, env, convo, from, voice ? (prayer ? 'A spoken prayer' : 'A voice note') : text, !!prayer, now));
-    const message: Message = { n: row!.n, from, text, prayer: !!prayer, at: now, mine: true, praying: 0, iPray: false, voice: seconds, answered: false };
+    const message: Message = {
+      n: row!.n, from, text, prayer: !!prayer, at: now, mine: true, praying: 0, iPray: false, voice: seconds, answered: false,
+      ...attached({ media: m?.key ?? null, media_kind: m?.kind ?? null, media_w: m?.w ?? null, media_h: m?.h ?? null, link: link ? JSON.stringify(link) : null, call: null }),
+    };
     return json({ message }, 201);
   }
 
@@ -509,6 +602,59 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
     }
     if (steps.length) await db.batch(steps);
     return json({ convo: await summary(db, me, convo.id) });
+  }
+
+  if (sub[0] === 'call' && sub.length === 1) {
+    // Start a call, or join the one going on.
+    if (method === 'POST') {
+      if (other && (await blockedEither(db, me, other))) return fail('You cannot message this person.', 403);
+      const body = await readBody(request);
+      const video = body?.video === true;
+      const going = await db.prepare('SELECT by, video, started FROM calls WHERE convo = ? AND seen > ?').bind(convo.id, now - CALL_QUIET_MS).first<{ by: string; video: number; started: number }>();
+      if (going) return json({ call: { by: going.by, video: !!going.video, started: going.started, mine: going.by === me } });
+      if (await overLimit(db, 'call', request, now, me)) return fail('Too many calls. Wait a while and try again.', 429);
+      const people = await db.prepare('SELECT count(*) AS n FROM convo_members WHERE convo = ?').bind(convo.id).first<{ n: number }>();
+      if ((people?.n ?? 0) > 50) return fail('Calls are for groups of up to 50 members, with 8 on a call at once.', 403);
+      await db.prepare('INSERT OR REPLACE INTO calls (convo, by, video, started, answered, seen) VALUES (?, ?, ?, ?, NULL, ?)').bind(convo.id, me, video ? 1 : 0, now, now).run();
+      const me_ = await db.prepare('SELECT id, name, colour FROM users WHERE id = ?').bind(me).first<Person>();
+      const name = me_?.name ?? 'Someone';
+      const rows = await db
+        .prepare('SELECT user FROM convo_members WHERE convo = ? AND user != ? AND muted = 0 AND user NOT IN (SELECT user FROM blocks WHERE blocked = ?)')
+        .bind(convo.id, me, me)
+        .all<{ user: string }>();
+      const what = video ? 'video call' : 'voice call';
+      later(
+        notify(db, env, rows.results.map((r) => r.user), 'messages', {
+          title: convo.kind === 'group' ? convo.title : name,
+          body: convo.kind === 'group' ? `${name} started a ${what}` : `Incoming ${what}`,
+          plain: `Incoming ${what}`,
+          open: `messages/${convo.id}?call=1`,
+          tag: `call-${convo.id}`,
+        }, now),
+      );
+      return json({ call: { by: me, video, started: now, mine: true } }, 201);
+    }
+    // The call's room: introductions between the phones and browsers in it.
+    if (method === 'GET' && request.headers.get('upgrade')?.toLowerCase() === 'websocket') {
+      if (!env.CALLS) return fail('Calls are not on yet.', 503);
+      const going = await db.prepare('SELECT 1 FROM calls WHERE convo = ? AND seen > ?').bind(convo.id, now - CALL_QUIET_MS).first();
+      if (!going) return fail('This call has ended.', 404);
+      const me_ = await db.prepare('SELECT name, colour FROM users WHERE id = ?').bind(me).first<{ name: string; colour: number }>();
+      const headers = new Headers(request.headers);
+      headers.set('x-convo', convo.id);
+      headers.set('x-user', me);
+      headers.set('x-name', encodeURIComponent(me_?.name ?? 'Someone'));
+      headers.set('x-colour', String(me_?.colour ?? 0));
+      return env.CALLS.get(env.CALLS.idFromName(convo.id)).fetch(new Request(request.url, { headers }));
+    }
+    // Saying no to a ringing call.
+    if (method === 'DELETE') {
+      if (env.CALLS) {
+        const headers = new Headers({ 'x-convo': convo.id, 'x-user': me });
+        await env.CALLS.get(env.CALLS.idFromName(convo.id)).fetch(new Request('https://call/decline', { method: 'POST', headers }));
+      }
+      return json({ ok: true });
+    }
   }
 
   if (sub[0] === 'read' && sub.length === 1 && method === 'POST') {
@@ -553,7 +699,10 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
   if (sub[0] === 'm' && sub.length >= 2) {
     const n = Number(sub[1]);
     if (!Number.isInteger(n) || n < 1) return fail('Not found', 404);
-    const msg = await db.prepare('SELECT n, user, text, prayer, voice, answered FROM convo_messages WHERE n = ? AND convo = ?').bind(n, convo.id).first<{ n: number; user: string; text: string; prayer: number; voice: string | null; answered: number | null }>();
+    const msg = await db
+      .prepare('SELECT n, user, text, prayer, voice, answered, media, link FROM convo_messages WHERE n = ? AND convo = ?')
+      .bind(n, convo.id)
+      .first<{ n: number; user: string; text: string; prayer: number; voice: string | null; answered: number | null; media: string | null; link: string | null }>();
     if (!msg) return fail('That message is gone.', 404);
 
     if (sub.length === 2 && method === 'DELETE') {
@@ -562,7 +711,18 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
       if (!may) return fail('Only the person who wrote this can take it back.', 403);
       await db.prepare('DELETE FROM convo_messages WHERE n = ?').bind(n).run();
       if (msg.voice) await env.FILES?.delete(msg.voice);
+      if (msg.media) await env.FILES?.delete(msg.media);
       return json({ ok: true });
+    }
+
+    if (sub.length === 3 && sub[2] === 'media' && (method === 'GET' || method === 'HEAD')) {
+      if (!msg.media || !env.FILES) return fail('That message is gone.', 404);
+      return serveMedia(request, env.FILES as unknown as MediaFiles, msg.media);
+    }
+
+    if (sub.length === 3 && sub[2] === 'link-image' && method === 'GET') {
+      const image = parseJson<Link>(msg.link)?.image;
+      return image ? linkImage(image) : fail('That message is gone.', 404);
     }
 
     if (sub.length === 3 && sub[2] === 'voice' && method === 'GET') {
