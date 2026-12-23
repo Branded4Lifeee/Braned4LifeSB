@@ -27,7 +27,7 @@ export function kindOf(b: Book): string | null {
 /** What Siege is told about the person's choice. */
 export function libraryNote(library: Library, books: Book[]): string {
   if (library === 'bible') return 'The person keeps to the 66 books: do not use or cite any other book unless they ask about one by name.';
-  if (library === 'apocrypha') return 'The person’s library is the 66 books and the Apocrypha: use the Apocrypha where it helps (search with scope "apocrypha" for it alone), and say which it is each time.';
+  if (library === 'apocrypha') return 'The person’s library is the 66 books and the Apocrypha: when the research holds a passage of it that speaks to the question, bring it in (search with scope "apocrypha" for it alone), and say which it is each time.';
   const codes = books.filter((b) => b.canon === 'other').map((b) => `${b.code}=${b.name}`).join(', ');
-  return `The person’s library is every old writing here, not only the Bible: early church letters, Josephus, Enoch, later gospels. Where one of them truly helps, use one or two (search with scope "outside" for them alone) and say in the same sentence what kind of book it is and that it is not Scripture, unless a church holds it so. Build the answer itself on the Bible. Codes of these books: ${codes}.`;
+  return `The person’s library is every old writing here, not only the Bible: early church letters, Josephus, Enoch, later gospels. They chose this to hear from these books, so when the research holds one that speaks to the question, bring in one or two (search with scope "apocrypha" or "outside" for them alone) and say in the same sentence what kind of book it is and that it is not Scripture, unless a church holds it so. Build the answer itself on the Bible. Codes of these books: ${codes}.`;
 }

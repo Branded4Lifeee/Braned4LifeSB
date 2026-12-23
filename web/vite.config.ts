@@ -12,7 +12,7 @@ function filesIn(dir: string, root: string): string[] {
 }
 
 /** Siege's voice is big and asked for only by people who use it: kept when first used, not with the app. */
-const VOICE_FILE = /(ort-wasm|speaker\.worker)[^/]*$/;
+const VOICE_FILE = /(ort-wasm|speaker\.worker|listener\.worker|siege-engine|engine)[^/]*$/;
 
 /** Writes sw.js with this build's files and a version made from them. */
 function serviceWorker(): Plugin {
@@ -41,6 +41,6 @@ export default defineConfig({
   base: '/StudyBible/',
   plugins: [svelte(), serviceWorker()],
   worker: { format: 'es' },
-  build: { target: 'es2022', outDir: 'dist/StudyBible', emptyOutDir: true, assetsInlineLimit: 0 },
+  build: { target: 'es2022', outDir: 'dist/StudyBible', emptyOutDir: true, assetsInlineLimit: 0, rolldownOptions: { input: { index: join(__dirname, 'index.html'), engine: join(__dirname, 'siege-engine.html') } } },
   test: { include: ['tests/**/*.test.ts'], environment: 'node' },
 });

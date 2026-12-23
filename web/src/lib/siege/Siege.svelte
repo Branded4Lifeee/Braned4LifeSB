@@ -8,7 +8,7 @@
   import type { Place } from '../settings.svelte';
   import UrgentHelp from '../UrgentHelp.svelte';
   import { siege, ask, retry, newConversation, deleteConversation, deleteAll, saveSettings, loadMemories, forgetMemory, forgetAllMemories, answerProposal, TRADITION_NAMES, type Said } from './siege.svelte';
-  import { blocks, plainText, parseToken } from './answer';
+  import { blocks, plainText, parseToken, tokenName } from './answer';
   import Answer from './Answer.svelte';
   import SermonPlanner from './SermonPlanner.svelte';
   import SiegeTools, { TOOLS, type Tool } from './SiegeTools.svelte';
@@ -68,17 +68,7 @@
   const stage: Stage = $derived(siege.busy ? stageOf(siege.status?.text, !!siege.partial) : flash ? 'done' : 'idle');
   const brainSize = $derived(siege.busy && !siege.partial ? 'full' : !conversation ? 'large' : siege.busy ? 'medium' : 'small');
 
-  function nameOf(tok: string): string {
-    const p = parseToken(tok);
-    const b = p && byCode.get(p.code);
-    if (!p || !b) return tok;
-    const one = b.chapters === 1;
-    const place = (c: number, v: number | null) => (v === null ? `${c}` : one ? `${v}` : `${c}:${v}`);
-    let s = `${b.code === 'PSA' && p.c1 === p.c2 ? t('Psalm') : b.name} ${place(p.c1, p.v1)}`;
-    if (p.c2 !== p.c1) s += `–${place(p.c2, p.v2)}`;
-    else if (p.v2 !== null && p.v2 !== p.v1) s += `–${p.v2}`;
-    return s;
-  }
+  const nameOf = (tok: string) => tokenName(tok, byCode, t('Psalm'));
 
   function openInReader(tok: string) {
     const p = parseToken(tok);

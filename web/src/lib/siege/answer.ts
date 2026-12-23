@@ -103,3 +103,16 @@ export function parseToken(tok: string): { code: string; c1: number; v1: number 
   }
   return { code: m[1], c1, v1, c2, v2 };
 }
+
+/** "Romans 8:28–30" for a token, "Jude 3", "Psalm 23"; the token itself when it names no book here. */
+export function tokenName(tok: string, books: Map<string, { code: string; name: string; chapters: number }>, psalm = 'Psalm'): string {
+  const p = parseToken(tok);
+  const b = p && books.get(p.code);
+  if (!p || !b) return tok;
+  const one = b.chapters === 1;
+  const place = (c: number, v: number | null) => (v === null ? `${c}` : one ? `${v}` : `${c}:${v}`);
+  let s = `${b.code === 'PSA' && p.c1 === p.c2 ? psalm : b.name} ${place(p.c1, p.v1)}`;
+  if (p.c2 !== p.c1) s += `–${place(p.c2, p.v2)}`;
+  else if (p.v2 !== null && p.v2 !== p.v1) s += `–${p.v2}`;
+  return s;
+}

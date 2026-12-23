@@ -234,6 +234,7 @@ const SCOPES: Record<string, string> = {
   nt: "section = 'New Testament'",
   bible: "canon = 'protestant'",
   apocrypha: "canon != 'protestant' AND section = 'Apocrypha'",
+  beside: "canon != 'protestant'",
   outside: "canon != 'protestant' AND section != 'Apocrypha'",
   all: '1',
 };
@@ -252,9 +253,8 @@ async function searchBible(ctx: ToolContext, input: { query: string; scope?: str
   const limit = Math.min(Math.max(input.limit ?? 15, 1), 25);
   // With a wider library, the Bible keeps the larger half, so many old writings never crowd it out.
   if (!input.scope && ctx.library && ctx.library !== 'bible') {
-    const beside = ctx.library === 'all' ? ['outside'] : ['apocrypha'];
     const some = Math.max(2, Math.floor(limit / 3));
-    const parts = await Promise.all([searchBible(ctx, { ...input, scope: 'bible', limit: limit - some }), ...beside.map((scope) => searchBible(ctx, { ...input, scope, limit: some }))]);
+    const parts = await Promise.all([searchBible(ctx, { ...input, scope: 'bible', limit: limit - some }), searchBible(ctx, { ...input, scope: ctx.library === 'all' ? 'beside' : 'apocrypha', limit: some })]);
     return { query: input.query, found: parts.flatMap((p) => p.found) };
   }
   const scope = (input.scope ?? 'bible').toLowerCase();
