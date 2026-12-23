@@ -1,0 +1,47 @@
+# Ten scenes to hear with headphones, in the words of the Berean Standard Bible.
+# @id | verses | title, then who | voice for everyone who speaks
+# (tool/voices/cast.py says what a voice is).
+# `who chapter:verse/n` changes who says the n-th piece of a verse, or - drops it.
+
+@sea | EXO 14:21-27 | The sea opens
+Egyptians | a3 -1 +a4 +m2
+God | m4 -3 hall
+
+@jericho | JOS 6:15,16,20 | The walls of Jericho
+Joshua | a3
+
+@carmel | 1KI 18:36-39 | Fire on Mount Carmel
+Elijah | a4 -1
+People | a2 +m2 +a3 +f1 +m4
+
+@furnace | DAN 3:19-25 | Four men in the fire
+Nebuchadnezzar | m4 -2
+Advisers to king | a4 +m2
+who 3:24/2 | Nebuchadnezzar
+
+@lions | DAN 6:16-22 | Daniel among the lions
+Darius | a4
+Daniel | a1 -1
+
+@shepherds | LUK 2:8-15 | The night over Bethlehem
+Angel | f5 hall
+Great company of heavenly host | f1 +m4 +f6 +a2 hall
+Shepherds outside Bethlehem | m2
+
+@storm | MRK 4:35-41 | The storm is told to stop
+Jesus | deep
+Disciples | a1 +m2 +a3
+
+@garden | JHN 20:11-16 | Mary in the garden
+Angels in white | f5 hall
+Mary Magdalene | f6
+Jesus | deep
+who 20:16/5 | -
+who 20:16/6 | -
+
+@pentecost | ACT 2:1-6 | A wind fills the house
+
+@prison | ACT 16:25-31 | Midnight in the prison
+Paul | a4
+Jailer in Philippi | m2 -1
+who 16:31/2 | Paul

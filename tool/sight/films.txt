@@ -1,0 +1,102 @@
+# The word films: a verse, and the words of it acting out what they say.
+#
+# @id | verse it starts at | title
+# then the lines, in the order they are heard, in the words of the King James:
+#   effect | words
+# *word* is large, **word** is as wide as the screen, / starts a new row, and
+# ^ before a word is a moment the picture waits for.
+# The first film is drawn by hand in web/src/rooms/films/light.ts.
+
+@light | GEN 1:1 | Let there be light
+rise | In the beginning / **God** / created the heaven / and the earth.
+break | And the *earth* was / *without* *form,* / and / **void;** / and / *darkness* / was upon the face / of the *deep.*
+drift | And the *Spirit* / of *God* / *moved* upon / the face of / the *waters.*
+fade | And God said,
+fade | Let there / be *light:*
+burn | and there was / **^light.**
+rise | And God saw the *light,* / that it was *good:* / and God ^divided the light / from the *darkness.*
+rise | And God called the light / **Day,** / and the darkness he called / **Night.**
+rise | And the *evening* / and the *morning* / were the / first *day.*
+
+@flood | GEN 7:11 | The flood
+break | the same day were all the / *fountains* / of the great / **deep** / ^broken up,
+fall | and the *windows* / of *heaven* / were ^opened.
+fall | And the **rain** / was upon the earth / *forty* *days* / and / *forty* *nights.*
+float | And the *waters* / *prevailed,* / and were increased greatly / upon the earth; / and the **ark** / went upon the face / of the waters.
+drown | And the waters / *prevailed* *exceedingly* / upon the earth; / and all the high *hills,* / that were under / the whole heaven, / were **^covered.**
+float | And *God* / **^remembered** / *Noah,*
+rise | and God made a *wind* / to pass over the earth, / and the waters *asswaged;*
+
+@sea | EXO 14:21 | The sea opens
+rise | And *Moses* / stretched out his *hand* / over the **sea;**
+gale | and the *LORD* / caused the sea to go *back* / by a strong / *east* *wind* / all that night,
+part | and made the sea *dry* *land,* / and the waters were / **^divided.**
+rise | And the children of Israel / went into the *midst* / of the sea / upon the *dry* *ground:*
+part | and the waters were a **wall** / unto them / on their *right* hand, / and on their *left.*
+drown | and the sea ^returned / to his *strength* / when the *morning* / appeared;
+rise | Thus the *LORD* / **saved** / *Israel* / that day
+
+@wall | JOS 6:15 | The wall falls
+march | And it came to pass / on the *seventh* *day,* / that they rose early / about the *dawning* of the day,
+march | and compassed the city / after the same manner / **seven** / *times:*
+fade | And it came to pass / at the *seventh* *time,* / when the *priests* / blew with the / *^trumpets,*
+burn | Joshua said unto the people, / **Shout;** / for the LORD hath given you / the *city.*
+rise | and the *people* / *shouted* / with a *great* / **^shout,**
+shatter | that the / **wall** / ^fell *down* / *flat,*
+
+@whisper | 1KI 19:11 | A still small voice
+rise | And, behold, / the *LORD* / *passed* *by,*
+gale | and a *great* and *strong* / **^wind** / rent the *mountains,* / and brake in pieces / the *rocks* / before the LORD;
+fade | but the LORD was / *not* / in the wind:
+shatter | and after the wind an / *^earthquake;*
+fade | but the LORD was / *not* / in the earthquake:
+burn | And after the earthquake a / **^fire;**
+fade | but the LORD was / *not* / in the fire:
+hush | and after the fire / ^a still small voice.
+
+@bones | EZK 37:1 | The dry bones
+rise | The *hand* / of the LORD / was upon *me,*
+break | and set me down / in the midst / of the *valley* / which was full of / **bones,**
+fade | and, lo, they were / very *dry.*
+fade | And he said unto me, / *Son* of *man,* / can these bones / **live?**
+gather | and as I prophesied, / there was a *noise,* / and behold a *^shaking,* / and the / **bones** / came *together,* / bone to his bone.
+gale | Come from the *four* *winds,* / O / **^breath,** / and breathe upon these slain, / that they may *live.*
+rise | and the *breath* / came into them, / and they / **^lived,**
+stand | and *stood* *up* / upon their feet, / an exceeding great / **army.**
+
+@eagles | ISA 40:28 | Wings as eagles
+rise | Hast thou not *known?* / hast thou not *heard,*
+rise | that the *everlasting* / **God,** / the LORD, / the *Creator* / of the ends / of the earth,
+fade | *fainteth* not, / neither is *weary?*
+drown | Even the *youths* / shall *faint* / and be *weary,* / and the young men / shall utterly / **fall:**
+rise | But they that / *wait* / upon the *LORD* / shall *renew* / their **strength;**
+soar | they shall / *^mount* *up* / with *wings* / as / **eagles;**
+gale | they shall **run,** / and not be *weary;*
+rise | and they shall / **walk,** / and not *faint.*
+
+@cross | MRK 15:33 | It is finished
+dark | And when the *sixth* *hour* / was come, / there was / **^darkness** / over the whole land / until the *ninth* *hour.*
+fade | And at the ninth hour / *Jesus* *cried* / with a loud voice,
+burn | My **God,** / my *God,* / why hast thou / *forsaken* *me?*
+fade | And Jesus cried / with a *loud* *voice,* / and gave up / the *^ghost.*
+tear | And the **veil** / of the temple / was *^rent* in twain / from the *top* / to the *bottom.*
+rise | *Truly* / *this* *man* / was the / **^Son** / of *God.*
+
+@risen | MAT 28:1 | He is risen
+rise | In the *end* / of the *sabbath,* / as it began to *dawn*
+rise | came *Mary* *Magdalene* / and the other *Mary* / to see the *sepulchre.*
+shatter | And, behold, there was a / great *^earthquake:*
+roll | for the *angel* / of the Lord descended / from *heaven,* / and came and *rolled* / *back* the **^stone**
+fade | *Fear* not ye: / for I know that ye seek / *Jesus,* / which was *crucified.*
+fade | He is *not* *here:*
+soar | for he is / **^risen,** / as he *said.*
+rise | *Come,* / see the place / where the Lord *lay.*
+
+@new | REV 21:1 | All things new
+rise | And I saw a *new* *heaven* / and a *new* *earth:*
+drift | for the *first* heaven / and the *first* earth / were *passed* *away;* / and there was no more **sea.**
+fade | And God shall / *wipe* *away* / all **tears** / from their eyes;
+away | and there shall be no more / *death,* / neither *sorrow,* / nor *crying,* / neither shall there be / any more *pain:*
+drift | for the *former* *things* / are passed away.
+fade | And he that sat / upon the *throne* / said,
+burn | *Behold,* / I make / *all* *things* / **^new.**

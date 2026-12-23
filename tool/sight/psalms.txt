@@ -1,0 +1,12 @@
+# The psalms spoken over music. id | psalm | title | key | beats a minute | pattern
+# The music is made by psalms.py; nothing in it is a recording of anyone's tune.
+1 | PSA 1 | A tree by the water | D | 76 | tree
+8 | PSA 8 | When I look at the stars | A | 66 | stars
+13 | PSA 13 | How long? | Em | 60 | night
+23 | PSA 23 | The shepherd | G | 84 | hymn
+46 | PSA 46 | Be still | F | 72 | river
+91 | PSA 91 | In the shadow of the Almighty | Am | 74 | shelter
+100 | PSA 100 | Come in with singing | D | 104 | dance
+121 | PSA 121 | I look to the hills | C | 70 | hills
+130 | PSA 130 | Out of the depths | Dm | 56 | night
+150 | PSA 150 | Everything that has breath | D | 112 | dance

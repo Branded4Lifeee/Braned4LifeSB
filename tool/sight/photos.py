@@ -55,6 +55,23 @@ def record(number, made):
     return min(years), max(years), 'approx' in dated
 
 
+def tidy(im):
+    """Without the plate's black edges and the paper strips along them."""
+    box = [0, 0, im.width, im.height]
+    for side in range(4):
+        tall = side in (1, 3)
+        reach = round((im.height if tall else im.width) * 0.07)
+        cut = 0
+        for step in range(reach):
+            at = step if side < 2 else (im.height if tall else im.width) - 1 - step
+            line = im.crop((0, at, im.width, at + 1) if tall else (at, 0, at + 1, im.height)).histogram()
+            count = sum(line)
+            if sum(line[:16]) > 0.45 * count or tall and sum(line[251:]) > 0.25 * count:
+                cut = step + 2
+        box[side] += cut if side < 2 else -cut
+    return im.crop(box)
+
+
 def picture(number, part, folder):
     out = folder / f'then-{number}.webp'
     if out.exists():
@@ -66,7 +83,7 @@ def picture(number, part, folder):
     left, top, right, bottom = PARTS.get(part) or map(float, part.split(','))
     im = im.crop((int(left * im.width), int(top * im.height), int(right * im.width), int(bottom * im.height)))
     im.thumbnail((WIDE, WIDE), Image.LANCZOS)
-    ImageOps.autocontrast(im, cutoff=(0.4, 0.4)).save(out, quality=74, method=6)
+    tidy(ImageOps.autocontrast(im, cutoff=(0.4, 0.4))).save(out, quality=74, method=6)
 
 
 def main():
