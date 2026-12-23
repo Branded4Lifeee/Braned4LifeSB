@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.14.0 (2026-12-23)
+- Calls connect more reliably, also on mobile data, and no longer crash when a Bluetooth headset is paired.
+- A call now rings like a phone call, even with the app closed and the screen locked, with Answer and Decline. Turn on Notifications in Messages for it.
+- Coins, earned by reading and by finishing a game well, buy new looks for the whole app (free account needed).
+- The games hall now has six games: the daily verse puzzle, sword drill, guess the engraving, collectible cards, say it like Jesus, and the scribe's desk. David's sling and the older quiz games are gone for now.
+- Lines about notes, accounts and gifts now match what the app does.
 ## 1.13.0 (2026-12-23)
 - Messages can now carry photos, videos and GIFs. Tap the picture button, take a photo or a video, or use the GIF button on your keyboard. Tap a photo or video to see it full screen.
 - Links show a card with the page's title and picture.
