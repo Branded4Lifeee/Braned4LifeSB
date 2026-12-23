@@ -41,6 +41,14 @@ describe('what models really write', () => {
   });
 });
 
+describe('a verse inside a sentence', () => {
+  it('becomes its name where the sentence needs it', () => {
+    const r = s.parseScore('SCRIPTURE: 8 | You used the witnesses in [[1CO.15]].\nKINDNESS: 9 | Kind (see [[1PE.3.15]]).\nVERSE: [[1CO.15.3-8]] | The list of witnesses.', books)!;
+    expect(r.scriptureWhy).toBe('You used the witnesses in 1 Corinthians 15.');
+    expect(r.verses).toEqual([{ ref: '1CO.15.3-8', why: 'The list of witnesses.' }]);
+  });
+});
+
 describe('the skeptic', () => {
   const me = { who: 'me', text: 'Because he rose.' };
   const it_ = { who: 'siege', text: 'Why?' };

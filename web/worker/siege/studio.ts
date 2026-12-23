@@ -8,6 +8,7 @@
 //   POST /course   a plan of days on a book or topic
 //   POST /lesson   one day of a course: the teaching and three questions
 //   POST /exam     the final test of a course
+import { nameOf } from './check';
 import type { Book } from './tools';
 
 const LANGUAGE_NAMES: Record<string, string> = { en: 'English', es: 'Spanish', de: 'German', fr: 'French', it: 'Italian', vi: 'Vietnamese' };
@@ -39,8 +40,20 @@ function lines(text: string): [string, string[]][] {
   }
   return out;
 }
-/** Words for a card that shows its verse apart: passage tokens inside them are taken out. */
-const bare = (s: string) => s.replace(/\s*\(?\s*(?:\[\[[^\]]*\]\][\s,;]*)+\)?/g, ' ').replace(/\s+([.,;:!?])/g, '$1').replace(/\s+/g, ' ').trim();
+/**
+ * Words for a card that shows its verse apart. A passage in brackets or tacked
+ * on after a sentence is taken out; one the sentence leans on ("Paul, in
+ * [[1CO.15]]") becomes its name.
+ */
+const bare = (s: string, books: Book[]) =>
+  s
+    .replace(/\s*\(\s*(?:\[\[[^\]]*\]\][\s,;]*)+\)/g, '')
+    .replace(/(\S*)(\s*)\[\[(?:q:)?([^\]]*)\]\](?=(\s*[.!?]?\s*$)?)/g, (_all, before: string, gap: string, tok: string, end: string | undefined) => (end !== undefined && !/^\p{L}{1,3}$/u.test(before) ? before : `${before}${gap}${nameOf(tok, books)}`))
+    .replace(/\s+([.,;:!?])/g, '$1')
+    .replace(/\s+/g, ' ')
+    .trim();
+/** Parts that are nothing but a passage. */
+const wordy = (parts: string[]) => parts.filter((p) => !/^\W*\[\[[^\]]*\]\]\W*$/.test(p));
 /** The first passage named anywhere in these words. */
 const refIn = (parts: string[], books: Book[]) => {
   for (const m of parts.join(' ').matchAll(/\[\[[^\]]*\]\]/g)) {
@@ -49,7 +62,7 @@ const refIn = (parts: string[], books: Book[]) => {
   }
   return null;
 };
-const first = (all: [string, string[]][], key: string) => bare(all.find(([k]) => k === key)?.[1].join(' | ') ?? '');
+const first = (all: [string, string[]][], key: string, books: Book[]) => bare(all.find(([k]) => k === key)?.[1].join(' | ') ?? '', books);
 /** The capital words that were found, to see in the logs why a piece could not be read. */
 export const keysIn = (text: string) => [...new Set(lines(text).map(([k]) => k))].join(', ');
 
@@ -66,7 +79,7 @@ export interface Quiz {
 function quizzes(all: [string, string[]][], books: Book[]): Quiz[] {
   return all
     .filter(([k]) => k === 'QUIZ')
-    .map(([, p]) => ({ q: p[0], options: p.slice(1, 4), right: 'ABC'.indexOf((p[4] ?? '').replace(/[^A-C]/g, '').slice(0, 1) || '-'), why: bare(p[5] ?? ''), ref: refIn(p.slice(5), books) }))
+    .map(([, p]) => ({ q: p[0], options: p.slice(1, 4), right: 'ABC'.indexOf((p[4] ?? '').replace(/[^A-C]/g, '').slice(0, 1) || '-'), why: bare(p[5] ?? '', books), ref: refIn(p.slice(5), books) }))
     .filter((x) => x.q && x.options.length === 3 && x.options.every(Boolean) && new Set(x.options).size === 3 && x.right >= 0)
     .map((x) => ({ ...x, options: x.options.map((o) => o.replace(/^[A-C][.)]\s*/, '')) }));
 }
@@ -127,26 +140,26 @@ export function trialNote(b: TrialBody): string {
 
 export function parseTrial(text: string, books: Book[]): Trial | { refused: string } | null {
   const all = lines(text);
-  const refused = first(all, 'REFUSE');
+  const refused = first(all, 'REFUSE', books);
   if (refused) return { refused };
   const side = (x: 'A' | 'B'): TrialSide => {
     const seen = new Set<string>();
     return {
-      name: first(all, `SIDE ${x}`),
-      opening: first(all, `OPENING ${x}`),
+      name: first(all, `SIDE ${x}`, books),
+      opening: first(all, `OPENING ${x}`, books),
       evidence: all
         .filter(([k]) => k === `EVIDENCE ${x}`)
-        .map(([, p]) => ({ ref: refIn(p, books) ?? '', says: bare(p.join(' ')) }))
+        .map(([, p]) => ({ ref: refIn(p, books) ?? '', says: bare(wordy(p).join(' '), books) }))
         .filter((e) => e.ref && e.says && !seen.has(e.ref) && !!seen.add(e.ref))
         .slice(0, 4),
-      cross: first(all, `CROSS ${x}`),
-      answer: first(all, `ANSWER ${x}`),
+      cross: first(all, `CROSS ${x}`, books),
+      answer: first(all, `ANSWER ${x}`, books),
     };
   };
   const sides: [TrialSide, TrialSide] = [side('A'), side('B')];
   // A trial with a side that has no case is not fair: better none at all.
   if (sides.some((s) => !s.name || !s.opening || !s.evidence.length)) return null;
-  return { question: first(all, 'QUESTION'), sides, common: first(all, 'COMMON'), stake: first(all, 'STAKE') };
+  return { question: first(all, 'QUESTION', books), sides, common: first(all, 'COMMON', books), stake: first(all, 'STAKE', books) };
 }
 
 // ---------- Argue with me ----------
@@ -231,7 +244,7 @@ export function parseScore(text: string, books: Book[]): Score | null {
   const mark = (key: string): [number, string] | null => {
     const p = all.find(([k]) => k === key)?.[1];
     const n = /^(\d{1,2})/.exec(p?.[0] ?? '');
-    return p && n ? [Math.min(10, Number(n[1])), p.slice(1).join(' ')] : null;
+    return p && n ? [Math.min(10, Number(n[1])), bare(p.slice(1).join(' '), books)] : null;
   };
   const s = mark('SCRIPTURE');
   const k = mark('KINDNESS');
@@ -241,11 +254,11 @@ export function parseScore(text: string, books: Book[]): Score | null {
     scriptureWhy: s[1],
     kindness: k[0],
     kindnessWhy: k[1],
-    best: first(all, 'BEST'),
-    stronger: first(all, 'STRONGER'),
+    best: first(all, 'BEST', books),
+    stronger: first(all, 'STRONGER', books),
     verses: all
       .filter(([key]) => key === 'VERSE')
-      .map(([, p]) => ({ ref: refIn(p, books) ?? '', why: bare(p.join(' ')) }))
+      .map(([, p]) => ({ ref: refIn(p, books) ?? '', why: bare(wordy(p).join(' '), books) }))
       .filter((v) => v.ref)
       .slice(0, 3),
   };
@@ -292,8 +305,8 @@ export function parseCourse(text: string, books: Book[]): Course {
   const all = lines(text);
   const seen = new Set<string>();
   return {
-    title: first(all, 'TITLE'),
-    intro: first(all, 'INTRO'),
+    title: first(all, 'TITLE', books),
+    intro: first(all, 'INTRO', books),
     days: all
       .filter(([k]) => /^DAY( \d+)?$/.test(k))
       .map(([, p]) => ({ ref: refOf(p[0], books) ?? '', title: p[1] ?? '', aim: p.slice(2).join(' ') }))
