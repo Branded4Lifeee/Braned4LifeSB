@@ -42,6 +42,18 @@ export const neurons = (model: string, tokensIn: number, tokensOut: number) => {
 
 /** The daily allowance is used up, or the service is unavailable: Siege rests. */
 export class Resting extends Error {}
+/** The service is full for a moment (3040, or no first word in time). Not the end of the day's allowance. */
+class Busy extends Error {}
+
+/** Asked instead when the usual model is full. */
+export const STAND_IN = '@cf/openai/gpt-oss-20b';
+/** How long to wait for the first word before asking the stand-in. */
+export const FIRST_WORD = 12_000;
+
+const within = <T>(p: Promise<T>, ms: number): Promise<T> => {
+  let timer: ReturnType<typeof setTimeout>;
+  return Promise.race([p, new Promise<never>((_, no) => (timer = setTimeout(() => no(new Busy('no answer in time')), ms)))]).finally(() => clearTimeout(timer));
+};
 
 
 function parseArgs(raw: unknown): Record<string, unknown> {
@@ -84,7 +96,7 @@ export function readTurn(out: unknown): Turn {
  * giving each new piece of text to `heard`, and returns the whole turn. Words
  * that come after a tool call has started are kept but not passed on.
  */
-export async function readStream(body: ReadableStream<Uint8Array>, heard: (piece: string) => void): Promise<Turn> {
+export async function readStream(body: ReadableStream<Uint8Array>, heard: (piece: string) => void, firstWithin = 0): Promise<Turn> {
   const reader = body.getReader();
   const dec = new TextDecoder();
   const calls = new Map<number, { id: string; name: string; args: string }>();
@@ -118,8 +130,16 @@ export async function readStream(body: ReadableStream<Uint8Array>, heard: (piece
       if (!calls.size) heard(piece);
     }
   };
-  for (;;) {
-    const { done, value } = await reader.read();
+  for (let begun = !firstWithin; ; ) {
+    let got: ReadableStreamReadResult<Uint8Array>;
+    try {
+      got = await (begun ? reader.read() : within(reader.read(), firstWithin));
+    } catch (e) {
+      void reader.cancel().catch(() => {});
+      throw e;
+    }
+    begun = true;
+    const { done, value } = got;
     rest += done ? dec.decode() : dec.decode(value, { stream: true });
     const lines = rest.split(/\r?\n/);
     rest = done ? '' : lines.pop()!;
@@ -176,40 +196,55 @@ export async function runLoop(o: {
   const functions = specsFor(o.tools).map((t) => ({ type: 'function', function: { name: t.name, description: t.description, parameters: t.input_schema } }));
   let used = 0;
   let wrote = 0;
-  let quick = o.think ? {} : quickly(o.model);
+  let model = o.model;
+  let quick = o.think ? {} : quickly(model);
   for (let round = 1; ; round++) {
     const last = round > o.rounds;
     o.events.status(phase(last));
     let out: unknown;
     try {
       const ask = () =>
-        o.ai.run(o.model, {
+        o.ai.run(model, {
           messages,
           ...(last ? {} : { tools: functions }),
           max_tokens: o.maxTokens,
           ...quick,
-          ...(o.heard ? { stream: true, stream_options: { include_usage: true } } : {}),
+          ...(o.heard || !o.think ? { stream: true, stream_options: { include_usage: true } } : {}),
         });
+      // Quick answers are read as they are written, so a full service shows at once.
+      const turnOf = async (): Promise<Turn> => {
+        const wait = o.think ? 0 : FIRST_WORD;
+        const got = await (wait ? within(ask(), wait) : ask());
+        return got instanceof ReadableStream ? readStream(got, o.heard ?? (() => {}), wait) : readTurn(got);
+      };
       try {
-        out = await ask();
+        out = await turnOf();
       } catch (e) {
-        // A model that does not take the setting is asked without it.
-        if (!Object.keys(quick).length || !/5006|chat_template|reasoning_effort|additional propert/i.test(String((e as Error)?.message ?? e))) throw e;
-        console.error('siege quick setting refused', o.model, String((e as Error)?.message ?? e).slice(0, 200));
-        quick = {};
-        out = await ask();
+        const why = String((e as Error)?.message ?? e);
+        if ((e instanceof Busy || /3040|capacity|429/i.test(why)) && !/3036|allocation/i.test(why)) {
+          console.error('siege busy', model, why.slice(0, 200));
+          if (model === STAND_IN) throw new Busy(why);
+          model = STAND_IN;
+          quick = o.think ? {} : quickly(model);
+          out = await turnOf();
+        } else {
+          // A model that does not take the setting is asked without it.
+          if (!Object.keys(quick).length || !/5006|chat_template|reasoning_effort|additional propert/i.test(String((e as Error)?.message ?? e))) throw e;
+          console.error('siege quick setting refused', o.model, String((e as Error)?.message ?? e).slice(0, 200));
+          quick = {};
+          out = await turnOf();
+        }
       }
-      if (out instanceof ReadableStream) out = await readStream(out, o.heard ?? (() => {}));
-      else out = readTurn(out);
     } catch (e) {
       const text = String((e as Error)?.message ?? e);
       // 3036: the account's daily free allocation is used up; 5035/403: the plan does not allow the model.
-      if (/3036|allocation|neurons|capacity|429|5035|403/i.test(text)) throw new Resting(text);
+      // A full service (3040) passes in a moment, so it is an ordinary error that can be tried again.
+      if (/3036|allocation|5035|403/i.test(text)) throw new Resting(text);
       throw e;
     }
     const turn = out as Turn;
     wrote += turn.tokensOut;
-    used += neurons(o.model, turn.tokensIn, turn.tokensOut);
+    used += neurons(model, turn.tokensIn, turn.tokensOut);
     const calls = turn.calls.filter((c) => c.name);
     if (!calls.length || last) {
       if (turn.text.trim()) return { text: turn.text, neurons: used, rounds: round, wrote };

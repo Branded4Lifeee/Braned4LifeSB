@@ -90,7 +90,7 @@ export async function hear(request: Request, env: AccessEnv & { AI: AiBinding; D
   } catch (e) {
     const why = String((e as Error)?.message ?? e);
     console.error('siege hear', why.slice(0, 300));
-    if (/3036|allocation|neurons|429/i.test(why)) return Response.json({ error: 'resting', left }, { status: 429 });
+    if (/3036|allocation/i.test(why)) return Response.json({ error: 'resting', left }, { status: 429 });
     return Response.json({ error: 'server' }, { status: 502 });
   }
 }

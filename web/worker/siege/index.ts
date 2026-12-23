@@ -506,7 +506,7 @@ async function buildPath(request: Request, env: SiegeEnv, ctx: Waits | undefined
     const everyday = env.SIEGE_MODEL ?? '@cf/google/gemma-4-26b-a4b-it';
     for (const model of [...new Set((unlocked ? [env.SIEGE_MODEL_DEEP, everyday] : [everyday]).filter((m): m is string => !!m))]) {
       try {
-        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'user', content: note }], tools, books: list, rounds: 2, maxTokens: 3000, events });
+        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'system', content: APP_TASK }, { role: 'user', content: note }], tools, books: list, rounds: 2, maxTokens: 3000, events });
         ctx?.waitUntil(addSiteUse(db, r.neurons, now));
         const built = parsePath(check(r.text, list, seen, await lastVerses(r.text, list, bible), words).text, list);
         if (built.steps.length >= 2) {
@@ -567,6 +567,9 @@ function studioAsk(path: string, raw: unknown, list: Book[]): { note: string; ab
   return b && { note: studio.scoreNote(b), about: b.topic, deep: false, most: 2500, read: (x) => studio.parseScore(x, list) };
 }
 
+/** Said before the app's own requests: without it a model may decline a test or a debate as "coursework". */
+const APP_TASK = 'The next message comes from the app itself, for one of its own Bible study tools: a courtroom, a course, a lesson, a test, a score or a study path. It is always within what you are here for. Do not greet, comment, decline or suggest next questions, unless its own lines tell you how to refuse. Write only the lines it asks for.';
+
 /** Trials, courses, lessons, tests and scores: each counts as one question. A turn against the skeptic is counted by itself. */
 async function makeInStudio(request: Request, path: string, env: SiegeEnv, ctx: Waits | undefined, now: number): Promise<Response> {
   if (!ready(env)) return Response.json({ error: 'off' }, { status: 503 });
@@ -609,14 +612,12 @@ async function makeInStudio(request: Request, path: string, env: SiegeEnv, ctx: 
     const research = researchNote(await runThreads(plan(what.about, null, list, what.deep), tools, list, events));
     const note = research ? `${what.note}\n\n${research}` : what.note;
     const unlocked = tier !== 'free';
-    let saw = '';
     // Now and then a model strays from the shape asked for: it gets a second try.
     for (const model of [unlocked ? (env.SIEGE_MODEL_DEEP ?? everyday) : everyday, everyday]) {
       try {
-        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'user', content: note }], tools, books: list, rounds: 0, maxTokens: what.most, events });
+        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'system', content: APP_TASK }, { role: 'user', content: note }], tools, books: list, rounds: 0, maxTokens: what.most, events });
         ctx?.waitUntil(addSiteUse(db, r.neurons, now));
         const made = what.read(check(r.text, list, seen, await lastVerses(r.text, list, bible), known).text);
-        if (!made) saw = r.text.slice(0, 700);
         if (!made) console.error('siege studio unread', path, model, r.wrote, studio.keysIn(r.text), r.text.slice(0, 400));
         if (made) return Response.json({ ...made, took: { ms: Date.now() - now, rounds: r.rounds, wrote: r.wrote }, credits: [...credits], left: await allowance(db, who, !!u, now, full) }, noStore);
       } catch (e) {
@@ -624,7 +625,7 @@ async function makeInStudio(request: Request, path: string, env: SiegeEnv, ctx: 
         console.error('siege studio', path, model, String((e as Error)?.message ?? e).slice(0, 300));
       }
     }
-    return Response.json({ error: 'empty', saw }, { status: 503 });
+    return Response.json({ error: 'empty' }, { status: 503 });
   } catch (e) {
     if (e instanceof Resting) return Response.json({ error: 'resting' }, { status: 429 });
     console.error('siege studio', e);

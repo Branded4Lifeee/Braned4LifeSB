@@ -4,7 +4,7 @@ import { siegeDb } from './siegedb';
 import { fakeD1 } from './d1';
 import type { Db } from '../worker/siege/tools';
 import { siege } from '../worker/siege/index';
-import { readStream, runLoop } from '../worker/siege/model';
+import { readStream, Resting, runLoop, STAND_IN } from '../worker/siege/model';
 
 let bible: Db;
 beforeAll(() => {
@@ -54,6 +54,23 @@ describe('an answer as it is written', () => {
     expect(inputs.map((i) => i.chat_template_kwargs)).toEqual([{ enable_thinking: false }, undefined]);
     await runLoop({ ...o, think: true });
     expect(inputs[2].chat_template_kwargs).toBeUndefined();
+  });
+
+  it('asks a stand-in when the service is full, and does not call that resting', async () => {
+    const asked: string[] = [];
+    const ai = (fail: string) => ({
+      async run(m: string) {
+        asked.push(m);
+        if (m === 'quick') throw new Error(fail);
+        return { choices: [{ message: { content: 'Yes.' } }] };
+      },
+    });
+    const o = (fail: string) => ({ ai: ai(fail), model: 'quick', messages: [], tools: { db: bible, country: null }, books: [], rounds: 0, maxTokens: 10, events: { status() {}, thread() {}, looked() {} } }) as never as Parameters<typeof runLoop>[0];
+    expect((await runLoop(o('3040: Capacity temporarily exceeded, please try again.'))).text).toBe('Yes.');
+    expect(asked).toEqual(['quick', STAND_IN]);
+    await expect(runLoop(o('3036: You have used up your daily free allocation of 10,000 neurons'))).rejects.toBeInstanceOf(Resting);
+    const silent = new ReadableStream<Uint8Array>({});
+    await expect(readStream(silent, () => {}, 20)).rejects.toThrow('no answer in time');
   });
 
   it('sends each checked paragraph before the end, and never the next questions', async () => {
