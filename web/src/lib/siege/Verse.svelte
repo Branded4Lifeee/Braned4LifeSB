@@ -5,9 +5,7 @@
   import { chapter, translated, TRANSLATION_LANG, type Book } from '../data';
   import { parseToken } from './answer';
 
-  let { ref, name, byCode, quote = false, open }: { ref: string; name: string; byCode: Map<string, Book>; quote?: boolean; open: () => void } = $props();
-
-  const MOST = 12;
+  let { ref, name, byCode, quote = false, most = 12, open }: { ref: string; name: string; byCode: Map<string, Book>; quote?: boolean; most?: number; open: () => void } = $props();
 
   async function load(): Promise<{ n: number; text: string }[]> {
     const p = parseToken(ref);
@@ -15,7 +13,7 @@
     if (!p || !b) return [];
     const out: { n: number; text: string }[] = [];
     const code = lang.code === 'en' ? null : Object.keys(TRANSLATION_LANG).find((k) => TRANSLATION_LANG[k] === lang.code) ?? null;
-    for (let c = p.c1; c <= p.c2 && out.length < MOST; c++) {
+    for (let c = p.c1; c <= p.c2 && out.length < most; c++) {
       const [verses, tr] = await Promise.all([chapter(b.id, c), code ? translated(code, b.id, c).catch(() => new Map<number, string>()) : Promise.resolve(new Map<number, string>())]);
       for (const v of verses) {
         const n = parseInt(v.label, 10);
@@ -23,7 +21,7 @@
         if (c === p.c1 && p.v1 !== null && n < p.v1) continue;
         if (c === p.c2 && (p.v2 ?? p.v1) !== null && n > (p.v2 ?? p.v1)!) continue;
         out.push({ n, text: tr.get(n) ?? v.english });
-        if (out.length >= MOST) break;
+        if (out.length >= most) break;
       }
     }
     return out;

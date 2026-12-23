@@ -113,6 +113,16 @@ The owner's rule (2026-12-22): never the phone's or browser's own voice. The own
 - Website: `web/src/lib/siege/voice/`. `spoken.ts` turns an answer into short pieces (chips become spoken names, quoted verses are read in full), `sounds.ts` turns text into the voice's sounds, `speaker.worker.ts` makes the sound off the page, `voice.svelte.ts` fetches and keeps the files (93 MB, once, after the person says yes), plays the pieces in order, and uses up to three workers so the voice keeps ahead. English only for now.
 - `GET /api/siege/voice/<file>` gives the files: from R2 (`siege-voice/`) after the first time, one fixed version.
 - Talking (`Talk.svelte`, `ear.ts`): records a 16 kHz WAV of at most 45 seconds, ends about 1.3 seconds after the person stops, `POST /api/siege/hear` turns it into words, then the normal question runs with `spoken: true` (a short answer made to be heard), it is said aloud, and it listens again. After an answer with helplines it stops and waits.
-- Limits: 8 spoken questions a day signed out, 40 signed in (`siege_use.hears`, migration 0015), and each one is also a normal question. Recordings are never kept. About 47 neurons a minute of speech.
+- Limits: 8 spoken questions a day signed out, 40 signed in (`siege_use.hears`, migration 0016), and each one is also a normal question. Recordings are never kept. About 47 neurons a minute of speech.
 - Measured on one processor thread: 1.2 seconds of work for each second of speech, which is why sentences are made side by side.
 - Tests: `web/tests/siege-voice.test.ts`.
+
+## Courses, courtroom and argue with me (phase 9: B13, B2, B9)
+
+Server: `web/worker/siege/studio.ts` (what is asked for, and how the answer is read back) and `makeInStudio` in `index.ts`. Siege writes lines of a fixed shape ("SIDE A:", "DAY:", "QUIZ:"); lines that do not fit and passages this Bible lacks are dropped, every verse goes through `check.ts`, and a trial with only one side is refused. Page: `web/src/lib/siege/studio/`. Tests: `web/tests/siege-studio.test.ts`.
+
+- **Courtroom** (`POST /trial`): two sides, each with an opening, three passages and a cross-examination. Evidence the person finds persuasive goes on the scales; the verdict is theirs, and Siege never says which side should win. Questions that ask for a case for harm are refused kindly.
+- **Argue with me** (`POST /spar`): Siege plays the skeptic, three levels, six answers at most, then a score out of ten for Scripture and for kindness, a stronger answer and the verses that would help. Turns are small, so they have their own daily count (`siege_use.spars`: 8 signed out, 40 signed in); only the score counts as a question. Words that suggest danger stop it and show the helplines.
+- **Courses** (`POST /course`, `/lesson`, `/exam`): 5 to 21 days. Each day's lesson is written when it is opened, with three questions. A question answered wrong comes back the next day, any other after a week (a first part of B10). Kept on the device (`siegeCourses`), not synced yet.
+- Each trial, course plan, lesson, test and score counts as one of the day's questions. Everyone can use all three; supporters get the heavy model, as with questions. The owner has not decided on another split.
+- Only tried with stand-in answers so far: try each once with the real models after the first deploy and tune the wording in `studio.ts`.

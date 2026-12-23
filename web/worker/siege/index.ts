@@ -7,6 +7,7 @@
 //   POST /sermon      a sermon plan, unlocked accounts only; the same stream
 //   POST /hear        a spoken question, turned into words (hear.ts)
 //   GET  /voice/<f>   the files of Siege's own voice (hear.ts)
+//   POST /trial, /spar, /course, /lesson, /exam   Siege's studio (studio.ts)
 //   GET  /job/<id>    the rest of that stream, after a lost connection (job.ts)
 //   /admin/...        the owner's list of unlocked accounts (access.ts)
 //
@@ -24,9 +25,10 @@ import { runLoop, Resting, type AiBinding, type Message } from './model';
 import { check, lastVerses } from './check';
 import { systemPrompt, requestNote, sermonNote, groupNote, AUDIENCES, type Settings, type SermonAsk, type Audience } from './prompt';
 import { paidReady, richReady, runPaidLoop, PaidFailed, centsThisMonth, monthlyCap, addCents, type PaidEnv } from './paid';
-import { allowance, count, whoIs, siteUsed, addSiteUse, siteOpen } from './guard';
+import { allowance, count, SPARS, sparsToday, whoIs, siteUsed, addSiteUse, siteOpen } from './guard';
 import { currentSession, type D1Database } from '../account';
 import { hear, voiceFile } from './hear';
+import * as studio from './studio';
 import { inDangerText } from './danger';
 import { adminRoutes, tierOf, type AccessEnv } from './access';
 import { memoryRoutes, propose, memoriesFor, recentTitles, REMEMBER_SPEC, type MemoryFiles } from './memory';
@@ -94,8 +96,9 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
   if (path === '/hear' && request.method === 'POST') {
     if (!ready(env)) return Response.json({ error: 'off' }, { status: 503 });
     const lang = new URL(request.url).searchParams.get('lang') ?? 'en';
-    return hear(request, { AI: env.AI!, DB: env.DB! }, await user(env, request, now), LANGS.has(lang) ? lang : 'en', now, ctx);
+    return hear(request, { AI: env.AI!, DB: env.DB!, SIEGE_ADMINS: env.SIEGE_ADMINS }, await user(env, request, now), LANGS.has(lang) ? lang : 'en', now, ctx);
   }
+  if (STUDIO.has(path) && request.method === 'POST') return makeInStudio(request, path, env, ctx, now);
   if (path === '/path' && request.method === 'POST') return buildPath(request, env, ctx, now);
   if (path === '/sermon' && request.method === 'POST') return sermon(request, env, ctx, now);
   if (path.startsWith('/job/') && request.method === 'GET') return resume(env, jobId(path.slice(5)), Number(new URL(request.url).searchParams.get('from')));
@@ -492,6 +495,109 @@ async function buildPath(request: Request, env: SiegeEnv, ctx: Waits | undefined
   } catch (e) {
     if (e instanceof Resting) return Response.json({ error: 'resting' }, { status: 429 });
     console.error('siege path', e);
+    return Response.json({ error: 'server' }, { status: 500 });
+  }
+}
+
+const STUDIO = new Set(['/trial', '/spar', '/course', '/lesson', '/exam']);
+
+/** What each part of the studio asks for, and how it is read back. Null when the request makes no sense. */
+function studioAsk(path: string, raw: unknown, list: Book[]): { note: string; about: string; deep: boolean; most: number; read: (text: string) => object | null } | null {
+  if (path === '/trial') {
+    const b = studio.readTrial(raw);
+    return b && { note: studio.trialNote(b), about: b.question, deep: true, most: 3500, read: (x) => studio.parseTrial(x, list) };
+  }
+  if (path === '/course') {
+    const b = studio.readCourse(raw);
+    return b && {
+      note: studio.courseNote(b),
+      about: b.goal,
+      deep: false,
+      most: 4000,
+      read: (x) => {
+        const c = studio.parseCourse(x, list);
+        return c.title && c.days.length >= Math.min(3, b.days) ? { ...c, days: c.days.slice(0, b.days) } : null;
+      },
+    };
+  }
+  if (path === '/lesson') {
+    const b = studio.readLesson(raw, list);
+    return b && { note: studio.lessonNote(b), about: `[[${b.ref}]] ${b.title}`, deep: false, most: 3000, read: (x) => studio.parseLesson(x, list) };
+  }
+  if (path === '/exam') {
+    const b = studio.readExam(raw, list);
+    return b && {
+      note: studio.examNote(b),
+      about: b.course,
+      deep: false,
+      most: 4000,
+      read: (x) => {
+        const quiz = studio.parseExam(x, list);
+        return quiz && { quiz };
+      },
+    };
+  }
+  const b = studio.readSpar(raw);
+  return b && { note: studio.scoreNote(b), about: b.topic, deep: false, most: 2500, read: (x) => studio.parseScore(x, list) };
+}
+
+/** Trials, courses, lessons, tests and scores: each counts as one question. A turn against the skeptic is counted by itself. */
+async function makeInStudio(request: Request, path: string, env: SiegeEnv, ctx: Waits | undefined, now: number): Promise<Response> {
+  if (!ready(env)) return Response.json({ error: 'off' }, { status: 503 });
+  const raw = await request.json().catch(() => null);
+  const db = env.DB!;
+  const bible = env.BIBLE as unknown as Db;
+  const list = await books(bible);
+  const what = studioAsk(path, raw, list);
+  if (!what) return Response.json({ error: 'bad request' }, { status: 400 });
+  // Someone who writes that they are in danger gets the helplines, not a game.
+  const spar = path === '/spar' ? studio.readSpar(raw)! : null;
+  if (inDangerText(what.about) || spar?.said.some((s) => s.who === 'me' && inDangerText(s.text))) return Response.json({ error: 'crisis' }, { status: 422 });
+  const u = await user(env, request, now);
+  const who = await whoIs(request, u);
+  const tier = await tierOf(db, env, u);
+  const full = tier === 'full';
+  const left = await allowance(db, who, !!u, now, full);
+  const turn = !!spar && !spar.end;
+  const spent = turn ? (await sparsToday(db, who, now)) >= (u ? SPARS.signedIn : SPARS.signedOut) : left.asks <= 0;
+  if (spent && !full) return Response.json({ error: 'limit', signedIn: !!u, left }, { status: 429 });
+  if (!siteOpen(await siteUsed(db, now), !!u, full)) return Response.json({ error: 'resting', left }, { status: 429 });
+  const everyday = env.SIEGE_MODEL ?? '@cf/google/gemma-4-26b-a4b-it';
+  const quiet = { status: () => {}, thread: () => {} };
+  const noStore = { headers: { 'cache-control': 'no-store' } };
+  try {
+    await count(db, who, turn ? 'spars' : 'asks', now);
+    if (turn) {
+      const said = spar!.said.map((s) => ({ role: s.who === 'me' ? 'user' : 'assistant', content: s.text }) as Message);
+      const messages: Message[] = [{ role: 'system', content: studio.sparSystem(spar!) }, ...(said[0]?.role === 'user' ? [] : [{ role: 'user', content: 'I am ready. Make your challenge.' } as Message]), ...said];
+      const r = await runLoop({ ai: env.AI!, model: everyday, messages, tools: { db: bible, country: null }, books: list, rounds: 0, maxTokens: 1200, events: { ...quiet, looked: () => {} } });
+      ctx?.waitUntil(addSiteUse(db, r.neurons, now));
+      const text = check(r.text, list, new Map(), await lastVerses(r.text, list, bible), new Set()).text.replace(/^\s*(SKEPTIC|SIEGE)\s*:\s*/i, '').trim();
+      return text ? Response.json({ text }, noStore) : Response.json({ error: 'empty' }, { status: 503 });
+    }
+    const seen = new Map<string, string>();
+    const credits = new Set<string>();
+    const known = new Set<string>();
+    const events = { ...quiet, looked: (_name: string, r: unknown) => collect(r, seen, credits, known) };
+    const tools = { db: bible, country: null };
+    const research = researchNote(await runThreads(plan(what.about, null, list, what.deep), tools, list, events));
+    const note = research ? `${what.note}\n\n${research}` : what.note;
+    const unlocked = tier !== 'free';
+    for (const model of [...new Set((unlocked ? [env.SIEGE_MODEL_DEEP, everyday] : [everyday]).filter((m): m is string => !!m))]) {
+      try {
+        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'user', content: note }], tools, books: list, rounds: 5, maxTokens: what.most, events });
+        ctx?.waitUntil(addSiteUse(db, r.neurons, now));
+        const made = what.read(check(r.text, list, seen, await lastVerses(r.text, list, bible), known).text);
+        if (made) return Response.json({ ...made, credits: [...credits], left: await allowance(db, who, !!u, now, full) }, noStore);
+      } catch (e) {
+        if (e instanceof Resting) throw e;
+        console.error('siege studio', path, model, String((e as Error)?.message ?? e).slice(0, 300));
+      }
+    }
+    return Response.json({ error: 'empty' }, { status: 503 });
+  } catch (e) {
+    if (e instanceof Resting) return Response.json({ error: 'resting' }, { status: 429 });
+    console.error('siege studio', e);
     return Response.json({ error: 'server' }, { status: 500 });
   }
 }

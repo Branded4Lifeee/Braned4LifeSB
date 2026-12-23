@@ -14,6 +14,9 @@
   import SiegeTools, { TOOLS, type Tool } from './SiegeTools.svelte';
   import Brain from './Brain.svelte';
   import { stageOf, type Stage } from './brain';
+  import Courtroom from './studio/Courtroom.svelte';
+  import Spar from './studio/Spar.svelte';
+  import Courses from './studio/Courses.svelte';
   import Talk from './voice/Talk.svelte';
   import { canVoice, hushSiege, lookForVoice, removeVoice, sayPieces, unlockSound, voice, VOICE_MB } from './voice/voice.svelte';
   import { canHear } from './voice/ear';
@@ -22,7 +25,7 @@
 
   let { books, country = null, go, openAccount, openSermon }: { books: Book[]; country?: string | null; go: (p: Place) => void; openAccount: () => void; openSermon: (id: string) => void } = $props();
 
-  let view: 'chat' | 'history' | 'settings' | 'sermon' | 'tool' | 'talk' = $state('chat');
+  let view: 'chat' | 'history' | 'settings' | 'sermon' | 'tool' | 'talk' | 'trial' | 'spar' | 'course' = $state('chat');
   let tool: Tool = $state('four');
   let draft = $state('');
   let list: HTMLElement | undefined = $state();
@@ -177,6 +180,12 @@
       <SermonPlanner {nameOf} {byCode} open={openInReader} {openAccount} {openSermon} close={() => (siege.open = false)} />
     {:else if view === 'talk'}
       <Talk {byCode} {nameOf} {country} {errorText} close={() => (view = 'chat')} />
+    {:else if view === 'trial'}
+      <Courtroom {byCode} {nameOf} {country} open={openInReader} back={() => (view = 'chat')} talkOver={(q) => { newConversation(); void send(q); }} />
+    {:else if view === 'spar'}
+      <Spar {byCode} {nameOf} {country} open={openInReader} back={() => (view = 'chat')} />
+    {:else if view === 'course'}
+      <Courses {byCode} {nameOf} {country} open={openInReader} back={() => (view = 'chat')} />
     {:else if view === 'tool'}
       <SiegeTools {tool} about={siege.from?.name ?? ''} busy={siege.busy} send={(text) => { newConversation(); void send(text); }} back={() => (view = 'chat')} />
     {:else if view === 'history'}
@@ -269,6 +278,13 @@
               <strong>{t('Plan a sermon')}</strong>
               <span>{t('Siege studies the passage and drafts a full plan you can save to your sermon notes.')}</span>
             </button>
+            {#if online}
+              <div class="studios">
+                <button class="course" onclick={() => (view = 'course')}><strong>{t('Build me a course')}</strong><span>{t('A lesson a day, and a test at the end')}</span></button>
+                <button class="trial" onclick={() => (view = 'trial')}><strong>{t('Courtroom')}</strong><span>{t('Both sides argued, your verdict')}</span></button>
+                <button class="spar" onclick={() => (view = 'spar')}><strong>{t('Argue with me')}</strong><span>{t('Practice against a skeptic')}</span></button>
+              </div>
+            {/if}
             <div class="tools">
               {#each TOOLS as x (x.id)}<button class="plan" onclick={() => ((tool = x.id), (view = 'tool'))}><strong>{t(x.title)}</strong><span>{t(x.under)}</span></button>{/each}
             </div>
@@ -398,6 +414,14 @@
   .starters button:hover { border-color: var(--accent); }
   .plan { display: grid; gap: 4px; margin-top: var(--space-4); padding: var(--space-3) var(--space-4); text-align: left; border-radius: var(--radius); border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); background: color-mix(in srgb, var(--accent) 10%, transparent); color: var(--text); font: inherit; cursor: pointer; }
   .plan.speak { width: 100%; }
+  .studios { display: grid; grid-template-columns: 1fr 1fr; gap: var(--space-2); margin-top: var(--space-4); }
+  .studios button { --c: var(--accent); display: grid; align-content: end; gap: 4px; min-height: 124px; padding: var(--space-4); text-align: left; border: 0; border-radius: 22px; background: radial-gradient(120% 130% at 100% 0%, color-mix(in srgb, var(--c) 52%, transparent), color-mix(in srgb, var(--c) 10%, var(--surface)) 62%); color: var(--text); font: inherit; cursor: pointer; transition: transform 160ms var(--ease-out); }
+  .studios button:active { transform: scale(0.98); }
+  .studios .course { grid-column: 1 / -1; }
+  .studios .trial { --c: #7fb8e6; }
+  .studios .spar { --c: #e0705c; }
+  .studios strong { font: 500 1.35rem / 1.15 var(--reading-font); }
+  .studios span { color: color-mix(in srgb, var(--text) 78%, transparent); font-size: 0.9rem; }
   .plan strong { color: var(--accent); }
   .plan span { color: var(--muted); font-size: 0.9rem; }
   .me { align-self: flex-end; max-width: 85%; margin: 0; padding: var(--space-2) var(--space-3); border-radius: 16px 16px 4px 16px; background: color-mix(in srgb, var(--accent) 22%, var(--surface)); white-space: pre-wrap; }

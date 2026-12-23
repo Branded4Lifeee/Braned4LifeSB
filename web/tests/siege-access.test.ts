@@ -112,8 +112,19 @@ describe('Siege access', () => {
     await db.prepare('INSERT INTO siege_day (day, neurons) VALUES (?, 9900) ON CONFLICT (day) DO UPDATE SET neurons = 9900').bind(new Date().toISOString().slice(0, 10)).run();
     expect((await ask(e, reader)).status).toBe(200);
     expect((await ask(e, {})).status).toBe(429);
+    // The same for talking, arguing and the courtroom.
+    const speak = (who: Record<string, string>) => siege(new Request('https://x/StudyBible/api/siege/hear?lang=en', { method: 'POST', headers: { ...who, 'content-type': 'audio/wav' }, body: new Uint8Array(100) }), '/hear', e as never);
+    const spar = { topic: 'The resurrection is a legend', level: 'fair', lang: 'en', said: [] };
+    await db.prepare("UPDATE siege_use SET hears = 500, spars = 500").run();
+    for (const who of [owner, reader]) {
+      expect((await speak(who)).status).toBe(200);
+      expect((await call(e, '/spar', who, spar)).status).toBe(200);
+      expect((await call(e, '/trial', who, { question: 'Can a saved person ever be lost?', lang: 'en' })).status).not.toBe(429);
+    }
     // Back to an ordinary unlock: the limit is back.
     await level({ full: false });
     expect((await ask(e, reader)).status).toBe(429);
+    expect((await speak(reader)).status).toBe(429);
+    expect((await call(e, '/spar', reader, spar)).status).toBe(429);
   });
 });

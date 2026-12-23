@@ -5,6 +5,7 @@
 //   POST /hear?lang=en   a spoken question; answers { text }
 //
 // A recording is turned into words and dropped: it is never kept.
+import { tierOf, type AccessEnv } from './access';
 import { addSiteUse, allowance, HEARS, hearsToday, count, siteOpen, siteUsed, whoIs } from './guard';
 import type { AiBinding } from './model';
 import type { D1Database } from '../account';
@@ -59,14 +60,15 @@ function base64(bytes: Uint8Array): string {
 /** What is heard in silence and noise: not a question. */
 const NOTHING = /^(thank you|thanks for watching|you|bye|\W*)[.!]*$/i;
 
-export async function hear(request: Request, env: { AI: AiBinding; DB: D1Database }, user: string | null, lang: string, now: number, ctx?: Waits): Promise<Response> {
+export async function hear(request: Request, env: AccessEnv & { AI: AiBinding; DB: D1Database }, user: string | null, lang: string, now: number, ctx?: Waits): Promise<Response> {
   if (!/^audio\/wav/.test(request.headers.get('content-type') ?? '')) return Response.json({ error: 'bad request' }, { status: 415 });
   if (Number(request.headers.get('content-length') ?? 0) > MOST_SOUND) return Response.json({ error: 'too long' }, { status: 413 });
   const who = await whoIs(request, user);
-  const left = await allowance(env.DB, who, !!user, now);
+  const full = (await tierOf(env.DB, env, user)) === 'full';
+  const left = await allowance(env.DB, who, !!user, now, full);
   const heard = await hearsToday(env.DB, who, now);
-  if (left.asks <= 0 || heard >= (user ? HEARS.signedIn : HEARS.signedOut)) return Response.json({ error: 'limit', signedIn: !!user, left }, { status: 429 });
-  if (!siteOpen(await siteUsed(env.DB, now), !!user)) return Response.json({ error: 'resting', left }, { status: 429 });
+  if (!full && (left.asks <= 0 || heard >= (user ? HEARS.signedIn : HEARS.signedOut))) return Response.json({ error: 'limit', signedIn: !!user, left }, { status: 429 });
+  if (!siteOpen(await siteUsed(env.DB, now), !!user, full)) return Response.json({ error: 'resting', left }, { status: 429 });
   const sound = new Uint8Array(await request.arrayBuffer());
   if (!sound.length) return Response.json({ error: 'bad request' }, { status: 400 });
   if (sound.length > MOST_SOUND) return Response.json({ error: 'too long' }, { status: 413 });
