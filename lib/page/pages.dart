@@ -9,6 +9,8 @@ import '../data/refs.dart';
 import '../i18n/i18n.dart';
 import '../moments/say.dart';
 import '../moments/stage.dart';
+import '../offline/extras.dart';
+import '../offline/with_extras.dart';
 import '../settings.dart';
 import '../ui/cards.dart';
 import '../ui/film.dart';
@@ -479,7 +481,13 @@ class _TravelState extends State<_Travel> {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => WithExtras(
+    repository: widget.repository,
+    wants: const [StudyExtra.old],
+    builder: _page,
+  );
+
+  Widget _page(BuildContext context, Widget? status) {
     final scheme = Theme.of(context).colorScheme;
     final repository = widget.repository;
     final at = resolveRef(repository, _ref)!;
@@ -534,6 +542,7 @@ class _TravelState extends State<_Travel> {
               ),
             ),
           ),
+          ?status,
           for (final (i, stop) in stops.indexed)
             _Arriving(
               key: ValueKey('$_ref.$i'),

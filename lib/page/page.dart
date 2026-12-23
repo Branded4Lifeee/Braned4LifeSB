@@ -122,10 +122,18 @@ const oldBibles = [
 
 /// Reads page.db and old.db; empty where they were not unpacked.
 class PageRepository {
-  PageRepository(this._page, this._old);
+  PageRepository(this._page, this._carriedOld);
 
   final Database? _page;
-  final Database? _old;
+
+  /// The oldest English Bibles as the app carried them, up to 1.14.0, and as
+  /// fetched since (lib/offline/extras.dart).
+  final Database? _carriedOld;
+  Database? fetchedOld;
+
+  Database? get _old => fetchedOld ?? _carriedOld;
+
+  bool get hasOld => _old != null;
 
   late final Map<int, Voice> voices = {
     for (final row
@@ -175,7 +183,7 @@ class PageRepository {
 
   void close() {
     _page?.close();
-    _old?.close();
+    _carriedOld?.close();
   }
 }
 

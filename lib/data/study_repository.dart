@@ -50,9 +50,23 @@ final _forms = Expando<Map<String, Word>>();
 
 /// Word study, commentary and dictionary lookups.
 class StudyRepository {
-  const StudyRepository(this._db);
+  StudyRepository(this._db);
 
   final Database _db;
+
+  /// The Jamieson-Fausset-Brown commentary and Smith's dictionary where they
+  /// were fetched (lib/offline/extras.dart). Up to 1.14.0 they were part of the
+  /// main database.
+  Database? fetched;
+
+  late final _whole = _db
+      .select("SELECT 1 FROM sqlite_master WHERE name = 'jfb'")
+      .isNotEmpty;
+
+  Database? get _more => _whole ? _db : fetched;
+
+  /// Whether the fuller commentary and Smith's dictionary are on the phone.
+  bool get hasMore => _more != null;
 
   List<Word> words(Passage passage) => [
     for (final row in _db.select(
@@ -152,43 +166,50 @@ class StudyRepository {
 
   /// The Jamieson-Fausset-Brown comment covering a verse.
   String? fuller(Passage passage) {
-    final rows = _db.select(
+    final rows = _more?.select(
       'SELECT body FROM jfb WHERE book = ? AND chapter = ? AND verse <= ? '
       'ORDER BY verse DESC LIMIT 1',
       [passage.book, passage.chapter, passage.verse],
     );
-    return rows.isEmpty ? null : rows.first['body'] as String;
+    return rows?.firstOrNull?['body'] as String?;
   }
 
-  static const _entries =
-      "SELECT term, body, 'Easton' AS source FROM dictionary "
-      "UNION ALL SELECT term, body, 'Smith' AS source FROM smith";
+  List<DictionaryEntry> dictionary(String prefix, {int limit = 50}) {
+    List<DictionaryEntry> from(Database? db, String table, String source) => [
+      for (final row
+          in db?.select(
+                'SELECT term, body FROM $table WHERE term LIKE ? '
+                'ORDER BY term COLLATE NOCASE LIMIT ?',
+                ['${prefix.trim()}%', limit],
+              ) ??
+              const <Row>[])
+        DictionaryEntry(row['term'] as String, row['body'] as String, source),
+    ];
+    final easton = from(_db, 'dictionary', 'Easton');
+    final smith = from(_more, 'smith', 'Smith');
+    if (smith.isEmpty) return easton;
+    int compare(DictionaryEntry a, DictionaryEntry b) {
+      final byTerm = a.term.toLowerCase().compareTo(b.term.toLowerCase());
+      return byTerm != 0 ? byTerm : a.source.compareTo(b.source);
+    }
 
-  List<DictionaryEntry> dictionary(String prefix, {int limit = 50}) => [
-    for (final row in _db.select(
-      'SELECT * FROM ($_entries) WHERE term LIKE ? '
-      'ORDER BY term COLLATE NOCASE, source LIMIT ?',
-      ['${prefix.trim()}%', limit],
-    ))
-      _entry(row),
-  ];
+    return ([...easton, ...smith]..sort(compare)).take(limit).toList();
+  }
 
   /// Entries for exactly this word, from either dictionary.
   List<DictionaryEntry> define(String word) => [
-    for (final row in _db.select(
-      'SELECT term, body, ? AS source FROM dictionary '
-      'WHERE term = ? COLLATE NOCASE UNION ALL '
-      'SELECT term, body, ? FROM smith WHERE term = ? COLLATE NOCASE',
-      ['Easton', word, 'Smith', word],
-    ))
-      _entry(row),
+    for (final (db, table, source) in [
+      (_db, 'dictionary', 'Easton'),
+      (_more, 'smith', 'Smith'),
+    ])
+      for (final row
+          in db?.select(
+                'SELECT term, body FROM $table WHERE term = ? COLLATE NOCASE',
+                [word],
+              ) ??
+              const <Row>[])
+        DictionaryEntry(row['term'] as String, row['body'] as String, source),
   ];
-
-  DictionaryEntry _entry(Row row) => DictionaryEntry(
-    row['term'] as String,
-    row['body'] as String,
-    row['source'] as String,
-  );
 
   static const _common = {
     'the',

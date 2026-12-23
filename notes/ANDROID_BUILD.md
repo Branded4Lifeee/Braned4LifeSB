@@ -68,8 +68,17 @@ The "Check the Android project" step in build.yml fails if any of these go.
   each when it is first wanted. pubspec.yaml lists the sounds that stay in.
   assets/kjv.db.gz comes from `tool/build_extras.py --kjv`; run it again if
   translations.db.gz changes, and raise `kjvVersion` and the extras number.
-- Phones updating from 1.14.0 or earlier keep their unpacked
-  translations-2.db, so they lose nothing.
+- The same pack holds the parts of study in `StudyExtra`: Tyndale's notes and
+  articles, the Jamieson-Fausset-Brown commentary with Smith's dictionary, the
+  oldest English Bibles and the search by meaning (owner, 2026-12-23: "It needs
+  to be small"). lib/offline/with_extras.dart fetches them as a page that needs
+  them opens and says so when it cannot. In the app from the start: every book,
+  the original languages word by word, Easton's dictionary, the shorter
+  commentary, cross-references, maps and topics.
+- Phones updating from 1.14.0 or earlier keep their unpacked bible-12.db (with
+  the commentary and Smith), translations-2.db, tyndale-1.db and old-1.db, so
+  they lose nothing but the search by meaning, which is fetched. Raising
+  `contentVersion` drops that commentary from them; it is then fetched.
 
 ## Open questions
 - None. No release is made here; v1.7.2 stays the owner's call.

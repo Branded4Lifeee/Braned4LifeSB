@@ -15,9 +15,7 @@ void main() {
   late Map<String, dynamic> fixture;
   setUpAll(() async {
     repository = openTestRepository();
-    index = await MeaningIndex.load(
-      (path) async => ByteData.sublistView(File(path).readAsBytesSync()),
-    );
+    index = await MeaningIndex.load(File('assets/meaning.bin').readAsBytes);
     fixture =
         jsonDecode(File('test/fixtures/meaning.json').readAsStringSync())
             as Map<String, dynamic>;

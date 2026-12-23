@@ -4,6 +4,7 @@ import 'dart:io';
 import 'package:crypto/crypto.dart';
 import 'package:flutter/foundation.dart';
 
+import '../i18n/i18n.dart';
 import '../update/updates.dart';
 import '../voice/voice_store.dart';
 
@@ -17,12 +18,37 @@ class ExtraProblem implements Exception {
   String toString() => message;
 }
 
+/// The parts of study that are fetched when they are first wanted.
+enum StudyExtra {
+  notes(3),
+  commentary(6),
+  old(4),
+  meaning(8);
+
+  const StudyExtra(this.megabytes);
+
+  /// In the language being shown.
+  String get title => switch (this) {
+    notes => t('Study notes, introductions and articles'),
+    commentary => t('The fuller commentary and Smith’s dictionary'),
+    old => t('The oldest English Bibles'),
+    meaning => t('Search by meaning'),
+  };
+
+  /// About how much there is to download.
+  final int megabytes;
+
+  /// Its name in the pack.
+  String get file => 'study/$name';
+}
+
 typedef _Item = ({int at, int length, String sha256});
 
 /// What the app leaves out to stay small and fetches when it is first wanted:
-/// the longer sounds and the translations beside the King James. They are
-/// published as one pack (tool/build_extras.py), "sound/<name>" and
-/// "bible/<code>", and stay on the phone once fetched.
+/// the longer sounds, the translations beside the King James and the parts of
+/// study in [StudyExtra]. They are published as one pack
+/// (tool/build_extras.py), "sound/<name>", "bible/<code>" and "study/<name>",
+/// and stay on the phone once fetched.
 class Extras extends ChangeNotifier {
   Extras({required this.folder, Fetch? fetch})
     : _fetch = fetch ?? VoiceStore.download;
@@ -110,7 +136,7 @@ class Extras extends ChangeNotifier {
   /// Looks over what is on the phone.
   Future<void> scan() async {
     final base = '${(await folder()).path}/extras';
-    for (final kind in const ['sound', 'bible']) {
+    for (final kind in const ['sound', 'bible', 'study']) {
       final directory = Directory('$base/$kind');
       if (!await directory.exists()) continue;
       await for (final file in directory.list()) {
@@ -182,7 +208,7 @@ class Extras extends ChangeNotifier {
       await file.parent.create(recursive: true);
       final part = File('${file.path}.part');
       await part.writeAsBytes(
-        name.startsWith('bible/') ? gzip.decode(bytes) : bytes,
+        name.startsWith('sound/') ? bytes : gzip.decode(bytes),
         flush: true,
       );
       final kept = _have[name] = await part.rename(file.path);

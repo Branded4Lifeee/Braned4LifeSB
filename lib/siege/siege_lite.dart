@@ -81,7 +81,7 @@ Future<String> liteAnswer(BibleRepository repository, String question) async {
   }
 
   // 3. The verses closest in meaning.
-  final index = await MeaningIndex.shared();
+  final index = await MeaningIndex.shared(fetch: false);
   final close = [
     for (final h in index?.find(question, limit: 5) ?? const <MeaningHit>[])
       if (code(h.passage.book) case final c?) liteToken(c, h.passage.chapter, h.passage.verse),

@@ -96,6 +96,11 @@ class Downloads extends ChangeNotifier {
   void fetchSounds() =>
       _fetchExtras(soundsId, [for (final name in Extras.sounds) 'sound/$name']);
 
+  static String studyId(StudyExtra extra) => 'study:${extra.name}';
+
+  void fetchStudy(StudyExtra extra) =>
+      _fetchExtras(studyId(extra), [extra.file]);
+
   void fetchBible(Translation translation) =>
       _fetchExtras(bibleId(translation), ['bible/${translation.name}']);
 

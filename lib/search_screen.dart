@@ -9,10 +9,15 @@ import 'data/meaning.dart';
 import 'data/study_repository.dart';
 import 'data/user_data.dart';
 import 'guide/guide_content.dart';
+import 'i18n/i18n.dart';
+import 'offline/extras.dart';
 import 'study/dictionary_screen.dart';
 import 'study/name_screen.dart';
 import 'ui/panels.dart';
 import 'ui/urgent_help.dart';
+
+/// Where the search by meaning stands: it is fetched the first time.
+enum _Meaning { here, coming, missing }
 
 /// One search for everything: references, books, people and places, feelings,
 /// stories told twice, dictionary entries, the reader's notes and verses.
@@ -68,6 +73,8 @@ class _SearchScreenState extends State<SearchScreen> {
   var stories = <(String, List<String>)>[];
   var entries = <DictionaryEntry>[];
   var notes = <(Passage, Mark)>[];
+
+  var _meaning = _Meaning.here;
 
   /// Verses whose meaning is close to what was typed.
   var nearby = <MeaningHit>[];
@@ -172,8 +179,16 @@ class _SearchScreenState extends State<SearchScreen> {
   Future<void> _findMeaning() async {
     final asked = query;
     if (asked.length < 3 || goTo != null || asked.contains('"')) return;
+    final coming = repository.canFetch(StudyExtra.meaning);
+    if (coming) setState(() => _meaning = _Meaning.coming);
     final index = await widget.meaning();
-    if (index == null || !mounted || asked != query) return;
+    if (!mounted) return;
+    if (coming) {
+      setState(
+        () => _meaning = index == null ? _Meaning.missing : _Meaning.here,
+      );
+    }
+    if (index == null || asked != query) return;
     final docs = _bookDocs ??= index.embedAll([
       for (final book in repository.books) '${book.name}. ${book.intro}',
     ]);
@@ -359,6 +374,23 @@ class _SearchScreenState extends State<SearchScreen> {
             () => _go(repository.reference(reference)!),
           ),
       ]),
+    if (_meaning != _Meaning.here)
+      Padding(
+        padding: const EdgeInsets.symmetric(horizontal: 20, vertical: 8),
+        child: Text(
+          _meaning == _Meaning.coming
+              ? fill(t('Downloading once: {what}'), {
+                  'what': StudyExtra.meaning.title,
+                })
+              : fill(
+                  t(
+                    '{what}: needs the internet the first time, then works without it.',
+                  ),
+                  {'what': StudyExtra.meaning.title},
+                ),
+          style: Theme.of(context).textTheme.bodySmall,
+        ),
+      ),
     ..._group('Close in meaning', [
       // A verse that has the words is already listed with the verses.
       for (final hit in nearby.where(

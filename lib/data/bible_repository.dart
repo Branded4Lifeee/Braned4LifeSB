@@ -225,9 +225,6 @@ class BibleRepository {
   /// Bump when greek_apocrypha.db.gz changes.
   static const greekVersion = 1;
 
-  /// Bump when tyndale.db.gz changes.
-  static const tyndaleVersion = 1;
-
   /// Bump when prayerbook.db.gz changes.
   static const prayerBookVersion = 2;
 
@@ -236,9 +233,6 @@ class BibleRepository {
 
   /// Bump when page.db.gz changes.
   static const pageVersion = 1;
-
-  /// Bump when old.db.gz changes.
-  static const oldVersion = 1;
 
   /// Bump when topics.db.gz changes.
   static const topicsVersion = 1;
@@ -290,15 +284,12 @@ class BibleRepository {
       if (file.existsSync()) return file;
       final partial = File('${file.path}.partial');
       final writings = File('${file.path}.writings');
-      final study = File('${file.path}.study');
       await Future.wait([
         _unpack('assets/bible.db.gz', partial),
         _unpack('assets/writings.db.gz', writings),
-        _unpack('assets/study.db.gz', study),
       ]);
-      mergeWritings(partial.path, writings.path, study.path);
+      mergeWritings(partial.path, writings.path);
       await writings.delete();
-      await study.delete();
       await partial.rename(file.path);
       // Copies unpacked by earlier versions are no longer read.
       for (final old in directory.listSync().whereType<File>()) {
@@ -311,8 +302,8 @@ class BibleRepository {
       return file;
     }
 
-    // Up to 1.14.0 the app carried every translation; a phone that had one of
-    // those keeps them all.
+    // Up to 1.14.0 the app carried every translation, the study notes and the
+    // oldest English Bibles; a phone that had one of those keeps them.
     final all = File('${directory.path}/translations-2.db');
     final files = await Future.wait([
       main(),
@@ -320,27 +311,32 @@ class BibleRepository {
       ready('layout', layoutVersion),
       ready('topics', topicsVersion),
       ready('greek', greekVersion, asset: 'greek_apocrypha'),
-      ready('tyndale', tyndaleVersion),
       ready('prayerbook', prayerBookVersion),
       ready('peshitta', peshittaVersion),
       ready('page', pageVersion),
-      ready('old', oldVersion),
     ]);
     final [bible, ...rest] = [
       for (final file in files)
         sqlite3.open(file.path, mode: OpenMode.readOnly),
     ];
+    Database? kept(String name) {
+      final file = File('${directory.path}/$name.db');
+      return file.existsSync()
+          ? sqlite3.open(file.path, mode: OpenMode.readOnly)
+          : null;
+    }
+
     return BibleRepository(
       bible,
       rest[0],
       rest[1],
       rest[2],
       rest[3],
+      kept('tyndale-1'),
       rest[4],
       rest[5],
       rest[6],
-      rest[7],
-      rest[8],
+      kept('old-1'),
     );
   }
 
@@ -357,8 +353,11 @@ class BibleRepository {
     _match();
   }
 
-  /// Opens translations that have come and lets go of ones removed.
+  /// Opens what has come and lets go of what was removed.
   void _match() {
+    study.fetched = _matched(StudyExtra.commentary, study.fetched);
+    tyndale.fetched = _matched(StudyExtra.notes, tyndale.fetched);
+    page.fetchedOld = _matched(StudyExtra.old, page.fetchedOld);
     for (final each in Translation.values) {
       final file = _extras?.here('bible/${each.name}');
       if (file == null) {
@@ -372,6 +371,31 @@ class BibleRepository {
       }
     }
   }
+
+  Database? _matched(StudyExtra extra, Database? open) {
+    final file = _extras?.here(extra.file);
+    if (file == null) {
+      open?.close();
+      return null;
+    }
+    try {
+      return open ?? sqlite3.open(file.path, mode: OpenMode.readOnly);
+    } catch (error) {
+      debugPrint('Could not open ${file.path}: $error');
+      return null;
+    }
+  }
+
+  /// Whether [extra] is on the phone.
+  bool hasStudy(StudyExtra extra) => switch (extra) {
+    StudyExtra.commentary => study.hasMore,
+    StudyExtra.notes => tyndale.available,
+    StudyExtra.old => page.hasOld,
+    StudyExtra.meaning => _extras?.here(extra.file) != null,
+  };
+
+  /// Whether [extra] is still to be fetched, and can be.
+  bool canFetch(StudyExtra extra) => _extras != null && !hasStudy(extra);
 
   /// Whether [translation] is on the phone, rather than still to be fetched.
   bool has(Translation translation) =>
@@ -927,7 +951,12 @@ class BibleRepository {
     _db.close();
     _extras?.removeListener(_match);
     _translations?.close();
-    for (final each in _fetched.values) {
+    for (final each in [
+      ..._fetched.values,
+      ?study.fetched,
+      ?tyndale.fetched,
+      ?page.fetchedOld,
+    ]) {
       each.close();
     }
     _layout?.close();

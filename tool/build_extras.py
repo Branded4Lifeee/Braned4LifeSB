@@ -3,9 +3,10 @@
     python3 tool/build_extras.py <out-dir>        extras.pack and extras.json
     python3 tool/build_extras.py --kjv            assets/kjv.db.gz
 
-The pack holds the longer sounds and the translations other than the King
-James, which ships inside the app. The "extras-1" release holds it, and
-lib/offline/extras.dart downloads from it. If a sound or a translation
+The pack holds the longer sounds, the translations other than the King James
+(which ships inside the app), the study notes, the fuller commentary with
+Smith's dictionary, the oldest English Bibles and the search by meaning. The "extras-1" release holds it, and
+lib/offline/extras.dart downloads from it. If any of them
 changes, raise the number there and in .github/workflows/build.yml.
 """
 import gzip
@@ -38,8 +39,30 @@ def translations():
             one.commit()
             one.execute("VACUUM")
             one.close()
-            yield code, gzip.compress(path.read_bytes(), 9, mtime=0)
+            yield code, packed(path.read_bytes())
         source.close()
+
+
+def packed(data):
+    return gzip.compress(data, 9, mtime=0)
+
+
+def study():
+    """The parts of study the app fetches, by StudyExtra's names."""
+    with tempfile.TemporaryDirectory() as folder:
+        path = Path(folder, "study.db")
+        path.write_bytes(gzip.decompress((root / "assets/study.db.gz").read_bytes()))
+        # The same as mergeWritings makes where they are part of the main one.
+        db = sqlite3.connect(path)
+        db.execute("CREATE INDEX jfb_verse ON jfb(book, chapter, verse)")
+        db.execute("CREATE INDEX smith_term ON smith(term COLLATE NOCASE)")
+        db.commit()
+        db.close()
+        commentary = packed(path.read_bytes())
+    return [("study/notes", (root / "assets/tyndale.db.gz").read_bytes()),
+            ("study/commentary", commentary),
+            ("study/old", (root / "assets/old.db.gz").read_bytes()),
+            ("study/meaning", packed((root / "assets/meaning.bin").read_bytes()))]
 
 
 def pack(out):
@@ -48,6 +71,7 @@ def pack(out):
     parts = [(f"sound/{path.stem}", path.read_bytes())
              for path in sorted((root / "assets/sounds").glob("*.mp3"))
              if path.stem not in in_app]
+    parts += study()
     parts += [(f"bible/{code}", data) for code, data in translations() if code != "kjv"]
     items, at = {}, 0
     out.mkdir(parents=True, exist_ok=True)

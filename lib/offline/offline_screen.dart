@@ -197,6 +197,11 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
 
   bool get _soundsHere => _sounds.items >= Extras.sounds.length;
 
+  final _studies = <StudyExtra, int>{};
+
+  Iterable<StudyExtra> get _studyToGet =>
+      StudyExtra.values.where(widget.repository.canFetch);
+
   /// The translations still to fetch, of those on offer here.
   List<Translation> get _biblesToGet => [
     if (downloads.extras != null)
@@ -258,6 +263,9 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
     final bibles = _biblesToGet.length;
     final sounds = downloads.extras != null && !_soundsHere;
     megabytes += bibles * 1.7;
+    for (final each in _studyToGet) {
+      megabytes += each.megabytes;
+    }
     if (sounds) megabytes += 11 * (1 - _sounds.items / Extras.sounds.length);
     final books = <Book>[];
     if (voice.kind != VoiceKind.phone && downloads.voices != null) {
@@ -277,7 +285,7 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
       books: books,
       megabytes: known ? megabytes : null,
       pictures: pictures && downloads.pictures != null,
-      extras: sounds || bibles > 0,
+      extras: sounds || bibles > 0 || _studyToGet.isNotEmpty,
     );
   }
 
@@ -310,6 +318,7 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
       );
       if (go != true || !mounted) return;
     }
+    _studyToGet.toList().forEach(downloads.fetchStudy);
     _biblesToGet.forEach(downloads.fetchBible);
     if (downloads.extras != null && !_soundsHere) downloads.fetchSounds();
     if (downloads.pictures != null) {
@@ -330,6 +339,8 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
     final still = _still();
     final voice = _voice;
     final jobs = [
+      for (final each in StudyExtra.values)
+        ?downloads.job(Downloads.studyId(each)),
       for (final each in Translation.values)
         ?downloads.job(Downloads.bibleId(each)),
       ?downloads.job(Downloads.soundsId),
@@ -386,11 +397,19 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
             const SizedBox(height: 6),
             line(
               t(
-                'Every book, the original languages, the maps and the dictionaries, already in the app',
+                'Every book, the original languages, the maps and a dictionary, already in the app',
               ),
               true,
             ),
             if (downloads.extras != null) ...[
+              for (final each in StudyExtra.values)
+                line(
+                  fill(t('{what}, about {size}'), {
+                    'what': each.title,
+                    'size': '${each.megabytes} MB',
+                  }),
+                  widget.repository.hasStudy(each),
+                ),
               line(
                 fill(t('Other translations, about {size}'), {'size': '10 MB'}),
                 _biblesToGet.isEmpty,
@@ -446,6 +465,9 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
                   ),
               TextButton(
                 onPressed: () {
+                  for (final each in StudyExtra.values) {
+                    downloads.stop(Downloads.studyId(each));
+                  }
                   for (final each in Translation.values) {
                     downloads.stop(Downloads.bibleId(each));
                   }
@@ -484,6 +506,9 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
       _sounds = await store.onPhone([
         for (final name in Extras.sounds) 'sound/$name',
       ]);
+      for (final each in StudyExtra.values) {
+        _studies[each] = (await store.onPhone([each.file])).bytes;
+      }
       for (final each in Translation.values) {
         _bibles[each] = (await store.onPhone(['bible/${each.name}'])).bytes;
       }
@@ -505,6 +530,7 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
 
   int get _total =>
       _sounds.bytes +
+      _studies.values.fold<int>(0, (sum, bytes) => sum + bytes) +
       _bibles.values.fold<int>(0, (sum, bytes) => sum + bytes) +
       _pictures.values.fold<int>(0, (sum, each) => sum + each.bytes) +
       _voices.values.fold(0, (sum, bytes) => sum + bytes);
@@ -533,30 +559,54 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
     );
   }
 
-  Widget _bible(Translation each) {
-    final id = Downloads.bibleId(each);
-    final bytes = _bibles[each] ?? 0;
-    return _Row(
-      title: t(each.title),
-      under: widget.repository.carries(each)
-          ? t('In the app')
-          : bytes > 0
-          ? fill(t('{size} on this phone'), {'size': sizeWords(bytes)})
-          : fill(t('About {size}'), {'size': '2 MB'}),
-      job: downloads.job(id),
-      onDownload: widget.repository.has(each)
-          ? null
-          : () => downloads.fetchBible(each),
-      onStop: () => downloads.stop(id),
-      onRemove: bytes == 0
-          ? null
-          : () async {
-              if (await _sure(context, '${each.title} will be removed.')) {
-                await downloads.extras!.remove(['bible/${each.name}']);
-              }
-            },
-    );
-  }
+  Widget _bible(Translation each) => _extra(
+    title: t(each.title),
+    id: Downloads.bibleId(each),
+    file: 'bible/${each.name}',
+    bytes: _bibles[each] ?? 0,
+    megabytes: 2,
+    here: widget.repository.has(each),
+    onDownload: () => downloads.fetchBible(each),
+  );
+
+  Widget _study(StudyExtra each) => _extra(
+    title: each.title,
+    id: Downloads.studyId(each),
+    file: each.file,
+    bytes: _studies[each] ?? 0,
+    megabytes: each.megabytes,
+    here: widget.repository.hasStudy(each),
+    onDownload: () => downloads.fetchStudy(each),
+  );
+
+  /// One thing out of the pack; what is here without having been downloaded
+  /// came with the app.
+  Widget _extra({
+    required String title,
+    required String id,
+    required String file,
+    required int bytes,
+    required int megabytes,
+    required bool here,
+    required VoidCallback onDownload,
+  }) => _Row(
+    title: title,
+    under: bytes > 0
+        ? fill(t('{size} on this phone'), {'size': sizeWords(bytes)})
+        : here
+        ? t('In the app')
+        : fill(t('About {size}'), {'size': '$megabytes MB'}),
+    job: downloads.job(id),
+    onDownload: here ? null : onDownload,
+    onStop: () => downloads.stop(id),
+    onRemove: bytes == 0
+        ? null
+        : () async {
+            if (await _sure(context, '$title will be removed.')) {
+              await downloads.extras!.remove([file]);
+            }
+          },
+  );
 
   Widget _soundsRow() => _Row(
     title: t('Sounds and hymns'),
@@ -602,7 +652,7 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
                 const SizedBox(height: 8),
                 const Text(
                   'Every book, the original languages, the maps and the '
-                  'dictionaries are in the app already.',
+                  'main dictionary are in the app already.',
                 ),
                 const SizedBox(height: 8),
                 Text(
@@ -616,6 +666,8 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
           ),
           _all(context),
           if (downloads.extras != null) ...[
+            _heading(context, t('Study')),
+            for (final each in StudyExtra.values) _study(each),
             _heading(context, t('Other translations')),
             for (final each in widget.repository.translations) _bible(each),
             _heading(context, t('Sounds')),

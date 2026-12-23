@@ -5,6 +5,8 @@ import 'package:flutter/material.dart';
 
 import '../data/bible_repository.dart';
 import '../data/tyndale.dart';
+import '../offline/extras.dart';
+import '../offline/with_extras.dart';
 import '../ui/gallery.dart';
 import 'person_profile.dart';
 import 'tyndale_text.dart';
@@ -91,14 +93,27 @@ class TyndaleIntroScreen extends StatelessWidget {
   final Book book;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => WithExtras(
+    repository: repository,
+    wants: const [StudyExtra.notes],
+    builder: _page,
+  );
+
+  Widget _page(BuildContext context, Widget? status) {
     final theme = Theme.of(context);
     final intro = repository.tyndale.intro(book.id);
     final bottom = MediaQuery.paddingOf(context).bottom + 32;
     return Scaffold(
       appBar: AppBar(title: Text('About ${book.name}')),
       body: intro == null
-          ? const Center(child: Text('There is no introduction to this book.'))
+          ? Center(
+              child: status == null
+                  ? const Text('There is no introduction to this book.')
+                  : Padding(
+                      padding: const EdgeInsets.symmetric(horizontal: 20),
+                      child: status,
+                    ),
+            )
           : ListView(
               padding: EdgeInsets.fromLTRB(20, 4, 20, bottom),
               children: [
@@ -160,7 +175,7 @@ class ArticlesScreen extends StatefulWidget {
 enum _Kind { all, people, themes }
 
 class _ArticlesScreenState extends State<ArticlesScreen> {
-  late final all = widget.repository.tyndale.articles();
+  late var all = widget.repository.tyndale.articles();
   var kind = _Kind.all;
   var typed = '';
 
@@ -189,7 +204,17 @@ class _ArticlesScreenState extends State<ArticlesScreen> {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => WithExtras(
+    repository: widget.repository,
+    wants: const [StudyExtra.notes],
+    builder: (context, status) {
+      // They may only have come now.
+      if (all.isEmpty) all = widget.repository.tyndale.articles();
+      return _page(context, status);
+    },
+  );
+
+  Widget _page(BuildContext context, Widget? status) {
     final bottom = MediaQuery.paddingOf(context).bottom + 24;
     final items = shown;
     return GalleryScaffold(
@@ -235,7 +260,7 @@ class _ArticlesScreenState extends State<ArticlesScreen> {
           if (index == 1) {
             return Padding(
               padding: const EdgeInsets.fromLTRB(20, 8, 20, 8),
-              child: Text(
+              child: status ?? Text(
                 items.isEmpty
                     ? 'Nothing matches “${typed.trim()}”.'
                     : '${items.length} articles from the Tyndale Open Study '

@@ -8,6 +8,7 @@ import 'package:sqlite3/sqlite3.dart';
 import 'app.dart';
 import 'app_info_screen.dart';
 import 'data/bible_repository.dart';
+import 'data/meaning.dart';
 import 'data/region.dart';
 import 'data/user_data.dart';
 import 'device/device.dart';
@@ -33,6 +34,7 @@ Future<void> main() async {
         : null;
     await extras?.scan();
     repository.extras = extras;
+    MeaningIndex.extras = extras;
     final device = Platform.isAndroid ? const Device() : null;
     if (device != null) repository.inUk = await phoneSeemsInUk(device);
     final preferences = await SharedPreferences.getInstance();

@@ -105,14 +105,20 @@ class Article {
 }
 
 class TyndaleRepository {
-  TyndaleRepository(this._db);
+  TyndaleRepository(this._carried);
 
-  /// Null where the database was not unpacked, and then nothing is offered.
-  final Database? _db;
+  /// What the app carried, up to 1.14.0.
+  final Database? _carried;
+
+  /// What has been fetched since (lib/offline/extras.dart).
+  Database? fetched;
+
+  /// Null where there is neither, and then nothing is offered.
+  Database? get _db => fetched ?? _carried;
 
   bool get available => _db != null;
 
-  void close() => _db?.close();
+  void close() => _carried?.close();
 
   /// Every note about [passage]'s verse: first the notes on that verse alone,
   /// then those on a wider passage, first the ones that begin there and then the

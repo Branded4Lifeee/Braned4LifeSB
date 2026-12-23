@@ -7,6 +7,8 @@ import '../data/flashcards.dart';
 import '../data/study_repository.dart';
 import '../data/tyndale.dart';
 import '../data/user_data.dart';
+import '../offline/extras.dart';
+import '../offline/with_extras.dart';
 import '../page/xray.dart';
 import '../sound/clip.dart';
 import '../settings_scope.dart';
@@ -123,6 +125,9 @@ class _LivingPanelState extends State<LivingPanel> {
   /// Tyndale's notes on this verse, found once for each verse.
   late List<StudyNote> studyNotes = repository.tyndale.notesAt(widget.passage);
 
+  /// There may be notes on this verse that are still to be fetched.
+  bool get _notesToCome => repository.canFetch(StudyExtra.notes);
+
   String _usesLine(({List<int> here, int all}) found) {
     final count = found.all == 1
         ? t('Used in 1 verse')
@@ -149,7 +154,9 @@ class _LivingPanelState extends State<LivingPanel> {
       uses = null;
       spread = const {};
       if (layer == _Layer.topics && topics.isEmpty) layer = _Layer.words;
-      if (layer == _Layer.notes && studyNotes.isEmpty) layer = _Layer.words;
+      if (layer == _Layer.notes && studyNotes.isEmpty && !_notesToCome) {
+        layer = _Layer.words;
+      }
     }
   }
 
@@ -207,7 +214,9 @@ class _LivingPanelState extends State<LivingPanel> {
               for (final each in _Layer.values)
                 if ((each != _Layer.art || art.isNotEmpty) &&
                     (each != _Layer.topics || topics.isNotEmpty) &&
-                    (each != _Layer.notes || studyNotes.isNotEmpty))
+                    (each != _Layer.notes ||
+                        studyNotes.isNotEmpty ||
+                        _notesToCome))
                   ChoiceChip(
                     label: Text(each.label),
                     showCheckmark: false,
@@ -223,16 +232,35 @@ class _LivingPanelState extends State<LivingPanel> {
         ...switch (layer) {
           _Layer.words => _words(context),
           _Layer.notes => [
-            StudyNotes(
+            WithExtras(
               repository: repository,
-              passage: widget.passage,
-              notes: studyNotes,
-              onGo: widget.onGo,
+              wants: const [StudyExtra.notes],
+              builder: (context, status) {
+                if (status != null) return status;
+                if (studyNotes.isEmpty) {
+                  studyNotes = repository.tyndale.notesAt(widget.passage);
+                }
+                return StudyNotes(
+                  repository: repository,
+                  passage: widget.passage,
+                  notes: studyNotes,
+                  onGo: widget.onGo,
+                );
+              },
             ),
           ],
           _Layer.links => _links(),
           _Layer.people => _people(),
-          _Layer.commentary => _commentary(),
+          _Layer.commentary => [
+            WithExtras(
+              repository: repository,
+              wants: const [StudyExtra.commentary],
+              builder: (context, status) => Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [..._commentary(), ?status],
+              ),
+            ),
+          ],
           _Layer.topics => _topics(),
           _Layer.art => [
             for (final placed in art)

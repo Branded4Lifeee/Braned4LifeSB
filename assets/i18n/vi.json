@@ -421,7 +421,7 @@
  "Download everything": "Tải về tất cả",
  "Every book read by {voice}": "Mọi sách do {voice} đọc",
  "Every book read by {voice}, about {size}": "Mọi sách do {voice} đọc, khoảng {size}",
- "Every book, the original languages, the maps and the dictionaries, already in the app": "Mọi sách, các ngôn ngữ gốc, bản đồ và từ điển, đã có sẵn trong ứng dụng",
+ "Every book, the original languages, the maps and a dictionary, already in the app": "Mọi sách, các ngôn ngữ gốc, bản đồ và một từ điển, đã có sẵn trong ứng dụng",
  "Everything at once": "Tất cả cùng lúc",
  "Everything is on this phone. It works with no connection.": "Mọi thứ đã có trên điện thoại này. Dùng được khi không có mạng.",
  "Reading aloud with the phone voice, which needs nothing": "Đọc to bằng giọng của điện thoại, không cần tải gì",
@@ -1511,5 +1511,12 @@
  "Sounds and hymns": "Âm thanh và thánh ca",
  "About 11 MB. Each also downloads by itself the first time it is heard.": "Khoảng 11 MB. Mỗi âm thanh cũng tự tải về lần đầu được nghe.",
  "Other translations": "Các bản dịch khác",
- "Sounds": "Âm thanh"
+ "Sounds": "Âm thanh",
+ "Study notes, introductions and articles": "Ghi chú nghiên cứu, phần giới thiệu và bài viết",
+ "The fuller commentary and Smith’s dictionary": "Phần giải nghĩa đầy đủ hơn và từ điển Smith",
+ "The oldest English Bibles": "Những bản Kinh Thánh tiếng Anh cổ nhất",
+ "Search by meaning": "Tìm theo ý nghĩa",
+ "Downloading once: {what}": "Chỉ tải về một lần: {what}",
+ "{what}: needs the internet the first time, then works without it.": "{what}: cần internet lần đầu, sau đó dùng được khi không có mạng.",
+ "{what}, about {size}": "{what}, khoảng {size}"
 }

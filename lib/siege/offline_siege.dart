@@ -11,6 +11,8 @@ import 'package:flutter/foundation.dart';
 import 'package:llamadart/llamadart.dart';
 import 'package:path_provider/path_provider.dart';
 
+import '../data/meaning.dart';
+import '../offline/extras.dart';
 import '../data/bible_repository.dart';
 import 'siege_lite.dart';
 
@@ -70,6 +72,11 @@ class OfflineSiege extends ChangeNotifier {
     problem = null;
     _cancelled = false;
     notifyListeners();
+    // It answers from the study notes and the search by meaning, so those come
+    // along (siege_lite.dart).
+    for (final each in const [StudyExtra.notes, StudyExtra.meaning]) {
+      MeaningIndex.extras?.get(each.file).ignore();
+    }
     final file = await _file();
     final part = File('${file.path}.part');
     final client = _client = HttpClient()..userAgent = 'Branded4Life';

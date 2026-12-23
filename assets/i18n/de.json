@@ -421,7 +421,7 @@
  "Download everything": "Alles herunterladen",
  "Every book read by {voice}": "Alle Bücher, gelesen von {voice}",
  "Every book read by {voice}, about {size}": "Alle Bücher, gelesen von {voice}, etwa {size}",
- "Every book, the original languages, the maps and the dictionaries, already in the app": "Alle Bücher, die Ursprachen, die Karten und die Wörterbücher, schon in der App",
+ "Every book, the original languages, the maps and a dictionary, already in the app": "Alle Bücher, die Ursprachen, die Karten und ein Wörterbuch, schon in der App",
  "Everything at once": "Alles auf einmal",
  "Everything is on this phone. It works with no connection.": "Alles ist auf diesem Handy. Es funktioniert ohne Verbindung.",
  "Reading aloud with the phone voice, which needs nothing": "Vorlesen mit der Stimme des Handys, die nichts braucht",
@@ -1511,5 +1511,12 @@
  "Sounds and hymns": "Klänge und Lieder",
  "About 11 MB. Each also downloads by itself the first time it is heard.": "Etwa 11 MB. Jeder Klang lädt sich auch von selbst, wenn er zum ersten Mal zu hören ist.",
  "Other translations": "Andere Übersetzungen",
- "Sounds": "Klänge"
+ "Sounds": "Klänge",
+ "Study notes, introductions and articles": "Studiennotizen, Einführungen und Artikel",
+ "The fuller commentary and Smith’s dictionary": "Der ausführlichere Kommentar und Smiths Wörterbuch",
+ "The oldest English Bibles": "Die ältesten englischen Bibeln",
+ "Search by meaning": "Suche nach Bedeutung",
+ "Downloading once: {what}": "Wird einmal heruntergeladen: {what}",
+ "{what}: needs the internet the first time, then works without it.": "{what}: braucht beim ersten Mal Internet, danach geht es ohne.",
+ "{what}, about {size}": "{what}, etwa {size}"
 }

@@ -204,7 +204,7 @@ class StudyHome extends StatelessWidget {
         t('Dictionary'),
         t('People, places and words'),
         61,
-        (_) => DictionaryScreen(study: repository.study),
+        (_) => DictionaryScreen(repository: repository),
       ),
       (
         'topics',

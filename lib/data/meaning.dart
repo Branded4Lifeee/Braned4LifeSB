@@ -2,8 +2,9 @@ import 'dart:convert';
 import 'dart:math';
 import 'dart:typed_data';
 
-import 'package:flutter/services.dart';
+import 'package:flutter/foundation.dart';
 
+import '../offline/extras.dart';
 import 'bible_repository.dart';
 
 /// A verse found by what it means, and how close it is, from 0 to 1.
@@ -26,7 +27,7 @@ class MeaningDocs {
 }
 
 /// Finds verses whose meaning is close to a few words, without the words
-/// being the same. Everything is read from assets/meaning.bin and worked out
+/// being the same. Everything is read from one file and worked out
 /// on the phone; nothing typed leaves it. See tool/build_meaning.py.
 ///
 /// A word is split into pieces, each piece has a list of numbers, and a phrase
@@ -63,15 +64,9 @@ class MeaningIndex {
   static const _placeSize = 5;
   static const _longestWord = 100;
 
-  /// Reads the file. [read] is how an asset is read.
-  static Future<MeaningIndex> load([
-    Future<ByteData> Function(String path)? read,
-  ]) async {
-    final data = await (read ?? rootBundle.load)('assets/meaning.bin');
-    final bytes = data.buffer.asUint8List(
-      data.offsetInBytes,
-      data.lengthInBytes,
-    );
+  /// Reads the file.
+  static Future<MeaningIndex> load(Future<Uint8List> Function() read) async {
+    final bytes = await read();
     final head = ByteData.sublistView(bytes);
     if (bytes.length < 32 || utf8.decode(bytes.sublist(0, 4)) != 'GMNG') {
       throw const FormatException('Not a meaning file');
@@ -108,10 +103,31 @@ class MeaningIndex {
 
   static Future<MeaningIndex?>? _shared;
 
-  /// The one copy kept while the app runs; null where the file cannot be read.
-  static Future<MeaningIndex?> shared() => _shared ??= load()
-      .then<MeaningIndex?>((index) => index)
-      .catchError((Object _) => null);
+  /// Where the file is fetched from, set as the app opens.
+  static Extras? extras;
+
+  /// The one copy kept while the app runs, its file fetched the first time;
+  /// null where it cannot be had. With [fetch] off, only a file that is on the
+  /// phone already is read.
+  static Future<MeaningIndex?> shared({bool fetch = true}) async {
+    final name = StudyExtra.meaning.file;
+    if (_shared == null && !fetch && extras?.here(name) == null) return null;
+    final index = await (_shared ??= _open(name));
+    // Tried again another time, when there may be a connection.
+    if (index == null) _shared = null;
+    return index;
+  }
+
+  static Future<MeaningIndex?> _open(String name) async {
+    try {
+      final file = await extras?.get(name);
+      if (file == null) return null;
+      return await load(file.readAsBytes);
+    } catch (error) {
+      debugPrint('No search by meaning: $error');
+      return null;
+    }
+  }
 
   /// The ids of the word pieces of [text], as the model cuts it up: lower case,
   /// accents dropped, punctuation on its own. A word with no pieces in the

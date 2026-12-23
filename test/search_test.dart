@@ -16,9 +16,7 @@ void main() {
   late MeaningIndex? meaning;
   setUpAll(() async {
     repository = openTestRepository();
-    meaning = await MeaningIndex.load(
-      (path) async => ByteData.sublistView(File(path).readAsBytesSync()),
-    );
+    meaning = await MeaningIndex.load(File('assets/meaning.bin').readAsBytes);
   });
   tearDownAll(() => repository.close());
 

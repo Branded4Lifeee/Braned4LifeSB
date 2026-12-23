@@ -1,23 +1,44 @@
 import 'package:flutter/material.dart';
 
+import '../data/bible_repository.dart';
 import '../data/study_repository.dart';
+import '../offline/extras.dart';
+import '../offline/with_extras.dart';
 import '../ui/gallery.dart';
 
 /// Searchable Easton's and Smith's Bible dictionaries.
 class DictionaryScreen extends StatefulWidget {
-  const DictionaryScreen({super.key, required this.study});
+  const DictionaryScreen({super.key, required this.repository});
 
-  final StudyRepository study;
+  final BibleRepository repository;
 
   @override
   State<DictionaryScreen> createState() => _DictionaryScreenState();
 }
 
 class _DictionaryScreenState extends State<DictionaryScreen> {
-  late var entries = widget.study.dictionary('');
+  StudyRepository get study => widget.repository.study;
+
+  var typed = '';
+
+  /// What was found, and whether both dictionaries were looked in.
+  late var entries = study.dictionary('');
+  late var whole = study.hasMore;
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => WithExtras(
+    repository: widget.repository,
+    wants: const [StudyExtra.commentary],
+    builder: (context, status) {
+      if (whole != study.hasMore) {
+        whole = study.hasMore;
+        entries = study.dictionary(typed);
+      }
+      return _page(context, status);
+    },
+  );
+
+  Widget _page(BuildContext context, Widget? status) {
     return GalleryScaffold(
       title: 'Dictionary',
       art: heroArt(61),
@@ -30,13 +51,20 @@ class _DictionaryScreenState extends State<DictionaryScreen> {
           if (index == 0) {
             return Padding(
               padding: const EdgeInsets.fromLTRB(20, 4, 20, 12),
-              child: TextField(
-                decoration: const InputDecoration(
-                  prefixIcon: Icon(Icons.search),
-                  labelText: 'Search a term',
-                ),
-                onChanged: (text) =>
-                    setState(() => entries = widget.study.dictionary(text)),
+              child: Column(
+                children: [
+                  TextField(
+                    decoration: const InputDecoration(
+                      prefixIcon: Icon(Icons.search),
+                      labelText: 'Search a term',
+                    ),
+                    onChanged: (text) => setState(() {
+                      typed = text;
+                      entries = study.dictionary(text);
+                    }),
+                  ),
+                  ?status,
+                ],
               ),
             );
           }

@@ -3,6 +3,7 @@ import 'package:flutter/material.dart';
 import '../data/bible_repository.dart';
 import '../data/user_data.dart';
 import '../lists/lists_screen.dart';
+import '../offline/extras.dart';
 import '../reader/book_picker.dart';
 import '../study/book_guide_screen.dart';
 import '../study/tyndale_text.dart';
@@ -78,7 +79,16 @@ class BookDetails extends StatelessWidget {
                 if (picked != null && context.mounted) onGo(picked);
               },
             ),
-          ],
+          ] else if (book.inCanon(Canon.protestant) &&
+              repository.canFetch(StudyExtra.notes))
+            TextButton.icon(
+              icon: const Icon(Icons.menu_book_outlined),
+              label: const Text('Read the introduction'),
+              onPressed: () async {
+                final picked = await openIntro(context, repository, book);
+                if (picked != null && context.mounted) onGo(picked);
+              },
+            ),
           TextButton.icon(
             icon: const Icon(Icons.travel_explore_outlined),
             label: const Text('Read the book guide'),

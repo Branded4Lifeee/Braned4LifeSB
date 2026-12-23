@@ -7,6 +7,8 @@ import '../data/word_diff.dart';
 import '../reading_font.dart';
 import '../data/sections.dart';
 import '../data/user_data.dart';
+import '../offline/extras.dart';
+import '../offline/with_extras.dart';
 import '../reader/book_picker.dart';
 import '../sound/clip.dart';
 import 'commentary_view.dart';
@@ -56,7 +58,13 @@ class _StudyScreenState extends State<StudyScreen> {
   }
 
   @override
-  Widget build(BuildContext context) {
+  Widget build(BuildContext context) => WithExtras(
+    repository: repository,
+    wants: const [StudyExtra.notes, StudyExtra.commentary],
+    builder: _page,
+  );
+
+  Widget _page(BuildContext context, Widget? status) {
     final theme = Theme.of(context);
     final book = repository.book(passage.book);
     final verses = repository.chapter(passage);
@@ -235,6 +243,7 @@ class _StudyScreenState extends State<StudyScreen> {
                     ),
                   ),
               ]),
+            ?status,
             if (studyNotes.isNotEmpty)
               section('Study notes', [
                 StudyNotes(

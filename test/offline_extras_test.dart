@@ -2,7 +2,9 @@ import 'dart:io';
 import 'dart:typed_data';
 
 import 'package:b4l_study_bible/data/bible_repository.dart';
+import 'package:b4l_study_bible/data/meaning.dart';
 import 'package:b4l_study_bible/data/merge_writings.dart';
+import 'package:b4l_study_bible/study/tyndale_views.dart';
 import 'package:b4l_study_bible/offline/downloads.dart';
 import 'package:b4l_study_bible/offline/extras.dart';
 import 'package:b4l_study_bible/offline/offline_screen.dart';
@@ -39,11 +41,7 @@ void main() {
       '${release.path}/$name',
     )..writeAsBytesSync(gzip.decode(File('assets/$name.gz').readAsBytesSync()));
     bible = unpack('bible.db');
-    mergeWritings(
-      bible.path,
-      unpack('writings.db').path,
-      unpack('study.db').path,
-    );
+    mergeWritings(bible.path, unpack('writings.db').path);
     kjv = unpack('kjv.db');
   });
   tearDownAll(() => release.deleteSync(recursive: true));
@@ -126,6 +124,73 @@ void main() {
     await store.remove(['bible/german']);
     expect(repository.has(Translation.german), isFalse);
     expect(repository.translated(Translation.german, john), isEmpty);
+  });
+
+  test('the parts of study are used once fetched', () async {
+    final store = extras();
+    final repository = open()..extras = store;
+    addTearDown(repository.close);
+    int book(String code) =>
+        repository.books.firstWhere((book) => book.code == code).id;
+    final john = Passage(book('JHN'), 3, 16);
+    final study = repository.study;
+    expect(StudyExtra.values.where(repository.canFetch), StudyExtra.values);
+    expect(study.fuller(john), isNull);
+    expect(study.define('Aaron').map((e) => e.source), ['Easton']);
+    expect(repository.tyndale.notesAt(john), isEmpty);
+    expect(repository.page.oldVerse('tyndale', john), isEmpty);
+    // Without its file, the search by meaning is not there, and says so.
+    MeaningIndex.extras = store;
+    addTearDown(() => MeaningIndex.extras = null);
+    online = false;
+    expect(await MeaningIndex.shared(), isNull);
+    online = true;
+    expect(await MeaningIndex.shared(fetch: false), isNull);
+
+    for (final each in StudyExtra.values) {
+      final bytes = await store.get(each.file);
+      expect(await bytes.length(), greaterThan(1000000));
+    }
+    expect(StudyExtra.values.where(repository.canFetch), isEmpty);
+    expect(study.fuller(john), isNotEmpty);
+    expect(study.define('Aaron').map((e) => e.source), ['Easton', 'Smith']);
+    final terms = study.dictionary('aa');
+    expect(terms.map((e) => e.source).toSet(), {'Easton', 'Smith'});
+    expect(repository.tyndale.notesAt(john), isNotEmpty);
+    expect(repository.page.oldVerse('tyndale', john), isNotEmpty);
+    expect(await MeaningIndex.shared(fetch: false), isNotNull);
+
+    await store.remove([for (final each in StudyExtra.values) each.file]);
+    expect(study.fuller(john), isNull);
+    expect(repository.tyndale.notesAt(john), isEmpty);
+  });
+
+  testWidgets('a page fetches what it needs, and says when it cannot', (
+    tester,
+  ) async {
+    final repository = open()..extras = extras();
+    addTearDown(repository.close);
+    online = false;
+    await tester.pumpWidget(
+      MaterialApp(home: ArticlesScreen(repository: repository)),
+    );
+    Future<void> settle() async {
+      await tester.runAsync(
+        () => Future<void>.delayed(const Duration(seconds: 1)),
+      );
+      await tester.pump();
+    }
+
+    await settle();
+    expect(find.textContaining('needs the internet'), findsOneWidget);
+    online = true;
+    await tester.runAsync(() async {
+      await tester.tap(find.text('Try again'));
+      await Future<void>.delayed(const Duration(seconds: 1));
+    });
+    await tester.pump();
+    expect(find.textContaining('needs the internet'), findsNothing);
+    expect(find.textContaining('articles from the Tyndale'), findsOneWidget);
   });
 
   test('nothing is kept from a failed or damaged download', () async {
