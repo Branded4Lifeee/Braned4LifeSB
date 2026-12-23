@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.12.0 (2026-12-22)
+- Live together, new under Together: open a room, share its 5-letter code, and every phone is in it.
+- Watch parties, sermons that every phone follows with polls and questions, a living room game show, a memory duel and debate night. Put it on a TV with the big screen.
+- For your groups: a wall of lights for prayer requests, a serve board, a reading relay, a church league, one shared Bible, your year together, and a gentle nudge when a friend goes quiet.
+- For the whole church: a church page with one link, ready services for small churches, the prayer hour, and the whole Bible in one night.
+- Hand down the Bible you have marked, sealed until a day you choose. Pass one verse on and see how far it travels. Set your story beside the verses that carried you.
+- Notifications for messages, prayer requests and live rooms. They are off until you turn them on.
 ## 1.11.0 (2026-12-22)
 - Games, a new room in Explore: 23 games to play with your hands, with sound, and without a connection.
 - Bible quest: drive the shadow off all 66 books, one after another.
