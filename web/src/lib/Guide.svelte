@@ -8,7 +8,7 @@
   import { reference, verseTexts, verseId } from './search';
   import UrgentHelp from './UrgentHelp.svelte';
 
-  let { books, go, country = null }: { books: Book[]; go: (p: Place) => void; country?: string | null } = $props();
+  let { books, go, country = null, openPray }: { openPray: () => void; books: Book[]; go: (p: Place) => void; country?: string | null } = $props();
 
   let typed = $state('');
   let chosen: Feeling[] = $state([]);
@@ -58,6 +58,7 @@
   </div>
 
   {#if showsHelp}<UrgentHelp {country} />{/if}
+  <button class="beside" onclick={openPray}><strong>{tr('Pray with me now')}</strong><span>{tr('One button rings the people you trust')}</span></button>
   {#if unmatched}<p class="quiet">{tr('Choose the closest feeling above.')}</p>{/if}
 
   {#each chosen as f (f.name)}
@@ -76,6 +77,8 @@
 </div>
 
 <style>
+  .beside { display: grid; gap: 2px; width: 100%; min-height: 64px; margin-top: var(--space-4); padding: var(--space-3) var(--space-5); border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--line)); border-radius: 22px; background: radial-gradient(90% 120% at 100% 0%, color-mix(in srgb, var(--accent) 22%, transparent), transparent 65%), var(--surface); color: var(--text); font: inherit; text-align: start; cursor: pointer; }
+  .beside span { color: var(--muted); font-size: 0.9rem; }
   .guide {
     max-width: 720px;
     margin: 0 auto;

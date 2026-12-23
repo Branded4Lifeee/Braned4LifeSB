@@ -33,9 +33,20 @@ export interface Message {
   link?: { url: string; title: string; about: string; site: string; image: boolean } | null;
   /** A call that has ended, said in the conversation. */
   call?: { video: boolean; seconds: number | null; missed: boolean } | null;
+  /** A Siege answer someone wants a person's word on. */
+  ask?: Ask | null;
+  /** The Siege answer this replies to, and the quick reply chosen. */
+  re?: { n: number; kind: ReKind | null } | null;
 }
+export type ReKind = 'agree' | 'add' | 'talk';
+export interface Ask { key: string; q: string; a: string; refs: string[] }
+/** A Siege answer I sent, and what people said (GET /asks). */
+export interface Asked { key: string; convo: string; at: number; replies: { from: string; kind: ReKind | null; text: string; at: number }[] }
+export const RE_NAMES: Record<ReKind, string> = { agree: msg('I agree'), add: msg('I’d add'), talk: msg('Let’s talk') };
 /** A call someone is ringing you with now. */
 export interface Ringing {
+  /** Someone is ringing their prayer circle (live/Pray.svelte). */
+  pray?: boolean;
   convo: string;
   title: string;
   group: boolean;
@@ -60,7 +71,7 @@ export interface Summary {
 export interface Opened {
   messages: Message[];
   members?: Member[];
-  convo?: { id: string; kind: 'group' | 'direct'; title: string; about: string; role: Role; muted: boolean; invite: string | null; blocked: boolean; with: Member | null };
+  convo?: { id: string; kind: 'group' | 'direct'; title: string; about: string; role: Role; muted: boolean; invite: string | null; blocked: boolean; with: Member | null; /** A prayer circle's call: the private conversation to go to afterwards. */ circle?: string };
 }
 
 // What the server can answer, so the reader sees it in their language.
@@ -125,7 +136,8 @@ async function call<T>(method: string, path: string, body?: unknown): Promise<T>
 
 export const inbox = () => call<{ convos: Summary[]; unread: number }>('GET', '');
 export const openConvo = (id: string, after = 0) => call<Opened>('GET', `/c/${id}${after ? `?after=${after}` : ''}`);
-export const send = (id: string, text: string, prayer: boolean) => call<{ message: Message }>('POST', `/c/${id}`, { text, prayer });
+export const send = (id: string, text: string, prayer: boolean, more: { ask?: Ask; re?: number; kind?: ReKind } = {}) => call<{ message: Message }>('POST', `/c/${id}`, { text, prayer, ...more });
+export const myAsks = () => call<{ asks: Asked[] }>('GET', '/asks');
 export const takeBack = (id: string, n: number) => call('DELETE', `/c/${id}/m/${n}`);
 export const praying = (id: string, n: number) => call<{ praying: number; iPray: boolean }>('POST', `/c/${id}/m/${n}/praying`);
 export const report = (id: string, n: number, reason: string) => call('POST', `/c/${id}/m/${n}/report`, { reason });

@@ -8,7 +8,27 @@
   import { COLOURS } from './user/account.svelte';
   import { iceServers, startCall, callSocketUrl, MessagesError } from './messages.svelte';
 
-  let { convo, title, video: wantVideo, done }: { convo: string; title: string; video: boolean; done: () => void } = $props();
+  import PsalmPanel from './live/PsalmPanel.svelte';
+
+  let { convo, title, video: wantVideo, done, psalm: startPsalm = null, giveUp = 0 }: {
+    convo: string;
+    title: string;
+    video: boolean;
+    /** Whether anyone was on the call. */
+    done: (answered: boolean) => void;
+    /** Pray with me now: the psalm to open on both screens. */
+    psalm?: number | null;
+    /** Stop ringing after this many seconds; 0 rings on. */
+    giveUp?: number;
+  } = $props();
+  // The first value only: after that either of the two may turn to another.
+  // svelte-ignore state_referenced_locally
+  let psalm: number | null = $state(startPsalm);
+  let answered = false;
+  function turnTo(n: number) {
+    psalm = n;
+    for (const r of remotes) sendWs({ type: 'signal', to: r.peer, data: { psalm: n } });
+  }
 
   type Peer = { peer: string; user: string; name: string; colour: number; video: boolean; muted: boolean };
   type Remote = Peer & { pc: RTCPeerConnection; stream: MediaStream; polite: boolean; making: boolean; ignore: boolean; ready: boolean; waiting: RTCIceCandidateInit[] };
@@ -27,6 +47,8 @@
   let ws: WebSocket | null = null;
   let ice: RTCIceServer[] = [];
   let left = false;
+  /** Seconds it has rung. */
+  let rung = 0;
 
   const clock = $derived(`${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`);
   const initial = (name: string) => [...name.trim()][0]?.toUpperCase() ?? '?';
@@ -71,10 +93,14 @@
   }
 
   // The "perfect negotiation" pattern: both sides may offer; the polite one gives way.
-  async function signal(from: string, data: { description?: RTCSessionDescriptionInit; candidate?: RTCIceCandidateInit }) {
+  async function signal(from: string, data: { psalm?: number; description?: RTCSessionDescriptionInit; candidate?: RTCIceCandidateInit }) {
     const r = remotes.find((x) => x.peer === from);
     if (!r) return;
     const pc = r.pc;
+    if (Number.isInteger(data.psalm) && data.psalm! >= 1 && data.psalm! <= 150) {
+      psalm = data.psalm!;
+      return;
+    }
     try {
       if (data.description) {
         const clash = data.description.type === 'offer' && (r.making || pc.signalingState !== 'stable');
@@ -152,11 +178,16 @@
       if (m.type === 'hello') {
         me = m.you!;
         phase = m.peers!.length ? 'on' : 'ringing';
-        if (m.peers!.length) began = Date.now();
+        if (m.peers!.length) {
+          began = Date.now();
+          answered = true;
+        }
         // The one who arrives makes the offers.
         for (const p of m.peers!) connect(p, false);
       } else if (m.type === 'joined') {
+        answered = true;
         connect(m.peer as Peer, true);
+        if (psalm) turnTo(psalm);
       } else if (m.type === 'signal') await signal(m.from!, m.data!);
       else if (m.type === 'left') drop(m.peer as string);
       else if (m.type === 'state') {
@@ -170,6 +201,7 @@
     };
     ws.onclose = (e) => {
       if (e.code === 4009) problem = tr('This call is full.');
+      if (e.code === 4010) problem = tr('Someone is already praying with them. Thank you for coming.');
       if (!left) hangUp();
     };
   }
@@ -187,7 +219,7 @@
     remotes = [];
     stopLocal();
     phase = 'ended';
-    setTimeout(done, problem ? 2200 : 300);
+    setTimeout(() => done(answered), problem ? 2200 : 300);
   }
 
   function toggleMute() {
@@ -249,18 +281,20 @@
 
   onMount(() => {
     void begin();
+    const enough = giveUp ? setInterval(() => phase === 'ringing' && ++rung >= giveUp && hangUp(), 1000) : 0;
     const tick = setInterval(() => phase === 'on' && (seconds = Math.floor((Date.now() - began) / 1000)), 500);
     const bye = () => hangUp();
     addEventListener('pagehide', bye);
     return () => {
       clearInterval(tick);
+      clearInterval(enough);
       removeEventListener('pagehide', bye);
       hangUp();
     };
   });
 </script>
 
-<div class="call" class:video={camera || remotes.some((r) => r.video)} role="dialog" aria-modal="true" aria-label={tr('Call with {name}', { name: title })}>
+<div class="call" class:praying={psalm} class:video={camera || remotes.some((r) => r.video)} role="dialog" aria-modal="true" aria-label={tr('Call with {name}', { name: title })}>
   <div class="glow" aria-hidden="true"></div>
   <header>
     <p class="kicker">{camera ? tr('Video call') : tr('Voice call')}</p>
@@ -290,6 +324,8 @@
       </div>
     {/each}
   </div>
+
+  {#if psalm}<PsalmPanel {psalm} choose={turnTo} />{/if}
 
   {#if local && camera}
     <video class="self" class:mirror={facing === 'user'} use:play={local} autoplay playsinline muted aria-label={tr('You')}></video>
@@ -341,6 +377,13 @@
   @keyframes pulse { from { transform: scale(0.9); opacity: 0.9; } to { transform: scale(1.6); opacity: 0; } }
   .self { position: absolute; inset-inline-end: 14px; inset-block-start: max(env(safe-area-inset-top), 14px); inline-size: 26vw; max-inline-size: 150px; aspect-ratio: 3 / 4; object-fit: cover; border-radius: 16px; border: 2px solid rgb(255 255 255 / 0.5); box-shadow: 0 12px 40px #000; z-index: 2; }
   .self.mirror { transform: scaleX(-1); }
+  .praying { grid-template-rows: auto auto minmax(0, 1fr) auto auto; }
+  .praying header { padding-block: max(env(safe-area-inset-top), 14px) 0; }
+  .praying h2 { font-size: 1.5rem; }
+  .praying .tiles { padding: 6px 12px 12px; }
+  .praying .tile { aspect-ratio: auto; min-block-size: 0; block-size: 120px; background: none; box-shadow: none; }
+  .praying .face, .praying .face.big { inline-size: 64px; block-size: 64px; font-size: 1.6rem; }
+  .praying .waiting { block-size: 120px; }
   .problem { position: relative; margin: 0 16px; text-align: center; color: #ffd6d6; }
   .bar { position: relative; display: flex; justify-content: center; flex-wrap: wrap; gap: 14px; padding: 16px 12px max(env(safe-area-inset-bottom), 22px); }
   .b { display: grid; justify-items: center; gap: 6px; min-inline-size: 64px; border: 0; background: none; color: #fff; font: inherit; cursor: pointer; }

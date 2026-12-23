@@ -15,11 +15,12 @@
   import VoicePlay from './live/VoicePlay.svelte';
   import VoiceRecord from './live/VoiceRecord.svelte';
   import Call from './Call.svelte';
+  import AskCard from './siege/AskCard.svelte';
   import { accountState, COLOURS } from './user/account.svelte';
   import {
     inbox, openConvo, send, takeBack, praying, report, change, newInvite, stopInvite, setRole, removeMember, makeGroup, peekInvite, joinGroup,
     directByCode, directTo, myLink, blockedList, block, unblock, inviteLink, messageLink, codeFrom, refreshUnread, when, MessagesError,
-    sendMedia, preparePhoto, videoSize, mediaUrl, linkImageUrl, linkify, declineCall,
+    sendMedia, preparePhoto, RE_NAMES, type ReKind, videoSize, mediaUrl, linkImageUrl, linkify, declineCall,
     type Summary, type Message, type Member, type Opened, type Person,
   } from './messages.svelte';
 
@@ -191,6 +192,9 @@
   let convoProblem = $state('');
   let text = $state('');
   let prayer = $state(false);
+  /** The Siege answer being replied to. */
+  let replying: { n: number; kind: ReKind | null } | null = $state(null);
+  let writer: HTMLTextAreaElement | undefined = $state();
   let sending = $state(false);
   let fresh = $state(new Set<number>());
   let details = $state(false);
@@ -252,7 +256,8 @@
     sending = true;
     convoProblem = '';
     try {
-      const { message } = await send(route.id, body, prayer);
+      const { message } = await send(route.id, body, prayer, replying ? { re: replying.n, kind: replying.kind ?? undefined } : {});
+      replying = null;
       text = '';
       prayer = false;
       fresh = new Set([message.n]);
@@ -262,6 +267,26 @@
       convoProblem = err(x);
     } finally {
       sending = false;
+    }
+  }
+
+  /** Agree goes at once; the other two open the writing box first. */
+  async function quick(m: Message, kind: ReKind) {
+    if (route.kind !== 'convo') return;
+    if (kind !== 'agree') {
+      replying = { n: m.n, kind };
+      await tick();
+      writer?.focus();
+      return;
+    }
+    convoProblem = '';
+    try {
+      const { message } = await send(route.id, tr(RE_NAMES.agree), false, { re: m.n, kind });
+      fresh = new Set([message.n]);
+      messages = [...messages.filter((x) => x.n !== message.n), message].sort((a, b) => a.n - b.n);
+      await scrollDown(true);
+    } catch (x) {
+      convoProblem = err(x);
     }
   }
 
@@ -725,7 +750,9 @@
               {/if}
             </div>
           {/if}
-          {#if !m.media || caption(m) || m.prayer}
+          {#if m.re}<p class="reto">{tr('About Siege’s answer')}{#if m.re.kind} · <b>{tr(RE_NAMES[m.re.kind])}</b>{/if}</p>{/if}
+          {#if m.ask}<AskCard ask={m.ask} mine={m.mine} reply={(k) => quick(m, k)} more={() => { picked = m; pickOpen = true; }} />
+          {:else if !m.media || caption(m) || m.prayer}
           <button class="bubble" onclick={() => { picked = m; pickOpen = true; }} aria-label={tr('Message from {name}. Tap for more.', { name: m.mine ? tr('You') : m.from.name })}>
             {#if m.prayer}<span class="tag">{tr('Prayer request')}</span>{/if}
             <span class="text">{#if m.voice !== null && m.voice !== undefined}{tr('Voice note')}{:else}{#each linkify(caption(m)) as part, k (k)}{#if part.href}<a href={part.href} target="_blank" rel="noopener noreferrer nofollow" onclick={(e) => e.stopPropagation()}>{part.text}</a>{:else}{part.text}{/if}{/each}{/if}</span>
@@ -759,6 +786,7 @@
     {#if convo?.blocked}
       <p class="blockbar">{tr('You blocked {name}.', { name: convo.title })} <button class="link" onclick={() => convo?.with && toggleBlock(convo.with, false)}>{tr('Unblock')}</button></p>
     {:else if convo}
+      {#if replying}<p class="replybar">{tr('About Siege’s answer')}{#if replying.kind} · <b>{tr(RE_NAMES[replying.kind])}</b>{/if} <button class="link" onclick={() => (replying = null)}>{tr('Cancel')}</button></p>{/if}
       <form class="compose" onsubmit={submit}>
         <button type="button" class="kind" class:on={prayer} aria-pressed={prayer} onclick={() => (prayer = !prayer)} title={tr('Ask for prayer')}>
           <span aria-hidden="true">🙏</span><span class="sr">{tr('Ask for prayer')}</span>
@@ -767,7 +795,7 @@
           <span aria-hidden="true">＋</span><span class="sr">{tr('Send a photo, GIF or video')}</span>
         </button>
         <input type="file" class="sr" accept="image/*,video/*" bind:this={picker} onchange={(e) => attach((e.currentTarget as HTMLInputElement).files?.[0])} tabindex="-1" aria-hidden="true" />
-        <textarea onpaste={pasteFile} bind:value={text} rows="1" maxlength="1000" placeholder={prayer ? tr('What should they pray for?') : tr('Write a message')} aria-label={tr('Message')} onkeydown={keys}></textarea>
+        <textarea bind:this={writer} onpaste={pasteFile} bind:value={text} rows="1" maxlength="1000" placeholder={prayer ? tr('What should they pray for?') : tr('Write a message')} aria-label={tr('Message')} onkeydown={keys}></textarea>
         {#if text.trim() || sending}<button class="go round" disabled={sending} aria-label={tr('Send')}>↑</button>
         {:else}<VoiceRecord convo={(route as { id: string }).id} {prayer} failed={(why) => (convoProblem = why)} sent={(message) => { prayer = false; convoProblem = ''; fresh = new Set([message.n]); messages = [...messages.filter((x) => x.n !== message.n), message].sort((a, b) => a.n - b.n); void scrollDown(true); }} />{/if}
       </form>
@@ -782,7 +810,7 @@
     {/if}
 
     {#if calling && convo}
-      <Call convo={convo.id} title={convo.title} video={calling.video} done={() => { calling = null; if (route.kind === 'convo') void pull(route.id); }} />
+      <Call convo={convo.id} title={convo.title} video={calling.video} done={() => { calling = null; if (convo?.circle) { messages = []; openId(convo.circle, true); } else if (route.kind === 'convo') void pull(route.id); }} />
     {/if}
 
     <Sheet bind:open={pickOpen} label={tr('Message')}>
@@ -809,6 +837,7 @@
     <Sheet bind:open={details} label={tr('About this conversation')}>
       {#if convo}
         <div class="form">
+          {#if convo.kind === 'group'}<button class="ghost" onclick={() => { details = false; openLive('pairs'); }}>{tr('Prayer pairs')}</button>{/if}
           <button class="go" onclick={() => { const id = convo!.id; details = false; openLive(`group-${id}`); }}>{convo.kind === 'group' ? tr('Wall of lights, relay, serve board') : tr('Our Bible, quiet check-in')}</button>
           {#if convo.kind === 'group'}
             {#if renaming}
@@ -885,6 +914,9 @@
   .hero h1 { margin: 4px 0 6px; font-family: var(--heading-font, Spectral, serif); font-size: clamp(2.4rem, 8vw, 3.6rem); line-height: 1; letter-spacing: -0.02em; }
   .lede { margin: 0; color: var(--muted); max-inline-size: 34em; }
   .quiet { color: var(--muted); }
+  .reto, .replybar { margin: 0 4px 4px; font-size: 0.8rem; color: var(--muted); }
+  .reto b, .replybar b { color: var(--accent); }
+  .replybar { padding: 6px 14px; }
   .empty { text-align: center; padding: 24px 8px; }
   .problem { color: var(--danger, #e57373); }
 

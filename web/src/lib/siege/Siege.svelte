@@ -21,6 +21,9 @@
   import See from './more/See.svelte';
   import Study from './more/Study.svelte';
   import Other from './more/Other.svelte';
+  import SendTo from './SendTo.svelte';
+  import { askKey, asked, loadAsks } from './person.svelte';
+  import { RE_NAMES } from '../messages.svelte';
   import Map_ from './map/Map.svelte';
   import { dueNow } from './more/study';
   import { fromOutside } from './more/library';
@@ -44,6 +47,11 @@
     siege.from = null;
     view = 'chat';
   }
+  /** The answer being sent to someone. */
+  let sending: number | null = $state(null);
+  $effect(() => {
+    if (siege.open && siege.signedIn) void loadAsks();
+  });
   let tool: Tool = $state('four');
   let draft = $state('');
   let list: HTMLElement | undefined = $state();
@@ -220,7 +228,7 @@
             {#each siege.conversations as c (c.id)}
               <li>
                 <button class="open" onclick={() => { siege.current = c.id; siege.from = null; view = 'chat'; }}>
-                  <span>{c.title}</span><small>{#if c.said[0]?.sermon}<b class="kind">{t('Plan a sermon')}</b> · {/if}{when(c.at)}</small>
+                  <span>{c.title}</span><small>{#if c.said.some((s) => asked.byKey[askKey(c.id, s.at)]?.some((a) => a.replies.length))}<b class="kind">{t('Someone replied')}</b> · {/if}{#if c.said[0]?.sermon}<b class="kind">{t('Plan a sermon')}</b> · {/if}{when(c.at)}</small>
                 </button>
                 <button class="del" onclick={() => deleteConversation(c.id)} aria-label={t('Delete “{title}”', { title: c.title })}>×</button>
               </li>
@@ -367,9 +375,15 @@
                   </div>
                 {/if}
                 {#if other === s.at}<Other {s} {nameOf} {byCode} open={openInReader} close={() => (other = null)} />{/if}
+                {#each asked.byKey[askKey(conversation.id, s.at)] ?? [] as a (a.convo + a.at)}
+                  {#each a.replies as r (r.at)}<blockquote class="person"><p>{#if r.kind}<b>{t(RE_NAMES[r.kind])}</b>{/if}{#if !r.kind || r.kind !== 'agree'} {r.text}{/if}</p><cite>{r.from} · {when(r.at)}</cite></blockquote>
+                  {:else}<p class="quiet small">{t('Sent. What they say will be pinned here.')}</p>{/each}
+                {/each}
+                {#if sending === s.at}<SendTo {s} {nameOf} question={conversation.said[i - 1]?.content ?? conversation.title} key={askKey(conversation.id, s.at)} {openAccount} close={() => (sending = null)} />{/if}
                 <div class="after">
                   {#if canVoice()}<button onclick={() => wantVoice({ kind: 'say', s })} aria-pressed={voice.saying === s.at}>{voice.saying !== s.at ? t('Listen') : voice.heard ? t('Stop') : voice.state === 'fetching' ? t('Getting the voice, {n}%', { n: Math.round(voice.got * 100) }) : t('Getting ready…')}</button>{/if}
                   <button onclick={() => copy(s, i)}>{copied === i ? t('Copied') : t('Copy')}</button>
+                  {#if !kids && sending !== s.at}<button onclick={() => (sending = s.at)}>{t('Ask a real person')}</button>{/if}
                   {#if !s.lite && other !== s.at}<button onclick={() => (other = s.at)}>{t('Another language')}</button>{/if}
                   {#if i === conversation.said.length - 1 && !siege.busy && siege.unlocked}<button onclick={() => send(t('Please go deeper.'), 'deeper')}>{t('Go deeper')}</button>{/if}
                 </div>
@@ -504,6 +518,10 @@
   @media (prefers-reduced-motion: reduce) { .next button { animation: none; transition: none; } }
   .outside { margin: 0 0 8px; padding: 10px 14px; border-radius: 14px; background: color-mix(in srgb, #c98cf0 14%, transparent); font-family: var(--ui-font); font-size: 0.86rem; line-height: 1.45; }
   .outside b { display: block; }
+  .person { margin: 0 0 var(--space-3); padding: var(--space-3) var(--space-4); border-radius: 18px; background: color-mix(in srgb, var(--accent) 14%, var(--surface)); }
+  .person p { margin: 0 0 4px; }
+  .person b { color: var(--accent); }
+  .person cite { font-style: normal; font-family: var(--ui-font); font-size: 0.82rem; color: var(--muted); }
   .after { display: flex; flex-wrap: wrap; gap: var(--space-2); }
   .after button { min-height: 36px; padding: 0 var(--space-3); border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--muted); font: inherit; font-family: var(--ui-font); font-size: 0.85rem; cursor: pointer; }
   .after button:hover { color: var(--text); }

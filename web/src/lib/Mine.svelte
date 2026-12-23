@@ -5,6 +5,7 @@
   import { t, msg, lang, locale } from './i18n/index.svelte';
   import LanguagePicker from './i18n/LanguagePicker.svelte';
   import Reminder from './Reminder.svelte';
+  import { openReport } from './report.svelte';
   import AccountPanel from './AccountPanel.svelte';
   import { accountState, COLOURS } from './user/account.svelte';
   import { syncState } from './user/sync.svelte';
@@ -381,6 +382,12 @@
   <section aria-labelledby="lang-title">
     <h2 id="lang-title">{t('Language')}</h2>
     <LanguagePicker />
+  </section>
+
+  <section aria-labelledby="wrong-title">
+    <h2 id="wrong-title">{t('Something’s wrong')}</h2>
+    <p class="quiet">{t('Tell us what broke. You see everything that is sent before it goes.')}</p>
+    <button class="tourbtn" onclick={openReport}>{t('Tell us what broke')}</button>
   </section>
 
   <section aria-labelledby="tour-title">

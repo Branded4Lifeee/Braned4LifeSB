@@ -116,4 +116,6 @@ export async function send(url: string, title: string): Promise<boolean> {
 // which opens chapters, messages and sign-in in its own screens.
 const channel = () => (globalThis as { B4L?: { postMessage(m: string): void } }).B4L;
 export const inApp = !!channel();
+/** False in apps before 2.1.0, which do not know what these pages ask of them: a prayer call, the prayer list, a voice call. */
+export const appKnows = !inApp || 'B4LPray' in globalThis;
 export const tellApp = (what: string, value: unknown = null) => channel()?.postMessage(JSON.stringify({ what, value }));

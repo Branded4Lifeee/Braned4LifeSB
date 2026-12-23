@@ -30,6 +30,8 @@ export async function endCall(db: Db, convo: string, now: number) {
   const call = await db.prepare('SELECT by, video, started, answered FROM calls WHERE convo = ?').bind(convo).first<{ by: string; video: number; started: number; answered: number | null }>();
   if (!call) return;
   await db.prepare('DELETE FROM calls WHERE convo = ?').bind(convo).run();
+  // A prayer circle has no messages to write it in (circle.ts).
+  if ((await db.prepare('SELECT kind FROM convos WHERE id = ?').bind(convo).first<{ kind: string }>())?.kind === 'circle') return;
   const seconds = call.answered ? Math.max(1, Math.round((now - call.answered) / 1000)) : null;
   const text = callText(!!call.video, seconds);
   await db

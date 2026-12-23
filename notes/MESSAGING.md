@@ -15,7 +15,7 @@ A "Messages" page in Together, on the website (/StudyBible/messages) and in the 
 - **Private messages** are between two accounts. To start one you need either the other person's message link (/StudyBible/messages/u/<code>, under "Your message link"; a new link can be made at any time, which stops the old one) or to share a group with them (tap their name in the member list). There is no search of all accounts, so no stranger can find you.
 - In both: prayer requests with "I'm praying", taking back your own message, unread counts per conversation and in total (badge on Together), muting a conversation (no badge).
 - **Block**: a blocked person cannot send you private messages, and you cannot send them any; their messages in shared groups are hidden from you. Blocks are listed and can be undone.
-- **Report**: any message can be reported with a reason. Reports are kept in the `reports` table for the owner to read (D1). Nothing is sent anywhere.
+- **Report**: any message can be reported with a reason. Reports are kept in the `reports` table (D1); the owner reads and closes them on the admin page, Reports (notes/BESIDE.md). Nothing is sent anywhere.
 
 ## How it works
 
@@ -62,7 +62,7 @@ All under /StudyBible/api/messages.
 
 ## Where it stands (2026-12-16)
 
-All built and pushed: server, website, app, links. The app part reaches phones with the next release. Since 2026-12-22 (migration 0012): notifications, voice notes (kept in R2 under `voice/<conversation>/`, 90 seconds and 2 MB at most, deleted with the message) and prayer requests marked answered. Not done: a page to read reports (read the `reports` table in D1 for now), and the graphify graph was not rebuilt in this pass.
+All built and pushed: server, website, app, links. The app part reaches phones with the next release. Since 2026-12-22 (migration 0012): notifications, voice notes (kept in R2 under `voice/<conversation>/`, 90 seconds and 2 MB at most, deleted with the message) and prayer requests marked answered. Not done: the graphify graph was not rebuilt in this pass.
 
 
 ## Photos, GIFs, videos, links and calls (2026-12-23)

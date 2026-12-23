@@ -141,7 +141,7 @@ const mark = (db: D1Database, id: string, user: string, slot: string, data: stri
 const marks = async (db: D1Database, id: string) =>
   (await db.prepare('SELECT m.user, u.name, m.slot, m.data, m.at FROM thing_marks m LEFT JOIN users u ON u.id = m.user WHERE m.thing = ? ORDER BY m.at').bind(id).all<Mark>()).results;
 const role = async (db: D1Database, convo: string, user: string) =>
-  (await db.prepare('SELECT role FROM convo_members WHERE convo = ? AND user = ?').bind(convo, user).first<{ role: string }>())?.role ?? null;
+  (await db.prepare("SELECT m.role FROM convo_members m JOIN convos c ON c.id = m.convo WHERE m.convo = ? AND m.user = ? AND c.kind != 'circle'").bind(convo, user).first<{ role: string }>())?.role ?? null;
 const memberIds = async (db: D1Database, convo: string) => (await db.prepare('SELECT user FROM convo_members WHERE convo = ? AND muted = 0').bind(convo).all<{ user: string }>()).results.map((r) => r.user);
 const nameOf = async (db: D1Database, user: string) => (await db.prepare('SELECT name FROM users WHERE id = ?').bind(user).first<{ name: string }>())?.name ?? 'Someone';
 

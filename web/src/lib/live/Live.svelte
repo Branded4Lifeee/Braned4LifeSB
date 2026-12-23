@@ -8,7 +8,7 @@
   import type { Place } from '../settings.svelte';
   import { accountState } from '../user/account.svelte';
   import { inbox, type Summary } from '../messages.svelte';
-  import { inApp, tellApp } from './api';
+  import { appKnows, inApp, tellApp } from './api';
   import { startRoom } from './room.svelte';
 
   let { page, books, go: goWeb, open, back, openMessages: talkWeb, openAccount: accountWeb }: { page: string | null; books: Book[]; go: (p: Place) => void; open: (key: string | null) => void; back: () => void; openMessages: (id: string) => void; openAccount: () => void } = $props();
@@ -28,7 +28,7 @@
   const id = $derived(page && page.includes('-') ? page.slice(page.indexOf('-') + 1) : null);
   const signedIn = $derived(accountState.status === 'in');
   /** Pages that are about an account's own things. */
-  const needs = $derived(kind === 'group' || kind === 'bible' || kind === 'notify' || (!id && ['gift', 'night', 'church', 'story', 'season'].includes(kind ?? '')) || (kind === 'season'));
+  const needs = $derived(kind === 'group' || kind === 'bible' || kind === 'notify' || kind === 'pray' || kind === 'pairs' || (!id && ['gift', 'night', 'church', 'story', 'season'].includes(kind ?? '')) || (kind === 'season'));
 
   let code = $state('');
   let problem = $state('');
@@ -68,6 +68,10 @@
     ['quiz', msg('Living room game show'), msg('Questions on the TV, phones as buzzers'), 'M9 9a3 3 0 1 1 4.5 2.6c-1 .6-1.5 1.2-1.5 2.4 M12 17.5v.1 M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0'],
     ['duel', msg('Memory duel'), msg('Type the verse from memory, first to finish'), 'M4 4l10 10 M20 4L10 14 M6 18l3-3 M18 18l-3-3 M4 20l2-2 M20 20l-2-2'],
   ];
+  const BESIDE: [string, string, string, string][] = [
+    ['pray', msg('Pray with me now'), msg('Ring the people you trust'), 'M12 21V9 M12 9c-2-3-5-3-5 0 0 4 5 5 5 5s5-1 5-5c0-3-3-3-5 0 M4 5a10 10 0 0 1 16 0'],
+    ['pairs', msg('Prayer pairs'), msg('Someone to pray for, new each week'), 'M8 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M16 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M3 20c0-4 2-6 5-6 2 0 3 1 4 2 1-1 2-2 4-2 3 0 5 2 5 6'],
+  ];
   const MORE: [string, string, string, string][] = [
     ['hour', msg('The prayer hour'), msg('Noon, moving round the world'), 'M12 7v5l3 2 M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0'],
     ['night', msg('The whole Bible tonight'), msg('A chapter each, until all 66 books are read'), 'M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z'],
@@ -101,6 +105,8 @@
   {:else if kind === 'church'}{#await import('./ChurchPage.svelte') then { default: Page }}<Page {id} {open} />{/await}
   {:else if kind === 'planner'}{#await import('./Planner.svelte') then { default: Page }}<Page {books} {go} />{/await}
   {:else if kind === 'debate'}{#await import('./Debate.svelte') then { default: Page }}<Page {books} {go} {open} />{/await}
+  {:else if kind === 'pray'}{#key id}{#await import('./Pray.svelte') then { default: Page }}<Page {id} {books} {open} {openMessages} />{/await}{/key}
+  {:else if kind === 'pairs'}{#await import('./Pairs.svelte') then { default: Page }}<Page {openMessages} />{/await}
   {:else if kind === 'notify'}{#await import('./Notify.svelte') then { default: Page }}<Page />{/await}
   {:else if kind === 'season' && id}
     <header class="hero"><h1>{t('Join our season')}</h1><p>{t('Which of your groups is joining? Only its owner or an admin can.')}</p></header>
@@ -111,6 +117,8 @@
       <p>{t('One room, every phone in it. Type the code on the screen to come in.')}</p>
       <form class="line" onsubmit={join}><input class="code" bind:value={code} maxlength="60" placeholder="ABCDE" aria-label={t('Room code')} autocomplete="off" autocapitalize="characters" /><button class="go">{t('Come in')}</button></form>
     </header>
+    <h2>{t('Someone beside you')}</h2>
+    <ul class="tiles">{#each BESIDE.filter(([k]) => appKnows || k !== 'pray') as [k, name, under, icon] (k)}<li><button class="tile" onclick={() => open(k)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon} /></svg><strong>{t(name)}</strong><span>{t(under)}</span></button></li>{/each}</ul>
     <h2>{t('Start a room')}</h2>
     <ul class="tiles">{#each ROOMS as [k, name, under, icon] (k)}<li><button class="tile" onclick={() => start(k)}><svg viewBox="0 0 24 24" aria-hidden="true"><path d={icon} /></svg><strong>{t(name)}</strong><span>{t(under)}</span></button></li>{/each}</ul>
     {#if groups.length}

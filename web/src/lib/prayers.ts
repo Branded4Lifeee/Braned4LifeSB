@@ -37,3 +37,12 @@ export function byMonth(all: Prayer[]): { month: string; prayers: Prayer[] }[] {
   }
   return [...groups].map(([month, prayers]) => ({ month, prayers }));
 }
+
+/** Puts a prayer straight among the answered ones of the prayer journal. */
+export async function keepAnswered(text: string, note: string) {
+  const { getValue, setValue } = await import('./user/store');
+  const d = new Date();
+  const day = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+  const all = (await getValue<Prayer[]>('prayers')) ?? [];
+  await setValue('prayers', [...all, { id: crypto.randomUUID(), text, date: day, answered: day, note, at: Date.now() }]);
+}

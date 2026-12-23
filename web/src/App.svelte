@@ -32,6 +32,8 @@
   import { startSync } from './lib/user/sync.svelte';
   import { loadAccount, accountState } from './lib/user/account.svelte';
   import { unread, watchUnread, refreshUnread } from './lib/messages.svelte';
+  import Report from './lib/Report.svelte';
+  import { openReport, watchErrors } from './lib/report.svelte';
   import RingBanner from './lib/RingBanner.svelte';
   import { t as tr, msg } from './lib/i18n/index.svelte';
 
@@ -103,6 +105,7 @@
   void startSync().catch(() => {});
   // Asks who is signed in only if this browser signed in before.
   void loadAccount();
+  watchErrors();
   watchUnread();
   $effect(() => {
     if (accountState.status) void refreshUnread();
@@ -401,6 +404,7 @@
       <p>{navigator.onLine ? tr('The books did not load just now.') : tr('You are offline, and the books are not saved on this device yet.')}</p>
       <p>{navigator.onLine ? tr('This is usually a slow connection. Your notes and marks are safe on this device.') : tr('Connect once and the whole Bible is kept for next time, so it works without a connection.')}</p>
       <button class="retry" onclick={() => location.reload()}>{tr('Try again')}</button>
+      {#if navigator.onLine}<button class="retry" onclick={openReport}>{tr('Something’s wrong')}</button>{/if}
     </div>
   {:else if books.length}
     {#if resting && !QUIET.includes(view)}
@@ -412,7 +416,7 @@
     {:else if view === 'together'}
       {#await import('./lib/Together.svelte') then { default: Together }}<Together read={() => show('read')} openPlan={(k) => openPlan(k)} openStudy={(id) => openSub('studies', id)} openMessages={() => show('messages')} openLive={(k) => openSub('live', k)} />{/await}
     {:else if view === 'live'}
-      {#await import('./lib/live/Live.svelte') then { default: Live }}<Live page={subKey} {books} go={(p) => go(p, 'pick')} open={(k) => openSub('live', k)} back={() => show('together')} openMessages={(id) => { history.pushState(null, '', at(`messages/${id}`)); view = 'messages'; subKey = null; }} openAccount={() => openSub('settings', 'account')} />{/await}
+      {#await import('./lib/live/Live.svelte') then { default: Live }}<Live page={subKey} {books} go={(p) => go(p, 'pick')} open={(k) => openSub('live', k)} back={() => show('together')} openMessages={(id) => { history.pushState(null, '', at(id ? `messages/${id}` : 'messages')); view = 'messages'; subKey = null; }} openAccount={() => openSub('settings', 'account')} />{/await}
     {:else if view === 'messages'}
       {#await import('./lib/Messages.svelte') then { default: Messages }}<Messages openAccount={() => openSub('settings', 'account')} openLive={(k) => openSub('live', k)} />{/await}
     {:else if (view === 'now' || view === 'discover' || view === 'listen' || view === 'page') && subKey}
@@ -520,7 +524,7 @@
     {:else if view === 'aramaic'}
       {#await import('./lib/study/Aramaic.svelte') then { default: Aramaic }}<Aramaic {books} go={(p) => go(p, 'pick')} opened={subKey} onopen={(k) => openSub('aramaic', k)} />{/await}
     {:else if view === 'guide'}
-      <Guide {books} go={(p) => go(p, 'pick')} {country} />
+      <Guide {books} go={(p) => go(p, 'pick')} {country} openPray={() => openSub('live', 'pray')} />
     {:else if view === 'plans'}
       <Plans {books} go={(p) => go(p, 'pick')} opened={planKey} onopen={openPlan} />
     {:else if view === 'search'}
@@ -576,6 +580,7 @@
 {#if books.length}
   <BookSheet bind:open={pickBook} {books} current={place} go={(p) => go(p, 'pick')} />
 {/if}
+<Report />
 <DisplaySheet bind:open={display} {held} />
 <ListenBar {books} />
 {#if books.length && siege.on && !resting}

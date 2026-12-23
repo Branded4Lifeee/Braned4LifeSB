@@ -98,6 +98,14 @@
     </span>
   </button>
 
+  <button class="messages" onclick={() => openLive('pray')}>
+    <span class="glyph" aria-hidden="true">🕯</span>
+    <span class="words">
+      <strong>{t('Pray with me now')}</strong>
+      <span>{t('One button rings the people you trust')}</span>
+    </span>
+  </button>
+
   <section class="friend">
     <h2 class="big">{t('Read with a friend')}</h2>
     {#if together.code}

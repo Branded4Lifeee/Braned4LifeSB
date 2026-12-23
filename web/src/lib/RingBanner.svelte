@@ -28,7 +28,7 @@
   <div class="ring" role="alertdialog" aria-live="assertive" aria-label={r.video ? tr('Incoming video call') : tr('Incoming voice call')}>
     <span class="av" style="--c: {COLOURS[r.from.colour] ?? 'var(--accent)'}" aria-hidden="true">{[...r.from.name][0]?.toUpperCase() ?? '?'}</span>
     <span class="who">
-      <small>{r.video ? tr('Incoming video call') : tr('Incoming voice call')}</small>
+      <small>{r.pray ? tr('Asks you to pray with them now') : r.video ? tr('Incoming video call') : tr('Incoming voice call')}</small>
       <strong>{r.group ? `${r.from.name} · ${r.title}` : r.from.name}</strong>
     </span>
     <button class="no" onclick={() => decline(r)} aria-label={tr('Decline')}>✕</button>

@@ -79,6 +79,10 @@ export class CallRoom extends DurableObject<Env> {
     const [client, server] = Object.values(pair);
     this.ctx.acceptWebSocket(server);
     const now = this.peers();
+    if (request.headers.get('x-most') === '2' && now.length >= 2) {
+      server.close(4010, 'Someone is already praying with them');
+      return new Response(null, { status: 101, webSocket: client });
+    }
     if (now.length >= MOST_IN_CALL) {
       server.close(4009, 'This call is full');
       return new Response(null, { status: 101, webSocket: client });

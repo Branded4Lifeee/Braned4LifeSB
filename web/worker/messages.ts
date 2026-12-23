@@ -35,6 +35,8 @@ export interface Attached {
 /** A call ringing for someone. */
 export interface Ringing {
   convo: string;
+  /** Someone in need is ringing their prayer circle (circle.ts). */
+  pray?: boolean;
   title: string;
   group: boolean;
   from: Person;
@@ -68,7 +70,8 @@ export async function ringing(db: D1Database, me: string, now: number): Promise<
       `SELECT k.convo, c.kind, c.title, c.pair, k.by, u.name, u.colour, k.video, k.started FROM calls k
        JOIN convo_members m ON m.convo = k.convo AND m.user = ?
        JOIN convos c ON c.id = k.convo LEFT JOIN users u ON u.id = k.by
-       WHERE k.by != ? AND k.seen > ? AND m.muted = 0 AND k.by NOT IN (SELECT blocked FROM blocks WHERE user = ?)`,
+       WHERE k.by != ? AND k.seen > ? AND m.muted = 0 AND k.by NOT IN (SELECT blocked FROM blocks WHERE user = ?)
+       AND (c.kind != 'circle' OR k.answered IS NULL)`,
     )
     .bind(me, me, now - CALL_QUIET_MS, me)
     .all<Row>();
@@ -79,6 +82,7 @@ export async function ringing(db: D1Database, me: string, now: number): Promise<
     from: { id: r.by, name: r.name ?? 'Someone', colour: r.colour ?? 0 },
     video: !!r.video,
     started: r.started,
+    ...(r.kind === 'circle' ? { pray: true } : {}),
   }));
 }
 
@@ -103,9 +107,11 @@ const USER = /^[A-Za-z0-9_-]{8,40}$/;
 
 type Role = 'owner' | 'admin' | 'member';
 
-interface Convo {
+export interface Convo {
   id: string;
-  kind: 'group' | 'direct';
+  /** 'circle': someone's prayer circle, which is only rung (circle.ts). */
+  kind: 'group' | 'direct' | 'circle';
+  circle: string | null;
   title: string;
   about: string;
   invite: string | null;
@@ -146,7 +152,23 @@ export interface Message {
   media: Attached['media'];
   link: Attached['link'];
   call: Attached['call'];
+  /** A Siege answer someone wants a person's word on. */
+  ask: Ask | null;
+  /** The Siege answer this replies to, with the quick reply chosen. */
+  re: { n: number; kind: ReKind | null } | null;
 }
+
+export interface Ask {
+  /** Marks the answer in the asker's own history. */
+  key: string;
+  q: string;
+  a: string;
+  refs: string[];
+}
+const RE_KINDS = ['agree', 'add', 'talk'] as const;
+type ReKind = (typeof RE_KINDS)[number];
+/** What an app that does not know quick replies shows. */
+const RE_TEXT: Record<ReKind, string> = { agree: 'I agree.', add: 'I’d add something.', talk: 'Let’s talk about this.' };
 
 /** One row on the list of conversations. */
 export interface Summary {
@@ -165,12 +187,12 @@ export interface Summary {
   blocked: boolean;
 }
 
-function newCode(length: number): string {
+export function newCode(length: number): string {
   const bytes = crypto.getRandomValues(new Uint8Array(length));
   return Array.from(bytes, (b) => (b % 36).toString(36)).join('');
 }
 
-const clean = (s: unknown, most: number) =>
+export const clean = (s: unknown, most: number) =>
   typeof s === 'string'
     ? s.replace(/[\u0000-\u0008\u000b-\u001f\u007f\u2028\u2029]/g, '').replace(/\n{3,}/g, '\n\n').trim().slice(0, most)
     : '';
@@ -186,7 +208,7 @@ async function memberOf(db: D1Database, convo: string, user: string) {
   return db.prepare('SELECT role, seen, muted FROM convo_members WHERE convo = ? AND user = ?').bind(convo, user).first<Membership>();
 }
 
-async function blockedEither(db: D1Database, a: string, b: string) {
+export async function blockedEither(db: D1Database, a: string, b: string) {
   return !!(await db.prepare('SELECT 1 FROM blocks WHERE (user = ? AND blocked = ?) OR (user = ? AND blocked = ?)').bind(a, b, b, a).first());
 }
 
@@ -202,12 +224,12 @@ async function members(db: D1Database, convo: string, me: string): Promise<Membe
 }
 
 async function messages(db: D1Database, convo: string, me: string, after: number): Promise<Message[]> {
-  const select = `SELECT c.n, c.user, u.name, u.colour, c.text, c.prayer, c.at, c.voice, c.seconds, c.answered, c.media, c.media_kind, c.media_w, c.media_h, c.link, c.call,
+  const select = `SELECT c.n, c.user, u.name, u.colour, c.text, c.prayer, c.at, c.voice, c.seconds, c.answered, c.media, c.media_kind, c.media_w, c.media_h, c.link, c.call, c.ask, c.re, c.re_kind,
     (SELECT count(*) FROM convo_praying p WHERE p.n = c.n) AS praying,
     (SELECT count(*) FROM convo_praying p WHERE p.n = c.n AND p.user = ?) AS mine_praying
     FROM convo_messages c LEFT JOIN users u ON u.id = c.user
     WHERE c.convo = ? AND c.user NOT IN (SELECT blocked FROM blocks WHERE user = ?)`;
-  type Row = { n: number; user: string; name: string | null; colour: number | null; text: string; prayer: number; at: number; praying: number; mine_praying: number; voice: string | null; seconds: number | null; answered: number | null; media: string | null; media_kind: string | null; media_w: number | null; media_h: number | null; link: string | null; call: string | null };
+  type Row = { n: number; user: string; name: string | null; colour: number | null; text: string; prayer: number; at: number; praying: number; mine_praying: number; voice: string | null; seconds: number | null; answered: number | null; media: string | null; media_kind: string | null; media_w: number | null; media_h: number | null; link: string | null; call: string | null; ask: string | null; re: number | null; re_kind: ReKind | null };
   const rows = after
     ? (await db.prepare(`${select} AND c.n > ? ORDER BY c.n LIMIT ${PAGE}`).bind(me, convo, me, after).all<Row>()).results
     : (await db.prepare(`${select} ORDER BY c.n DESC LIMIT ${FIRST}`).bind(me, convo, me).all<Row>()).results.reverse();
@@ -223,6 +245,8 @@ async function messages(db: D1Database, convo: string, me: string, after: number
     voice: r.voice ? r.seconds ?? 0 : null,
     answered: !!r.answered,
     ...attached(r),
+    ask: parseJson<Ask>(r.ask),
+    re: r.re ? { n: r.re, kind: r.re_kind } : null,
   }));
 }
 
@@ -237,7 +261,7 @@ export async function list(db: D1Database, me: string): Promise<{ convos: Summar
        FROM convo_members m JOIN convos c ON c.id = m.convo
        LEFT JOIN convo_messages l ON l.n = (SELECT max(n) FROM convo_messages z WHERE z.convo = c.id AND z.user NOT IN (SELECT blocked FROM blocks WHERE blocks.user = m.user))
        LEFT JOIN users lu ON lu.id = l.user
-       WHERE m.user = ? ORDER BY c.last DESC LIMIT ${MOST_CONVOS}`,
+       WHERE m.user = ? AND c.kind != 'circle' ORDER BY c.last DESC LIMIT ${MOST_CONVOS}`,
     )
     .bind(me)
     .all<Row>();
@@ -258,7 +282,7 @@ export async function list(db: D1Database, me: string): Promise<{ convos: Summar
     if (!r.muted) unread += r.unread;
     return {
       id: r.id,
-      kind: r.kind,
+      kind: r.kind as 'group' | 'direct',
       title: r.kind === 'group' ? r.title : person!.name,
       about: r.about,
       with: person,
@@ -295,7 +319,7 @@ async function linkCode(db: D1Database, me: string, fresh: boolean): Promise<str
 }
 
 /** Opens the private conversation of [me] and [other], making it the first time. */
-async function direct(db: D1Database, me: string, other: string, now: number): Promise<string> {
+export async function direct(db: D1Database, me: string, other: string, now: number): Promise<string> {
   const pair = [me, other].sort().join(':');
   const had = await db.prepare('SELECT id FROM convos WHERE pair = ?').bind(pair).first<{ id: string }>();
   if (had) {
@@ -331,6 +355,10 @@ export async function forgetMessages(db: D1Database, user: string) {
     db.prepare('DELETE FROM message_links WHERE user = ?').bind(user),
     db.prepare('DELETE FROM blocks WHERE user = ? OR blocked = ?').bind(user, user),
     db.prepare('UPDATE reports SET reporter = NULL WHERE reporter = ?').bind(user),
+    db.prepare('DELETE FROM circle_asks WHERE owner = ? OR friend = ?').bind(user, user),
+    db.prepare('DELETE FROM convos WHERE circle = ?').bind(user),
+    db.prepare('DELETE FROM pair_people WHERE user = ?').bind(user),
+    db.prepare('DELETE FROM pair_members WHERE user = ?').bind(user),
   ]);
   for (const c of mine.results) {
     if (c.kind === 'direct') await db.prepare('DELETE FROM convos WHERE id = ?').bind(c.id).run();
@@ -349,6 +377,10 @@ export async function tidyMessages(db: D1Database) {
     db.prepare(`UPDATE reports SET reporter = NULL WHERE reporter ${gone}`),
     db.prepare(`DELETE FROM convo_members WHERE user ${gone}`),
     db.prepare(`DELETE FROM convos WHERE kind = 'direct' AND (substr(pair, 1, instr(pair, ':') - 1) ${gone} OR substr(pair, instr(pair, ':') + 1) ${gone})`),
+    db.prepare(`DELETE FROM convos WHERE kind = 'circle' AND circle ${gone}`),
+    db.prepare(`DELETE FROM circle_asks WHERE owner ${gone} OR friend ${gone}`),
+    db.prepare(`DELETE FROM pair_people WHERE user ${gone}`),
+    db.prepare(`DELETE FROM pair_members WHERE user ${gone}`),
     db.prepare('DELETE FROM convos WHERE id NOT IN (SELECT convo FROM convo_members)'),
     // A group whose owner went is handed to its longest-standing admin, or member.
     db.prepare(`UPDATE convo_members AS m SET role = 'owner'
@@ -368,7 +400,7 @@ export async function exportMessages(db: D1Database, user: string) {
 }
 
 /** Notifies the others in a conversation, except who muted it or blocked the writer. */
-async function tellMembers(db: D1Database, env: MessagesEnv, convo: Convo, from: Person, text: string, prayer: boolean, now: number) {
+export async function tellMembers(db: D1Database, env: MessagesEnv, convo: Convo, from: Person, text: string, prayer: boolean, now: number) {
   const rows = await db
     .prepare('SELECT user FROM convo_members WHERE convo = ? AND user != ? AND muted = 0 AND user NOT IN (SELECT user FROM blocks WHERE blocked = ?)')
     .bind(convo.id, from.id, from.id)
@@ -478,6 +510,15 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
     return json({ convo: await summary(db, me, id) });
   }
 
+  // Siege answers I asked people about, with what they said (Siege pins it beside the answer).
+  if (parts[0] === 'asks' && parts.length === 1 && method === 'GET') {
+    const asks = await db.prepare('SELECT n, convo, ask, at FROM convo_messages WHERE user = ? AND ask IS NOT NULL ORDER BY n DESC LIMIT 40').bind(me).all<{ n: number; convo: string; ask: string; at: number }>();
+    const said = asks.results.length
+      ? (await db.prepare(`SELECT c.re, c.re_kind, c.text, c.at, u.name FROM convo_messages c LEFT JOIN users u ON u.id = c.user WHERE c.re IN (${asks.results.map(() => '?').join(',')}) AND c.user != ? AND c.user NOT IN (SELECT blocked FROM blocks WHERE user = ?) ORDER BY c.n`).bind(...asks.results.map((a) => a.n), me, me).all<{ re: number; re_kind: ReKind | null; text: string; at: number; name: string | null }>()).results
+      : [];
+    return json({ asks: asks.results.map((a) => ({ key: parseJson<Ask>(a.ask)?.key ?? '', convo: a.convo, at: a.at, replies: said.filter((r) => r.re === a.n).map((r) => ({ from: r.name ?? 'Someone', kind: r.re_kind, text: r.text, at: r.at })) })) });
+  }
+
   if (parts[0] === 'blocked') {
     if (parts.length === 1 && method === 'GET') {
       const rows = await db.prepare('SELECT u.id, u.name, u.colour FROM blocks b JOIN users u ON u.id = b.blocked WHERE b.user = ? ORDER BY b.at DESC').bind(me).all<Person>();
@@ -500,6 +541,14 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
   const lead = mine.role === 'owner' || mine.role === 'admin';
   const other = convo.kind === 'direct' ? (convo.pair ?? '').split(':').find((u) => u !== me) ?? '' : '';
   const sub = parts.slice(2);
+  // A prayer circle is only rung. Whoever is in it sees the one who rings, and not who else is.
+  const circle = convo.kind === 'circle' ? convo.circle! : '';
+  if (circle && sub[0] !== 'call') {
+    if (sub.length || method !== 'GET') return fail('This conversation is not open to you.', 404);
+    const owner = await db.prepare('SELECT id, name, colour FROM users WHERE id = ?').bind(circle).first<Person>();
+    const people = (await members(db, convo.id, me)).filter((p) => p.you || p.id === circle);
+    return json({ messages: [], members: people, convo: { id: convo.id, kind: 'direct', title: owner?.name ?? 'Someone', about: '', role: 'member', muted: false, invite: null, blocked: false, with: me === circle ? null : people.find((p) => p.id === circle) ?? null, circle: me === circle ? '' : await direct(db, me, circle, now) } });
+  }
 
   if (!sub.length && method === 'GET') {
     const after = Math.max(0, Number(new URL(request.url).searchParams.get('after')) || 0);
@@ -525,6 +574,8 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
     let voice: string | null = null;
     let seconds: number | null = null;
     let sound: ArrayBuffer | null = null;
+    let ask: Ask | null = null;
+    let re: Message['re'] = null;
     const type = (request.headers.get('content-type') ?? '').split(';')[0].trim();
     if (voicePost) {
       if (!env.FILES) return fail('Voice notes are not on yet.', 503);
@@ -545,6 +596,17 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
     } else {
       const body = await readBody(request);
       text = clean(body?.text, LONGEST);
+      const b = body?.ask as Record<string, unknown> | undefined;
+      if (b && typeof b === 'object') {
+        ask = { key: oneLine(b.key, 60), q: clean(b.q, 1000), a: clean(b.a, 8000), refs: (Array.isArray(b.refs) ? b.refs : []).slice(0, 12).map((r) => oneLine(r, 40)).filter(Boolean) };
+        if (!ask.q || !ask.a) return fail('That did not work. Try again.', 400);
+      }
+      if (typeof body?.re === 'number' && Number.isInteger(body.re)) {
+        if (!(await db.prepare('SELECT 1 FROM convo_messages WHERE n = ? AND convo = ? AND ask IS NOT NULL').bind(body.re, convo.id).first())) return fail('That message is gone.', 404);
+        const kind = RE_KINDS.find((k) => k === body.kind) ?? null;
+        re = { n: body.re, kind };
+        if (!text && kind) text = RE_TEXT[kind];
+      }
       if (!text) return fail('Write something first.', 400);
       prayer = body?.prayer === true ? 1 : 0;
     }
@@ -557,7 +619,7 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
       const label = media.kind === 'video' ? '🎞 Video' : media.kind === 'gif' ? 'GIF' : '📷 Photo';
       text = text ? `${label}: ${text}` : label;
     }
-    const linkAt = !voicePost ? firstLink(text) : null;
+    const linkAt = !voicePost && !ask ? firstLink(text) : null;
     if (linkAt) link = await linkPreview(linkAt);
     if (other) {
       // They may have left the conversation: bring them back so they see it.
@@ -570,8 +632,8 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
     }
     const m = media && typeof media !== 'string' ? media : null;
     const row = await db
-      .prepare('INSERT INTO convo_messages (convo, user, text, prayer, at, voice, seconds, media, media_kind, media_w, media_h, link) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) RETURNING n')
-      .bind(convo.id, me, text, prayer, now, voice, seconds, m?.key ?? null, m?.kind ?? null, m?.w ?? null, m?.h ?? null, link ? JSON.stringify(link) : null)
+      .prepare('INSERT INTO convo_messages (convo, user, text, prayer, at, voice, seconds, media, media_kind, media_w, media_h, link, ask, re, re_kind) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) RETURNING n')
+      .bind(convo.id, me, text, prayer, now, voice, seconds, m?.key ?? null, m?.kind ?? null, m?.w ?? null, m?.h ?? null, link ? JSON.stringify(link) : null, ask ? JSON.stringify(ask) : null, re?.n ?? null, re?.kind ?? null)
       .first<{ n: number }>();
     await db.batch([
       db.prepare('UPDATE convos SET last = ? WHERE id = ?').bind(now, convo.id),
@@ -584,6 +646,7 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
     const message: Message = {
       n: row!.n, from, text, prayer: !!prayer, at: now, mine: true, praying: 0, iPray: false, voice: seconds, answered: false,
       ...attached({ media: m?.key ?? null, media_kind: m?.kind ?? null, media_w: m?.w ?? null, media_h: m?.h ?? null, link: link ? JSON.stringify(link) : null, call: null }),
+      ask, re,
     };
     return json({ message }, 201);
   }
@@ -609,9 +672,10 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
     if (method === 'POST') {
       if (other && (await blockedEither(db, me, other))) return fail('You cannot message this person.', 403);
       const body = await readBody(request);
-      const video = body?.video === true;
+      const video = body?.video === true && !circle;
       const going = await db.prepare('SELECT by, video, started FROM calls WHERE convo = ? AND seen > ?').bind(convo.id, now - CALL_QUIET_MS).first<{ by: string; video: number; started: number }>();
       if (going) return json({ call: { by: going.by, video: !!going.video, started: going.started, mine: going.by === me } });
+      if (circle && circle !== me) return fail('This call has ended.', 404);
       if (await overLimit(db, 'call', request, now, me)) return fail('Too many calls. Wait a while and try again.', 429);
       const people = await db.prepare('SELECT count(*) AS n FROM convo_members WHERE convo = ?').bind(convo.id).first<{ n: number }>();
       if ((people?.n ?? 0) > 50) return fail('Calls are for groups of up to 50 members, with 8 on a call at once.', 403);
@@ -626,8 +690,8 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
       later(
         notify(db, env, rows.results.map((r) => r.user), 'messages', {
           title: convo.kind === 'group' ? convo.title : name,
-          body: convo.kind === 'group' ? `${name} started a ${what}` : `Incoming ${what}`,
-          plain: `Incoming ${what}`,
+          body: circle ? `${name} asks you to pray with them now` : convo.kind === 'group' ? `${name} started a ${what}` : `Incoming ${what}`,
+          plain: circle ? 'Asks you to pray with them now' : `Incoming ${what}`,
           open: `messages/${convo.id}?call=${video ? 'video' : 'voice'}`,
           tag: `call-${convo.id}`,
         }, now),
@@ -645,11 +709,15 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
       headers.set('x-user', me);
       headers.set('x-name', encodeURIComponent(me_?.name ?? 'Someone'));
       headers.set('x-colour', String(me_?.colour ?? 0));
+      // The first to answer is the one who prays with them.
+      if (circle) headers.set('x-most', '2');
+      else headers.delete('x-most');
       return env.CALLS.get(env.CALLS.idFromName(convo.id)).fetch(new Request(request.url, { headers }));
     }
     // Saying no to a ringing call.
     if (method === 'DELETE') {
-      if (env.CALLS) {
+      // In a prayer circle the others are still being rung.
+      if (env.CALLS && !circle) {
         const headers = new Headers({ 'x-convo': convo.id, 'x-user': me });
         await env.CALLS.get(env.CALLS.idFromName(convo.id)).fetch(new Request('https://call/decline', { method: 'POST', headers }));
       }

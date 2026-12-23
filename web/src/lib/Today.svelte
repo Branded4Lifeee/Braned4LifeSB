@@ -14,6 +14,7 @@
   import { onChange, memories } from './user/store';
   import { saving } from './user/status.svelte';
   import BackupNudge from './BackupNudge.svelte';
+  import PairCard from './PairCard.svelte';
   import Streak from './Streak.svelte';
   import DevotionalCard from './DevotionalCard.svelte';
   import { noteReadingDay } from './streak';
@@ -286,6 +287,8 @@
     {/if}
     {#if pictured && art}<p class="pictured">{t('Pictured: {title}', { title: art.title })}</p>{/if}
   </section>
+
+  <PairCard />
 
   <Streak />
 

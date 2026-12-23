@@ -20,6 +20,9 @@ import { roomsApi } from './rooms';
 import { talesApi, tidyTales } from './tales';
 import { publicStudies } from './public';
 import { coinsApi } from './coins';
+import { problemsApi, tidyProblems } from './problems';
+import { circleApi } from './circle';
+import { pairsApi, pairsTick, tidyPairs } from './pairs';
 
 export { Room } from './room';
 export { LiveRoom } from './liveroom';
@@ -160,6 +163,9 @@ export default {
     if (path === `${APP}api/rooms` || path.startsWith(`${APP}api/rooms/`)) return roomsApi(request, path.slice(`${APP}api/rooms`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/tales` || path.startsWith(`${APP}api/tales/`)) return talesApi(request, path.slice(`${APP}api/tales`.length), env as never);
     if (path.startsWith(`${APP}api/live/`)) return liveApi(request, path.slice(`${APP}api/live`.length), env as never, (p) => ctx.waitUntil(p));
+    if (path === `${APP}api/problems` || path.startsWith(`${APP}api/problems/`)) return problemsApi(request, path.slice(`${APP}api/problems`.length), env as never);
+    if (path === `${APP}api/circle` || path.startsWith(`${APP}api/circle/`)) return circleApi(request, path.slice(`${APP}api/circle`.length), env as never, (p) => ctx.waitUntil(p));
+    if (path === `${APP}api/pairs` || path.startsWith(`${APP}api/pairs/`)) return pairsApi(request, path.slice(`${APP}api/pairs`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/coins` || path.startsWith(`${APP}api/coins/`)) return coinsApi(request, path.slice(`${APP}api/coins`.length), env as never);
     if (path === `${APP}api/account` || path.startsWith(`${APP}api/account/`)) return account(request, path.slice(`${APP}api/account`.length), env);
     if (path === `${APP}api/shares` && request.method === 'POST' && (await tooMany(env, 'share', request))) return TOO_MANY();
@@ -211,10 +217,13 @@ export default {
     const db = env.DB as unknown as AccountDb;
     const at = new Date(event.scheduledTime);
     await sendQueued(db, env as never, event.scheduledTime);
+    await pairsTick(db, env as never, event.scheduledTime).catch(() => {});
     if (at.getUTCMinutes() % 30 === 0) await noon(db, env as never, event.scheduledTime);
     if (at.getUTCHours() === 16 && at.getUTCMinutes() === 7) {
       if (env.FILES) await tidyTales(db, env.FILES as never, event.scheduledTime);
       await daily(db, env as never, event.scheduledTime);
+      await tidyPairs(db, event.scheduledTime);
+      await tidyProblems(db, env.FILES as never, event.scheduledTime);
       if (env.FILES) await tidyVoices(db, env.FILES as never, event.scheduledTime);
       if (env.FILES) await tidyMedia(db as never, env.FILES as never, event.scheduledTime);
     }
