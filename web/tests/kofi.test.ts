@@ -2,7 +2,7 @@
 import { describe, it, expect } from 'vitest';
 import { fakeD1 } from './d1';
 import { kofi, readGift } from '../worker/siege/kofi';
-import { isUnlocked } from '../worker/siege/access';
+import { tierOf } from '../worker/siege/access';
 
 const TOKEN = 'kofi-token-1234';
 
@@ -47,10 +47,10 @@ describe('Ko-fi gifts', () => {
     await person(db, 'ruth', 'ruth@example.com');
     await person(db, 'naomi', 'naomi@example.com');
     expect((await kofi(giftForm(gift({ verification_token: 'wrong' })), env)).status).toBe(403);
-    expect(await isUnlocked(db as never, {}, 'ruth')).toBe(false);
+    expect(await tierOf(db as never, {}, 'ruth')).toBe('free');
     expect((await kofi(giftForm(gift()), env, Date.UTC(2026, 11, 16))).status).toBe(200);
-    expect(await isUnlocked(db as never, {}, 'ruth')).toBe(true);
-    expect(await isUnlocked(db as never, {}, 'naomi')).toBe(false);
+    expect(await tierOf(db as never, {}, 'ruth')).toBe('unlocked');
+    expect(await tierOf(db as never, {}, 'naomi')).toBe('free');
     const row = await (db as any).prepare('SELECT note FROM siege_access WHERE user = ?').bind('ruth').first();
     expect(row.note).toBe('Ko-fi 5.00 USD on 2026-12-16 from Ruth');
     // The same gift sent again counts once.
@@ -64,7 +64,7 @@ describe('Ko-fi gifts', () => {
     const env = { DB: db as never, KOFI_TOKEN: TOKEN };
     await kofi(giftForm(gift({ email: 'boaz@example.com', kofi_transaction_id: 'tx-2' })), env);
     await person(db, 'boaz', 'BOAZ@example.com');
-    expect(await isUnlocked(db as never, {}, 'boaz')).toBe(true);
+    expect(await tierOf(db as never, {}, 'boaz')).toBe('unlocked');
     const row = await (db as any).prepare('SELECT note FROM siege_access WHERE user = ?').bind('boaz').first();
     expect(row.note).toMatch(/^Ko-fi 5.00 USD/);
   });

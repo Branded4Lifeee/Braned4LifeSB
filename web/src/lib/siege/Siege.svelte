@@ -296,7 +296,7 @@
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
         </button>
       </form>
-      {#if siege.left}<p class="left">{t('{n} questions left today', { n: siege.left.asks })}{#if conversation}<button class="link" onclick={newConversation}>{t('New conversation')}</button>{/if}</p>{/if}
+      {#if siege.left}<p class="left">{siege.left.unlimited ? t('No daily limit') : t('{n} questions left today', { n: siege.left.asks })}{#if conversation}<button class="link" onclick={newConversation}>{t('New conversation')}</button>{/if}</p>{/if}
     {/if}
   </section>
 {/if}

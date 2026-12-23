@@ -92,4 +92,28 @@ describe('Siege access', () => {
     expect((await ask(e, reader, 'deeper')).status).toBe(403);
     expect((await call(e, '/admin/unlock', { ...owner, 'x-b4l': '1' }, { user: 'nobody' })).status).toBe(404);
   });
+
+  it('has no daily limit for the owner and the accounts they fully unlock, and nobody else', async () => {
+    const { db, e, owner, reader } = await setup();
+    const used = () => db.prepare("INSERT INTO siege_use (who, day, asks) SELECT 'u:' || id, ?, 500 FROM users WHERE true ON CONFLICT (who, day) DO UPDATE SET asks = 500").bind(new Date().toISOString().slice(0, 10)).run();
+    const level = (body: object) => call(e, '/admin/unlock', { ...owner, 'x-b4l': '1' }, { user: 'reader', ...body });
+    await used();
+    expect(await (await call(e, '/status', owner)).json()).toMatchObject({ unlocked: true, left: { unlimited: true } });
+    expect((await ask(e, owner)).status).toBe(200);
+    expect((await ask(e, reader)).status).toBe(429);
+    // An ordinary unlock keeps the limit, and nobody can lift their own.
+    await level({ note: 'donated' });
+    expect((await ask(e, reader)).status).toBe(429);
+    expect((await call(e, '/admin/unlock', { ...reader, 'x-b4l': '1' }, { user: 'reader', full: true })).status).toBe(403);
+    expect((await ask(e, reader)).status).toBe(429);
+    expect((await (await level({ full: true })).json()).account).toMatchObject({ unlocked: true, full: true });
+    expect((await ask(e, reader)).status).toBe(200);
+    // Not stopped when the site's own daily allowance is used up either; others are.
+    await db.prepare('INSERT INTO siege_day (day, neurons) VALUES (?, 9900) ON CONFLICT (day) DO UPDATE SET neurons = 9900').bind(new Date().toISOString().slice(0, 10)).run();
+    expect((await ask(e, reader)).status).toBe(200);
+    expect((await ask(e, {})).status).toBe(429);
+    // Back to an ordinary unlock: the limit is back.
+    await level({ full: false });
+    expect((await ask(e, reader)).status).toBe(429);
+  });
 });

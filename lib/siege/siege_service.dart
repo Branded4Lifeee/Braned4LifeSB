@@ -161,8 +161,8 @@ class Conversation {
   }
 }
 
-/// What is left today.
-typedef Allowance = ({int asks, int sermons});
+/// What is left today. Nothing runs out for a fully unlocked account.
+typedef Allowance = ({int asks, int sermons, bool unlimited});
 
 /// Why a question got no answer.
 enum SiegeError { limit, resting, offline, server, empty, signIn, locked }
@@ -561,7 +561,7 @@ class Siege extends ChangeNotifier {
     if (json is! Map) return null;
     final a = json['asks'];
     final s = json['sermons'];
-    return (asks: a is int ? a : 0, sermons: s is int ? s : 0);
+    return (asks: a is int ? a : 0, sermons: s is int ? s : 0, unlimited: json['unlimited'] == true);
   }
 
   void open({({String ref, String name})? from}) {

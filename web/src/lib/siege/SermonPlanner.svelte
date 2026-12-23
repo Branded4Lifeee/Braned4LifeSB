@@ -123,7 +123,7 @@
       <Brain stage={stageOf(sermonPlan.status?.text)} also={sermonPlan.threads.map((x) => stageOf(x.text))} size="medium" />
       <p class="status"><i></i>{sermonPlan.status ? t(sermonPlan.status.text, sermonPlan.status.values) : t('Studying the passage. A full plan takes about a minute.')}</p>
     {/if}
-    {#if siege.left}<p class="quiet small">{t('{n} sermon plans left today', { n: siege.left.sermons })}</p>{/if}
+    {#if siege.left}<p class="quiet small">{siege.left.unlimited ? t('No daily limit') : t('{n} sermon plans left today', { n: siege.left.sermons })}</p>{/if}
   {/if}
   {#if errorText}<p class="error" role="alert">{errorText}</p>{/if}
 </div>

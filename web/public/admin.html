@@ -28,6 +28,7 @@
   .badge { font-size: .8rem; font-weight: 700; padding: 2px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--quiet); }
   .badge.on { color: var(--ok); border-color: var(--ok); }
   .row { display: flex; gap: 8px; }
+  .levels button { flex: 1; padding: 0 8px; }
   code { font-size: .85rem; word-break: break-all; }
   .error { color: #c0392b; }
   a { color: var(--accent); }
@@ -36,7 +37,7 @@
 <body>
 <main>
   <h1>Siege admin</h1>
-  <p class="quiet">Everyone can ask Siege. Unlocked accounts get Siege's deepest answers, Go deeper and sermon plans.</p>
+  <p class="quiet">Everyone can ask Siege. Unlocked accounts get Siege's deepest answers, Go deeper and sermon plans, within the daily limits. Full accounts have no daily limit. Only you can make an account Full: nobody gets it by signing up or giving.</p>
   <div id="app"><p class="quiet">Loading…</p></div>
 </main>
 <script>
@@ -57,25 +58,30 @@
     return data;
   }
 
+  const LEVELS = [['locked', 'Locked'], ['unlocked', 'Unlocked'], ['full', 'Full']];
+  const level = (a) => (a.full ? 'full' : a.unlocked ? 'unlocked' : 'locked');
+
   function card(a) {
     const li = document.createElement('li');
     li.innerHTML = `
-      <div class="top"><span class="name">${esc(a.name)}</span><span class="badge ${a.unlocked ? 'on' : ''}">${a.admin ? 'Admin' : a.unlocked ? 'Unlocked' : 'Locked'}</span></div>
+      <div class="top"><span class="name">${esc(a.name)}</span><span class="badge ${a.unlocked ? 'on' : ''}">${a.admin ? 'Admin · no limit' : a.full ? 'Full · no limit' : a.unlocked ? 'Unlocked' : 'Locked'}</span></div>
       <div class="quiet">${a.email ? esc(a.email) + ' · ' : ''}joined ${day(a.created)} · last seen ${day(a.seen)}${a.granted ? ' · unlocked ' + day(a.granted) : ''}</div>
-      ${a.admin ? '' : `<div class="row"><input placeholder="Note, e.g. donated in December" maxlength="200" value="${esc(a.note)}"><button class="${a.unlocked ? '' : 'primary'}">${a.unlocked ? 'Lock' : 'Unlock'}</button></div>`}
+      ${a.admin ? '' : `<div class="row"><input placeholder="Note, e.g. donated in December" maxlength="200" value="${esc(a.note)}"></div><div class="row levels" role="group" aria-label="Level">${LEVELS.map(([k, name]) => `<button data-level="${k}" aria-pressed="${k === level(a)}" class="${k === level(a) ? 'primary' : ''}">${name}</button>`).join('')}</div>`}
       <p class="error" hidden></p>`;
-    const button = li.querySelector('button');
-    if (button) {
+    const buttons = [...li.querySelectorAll('button')];
+    for (const button of buttons) {
       button.onclick = async () => {
-        button.disabled = true;
+        const to = button.dataset.level;
+        if (to === 'full' && !a.full && !confirm('Give ' + a.name + ' Siege with no daily limit?')) return;
+        for (const b of buttons) b.disabled = true;
         try {
-          const r = await call(a.unlocked ? 'lock' : 'unlock', { user: a.id, note: li.querySelector('input').value });
+          const r = await call(to === 'locked' ? 'lock' : 'unlock', { user: a.id, note: li.querySelector('input').value, full: to === 'full' });
           li.replaceWith(card(r.account));
         } catch (e) {
           const err = li.querySelector('.error');
           err.textContent = e.message;
           err.hidden = false;
-          button.disabled = false;
+          for (const b of buttons) b.disabled = false;
         }
       };
     }

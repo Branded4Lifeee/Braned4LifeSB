@@ -3,16 +3,18 @@
 //
 // Everyone may ask on the quick model. Unlocked accounts (the owner unlocks
 // them, for example after a donation) get the heavy model for every question,
-// "go deeper" and sermon plans. The admins are listed in the SIEGE_ADMINS
+// "go deeper" and sermon plans, within the daily limits. Fully unlocked
+// accounts have no daily limit either: that list is closed to everyone, and
+// only an admin can add an account to it (a gift never does). The admins are listed in the SIEGE_ADMINS
 // variable (wrangler.jsonc), comma separated: an account's email (the one
 // checked with a code, or the one its Google sign-in gives), its id, or "sha256:" and the hash of
 // "b4l admin <email>" (adminHash), for an address that should not be readable
-// in the code. Admins are always unlocked.
+// in the code. Admins are always fully unlocked.
 //
 //   GET  /admin/me              { id, admin }: who is signed in here
 //   GET  /admin/accounts?q=     accounts matching a name, email or id; with no
 //                               q, the unlocked ones
-//   POST /admin/unlock          { user, note }
+//   POST /admin/unlock          { user, note, full }: full true for no daily limit
 //   POST /admin/lock            { user }
 import { sha256, type D1Database } from '../account';
 import { claimGifts } from './kofi';
@@ -52,14 +54,17 @@ export async function isAdmin(db: D1Database, env: AccessEnv, user: string | nul
   return !!row && (await listed(list, user, await emailsOf(db, user, row.email)));
 }
 
-export async function isUnlocked(db: D1Database, env: AccessEnv, user: string | null): Promise<boolean> {
-  if (!user) return false;
-  if (await isAdmin(db, env, user)) return true;
-  const row = await db.prepare('SELECT 1 AS y FROM siege_access WHERE user = ?').bind(user).first<{ y: number }>();
-  if (row) return true;
+/** free: the quick model. unlocked: the heavy one, within the daily limits. full: no daily limit. */
+export type Tier = 'free' | 'unlocked' | 'full';
+
+export async function tierOf(db: D1Database, env: AccessEnv, user: string | null): Promise<Tier> {
+  if (!user) return 'free';
+  if (await isAdmin(db, env, user)) return 'full';
+  const row = await db.prepare('SELECT full FROM siege_access WHERE user = ?').bind(user).first<{ full: number }>();
+  if (row) return row.full === 1 ? 'full' : 'unlocked';
   // A gift on Ko-fi made before this account existed, or before its email was added.
   const me = await db.prepare('SELECT email FROM users WHERE id = ?').bind(user).first<{ email: string | null }>();
-  return !!me && (await claimGifts(db, user, await emailsOf(db, user, me.email)));
+  return !!me && (await claimGifts(db, user, await emailsOf(db, user, me.email))) ? 'unlocked' : 'free';
 }
 
 const json = (body: unknown, status = 200) => Response.json(body, { status, headers: { 'cache-control': 'private, no-store' } });
@@ -72,14 +77,15 @@ interface Row {
   seen: number;
   note: string | null;
   granted: number | null;
+  full: number | null;
 }
 
 async function shape(db: D1Database, list: Set<string>, r: Row) {
   const admin = await listed(list, r.id, await emailsOf(db, r.id, r.email));
-  return { id: r.id, name: r.name, email: r.email, created: r.created, seen: r.seen, unlocked: r.granted !== null || admin, admin, note: r.note ?? '', granted: r.granted };
+  return { id: r.id, name: r.name, email: r.email, created: r.created, seen: r.seen, unlocked: r.granted !== null || admin, full: r.full === 1 || admin, admin, note: r.note ?? '', granted: r.granted };
 }
 
-const SELECT = 'SELECT u.id, u.name, u.email, u.created, u.seen, a.note, a.granted FROM users u LEFT JOIN siege_access a ON a.user = u.id';
+const SELECT = 'SELECT u.id, u.name, u.email, u.created, u.seen, a.note, a.granted, a.full FROM users u LEFT JOIN siege_access a ON a.user = u.id';
 
 export async function adminRoutes(request: Request, parts: string[], db: D1Database, env: AccessEnv, user: string | null, now: number): Promise<Response> {
   const method = request.method;
@@ -109,7 +115,7 @@ export async function adminRoutes(request: Request, parts: string[], db: D1Datab
   }
 
   if ((parts[1] === 'unlock' || parts[1] === 'lock') && method === 'POST') {
-    const body = (await request.json().catch(() => null)) as { user?: unknown; note?: unknown } | null;
+    const body = (await request.json().catch(() => null)) as { user?: unknown; note?: unknown; full?: unknown } | null;
     const id = typeof body?.user === 'string' ? body.user.trim() : '';
     if (!id) return json({ error: 'bad request' }, 400);
     const found = await db.prepare(`${SELECT} WHERE u.id = ?`).bind(id).first<Row>();
@@ -117,8 +123,8 @@ export async function adminRoutes(request: Request, parts: string[], db: D1Datab
     if (parts[1] === 'unlock') {
       const note = typeof body?.note === 'string' ? body.note.trim().slice(0, 200) : '';
       await db
-        .prepare('INSERT INTO siege_access (user, note, granted) VALUES (?, ?, ?) ON CONFLICT (user) DO UPDATE SET note = excluded.note')
-        .bind(id, note, now)
+        .prepare('INSERT INTO siege_access (user, note, granted, full) VALUES (?, ?, ?, ?) ON CONFLICT (user) DO UPDATE SET note = excluded.note, full = excluded.full')
+        .bind(id, note, now, body?.full === true ? 1 : 0)
         .run();
     } else {
       await db.prepare('DELETE FROM siege_access WHERE user = ?').bind(id).run();

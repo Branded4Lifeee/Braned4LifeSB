@@ -106,7 +106,7 @@ export const siege = $state({
   signedIn: false,
   /** The owner unlocked Siege for this account: the heavy model, "go deeper" and sermon plans. */
   unlocked: false,
-  left: null as { asks: number; sermons: number; resets: number } | null,
+  left: null as { asks: number; sermons: number; resets: number; unlimited?: boolean } | null,
   resting: false,
   /** Richer sermon plans are offered here. */
   rich: false,

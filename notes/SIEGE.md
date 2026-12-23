@@ -53,7 +53,9 @@ Loading costs D1 rows written: about 1.2 million rows plus their indexes and the
 
 Everyone can ask Siege on the quick model (`SIEGE_MODEL`). Accounts the owner unlocks, for example after a donation, get the heavy model (`SIEGE_MODEL_DEEP`) for every question, "Go deeper" and sermon plans. The list is the `siege_access` table (migration 0007); the code is `web/worker/siege/access.ts`.
 
-The owner unlocks and locks accounts at `/StudyBible/admin` (`web/public/admin.html`): search by name, email or account id. Who is admin is `SIEGE_ADMINS` in `web/wrangler.jsonc`: account ids or `sha256:` hashes of `b4l admin <email>` (lower case), so the addresses are not readable in the code. An email counts when it is the account's checked email or the email of its Google sign-in. Admins are always unlocked.
+The owner unlocks and locks accounts at `/StudyBible/admin` (`web/public/admin.html`): search by name, email or account id. Who is admin is `SIEGE_ADMINS` in `web/wrangler.jsonc`: account ids or `sha256:` hashes of `b4l admin <email>` (lower case), so the addresses are not readable in the code. An email counts when it is the account's checked email or the email of its Google sign-in. Admins are always fully unlocked.
+
+**Full unlock: no daily limit** (owner, 2026-12-23: "full unlcok siege to have no daily limit like me the owner or whitelist like system"). Three levels, `tierOf` in `access.ts`: free, unlocked (heavy model, daily limits stay) and full (no daily limit; `siege_access.full`, migration 0015). It is a closed list: only an admin can put an account on it, with the Locked / Unlocked / Full buttons on the admin page, and Ko-fi gifts only ever give an ordinary unlock. Full accounts also pass the site's own 9,500 stop, so use past the free allowance may be billed if the hosting account is on a paid plan; the monthly cap on paid sermon plans still holds. Their use counts in `siege_day`, so heavy use can make Siege rest for others. `left` then says `unlimited: true` with 999 for apps that only know numbers. Any new Siege feature with a daily count must check `tierOf(...) === 'full'`.
 
 ### Ko-fi gifts unlock on their own
 

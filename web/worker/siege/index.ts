@@ -25,7 +25,7 @@ import { paidReady, richReady, runPaidLoop, PaidFailed, centsThisMonth, monthlyC
 import { allowance, count, whoIs, siteUsed, addSiteUse, siteOpen } from './guard';
 import { currentSession, type D1Database } from '../account';
 import { inDangerText } from './danger';
-import { adminRoutes, isUnlocked, type AccessEnv } from './access';
+import { adminRoutes, tierOf, type AccessEnv } from './access';
 import { memoryRoutes, propose, memoriesFor, recentTitles, REMEMBER_SPEC, type MemoryFiles } from './memory';
 
 export interface SiegeEnv extends PaidEnv, AccessEnv {
@@ -75,9 +75,10 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
       const list = await books(env.BIBLE as unknown as Db);
       const u = await user(env, request, now);
       const who = await whoIs(request, u);
-      const left = await allowance(env.DB!, who, !!u, now);
-      const open = siteOpen(await siteUsed(env.DB!, now), !!u);
-      const unlocked = await isUnlocked(env.DB!, env, u);
+      const tier = await tierOf(env.DB!, env, u);
+      const unlocked = tier !== 'free';
+      const left = await allowance(env.DB!, who, !!u, now, tier === 'full');
+      const open = siteOpen(await siteUsed(env.DB!, now), !!u, tier === 'full');
       return Response.json({ on: list.length > 0, bible: true, signedIn: !!u, unlocked, left, resting: !open, rich: unlocked && richReady(env), support: supportPage(env) }, { headers: { 'cache-control': 'no-store' } });
     } catch (e) {
       console.error('siege status', e);
@@ -190,22 +191,24 @@ async function ask(request: Request, env: SiegeEnv, ctx: Waits | undefined, now:
   if (!body) return Response.json({ error: 'bad request' }, { status: 400 });
   const db = env.DB!;
   const u = await user(env, request, now);
-  const unlocked = await isUnlocked(db, env, u);
+  const tier = await tierOf(db, env, u);
+  const unlocked = tier !== 'free';
+  const full = tier === 'full';
   if (body.mode === 'deeper' && !unlocked) return Response.json({ error: 'locked', signedIn: !!u }, { status: 403 });
   const who = await whoIs(request, u);
-  const left = await allowance(db, who, !!u, now);
+  const left = await allowance(db, who, !!u, now, full);
   if (left.asks <= 0) return Response.json({ error: 'limit', signedIn: !!u, left }, { status: 429 });
-  if (!siteOpen(await siteUsed(db, now), !!u)) return Response.json({ error: 'resting', left }, { status: 429 });
+  if (!siteOpen(await siteUsed(db, now), !!u, full)) return Response.json({ error: 'resting', left }, { status: 429 });
 
-  return start(env, request, { kind: 'ask', body, u, unlocked, who, now, country: ((request as { cf?: { country?: string } }).cf?.country) ?? null }, ctx);
+  return start(env, request, { kind: 'ask', body, u, unlocked, full, who, now, country: ((request as { cf?: { country?: string } }).cf?.country) ?? null }, ctx);
 }
 
 /** A question, ready to run here or in a SiegeJob (job.ts): only plain data, so it can be stored. */
-export interface AskJob { kind: 'ask'; body: AskBody; u: string | null; unlocked: boolean; who: string; now: number; country: string | null }
+export interface AskJob { kind: 'ask'; body: AskBody; u: string | null; unlocked: boolean; full?: boolean; who: string; now: number; country: string | null }
 
 /** Answers a question, telling `send` each event. */
 export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits): Promise<void> {
-  const { body, u, unlocked, who, now, country } = job;
+  const { body, u, unlocked, full, who, now, country } = job;
   const db = env.DB!;
   const question = body.messages[body.messages.length - 1].content;
   const bible = env.BIBLE as unknown as Db;
@@ -295,7 +298,7 @@ export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits
       text: checked.text,
       refs: checked.refs,
       credits: [...credits],
-      left: await allowance(db, who, !!u, now),
+      left: await allowance(db, who, !!u, now, full),
       proposals,
       next,
     });
@@ -341,22 +344,24 @@ async function sermon(request: Request, env: SiegeEnv, ctx: Waits | undefined, n
   const db = env.DB!;
   const u = await user(env, request, now);
   if (!u) return Response.json({ error: 'sign in' }, { status: 401 });
-  if (!(await isUnlocked(db, env, u))) return Response.json({ error: 'locked', signedIn: true }, { status: 403 });
+  const tier = await tierOf(db, env, u);
+  const full = tier === 'full';
+  if (tier === 'free') return Response.json({ error: 'locked', signedIn: true }, { status: 403 });
   const who = await whoIs(request, u);
-  const left = await allowance(db, who, true, now);
+  const left = await allowance(db, who, true, now, full);
   if (left.sermons <= 0) return Response.json({ error: 'limit', signedIn: true, left }, { status: 429 });
   const paid = paidReady(env) && (await centsThisMonth(db, now)) < monthlyCap(env);
-  if (!paid && !siteOpen(await siteUsed(db, now), true)) return Response.json({ error: 'resting', left }, { status: 429 });
+  if (!paid && !siteOpen(await siteUsed(db, now), true, full)) return Response.json({ error: 'resting', left }, { status: 429 });
 
-  return start(env, request, { kind: 'sermon', body, u, who, paid, now, country: ((request as { cf?: { country?: string } }).cf?.country) ?? null }, ctx);
+  return start(env, request, { kind: 'sermon', body, u, who, full, paid, now, country: ((request as { cf?: { country?: string } }).cf?.country) ?? null }, ctx);
 }
 
 /** A sermon plan, ready to run here or in a SiegeJob (job.ts). */
-export interface SermonJob { kind: 'sermon'; body: SermonBody; u: string; who: string; paid: boolean; now: number; country: string | null }
+export interface SermonJob { kind: 'sermon'; body: SermonBody; u: string; who: string; full?: boolean; paid: boolean; now: number; country: string | null }
 
 /** Plans a sermon, telling `send` each event. */
 export async function runSermon(env: SiegeEnv, job: SermonJob, send: Send, ctx?: Waits): Promise<void> {
-  const { body, who, paid, now, country } = job;
+  const { body, who, full, paid, now, country } = job;
   const db = env.DB!;
   const bible = env.BIBLE as unknown as Db;
   const list = await books(bible);
@@ -392,7 +397,7 @@ export async function runSermon(env: SiegeEnv, job: SermonJob, send: Send, ctx?:
     }
     // The free models: the deeper one first, then the everyday one.
     for (const model of text.trim() ? [] : [env.SIEGE_MODEL_DEEP, env.SIEGE_MODEL].filter((m): m is string => !!m)) {
-      if (!siteOpen(await siteUsed(db, now), true)) throw new Resting('allowance');
+      if (!siteOpen(await siteUsed(db, now), true, full)) throw new Resting('allowance');
       try {
         const r = await runLoop({
           ai: env.AI!,
@@ -419,7 +424,7 @@ export async function runSermon(env: SiegeEnv, job: SermonJob, send: Send, ctx?:
     await send('status', { text: 'Checking every verse…', values: {} });
     const checked = check(text, list, seen, await lastVerses(text, list, bible), words);
     for (const piece of checked.text.match(/[\s\S]{1,160}(?:\s|$)/g) ?? [checked.text]) await send('delta', { text: piece });
-    await send('done', { text: checked.text, refs: checked.refs, credits: [...credits], left: await allowance(db, who, true, now) });
+    await send('done', { text: checked.text, refs: checked.refs, credits: [...credits], left: await allowance(db, who, true, now, full) });
   } catch (e) {
     if (e instanceof Resting) await send('error', { code: 'resting' });
     else {
@@ -439,10 +444,12 @@ async function buildPath(request: Request, env: SiegeEnv, ctx: Waits | undefined
   if (!body) return Response.json({ error: 'bad request' }, { status: 400 });
   const db = env.DB!;
   const u = await user(env, request, now);
+  const tier = await tierOf(db, env, u);
+  const full = tier === 'full';
   const who = await whoIs(request, u);
-  const left = await allowance(db, who, !!u, now);
+  const left = await allowance(db, who, !!u, now, full);
   if (left.asks <= 0) return Response.json({ error: 'limit', signedIn: !!u, left }, { status: 429 });
-  if (!siteOpen(await siteUsed(db, now), !!u)) return Response.json({ error: 'resting', left }, { status: 429 });
+  if (!siteOpen(await siteUsed(db, now), !!u, full)) return Response.json({ error: 'resting', left }, { status: 429 });
   if (inDangerText(body.topic)) return Response.json({ error: 'empty' }, { status: 422 });
   const bible = env.BIBLE as unknown as Db;
   const list = await books(bible);
@@ -456,7 +463,7 @@ async function buildPath(request: Request, env: SiegeEnv, ctx: Waits | undefined
     await count(db, who, 'asks', now);
     const research = researchNote(await runThreads(plan(body.topic, null, list, false), tools, list, events));
     if (research) note = `${note}\n\n${research}`;
-    const unlocked = await isUnlocked(db, env, u);
+    const unlocked = tier !== 'free';
     const everyday = env.SIEGE_MODEL ?? '@cf/google/gemma-4-26b-a4b-it';
     for (const model of [...new Set((unlocked ? [env.SIEGE_MODEL_DEEP, everyday] : [everyday]).filter((m): m is string => !!m))]) {
       try {
@@ -464,7 +471,7 @@ async function buildPath(request: Request, env: SiegeEnv, ctx: Waits | undefined
         ctx?.waitUntil(addSiteUse(db, r.neurons, now));
         const built = parsePath(check(r.text, list, seen, await lastVerses(r.text, list, bible), words).text, list);
         if (built.steps.length >= 2) {
-          return Response.json({ ...built, credits: [...credits], left: await allowance(db, who, !!u, now) }, { headers: { 'cache-control': 'no-store' } });
+          return Response.json({ ...built, credits: [...credits], left: await allowance(db, who, !!u, now, full) }, { headers: { 'cache-control': 'no-store' } });
         }
       } catch (e) {
         if (e instanceof Resting) throw e;

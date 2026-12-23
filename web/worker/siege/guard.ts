@@ -31,9 +31,15 @@ export interface Allowance {
   asks: number;
   sermons: number;
   resets: number;
+  /** A fully unlocked account: nothing runs out. */
+  unlimited?: true;
 }
 
-export async function allowance(db: D1Database, who: string, signedIn: boolean, now: number): Promise<Allowance> {
+/** What a fully unlocked account is told it has left, for apps that only know numbers. */
+const PLENTY = 999;
+
+export async function allowance(db: D1Database, who: string, signedIn: boolean, now: number, full = false): Promise<Allowance> {
+  if (full) return { asks: PLENTY, sermons: PLENTY, resets: resetsAt(now), unlimited: true };
   const row = await db.prepare('SELECT asks, sermons FROM siege_use WHERE who = ? AND day = ?').bind(who, today(now)).first<{ asks: number; sermons: number }>();
   const limit = signedIn ? LIMITS.signedIn : LIMITS.signedOut;
   return { asks: Math.max(0, limit.asks - (row?.asks ?? 0)), sermons: Math.max(0, limit.sermons - (row?.sermons ?? 0)), resets: resetsAt(now) };
@@ -58,7 +64,8 @@ export async function addSiteUse(db: D1Database, neurons: number, now: number) {
     .run();
 }
 
-/** Whether the site has free allowance left today for this person. */
-export function siteOpen(used: number, signedIn: boolean): boolean {
+/** Whether the site has free allowance left today for this person. Fully unlocked accounts are not stopped. */
+export function siteOpen(used: number, signedIn: boolean, full = false): boolean {
+  if (full) return true;
   return used < DAILY_NEURONS * (signedIn ? 1 : SIGNED_OUT_SHARE);
 }

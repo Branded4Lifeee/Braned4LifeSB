@@ -520,7 +520,7 @@ class _SiegeScreenState extends State<SiegeScreen> {
                           alignment: Alignment.centerLeft,
                           child: Padding(
                             padding: const EdgeInsets.only(top: 4, left: 8),
-                            child: Text(fill(t('{n} questions left today'), {'n': '${left.asks}'}), style: theme.textTheme.bodySmall),
+                            child: Text(left.unlimited ? t('No daily limit') : fill(t('{n} questions left today'), {'n': '${left.asks}'}), style: theme.textTheme.bodySmall),
                           ),
                         ),
                     ],
@@ -891,7 +891,7 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
               if (siege.left case final left?)
                 Padding(
                   padding: const EdgeInsets.only(top: 8),
-                  child: Text(fill(t('{n} sermon plans left today'), {'n': '${left.sermons}'}), style: theme.textTheme.bodySmall),
+                  child: Text(left.unlimited ? t('No daily limit') : fill(t('{n} sermon plans left today'), {'n': '${left.sermons}'}), style: theme.textTheme.bodySmall),
                 ),
             ],
             if (siege.planError case final e?)
