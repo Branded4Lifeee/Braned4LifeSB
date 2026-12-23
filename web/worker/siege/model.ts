@@ -10,6 +10,7 @@ export interface AiBinding {
 
 export type Message =
   | { role: 'system' | 'user'; content: string }
+  | { role: 'user'; content: ({ type: 'text'; text: string } | { type: 'image_url'; image_url: { url: string } })[] }
   | { role: 'assistant'; content: string | null; tool_calls?: ToolCall[] }
   | { role: 'tool'; tool_call_id: string; content: string };
 

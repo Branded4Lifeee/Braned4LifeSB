@@ -115,7 +115,7 @@ Future<String> liteContext(BibleRepository repository, String question) async {
 
 /// The words of a token such as ROM.8.28 or ROM.8.28-30 (five verses at most).
 String tokenText(BibleRepository repository, String token) {
-  final m = RegExp(r'^([1-4]?[A-Z]{2,4}[A-Z0-9]?)\.(\d+)\.(\d+)(?:-(\d+))?$').firstMatch(token);
+  final m = RegExp(r'^([1-4]?[A-Z][A-Z0-9]{1,6})\.(\d+)\.(\d+)(?:-(\d+))?$').firstMatch(token);
   if (m == null) return '';
   final book = repository.books.where((b) => b.code == m[1]).firstOrNull;
   if (book == null) return '';

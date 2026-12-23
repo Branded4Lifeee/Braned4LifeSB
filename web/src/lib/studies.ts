@@ -181,7 +181,7 @@ export function builtNote(title: string, note: string, question: string, ask: st
 
 /** A Siege token such as JHN.3.1-21 or ROM.8.28 as a step, or null. */
 export function tokenStep(token: string, books: Book[]): Step | null {
-  const m = /^([1-4]?[A-Z]{2,4}[A-Z0-9]?)\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?$/.exec(token);
+  const m = /^([1-4]?[A-Z][A-Z0-9]{1,6})\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?$/.exec(token);
   if (!m) return null;
   const book = books.find((b) => b.code === m[1]);
   if (!book) return null;

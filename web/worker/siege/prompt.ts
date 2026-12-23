@@ -3,6 +3,7 @@
 // language, the person's settings, the verse they came from) goes in a short
 // note after it.
 import type { Book } from './tools';
+import { libraryNote, type Library } from './library';
 
 export const TRADITIONS = ['catholic', 'orthodox', 'lutheran', 'reformed', 'wesleyan', 'baptist', 'pentecostal', 'anglican', 'nondenominational'] as const;
 export type Tradition = (typeof TRADITIONS)[number];
@@ -66,6 +67,10 @@ export interface Settings {
   memory?: boolean;
   /** Kids mode is on where the question was asked. */
   kids?: boolean;
+  /** How much of the library to use: the 66 books, those and the Apocrypha, or everything. */
+  library?: Library;
+  /** End with something to be asked again another day. */
+  study?: boolean;
   /** Asked out loud: the answer is heard, not read. */
   spoken?: boolean;
 }
@@ -81,8 +86,10 @@ export function requestNote(o: {
   memories?: string[];
   recent?: string[];
   canRemember?: boolean;
+  books?: Book[];
 }): string {
-  const lines = [`Answer in ${LANGUAGE_NAMES[o.lang] ?? 'English'}. Today is ${o.today}.`];
+  const own = LANGUAGE_NAMES[o.lang] ?? 'English';
+  const lines = [`Answer in ${own}, unless the person’s newest message is plainly written in another language: then answer in that one. Today is ${o.today}.`];
   const t = o.settings.tradition;
   if (t && (TRADITIONS as readonly string[]).includes(t)) lines.push(`The person's own tradition: ${t}.`);
   if (o.settings.kids)
@@ -96,6 +103,11 @@ export function requestNote(o: {
   else if (o.deeper) lines.push('The person asked to go deeper: give a fuller, more scholarly answer (up to about 600 words) and use more lookups.');
   else if (o.settings.length === 'short') lines.push('The person prefers short answers: about 100 words.');
   else if (o.settings.length === 'long') lines.push('The person prefers fuller answers: up to about 400 words.');
+  if (o.books) lines.push(libraryNote(o.settings.kids ? 'bible' : (o.settings.library ?? 'bible'), o.books));
+  if (o.settings.study)
+    lines.push(
+      'If the answer taught something worth remembering, add one line just before the NEXT line, of exactly this shape: KEEP: a short question that can be answered from memory | its answer in one short sentence | [[the main passage]]. The word KEEP stays in English, the rest is in the answer’s language. The app hides the line and asks the question again another day. Leave it out for prayers, comfort and personal matters.',
+    );
   if (o.from) lines.push(`The person opened Siege from ${o.from}; questions are probably about it.`);
   if (o.memories?.length) lines.push(`What the person asked you to remember (use it naturally, do not list it back): ${o.memories.map((m) => `"${m}"`).join('; ')}.`);
   if (o.recent?.length) lines.push(`Their latest conversations with you: ${o.recent.map((m) => `"${m}"`).join('; ')}.`);

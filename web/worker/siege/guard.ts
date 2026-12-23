@@ -13,6 +13,9 @@ export const HEARS = { signedOut: 8, signedIn: 40 };
 /** Turns against Siege playing the skeptic, a day. They are small, so they do not count as questions. */
 export const SPARS = { signedOut: 8, signedIn: 40 };
 
+/** Small helps a day: an answer in another language, a picture looked at. */
+export const EXTRAS = { signedOut: 6, signedIn: 30 };
+
 /** Workers AI's free allocation is 10,000 neurons a day; Siege stops a little short of it. */
 export const DAILY_NEURONS = 9_500;
 /** Signed-out use stops earlier, so signed-in people keep some of the day. */
@@ -50,7 +53,7 @@ export async function allowance(db: D1Database, who: string, signedIn: boolean, 
   return { asks: Math.max(0, limit.asks - (row?.asks ?? 0)), sermons: Math.max(0, limit.sermons - (row?.sermons ?? 0)), resets: resetsAt(now) };
 }
 
-export async function count(db: D1Database, who: string, kind: 'asks' | 'sermons' | 'hears' | 'spars', now: number) {
+export async function count(db: D1Database, who: string, kind: 'asks' | 'sermons' | 'hears' | 'spars' | 'extras', now: number) {
   await db
     .prepare(`INSERT INTO siege_use (who, day, ${kind}) VALUES (?, ?, 1) ON CONFLICT (who, day) DO UPDATE SET ${kind} = ${kind} + 1`)
     .bind(who, today(now))
@@ -65,6 +68,11 @@ export async function hearsToday(db: D1Database, who: string, now: number): Prom
 export async function sparsToday(db: D1Database, who: string, now: number): Promise<number> {
   const row = await db.prepare('SELECT spars FROM siege_use WHERE who = ? AND day = ?').bind(who, today(now)).first<{ spars: number }>();
   return row?.spars ?? 0;
+}
+
+export async function extrasToday(db: D1Database, who: string, now: number): Promise<number> {
+  const row = await db.prepare('SELECT extras FROM siege_use WHERE who = ? AND day = ?').bind(who, today(now)).first<{ extras: number }>();
+  return row?.extras ?? 0;
 }
 
 export async function siteUsed(db: D1Database, now: number): Promise<number> {

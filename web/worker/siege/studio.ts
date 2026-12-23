@@ -21,7 +21,7 @@ const write = (lang: string) => `Write everything after the capital words in ${L
 
 // ---------- Reading what Siege wrote ----------
 
-const TOKEN = /^\[\[(?:q:)?([1-4]?[A-Z]{2,4}[A-Z0-9]?)\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?\]\]$/;
+const TOKEN = /^\[\[(?:q:)?([1-4]?[A-Z][A-Z0-9]{1,6})\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?\]\]$/;
 
 /** The passage of a "[[ROM.8.28]]" that this Bible has, else null. */
 export function refOf(s: string | undefined, books: Book[]): string | null {
@@ -32,7 +32,7 @@ export function refOf(s: string | undefined, books: Book[]): string | null {
 }
 
 /** "KEY: a | b" lines, whatever bullets or bold came with them. */
-function lines(text: string): [string, string[]][] {
+export function linesOf(text: string): [string, string[]][] {
   const out: [string, string[]][] = [];
   for (const raw of text.split('\n')) {
     const m = /^([A-Z][A-Z ]{1,20}[A-Z0-9])\s*:\s*(.+)$/.exec(raw.replace(/^[\s*#>-]+/, '').replace(/\*\*/g, '').trim());
@@ -45,7 +45,7 @@ function lines(text: string): [string, string[]][] {
  * on after a sentence is taken out; one the sentence leans on ("Paul, in
  * [[1CO.15]]") becomes its name.
  */
-const bare = (s: string, books: Book[]) =>
+export const bareWords = (s: string, books: Book[]) =>
   s
     .replace(/\s*\(\s*(?:\[\[[^\]]*\]\][\s,;]*)+\)/g, '')
     .replace(/(\S*)(\s*)\[\[(?:q:)?([^\]]*)\]\](?=(\s*[.!?]?\s*$)?)/g, (_all, before: string, gap: string, tok: string, end: string | undefined) => (end !== undefined && !/^\p{L}{1,3}$/u.test(before) ? before : `${before}${gap}${nameOf(tok, books)}`))
@@ -62,9 +62,9 @@ const refIn = (parts: string[], books: Book[]) => {
   }
   return null;
 };
-const first = (all: [string, string[]][], key: string, books: Book[]) => bare(all.find(([k]) => k === key)?.[1].join(' | ') ?? '', books);
+const first = (all: [string, string[]][], key: string, books: Book[]) => bareWords(all.find(([k]) => k === key)?.[1].join(' | ') ?? '', books);
 /** The capital words that were found, to see in the logs why a piece could not be read. */
-export const keysIn = (text: string) => [...new Set(lines(text).map(([k]) => k))].join(', ');
+export const keysIn = (text: string) => [...new Set(linesOf(text).map(([k]) => k))].join(', ');
 
 export interface Quiz {
   q: string;
@@ -79,7 +79,7 @@ export interface Quiz {
 function quizzes(all: [string, string[]][], books: Book[]): Quiz[] {
   return all
     .filter(([k]) => k === 'QUIZ')
-    .map(([, p]) => ({ q: p[0], options: p.slice(1, 4), right: 'ABC'.indexOf((p[4] ?? '').replace(/[^A-C]/g, '').slice(0, 1) || '-'), why: bare(p[5] ?? '', books), ref: refIn(p.slice(5), books) }))
+    .map(([, p]) => ({ q: p[0], options: p.slice(1, 4), right: 'ABC'.indexOf((p[4] ?? '').replace(/[^A-C]/g, '').slice(0, 1) || '-'), why: bareWords(p[5] ?? '', books), ref: refIn(p.slice(5), books) }))
     .filter((x) => x.q && x.options.length === 3 && x.options.every(Boolean) && new Set(x.options).size === 3 && x.right >= 0)
     .map((x) => ({ ...x, options: x.options.map((o) => o.replace(/^[A-C][.)]\s*/, '')) }));
 }
@@ -179,14 +179,14 @@ export interface Confessed {
 }
 
 export function parseTrial(text: string, books: Book[]): Trial | Confessed | { refused: string } | null {
-  const all = lines(text);
+  const all = linesOf(text);
   const refused = first(all, 'REFUSE', books);
   if (refused) return { refused };
   const passages = (key: string) => {
     const seen = new Set<string>();
     return all
       .filter(([k]) => k === key)
-      .map(([, p]) => ({ ref: refIn(p, books) ?? '', says: bare(wordy(p).join(' '), books) }))
+      .map(([, p]) => ({ ref: refIn(p, books) ?? '', says: bareWords(wordy(p).join(' '), books) }))
       .filter((e) => e.ref && e.says && !seen.has(e.ref) && !!seen.add(e.ref))
       .slice(0, 4);
   };
@@ -224,7 +224,7 @@ export function readProof(text: string, lists: Shown[][], books: Book[]): Shown[
   const said = new Map<number, string>();
   for (const l of text.split('\n')) {
     const m = /^\W*(\d{1,2})\s*[:.)]\s*(.+)$/.exec(l.trim());
-    if (m) said.set(Number(m[1]), bare(m[2].replace(/\*\*/g, ''), books));
+    if (m) said.set(Number(m[1]), bareWords(m[2].replace(/\*\*/g, ''), books));
   }
   let n = 0;
   return lists.map((list) => {
@@ -312,11 +312,11 @@ export function scoreNote(b: SparBody): string {
 }
 
 export function parseScore(text: string, books: Book[]): Score | null {
-  const all = lines(text);
+  const all = linesOf(text);
   const mark = (key: string): [number, string] | null => {
     const p = all.find(([k]) => k === key)?.[1];
     const n = /^(\d{1,2})/.exec(p?.[0] ?? '');
-    return p && n ? [Math.min(10, Number(n[1])), bare(p.slice(1).join(' '), books)] : null;
+    return p && n ? [Math.min(10, Number(n[1])), bareWords(p.slice(1).join(' '), books)] : null;
   };
   const s = mark('SCRIPTURE');
   const k = mark('KINDNESS');
@@ -330,7 +330,7 @@ export function parseScore(text: string, books: Book[]): Score | null {
     stronger: first(all, 'STRONGER', books),
     verses: all
       .filter(([key]) => key === 'VERSE')
-      .map(([, p]) => ({ ref: refIn(p, books) ?? '', why: bare(wordy(p).join(' '), books) }))
+      .map(([, p]) => ({ ref: refIn(p, books) ?? '', why: bareWords(wordy(p).join(' '), books) }))
       .filter((v) => v.ref)
       .slice(0, 3),
   };
@@ -374,7 +374,7 @@ export function courseNote(b: CourseBody): string {
 }
 
 export function parseCourse(text: string, books: Book[]): Course {
-  const all = lines(text);
+  const all = linesOf(text);
   const seen = new Set<string>();
   return {
     title: first(all, 'TITLE', books),
@@ -423,7 +423,7 @@ export function lessonNote(b: LessonBody): string {
 }
 
 export function parseLesson(text: string, books: Book[]): Lesson | null {
-  const quiz = quizzes(lines(text), books).slice(0, 4);
+  const quiz = quizzes(linesOf(text), books).slice(0, 4);
   const body = text
     .split('\n')
     .filter((l) => !/^[\s*#>-]*(QUIZ|NEXT)\b/.test(l))
@@ -459,6 +459,6 @@ export function examNote(b: ExamBody): string {
   ].join('\n');
 }
 export function parseExam(text: string, books: Book[]): Quiz[] | null {
-  const q = quizzes(lines(text), books).slice(0, 10);
+  const q = quizzes(linesOf(text), books).slice(0, 10);
   return q.length >= 4 ? q : null;
 }

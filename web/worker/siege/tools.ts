@@ -5,6 +5,7 @@
 // can cite them and the app can show the real text.
 import { ALIASES } from '../verses';
 import { UK_COUNTRIES } from '../region';
+import { kindOf, type Library } from './library';
 import { describeGrammar } from '../../src/lib/grammar';
 
 /** The little of D1 used here; tests pass SQLite from Node in the same shape. */
@@ -21,6 +22,8 @@ export interface ToolContext {
   db: Db;
   /** Two-letter country of the visit: the King James is held back in the UK (worker/region.ts). */
   country?: string | null;
+  /** How much of the library a search looks in when it names no scope. */
+  library?: Library;
   /** More tools for this request only, such as remember for signed-in people. */
   extra?: { specs: ToolSpec[]; handlers: Record<string, (input: Record<string, unknown>) => Promise<unknown>> };
 }
@@ -87,7 +90,7 @@ export interface Ref {
  */
 export function parseRef(text: string, list: Book[]): Ref | null {
   const s = text.trim().replace(/[–—]/g, '-');
-  let m = /^([1-4]?[A-Z]{2,4}[A-Z0-9]?)\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?$/.exec(s);
+  let m = /^([1-4]?[A-Z][A-Z0-9]{1,6})\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?$/.exec(s);
   let bookText: string, c1: number, v1: number | null, a: number | null, b: number | null;
   if (m) {
     [bookText, c1, v1, a, b] = [m[1], Number(m[2]), m[3] ? Number(m[3]) : null, m[4] ? Number(m[4]) : null, m[5] ? Number(m[5]) : null];
@@ -220,6 +223,7 @@ async function getPassage(ctx: ToolContext, input: { ref: string; translation?: 
     name: refName(r),
     translation: code === 'bsb' ? MAIN_TEXT_NOTE : code,
     canon: r.book.canon,
+    ...(kindOf(r.book) ? { kind: kindOf(r.book) } : {}),
     verses,
     ...(rows.length > MOST_VERSES ? { more: true, note: `Only the first ${MOST_VERSES} verses. Ask for a shorter passage.` } : {}),
   };
@@ -229,6 +233,8 @@ const SCOPES: Record<string, string> = {
   ot: "section = 'Old Testament'",
   nt: "section = 'New Testament'",
   bible: "canon = 'protestant'",
+  apocrypha: "canon != 'protestant' AND section = 'Apocrypha'",
+  outside: "canon != 'protestant' AND section != 'Apocrypha'",
   all: '1',
 };
 
@@ -240,29 +246,36 @@ export function ftsQuery(text: string): string {
   return parts.map((p) => `"${p.replace(/"/g, '')}"`).join(' ');
 }
 
-async function searchBible(ctx: ToolContext, input: { query: string; scope?: string; limit?: number }) {
+async function searchBible(ctx: ToolContext, input: { query: string; scope?: string; limit?: number }): Promise<{ query: string; found: { ref: string; text: string; kind?: string }[] }> {
   const q = ftsQuery(input.query ?? '');
   if (!q) throw new ToolError('Give some words to search for.');
   const limit = Math.min(Math.max(input.limit ?? 15, 1), 25);
+  // With a wider library, the Bible keeps the larger half, so many old writings never crowd it out.
+  if (!input.scope && ctx.library && ctx.library !== 'bible') {
+    const beside = ctx.library === 'all' ? ['outside'] : ['apocrypha'];
+    const some = Math.max(2, Math.floor(limit / 3));
+    const parts = await Promise.all([searchBible(ctx, { ...input, scope: 'bible', limit: limit - some }), ...beside.map((scope) => searchBible(ctx, { ...input, scope, limit: some }))]);
+    return { query: input.query, found: parts.flatMap((p) => p.found) };
+  }
   const scope = (input.scope ?? 'bible').toLowerCase();
   let filter = SCOPES[scope];
   const args: unknown[] = [q];
   if (!filter) {
     const b = findBook(scope, await books(ctx.db));
-    if (!b) throw new ToolError(`Unknown scope "${input.scope}". Use ot, nt, bible, all or a book code.`);
+    if (!b) throw new ToolError(`Unknown scope "${input.scope}". Use ot, nt, bible, apocrypha, outside, all or a book code.`);
     filter = 'b.id = ?';
     args.push(b.id);
   }
   const rows = (
     await ctx.db
       .prepare(
-        `SELECT b.code, v.chapter, v.label, v.text FROM verse_fts f JOIN verse v ON v.id = f.rowid JOIN book b ON b.id = v.book
+        `SELECT b.id, b.code, b.name, b.section, b.chapters, b.canon, v.chapter, v.label, v.text FROM verse_fts f JOIN verse v ON v.id = f.rowid JOIN book b ON b.id = v.book
          WHERE verse_fts MATCH ? AND ${filter} ORDER BY f.rank LIMIT ${limit}`,
       )
       .bind(...args)
-      .all<{ code: string; chapter: number; label: string; text: string }>()
+      .all<Book & { chapter: number; label: string; text: string }>()
   ).results;
-  return { query: input.query, found: rows.map((v) => ({ ref: `${v.code}.${v.chapter}.${v.label}`, text: v.text })) };
+  return { query: input.query, found: rows.map((v) => ({ ref: `${v.code}.${v.chapter}.${v.label}`, text: v.text, ...(kindOf(v) ? { kind: kindOf(v)! } : {}) })) };
 }
 
 /** Nave's references, "2.6.16-6.20 13.24.0", as tokens. */
@@ -580,7 +593,7 @@ export const TOOL_SPECS: ToolSpec[] = [
       type: 'object',
       properties: {
         query: { type: 'string' },
-        scope: { type: 'string', description: 'bible (66 books, default), ot, nt, all (with Apocrypha), or one book code' },
+        scope: { type: 'string', description: 'bible (the 66 books), ot, nt, apocrypha, outside (old writings that are not in the Bible), all, or one book code. Left out: the person’s own library' },
         limit: { type: 'integer', minimum: 1, maximum: 25 },
       },
       required: ['query'],

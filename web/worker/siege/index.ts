@@ -8,6 +8,8 @@
 //   POST /hear        a spoken question, turned into words (hear.ts)
 //   GET  /voice/<f>   the files of Siege's own voice (hear.ts)
 //   POST /trial, /spar, /course, /lesson, /exam   Siege's studio (studio.ts)
+//   POST /translate, /see, /outline   an answer in another language, a picture
+//                     looked at, the notes of a sermon heard (extras.ts)
 //   GET  /job/<id>    the rest of that stream, after a lost connection (job.ts)
 //   /admin/...        the owner's list of unlocked accounts (access.ts)
 //
@@ -16,10 +18,12 @@
 //
 // Nothing a person asks is stored: the conversation is kept on their device
 // and sent with each question. Only daily counts are kept, for fair use.
-import { splitNext } from './next';
+import { splitCard, splitNext } from './next';
+import { extras } from './extras';
+import { libraryOf } from './library';
 import { readPathBody, pathNote, parsePath } from './path';
 import { devotionalNote, passageFor, splitTitle, type Devotional } from './devotional';
-import { books, ToolError, type Book, type Db } from './tools';
+import { books, parseRef, token, ToolError, type Book, type Db } from './tools';
 import { plan, researchNote, runThreads, swarm, working } from './threads';
 import { differsOn, think, THINKERS, understand, type Area } from './mind';
 import { runLoop, Resting, type AiBinding, type Message } from './model';
@@ -100,6 +104,10 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
     return hear(request, { AI: env.AI!, DB: env.DB!, SIEGE_ADMINS: env.SIEGE_ADMINS }, await user(env, request, now), LANGS.has(lang) ? lang : 'en', now, ctx);
   }
   if (STUDIO.has(path) && request.method === 'POST') return makeInStudio(request, path, env, ctx, now);
+  if (EXTRAS.has(path) && request.method === 'POST') {
+    if (!ready(env)) return Response.json({ error: 'off' }, { status: 503 });
+    return extras(request, path, { ...env, AI: env.AI!, DB: env.DB!, BIBLE: env.BIBLE as unknown as Db }, await user(env, request, now), now, ctx);
+  }
   if (path === '/path' && request.method === 'POST') return buildPath(request, env, ctx, now);
   if (path === '/sermon' && request.method === 'POST') return sermon(request, env, ctx, now);
   if (path.startsWith('/job/') && request.method === 'GET') return resume(env, jobId(path.slice(5)), Number(new URL(request.url).searchParams.get('from')));
@@ -147,6 +155,8 @@ function readAsk(raw: unknown): AskBody | null {
       memory: s.memory !== false,
       kids: s.kids === true,
       spoken: s.spoken === true,
+      library: libraryOf(s.library),
+      study: s.study === true,
     },
   };
 }
@@ -272,14 +282,16 @@ export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits
         }
       : undefined;
     // The note for this request goes just before the newest question.
-    const note = requestNote({ lang: body.lang!, settings: body.settings!, from: body.from, deeper, today: new Date(now).toISOString().slice(0, 10), memories, recent, canRemember: remembering });
+    // A question to come back to is only for study: never for a child, a talk or someone in danger.
+    const study = body.settings!.study === true && !body.settings!.kids && !body.settings!.spoken && !inDanger(question);
+    const note = requestNote({ books: list, lang: body.lang!, settings: { ...body.settings!, study }, from: body.from, deeper, today: new Date(now).toISOString().slice(0, 10), memories, recent, canRemember: remembering });
     const sense = [
       heardAs.result.asks,
       heardAs.result.feels ? `They sound ${heardAs.result.feels}: let that shape your first words, without naming a feeling they did not name.` : null,
       differs?.result ? `Faithful Christians differ on ${differs.result}: say what they share, then give the main views fairly.` : null,
     ].filter(Boolean);
     messages.splice(messages.length - 1, 0, { role: 'system', content: [note, ...sense].join(' ') });
-    const tools = { db: sparing(bible, deeper ? 90 : 38), country, extra };
+    const tools = { db: sparing(bible, deeper ? 90 : 38), country, extra, library: body.settings!.kids ? ('bible' as const) : body.settings!.library };
     let thinkers = 0;
     // The swarm looks into the question from every area first. A follow-up
     // such as "go deeper" studies the passages already talked about.
@@ -311,7 +323,7 @@ export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits
       if (end < 0) return;
       const ready = written.slice(0, end);
       written = written.slice(end + 2);
-      if (!ready.trim() || /(^|\n)\W*NEXT\s*:/i.test(ready)) return;
+      if (!ready.trim() || /(^|\n)\W*(NEXT|KEEP)\s*:/i.test(ready)) return;
       sending = sending
         .then(async () => {
           const { text } = check(ready, list, seen, await lastVerses(ready, list, bible), words);
@@ -353,7 +365,11 @@ export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits
     }
     await sending;
     if (!shown) await send('status', { text: 'Checking every verse…', values: {} });
-    const { text: answer, next } = splitNext(result.text);
+    const { text: whole, card } = splitCard(result.text, (tok) => {
+      const r = parseRef(tok, list);
+      return r && token(r);
+    });
+    const { text: answer, next } = splitNext(whole);
     const checked = check(answer, list, seen, await lastVerses(answer, list, bible), words);
     // An answer that came all at once goes out in pieces, so it appears as it is read.
     if (!shown) for (const piece of checked.text.match(/[\s\S]{1,160}(?:\s|$)/g) ?? [checked.text]) await send('delta', { text: piece });
@@ -364,6 +380,7 @@ export async function runAsk(env: SiegeEnv, job: AskJob, send: Send, ctx?: Waits
       left: await allowance(db, who, !!u, now, full),
       proposals,
       next,
+      ...(card && study ? { card } : {}),
       took: { ms: Date.now() - now, rounds: result.rounds, wrote: result.wrote, lookups: found.length, thinkers },
     });
     if (checked.dropped || checked.swapped || checked.removed)
@@ -551,6 +568,7 @@ async function buildPath(request: Request, env: SiegeEnv, ctx: Waits | undefined
   }
 }
 
+const EXTRAS = new Set(['/translate', '/see', '/outline']);
 const STUDIO = new Set(['/trial', '/spar', '/course', '/lesson', '/exam']);
 
 /** What each part of the studio asks for, and how it is read back. Null when the request makes no sense. */

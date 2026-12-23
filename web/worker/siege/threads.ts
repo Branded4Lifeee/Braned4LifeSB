@@ -58,7 +58,7 @@ export function plan(question: string, from: string | null | undefined, list: Bo
   // A follow-up that names no passage ("go deeper", "what about verse 5?") studies the ones already talked about.
   const refs = refsIn(question, list);
   if (!refs.length && before) {
-    for (const m of before.matchAll(/\[\[(?:q:)?([1-4]?[A-Z]{2,4}[A-Z0-9]?\.\d+(?:\.\d+)?(?:-\d+(?:\.\d+)?)?)\]\]/g)) {
+    for (const m of before.matchAll(/\[\[(?:q:)?([1-4]?[A-Z][A-Z0-9]{1,6}\.\d+(?:\.\d+)?(?:-\d+(?:\.\d+)?)?)\]\]/g)) {
       const r = parseRef(m[1], list);
       if (r && !refs.some((x) => token(x) === token(r))) refs.push(r);
       if (refs.length >= 2) break;

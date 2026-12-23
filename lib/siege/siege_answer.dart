@@ -113,7 +113,7 @@ List<Block> blocksOf(String text) {
 typedef Ref = ({String code, int c1, int? v1, int c2, int? v2});
 
 Ref? parseRef(String token) {
-  final m = RegExp(r'^([1-4]?[A-Z]{2,4}[A-Z0-9]?)\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?$').firstMatch(token.trim());
+  final m = RegExp(r'^([1-4]?[A-Z][A-Z0-9]{1,6})\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?$').firstMatch(token.trim());
   if (m == null) return null;
   final c1 = int.parse(m[2]!);
   final v1 = m[3] == null ? null : int.parse(m[3]!);

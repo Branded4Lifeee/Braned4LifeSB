@@ -53,7 +53,7 @@ export function pathNote(b: PathBody): string {
   ].join('\n');
 }
 
-const TOKEN = /^\[\[([1-4]?[A-Z]{2,4}[A-Z0-9]?)\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?\]\]$/;
+const TOKEN = /^\[\[([1-4]?[A-Z][A-Z0-9]{1,6})\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?\]\]$/;
 
 /** Reads Siege's lines; steps whose passage is not in this Bible are left out. */
 export function parsePath(text: string, books: Book[]): BuiltPath {

@@ -90,7 +90,7 @@ export function plainText(text: string, name: (ref: string) => string): string {
 
 /** "ROM.8.28-30" or "ROM.8.38-9.2" to its parts. */
 export function parseToken(tok: string): { code: string; c1: number; v1: number | null; c2: number; v2: number | null } | null {
-  const m = /^([1-4]?[A-Z]{2,4}[A-Z0-9]?)\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?$/.exec(tok);
+  const m = /^([1-4]?[A-Z][A-Z0-9]{1,6})\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?$/.exec(tok);
   if (!m) return null;
   const c1 = Number(m[2]);
   const v1 = m[3] ? Number(m[3]) : null;

@@ -18,7 +18,7 @@ import 'my_studies.dart';
 
 /// A Siege token such as JHN.3.1-21 or ROM.8.28 as a step, or null.
 StudyStep? tokenStep(BibleRepository repository, String token, [String note = '']) {
-  final m = RegExp(r'^([1-4]?[A-Z]{2,4}[A-Z0-9]?)\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?$').firstMatch(token);
+  final m = RegExp(r'^([1-4]?[A-Z][A-Z0-9]{1,6})\.(\d+)(?:\.(\d+))?(?:-(\d+)(?:\.(\d+))?)?$').firstMatch(token);
   if (m == null) return null;
   final book = repository.books.where((b) => b.code == m[1]).firstOrNull;
   if (book == null) return null;
