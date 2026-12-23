@@ -91,6 +91,10 @@ window.b4lRooms = (from) => {
       const file = body instanceof Blob ? await packed(body) : null;
       return ask('api', { method, path, body: file || body === undefined ? null : JSON.stringify(body), file });
     },
+    async sight(name) {
+      const file = unpacked(await ask('sight', name));
+      return file && URL.createObjectURL(file);
+    },
     fetchFile: async (path) => unpacked(await ask('file', path)),
     sabbath: (until) => tell('sabbath', until),
     resting: from.resting,

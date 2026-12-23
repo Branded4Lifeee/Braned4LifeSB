@@ -83,6 +83,14 @@ class AboutScreen extends StatelessWidget {
       "Gustave Doré (1832-1883), from The Doré Gallery of Bible Illustrations, Project Gutenberg eBook 8710. Public domain. Contrast adjusted; titles and references are this app's.",
     ),
     (
+      'Paintings',
+      'The Metropolitan Museum of Art, New York, Open Access. Public domain (CC0). Dark ones are lightened for phones.',
+    ),
+    (
+      'Old photographs',
+      'G. Eric and Edith Matson Photograph Collection, Library of Congress, Prints and Photographs Division. No known restrictions on publication.',
+    ),
+    (
       'Recorded voices',
       'Barry Hays, Bob Souer and Jordan Gilbert reading the Berean Standard Bible. Public domain. openbible.com/audio',
     ),

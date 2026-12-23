@@ -407,6 +407,8 @@ class _RoomsPageState extends State<RoomsPage> {
           body: asked['body'] as String?,
           file: readRoomFile(asked['file']),
         );
+      case ('sight', final String name):
+        return writeRoomFile(await store.sight(name));
       case ('file', final String path):
         return writeRoomFile(await store.fetch(path));
     }

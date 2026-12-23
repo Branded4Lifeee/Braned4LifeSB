@@ -76,6 +76,7 @@
         const r = await fetch(at(`api${path}`), { headers: { 'x-b4l': '1' } });
         return r.ok ? r.blob() : null;
       },
+      sight: async (name) => at(`pictures/${name}`),
       sabbath,
       resting: settings.sabbath,
       ...daily(books),

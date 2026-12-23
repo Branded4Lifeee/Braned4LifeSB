@@ -27,6 +27,12 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('check', msg('Check this teaching'), msg('Is that post really in the Bible?'), Icons.fact_check_outlined),
     ]),
   ],
+  'sight': [
+    (msg('To look at'), [
+      _room('paintings', msg('Walk the painting'), msg('66 paintings, one detail at a time'), Icons.palette_outlined),
+      _room('then', msg('Then and now'), msg('86 old photographs of the places, and the map beneath them'), Icons.photo_camera_outlined),
+    ]),
+  ],
   'world': [
     (msg('On the map'), [
       _room('stand', msg('Stand here'), msg('Choose a place and see all that happened there'), Icons.location_on_outlined),

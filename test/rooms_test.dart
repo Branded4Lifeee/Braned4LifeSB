@@ -55,7 +55,7 @@ void main() {
     final site = File('web/src/rooms/list.ts').readAsStringSync();
     final theirs = {
       for (final m in RegExp(
-        r"^  (world|life|home|daily)\('(\w+)', msg\('([^']*)'\), msg\('([^']*)'\)",
+        r"^  (world|life|home|daily|sight)\('(\w+)', msg\('([^']*)'\), msg\('([^']*)'\)",
         multiLine: true,
       ).allMatches(site))
         '${m[1]}/${m[2]}': (m[3], m[4]),
@@ -66,7 +66,7 @@ void main() {
           for (final card in cards)
             '$wing/${card.key}': (card.title, card.under),
     };
-    expect(ours.length, 48);
+    expect(ours.length, 50);
     expect(ours, theirs);
   });
 
@@ -85,6 +85,18 @@ void main() {
     expect(seasonAt(DateTime(2026, 3, 29, 22)), (false, 1));
     expect(seasonAt(DateTime(2026, 4, 6)), (false, 9));
     expect(seasonAt(DateTime(2026, 4, 7)), isNull);
+  });
+
+  test('a picture is kept once it has come', () async {
+    final folder = Directory.systemTemp.createTempSync('sight');
+    addTearDown(() => folder.deleteSync(recursive: true));
+    File('${folder.path}/sight/then-1-s.webp')
+      ..createSync(recursive: true)
+      ..writeAsBytesSync([1, 2]);
+    final store = RoomsStore(folder: () async => folder, host: 'nowhere.invalid');
+    expect((await store.sight('then-1-s.webp'))!.type, 'image/webp');
+    expect(await store.sight('then-2-s.webp'), isNull);
+    expect(await store.sight('../settings.json'), isNull);
   });
 
   test('a recording is kept with its kind, and dropped', () async {

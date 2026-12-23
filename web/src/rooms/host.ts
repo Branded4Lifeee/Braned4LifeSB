@@ -74,6 +74,8 @@ export interface Host {
   remind(key: string, at: number, title: string, words: string): Promise<boolean>;
   /** Asks the site's server. */
   api(method: 'GET' | 'POST' | 'DELETE', path: string, body?: unknown): Promise<{ status: number; data: any }>;
+  /** The address of a picture or a sound of "Sight and sound" (web/public/pictures); null without a connection. */
+  sight(name: string): Promise<string | null>;
   /** A recording someone sent, by its address on the server. */
   fetchFile(path: string): Promise<Blob | null>;
   sabbath(until: number | null): void;

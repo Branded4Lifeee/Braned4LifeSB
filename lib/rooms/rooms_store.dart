@@ -151,6 +151,40 @@ class RoomsStore {
     return {'status': status, 'data': data};
   }
 
+  static final _sight = RegExp(r'^[a-z0-9-]{1,60}\.(webp|mp3)$');
+
+  /// A picture or a sound of "Sight and sound", kept once it has come.
+  Future<RoomFile?> sight(String name) async {
+    final end = _sight.firstMatch(name)?[1];
+    if (end == null) return null;
+    final type = end == 'mp3' ? 'audio/mpeg' : 'image/webp';
+    final file = File('${(await folder()).path}/sight/$name');
+    if (await file.exists()) return (type: type, bytes: await file.readAsBytes());
+    final client = HttpClient()
+      ..userAgent = 'Branded4Life'
+      ..connectionTimeout = const Duration(seconds: 10);
+    try {
+      final request = await client.getUrl(
+        Uri.parse('https://$host/StudyBible/pictures/$name'),
+      );
+      final reply = await request.close().timeout(const Duration(minutes: 1));
+      if (reply.statusCode != 200 || reply.headers.contentType?.mimeType == 'text/html') return null;
+      final bytes = BytesBuilder(copy: false);
+      await reply.forEach(bytes.add);
+      final got = bytes.takeBytes();
+      // Written beside it first: a half-written file is never taken for a whole one.
+      final part = File('${file.path}.part');
+      await part.parent.create(recursive: true);
+      await part.writeAsBytes(got, flush: true);
+      await part.rename(file.path);
+      return (type: type, bytes: got);
+    } on Object {
+      return null;
+    } finally {
+      client.close(force: true);
+    }
+  }
+
   /// A recording someone sent.
   Future<RoomFile?> fetch(String path) async {
     final (status, reply) = await _ask('GET', path);

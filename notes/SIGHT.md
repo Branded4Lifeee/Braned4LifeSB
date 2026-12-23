@@ -7,8 +7,8 @@ Owner 2026-12-23: "Start phase 13". Samples came first. On the first voices: "Th
 | F2 | The Gospel of Mark read by a cast, then Ruth, Jonah and John | tool written, recording |
 | F8 | Listen in 3D: ten scenes for headphones | planned |
 | K6 | Word films: ten passages as moving words | planned |
-| K4 | Walk the painting: about 60 paintings | planned |
-| K5 | Then and now: old photographs of Bible places | pictures and words made (tool/sight) |
+| K4 | Walk the painting: 66 paintings | on the website, to read; the voice is still to come |
+| K5 | Then and now: 86 old photographs of Bible places | on the website |
 | F4 | Ten psalms spoken over music (no computer singing) | planned |
 
 ## Voices
@@ -18,6 +18,14 @@ Owner 2026-12-23: "Start phase 13". Samples came first. On the first voices: "Th
 - `tool/voices/cast.py` speaks a chapter. It listens to each line with the matcher and makes a poor one again. Who speaks comes from assets/page.db.gz; a wrong speaker is corrected in `BY_HAND` of tool/page/build_page.py.
 - Workflow "Cast": `book` records a book, one job to a chapter, and publishes it as the voice `cast` in the release `audio-cast`. With `chapters` filled in it publishes nothing and leaves the sound as an artifact. `lines` records tool/sight/lines.json.
 
+## Pages
+
+- A new room in Explore, "Sight and sound" (`sight` in web/src/rooms/list.ts): `then` and `paintings` so far. Everything else about rooms is in notes/ROOMS.md.
+- The pictures are in web/public/pictures, with a small copy of each (`-s.webp`), and the website serves them itself. Pages ask for one by name with `host.sight(name)`. The app fetches it from the website the first time and keeps it (RoomsStore.sight), so the APK does not grow.
+- A painting plays by itself with or without its voice. When paintings.json has `long` for one, the page plays `painting-<id>.mp3` and follows the `s` (seconds) of each stop.
+
 ## Pictures
+
+- `tool/sight/paintings.txt` and `paintings.py`: the Metropolitan Museum's paintings, only ones its list calls public domain. Every stop was looked at against the picture.
 
 - `tool/sight/photos.txt` and `photos.py`: the Library of Congress's Matson photographs. The tool reads each one's record and stops unless it says "No known restrictions".

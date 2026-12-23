@@ -2,7 +2,7 @@
 // same list (lib/rooms/rooms.dart; test/rooms_test.dart checks they match).
 import { msg } from '../lib/i18n/msg';
 
-export type Wing = 'daily' | 'world' | 'life' | 'home';
+export type Wing = 'daily' | 'sight' | 'world' | 'life' | 'home';
 export interface RoomPage {
   wing: Wing;
   key: string;
@@ -15,6 +15,7 @@ export interface RoomPage {
 }
 const at = (wing: Wing) => (key: string, title: string, under: string, also: string, icon: string): RoomPage => ({ wing, key, title, under, also, icon });
 const daily = at('daily');
+const sight = at('sight');
 const world = at('world');
 const life = at('life');
 const home = at('home');
@@ -26,6 +27,8 @@ export const ROOM_PAGES: RoomPage[] = [
   daily('teach', msg('Teach it back'), msg('Explain a passage aloud, and see what you caught'), 'explain retell speak recall test understanding', 'M5 5h14v10H11l-5 4v-4H5z M9 9h6 M9 12h4'),
   daily('around', msg('Read around it'), msg('A hundred famous verses, with what stands around them'), 'context out of context misquoted verses background', 'M4 6h16 M4 10h4 M16 10h4 M9 13h6 M4 16h4 M16 16h4 M4 20h16'),
   daily('check', msg('Check this teaching'), msg('Is that post really in the Bible?'), 'fact check false teaching post screenshot meme claim discern', 'M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14z M16 16l5 5 M8.5 11l2 2 3.5-4'),
+  sight('paintings', msg('Walk the painting'), msg('66 paintings, one detail at a time'), 'art museum gallery caravaggio rembrandt el greco masterpiece', 'M4 4h16v13H4z M4 14l5-5 4 4 2-2 5 5 M9 21h6'),
+  sight('then', msg('Then and now'), msg('86 old photographs of the places, and the map beneath them'), 'photographs photos old holy land jerusalem galilee matson history', 'M4 7h4l2-2h4l2 2h4v12H4z M12 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6z'),
   world('stand', msg('Stand here'), msg('Choose a place and see all that happened there'), 'place history events jerusalem map', 'M12 21c5-5 7-8 7-11a7 7 0 1 0-14 0c0 3 2 6 7 11z M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z'),
   world('kings', msg('Kings scoreboard'), msg('Every king, his years and his verdict'), 'kings of israel judah reign list', 'M4 18V8l4 4 4-7 4 7 4-4v10z'),
   world('ark', msg('Follow the ark'), msg('From Sinai to the temple, stop by stop'), 'ark of the covenant journey', 'M4 11h16v7H4z M3 11h18 M8 11V7h8v4 M2 15h20'),
@@ -78,6 +81,10 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
       [msg('Make it stay'), ['house', 'teach']],
       [msg('Read it right'), ['around', 'check']],
     ],
+  },
+  sight: {
+    title: msg('Sight and sound'),
+    groups: [[msg('To look at'), ['paintings', 'then']]],
   },
   world: {
     title: msg('Time and place'),

@@ -61,6 +61,14 @@ final exploreRooms = [
     true,
   ),
   ExploreRoom(
+    'sight',
+    msg('Sight and sound'),
+    msg('Walk through paintings, and see the places a hundred years ago'),
+    88,
+    [],
+    true,
+  ),
+  ExploreRoom(
     'games',
     msg('Games'),
     msg('Daily puzzle, sword drill, cards and the scribe’s desk'),
