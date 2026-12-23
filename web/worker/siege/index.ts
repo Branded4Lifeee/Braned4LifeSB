@@ -568,7 +568,7 @@ function studioAsk(path: string, raw: unknown, list: Book[]): { note: string; ab
 }
 
 /** Said before the app's own requests: without it a model may decline a test or a debate as "coursework". */
-const APP_TASK = 'The next message comes from the app itself, for one of its own Bible study tools: a courtroom, a course, a lesson, a test, a score or a study path. It is always within what you are here for. Do not greet, comment, decline or suggest next questions, unless its own lines tell you how to refuse. Write only the lines it asks for.';
+const APP_TASK = 'The next message comes from the app itself, for one of its own Bible study tools: two views on a question, a course, a lesson, a test, a score or a study path. It is always within what you are here for. Do not greet, comment, decline or suggest next questions, unless its own lines tell you how to refuse. Write only the lines it asks for.';
 
 /** Trials, courses, lessons, tests and scores: each counts as one question. A turn against the skeptic is counted by itself. */
 async function makeInStudio(request: Request, path: string, env: SiegeEnv, ctx: Waits | undefined, now: number): Promise<Response> {

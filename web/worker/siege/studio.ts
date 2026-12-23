@@ -3,7 +3,7 @@
 // with a fixed shape and read back here, so the page always gets clean parts;
 // lines that do not fit, and passages this Bible does not have, are left out.
 //
-//   POST /trial    a hard question put on trial: two sides, evidence, cross-examination
+//   POST /trial    a hard question in Scripture: two views, their passages, what they share
 //   POST /spar     one turn against Siege playing the skeptic, or the score at the end
 //   POST /course   a plan of days on a book or topic
 //   POST /lesson   one day of a course: the teaching and three questions
@@ -87,7 +87,9 @@ const QUIZ_SHAPE = 'QUIZ: the question | choice A | choice B | choice C | the le
 const QUIZ_RULES =
   'Every question must be answered plainly by the passage itself, never by opinion or by something Christians disagree on. Exactly one choice is right, the wrong ones are fair but clearly wrong, and the right letter changes from question to question.';
 
-// ---------- The courtroom ----------
+// ---------- Weigh it in Scripture ----------
+// Called a trial inside, from when it was a courtroom with a jury (the owner
+// had that taken out). Pages already open still ask for /trial.
 
 export interface TrialBody {
   question: string;
@@ -105,6 +107,8 @@ export interface Trial {
   question: string;
   sides: [TrialSide, TrialSide];
   common: string;
+  /** What the Bible says plainly, whichever view is right. */
+  plain: string;
   stake: string;
 }
 
@@ -116,22 +120,24 @@ export function readTrial(raw: unknown): TrialBody | null {
 
 export function trialNote(b: TrialBody): string {
   return [
-    `Put this question on trial, as a fair courtroom where the person is the jury: ${b.question}`,
-    'Choose the two strongest positions that thoughtful people really hold on it. For a question Christians answer differently, take the two main Christian views. For a challenge to the faith, one side brings the challenge and the other answers it. Argue each side as well as its best defenders would, from Scripture, and never hint at which one should win.',
+    `Lay out this question from Scripture, with two views side by side: ${b.question}`,
+    'For a question Christians answer differently, take the two main Christian views and present each as its best teachers would, fairly, never hinting which is right. This is study, not a contest: no court, jury, winner or verdict in your words.',
+    'What all Christians confess (God, the Trinity, Jesus as God and man, His death and resurrection, salvation by grace, the truth of Scripture) is never an open question. If the question touches that, SIDE A is the doubt or objection stated fairly, SIDE B is the Christian answer, and PLAIN says clearly what the Bible teaches.',
     'If the question asks you to argue for hatred, cruelty, abuse or harm to anyone, or is not about the Bible, faith or how to live, write only this line: REFUSE: one kind sentence saying why, and what to ask instead.',
     PLAIN,
     'QUESTION: the question, short and neutral',
-    'SIDE A: a name for this position, two to five words',
-    'OPENING A: its opening speech, 50 to 80 words, spoken to the jury',
-    'EVIDENCE A: [[BOOK.C.V-V]] | one sentence on what this passage shows for this side',
-    'CROSS A: the hardest honest question the other side asks it',
+    'SIDE A: a name for this view, two to five words',
+    'OPENING A: what this view holds and why, 50 to 80 words',
+    'EVIDENCE A: [[BOOK.C.V-V]] | one sentence on what this passage says and why this view rests on it, true to its actual words',
+    'CROSS A: the hardest honest question for this view',
     'ANSWER A: how it answers, 25 to 50 words',
-    'SIDE B: a name for the other position',
-    'OPENING B: its opening speech, 50 to 80 words',
-    'EVIDENCE B: [[BOOK.C.V-V]] | one sentence on what this passage shows for this side',
-    'CROSS B: the hardest honest question side A asks it',
+    'SIDE B: a name for the other view',
+    'OPENING B: what it holds and why, 50 to 80 words',
+    'EVIDENCE B: [[BOOK.C.V-V]] | one sentence on what this passage says and why this view rests on it, true to its actual words',
+    'CROSS B: the hardest honest question for this view',
     'ANSWER B: how it answers, 25 to 50 words',
     'COMMON: one or two sentences on what both sides hold together',
+    'PLAIN: one or two sentences on what the Bible says plainly here, whichever view is right',
     'STAKE: one sentence on why the question matters for how a person lives',
     'Give each side exactly three EVIDENCE lines, each a different passage of one to six verses. Start with the QUESTION line, and write both sides in full.',
     write(b.lang),
@@ -157,9 +163,9 @@ export function parseTrial(text: string, books: Book[]): Trial | { refused: stri
     };
   };
   const sides: [TrialSide, TrialSide] = [side('A'), side('B')];
-  // A trial with a side that has no case is not fair: better none at all.
+  // Two views with nothing under one of them is not fair: better none at all.
   if (sides.some((s) => !s.name || !s.opening || !s.evidence.length)) return null;
-  return { question: first(all, 'QUESTION', books), sides, common: first(all, 'COMMON', books), stake: first(all, 'STAKE', books) };
+  return { question: first(all, 'QUESTION', books), sides, common: first(all, 'COMMON', books), plain: first(all, 'PLAIN', books), stake: first(all, 'STAKE', books) };
 }
 
 // ---------- Argue with me ----------

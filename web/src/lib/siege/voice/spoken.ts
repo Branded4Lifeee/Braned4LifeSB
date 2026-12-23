@@ -22,7 +22,7 @@ export function spokenName(name: string): string {
 
 const MOST = 170;
 /** The first piece is short, so the voice starts soon. */
-const FIRST = 80;
+const FIRST = 50;
 
 function cut(s: string, most: number): string[] {
   const out: string[] = [];

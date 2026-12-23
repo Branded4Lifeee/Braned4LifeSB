@@ -4,7 +4,7 @@ import * as s from '../worker/siege/studio';
 import { siege } from '../worker/siege/index';
 import { LIMITS } from '../worker/siege/guard';
 import { books as allBooks, type Book, type Db } from '../worker/siege/tools';
-import { lean, recall, type Quiz } from '../src/lib/siege/studio/studio.svelte';
+import { recall, type Quiz } from '../src/lib/siege/studio/studio.svelte';
 import { siegeDb } from './siegedb';
 import { fakeD1 } from './d1';
 
@@ -16,17 +16,18 @@ beforeAll(async () => {
 }, 120_000);
 
 const side = (x: string, ref: string) => [`**SIDE ${x}:** Side ${x}`, `OPENING ${x}: We say this.`, `- EVIDENCE ${x}: [[${ref}]] | It shows this.`, `EVIDENCE ${x}: [[XYZ.1.1]] | no such book`, `CROSS ${x}: But what of that?`, `ANSWER ${x}: Like so.`];
-const TRIAL = ['QUESTION: Is it so?', ...side('A', 'JHN.3.16'), ...side('B', 'ROM.8.28-30'), 'COMMON: Grace.', 'STAKE: It matters.'].join('\n');
+const TRIAL = ['QUESTION: Is it so?', ...side('A', 'JHN.3.16'), ...side('B', 'ROM.8.28-30'), 'COMMON: Grace.', 'PLAIN: God is [[1JN.4.8]].', 'STAKE: It matters.'].join('\n');
 const QUIZ = 'QUIZ: Who came by night? | Nicodemus | Peter | Judas | A | He came to Jesus by night. | [[JHN.3.1-2]]';
 
-describe('the courtroom', () => {
+describe('two views on a question', () => {
   it('reads both sides, and drops passages that are not there', () => {
     const t = s.parseTrial(TRIAL, books) as s.Trial;
     expect(t.sides.map((x) => x.name)).toEqual(['Side A', 'Side B']);
     expect(t.sides[0].evidence).toEqual([{ ref: 'JHN.3.16', says: 'It shows this.' }]);
     expect(t.sides[1].answer).toBe('Like so.');
+    expect(t.plain).toMatch(/^God is/);
   });
-  it('is no trial with only one side, and passes on a refusal', () => {
+  it('is nothing with only one side, and passes on a refusal', () => {
     expect(s.parseTrial(side('A', 'JHN.3.16').join('\n'), books)).toBeNull();
     expect(s.parseTrial('REFUSE: Not that one. Ask about mercy.', books)).toEqual({ refused: 'Not that one. Ask about mercy.' });
   });
@@ -88,10 +89,6 @@ describe('courses', () => {
     expect(recall({ days, recalled: ['0.1'] }, 1, 1 + day)).toBeNull();
     expect(recall({ days, recalled: ['0.1'] }, 1, 1 + 8 * day)?.key).toBe('0.0');
   });
-});
-
-it('leans the scales by the evidence chosen', () => {
-  expect([lean(0, 0), lean(1, 0), lean(0, 3), lean(2, 2)]).toEqual([0, -0.5, 1, 0]);
 });
 
 describe('the server', () => {

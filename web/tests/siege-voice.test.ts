@@ -47,6 +47,20 @@ describe('what Siege says', () => {
 });
 
 describe('listening', () => {
+  it('hears a faint voice, but not a steady hum', () => {
+    const play = (level: (i: number) => number) => {
+      const turn = new Turn(0);
+      for (let i = 0; i < 400; i++) {
+        const r = turn.hear(level(i), i * 50);
+        if (r !== 'on') return r;
+      }
+      return 'on';
+    };
+    // Two seconds of quiet speech with gaps between words, then silence.
+    expect(play((i) => (i > 10 && i < 50 && i % 5 ? 0.011 : 0.001))).toBe('end');
+    expect(play(() => 0.004)).toBe('nothing');
+  });
+
   const run = (levels: (ms: number) => number, until = 60000) => {
     const turn = new Turn(0);
     for (let now = 0; now <= until; now += 50) {

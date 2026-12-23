@@ -12,7 +12,7 @@
   import { openEar, writeDown, type Ear } from './ear';
   import { lookups } from './lookups';
   import { pieces } from './spoken';
-  import { hushSiege, sayPieces, unlockSound, voice, wakeVoice } from './voice.svelte';
+  import { hushSiege, sayPieces, SoundOff, unlockSound, voice, wakeVoice } from './voice.svelte';
 
   let { byCode, nameOf, country, errorText, close }: { byCode: Map<string, Book>; nameOf: (ref: string) => string; country: string | null; errorText: string; close: () => void } = $props();
 
@@ -39,6 +39,7 @@
     ear = null;
     if (over) return;
     if (!sound) {
+      problem = t('I did not hear anything. Tap and speak a little closer to the phone.');
       now = 'paused';
       return;
     }
@@ -66,10 +67,27 @@
       now = 'paused';
       return;
     }
+    await answer(last);
+  }
+
+  type Answer = { at: number; content: string; crisis?: boolean };
+  /** An answer still to be said, when the browser wants a tap first. */
+  let unsaid: Answer | null = null;
+
+  async function answer(last: Answer) {
+    problem = '';
+    unsaid = null;
     now = 'speaking';
     try {
       await sayPieces(last.at, pieces(last.content, lookups(byCode, nameOf)));
-    } catch {
+    } catch (e) {
+      if (over) return;
+      if (e instanceof SoundOff) {
+        unsaid = last;
+        problem = t('Tap to hear the answer.');
+        now = 'paused';
+        return;
+      }
       problem = t('Siege’s voice could not start on this device. The answer is in the conversation.');
       now = 'paused';
       return;
@@ -83,7 +101,11 @@
   function tap() {
     if (now === 'listening') ear?.finish();
     else if (now === 'speaking') hushSiege();
-    else if (now === 'paused') void listenOnce();
+    else if (now === 'paused') {
+      unlockSound();
+      if (unsaid) void answer(unsaid);
+      else void listenOnce();
+    }
   }
 
   onMount(() => {
@@ -127,7 +149,7 @@
   </button>
   <h3 aria-live={now === 'waking' ? 'off' : 'polite'}>{title}</h3>
   <div class="words">
-    {#if problem}<p class="problem" role="alert">{problem}</p>
+    {#if problem}<p class="problem" role="alert">{problem}</p>{#if voice.state === 'failed' && voice.why}<p class="why">{voice.why}</p>{/if}
     {:else if now === 'speaking' && voice.line}<p class="line">{voice.line}</p>
     {:else if (now === 'thinking' || now === 'speaking') && asked}<p class="asked">“{asked}”</p>
     {:else if now === 'listening'}<p class="hint">{t('Ask anything about the Bible. Siege answers when you stop.')}</p>{/if}
@@ -151,6 +173,7 @@
   .asked { font-family: var(--reading-font); font-style: italic; color: var(--muted); }
   .hint { color: var(--muted); }
   .problem { color: var(--text); }
+  .words .why { margin-top: 8px; color: var(--muted); font-size: 0.8rem; overflow-wrap: anywhere; }
   .end { min-height: 48px; padding: 0 var(--space-6, 2rem); border-radius: 999px; border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 70%, transparent); color: var(--text); font: inherit; cursor: pointer; }
   @media (prefers-reduced-motion: reduce) { .speaking .ring { animation: none; } .ring { transition: opacity 240ms; } .listening .ring { transform: none; } }
 </style>

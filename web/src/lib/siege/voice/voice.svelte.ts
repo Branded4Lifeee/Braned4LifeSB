@@ -27,6 +27,8 @@ export const voice = $state({
   heard: false,
   /** The words being said now. */
   line: '',
+  /** What went wrong last, in a few plain words of the browser's own, to pass on when someone asks for help. */
+  why: '',
 });
 
 /** Siege speaks English for now, in browsers that can make sound this way. */
@@ -132,6 +134,7 @@ export function wakeVoice(): Promise<void> {
     } catch (e) {
       console.error('siege voice', e);
       voice.state = 'failed';
+      voice.why = String((e as Error)?.message ?? e).slice(0, 90);
       throw e;
     } finally {
       waking = null;
@@ -249,6 +252,9 @@ export function hushSiege() {
   finish(r);
 }
 
+/** The browser wants a tap before this page may make sound. */
+export class SoundOff extends Error {}
+
 /** Says an answer; resolves when it has been said, or was stopped. */
 export async function sayPieces(id: number, make: Promise<Piece[]>): Promise<void> {
   hushSiege();
@@ -263,6 +269,10 @@ export async function sayPieces(id: number, make: Promise<Piece[]>): Promise<voi
       if (voice.saying === id) voice.saying = null;
       return;
     }
+    // A page that is not allowed to make sound would seem to speak in silence.
+    const c = unlockSound();
+    for (let i = 0; i < 10 && c.state !== 'running'; i++) await new Promise((r) => setTimeout(r, 100));
+    if (c.state !== 'running') throw new SoundOff();
     await new Promise<void>((done) => {
       run = { list, made: [], next: 0, playing: 0, at: 0, sources: [], done };
       pump();

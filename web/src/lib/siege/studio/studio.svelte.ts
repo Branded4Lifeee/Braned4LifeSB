@@ -1,4 +1,4 @@
-// Siege's studio on the page: asking for a trial, a sparring turn, a course, a
+// Siege's studio on the page: asking for two views, a sparring turn, a course, a
 // lesson or a test (worker/siege/studio.ts), and keeping courses on this device.
 import { at } from '../../base';
 import { lang, t } from '../../i18n/index.svelte';
@@ -7,7 +7,7 @@ import { siege } from '../siege.svelte';
 
 export interface Quiz { q: string; options: string[]; right: number; why: string; ref: string | null }
 export interface TrialSide { name: string; opening: string; evidence: { ref: string; says: string }[]; cross: string; answer: string }
-export interface Trial { question: string; sides: [TrialSide, TrialSide]; common: string; stake: string }
+export interface Trial { question: string; sides: [TrialSide, TrialSide]; common: string; plain?: string; stake: string }
 export interface Score { scripture: number; scriptureWhy: string; kindness: number; kindnessWhy: string; best: string; stronger: string; verses: { ref: string; why: string }[] }
 export interface Line { who: 'me' | 'siege'; text: string }
 export interface CourseDay { ref: string; title: string; aim: string }
@@ -110,15 +110,10 @@ export function recall(c: Pick<Course, 'days' | 'recalled'>, day: number, now: n
 
 export const rightOf = (quiz: Quiz[], picked: (number | null)[]) => quiz.filter((q, i) => picked[i] === q.right).length;
 
-/** How far the scales lean, from -1 (the first side) to 1, by the evidence that persuaded the jury. */
-export function lean(a: number, b: number): number {
-  return a + b === 0 ? 0 : (b - a) / Math.max(2, a + b);
-}
-
 // ---------- What is open ----------
 // Kept outside the panels, so opening a verse in the reader and coming back
-// finds the trial, the argument or the lesson where it was left.
+// finds the views, the argument or the lesson where it was left.
 
-export const court = $state({ question: '', busy: false, problem: '', crisis: false, trial: null as Trial | null, act: 0, weight: {} as Record<string, boolean>, verdict: null as 0 | 1 | 'out' | null });
+export const views = $state({ question: '', busy: false, problem: '', crisis: false, found: null as Trial | null, part: 0 });
 export const ring = $state({ topic: '', level: 'fair' as 'gentle' | 'fair' | 'tough', said: [] as Line[], started: false, draft: '', busy: '' as '' | 'turn' | 'score', problem: '', crisis: false, score: null as Score | null });
 export const desk = $state({ goal: '', days: 7, id: null as string | null, day: null as number | 'exam' | null, busy: '' as '' | 'course' | 'lesson' | 'exam', problem: '', crisis: false, again: null as { key: string; quiz: Quiz; day: number; picked: number | null } | null });

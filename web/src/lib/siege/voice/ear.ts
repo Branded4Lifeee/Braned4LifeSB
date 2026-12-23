@@ -7,7 +7,8 @@ export const canHear = () => typeof MediaRecorder !== 'undefined' && !!navigator
 
 /** Decides, from the loudness of each moment, when speech began and ended. */
 export class Turn {
-  private floor = 0.012;
+  /** The last two seconds, to tell the room's own noise from a voice: a voice has gaps, a fan does not. */
+  private lately: number[] = [];
   private loud = 0;
   private quietSince = 0;
   spoke = false;
@@ -15,7 +16,11 @@ export class Turn {
 
   /** 'on' to keep listening, 'end' when a question was asked, 'nothing' when nobody spoke. */
   hear(level: number, now: number): 'on' | 'end' | 'nothing' {
-    const bar = Math.max(0.018, this.floor * 2.6);
+    this.lately.push(level);
+    if (this.lately.length > 40) this.lately.shift();
+    // Phones send speech at very different strengths, some of them faint.
+    const room = this.lately.length < 5 ? 0.003 : [...this.lately].sort((a, b) => a - b)[Math.floor(this.lately.length / 5)];
+    const bar = Math.max(0.006, Math.min(0.03, room * 2.5));
     if (level > bar) {
       this.loud++;
       this.quietSince = now;
@@ -23,8 +28,6 @@ export class Turn {
       if (this.loud >= 4) this.spoke = true;
     } else {
       this.loud = Math.max(0, this.loud - 1);
-      // The room's own noise, followed slowly, so a fan does not count as speech.
-      this.floor += (level - this.floor) * 0.05;
     }
     if (now - this.began > this.o.most) return this.spoke ? 'end' : 'nothing';
     if (this.spoke) return now - this.quietSince > this.o.still ? 'end' : 'on';

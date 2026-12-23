@@ -14,7 +14,7 @@
   import SiegeTools, { TOOLS, type Tool } from './SiegeTools.svelte';
   import Brain from './Brain.svelte';
   import { stageOf, type Stage } from './brain';
-  import Courtroom from './studio/Courtroom.svelte';
+  import Weigh from './studio/Weigh.svelte';
   import Spar from './studio/Spar.svelte';
   import Courses from './studio/Courses.svelte';
   import Talk from './voice/Talk.svelte';
@@ -25,7 +25,7 @@
 
   let { books, country = null, go, openAccount, openSermon }: { books: Book[]; country?: string | null; go: (p: Place) => void; openAccount: () => void; openSermon: (id: string) => void } = $props();
 
-  let view: 'chat' | 'history' | 'settings' | 'sermon' | 'tool' | 'talk' | 'trial' | 'spar' | 'course' = $state('chat');
+  let view: 'chat' | 'history' | 'settings' | 'sermon' | 'tool' | 'talk' | 'weigh' | 'spar' | 'course' = $state('chat');
   let tool: Tool = $state('four');
   let draft = $state('');
   let list: HTMLElement | undefined = $state();
@@ -180,8 +180,8 @@
       <SermonPlanner {nameOf} {byCode} open={openInReader} {openAccount} {openSermon} close={() => (siege.open = false)} />
     {:else if view === 'talk'}
       <Talk {byCode} {nameOf} {country} {errorText} close={() => (view = 'chat')} />
-    {:else if view === 'trial'}
-      <Courtroom {byCode} {nameOf} {country} open={openInReader} back={() => (view = 'chat')} talkOver={(q) => { newConversation(); void send(q); }} />
+    {:else if view === 'weigh'}
+      <Weigh {byCode} {nameOf} {country} open={openInReader} back={() => (view = 'chat')} talkOver={(q) => { newConversation(); void send(q); }} />
     {:else if view === 'spar'}
       <Spar {byCode} {nameOf} {country} open={openInReader} back={() => (view = 'chat')} />
     {:else if view === 'course'}
@@ -281,7 +281,7 @@
             {#if online}
               <div class="studios">
                 <button class="course" onclick={() => (view = 'course')}><strong>{t('Build me a course')}</strong><span>{t('A lesson a day, and a test at the end')}</span></button>
-                <button class="trial" onclick={() => (view = 'trial')}><strong>{t('Courtroom')}</strong><span>{t('Both sides argued, your verdict')}</span></button>
+                <button class="weigh" onclick={() => (view = 'weigh')}><strong>{t('Weigh it in Scripture')}</strong><span>{t('Both views, with their verses')}</span></button>
                 <button class="spar" onclick={() => (view = 'spar')}><strong>{t('Argue with me')}</strong><span>{t('Practice against a skeptic')}</span></button>
               </div>
             {/if}
@@ -418,7 +418,7 @@
   .studios button { --c: var(--accent); display: grid; align-content: end; gap: 4px; min-height: 124px; padding: var(--space-4); text-align: left; border: 0; border-radius: 22px; background: radial-gradient(120% 130% at 100% 0%, color-mix(in srgb, var(--c) 52%, transparent), color-mix(in srgb, var(--c) 10%, var(--surface)) 62%); color: var(--text); font: inherit; cursor: pointer; transition: transform 160ms var(--ease-out); }
   .studios button:active { transform: scale(0.98); }
   .studios .course { grid-column: 1 / -1; }
-  .studios .trial { --c: #7fb8e6; }
+  .studios .weigh { --c: #7fb8e6; }
   .studios .spar { --c: #e0705c; }
   .studios strong { font: 500 1.35rem / 1.15 var(--reading-font); }
   .studios span { color: color-mix(in srgb, var(--text) 78%, transparent); font-size: 0.9rem; }
