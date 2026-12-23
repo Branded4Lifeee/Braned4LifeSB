@@ -10,6 +10,7 @@ import { ARMOR, levelOf, lightFor, loadState, sealed, state, stores, worn } from
 import { bed, sfx, silence, still } from './sound';
 
 const BIG: Game[] = [
+  { key: 'sling', title: msg('David’s sling'), under: msg('The lion, the bear and Goliath, in 3D'), how: '', straight: true, icon: 'M5 19c4-1 6-4 7-8s4-6 7-6 M19 5a2 2 0 1 0 0 .1 M4 19a1.500 1.500 0 1 0 0 .1', art: 31, sound: 'wind', play: (a) => void import('./g/sling').then((m) => !a.gone && m.sling(a)) },
   { key: 'quest', title: msg('Bible quest'), under: msg('Drive the shadow off all 66 books'), how: '', straight: true, icon: 'M5 20c0-6 14-4 14-9S9 9 9 5 M9 5a1.500 1.500 0 1 0 0-.1 M5 20a1.500 1.500 0 1 0 0 .1', art: 6, sound: 'wind', play: (a) => void import('./g/quest').then((m) => !a.gone && m.quest(a)) },
   { key: 'rooms', title: msg('Escape the lions’ den'), under: msg('Three rooms to get out of, all around you'), how: '', straight: true, icon: 'M6 21V4h12v17 M4 21h16 M14 12v1', art: 52, sound: 'night', play: (a) => void import('./g/rooms').then((m) => !a.gone && m.rooms(a)) },
   { key: 'temple', title: msg('Build the temple'), under: msg('Raise it in 3D from what you read'), how: '', straight: true, icon: 'M3 9l9-5 9 5z M5 9v9 M10 9v9 M14 9v9 M19 9v9 M3 20h18', art: 38, sound: 'birds', play: (a) => void import('./g/temple').then((m) => !a.gone && m.temple(a)) },

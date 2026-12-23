@@ -9,6 +9,8 @@ Started 2026-12-22 ("these games should be fun, and fully immersive and active")
 | Hebrew, Greek, Aramaic | D8 build a verse `build`, D10 letter pictures `letters`, D13 first verse `course`, D15 damaged scroll `torn`, D20 say it like Jesus `jesus`, D14 scribe's desk `scribe` |
 | Big | H1 Bible quest `quest`, H8 three 3D escape rooms `rooms` (lions' den, Philippi jail, the fish) |
 
+David's sling (`sling`, added 2026-12-22 after the owner called many of the games bad) is the sample of what the weak ones should become: a real action game in 3D, not a timed quiz. It is on the website, and in the app with the next release. The owner was asked whether to replace the quiz-like games with fewer such games, improve all of them, or rework only the ones they name.
+
 ## Written once, shown twice
 - The games are plain TypeScript in `web/src/games/`. `hub.ts` is the hall, `kit.ts` the stage, sparks, timers and scoring, `g/` the games, `three.ts` what the 3D ones share, `host.ts` what a game may ask of whatever shows it.
 - Website: `web/src/lib/Games.svelte` mounts them.

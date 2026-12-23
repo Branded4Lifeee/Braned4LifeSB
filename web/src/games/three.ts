@@ -12,7 +12,7 @@ export interface Stage3 {
   /** Where a thing is on the screen. */
   spot(o: THREE.Object3D): { x: number; y: number };
 }
-export function stage3(a: Arena, fog: number, thick: number): Stage3 | null {
+export function stage3(a: Arena, fog: number, thick: number, shadows = false): Stage3 | null {
   const canvas = h('canvas', { class: 'sheet' });
   let renderer: THREE.WebGLRenderer;
   try {
@@ -21,6 +21,8 @@ export function stage3(a: Arena, fog: number, thick: number): Stage3 | null {
     return null;
   }
   renderer.toneMapping = THREE.ACESFilmicToneMapping;
+  renderer.shadowMap.enabled = shadows;
+  renderer.shadowMap.type = THREE.PCFShadowMap;
   renderer.setPixelRatio(Math.min(1.75, devicePixelRatio || 1));
   a.body.prepend(canvas);
   const scene = new THREE.Scene();

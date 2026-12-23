@@ -16,7 +16,7 @@ describe('the games', () => {
   });
   it('each game has its own key', () => {
     expect(new Set(GAME_LIST.map((g) => g.key)).size).toBe(GAME_LIST.length);
-    expect(GAME_LIST.length).toBe(23);
+    expect(GAME_LIST.length).toBe(24);
   });
   it('every book of the quest has verses and questions', () => {
     expect(bank.books.length).toBe(66);
