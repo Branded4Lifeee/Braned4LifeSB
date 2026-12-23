@@ -24,4 +24,6 @@ runs:
     # Many jobs asking for the model at once are turned away.
     - if: steps.model.outputs.cache-hit == 'true'
       shell: bash
-      run: echo "HF_HUB_OFFLINE=1" >> "$GITHUB_ENV"
+      run: |
+        echo "HF_HUB_OFFLINE=1" >> "$GITHUB_ENV"
+        echo "CAST_MODEL=$(ls -d ~/.cache/huggingface/hub/models--Qwen--Qwen3-TTS-12Hz-1.7B-Base/snapshots/* | head -1)" >> "$GITHUB_ENV"
