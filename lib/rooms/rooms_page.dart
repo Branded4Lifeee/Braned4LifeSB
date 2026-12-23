@@ -19,7 +19,6 @@ import '../data/bible_repository.dart';
 import '../device/device.dart';
 import '../i18n/i18n.dart';
 import '../moments/stage.dart';
-import '../page/look.dart';
 import '../prayer/prayer_journal_screen.dart';
 import '../settings.dart';
 import '../stories/story_data.dart';
