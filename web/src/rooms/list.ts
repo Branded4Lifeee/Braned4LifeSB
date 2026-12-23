@@ -1,0 +1,93 @@
+// Every room, for Explore, the jump menu and Rooms.svelte. The app shows the
+// same list (lib/rooms/rooms.dart; test/rooms_test.dart checks they match).
+import { msg } from '../lib/i18n/msg';
+
+export type Wing = 'world' | 'life' | 'home';
+export interface RoomPage {
+  wing: Wing;
+  key: string;
+  title: string;
+  under: string;
+  /** Other words for it in the jump menu, in English. */
+  also: string;
+  /** A line icon, 24 by 24. */
+  icon: string;
+}
+const at = (wing: Wing) => (key: string, title: string, under: string, also: string, icon: string): RoomPage => ({ wing, key, title, under, also, icon });
+const world = at('world');
+const life = at('life');
+const home = at('home');
+
+export const ROOM_PAGES: RoomPage[] = [
+  world('stand', msg('Stand here'), msg('Choose a place and see all that happened there'), 'place history events jerusalem map', 'M12 21c5-5 7-8 7-11a7 7 0 1 0-14 0c0 3 2 6 7 11z M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z'),
+  world('kings', msg('Kings scoreboard'), msg('Every king, his years and his verdict'), 'kings of israel judah reign list', 'M4 18V8l4 4 4-7 4 7 4-4v10z'),
+  world('ark', msg('Follow the ark'), msg('From Sinai to the temple, stop by stop'), 'ark of the covenant journey', 'M4 11h16v7H4z M3 11h18 M8 11V7h8v4 M2 15h20'),
+  world('found', msg('Found in the ground'), msg('Discoveries that touch the Bible'), 'archaeology digs evidence proof stones', 'M4 20h16 M6 20c0-6 3-9 6-9s6 3 6 9 M12 11V4 M9 6h6'),
+  world('meanwhile', msg('Meanwhile, elsewhere'), msg('What the rest of the world was doing'), 'world history china rome greece', 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M3 12h18 M12 3c3 3 3 15 0 18 M12 3c-3 3-3 15 0 18'),
+  world('week', msg('Holy Week, hour by hour'), msg('Live, as it happens in the week before Easter'), 'easter passion good friday palm sunday timeline live', 'M12 3v18 M7 8h10'),
+  world('road', msg('The road of a letter'), msg('Romans, from Corinth to Rome'), 'phoebe paul epistle travel', 'M3 6h18v12H3z M3 7l9 7 9-7'),
+  world('temples', msg('The temple through time'), msg('Four floor plans, one on top of the other'), 'tabernacle solomon herod floor plan', 'M4 20V9l8-5 8 5v11 M4 20h16 M10 20v-7h4v7'),
+  world('kitchen', msg('Bible kitchen'), msg('Cook what they ate'), 'recipes food bread lentil stew cooking', 'M5 10h14v4a6 6 0 0 1-6 6h-2a6 6 0 0 1-6-6z M9 7c0-2 2-2 2-4 M13 7c0-2 2-2 2-4'),
+  world('seasons', msg('Weather and seasons'), msg('Rain, harvest and feasts, month by month'), 'weather farming calendar harvest months', 'M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z M12 2v3 M12 19v3 M2 12h3 M19 12h3'),
+  world('day', msg('A day in the life'), msg('Be a shepherd, a priest, a fisherman or a soldier'), 'daily life first century role', 'M12 4a3 3 0 1 0 0 6 3 3 0 0 0 0-6z M6 21c0-5 2-8 6-8s6 3 6 8 M19 4v17'),
+  world('walk', msg('Walk it for real'), msg('Your steps take you along a Bible road'), 'steps pedometer exercise exodus paul', 'M8 4a2 2 0 1 0 0 4 2 2 0 0 0 0-4z M8 9l4 3 M8 9v5l-3 6 M8 14l4 2v4 M17 5v15'),
+  world('sky', msg('The night sky'), msg('The stars the Bible names, in your sky tonight'), 'stars orion pleiades astronomy constellations', 'M12 4l2 5 5 .5-4 3.5 1.5 5-4.5-3-4.5 3 1.5-5-4-3.5 5-.5z M20 4h.1 M4 18h.1'),
+  world('tide', msg('The tide of empires'), msg('Borders rising and falling across two thousand years'), 'empires assyria babylon persia rome borders map', 'M3 9c3-3 6 3 9 0s6 3 9 0 M3 15c3-3 6 3 9 0s6 3 9 0'),
+  world('battles', msg('Battle maps'), msg('Watch the armies move'), 'war jericho gideon tactics army', 'M5 4l14 14 M19 4L5 18 M4 15l5 5 M20 15l-5 5'),
+  world('knew', msg('Who knew whom'), msg('A web of people, one tap at a time'), 'people relationships family connections', 'M6 6a2 2 0 1 0 .1 0 M18 7a2 2 0 1 0 .1 0 M12 16a2 2 0 1 0 .1 0 M8 8l8 1 M7 10l4 6 M17 11l-4 5'),
+  world('prophecy', msg('Prophecy lines'), msg('The promise, and where it lands'), 'messiah fulfilled prophecies old testament new', 'M3 18c0-16 18-16 18 0 M7 18c0-9 10-9 10 0 M3 18h.1 M21 18h.1'),
+  world('silent', msg('The 400 silent years'), msg('What happened between Malachi and Matthew'), 'intertestamental maccabees josephus hanukkah greek', 'M4 4h7v16H4z M13 4h7v16h-7z M11 12h2'),
+  world('vault', msg('The vault of lost books'), msg('Each book as an artifact'), 'apocrypha gnostic enoch manuscripts found', 'M4 4h16v16H4z M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8z M12 12l2-2'),
+  world('descent', msg('Enoch, a guided descent'), msg('Down through the book that Jude quotes'), 'enoch watchers jude giants', 'M12 3v14 M7 12l5 5 5-5 M5 21h14'),
+  life('first', msg('New believer, 30 days'), msg('Where to begin, one small step a day'), 'new christian start beginner baptism', 'M12 21v-9 M12 12c0-4-3-6-7-6 0 4 3 6 7 6z M12 9c0-3 3-5 6-5 0 3-2 5-6 5z'),
+  life('letters', msg('Letters to God'), msg('Write it, seal it, choose when it opens'), 'write journal future prayer seal', 'M3 6h18v12H3z M3 7l9 7 9-7 M12 14v.1'),
+  life('answered', msg('Answered prayer sky'), msg('A star for every prayer that was answered'), 'answered prayers stars year gratitude', 'M12 4l2 5 5 .5-4 3.5 1.5 5-4.5-3-4.5 3 1.5-5-4-3.5 5-.5z'),
+  life('swap', msg('Habit swap'), msg('A verse first, when you reach for that app'), 'phone addiction scrolling social media habit screen time', 'M5 8h12l-3-3 M19 16H7l3 3'),
+  life('freedom', msg('Freedom path'), msg('Day by day, and grace when you fall'), 'addiction recovery porn alcohol relapse sober private', 'M6 11V8a4 4 0 0 1 8 0 M5 11h12v9H5z M11 15v2'),
+  life('grief', msg('A year of grief'), msg('Gentle readings that know the hard dates'), 'death loss mourning funeral bereavement', 'M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5 4 4 0 0 1 7 2.5c0 5.5-7 10-7 10z'),
+  life('fast', msg('Fasting guide'), msg('A plan, prayer times and when not to'), 'fasting food daniel fast hunger', 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16z M12 8v4l3 2'),
+  life('marriage', msg('Marriage nights'), msg('One passage, one question, one prayer'), 'couple husband wife spouse date', 'M9 8a5 5 0 1 0 0 10 5 5 0 0 0 0-10z M15 6a5 5 0 1 0 0 10 5 5 0 0 0 0-10z'),
+  life('money', msg('Money and work'), msg('Fourteen days of plain wisdom'), 'budget debt job finances giving', 'M4 7h16v11H4z M4 11h16 M8 15h3'),
+  life('sabbath', msg('Sabbath switch'), msg('The app goes quiet for a day'), 'rest quiet screen time sunday', 'M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z'),
+  life('walkpray', msg('Prayer walk'), msg('What to pray for as you pass each place'), 'walk neighborhood street outside', 'M12 21c5-5 7-8 7-11a7 7 0 1 0-14 0c0 3 2 6 7 11z M12 7v6 M9.5 9.5h5'),
+  life('hand', msg('Handwriting mode'), msg('Copy Scripture by hand, into a book of your own'), 'write handwriting stylus copy scribe pen', 'M4 20l4-1L19 8l-3-3L5 16z M13 20h7'),
+  home('altar', msg('Family altar'), msg('Ten minutes together, with a part for every age'), 'family devotions worship kids nightly', 'M12 3c2 2 2 4 0 5-2-1-2-3 0-5z M10 8h4v8h-4z M5 20h14 M7 16h10'),
+  home('school', msg('Sunday school in a box'), msg('A lesson, craft and game from any story'), 'children teacher class lesson craft', 'M4 8h16v12H4z M4 8l3-4h10l3 4 M9 12h6'),
+  home('youth', msg('Youth night kit'), msg('A whole evening, ready to go'), 'youth group teenagers icebreaker games', 'M4 20l5-13 6 6z M15 5h.1 M18 9h.1 M13 3l1 3 M20 6l-3 1'),
+  home('draw', msg('Draw the story'), msg('A child draws the scenes and gets a book'), 'kids drawing picture book art', 'M4 20l4-1L19 8l-3-3L5 16z M4 4h6'),
+  home('voice', msg('My voice Bible'), msg('Record chapters for the people you love'), 'record audio reading voice family', 'M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z M6 11a6 6 0 0 0 12 0 M12 17v4'),
+  home('tonight', msg('Grandma reads tonight'), msg('A relative records a story, wherever they live'), 'grandparents bedtime record story kids family', 'M6 5h12v14H6z M9 9h6 M9 12h6 M4 21h16'),
+  home('street', msg('Street mode'), msg('The good news in a few swipes, in their language'), 'evangelism gospel share witness languages', 'M5 21L9 3 M19 21L15 3 M12 5v2 M12 11v2 M12 17v2'),
+  home('kit', msg('Creator kit'), msg('Studies and series with your own name on them'), 'sermon series template brand slides church', 'M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M13 16.5h7 M16.5 13v7'),
+  home('card', msg('Verse card for any site'), msg('A daily verse for a church or a blog'), 'embed widget website html code', 'M8 7l-5 5 5 5 M16 7l5 5-5 5 M13 5l-2 14'),
+  home('doors', msg('Christmas and Easter doors'), msg('A scene behind each door, one a day'), 'advent calendar christmas easter lent holiday', 'M5 21V6a7 4 0 0 1 14 0v15z M12 3v18 M9.5 12v2 M14.5 12v2'),
+];
+/** The three wings, as Explore names them. */
+export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }> = {
+  world: {
+    title: msg('Time and place'),
+    groups: [
+      [msg('On the map'), ['stand', 'week', 'ark', 'road', 'kings', 'temples', 'found', 'meanwhile']],
+      [msg('Their daily life'), ['day', 'kitchen', 'seasons', 'sky', 'walk']],
+      [msg('The big picture'), ['tide', 'battles', 'knew', 'prophecy', 'silent']],
+      [msg('Lost books'), ['vault', 'descent']],
+    ],
+  },
+  life: {
+    title: msg('Guided paths'),
+    groups: [
+      [msg('Day by day'), ['first', 'freedom', 'grief', 'money', 'marriage']],
+      [msg('Prayer'), ['letters', 'answered', 'walkpray', 'fast']],
+      [msg('Slow down'), ['swap', 'sabbath', 'hand']],
+    ],
+  },
+  home: {
+    title: msg('Family and sharing'),
+    groups: [
+      [msg('For the season'), ['doors']],
+      [msg('At home'), ['altar', 'tonight', 'voice', 'draw']],
+      [msg('For a group'), ['school', 'youth', 'kit']],
+      [msg('To share'), ['street', 'card']],
+    ],
+  },
+};
