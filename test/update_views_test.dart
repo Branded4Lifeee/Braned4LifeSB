@@ -180,7 +180,11 @@ void main() {
       scrollable: page,
     );
     await tester.tap(find.text("What's new"));
-    await tester.runAsync(() => Future<void>.delayed(Duration.zero));
+    await tester.pump();
+    // A changelog over 50 KB is read on another isolate, which takes a moment.
+    await tester.runAsync(
+      () => Future<void>.delayed(const Duration(milliseconds: 500)),
+    );
     await tester.pumpAndSettle();
     expect(find.textContaining('Version $appVersion'), findsWidgets);
     expect(find.textContaining('on this phone'), findsOneWidget);
