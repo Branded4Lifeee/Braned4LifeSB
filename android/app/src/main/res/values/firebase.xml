@@ -10,4 +10,7 @@
     <string name="google_storage_bucket" translatable="false">branded4life-d72b9.firebasestorage.app</string>
     <string name="project_id" translatable="false">branded4life-d72b9</string>
     <string name="push_name">Messages and groups</string>
+    <string name="push_calls">Calls</string>
+    <string name="push_answer">Answer</string>
+    <string name="push_decline">Decline</string>
 </resources>

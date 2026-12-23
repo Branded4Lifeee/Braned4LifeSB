@@ -110,6 +110,8 @@ jobs:
           KOFI_TOKEN: ${{ secrets.KOFI_TOKEN }}
           KOFI_PAGE: ${{ secrets.KOFI_PAGE }}
           FIREBASE_SERVICE_ACCOUNT: ${{ secrets.FIREBASE_SERVICE_ACCOUNT }}
+          CALLS_TURN_KEY_ID: ${{ secrets.CALLS_TURN_KEY_ID }}
+          CALLS_TURN_TOKEN: ${{ secrets.CALLS_TURN_TOKEN }}
         run: |
           if [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
             echo "::notice::Cloudflare secrets are not set yet, so nothing was published. See notes/WEB_NOTES.md."
@@ -177,7 +179,7 @@ jobs:
           # Worker secrets, each optional: the key for sending email sign-in
           # codes (resend.com) and the Google and Facebook sign-in apps. Without one, that
           # way of signing in says it is not ready; everything else works.
-          node -e 'const k=["EMAIL_API_KEY","GOOGLE_CLIENT_ID","GOOGLE_CLIENT_SECRET","FACEBOOK_APP_ID","FACEBOOK_APP_SECRET","SIEGE_API_URL","SIEGE_API_KEY","SIEGE_API_HEADERS","SIEGE_MODEL_SERMON","SIEGE_PRICE_SERMON","SIEGE_MONTHLY_CENTS","SIEGE_MODEL_SERMON_RICH","SIEGE_PRICE_SERMON_RICH","KOFI_TOKEN","KOFI_PAGE","FIREBASE_SERVICE_ACCOUNT"];const o={};for(const n of k)if(process.env[n])o[n]=process.env[n];else console.log(`::notice::The secret ${n} is not set, so what needs it is off. See notes/WEB_NOTES.md.`);if(Object.keys(o).length)require("fs").writeFileSync(process.env.RUNNER_TEMP+"/secrets.json",JSON.stringify(o))'
+          node -e 'const k=["EMAIL_API_KEY","GOOGLE_CLIENT_ID","GOOGLE_CLIENT_SECRET","FACEBOOK_APP_ID","FACEBOOK_APP_SECRET","SIEGE_API_URL","SIEGE_API_KEY","SIEGE_API_HEADERS","SIEGE_MODEL_SERMON","SIEGE_PRICE_SERMON","SIEGE_MONTHLY_CENTS","SIEGE_MODEL_SERMON_RICH","SIEGE_PRICE_SERMON_RICH","KOFI_TOKEN","KOFI_PAGE","FIREBASE_SERVICE_ACCOUNT","CALLS_TURN_KEY_ID","CALLS_TURN_TOKEN"];const o={};for(const n of k)if(process.env[n])o[n]=process.env[n];else console.log(`::notice::The secret ${n} is not set, so what needs it is off. See notes/WEB_NOTES.md.`);if(Object.keys(o).length)require("fs").writeFileSync(process.env.RUNNER_TEMP+"/secrets.json",JSON.stringify(o))'
           if [ -f "$RUNNER_TEMP/secrets.json" ]; then vars+=(--secrets-file "$RUNNER_TEMP/secrets.json"); fi
           if [ "$BRANCH" = "main" ] || ! npx wrangler deployments list >/dev/null 2>&1; then
             # main, or the very first publish (a preview needs the site to exist).

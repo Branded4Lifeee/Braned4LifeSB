@@ -12,6 +12,7 @@ import 'dart:io';
 import 'package:flutter/material.dart';
 import 'package:flutter_webrtc/flutter_webrtc.dart';
 
+import '../device/device.dart';
 import '../i18n/i18n.dart';
 import 'messages_api.dart';
 import 'messages_screen.dart';
@@ -43,6 +44,10 @@ class _Remote {
   final int colour;
   final RTCPeerConnection pc;
   bool polite;
+
+  /// The one already in the call answers first, and only then offers.
+  late bool ready = !polite;
+  final waiting = <RTCIceCandidate>[];
   bool making = false;
   bool ignore = false;
   bool video = false;
@@ -94,6 +99,14 @@ class _CallScreenState extends State<CallScreen> {
 
   Future<void> _begin() async {
     await self.initialize();
+    if (Platform.isAndroid &&
+        !await const Device().allowCall(video: widget.video)) {
+      return _end(
+        t(
+          'The microphone is not allowed. Allow it in the phone’s settings and try again.',
+        ),
+      );
+    }
     try {
       local = await navigator.mediaDevices.getUserMedia({
         'audio': {'echoCancellation': true, 'noiseSuppression': true},
@@ -148,8 +161,10 @@ class _CallScreenState extends State<CallScreen> {
       await ws?.close();
       return;
     }
+    // One message at a time, in the order they came.
+    var queue = Future<void>.value();
     ws!.listen(
-      (data) => _message(data),
+      (data) => queue = queue.then((_) => _message(data)).catchError((_) {}),
       onDone: () {
         if (ws?.closeCode == 4009) problem = t('This call is full.');
         _hangUp();
@@ -181,9 +196,6 @@ class _CallScreenState extends State<CallScreen> {
           ..video = peer['video'] == true
           ..muted = peer['muted'] == true;
     await r.renderer.initialize();
-    for (final track in local?.getTracks() ?? <MediaStreamTrack>[]) {
-      await pc.addTrack(track, local!);
-    }
     pc.onTrack = (e) {
       if (e.streams.isEmpty) return;
       r.stream = e.streams.first;
@@ -205,16 +217,33 @@ class _CallScreenState extends State<CallScreen> {
         began ??= DateTime.now();
         if (mounted) setState(() => phase = _Phase.on);
       }
-      if (s == RTCPeerConnectionState.RTCPeerConnectionStateFailed) {
+      if (s == RTCPeerConnectionState.RTCPeerConnectionStateFailed &&
+          !r.polite) {
         pc.restartIce();
       }
     };
     remotes.add(r);
+    // The one who arrives offers first.
+    if (!polite) {
+      await _addTracks(r);
+      await _offer(r);
+    }
     if (mounted) setState(() {});
     return r;
   }
 
+  Future<void> _addTracks(_Remote r) async {
+    for (final track in local?.getTracks() ?? <MediaStreamTrack>[]) {
+      await r.pc.addTrack(track, local!);
+    }
+  }
+
   Future<void> _offer(_Remote r) async {
+    if (!r.ready || r.making) return;
+    final state = r.pc.signalingState;
+    if (state != null && state != RTCSignalingState.RTCSignalingStateStable) {
+      return;
+    }
     try {
       r.making = true;
       final offer = await r.pc.createOffer();
@@ -246,12 +275,27 @@ class _CallScreenState extends State<CallScreen> {
         r.ignore = !r.polite && clash;
         if (r.ignore) return;
         if (clash) {
-          await pc.setLocalDescription(RTCSessionDescription(null, 'rollback'));
+          try {
+            await pc.setLocalDescription(
+              RTCSessionDescription(null, 'rollback'),
+            );
+          } on Object {
+            // Not every version can step back; the offer is tried anyway.
+          }
         }
         await pc.setRemoteDescription(
           RTCSessionDescription(d['sdp'] as String?, type),
         );
+        for (final c in [...r.waiting]) {
+          try {
+            await pc.addCandidate(c);
+          } on Object {
+            // A stale candidate.
+          }
+        }
+        r.waiting.clear();
         if (type == 'offer') {
+          if (!r.ready) await _addTracks(r);
           final answer = await pc.createAnswer();
           await pc.setLocalDescription(answer);
           _send({
@@ -259,18 +303,23 @@ class _CallScreenState extends State<CallScreen> {
             'to': from,
             'data': {'description': answer.toMap()},
           });
+          r.ready = true;
         }
       } else if (data['candidate'] case final Map c) {
-        try {
-          await pc.addCandidate(
-            RTCIceCandidate(
-              c['candidate'] as String?,
-              c['sdpMid'] as String?,
-              c['sdpMLineIndex'] as int?,
-            ),
-          );
-        } on Object {
-          if (!r.ignore) rethrow;
+        final candidate = RTCIceCandidate(
+          c['candidate'] as String?,
+          c['sdpMid'] as String?,
+          c['sdpMLineIndex'] as int?,
+        );
+        // Kept until the other side's description is in.
+        if (await pc.getRemoteDescription() == null) {
+          r.waiting.add(candidate);
+        } else {
+          try {
+            await pc.addCandidate(candidate);
+          } on Object {
+            // A stale candidate.
+          }
         }
       }
     } on Object {

@@ -52,6 +52,16 @@ class Device {
   Future<bool> allowNotifications() async =>
       await channel.invokeMethod<bool>('allowNotifications') ?? false;
 
+  /// Asks for the microphone (and the camera for [video]) before a call.
+  /// False if the microphone is not allowed.
+  Future<bool> allowCall({required bool video}) async {
+    try {
+      return await channel.invokeMethod<bool>('allowCall', video) ?? false;
+    } on Object {
+      return true;
+    }
+  }
+
   Future<void> openNotificationSettings() =>
       channel.invokeMethod<void>('notificationSettings');
 

@@ -73,6 +73,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
                 result,
             )
             "allowNotifications" -> allowNotifications(result)
+            "allowCall" -> allowCall(call.arguments == true, result)
             "notificationSettings" -> {
                 openNotificationSettings()
                 result.success(null)
@@ -287,8 +288,38 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
         }
     }
 
+    /**
+     * Asks for what a call needs: the microphone, the camera for video, and on
+     * Android 12 and later the Bluetooth headset (calls crash without it when
+     * one is paired). True when the microphone may be used.
+     */
+    private fun allowCall(video: Boolean, result: MethodChannel.Result) {
+        val want = mutableListOf(Manifest.permission.RECORD_AUDIO)
+        if (video) want += Manifest.permission.CAMERA
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) want += Manifest.permission.BLUETOOTH_CONNECT
+        val missing = want.filter { activity.checkSelfPermission(it) != PackageManager.PERMISSION_GRANTED }
+        if (missing.isEmpty()) {
+            result.success(true)
+            return
+        }
+        if (waiting != null || callWaiting != null) {
+            result.error("busy", "Another request is open", null)
+            return
+        }
+        callWaiting = result
+        activity.requestPermissions(missing.toTypedArray(), CALL)
+    }
+
+    private var callWaiting: MethodChannel.Result? = null
+
     /** Returns false if the answer is someone else's. */
     fun onPermission(code: Int, grants: IntArray): Boolean {
+        if (code == CALL) {
+            val result = callWaiting ?: return true
+            callWaiting = null
+            result.success(activity.checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED)
+            return true
+        }
         if (code != NOTIFY) return false
         val result = waiting ?: return true
         waiting = null
@@ -315,6 +346,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
         const val PHOTO = 4103
         const val LARGEST_PHOTO = 30 * 1024 * 1024
         const val NOTIFY = 4103
+        const val CALL = 4104
         const val LARGEST = 5 * 1024 * 1024
     }
 }

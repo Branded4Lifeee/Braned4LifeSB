@@ -11,7 +11,7 @@
   let { convo, title, video: wantVideo, done }: { convo: string; title: string; video: boolean; done: () => void } = $props();
 
   type Peer = { peer: string; user: string; name: string; colour: number; video: boolean; muted: boolean };
-  type Remote = Peer & { pc: RTCPeerConnection; stream: MediaStream; polite: boolean; making: boolean; ignore: boolean };
+  type Remote = Peer & { pc: RTCPeerConnection; stream: MediaStream; polite: boolean; making: boolean; ignore: boolean; ready: boolean; waiting: RTCIceCandidateInit[] };
 
   let remotes: Remote[] = $state([]);
   let local: MediaStream | null = $state(null);
@@ -35,16 +35,20 @@
     if (ws?.readyState === WebSocket.OPEN) ws.send(JSON.stringify(data));
   }
 
-  function connect(p: Peer): Remote {
+  // The one who arrives offers first; the one already there answers, and only
+  // adds its sound and picture once the offer has come, so the two never offer
+  // at once.
+  function connect(p: Peer, polite: boolean): Remote {
     const pc = new RTCPeerConnection({ iceServers: ice });
-    const r: Remote = $state({ ...p, pc, stream: new MediaStream(), polite: me > p.peer, making: false, ignore: false });
-    for (const track of local?.getTracks() ?? []) pc.addTrack(track, local!);
+    const r: Remote = $state({ ...p, pc, stream: new MediaStream(), polite, making: false, ignore: false, ready: !polite, waiting: [] });
+    if (!polite) for (const track of local?.getTracks() ?? []) pc.addTrack(track, local!);
     pc.ontrack = (e) => {
       if (!r.stream.getTracks().includes(e.track)) r.stream.addTrack(e.track);
       r.stream = new MediaStream(r.stream.getTracks());
     };
     pc.onicecandidate = (e) => e.candidate && sendWs({ type: 'signal', to: p.peer, data: { candidate: e.candidate } });
     pc.onnegotiationneeded = async () => {
+      if (!r.ready) return;
       try {
         r.making = true;
         await pc.setLocalDescription();
@@ -60,7 +64,7 @@
         phase = 'on';
         began = Date.now();
       }
-      if (pc.connectionState === 'failed') pc.restartIce();
+      if (pc.connectionState === 'failed' && !r.polite) pc.restartIce();
     };
     remotes = [...remotes, r];
     return remotes.at(-1)!;
@@ -77,16 +81,19 @@
         r.ignore = !r.polite && clash;
         if (r.ignore) return;
         await pc.setRemoteDescription(data.description);
+        for (const c of r.waiting.splice(0)) await pc.addIceCandidate(c).catch(() => {});
         if (data.description.type === 'offer') {
+          if (!r.ready) {
+            for (const track of local?.getTracks() ?? []) pc.addTrack(track, local!);
+          }
           await pc.setLocalDescription();
           sendWs({ type: 'signal', to: from, data: { description: pc.localDescription } });
+          r.ready = true;
         }
       } else if (data.candidate) {
-        try {
-          await pc.addIceCandidate(data.candidate);
-        } catch (e) {
-          if (!r.ignore) throw e;
-        }
+        // Kept until the other side's description is in.
+        if (!pc.remoteDescription) r.waiting.push(data.candidate);
+        else await pc.addIceCandidate(data.candidate).catch(() => {});
       }
     } catch {
       /* A bad message from one peer should not end the call. */
@@ -130,7 +137,12 @@
     }
     if (left) return stopLocal();
     ws = new WebSocket(callSocketUrl(convo, camera));
+    // One message at a time, in the order they came.
+    let queue = Promise.resolve();
     ws.onmessage = (e) => {
+      queue = queue.then(() => handle(e)).catch(() => {});
+    };
+    const handle = async (e: MessageEvent) => {
       let m: { type: string; you?: string; peers?: Peer[]; peer?: Peer | string; from?: string; data?: never; muted?: boolean; video?: boolean };
       try {
         m = JSON.parse(e.data);
@@ -142,14 +154,10 @@
         phase = m.peers!.length ? 'on' : 'ringing';
         if (m.peers!.length) began = Date.now();
         // The one who arrives makes the offers.
-        for (const p of m.peers!) {
-          const r = connect(p);
-          r.polite = false;
-        }
+        for (const p of m.peers!) connect(p, false);
       } else if (m.type === 'joined') {
-        const r = connect(m.peer as Peer);
-        r.polite = true;
-      } else if (m.type === 'signal') void signal(m.from!, m.data!);
+        connect(m.peer as Peer, true);
+      } else if (m.type === 'signal') await signal(m.from!, m.data!);
       else if (m.type === 'left') drop(m.peer as string);
       else if (m.type === 'state') {
         const r = remotes.find((x) => x.peer === m.from);
