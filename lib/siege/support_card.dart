@@ -180,7 +180,7 @@ class _SupportCardState extends State<SupportCard>
                     if (!widget.compact) ...[
                       Text(
                         t(
-                          'The Bible, the studies and Siege stay free for everyone. Gifts keep the servers running and the work going.',
+                          'The Bible, the studies and Siege stay free for everyone. Gifts keep the work going.',
                         ),
                         style: body,
                       ),

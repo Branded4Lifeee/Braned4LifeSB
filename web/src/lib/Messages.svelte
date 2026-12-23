@@ -651,7 +651,7 @@
 <Sheet bind:open={linkOpen} label={tr('Your message link')}>
   <div class="form">
     <h2>{tr('Your message link')}</h2>
-    <p>{tr('Anyone with this link can send you a private message. No one can find you any other way.')}</p>
+    <p>{tr('Anyone with this link can send you a private message. So can people in your groups. No one else can find you.')}</p>
     {#if myCode}
       <p class="code">{messageLink(myCode)}</p>
       <div class="two">

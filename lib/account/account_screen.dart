@@ -399,7 +399,7 @@ class _AccountScreenState extends State<AccountScreen> {
   List<Widget> _signedOut(ThemeData theme) => [
     Text(
       t(
-        'Keep your notes on every device, and use one name in groups. Everything works without an account.',
+        'Keep your notes on every device, write to friends and join groups. Reading and study need no account.',
       ),
       style: theme.textTheme.bodyLarge,
     ),

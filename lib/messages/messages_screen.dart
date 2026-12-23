@@ -443,7 +443,7 @@ class _MessagesScreenState extends State<MessagesScreen> {
               const SizedBox(height: 8),
               Text(
                 t(
-                  'Anyone with this link can send you a private message. No one can find you any other way.',
+                  'Anyone with this link can send you a private message. So can people in your groups. No one else can find you.',
                 ),
               ),
               const SizedBox(height: 16),

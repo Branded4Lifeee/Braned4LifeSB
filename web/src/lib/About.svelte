@@ -9,7 +9,6 @@
   const PHONE_ONLY = new Set(['PDF files']);
   // Credits for parts only the website has.
   const WEB_ONLY: [string, string][] = [
-    ['Resend', 'Sends the sign-in codes for accounts that use an email address.'],
     ['three.js', 'The 3D temple and escape rooms, by the three.js authors. MIT License.'],
     ['SimpleWebAuthn', 'Passkey sign-in for the optional accounts, by Matthew Miller and contributors. MIT License.'],
   ];
@@ -28,7 +27,7 @@
   {#if page === 'privacy'}
     <article>
       <h1>Privacy</h1>
-      <p class="lead">Branded 4 Life Study Bible works fully without an account, and has no ads and no tracking. An account is optional, signed in with a passkey or an email code, and nothing about you is collected unless you choose to make one. Your notes, highlights, searches and anything you type in the Guide stay on your device, unless you sign in and keep your notes in your account, or turn on sync with a code.</p>
+      <p class="lead">Branded 4 Life Study Bible has no ads and sells nothing about you. Reading, study and your notes need no account. An account is optional and free; you need one for messages, groups of friends and a few other things you do with people. What you type in the Guide and the searches on this site's pages stay on your device. Your notes and highlights stay there too, unless you sign in and keep them in your account, or turn on sync with a code.</p>
 
       <h2>What stays in your browser</h2>
       <ul>
@@ -50,15 +49,15 @@
       </ul>
 
       <h2>If you make an account</h2>
-      <p>An account is optional. Everything on the site works without one. It keeps your notes on every device where you sign in, and lets other readers know you by name in groups.</p>
+      <p>An account is optional. Reading, study and notes work without one. It keeps your notes on every device where you sign in, and lets other readers know you by name in groups.</p>
       <ul>
         <li><strong>What is kept:</strong> the name and colour you choose, when the account was made and last used, the public half of each passkey (the private half never leaves your phone or computer), your email address if you add one, and a list of the devices you are signed in on, named by the kind of browser and device, with when each was last used.</li>
-        <li><strong>What is not:</strong> your searches and what you type in the Guide. No phone number, password, location or contacts are asked for, and an email address only if you choose to sign in with one.</li>
+        <li><strong>What is not:</strong> your searches and what you type in the Guide. No phone number, password or contacts are asked for, and an email address only if you choose to sign in with one.</li>
         <li><strong>Email codes:</strong> if you sign in with an email code, or add an email to your account, the address is kept with the account and used only to send you 6-digit sign-in codes. Never newsletters, and it is not shown to other readers. The emails are sent by an outside email delivery service, which receives the address and the code to deliver them. The server keeps only a scrambled form of each code, for 10 minutes. You can remove the address once the account has another way in, and deleting the account removes it.</li>
         <li id="other-sites"><strong>Signing in with an account from another site:</strong> if you choose one of the Continue with buttons, that site tells this site your id there, your name and your email address (and, for some, whether it has checked the email). The id and email are kept with your account so that site can sign you in next time; the name is only offered as your name here, which you can change. Nothing else is asked for, and nothing is posted or shared there. That site sees that you signed in to Branded 4 Life. To delete what is kept: remove that site under How you sign in on the Account page (once the account has another way in), or delete the account, which removes everything straight away. You can also remove Branded 4 Life from the list of connected apps in your account on that site.</li>
         <li><strong>Notes kept in your account:</strong> when you are signed in, your notes, highlights, bookmarks, folders, reading lists, chapters read, reading plans, study answers, verses you are learning, word cards, sermon notes and prayer journal are saved in your account on this site's server, so every device where you sign in has the same. They are not locked with a code of yours, so the server could read them. Nobody looks at them, they are never shared, sold or used for anything but showing them back to you, and they are stored encrypted. Earlier copies are kept for a while so a mistake can be undone. You can turn this off for any device on the Account page; notes on that device then stay only there.</li>
-        <li><strong>Who sees it:</strong> your name and colour will be shown only to people in the same groups as you. There are no public profiles and no way to search for people.</li>
-        <li><strong>One cookie:</strong> signing in sets a single cookie that keeps you signed in. It is only sent to this site's account service, cannot be read by scripts on the page, and is removed when you sign out. Without an account, no cookie is set.</li>
+        <li><strong>Who sees it:</strong> your name and colour are shown to people in the same groups as you, people you write to or call, and on anything you choose to share. In the running games the board shows a made-up name, never yours. There are no public profiles and no way to search for people.</li>
+        <li><strong>One cookie:</strong> signing in sets a single cookie that keeps you signed in. It is only sent to this site's account service, cannot be read by scripts on the page, and is removed when you sign out. Without signing in, no cookie is set.</li>
         <li><strong>Limits:</strong> to stop misuse, the server counts sign-in tries from each internet address for an hour, keeping only a scrambled form of the address.</li>
         <li><strong>Download and delete:</strong> on the Account page you can download everything the account holds, notes included, or delete the account. Deleting removes it and the notes kept in it from the server straight away; the database's own safety copies are gone within 30 days.</li>
         <li><strong>Unused accounts:</strong> an account not used for 2 years will be deleted. Signed-in devices not used for 180 days are signed out.</li>
@@ -66,13 +65,13 @@
       </ul>
 
       <h2>What the site fetches</h2>
-      <p>The words, notes, maps and pictures all come from this site, as you open them, and are kept by your browser so they open again with no connection. The site loads no fonts, scripts or pictures from other companies, and sets no cookies unless you sign in.</p>
+      <p>The words, notes, maps and pictures all come from this site, as you open them, and are kept by your browser so they open again with no connection. Page visits are counted as totals, with no cookie and nothing that says who you are.</p>
       <p>When it opens, the app asks the site which country you are in, worked out from your internet address, only to know whether the King James Version may be shown there. The answer is kept in your browser and is not recorded.</p>
 
       <h2>Things the site asks other places for</h2>
       <ul>
-        <li><strong>Recorded voices.</strong> When you choose a recorded voice to read aloud, this site's server fetches that chapter's recording from the outside sites that hold the recordings and passes it to you. Those places see this site's server, not you.</li>
-        <li><strong>Christian radio.</strong> The list of stations is fetched by this site's server from a public list of radio stations. When you play a station, your device connects to that station directly, so the station can see your internet address. Radio is not offered in the United Kingdom.</li>
+        <li><strong>Recorded voices.</strong> When you choose a recorded voice to read aloud, this site's server fetches that chapter's recording from the outside sites that hold the recordings and passes it to you. Those places see this site's server, not you. The Android app downloads voices, pictures and its own updates straight from where they are kept, which sees your internet address, as any download does.</li>
+        <li><strong>Christian radio.</strong> The list of stations is fetched by this site's server from a public list of radio stations. When you play a station, your device connects to that station directly, so the station can see your internet address. The Android app asks the station list directly, so the list can see it too. Radio is not offered in the United Kingdom.</li>
         <li><strong>Group reading plans.</strong> A plan you share is saved on this site under a random link, with its title, passages and start date. Each device that ticks a day sends the plan and day with a random code made on that device, so the plan can show how many have read. If you choose to give a first name for a group, it is kept with that plan and shown to anyone with the link beside the days you finished; clear it to take it off. Anyone who has the link can see the plan.</li>
         <li><strong>Reading with a friend.</strong> Your highlights in the chapter you are on, the name you give and where you are reading pass through this site's server to the others in your room, locked on your device with a key made from the room code. The code stays in the link after the # sign, which browsers never send to a server, so the server cannot read what passes through. Nothing is kept once everyone has left.</li>
         <li><strong>Share links.</strong> Something you share by a branded4life.net/s/ link (a study, or an invitation to read together) is saved on this site under a random address, so anyone with the link can open it. Your device keeps a key that lets you change or delete it; only a scrambled form of that key is kept on the server. An invitation to read together holds only the chapter, never the room code.</li>
@@ -80,7 +79,8 @@
 
       <h2>Messages and live together</h2>
       <ul>
-        <li><strong>Messages.</strong> What you write or record in a group or private conversation is stored so its members can see it, until you take it back or delete your account. Reported messages are kept for us to read.</li>
+        <li><strong>Messages.</strong> What you write, record or send in a group or private conversation, photos and videos too, is stored so its members can see it, until you take it back or delete your account. It is private to the conversation but not locked with a code of yours. When a message has a web address in it, this site's server looks at that page once to make its card. Reported messages are kept for us to read.</li>
+        <li><strong>Calls.</strong> Voice and video go straight between the phones or browsers in the call, or through a relay where a network needs one, and are never recorded or kept. To connect, the others' devices may see your internet address. The conversation keeps a note that there was a call and how long it was.</li>
         <li><strong>Notifications.</strong> If you turn them on, we keep the address your browser or phone gives for sending them, linked to your account. The push service of the company that makes your browser passes them on. For browsers, the words are locked so that service cannot read them. For the Android app they go through an outside notification service and never carry the words of a message, only that there is one and who or which group it is from. Turning notifications off removes the address.</li>
         <li><strong>Live rooms.</strong> A room keeps the first names, answers and questions given in it until six hours after it was last used, then clears itself. The leader does not see who asked a question or how anyone voted.</li>
         <li><strong>What you make together.</strong> The serve board, relays, shared Bible notes, stories, church pages and a Bible you hand down are stored until you or a leader remove them, or you delete your account. Anyone with the link can open the ones shared by link.</li>
@@ -99,17 +99,17 @@
       </ul>
 
       <h2>The server</h2>
-      <p>As on any website, the servers that deliver the pages see your internet address when your browser asks for one. The site's own request logs are turned off, and it keeps no record of who visits or what they read.</p>
+      <p>As on any website, the servers that deliver the pages see your internet address when your browser asks for one. The site's own request logs are turned off, and it does not record who reads what.</p>
 
       <h2>The verse box and the browser add-on</h2>
       <p>The verse of the day box that other websites can show is a page from this site in a frame: it sets no cookies and stores nothing. The browser add-on looks for Bible references only inside your own browser. When you point at one, it sends just that reference, such as "John 3:16", to this site to fetch the words, and keeps its on and off switches in your browser. Nothing about you or the page you are reading is sent or kept.</p>
 
       <h2>Anyone using it</h2>
-      <p>There are no ads, and nothing is collected from anyone who has not made an account, so the site can be used by people of any age. Making an account is for people aged 13 and over.</p>
+      <p>There are no ads, and reading needs no name, email or account, so people of any age can read here. Making an account is for people aged 13 and over.</p>
 
       <h2>Questions</h2>
       <p>Write to <a href="mailto:help@branded4life.net">help@branded4life.net</a>.</p>
-      <p class="quiet">Last changed December 23, 2026, to describe messages, notifications and live rooms, and to word outside services by what they do.</p>
+      <p class="quiet">Last changed December 22, 2026, to match what the site and app do today.</p>
     </article>
   {:else if page === 'terms'}
     <article>
@@ -117,7 +117,7 @@
       <p class="lead">Branded 4 Life Study Bible is free, because nobody should have to pay to learn about God. These terms cover the website at branded4life.net and the Android app. By using them you agree to what is below. It is short and plain on purpose.</p>
 
       <h2>Free to use</h2>
-      <p>Everything here is free, with no ads and nothing to buy. You can read, study and keep notes without an account. Please don't try to break the site, overload it, or get into accounts or data that are not yours.</p>
+      <p>The Bible, the studies, the games and Siege are free, with no ads. You can read, study and keep notes without an account. Messages and a few other things need a free account, and Siege has daily limits so there is enough for everyone. Please don't try to break the site, overload it, or get into accounts or data that are not yours.</p>
 
       <h2>Accounts</h2>
       <ul>
@@ -129,8 +129,8 @@
 
       <h2>What you write and share</h2>
       <ul>
-        <li>Your notes, prayers and studies stay yours. Keeping them in your account only lets this site store them and show them back to you.</li>
-        <li>When you share something, such as a study, a reading list or a group reading plan, anyone with the link can open it. Share only what you are happy for others to see, and leave out other people's private details.</li>
+        <li>Your notes, prayers and studies stay yours. Keeping them in your account only lets this site store them and show them back to you, and to the people you choose to share them with.</li>
+        <li>What you send in Messages is seen by that conversation. When you share something by a link, such as a study, a reading list or a group reading plan, anyone with the link can open it. Share only what you are happy for others to see, and leave out other people's private details.</li>
         <li>Don't share anything unlawful, hateful, threatening, sexual, or that you do not have the right to share. Shared things that break this may be removed.</li>
       </ul>
 
@@ -149,7 +149,7 @@
 
       <h2>Questions</h2>
       <p>Write to <a href="mailto:help@branded4life.net">help@branded4life.net</a>.</p>
-      <p class="quiet">Last changed December 15, 2026.</p>
+      <p class="quiet">Last changed December 22, 2026.</p>
     </article>
   {:else}
     <article>

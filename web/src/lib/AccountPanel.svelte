@@ -322,7 +322,7 @@
     <div class="welcome">
       <img src={at('brand/mark.webp')} alt="" width="72" height="72" />
       <p class="headline">{t('Your notes on every device')}</p>
-      <p class="lead">{t('Keep your notes on every device, and use one name in groups. Everything works without an account.')}</p>
+      <p class="lead">{t('Keep your notes on every device, write to friends and join groups. Reading and study need no account.')}</p>
     </div>
     {#if emailStep}
       {@render emailForm(true)}

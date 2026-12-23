@@ -309,7 +309,7 @@
     <p class="quiet">{tr('These notes could not be found.')}</p>
   {:else}
     <h1>{tr('Sermon notes')}</h1>
-    <p class="intro">{tr('Notes for a sermon, a Bible study or a class. Type a verse, such as John 3:16, and it opens out under its paragraph. They stay on this device and go into your backup.')}</p>
+    <p class="intro">{tr('Notes for a sermon, a Bible study or a class. Type a verse, such as John 3:16, and it opens out under its paragraph. They are saved on this device, in your account when you are signed in, and in your backup.')}</p>
     <button class="chips-new" onclick={() => onopen('new')}>＋ {tr('New notes')}</button>
     {#each all as s, i (s.id)}
       <button class="row" style="--i: {i}" onclick={() => onopen(s.id)}><strong>{s.title}</strong><span>{s.date}{s.text ? ` · ${s.text.slice(0, 70).replace(/\s+/g, ' ')}` : ''}</span></button>

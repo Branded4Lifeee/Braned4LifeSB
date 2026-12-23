@@ -14,7 +14,7 @@
     <p class="kicker">{t('Keep the fire lit')}</p>
     <h2 id="support-title">{siege.unlocked ? t('Thank you for your support') : t('Support the Study Bible')}</h2>
     {#if !compact}
-      <p>{t('The Bible, the studies and Siege stay free for everyone. Gifts keep the servers running and the work going.')}</p>
+      <p>{t('The Bible, the studies and Siege stay free for everyone. Gifts keep the work going.')}</p>
     {/if}
     {#if siege.unlocked}
       <p class="quiet">{t('Siege’s fuller answers, Go deeper and sermon plans are on for your account.')}</p>

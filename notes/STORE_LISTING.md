@@ -13,7 +13,7 @@ Free offline study Bible with the books most Bibles leave out. No ads.
 ## Full description
 No one should have to pay to learn about God.
 
-Branded 4 Life Study Bible is a free study Bible. No price, no ads, nothing to unlock, and no account needed. Reading and study work with no internet.
+Branded 4 Life Study Bible is a free study Bible. No price, no ads, and no account needed to read, study and keep notes. Reading and study work with no internet.
 
 READ
 • 232 books, including the Apocrypha, 1 Enoch, Jubilees and many early Christian writings, with a plain note on which Bibles include each
@@ -42,14 +42,14 @@ ALSO
 • Home screen widgets
 • Christian radio (needs the internet; not offered in the United Kingdom)
 
-Your notes stay on your phone. Voices, pictures, radio and updates use the internet when you ask for them.
+Your notes stay on your phone unless you sign in to keep them in a free account. Voices, pictures, radio, messages, live rooms and updates use the internet.
 
 ## Category
 Books and reference
 
 ## Contact and links
 - Website: https://branded4life.net/
-- Privacy: https://branded4life.net/privacy.html
+- Privacy: https://branded4life.net/StudyBible/privacy
 - Problems: https://github.com/Branded4Lifeee/Braned4LifeSB/issues
 
 ## Screenshots to use

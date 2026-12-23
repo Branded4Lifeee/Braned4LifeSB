@@ -149,7 +149,7 @@ These show earlier versions.
 
 - **Seven story books with 50 Bible stories, a picture and a few words at a time**, from creation to the spread of the good news. Open them from the Library
 - Have a story **read to you**, or jump from any page to the verses it tells
-- The pictures download once and then work offline, from **Offline downloads** under Mine
+- The pictures download once and then work offline, from **Offline downloads** under You
 
 </details>
 
@@ -171,7 +171,7 @@ These show earlier versions.
 
 - Highlights, bookmarks and notes in folders, with a backup you can save and restore
 - Share any verse as words or as a picture
-- Four home screen widgets (verse of the day, continue reading, today's reading, a verse to learn), each in four looks: book art, a manuscript page, original-language words or a Doré engraving
+- Five home screen widgets: emergency verses, and the verse of the day, continue reading, today's reading and a verse to learn, those four each in four looks: book art, a manuscript page, original-language words or a Doré engraving
 - **Offline downloads:** one page for the pictures and voices you want on your phone, with what each one takes up
 
 <p align="center">
@@ -203,7 +203,7 @@ Added in versions 1.0 to 1.7. [What's new](CHANGELOG.md) lists every change in e
 - **Siege, the Bible teacher**: ask a question about the Bible and Siege answers with the verses it uses, shown from the app's own Bible. Plan a sermon, keep past conversations, and let it remember what you choose (signed in)
 - **Together**: read with a friend, follow group reading plans with your church or small group, and open studies friends shared
 - **Optional account**: sign in with a passkey, an email code, Google or Facebook, and your notes, highlights, plans, prayers and sermon notes follow you to every phone and the website
-- **Sync between devices**: with or without an account, locked so only your devices can read it
+- **Sync between devices**: without an account, locked with a code so only your devices can read it
 - **Share links**: plans, reading lists, notes and studies shared as branded4life.net links that open in the app or on the website
 - **Prayer journal, sermon notes and Your year**: write prayers and mark them answered, take notes as you listen, put them on a TV in sermon mode, and look back on your year
 - **Study packs**: ready-made courses that add a plan, verses to learn and a theme in one tap
@@ -248,7 +248,7 @@ The rest are old writings that are not in any of these five Bibles. They are her
 
 ## Install
 
-For Android 7.0 or newer. About 85 MB. Not on the Google Play store.
+For Android 7.0 or newer. About 185 MB. Not on the Google Play store.
 
 1. On your phone, tap [**Download Branded 4 Life**](https://github.com/Branded4Lifeee/Braned4LifeSB/releases/latest/download/branded-4-life.apk).
 2. Open the file when it finishes.
@@ -262,19 +262,19 @@ For Android 7.0 or newer. About 85 MB. Not on the Google Play store.
 <details>
 <summary><strong>Is it really free?</strong></summary>
 <br>
-Yes. There is no price, no ads and nothing to unlock. An account is optional: everything works without one.
+Yes. There is no price and no ads. An account is optional and free: reading, study and notes work without one, and messages and a few other things you do with people need one.
 </details>
 
 <details>
 <summary><strong>Does it work without internet?</strong></summary>
 <br>
-Yes. Reading, the study tools, maps, your notes and your phone's own voice all work offline. The story book pictures and the full-size engravings download once, from Offline downloads, and then work offline too. The other voices download a chapter the first time you play it, or a whole book ahead of time. Radio always needs the internet.
+Mostly. Reading, the study tools, maps, your notes and your phone's own voice all work offline. The story book pictures and the full-size engravings download once, from Offline downloads, and then work offline too. The other voices download a chapter the first time you play it, or a whole book ahead of time. Radio, messages, calls, live rooms and Siege's full answers need the internet.
 </details>
 
 <details>
 <summary><strong>What about my privacy?</strong></summary>
 <br>
-There are no ads, you don't need an account, and your notes are never sent to me. The app goes online only to look for a new version, which you can turn off, to fetch a voice or pictures you ask for, to play radio and to open links you tap. The <a href="https://branded4life.net/StudyBible/privacy">privacy page</a> says what each of those can see.
+There are no ads, and reading needs no account. Your notes stay on your phone unless you sign in and keep them in your account, or turn on sync. The app goes online to look for a new version, which you can turn off, and for what you ask it to do: voices, pictures, radio, Siege, messages, calls and live rooms. The <a href="https://branded4life.net/StudyBible/privacy">privacy page</a> says what each of those can see.
 </details>
 
 <details>
@@ -292,7 +292,7 @@ The original languages sit under the Old and New Testament. The other books are 
 <details>
 <summary><strong>Is there an iPhone version?</strong></summary>
 <br>
-No. Branded 4 Life Study Bible is for Android.
+Not as an app. On an iPhone, open [the website](https://branded4life.net/StudyBible/) and add it to your Home Screen.
 </details>
 
 <details>

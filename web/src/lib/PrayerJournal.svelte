@@ -104,7 +104,7 @@
 
 <div class="pg">
   <h1>{tr('Prayer journal')}</h1>
-  <p class="intro">{tr('Write down what you are praying for. Type a verse, such as Philippians 4:6, and it opens out under the prayer. When a prayer is answered, mark the day. Everything stays on this device and goes into your backup.')}</p>
+  <p class="intro">{tr('Write down what you are praying for. Type a verse, such as Philippians 4:6, and it opens out under the prayer. When a prayer is answered, mark the day. It is saved on this device, in your account when you are signed in, and in your backup.')}</p>
   <form onsubmit={add}>
     <label class="lab" for="pj">{tr('A prayer')}</label>
     <textarea id="pj" bind:value={text} rows="3" placeholder={tr('Lord, I ask…')}></textarea>

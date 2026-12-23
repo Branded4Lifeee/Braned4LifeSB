@@ -885,7 +885,7 @@ class TodayScreen extends StatelessWidget {
           const SizedBox(height: 4),
           Text(
             t(
-              'They live only on this phone. Save a backup somewhere else in case it is lost.',
+              'Save a backup somewhere else in case this phone is lost.',
             ),
           ),
           const SizedBox(height: 8),
