@@ -4,6 +4,7 @@ import '../data/bible_repository.dart';
 import '../stories/picture_store.dart';
 import '../voice/voice_store.dart';
 import '../voice/voices.dart';
+import 'extras.dart';
 
 /// One thing being downloaded, or waiting its turn.
 class Download {
@@ -24,11 +25,12 @@ class Download {
 /// Downloads asked for, done one at a time. They carry on while the reader is
 /// elsewhere in the app.
 class Downloads extends ChangeNotifier {
-  Downloads({this.pictures, this.voices});
+  Downloads({this.pictures, this.voices, this.extras});
 
   /// Null where nothing can be downloaded.
   final PictureStore? pictures;
   final VoiceStore? voices;
+  final Extras? extras;
 
   final _jobs = <String, Download>{};
   Future<void> _last = Future.value();
@@ -52,6 +54,8 @@ class Downloads extends ChangeNotifier {
         await work(job);
         if (_jobs[id] == job) _jobs.remove(id);
       } on PictureProblem catch (problem) {
+        job.problem = problem.message;
+      } on ExtraProblem catch (problem) {
         job.problem = problem.message;
       } on VoiceProblem catch (problem) {
         job.problem = problem.message;
@@ -84,6 +88,24 @@ class Downloads extends ChangeNotifier {
       onProgress: (done, total) => _report(job, done, total),
     ),
   );
+
+  static const soundsId = 'sounds';
+
+  static String bibleId(Translation translation) => 'bible:${translation.name}';
+
+  void fetchSounds() =>
+      _fetchExtras(soundsId, [for (final name in Extras.sounds) 'sound/$name']);
+
+  void fetchBible(Translation translation) =>
+      _fetchExtras(bibleId(translation), ['bible/${translation.name}']);
+
+  void _fetchExtras(String id, List<String> names) => _start(id, (job) async {
+    for (final (i, name) in names.indexed) {
+      if (job.stopped) return;
+      await extras!.get(name);
+      _report(job, i + 1, names.length);
+    }
+  });
 
   /// Downloads [books] as read by [voice].
   void fetchVoice(Voice voice, String what, List<Book> books) =>

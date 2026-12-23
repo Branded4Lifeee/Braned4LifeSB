@@ -73,6 +73,8 @@ Downloaded 2026-12-04. `ws/` files are saved Wikisource API responses (revision 
 STEPBible-Data commit `5de0a47f35f0fc13dfe1430d104e5db8a4285f9c`, copied to `tipnr/` in the sources folder: `Proper Nouns/TIPNR - Translators Individualised Proper Names with all References - STEPBible.org CC BY.txt`, sha256 `d595b9163d32a400bb0ef96b27a6de58335a63da840b82531fe9f5e1d16a318c`.
 
 ## translations.db.gz
+kjv.db.gz is the King James out of it, and the `extras-1` release holds the others (tool/build_extras.py).
+
 
 Downloaded 2026-12-05 with the owner's go-ahead. Folder names are those `tool/build_translations.py` reads. eBible lists both as public domain; in the United Kingdom the right to print the King James belongs to the Crown's patentees.
 

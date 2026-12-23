@@ -1501,5 +1501,15 @@
  "Take a photo": "Chụp ảnh",
  "Call back": "Gọi lại",
  "This video cannot be played.": "Không thể phát video này.",
- "Missed voice call": "Cuộc gọi thoại nhỡ"
+ "Missed voice call": "Cuộc gọi thoại nhỡ",
+ "Ones with an arrow download the first time, about 2 MB each. After that they work with no connection.": "Những bản có mũi tên sẽ được tải về lần đầu, mỗi bản khoảng 2 MB. Sau đó dùng được khi không có mạng.",
+ "Other translations, about {size}": "Các bản dịch khác, khoảng {size}",
+ "Sounds and hymns, about {size}": "Âm thanh và thánh ca, khoảng {size}",
+ "In the app": "Có sẵn trong ứng dụng",
+ "{size} on this phone": "{size} trên điện thoại này",
+ "About {size}": "Khoảng {size}",
+ "Sounds and hymns": "Âm thanh và thánh ca",
+ "About 11 MB. Each also downloads by itself the first time it is heard.": "Khoảng 11 MB. Mỗi âm thanh cũng tự tải về lần đầu được nghe.",
+ "Other translations": "Các bản dịch khác",
+ "Sounds": "Âm thanh"
 }

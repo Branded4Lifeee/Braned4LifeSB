@@ -1501,5 +1501,15 @@
  "Take a photo": "Foto aufnehmen",
  "Call back": "Zurückrufen",
  "This video cannot be played.": "Dieses Video kann nicht abgespielt werden.",
- "Missed voice call": "Verpasster Sprachanruf"
+ "Missed voice call": "Verpasster Sprachanruf",
+ "Ones with an arrow download the first time, about 2 MB each. After that they work with no connection.": "Die mit einem Pfeil werden beim ersten Mal heruntergeladen, je etwa 2 MB. Danach funktionieren sie ohne Verbindung.",
+ "Other translations, about {size}": "Andere Übersetzungen, etwa {size}",
+ "Sounds and hymns, about {size}": "Klänge und Lieder, etwa {size}",
+ "In the app": "In der App",
+ "{size} on this phone": "{size} auf diesem Telefon",
+ "About {size}": "Etwa {size}",
+ "Sounds and hymns": "Klänge und Lieder",
+ "About 11 MB. Each also downloads by itself the first time it is heard.": "Etwa 11 MB. Jeder Klang lädt sich auch von selbst, wenn er zum ersten Mal zu hören ist.",
+ "Other translations": "Andere Übersetzungen",
+ "Sounds": "Klänge"
 }

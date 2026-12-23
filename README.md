@@ -268,7 +268,7 @@ Yes. There is no price and no ads. An account is optional and free: reading, stu
 <details>
 <summary><strong>Does it work without internet?</strong></summary>
 <br>
-Mostly. Reading, the study tools, maps, your notes and your phone's own voice all work offline. The story book pictures and the full-size engravings download once, from Offline downloads, and then work offline too. The other voices download a chapter the first time you play it, or a whole book ahead of time. Radio, messages, calls, live rooms and Siege's full answers need the internet.
+Mostly. Reading, the study tools, maps, your notes and your phone's own voice all work offline. The story book pictures and the full-size engravings download once, from Offline downloads, and then work offline too. So do the longer sounds and hymns, and the translations other than the Berean and the King James. The other voices download a chapter the first time you play it, or a whole book ahead of time. Radio, messages, calls, live rooms and Siege's full answers need the internet.
 </details>
 
 <details>

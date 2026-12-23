@@ -174,6 +174,7 @@ class ExploreScreen extends StatelessWidget {
         settings: settings,
         userData: userData,
         account: account,
+        extras: repository.extras,
       );
     }
     if (momentRooms[room.key] case final groups?) {

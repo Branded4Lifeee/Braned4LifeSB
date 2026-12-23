@@ -30,7 +30,7 @@ jobs:
           EVERYTHING: ${{ inputs.everything }}
         run: |
           gh release list --repo "$GITHUB_REPOSITORY" --limit 500 --json tagName -q '.[].tagName' | while read -r tag; do
-            if [ "$EVERYTHING" != true ] && { [[ "$tag" == pictures-* ]] || [[ "$tag" == audio-* ]]; }; then
+            if [ "$EVERYTHING" != true ] && { [[ "$tag" == pictures-* ]] || [[ "$tag" == extras-* ]] || [[ "$tag" == audio-* ]]; }; then
               echo "Kept $tag"
               continue
             fi

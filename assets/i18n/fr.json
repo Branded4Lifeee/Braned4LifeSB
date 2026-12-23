@@ -1501,5 +1501,15 @@
  "Take a photo": "Prendre une photo",
  "Call back": "Rappeler",
  "This video cannot be played.": "Cette vidéo ne peut pas être lue.",
- "Missed voice call": "Appel vocal manqué"
+ "Missed voice call": "Appel vocal manqué",
+ "Ones with an arrow download the first time, about 2 MB each. After that they work with no connection.": "Celles avec une flèche se téléchargent la première fois, environ 2 Mo chacune. Ensuite, elles fonctionnent sans connexion.",
+ "Other translations, about {size}": "Autres traductions, environ {size}",
+ "Sounds and hymns, about {size}": "Sons et cantiques, environ {size}",
+ "In the app": "Dans l’application",
+ "{size} on this phone": "{size} sur ce téléphone",
+ "About {size}": "Environ {size}",
+ "Sounds and hymns": "Sons et cantiques",
+ "About 11 MB. Each also downloads by itself the first time it is heard.": "Environ 11 Mo. Chacun se télécharge aussi tout seul la première fois qu’on l’entend.",
+ "Other translations": "Autres traductions",
+ "Sounds": "Sons"
 }

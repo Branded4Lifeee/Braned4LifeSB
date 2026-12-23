@@ -162,12 +162,16 @@ object Sounds {
         synchronized(this) { kept[name] }?.pcm ?: runCatching { decode(context, name).pcm }.getOrNull()
 
     private fun decode(context: Context, name: String): Sound {
-        val key = FlutterInjector.instance().flutterLoader().getLookupKeyForAsset("assets/sounds/$name.mp3")
-        val file = File.createTempFile("sound", ".mp3", context.cacheDir)
-        context.assets.open(key).use { from -> file.outputStream().use { from.copyTo(it) } }
+        // Fetched by lib/offline/extras.dart, or in the app.
+        val fetched = File(context.filesDir, "extras/sound/$name.mp3")
+        val file = if (fetched.exists()) fetched else File.createTempFile("sound", ".mp3", context.cacheDir)
         val extractor = MediaExtractor()
         var codec: MediaCodec? = null
         try {
+            if (file !== fetched) {
+                val key = FlutterInjector.instance().flutterLoader().getLookupKeyForAsset("assets/sounds/$name.mp3")
+                context.assets.open(key).use { from -> file.outputStream().use { from.copyTo(it) } }
+            }
             extractor.setDataSource(file.path)
             extractor.selectTrack(0)
             val format = extractor.getTrackFormat(0)
@@ -211,7 +215,7 @@ object Sounds {
             runCatching { codec?.stop() }
             codec?.release()
             extractor.release()
-            file.delete()
+            if (file !== fetched) file.delete()
         }
     }
 

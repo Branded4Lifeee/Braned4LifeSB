@@ -12,6 +12,7 @@ import 'data/region.dart';
 import 'data/user_data.dart';
 import 'device/device.dart';
 import 'home_widgets/home_widgets.dart';
+import 'offline/extras.dart';
 import 'plans/group_plans.dart';
 import 'settings.dart';
 import 'sound/sounds.dart';
@@ -27,6 +28,11 @@ Future<void> main() async {
   runApp(const Center(child: CircularProgressIndicator(color: Colors.brown)));
   try {
     final repository = await BibleRepository.openBundled();
+    final extras = Platform.isAndroid
+        ? Extras(folder: getApplicationSupportDirectory)
+        : null;
+    await extras?.scan();
+    repository.extras = extras;
     final device = Platform.isAndroid ? const Device() : null;
     if (device != null) repository.inUk = await phoneSeemsInUk(device);
     final preferences = await SharedPreferences.getInstance();
@@ -47,7 +53,7 @@ Future<void> main() async {
             ? VoiceStore(folder: getApplicationSupportDirectory)
             : null,
         audio: Platform.isAndroid ? AndroidAudio() : null,
-        sounds: Platform.isAndroid ? AndroidSounds() : null,
+        sounds: extras == null ? null : FetchedSounds(AndroidSounds(), extras),
         // What is already downloaded is learned as the app opens.
         pictureStore: Platform.isAndroid
             ? (PictureStore(folder: getApplicationSupportDirectory)..scan())

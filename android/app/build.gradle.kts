@@ -32,6 +32,9 @@ android {
     // Phones are ARM. Leaving out the x86 copy makes the download much smaller.
     packaging {
         jniLibs {
+            // Packed inside the APK, which makes the download about 30 MB
+            // smaller; Android unpacks it as it installs.
+            useLegacyPackaging = true
             excludes += "lib/x86_64/**"
         }
     }
@@ -59,5 +62,7 @@ flutter {
 dependencies {
     implementation("androidx.credentials:credentials:1.5.0")
     implementation("androidx.credentials:credentials-play-services-auth:1.5.0")
+    // Unpacks the databases (Unpack.kt).
+    implementation("org.tukaani:xz:1.12")
     implementation("com.google.firebase:firebase-messaging:26.0.3")
 }

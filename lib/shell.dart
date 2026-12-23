@@ -33,6 +33,7 @@ import 'moments/moments.dart' show Moments;
 import 'moments/sos.dart' show SosVerse;
 import 'moments/stage.dart' show MomentHooks;
 import 'offline/downloads.dart';
+import 'offline/extras.dart';
 import 'offline/offline_screen.dart';
 import 'radio/directory.dart';
 import 'radio/klove.dart';
@@ -212,7 +213,34 @@ class _ShellState extends State<Shell>
   late final downloads = Downloads(
     pictures: widget.pictureStore,
     voices: widget.voiceStore,
+    extras: widget.repository.extras,
   );
+
+  final _asked = <Translation>{};
+
+  /// Fetches the translation chosen to stand beside the text, as after a new
+  /// phone takes over old settings, and the one in the menus' language, which
+  /// Siege quotes. Each is tried once each time the app is opened.
+  Future<void> _fetchBibles() async {
+    final extras = widget.repository.extras;
+    if (extras == null) return;
+    for (final each in [
+      ?widget.settings.beside,
+      ?menuTranslations[Menus.code],
+    ]) {
+      if (!widget.repository.translations.contains(each) ||
+          widget.repository.has(each) ||
+          !_asked.add(each)) {
+        continue;
+      }
+      try {
+        await extras.get('bible/${each.name}');
+        if (mounted) setState(() {});
+      } on ExtraProblem catch (problem) {
+        debugPrint('${each.name}: $problem');
+      }
+    }
+  }
 
   /// K-LOVE plays in its own page, which is kept while the app is used.
   late final klove = KLove(open: widget.webPage);
@@ -333,6 +361,7 @@ class _ShellState extends State<Shell>
       _keepReminder();
       _sendCar();
       _lookForUpdate(opening: true);
+      unawaited(_fetchBibles());
       sync.start();
       // Explore's pictures, decoded now so the first visit there does not
       // wait on them mid-animation.
@@ -777,6 +806,7 @@ class _ShellState extends State<Shell>
           builder: (_) => DisplaySheet(
             settings: widget.settings,
             translations: widget.repository.translations,
+            repository: widget.repository,
           ),
         ),
       ),

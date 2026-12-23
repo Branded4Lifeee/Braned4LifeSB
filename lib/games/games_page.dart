@@ -19,6 +19,7 @@ import '../device/device.dart';
 import '../i18n/i18n.dart';
 import '../moments/stage.dart';
 import '../page/look.dart';
+import '../offline/extras.dart';
 import '../settings.dart';
 
 /// The page the games run in.
@@ -69,9 +70,12 @@ class GamesPage extends StatefulWidget {
     required this.settings,
     required this.userData,
     this.account,
+    this.extras,
     this.open = _PhoneWindow.new,
   });
 
+  /// Fetches the recordings the app does not carry.
+  final Extras? extras;
   final Settings settings;
   final UserData userData;
 
@@ -138,10 +142,16 @@ class _GamesPageState extends State<GamesPage> {
   Future<void> _sound(String name) async {
     if (!RegExp(r'^[a-z0-9-]+$').hasMatch(name)) return;
     try {
-      final mp3 = await rootBundle.load('assets/sounds/$name.mp3');
-      final text = base64Encode(Uint8List.sublistView(mp3));
+      final mp3 = Extras.soundsInApp.contains(name)
+          ? Uint8List.sublistView(
+              await rootBundle.load('assets/sounds/$name.mp3'),
+            )
+          : await (await widget.extras?.get('sound/$name'))?.readAsBytes();
+      if (mp3 == null) return;
+      final text = base64Encode(mp3);
       if (mounted) await _run('window.b4lSound("$name","$text");1');
-    } on FlutterError catch (error) {
+    } on Object catch (error) {
+      // Not to be had now; the game goes on without it.
       debugPrint('Games: $error');
     }
   }

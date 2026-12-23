@@ -1,9 +1,11 @@
 import 'dart:io';
 
+import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:sqlite3/sqlite3.dart';
 
+import '../offline/extras.dart';
 import '../page/page.dart' show PageRepository;
 import 'layout.dart';
 import 'merge_writings.dart';
@@ -174,6 +176,15 @@ enum Translation {
   final String title;
 }
 
+/// The translation in each language the menus come in, other than English.
+const menuTranslations = {
+  'es': Translation.spanish,
+  'de': Translation.german,
+  'fr': Translation.french,
+  'it': Translation.italian,
+  'vi': Translation.vietnamese,
+};
+
 class BibleRepository {
   BibleRepository(
     this._db, [
@@ -194,8 +205,12 @@ class BibleRepository {
        peshitta = PeshittaRepository(peshitta),
        page = PageRepository(page, old);
 
-  /// The older translations; null where they were not unpacked.
+  /// The older translations that came with the app; null where they were not
+  /// unpacked.
   final Database? _translations;
+
+  /// The ones fetched since, each in a database of its own.
+  final _fetched = <Translation, Database>{};
 
   /// Lines, paragraph gaps and footnotes; null where it was not unpacked.
   final Database? _layout;
@@ -228,8 +243,8 @@ class BibleRepository {
   /// Bump when topics.db.gz changes.
   static const topicsVersion = 1;
 
-  /// Bump when translations.db.gz changes.
-  static const translationsVersion = 2;
+  /// Bump when kjv.db.gz changes.
+  static const kjvVersion = 1;
 
   /// Bump when either bundled database changes so devices unpack the new copy.
   static const contentVersion = 12;
@@ -258,14 +273,29 @@ class BibleRepository {
 
   static Future<BibleRepository> openBundled() async {
     final directory = await getApplicationSupportDirectory();
-    final file = File('${directory.path}/bible-$contentVersion.db');
-    if (!file.existsSync()) {
+
+    /// One of the smaller databases, unpacked the first time.
+    Future<File> ready(String name, int version, {String? asset}) async {
+      final file = File('${directory.path}/$name-$version.db');
+      if (!file.existsSync()) {
+        final partial = File('${file.path}.partial');
+        await _unpack('assets/${asset ?? name}.db.gz', partial);
+        await partial.rename(file.path);
+      }
+      return file;
+    }
+
+    Future<File> main() async {
+      final file = File('${directory.path}/bible-$contentVersion.db');
+      if (file.existsSync()) return file;
       final partial = File('${file.path}.partial');
       final writings = File('${file.path}.writings');
-      await _unpack('assets/bible.db.gz', partial);
-      await _unpack('assets/writings.db.gz', writings);
       final study = File('${file.path}.study');
-      await _unpack('assets/study.db.gz', study);
+      await Future.wait([
+        _unpack('assets/bible.db.gz', partial),
+        _unpack('assets/writings.db.gz', writings),
+        _unpack('assets/study.db.gz', study),
+      ]);
       mergeWritings(partial.path, writings.path, study.path);
       await writings.delete();
       await study.delete();
@@ -278,76 +308,86 @@ class BibleRepository {
           old.deleteSync();
         }
       }
+      return file;
     }
-    final other = File(
-      '${directory.path}/translations-$translationsVersion.db',
-    );
-    if (!other.existsSync()) {
-      final partial = File('${other.path}.partial');
-      await _unpack('assets/translations.db.gz', partial);
-      await partial.rename(other.path);
-    }
-    final setting = File('${directory.path}/layout-$layoutVersion.db');
-    if (!setting.existsSync()) {
-      final partial = File('${setting.path}.partial');
-      await _unpack('assets/layout.db.gz', partial);
-      await partial.rename(setting.path);
-    }
-    final subjects = File('${directory.path}/topics-$topicsVersion.db');
-    if (!subjects.existsSync()) {
-      final partial = File('${subjects.path}.partial');
-      await _unpack('assets/topics.db.gz', partial);
-      await partial.rename(subjects.path);
-    }
-    final greek = File('${directory.path}/greek-$greekVersion.db');
-    if (!greek.existsSync()) {
-      final partial = File('${greek.path}.partial');
-      await _unpack('assets/greek_apocrypha.db.gz', partial);
-      await partial.rename(greek.path);
-    }
-    final notes = File('${directory.path}/tyndale-$tyndaleVersion.db');
-    if (!notes.existsSync()) {
-      final partial = File('${notes.path}.partial');
-      await _unpack('assets/tyndale.db.gz', partial);
-      await partial.rename(notes.path);
-    }
-    final prayers = File('${directory.path}/prayerbook-$prayerBookVersion.db');
-    if (!prayers.existsSync()) {
-      final partial = File('${prayers.path}.partial');
-      await _unpack('assets/prayerbook.db.gz', partial);
-      await partial.rename(prayers.path);
-    }
-    final syriac = File('${directory.path}/peshitta-$peshittaVersion.db');
-    if (!syriac.existsSync()) {
-      final partial = File('${syriac.path}.partial');
-      await _unpack('assets/peshitta.db.gz', partial);
-      await partial.rename(syriac.path);
-    }
-    final page = File('${directory.path}/page-$pageVersion.db');
-    if (!page.existsSync()) {
-      final partial = File('${page.path}.partial');
-      await _unpack('assets/page.db.gz', partial);
-      await partial.rename(page.path);
-    }
-    final old = File('${directory.path}/old-$oldVersion.db');
-    if (!old.existsSync()) {
-      final partial = File('${old.path}.partial');
-      await _unpack('assets/old.db.gz', partial);
-      await partial.rename(old.path);
-    }
+
+    // Up to 1.14.0 the app carried every translation; a phone that had one of
+    // those keeps them all.
+    final all = File('${directory.path}/translations-2.db');
+    final files = await Future.wait([
+      main(),
+      all.existsSync() ? Future.value(all) : ready('kjv', kjvVersion),
+      ready('layout', layoutVersion),
+      ready('topics', topicsVersion),
+      ready('greek', greekVersion, asset: 'greek_apocrypha'),
+      ready('tyndale', tyndaleVersion),
+      ready('prayerbook', prayerBookVersion),
+      ready('peshitta', peshittaVersion),
+      ready('page', pageVersion),
+      ready('old', oldVersion),
+    ]);
+    final [bible, ...rest] = [
+      for (final file in files)
+        sqlite3.open(file.path, mode: OpenMode.readOnly),
+    ];
     return BibleRepository(
-      sqlite3.open(file.path, mode: OpenMode.readOnly),
-      sqlite3.open(other.path, mode: OpenMode.readOnly),
-      sqlite3.open(setting.path, mode: OpenMode.readOnly),
-      sqlite3.open(subjects.path, mode: OpenMode.readOnly),
-      sqlite3.open(greek.path, mode: OpenMode.readOnly),
-      sqlite3.open(notes.path, mode: OpenMode.readOnly),
-      sqlite3.open(prayers.path, mode: OpenMode.readOnly),
-      sqlite3.open(syriac.path, mode: OpenMode.readOnly),
-      sqlite3.open(page.path, mode: OpenMode.readOnly),
-      sqlite3.open(old.path, mode: OpenMode.readOnly),
+      bible,
+      rest[0],
+      rest[1],
+      rest[2],
+      rest[3],
+      rest[4],
+      rest[5],
+      rest[6],
+      rest[7],
+      rest[8],
     );
   }
+
+  Extras? _extras;
+
+  /// What can be fetched and what has been, null where nothing can be. The
+  /// translations among it are read as they come.
+  Extras? get extras => _extras;
+
+  set extras(Extras? value) {
+    _extras?.removeListener(_match);
+    _extras = value;
+    value?.addListener(_match);
+    _match();
+  }
+
+  /// Opens translations that have come and lets go of ones removed.
+  void _match() {
+    for (final each in Translation.values) {
+      final file = _extras?.here('bible/${each.name}');
+      if (file == null) {
+        _fetched.remove(each)?.close();
+      } else if (!_fetched.containsKey(each)) {
+        try {
+          _fetched[each] = sqlite3.open(file.path, mode: OpenMode.readOnly);
+        } catch (error) {
+          debugPrint('Could not open ${file.path}: $error');
+        }
+      }
+    }
+  }
+
+  /// Whether [translation] is on the phone, rather than still to be fetched.
+  bool has(Translation translation) =>
+      _fetched.containsKey(translation) || carries(translation);
+
+  /// Whether [translation] came with the app, and so cannot be removed.
+  bool carries(Translation translation) => _carried.contains(translation);
+
+  late final Set<Translation> _carried = {
+    for (final each in Translation.values)
+      if (_translations?.select('SELECT 1 FROM verse WHERE code = ? LIMIT 1', [
+            each.name,
+          ]).isNotEmpty ??
+          false)
+        each,
+  };
 
   /// Whether the phone is in the United Kingdom. See region.dart.
   var inUk = false;
@@ -359,11 +399,11 @@ class BibleRepository {
   ];
 
   /// One chapter of an older translation, by verse number. Empty for books it
-  /// does not have.
+  /// does not have, and until it is on the phone.
   Map<int, String> translated(Translation translation, Passage passage) => {
     if (translations.contains(translation))
       for (final row
-          in _translations?.select(
+          in (_fetched[translation] ?? _translations)?.select(
                 'SELECT number, text FROM verse '
                 'WHERE code = ? AND book = ? AND chapter = ?',
                 [translation.name, passage.book, passage.chapter],
@@ -436,7 +476,17 @@ class BibleRepository {
     });
   }
 
+  static const _unpacker = MethodChannel('b4l/unpack');
+
   static Future<void> _unpack(String asset, File target) async {
+    if (Platform.isAndroid) {
+      // Published builds pack these tighter than Dart can read (Unpack.kt).
+      await _unpacker.invokeMethod<void>('unpack', {
+        'asset': asset,
+        'to': target.path,
+      });
+      return;
+    }
     final packed = await rootBundle.load(asset);
     await target.writeAsBytes(
       gzip.decode(
@@ -875,7 +925,11 @@ class BibleRepository {
 
   void close() {
     _db.close();
+    _extras?.removeListener(_match);
     _translations?.close();
+    for (final each in _fetched.values) {
+      each.close();
+    }
     _layout?.close();
     _greek?.close();
     tyndale.close();

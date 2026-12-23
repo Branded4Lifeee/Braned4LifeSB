@@ -30,7 +30,8 @@ Future<void> openSiege(
   siege.loadStatus().catchError((_) {});
   return Navigator.of(context).push(
     MaterialPageRoute<void>(
-      builder: (_) => SiegeScreen(siege: siege, repository: repository, onGo: onGo),
+      builder: (_) =>
+          SiegeScreen(siege: siege, repository: repository, onGo: onGo),
     ),
   );
 }
@@ -79,7 +80,8 @@ class AskSiegeButton extends StatelessWidget {
 
 /// Names and verse text for Siege's tokens, from the app's Bible.
 class SiegeBible {
-  SiegeBible(this.repository) : _byCode = {for (final b in repository.books) b.code: b};
+  SiegeBible(this.repository)
+    : _byCode = {for (final b in repository.books) b.code: b};
 
   final BibleRepository repository;
   final Map<String, Book> _byCode;
@@ -91,8 +93,13 @@ class SiegeBible {
     final b = r == null ? null : _byCode[r.code];
     if (r == null || b == null) return token;
     final one = b.chapters == 1;
-    String place(int c, int? v) => v == null ? '$c' : one ? '$v' : '$c:$v';
-    var s = '${b.code == 'PSA' && r.c1 == r.c2 ? t('Psalm') : b.name} ${place(r.c1, r.v1)}';
+    String place(int c, int? v) => v == null
+        ? '$c'
+        : one
+        ? '$v'
+        : '$c:$v';
+    var s =
+        '${b.code == 'PSA' && r.c1 == r.c2 ? t('Psalm') : b.name} ${place(r.c1, r.v1)}';
     if (r.c2 != r.c1) {
       s += '–${place(r.c2, r.v2)}';
     } else if (r.v2 != null && r.v2 != r.v1) {
@@ -107,21 +114,13 @@ class SiegeBible {
     return r == null || b == null ? null : Passage(b.id, r.c1, r.v1);
   }
 
-  static const _translations = {
-    'es': Translation.spanish,
-    'de': Translation.german,
-    'fr': Translation.french,
-    'it': Translation.italian,
-    'vi': Translation.vietnamese,
-  };
-
   /// The verses of a token, at most twelve, in the menus' language where the
   /// app has it.
   List<(int, String)> verses(String token) {
     final r = parseRef(token);
     final b = r == null ? null : _byCode[r.code];
     if (r == null || b == null) return const [];
-    final translation = _translations[Menus.code];
+    final translation = menuTranslations[Menus.code];
     final out = <(int, String)>[];
     for (var c = r.c1; c <= r.c2 && out.length < 12; c++) {
       final verses = repository.chapter(Passage(b.id, c));
@@ -147,19 +146,32 @@ class SiegeBible {
   }
 
   ({String lemma, String translit, String gloss})? word(String strong) {
-    final m = RegExp(r'^([HG])0*(\d+)([a-z]?)$', caseSensitive: false).firstMatch(strong.trim());
+    final m = RegExp(
+      r'^([HG])0*(\d+)([a-z]?)$',
+      caseSensitive: false,
+    ).firstMatch(strong.trim());
     if (m == null) return null;
     final l = m[1]!.toUpperCase();
-    for (final key in ['$l${m[2]!.padLeft(4, '0')}${m[3]}', '$l${m[2]}${m[3]}', '$l${m[2]!.padLeft(4, '0')}']) {
+    for (final key in [
+      '$l${m[2]!.padLeft(4, '0')}${m[3]}',
+      '$l${m[2]}${m[3]}',
+      '$l${m[2]!.padLeft(4, '0')}',
+    ]) {
       final e = repository.study.lexicon(key);
-      if (e != null) return (lemma: e.lemma, translit: e.translit, gloss: e.gloss);
+      if (e != null)
+        return (lemma: e.lemma, translit: e.translit, gloss: e.gloss);
     }
     return null;
   }
 }
 
 class SiegeScreen extends StatefulWidget {
-  const SiegeScreen({super.key, required this.siege, required this.repository, required this.onGo});
+  const SiegeScreen({
+    super.key,
+    required this.siege,
+    required this.repository,
+    required this.onGo,
+  });
 
   final Siege siege;
   final BibleRepository repository;
@@ -214,7 +226,11 @@ class _SiegeScreenState extends State<SiegeScreen> {
 
   void _toEnd() => WidgetsBinding.instance.addPostFrameCallback((_) {
     if (_scroll.hasClients) {
-      _scroll.animateTo(_scroll.position.maxScrollExtent, duration: const Duration(milliseconds: 300), curve: Curves.easeOut);
+      _scroll.animateTo(
+        _scroll.position.maxScrollExtent,
+        duration: const Duration(milliseconds: 300),
+        curve: Curves.easeOut,
+      );
     }
   });
 
@@ -222,12 +238,23 @@ class _SiegeScreenState extends State<SiegeScreen> {
     SiegeError.limit =>
       siege.signedIn
           ? t('That is all the questions for today. Siege is back tomorrow.')
-          : t('That is all the questions for today without an account. Sign in for more, or come back tomorrow.'),
-    SiegeError.resting => t('Siege is resting until tomorrow; everyone has used today’s free questions. The rest of the app works as usual.'),
-    SiegeError.offline => t('Siege needs a connection. Your saved answers still open, and the Bible works offline.'),
-    SiegeError.empty => t('Siege could not put an answer together. Try asking another way.'),
-    SiegeError.locked => t('Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.'),
-    SiegeError.server || SiegeError.signIn => t('Something went wrong. Try again in a moment.'),
+          : t(
+              'That is all the questions for today without an account. Sign in for more, or come back tomorrow.',
+            ),
+    SiegeError.resting => t(
+      'Siege is resting until tomorrow; everyone has used today’s free questions. The rest of the app works as usual.',
+    ),
+    SiegeError.offline => t(
+      'Siege needs a connection. Your saved answers still open, and the Bible works offline.',
+    ),
+    SiegeError.empty => t(
+      'Siege could not put an answer together. Try asking another way.',
+    ),
+    SiegeError.locked => t(
+      'Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.',
+    ),
+    SiegeError.server ||
+    SiegeError.signIn => t('Something went wrong. Try again in a moment.'),
   };
 
   void _history() => showModalBottomSheet<void>(
@@ -248,11 +275,18 @@ class _SiegeScreenState extends State<SiegeScreen> {
           ),
           for (final c in siege.conversations)
             ListTile(
-              title: Text(c.title, maxLines: 1, overflow: TextOverflow.ellipsis),
+              title: Text(
+                c.title,
+                maxLines: 1,
+                overflow: TextOverflow.ellipsis,
+              ),
               subtitle: Text(
                 [
-                  if (c.said.isNotEmpty && c.said.first.sermon) t('Plan a sermon'),
-                  MaterialLocalizations.of(context).formatMediumDate(DateTime.fromMillisecondsSinceEpoch(c.at)),
+                  if (c.said.isNotEmpty && c.said.first.sermon)
+                    t('Plan a sermon'),
+                  MaterialLocalizations.of(
+                    context,
+                  ).formatMediumDate(DateTime.fromMillisecondsSinceEpoch(c.at)),
                 ].join(' · '),
               ),
               trailing: IconButton(
@@ -268,12 +302,17 @@ class _SiegeScreenState extends State<SiegeScreen> {
           if (siege.conversations.isEmpty)
             ListTile(title: Text(t('No conversations yet.'))),
           if (siege.conversations.isNotEmpty)
-            TextButton(onPressed: siege.deleteAll, child: Text(t('Delete all conversations'))),
+            TextButton(
+              onPressed: siege.deleteAll,
+              child: Text(t('Delete all conversations')),
+            ),
           Padding(
             padding: const EdgeInsets.fromLTRB(16, 8, 16, 24),
             child: Text(
               siege.signedIn
-                  ? t('Conversations are kept in your account, so they open on every device where you sign in.')
+                  ? t(
+                      'Conversations are kept in your account, so they open on every device where you sign in.',
+                    )
                   : t('Conversations are kept on this device only.'),
               style: Theme.of(context).textTheme.bodySmall,
             ),
@@ -294,27 +333,44 @@ class _SiegeScreenState extends State<SiegeScreen> {
         final starters = from != null
             ? [
                 fill(t('Explain {ref}'), {'ref': from.name}),
-                fill(t('What are the original words in {ref}?'), {'ref': from.name}),
-                fill(t('How do different traditions read {ref}?'), {'ref': from.name}),
+                fill(t('What are the original words in {ref}?'), {
+                  'ref': from.name,
+                }),
+                fill(t('How do different traditions read {ref}?'), {
+                  'ref': from.name,
+                }),
               ]
-            : [t('What does it mean that God is love?'), t('Who wrote the book of Hebrews?'), t('How can I pray when I feel far from God?')];
+            : [
+                t('What does it mean that God is love?'),
+                t('Who wrote the book of Hebrews?'),
+                t('How can I pray when I feel far from God?'),
+              ];
         return Scaffold(
           appBar: AppBar(
             title: Text(t('Siege')),
             actions: [
-              IconButton(tooltip: t('History'), icon: const Icon(Icons.history), onPressed: _history),
+              IconButton(
+                tooltip: t('History'),
+                icon: const Icon(Icons.history),
+                onPressed: _history,
+              ),
               IconButton(
                 tooltip: t('Plan a sermon'),
                 icon: const Icon(Icons.edit_note),
                 onPressed: () => Navigator.of(context).push(
-                  MaterialPageRoute<void>(builder: (_) => SermonPlanScreen(siege: siege, bible: bible, onGo: _go)),
+                  MaterialPageRoute<void>(
+                    builder: (_) =>
+                        SermonPlanScreen(siege: siege, bible: bible, onGo: _go),
+                  ),
                 ),
               ),
               IconButton(
                 tooltip: t('Siege settings'),
                 icon: const Icon(Icons.tune),
                 onPressed: () => Navigator.of(context).push(
-                  MaterialPageRoute<void>(builder: (_) => SiegeSettingsScreen(siege: siege)),
+                  MaterialPageRoute<void>(
+                    builder: (_) => SiegeSettingsScreen(siege: siege),
+                  ),
                 ),
               ),
             ],
@@ -323,7 +379,10 @@ class _SiegeScreenState extends State<SiegeScreen> {
             children: [
               SiegeBrain(
                 stage: siege.busy
-                    ? brainStageOf(siege.status?.text, writing: siege.partial.isNotEmpty)
+                    ? brainStageOf(
+                        siege.status?.text,
+                        writing: siege.partial.isNotEmpty,
+                      )
                     : _flash
                     ? BrainStage.done
                     : BrainStage.idle,
@@ -341,21 +400,39 @@ class _SiegeScreenState extends State<SiegeScreen> {
                   children: [
                     if (c == null) ...[
                       Text(
-                        t('An AI trained on the Bible, made only for Branded 4 Life.').toUpperCase(),
-                        style: theme.textTheme.labelSmall?.copyWith(letterSpacing: 1.6, color: theme.colorScheme.primary),
+                        t(
+                          'An AI trained on the Bible, made only for Branded 4 Life.',
+                        ).toUpperCase(),
+                        style: theme.textTheme.labelSmall?.copyWith(
+                          letterSpacing: 1.6,
+                          color: theme.colorScheme.primary,
+                        ),
                       ),
                       const SizedBox(height: 8),
                       Text(
-                        t('I’m Siege. I can open any passage with you, explain the original words, compare what different Christians believe, or help you think something through.'),
-                        style: theme.textTheme.titleMedium?.copyWith(height: 1.5),
+                        t(
+                          'I’m Siege. I can open any passage with you, explain the original words, compare what different Christians believe, or help you think something through.',
+                        ),
+                        style: theme.textTheme.titleMedium?.copyWith(
+                          height: 1.5,
+                        ),
                       ),
-                      if (from != null) ...[const SizedBox(height: 8), Text(fill(t('About {ref}'), {'ref': from.name}), style: theme.textTheme.bodySmall)],
+                      if (from != null) ...[
+                        const SizedBox(height: 8),
+                        Text(
+                          fill(t('About {ref}'), {'ref': from.name}),
+                          style: theme.textTheme.bodySmall,
+                        ),
+                      ],
                       const SizedBox(height: 16),
                       for (final s in starters)
                         Padding(
                           padding: const EdgeInsets.only(bottom: 8),
                           child: OutlinedButton(
-                            style: OutlinedButton.styleFrom(alignment: Alignment.centerLeft, padding: const EdgeInsets.all(14)),
+                            style: OutlinedButton.styleFrom(
+                              alignment: Alignment.centerLeft,
+                              padding: const EdgeInsets.all(14),
+                            ),
                             onPressed: () => _send(s),
                             child: Text(s),
                           ),
@@ -365,9 +442,19 @@ class _SiegeScreenState extends State<SiegeScreen> {
                         child: ListTile(
                           leading: const Icon(Icons.edit_note),
                           title: Text(t('Plan a sermon')),
-                          subtitle: Text(t('Siege studies the passage and drafts a full plan you can save to your sermon notes.')),
+                          subtitle: Text(
+                            t(
+                              'Siege studies the passage and drafts a full plan you can save to your sermon notes.',
+                            ),
+                          ),
                           onTap: () => Navigator.of(context).push(
-                            MaterialPageRoute<void>(builder: (_) => SermonPlanScreen(siege: siege, bible: bible, onGo: _go)),
+                            MaterialPageRoute<void>(
+                              builder: (_) => SermonPlanScreen(
+                                siege: siege,
+                                bible: bible,
+                                onGo: _go,
+                              ),
+                            ),
                           ),
                         ),
                       ),
@@ -385,8 +472,14 @@ class _SiegeScreenState extends State<SiegeScreen> {
                           Align(
                             alignment: Alignment.centerRight,
                             child: Container(
-                              margin: const EdgeInsets.only(bottom: 12, left: 40),
-                              padding: const EdgeInsets.symmetric(horizontal: 14, vertical: 10),
+                              margin: const EdgeInsets.only(
+                                bottom: 12,
+                                left: 40,
+                              ),
+                              padding: const EdgeInsets.symmetric(
+                                horizontal: 14,
+                                vertical: 10,
+                              ),
                               decoration: BoxDecoration(
                                 color: theme.colorScheme.primaryContainer,
                                 borderRadius: const BorderRadius.only(
@@ -397,8 +490,12 @@ class _SiegeScreenState extends State<SiegeScreen> {
                                 ),
                               ),
                               child: Text(
-                                s.sermon ? '${t('Plan a sermon')}\n${s.content}' : s.content,
-                                style: TextStyle(color: theme.colorScheme.onPrimaryContainer),
+                                s.sermon
+                                    ? '${t('Plan a sermon')}\n${s.content}'
+                                    : s.content,
+                                style: TextStyle(
+                                  color: theme.colorScheme.onPrimaryContainer,
+                                ),
                               ),
                             ),
                           )
@@ -409,12 +506,28 @@ class _SiegeScreenState extends State<SiegeScreen> {
                               crossAxisAlignment: CrossAxisAlignment.stretch,
                               children: [
                                 if (s.crisis) const UrgentHelpCard(),
-                                if (s.lite || s.device) LiteTag(device: s.device),
-                                SiegeAnswer(text: s.content, bible: bible, onGo: _go),
-                                for (final p in s.proposals) _KeepCard(siege: siege, said: s, proposal: p),
-                                if (s.credits.isNotEmpty) Text(s.credits.join(' · '), style: theme.textTheme.bodySmall),
-                                if (s.next.isNotEmpty && i == c.said.length - 1 && !siege.busy)
-                                  NextQuestions(key: ValueKey(s.at), questions: s.next, onAsk: (q) => _send(q)),
+                                if (s.lite || s.device)
+                                  LiteTag(device: s.device),
+                                SiegeAnswer(
+                                  text: s.content,
+                                  bible: bible,
+                                  onGo: _go,
+                                ),
+                                for (final p in s.proposals)
+                                  _KeepCard(siege: siege, said: s, proposal: p),
+                                if (s.credits.isNotEmpty)
+                                  Text(
+                                    s.credits.join(' · '),
+                                    style: theme.textTheme.bodySmall,
+                                  ),
+                                if (s.next.isNotEmpty &&
+                                    i == c.said.length - 1 &&
+                                    !siege.busy)
+                                  NextQuestions(
+                                    key: ValueKey(s.at),
+                                    questions: s.next,
+                                    onAsk: (q) => _send(q),
+                                  ),
                                 Wrap(
                                   spacing: 8,
                                   children: [
@@ -422,15 +535,32 @@ class _SiegeScreenState extends State<SiegeScreen> {
                                       icon: const Icon(Icons.copy, size: 18),
                                       label: Text(t('Copy')),
                                       onPressed: () {
-                                        Clipboard.setData(ClipboardData(text: plainTextOf(s.content, bible.name)));
-                                        ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(t('Copied'))));
+                                        Clipboard.setData(
+                                          ClipboardData(
+                                            text: plainTextOf(
+                                              s.content,
+                                              bible.name,
+                                            ),
+                                          ),
+                                        );
+                                        ScaffoldMessenger.of(
+                                          context,
+                                        ).showSnackBar(
+                                          SnackBar(content: Text(t('Copied'))),
+                                        );
                                       },
                                     ),
-                                    if (i == c.said.length - 1 && !siege.busy && siege.unlocked)
+                                    if (i == c.said.length - 1 &&
+                                        !siege.busy &&
+                                        siege.unlocked)
                                       TextButton.icon(
-                                        icon: const Icon(Icons.travel_explore, size: 18),
+                                        icon: const Icon(
+                                          Icons.travel_explore,
+                                          size: 18,
+                                        ),
                                         label: Text(t('Go deeper')),
-                                        onPressed: () => _send(t('Please go deeper.'), true),
+                                        onPressed: () =>
+                                            _send(t('Please go deeper.'), true),
                                       ),
                                   ],
                                 ),
@@ -440,16 +570,36 @@ class _SiegeScreenState extends State<SiegeScreen> {
                       if (siege.busy) ...[
                         if (siege.crisis) const UrgentHelpCard(),
                         if (siege.partial.isNotEmpty)
-                          Opacity(opacity: 0.85, child: SiegeAnswer(text: siege.partial, bible: bible, onGo: _go))
+                          Opacity(
+                            opacity: 0.85,
+                            child: SiegeAnswer(
+                              text: siege.partial,
+                              bible: bible,
+                              onGo: _go,
+                            ),
+                          )
                         else
                           Row(
                             children: [
-                              const SizedBox(width: 16, height: 16, child: CircularProgressIndicator(strokeWidth: 2)),
+                              const SizedBox(
+                                width: 16,
+                                height: 16,
+                                child: CircularProgressIndicator(
+                                  strokeWidth: 2,
+                                ),
+                              ),
                               const SizedBox(width: 12),
                               Expanded(
                                 child: Text(
-                                  siege.status == null ? t('Thinking…') : fill(t(siege.status!.text), siege.status!.values),
-                                  style: theme.textTheme.bodyMedium?.copyWith(fontStyle: FontStyle.italic),
+                                  siege.status == null
+                                      ? t('Thinking…')
+                                      : fill(
+                                          t(siege.status!.text),
+                                          siege.status!.values,
+                                        ),
+                                  style: theme.textTheme.bodyMedium?.copyWith(
+                                    fontStyle: FontStyle.italic,
+                                  ),
                                 ),
                               ),
                             ],
@@ -459,7 +609,9 @@ class _SiegeScreenState extends State<SiegeScreen> {
                         Padding(
                           padding: const EdgeInsets.only(top: 8),
                           child: Text(
-                            t('Siege is an AI trained on the Bible, made only for this app. It can still make mistakes, so check the verses and talk with your pastor.'),
+                            t(
+                              'Siege is an AI trained on the Bible, made only for this app. It can still make mistakes, so check the verses and talk with your pastor.',
+                            ),
                             style: theme.textTheme.bodySmall,
                           ),
                         ),
@@ -473,8 +625,13 @@ class _SiegeScreenState extends State<SiegeScreen> {
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Text(_error(e)),
-                              if (e == SiegeError.server || e == SiegeError.empty || e == SiegeError.offline)
-                                TextButton(onPressed: siege.retry, child: Text(t('Try again'))),
+                              if (e == SiegeError.server ||
+                                  e == SiegeError.empty ||
+                                  e == SiegeError.offline)
+                                TextButton(
+                                  onPressed: siege.retry,
+                                  child: Text(t('Try again')),
+                                ),
                             ],
                           ),
                         ),
@@ -502,8 +659,13 @@ class _SiegeScreenState extends State<SiegeScreen> {
                               decoration: InputDecoration(
                                 hintText: t('Ask Siege…'),
                                 counterText: '',
-                                border: OutlineInputBorder(borderRadius: BorderRadius.circular(24)),
-                                contentPadding: const EdgeInsets.symmetric(horizontal: 16, vertical: 12),
+                                border: OutlineInputBorder(
+                                  borderRadius: BorderRadius.circular(24),
+                                ),
+                                contentPadding: const EdgeInsets.symmetric(
+                                  horizontal: 16,
+                                  vertical: 12,
+                                ),
                               ),
                             ),
                           ),
@@ -520,7 +682,14 @@ class _SiegeScreenState extends State<SiegeScreen> {
                           alignment: Alignment.centerLeft,
                           child: Padding(
                             padding: const EdgeInsets.only(top: 4, left: 8),
-                            child: Text(left.unlimited ? t('No daily limit') : fill(t('{n} questions left today'), {'n': '${left.asks}'}), style: theme.textTheme.bodySmall),
+                            child: Text(
+                              left.unlimited
+                                  ? t('No daily limit')
+                                  : fill(t('{n} questions left today'), {
+                                      'n': '${left.asks}',
+                                    }),
+                              style: theme.textTheme.bodySmall,
+                            ),
                           ),
                         ),
                     ],
@@ -537,7 +706,11 @@ class _SiegeScreenState extends State<SiegeScreen> {
 
 /// "Siege would like to remember: … Keep / No thanks".
 class _KeepCard extends StatelessWidget {
-  const _KeepCard({required this.siege, required this.said, required this.proposal});
+  const _KeepCard({
+    required this.siege,
+    required this.said,
+    required this.proposal,
+  });
   final Siege siege;
   final Said said;
   final Proposal proposal;
@@ -552,19 +725,39 @@ class _KeepCard extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text.rich(TextSpan(children: [
-              TextSpan(text: '${t('Siege would like to remember:')} '),
-              TextSpan(text: proposal.text, style: const TextStyle(fontStyle: FontStyle.italic)),
-            ])),
+            Text.rich(
+              TextSpan(
+                children: [
+                  TextSpan(text: '${t('Siege would like to remember:')} '),
+                  TextSpan(
+                    text: proposal.text,
+                    style: const TextStyle(fontStyle: FontStyle.italic),
+                  ),
+                ],
+              ),
+            ),
             const SizedBox(height: 8),
             switch (proposal.state) {
-              'kept' => Text(t('Kept. You can see it in Siege settings.'), style: theme.textTheme.bodySmall),
-              'dropped' => Text(t('Not kept.'), style: theme.textTheme.bodySmall),
+              'kept' => Text(
+                t('Kept. You can see it in Siege settings.'),
+                style: theme.textTheme.bodySmall,
+              ),
+              'dropped' => Text(
+                t('Not kept.'),
+                style: theme.textTheme.bodySmall,
+              ),
               _ => Wrap(
                 spacing: 8,
                 children: [
-                  FilledButton(onPressed: () => siege.answerProposal(said, proposal, true), child: Text(t('Keep'))),
-                  OutlinedButton(onPressed: () => siege.answerProposal(said, proposal, false), child: Text(t('No thanks'))),
+                  FilledButton(
+                    onPressed: () => siege.answerProposal(said, proposal, true),
+                    child: Text(t('Keep')),
+                  ),
+                  OutlinedButton(
+                    onPressed: () =>
+                        siege.answerProposal(said, proposal, false),
+                    child: Text(t('No thanks')),
+                  ),
                 ],
               ),
             },
@@ -577,7 +770,12 @@ class _KeepCard extends StatelessWidget {
 
 /// One answer: paragraphs, headings and lists, with verse and word chips.
 class SiegeAnswer extends StatelessWidget {
-  const SiegeAnswer({super.key, required this.text, required this.bible, required this.onGo});
+  const SiegeAnswer({
+    super.key,
+    required this.text,
+    required this.bible,
+    required this.onGo,
+  });
 
   final String text;
   final SiegeBible bible;
@@ -589,7 +787,9 @@ class SiegeAnswer extends StatelessWidget {
     isScrollControlled: true,
     builder: (context) => Padding(
       padding: const EdgeInsets.fromLTRB(20, 0, 20, 24),
-      child: SingleChildScrollView(child: _Passage(ref: ref, bible: bible, onGo: onGo)),
+      child: SingleChildScrollView(
+        child: _Passage(ref: ref, bible: bible, onGo: onGo),
+      ),
     ),
   );
 
@@ -599,8 +799,15 @@ class SiegeAnswer extends StatelessWidget {
       context: context,
       builder: (context) => AlertDialog(
         title: Text(w == null ? strong : w.lemma),
-        content: Text(w == null ? t('Not in this lexicon.') : '${w.translit}: ${w.gloss}'),
-        actions: [TextButton(onPressed: () => Navigator.pop(context), child: Text(t('Close')))],
+        content: Text(
+          w == null ? t('Not in this lexicon.') : '${w.translit}: ${w.gloss}',
+        ),
+        actions: [
+          TextButton(
+            onPressed: () => Navigator.pop(context),
+            child: Text(t('Close')),
+          ),
+        ],
       ),
     );
   }
@@ -615,13 +822,22 @@ class SiegeAnswer extends StatelessWidget {
         padding: const EdgeInsets.symmetric(horizontal: 2),
         child: Material(
           color: theme.colorScheme.primary.withValues(alpha: 0.12),
-          shape: StadiumBorder(side: BorderSide(color: theme.colorScheme.primary.withValues(alpha: 0.45))),
+          shape: StadiumBorder(
+            side: BorderSide(
+              color: theme.colorScheme.primary.withValues(alpha: 0.45),
+            ),
+          ),
           child: InkWell(
             customBorder: const StadiumBorder(),
             onTap: onTap,
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 2),
-              child: Text(label, style: theme.textTheme.labelMedium?.copyWith(color: theme.colorScheme.primary)),
+              child: Text(
+                label,
+                style: theme.textTheme.labelMedium?.copyWith(
+                  color: theme.colorScheme.primary,
+                ),
+              ),
             ),
           ),
         ),
@@ -632,10 +848,19 @@ class SiegeAnswer extends StatelessWidget {
         switch (p) {
           TextPart(:final text, :final bold, :final italic) => TextSpan(
             text: text,
-            style: TextStyle(fontWeight: bold ? FontWeight.w700 : null, fontStyle: italic ? FontStyle.italic : null),
+            style: TextStyle(
+              fontWeight: bold ? FontWeight.w700 : null,
+              fontStyle: italic ? FontStyle.italic : null,
+            ),
           ),
-          RefPart(:final ref) => chip(bible.name(ref), () => _showRef(context, ref)),
-          WordPart(:final strong) => chip(strong, () => _showWord(context, strong)),
+          RefPart(:final ref) => chip(
+            bible.name(ref),
+            () => _showRef(context, ref),
+          ),
+          WordPart(:final strong) => chip(
+            strong,
+            () => _showWord(context, strong),
+          ),
         },
     ];
     return Column(
@@ -645,19 +870,33 @@ class SiegeAnswer extends StatelessWidget {
           switch (b.kind) {
             BlockKind.quote => Card(
               margin: const EdgeInsets.only(bottom: 12),
-              child: Padding(padding: const EdgeInsets.all(14), child: _Passage(ref: b.ref, bible: bible, onGo: onGo)),
+              child: Padding(
+                padding: const EdgeInsets.all(14),
+                child: _Passage(ref: b.ref, bible: bible, onGo: onGo),
+              ),
             ),
             BlockKind.heading => Padding(
               padding: const EdgeInsets.only(top: 8, bottom: 4),
-              child: Text.rich(TextSpan(children: spans(b.parts)), style: theme.textTheme.titleMedium),
+              child: Text.rich(
+                TextSpan(children: spans(b.parts)),
+                style: theme.textTheme.titleMedium,
+              ),
             ),
             BlockKind.item => Padding(
               padding: const EdgeInsets.only(bottom: 6, left: 4),
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text('•  ', style: body?.copyWith(color: theme.colorScheme.primary)),
-                  Expanded(child: Text.rich(TextSpan(children: spans(b.parts)), style: body)),
+                  Text(
+                    '•  ',
+                    style: body?.copyWith(color: theme.colorScheme.primary),
+                  ),
+                  Expanded(
+                    child: Text.rich(
+                      TextSpan(children: spans(b.parts)),
+                      style: body,
+                    ),
+                  ),
                 ],
               ),
             ),
@@ -687,19 +926,31 @@ class _Passage extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       children: [
         Text.rich(
-          TextSpan(children: [
-            for (final (n, text) in verses) ...[
-              TextSpan(text: '$n ', style: theme.textTheme.labelSmall?.copyWith(color: theme.colorScheme.primary)),
-              TextSpan(text: '$text '),
+          TextSpan(
+            children: [
+              for (final (n, text) in verses) ...[
+                TextSpan(
+                  text: '$n ',
+                  style: theme.textTheme.labelSmall?.copyWith(
+                    color: theme.colorScheme.primary,
+                  ),
+                ),
+                TextSpan(text: '$text '),
+              ],
             ],
-          ]),
+          ),
           style: theme.textTheme.bodyLarge?.copyWith(height: 1.6),
         ),
         const SizedBox(height: 8),
         Row(
           children: [
-            Expanded(child: Text(bible.name(ref), style: theme.textTheme.bodySmall)),
-            TextButton(onPressed: () => onGo(ref), child: Text(t('Open in reader'))),
+            Expanded(
+              child: Text(bible.name(ref), style: theme.textTheme.bodySmall),
+            ),
+            TextButton(
+              onPressed: () => onGo(ref),
+              child: Text(t('Open in reader')),
+            ),
           ],
         ),
       ],
@@ -709,7 +960,12 @@ class _Passage extends StatelessWidget {
 
 /// Plan a sermon with Siege, and save it to sermon notes.
 class SermonPlanScreen extends StatefulWidget {
-  const SermonPlanScreen({super.key, required this.siege, required this.bible, required this.onGo});
+  const SermonPlanScreen({
+    super.key,
+    required this.siege,
+    required this.bible,
+    required this.onGo,
+  });
   final Siege siege;
   final SiegeBible bible;
   final ValueChanged<String> onGo;
@@ -720,7 +976,9 @@ class SermonPlanScreen extends StatefulWidget {
 
 class _SermonPlanScreenState extends State<SermonPlanScreen> {
   late final _topic = TextEditingController();
-  late final _passage = TextEditingController(text: widget.siege.from?.name ?? '');
+  late final _passage = TextEditingController(
+    text: widget.siege.from?.name ?? '',
+  );
   var audience = 'church';
   var minutes = 25.0;
   var richer = false;
@@ -739,29 +997,56 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
   String _title() {
     final m = RegExp(r'^##\s*(.+)$', multiLine: true).firstMatch(siege.plan);
     final title = m?[1]?.replaceAll('**', '').trim() ?? '';
-    return title.isNotEmpty ? title : (_topic.text.trim().isNotEmpty ? _topic.text.trim() : _passage.text.trim());
+    return title.isNotEmpty
+        ? title
+        : (_topic.text.trim().isNotEmpty
+              ? _topic.text.trim()
+              : _passage.text.trim());
   }
 
   void _save() {
     final settings = siege.settings;
     final id = Siege.newId();
     final now = DateTime.now();
-    final text = plainTextOf(siege.plan, widget.bible.name).replaceAll(RegExp(r'^#{1,3}\s*', multiLine: true), '');
+    final text = plainTextOf(
+      siege.plan,
+      widget.bible.name,
+    ).replaceAll(RegExp(r'^#{1,3}\s*', multiLine: true), '');
     saveSermons(settings, [
       ...sermonsOf(settings),
-      Sermon(id: id, title: _title(), date: now.toIso8601String().substring(0, 10), text: text, at: now.millisecondsSinceEpoch),
+      Sermon(
+        id: id,
+        title: _title(),
+        date: now.toIso8601String().substring(0, 10),
+        text: text,
+        at: now.millisecondsSinceEpoch,
+      ),
     ]);
     setState(() => savedId = id);
-    ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(t('Saved to sermon notes'))));
+    ScaffoldMessenger.of(
+      context,
+    ).showSnackBar(SnackBar(content: Text(t('Saved to sermon notes'))));
   }
 
   String _error(SiegeError e) => switch (e) {
-    SiegeError.signIn => t('Sermon plans need an account, so they can be shared out fairly.'),
-    SiegeError.locked => t('Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.'),
-    SiegeError.limit => t('That is all the sermon plans for today. Siege is back tomorrow.'),
-    SiegeError.resting => t('Siege is resting until tomorrow; everyone has used today’s free questions. The rest of the app works as usual.'),
-    SiegeError.offline => t('Siege needs a connection. Your saved answers still open, and the Bible works offline.'),
-    SiegeError.empty => t('Siege could not put an answer together. Try asking another way.'),
+    SiegeError.signIn => t(
+      'Sermon plans need an account, so they can be shared out fairly.',
+    ),
+    SiegeError.locked => t(
+      'Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.',
+    ),
+    SiegeError.limit => t(
+      'That is all the sermon plans for today. Siege is back tomorrow.',
+    ),
+    SiegeError.resting => t(
+      'Siege is resting until tomorrow; everyone has used today’s free questions. The rest of the app works as usual.',
+    ),
+    SiegeError.offline => t(
+      'Siege needs a connection. Your saved answers still open, and the Bible works offline.',
+    ),
+    SiegeError.empty => t(
+      'Siege could not put an answer together. Try asking another way.',
+    ),
     SiegeError.server => t('Something went wrong. Try again in a moment.'),
   };
 
@@ -776,29 +1061,62 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
           padding: const EdgeInsets.all(16),
           children: [
             if (!siege.unlocked) ...[
-              Text(t('Siege studies the passage and drafts a full plan you can save to your sermon notes.')),
+              Text(
+                t(
+                  'Siege studies the passage and drafts a full plan you can save to your sermon notes.',
+                ),
+              ),
               const SizedBox(height: 12),
-              Text(t('Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.'), style: theme.textTheme.bodySmall),
+              Text(
+                t(
+                  'Sermon plans and Go deeper are for supporters. Everyone can still ask Siege questions.',
+                ),
+                style: theme.textTheme.bodySmall,
+              ),
               SupportCard(page: siege.settings.supportPage, compact: true),
               if (!siege.signedIn) ...[
                 const SizedBox(height: 8),
-                Text(t('Already a supporter? Sign in to use them.'), style: theme.textTheme.bodySmall),
+                Text(
+                  t('Already a supporter? Sign in to use them.'),
+                  style: theme.textTheme.bodySmall,
+                ),
                 const SizedBox(height: 8),
-                Text(t('Sign in from You, Settings, Account and sync.'), style: theme.textTheme.bodySmall),
+                Text(
+                  t('Sign in from You, Settings, Account and sync.'),
+                  style: theme.textTheme.bodySmall,
+                ),
               ],
             ] else if (siege.plan.isNotEmpty) ...[
-              SiegeAnswer(text: siege.plan, bible: widget.bible, onGo: widget.onGo),
-              if (siege.planCredits.isNotEmpty) Text(siege.planCredits.join(' · '), style: theme.textTheme.bodySmall),
+              SiegeAnswer(
+                text: siege.plan,
+                bible: widget.bible,
+                onGo: widget.onGo,
+              ),
+              if (siege.planCredits.isNotEmpty)
+                Text(
+                  siege.planCredits.join(' · '),
+                  style: theme.textTheme.bodySmall,
+                ),
               const SizedBox(height: 12),
               Wrap(
                 spacing: 8,
                 runSpacing: 8,
                 children: [
-                  if (savedId == null) FilledButton(onPressed: _save, child: Text(t('Save to sermon notes'))),
+                  if (savedId == null)
+                    FilledButton(
+                      onPressed: _save,
+                      child: Text(t('Save to sermon notes')),
+                    ),
                   OutlinedButton(
                     onPressed: () {
-                      Clipboard.setData(ClipboardData(text: plainTextOf(siege.plan, widget.bible.name)));
-                      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(t('Copied'))));
+                      Clipboard.setData(
+                        ClipboardData(
+                          text: plainTextOf(siege.plan, widget.bible.name),
+                        ),
+                      );
+                      ScaffoldMessenger.of(
+                        context,
+                      ).showSnackBar(SnackBar(content: Text(t('Copied'))));
                     },
                     child: Text(t('Copy')),
                   ),
@@ -812,12 +1130,25 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
                 ],
               ),
               const SizedBox(height: 12),
-              Text(t('A plan to pray over and make your own: check every verse and add your own stories.'), style: theme.textTheme.bodySmall),
+              Text(
+                t(
+                  'A plan to pray over and make your own: check every verse and add your own stories.',
+                ),
+                style: theme.textTheme.bodySmall,
+              ),
             ] else ...[
               SegmentedButton<bool>(
                 segments: [
-                  ButtonSegment(value: false, label: Text(t('Sermon plan')), icon: const Icon(Icons.campaign_outlined)),
-                  ButtonSegment(value: true, label: Text(t('Small group guide')), icon: const Icon(Icons.groups_outlined)),
+                  ButtonSegment(
+                    value: false,
+                    label: Text(t('Sermon plan')),
+                    icon: const Icon(Icons.campaign_outlined),
+                  ),
+                  ButtonSegment(
+                    value: true,
+                    label: Text(t('Small group guide')),
+                    icon: const Icon(Icons.groups_outlined),
+                  ),
                 ],
                 selected: {group},
                 onSelectionChanged: (v) => setState(() {
@@ -827,24 +1158,40 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
                 }),
               ),
               const SizedBox(height: 6),
-              Text(group ? t('Questions to lead a group') : t('For preaching'), style: theme.textTheme.bodySmall),
+              Text(
+                group ? t('Questions to lead a group') : t('For preaching'),
+                style: theme.textTheme.bodySmall,
+              ),
               const SizedBox(height: 8),
               TextField(
                 controller: _topic,
                 maxLength: 300,
-                decoration: InputDecoration(labelText: t('Topic'), hintText: t('For example: hope in suffering')),
+                decoration: InputDecoration(
+                  labelText: t('Topic'),
+                  hintText: t('For example: hope in suffering'),
+                ),
               ),
               TextField(
                 controller: _passage,
                 maxLength: 60,
-                decoration: InputDecoration(labelText: t('Main passage (optional)'), hintText: t('For example: Romans 8:18-30')),
+                decoration: InputDecoration(
+                  labelText: t('Main passage (optional)'),
+                  hintText: t('For example: Romans 8:18-30'),
+                ),
               ),
               const SizedBox(height: 8),
               DropdownButtonFormField<String>(
                 key: ValueKey('audience $group'),
                 initialValue: audience,
-                decoration: InputDecoration(labelText: group ? t('Who is in the group') : t('Who will hear it')),
-                items: [for (final (k, name) in audiences) DropdownMenuItem(value: k, child: Text(t(name)))],
+                decoration: InputDecoration(
+                  labelText: group
+                      ? t('Who is in the group')
+                      : t('Who will hear it'),
+                ),
+                items: [
+                  for (final (k, name) in audiences)
+                    DropdownMenuItem(value: k, child: Text(t(name))),
+                ],
                 onChanged: (v) => setState(() => audience = v ?? 'church'),
               ),
               const SizedBox(height: 16),
@@ -863,20 +1210,42 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
                   value: richer,
                   onChanged: (v) => setState(() => richer = v ?? false),
                   title: Text(t('Richer plan')),
-                  subtitle: Text(t('Studies longer and writes in more depth. Takes a few minutes.')),
+                  subtitle: Text(
+                    t(
+                      'Studies longer and writes in more depth. Takes a few minutes.',
+                    ),
+                  ),
                 ),
               const SizedBox(height: 8),
               FilledButton(
-                onPressed: siege.planning || (_topic.text.trim().isEmpty && _passage.text.trim().isEmpty)
+                onPressed:
+                    siege.planning ||
+                        (_topic.text.trim().isEmpty &&
+                            _passage.text.trim().isEmpty)
                     ? null
-                    : () => siege.planSermon(topic: _topic.text, passage: _passage.text, audience: audience, minutes: minutes.round(), richer: richer, group: group),
-                child: Text(siege.planning ? t('Planning…') : group ? t('Write the group guide') : t('Plan the sermon')),
+                    : () => siege.planSermon(
+                        topic: _topic.text,
+                        passage: _passage.text,
+                        audience: audience,
+                        minutes: minutes.round(),
+                        richer: richer,
+                        group: group,
+                      ),
+                child: Text(
+                  siege.planning
+                      ? t('Planning…')
+                      : group
+                      ? t('Write the group guide')
+                      : t('Plan the sermon'),
+                ),
               ),
               if (siege.planning) ...[
                 const SizedBox(height: 12),
                 SiegeBrain(
                   stage: brainStageOf(siege.planStatus?.text),
-                  also: [for (final x in siege.planThreads) brainStageOf(x.text)],
+                  also: [
+                    for (final x in siege.planThreads) brainStageOf(x.text),
+                  ],
                   size: BrainSize.medium,
                 ),
               ],
@@ -884,18 +1253,40 @@ class _SermonPlanScreenState extends State<SermonPlanScreen> {
                 Padding(
                   padding: const EdgeInsets.only(top: 12),
                   child: Text(
-                    siege.planStatus == null ? t('Studying the passage. A full plan takes about a minute.') : fill(t(siege.planStatus!.text), siege.planStatus!.values),
-                    style: theme.textTheme.bodyMedium?.copyWith(fontStyle: FontStyle.italic),
+                    siege.planStatus == null
+                        ? t(
+                            'Studying the passage. A full plan takes about a minute.',
+                          )
+                        : fill(
+                            t(siege.planStatus!.text),
+                            siege.planStatus!.values,
+                          ),
+                    style: theme.textTheme.bodyMedium?.copyWith(
+                      fontStyle: FontStyle.italic,
+                    ),
                   ),
                 ),
               if (siege.left case final left?)
                 Padding(
                   padding: const EdgeInsets.only(top: 8),
-                  child: Text(left.unlimited ? t('No daily limit') : fill(t('{n} sermon plans left today'), {'n': '${left.sermons}'}), style: theme.textTheme.bodySmall),
+                  child: Text(
+                    left.unlimited
+                        ? t('No daily limit')
+                        : fill(t('{n} sermon plans left today'), {
+                            'n': '${left.sermons}',
+                          }),
+                    style: theme.textTheme.bodySmall,
+                  ),
                 ),
             ],
             if (siege.planError case final e?)
-              Card(margin: const EdgeInsets.only(top: 12), child: Padding(padding: const EdgeInsets.all(12), child: Text(_error(e)))),
+              Card(
+                margin: const EdgeInsets.only(top: 12),
+                child: Padding(
+                  padding: const EdgeInsets.all(12),
+                  child: Text(_error(e)),
+                ),
+              ),
           ],
         ),
       ),
@@ -933,12 +1324,24 @@ class _SiegeSettingsScreenState extends State<SiegeSettingsScreen> {
           children: [
             DropdownButtonFormField<String>(
               initialValue: siege.tradition ?? '',
-              decoration: InputDecoration(labelText: t('Your church tradition'), helperText: t('Siege still shows where other Christians read things differently.'), helperMaxLines: 3),
+              decoration: InputDecoration(
+                labelText: t('Your church tradition'),
+                helperText: t(
+                  'Siege still shows where other Christians read things differently.',
+                ),
+                helperMaxLines: 3,
+              ),
               items: [
-                DropdownMenuItem(value: '', child: Text(t('Not set: show every view'))),
-                for (final (k, name) in traditions) DropdownMenuItem(value: k, child: Text(t(name))),
+                DropdownMenuItem(
+                  value: '',
+                  child: Text(t('Not set: show every view')),
+                ),
+                for (final (k, name) in traditions)
+                  DropdownMenuItem(value: k, child: Text(t(name))),
               ],
-              onChanged: (v) => v == null || v.isEmpty ? siege.saveSettings(clearTradition: true) : siege.saveSettings(tradition: v),
+              onChanged: (v) => v == null || v.isEmpty
+                  ? siege.saveSettings(clearTradition: true)
+                  : siege.saveSettings(tradition: v),
             ),
             const SizedBox(height: 16),
             DropdownButtonFormField<String>(
@@ -958,14 +1361,27 @@ class _SiegeSettingsScreenState extends State<SiegeSettingsScreen> {
                 value: siege.memory,
                 onChanged: (v) => siege.saveSettings(memory: v),
                 title: Text(t('Let Siege remember things')),
-                subtitle: Text(t('Siege may ask to keep short facts, like your church role or what you are studying. Nothing is kept unless you tap Keep.')),
+                subtitle: Text(
+                  t(
+                    'Siege may ask to keep short facts, like your church role or what you are studying. Nothing is kept unless you tap Keep.',
+                  ),
+                ),
               ),
               const SizedBox(height: 8),
-              Text(t('What Siege remembers'), style: theme.textTheme.titleSmall),
+              Text(
+                t('What Siege remembers'),
+                style: theme.textTheme.titleSmall,
+              ),
               if (siege.memories == null)
-                Padding(padding: const EdgeInsets.all(8), child: Text(t('Loading…')))
+                Padding(
+                  padding: const EdgeInsets.all(8),
+                  child: Text(t('Loading…')),
+                )
               else if (siege.memories!.isEmpty)
-                Padding(padding: const EdgeInsets.all(8), child: Text(t('Nothing yet.')))
+                Padding(
+                  padding: const EdgeInsets.all(8),
+                  child: Text(t('Nothing yet.')),
+                )
               else ...[
                 for (final m in siege.memories!)
                   ListTile(
@@ -977,18 +1393,33 @@ class _SiegeSettingsScreenState extends State<SiegeSettingsScreen> {
                       onPressed: () => siege.forgetMemory(m.id),
                     ),
                   ),
-                Align(alignment: Alignment.centerLeft, child: TextButton(onPressed: siege.forgetAll, child: Text(t('Forget everything')))),
+                Align(
+                  alignment: Alignment.centerLeft,
+                  child: TextButton(
+                    onPressed: siege.forgetAll,
+                    child: Text(t('Forget everything')),
+                  ),
+                ),
               ],
             ],
             const SizedBox(height: 24),
             const OfflineSiegeCard(),
             const SizedBox(height: 16),
-            Text(t('Siege is an AI trained on the Bible, made only for this app. It can still make mistakes, so check the verses and talk with your pastor.'), style: theme.textTheme.bodySmall),
+            Text(
+              t(
+                'Siege is an AI trained on the Bible, made only for this app. It can still make mistakes, so check the verses and talk with your pastor.',
+              ),
+              style: theme.textTheme.bodySmall,
+            ),
             const SizedBox(height: 8),
             Text(
               siege.signedIn
-                  ? t('Your conversations and the facts you keep are stored in your account until you delete them. Deleting your account removes them.')
-                  : t('What you ask is sent to answer it and is not stored on the server. Only a count of questions is kept, for fair use.'),
+                  ? t(
+                      'Your conversations and the facts you keep are stored in your account until you delete them. Deleting your account removes them.',
+                    )
+                  : t(
+                      'What you ask is sent to answer it and is not stored on the server. Only a count of questions is kept, for fair use.',
+                    ),
               style: theme.textTheme.bodySmall,
             ),
           ],
@@ -1001,7 +1432,11 @@ class _SiegeSettingsScreenState extends State<SiegeSettingsScreen> {
 /// The questions Siege suggests asking next: gold-edged buttons that rise in
 /// one after another when the answer lands, and ask the question when tapped.
 class NextQuestions extends StatefulWidget {
-  const NextQuestions({super.key, required this.questions, required this.onAsk});
+  const NextQuestions({
+    super.key,
+    required this.questions,
+    required this.onAsk,
+  });
 
   final List<String> questions;
   final void Function(String question) onAsk;
@@ -1010,8 +1445,12 @@ class NextQuestions extends StatefulWidget {
   State<NextQuestions> createState() => _NextQuestionsState();
 }
 
-class _NextQuestionsState extends State<NextQuestions> with SingleTickerProviderStateMixin {
-  late final AnimationController _in = AnimationController(vsync: this, duration: const Duration(milliseconds: 560));
+class _NextQuestionsState extends State<NextQuestions>
+    with SingleTickerProviderStateMixin {
+  late final AnimationController _in = AnimationController(
+    vsync: this,
+    duration: const Duration(milliseconds: 560),
+  );
 
   @override
   void didChangeDependencies() {
@@ -1050,13 +1489,20 @@ class _NextQuestionsState extends State<NextQuestions> with SingleTickerProvider
                   animation: _in,
                   builder: (context, child) {
                     final v = Curves.easeOutQuint.transform(
-                      ((_in.value - starts[k.clamp(0, 2)]) / 0.75).clamp(0.0, 1.0),
+                      ((_in.value - starts[k.clamp(0, 2)]) / 0.75).clamp(
+                        0.0,
+                        1.0,
+                      ),
                     );
                     return Opacity(
                       opacity: v,
                       child: Transform.translate(
                         offset: Offset(0, 10 * (1 - v)),
-                        child: Transform.scale(scale: 0.96 + 0.04 * v, alignment: Alignment.centerLeft, child: child),
+                        child: Transform.scale(
+                          scale: 0.96 + 0.04 * v,
+                          alignment: Alignment.centerLeft,
+                          child: child,
+                        ),
                       ),
                     );
                   },
@@ -1065,8 +1511,15 @@ class _NextQuestionsState extends State<NextQuestions> with SingleTickerProvider
                     child: Ink(
                       decoration: BoxDecoration(
                         borderRadius: BorderRadius.circular(22),
-                        border: Border.all(color: gold.withValues(alpha: k == 0 ? 1 : 0.55)),
-                        gradient: LinearGradient(colors: [gold.withValues(alpha: 0.16), gold.withValues(alpha: 0.04)]),
+                        border: Border.all(
+                          color: gold.withValues(alpha: k == 0 ? 1 : 0.55),
+                        ),
+                        gradient: LinearGradient(
+                          colors: [
+                            gold.withValues(alpha: 0.16),
+                            gold.withValues(alpha: 0.04),
+                          ],
+                        ),
                       ),
                       child: InkWell(
                         borderRadius: BorderRadius.circular(22),
@@ -1078,9 +1531,18 @@ class _NextQuestionsState extends State<NextQuestions> with SingleTickerProvider
                             child: Row(
                               mainAxisSize: MainAxisSize.min,
                               children: [
-                                Flexible(child: Text(q, style: theme.textTheme.bodyMedium)),
+                                Flexible(
+                                  child: Text(
+                                    q,
+                                    style: theme.textTheme.bodyMedium,
+                                  ),
+                                ),
                                 const SizedBox(width: 10),
-                                Icon(Icons.arrow_forward, size: 16, color: gold),
+                                Icon(
+                                  Icons.arrow_forward,
+                                  size: 16,
+                                  color: gold,
+                                ),
                               ],
                             ),
                           ),
@@ -1114,12 +1576,21 @@ class LiteTag extends StatelessWidget {
           Container(
             width: 7,
             height: 7,
-            decoration: BoxDecoration(shape: BoxShape.circle, color: gold, boxShadow: [BoxShadow(color: gold, blurRadius: 8)]),
+            decoration: BoxDecoration(
+              shape: BoxShape.circle,
+              color: gold,
+              boxShadow: [BoxShadow(color: gold, blurRadius: 8)],
+            ),
           ),
           const SizedBox(width: 8),
           Text(
-            (device ? t('Siege offline, on this phone') : t('Siege lite, offline')).toUpperCase(),
-            style: Theme.of(context).textTheme.labelSmall?.copyWith(color: gold, letterSpacing: 2),
+            (device
+                    ? t('Siege offline, on this phone')
+                    : t('Siege lite, offline'))
+                .toUpperCase(),
+            style: Theme.of(
+              context,
+            ).textTheme.labelSmall?.copyWith(color: gold, letterSpacing: 2),
           ),
         ],
       ),
@@ -1146,7 +1617,10 @@ class OfflineSiegeCard extends StatelessWidget {
           gradient: RadialGradient(
             center: Alignment.topRight,
             radius: 1.5,
-            colors: [gold.withValues(alpha: 0.16), theme.colorScheme.surface.withValues(alpha: 0)],
+            colors: [
+              gold.withValues(alpha: 0.16),
+              theme.colorScheme.surface.withValues(alpha: 0),
+            ],
           ),
         ),
         child: Column(
@@ -1154,29 +1628,63 @@ class OfflineSiegeCard extends StatelessWidget {
           children: [
             Row(
               children: [
-                Icon(offline.ready ? Icons.offline_bolt : Icons.download_for_offline_outlined, color: gold),
+                Icon(
+                  offline.ready
+                      ? Icons.offline_bolt
+                      : Icons.download_for_offline_outlined,
+                  color: gold,
+                ),
                 const SizedBox(width: 10),
-                Expanded(child: Text(t('Offline Siege'), style: const TextStyle(fontFamily: 'Spectral', fontSize: 22, fontWeight: FontWeight.w600))),
+                Expanded(
+                  child: Text(
+                    t('Offline Siege'),
+                    style: const TextStyle(
+                      fontFamily: 'Spectral',
+                      fontSize: 22,
+                      fontWeight: FontWeight.w600,
+                    ),
+                  ),
+                ),
               ],
             ),
             const SizedBox(height: 8),
             Text(
               offline.ready
-                  ? t('Downloaded. With no connection, Siege writes its answers on this phone, from the verses and notes it finds here.')
-                  : t('An optional download of about 1.1 GB, best over Wi-Fi. With no connection, Siege then writes its answers on this phone instead of only listing verses. Answers are shorter and simpler than online.'),
-              style: theme.textTheme.bodyMedium?.copyWith(color: theme.colorScheme.onSurfaceVariant, height: 1.45),
+                  ? t(
+                      'Downloaded. With no connection, Siege writes its answers on this phone, from the verses and notes it finds here.',
+                    )
+                  : t(
+                      'An optional download of about 1.1 GB, best over Wi-Fi. With no connection, Siege then writes its answers on this phone instead of only listing verses. Answers are shorter and simpler than online.',
+                    ),
+              style: theme.textTheme.bodyMedium?.copyWith(
+                color: theme.colorScheme.onSurfaceVariant,
+                height: 1.45,
+              ),
             ),
             const SizedBox(height: 14),
             if (offline.state == OfflineState.downloading) ...[
               ClipRRect(
                 borderRadius: BorderRadius.circular(6),
-                child: LinearProgressIndicator(value: offline.progress, minHeight: 8),
+                child: LinearProgressIndicator(
+                  value: offline.progress,
+                  minHeight: 8,
+                ),
               ),
               const SizedBox(height: 8),
               Row(
                 children: [
-                  Expanded(child: Text(fill(t('{n}% downloaded'), {'n': ((offline.progress ?? 0) * 100).floor()}), style: theme.textTheme.bodySmall)),
-                  TextButton(onPressed: offline.cancel, child: Text(t('Pause'))),
+                  Expanded(
+                    child: Text(
+                      fill(t('{n}% downloaded'), {
+                        'n': ((offline.progress ?? 0) * 100).floor(),
+                      }),
+                      style: theme.textTheme.bodySmall,
+                    ),
+                  ),
+                  TextButton(
+                    onPressed: offline.cancel,
+                    child: Text(t('Pause')),
+                  ),
                 ],
               ),
             ] else if (offline.ready)
@@ -1189,7 +1697,14 @@ class OfflineSiegeCard extends StatelessWidget {
               if (offline.state == OfflineState.failed)
                 Padding(
                   padding: const EdgeInsets.only(bottom: 8),
-                  child: Text(t('The download stopped. Try again: it carries on from where it was.'), style: theme.textTheme.bodySmall?.copyWith(color: theme.colorScheme.error)),
+                  child: Text(
+                    t(
+                      'The download stopped. Try again: it carries on from where it was.',
+                    ),
+                    style: theme.textTheme.bodySmall?.copyWith(
+                      color: theme.colorScheme.error,
+                    ),
+                  ),
                 ),
               FilledButton.icon(
                 style: FilledButton.styleFrom(minimumSize: const Size(0, 48)),

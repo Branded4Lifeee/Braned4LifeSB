@@ -51,5 +51,23 @@ The "Check the Android project" step in build.yml fails if any of these go.
 - The universal one must stay in every release under the name
   `branded-4-life.apk`: apps up to 1.14.0 only know that one.
 
+## Keeping the APK small (2026-12-23, owner: "Do all 3 and i need more ways of making it smaller")
+- Native code is compressed in the APK (`useLegacyPackaging` in
+  android/app/build.gradle.kts); Android unpacks it as it installs.
+- tool/pack_assets.sh packs the databases again with xz just before the build.
+  In the repository they stay gzip, for the website and the tests. Unpack.kt
+  reads both.
+- `--split-debug-info` keeps function names out of the APK. They are the
+  `symbols` artifact of each Build; `flutter symbolize` needs them to read a
+  crash report.
+- Longer sounds and the translations other than the King James are not in the
+  APK. tool/build_extras.py packs them for the `extras-1` release, which the
+  `extras` job makes at the first publish, and lib/offline/extras.dart fetches
+  each when it is first wanted. pubspec.yaml lists the sounds that stay in.
+  assets/kjv.db.gz comes from `tool/build_extras.py --kjv`; run it again if
+  translations.db.gz changes, and raise `kjvVersion` and the extras number.
+- Phones updating from 1.14.0 or earlier keep their unpacked
+  translations-2.db, so they lose nothing.
+
 ## Open questions
 - None. No release is made here; v1.7.2 stays the owner's call.

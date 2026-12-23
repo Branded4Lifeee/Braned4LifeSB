@@ -163,6 +163,8 @@ class MainActivity : FlutterActivity() {
             .setMethodCallHandler(device)
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/passkeys")
             .setMethodCallHandler(Passkeys(this))
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/unpack")
+            .setMethodCallHandler(Unpack(applicationContext))
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/push")
             .setMethodCallHandler(PushChannel(applicationContext))
         EventChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/shake")

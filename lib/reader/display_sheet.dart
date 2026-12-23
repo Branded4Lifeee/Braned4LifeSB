@@ -1,20 +1,68 @@
 import 'package:flutter/material.dart';
 
 import '../data/bible_repository.dart';
+import '../offline/extras.dart';
 import '../settings.dart';
 import '../i18n/i18n.dart';
 
-class DisplaySheet extends StatelessWidget {
+class DisplaySheet extends StatefulWidget {
   const DisplaySheet({
     super.key,
     required this.settings,
     this.translations = Translation.values,
+    this.repository,
   });
 
   final Settings settings;
 
   /// The older translations on offer where the phone is.
   final List<Translation> translations;
+
+  /// Says which of them are on the phone, and fetches the others.
+  final BibleRepository? repository;
+
+  @override
+  State<DisplaySheet> createState() => _DisplaySheetState();
+}
+
+class _DisplaySheetState extends State<DisplaySheet> {
+  Settings get settings => widget.settings;
+  List<Translation> get translations => widget.translations;
+
+  /// The translation being fetched, and why the last one did not come.
+  Translation? _fetching;
+  String? _problem;
+
+  bool _here(Translation each) => widget.repository?.has(each) ?? true;
+
+  Future<void> _choose(Translation? each) async {
+    final extras = widget.repository?.extras;
+    if (each != null && !_here(each) && extras != null) {
+      setState(() {
+        _fetching = each;
+        _problem = null;
+      });
+      try {
+        await extras.get('bible/${each.name}');
+      } on ExtraProblem catch (problem) {
+        if (mounted && _fetching == each) {
+          setState(() {
+            _fetching = null;
+            _problem = problem.message;
+          });
+        }
+        return;
+      }
+      // Something else was chosen meanwhile.
+      if (_fetching != each) return;
+    }
+    settings.beside = each;
+    if (mounted) {
+      setState(() => _fetching = _problem = null);
+    } else {
+      _fetching = null;
+    }
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -58,10 +106,33 @@ class DisplaySheet extends StatelessWidget {
                   selected: each == null
                       ? !translations.contains(settings.beside)
                       : settings.beside == each,
-                  onSelected: (_) => settings.beside = each,
+                  avatar: each == null || _here(each)
+                      ? null
+                      : _fetching == each
+                      ? const CircularProgressIndicator(strokeWidth: 2)
+                      : const Icon(Icons.download, size: 18),
+                  onSelected: (_) => _choose(each),
                 ),
             ],
           ),
+          if (_problem case final problem?)
+            Padding(
+              padding: const EdgeInsets.only(top: 8),
+              child: Text(
+                t(problem),
+                style: TextStyle(color: Theme.of(context).colorScheme.error),
+              ),
+            )
+          else if (!translations.every(_here))
+            Padding(
+              padding: const EdgeInsets.only(top: 8),
+              child: Text(
+                t(
+                  'Ones with an arrow download the first time, about 2 MB each. After that they work with no connection.',
+                ),
+                style: Theme.of(context).textTheme.bodySmall,
+              ),
+            ),
           SwitchListTile(
             title: Text(t('Art beside the text')),
             subtitle: Text(t('Engravings next to what they picture')),

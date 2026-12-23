@@ -43,10 +43,24 @@ flutter:
     - assets/scenes.json
     - assets/listen.json
     - assets/reading.json
-    - assets/sounds/
+    # Short sounds. The rest are fetched when first wanted
+    # (lib/offline/extras.dart).
+    - assets/sounds/bells.mp3
+    - assets/sounds/birds.mp3
+    - assets/sounds/cymbals.mp3
+    - assets/sounds/flute.mp3
+    - assets/sounds/harp.mp3
+    - assets/sounds/lyre.mp3
+    - assets/sounds/rush.mp3
+    - assets/sounds/shofar.mp3
+    - assets/sounds/splash.mp3
+    - assets/sounds/stone.mp3
+    - assets/sounds/tambourine.mp3
+    - assets/sounds/thunder.mp3
+    - assets/sounds/trumpet.mp3
     - assets/games/
     - assets/study.db.gz
-    - assets/translations.db.gz
+    - assets/kjv.db.gz
     - assets/layout.db.gz
     - assets/topics.db.gz
     - assets/greek_apocrypha.db.gz

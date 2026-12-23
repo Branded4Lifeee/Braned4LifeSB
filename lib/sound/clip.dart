@@ -254,22 +254,26 @@ class _ClipPageState extends State<ClipPage> {
       final name =
           'verse-${_book.code}-${_at.chapter}-$_from-$_to'
           '${_tall ? '-reel' : ''}-$_mode.mp4';
-      await device.makeClip(
-        clipPlan(
-          name: name,
-          ref: _ref,
-          code: _book.code,
-          chapter: _at.chapter,
-          verses: _verses,
-          from: _from,
-          to: _to,
-          sound: await _sound(),
-          scenes: await Scenes.load(),
-          mode: _mode,
-          tall: _tall,
-          picture: await _picture(pictures),
-        ),
+      final plan = clipPlan(
+        name: name,
+        ref: _ref,
+        code: _book.code,
+        chapter: _at.chapter,
+        verses: _verses,
+        from: _from,
+        to: _to,
+        sound: await _sound(),
+        scenes: await Scenes.load(),
+        mode: _mode,
+        tall: _tall,
+        picture: await _picture(pictures),
       );
+      await widget.repository.extras?.getSounds([
+        ...(plan['beds'] as Map<String, Object?>).keys,
+        for (final hit in plan['hits'] as List<List<Object>>)
+          hit.first as String,
+      ]);
+      await device.makeClip(plan);
       if (mounted) setState(() => _made = name);
     } on Object catch (error) {
       debugPrint('No video: $error');

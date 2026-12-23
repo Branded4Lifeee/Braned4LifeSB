@@ -1,7 +1,9 @@
 # Changelog
 
 ## 1.15.0 (2026-12-23)
-- Smaller updates: from the next one on, the app downloads the file made for your kind of phone, about 147 MB on most phones instead of 183.
+- A much smaller app. The books are packed tighter, and the longer sounds and most of the other translations now download the first time you use them, then work with no connection. Phones that already have the translations keep them.
+- Offline downloads, under You, can fetch every sound and translation ahead of time.
+- From the next update on, the app downloads the smaller file made for your kind of phone.
 - The release page and the website now have a file for newer phones (64-bit), one for older phones (32-bit), and one that works on any phone.
 ## 1.14.0 (2026-12-23)
 - Calls connect more reliably, also on mobile data, and no longer crash when a Bluetooth headset is paired.

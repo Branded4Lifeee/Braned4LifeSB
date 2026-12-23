@@ -703,6 +703,7 @@ class ReaderScreenState extends State<ReaderScreen> {
                 builder: (_) => DisplaySheet(
                   settings: settings,
                   translations: widget.repository.translations,
+                  repository: widget.repository,
                 ),
               ),
             ),

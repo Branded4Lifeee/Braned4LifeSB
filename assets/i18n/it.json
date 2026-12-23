@@ -1501,5 +1501,15 @@
  "Take a photo": "Scatta una foto",
  "Call back": "Richiama",
  "This video cannot be played.": "Questo video non si può riprodurre.",
- "Missed voice call": "Chiamata vocale persa"
+ "Missed voice call": "Chiamata vocale persa",
+ "Ones with an arrow download the first time, about 2 MB each. After that they work with no connection.": "Quelle con una freccia si scaricano la prima volta, circa 2 MB ciascuna. Poi funzionano senza connessione.",
+ "Other translations, about {size}": "Altre traduzioni, circa {size}",
+ "Sounds and hymns, about {size}": "Suoni e inni, circa {size}",
+ "In the app": "Nell’app",
+ "{size} on this phone": "{size} su questo telefono",
+ "About {size}": "Circa {size}",
+ "Sounds and hymns": "Suoni e inni",
+ "About 11 MB. Each also downloads by itself the first time it is heard.": "Circa 11 MB. Ognuno si scarica anche da solo la prima volta che si sente.",
+ "Other translations": "Altre traduzioni",
+ "Sounds": "Suoni"
 }

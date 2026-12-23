@@ -10,6 +10,7 @@ import '../stories/picture_store.dart';
 import '../ui/gallery.dart';
 import '../voice/voices.dart';
 import 'downloads.dart';
+import 'extras.dart';
 
 /// "4 MB", "1.2 GB".
 String sizeWords(num bytes) {
@@ -48,6 +49,7 @@ mixin _Watch<T extends StatefulWidget> on State<T> {
       downloads,
       ?downloads.pictures,
       ?downloads.voices,
+      ?downloads.extras,
     ])..addListener(_changed);
     _changed();
   }
@@ -190,6 +192,17 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
 
   final _pictures = <PictureSet, ({int items, int bytes})>{};
   final _voices = <Voice, int>{};
+  var _sounds = (items: 0, bytes: 0);
+  final _bibles = <Translation, int>{};
+
+  bool get _soundsHere => _sounds.items >= Extras.sounds.length;
+
+  /// The translations still to fetch, of those on offer here.
+  List<Translation> get _biblesToGet => [
+    if (downloads.extras != null)
+      for (final each in widget.repository.translations)
+        if (!widget.repository.has(each)) each,
+  ];
 
   /// The books the chosen voice has whole on the phone.
   var _voiceBooks = const <String, ({int chapters, int bytes})>{};
@@ -227,7 +240,7 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
   /// What is still to download for everything: the books the chosen voice has
   /// not got whole, and about how many megabytes in all (null where the
   /// voice's size is not known ahead).
-  ({List<Book> books, double? megabytes, bool pictures}) _still() {
+  ({List<Book> books, double? megabytes, bool pictures, bool extras}) _still() {
     final voice = _voice;
     var megabytes = 0.0;
     var known = true;
@@ -242,6 +255,10 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
         megabytes += size * (1 - here / set.items);
       }
     }
+    final bibles = _biblesToGet.length;
+    final sounds = downloads.extras != null && !_soundsHere;
+    megabytes += bibles * 1.7;
+    if (sounds) megabytes += 11 * (1 - _sounds.items / Extras.sounds.length);
     final books = <Book>[];
     if (voice.kind != VoiceKind.phone && downloads.voices != null) {
       final sizes = _sizes[voice.id];
@@ -260,6 +277,7 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
       books: books,
       megabytes: known ? megabytes : null,
       pictures: pictures && downloads.pictures != null,
+      extras: sounds || bibles > 0,
     );
   }
 
@@ -292,6 +310,8 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
       );
       if (go != true || !mounted) return;
     }
+    _biblesToGet.forEach(downloads.fetchBible);
+    if (downloads.extras != null && !_soundsHere) downloads.fetchSounds();
     if (downloads.pictures != null) {
       for (final set in PictureSet.values) {
         if ((_pictures[set]?.items ?? 0) < set.items) {
@@ -310,12 +330,15 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
     final still = _still();
     final voice = _voice;
     final jobs = [
+      for (final each in Translation.values)
+        ?downloads.job(Downloads.bibleId(each)),
+      ?downloads.job(Downloads.soundsId),
       for (final set in PictureSet.values)
         ?downloads.job(Downloads.picturesId(set)),
       ?downloads.job(Downloads.voiceId(voice, 'everything')),
     ].where((job) => job.active).toList();
     final busy = jobs.isNotEmpty;
-    final done = !still.pictures && still.books.isEmpty;
+    final done = !still.pictures && !still.extras && still.books.isEmpty;
     final megabytes = still.megabytes;
     Widget line(String text, bool here) => Padding(
       padding: const EdgeInsets.symmetric(vertical: 2),
@@ -367,6 +390,16 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
               ),
               true,
             ),
+            if (downloads.extras != null) ...[
+              line(
+                fill(t('Other translations, about {size}'), {'size': '10 MB'}),
+                _biblesToGet.isEmpty,
+              ),
+              line(
+                fill(t('Sounds and hymns, about {size}'), {'size': '11 MB'}),
+                _soundsHere,
+              ),
+            ],
             if (downloads.pictures != null) ...[
               line(
                 fill(t('Story book pictures, about {size}'), {'size': '52 MB'}),
@@ -413,6 +446,10 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
                   ),
               TextButton(
                 onPressed: () {
+                  for (final each in Translation.values) {
+                    downloads.stop(Downloads.bibleId(each));
+                  }
+                  downloads.stop(Downloads.soundsId);
                   for (final set in PictureSet.values) {
                     downloads.stop(Downloads.picturesId(set));
                   }
@@ -443,6 +480,14 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
 
   @override
   Future<void> look() async {
+    if (downloads.extras case final store?) {
+      _sounds = await store.onPhone([
+        for (final name in Extras.sounds) 'sound/$name',
+      ]);
+      for (final each in Translation.values) {
+        _bibles[each] = (await store.onPhone(['bible/${each.name}'])).bytes;
+      }
+    }
     if (downloads.pictures case final store?) {
       for (final set in PictureSet.values) {
         _pictures[set] = await store.onPhone(set);
@@ -459,7 +504,9 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
   }
 
   int get _total =>
-      _pictures.values.fold(0, (sum, each) => sum + each.bytes) +
+      _sounds.bytes +
+      _bibles.values.fold<int>(0, (sum, bytes) => sum + bytes) +
+      _pictures.values.fold<int>(0, (sum, each) => sum + each.bytes) +
       _voices.values.fold(0, (sum, bytes) => sum + bytes);
 
   Widget _set(PictureSet set, String title, String about) {
@@ -485,6 +532,52 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
             },
     );
   }
+
+  Widget _bible(Translation each) {
+    final id = Downloads.bibleId(each);
+    final bytes = _bibles[each] ?? 0;
+    return _Row(
+      title: t(each.title),
+      under: widget.repository.carries(each)
+          ? t('In the app')
+          : bytes > 0
+          ? fill(t('{size} on this phone'), {'size': sizeWords(bytes)})
+          : fill(t('About {size}'), {'size': '2 MB'}),
+      job: downloads.job(id),
+      onDownload: widget.repository.has(each)
+          ? null
+          : () => downloads.fetchBible(each),
+      onStop: () => downloads.stop(id),
+      onRemove: bytes == 0
+          ? null
+          : () async {
+              if (await _sure(context, '${each.title} will be removed.')) {
+                await downloads.extras!.remove(['bible/${each.name}']);
+              }
+            },
+    );
+  }
+
+  Widget _soundsRow() => _Row(
+    title: t('Sounds and hymns'),
+    under: _soundsHere
+        ? '${sizeWords(_sounds.bytes)}, all on this phone'
+        : t(
+            'About 11 MB. Each also downloads by itself the first time it is heard.',
+          ),
+    job: downloads.job(Downloads.soundsId),
+    onDownload: _soundsHere ? null : downloads.fetchSounds,
+    onStop: () => downloads.stop(Downloads.soundsId),
+    onRemove: _sounds.items == 0
+        ? null
+        : () async {
+            if (await _sure(context, 'The sounds will be removed.')) {
+              await downloads.extras!.remove([
+                for (final name in Extras.sounds) 'sound/$name',
+              ]);
+            }
+          },
+  );
 
   @override
   Widget build(BuildContext context) {
@@ -522,6 +615,12 @@ class _OfflineScreenState extends State<OfflineScreen> with _Watch {
             ),
           ),
           _all(context),
+          if (downloads.extras != null) ...[
+            _heading(context, t('Other translations')),
+            for (final each in widget.repository.translations) _bible(each),
+            _heading(context, t('Sounds')),
+            _soundsRow(),
+          ],
           if (downloads.pictures != null) ...[
             _heading(context, 'Pictures'),
             _set(
