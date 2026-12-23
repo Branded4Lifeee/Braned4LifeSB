@@ -15,6 +15,8 @@
   import { saving } from './user/status.svelte';
   import BackupNudge from './BackupNudge.svelte';
   import DayStart from './DayStart.svelte';
+  import Invite from './room/Invite.svelte';
+  import { settings as chosen } from './settings.svelte';
   import { aroundOf, aroundText } from './page/around.svelte';
   import PairCard from './PairCard.svelte';
   import Streak from './Streak.svelte';
@@ -277,6 +279,7 @@
     </section>
   {/if}
 
+  {#if newLook && !chosen.room && !chosen.roomAsked && !chosen.kids && !('B4L' in globalThis)}<Invite />{/if}
   <DayStart open={(key) => openMoment('daily', key)} />
 
   <section class="next" aria-labelledby="next-title">

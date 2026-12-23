@@ -22,6 +22,8 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
+**The screening room (on the website since 2026-12-23, off by default; owner chose both styles):** an optional look with rows of pictures instead of menus, in 15 themes, turned on from Today or Settings. How it works is in notes/SCREENING_ROOM.md. The classic look stays the default. Still to do: a look on a real phone; the app, when the owner says.
+
 **Sight and sound, phase 13 of the ideas list (being built since 2026-12-23; owner: "Start phase 13", then "Build it, psalms spoken" and yes to putting each part on the website as it is finished):** a voice cast for Mark, 3D sound, word films, walk the painting, then and now, psalms over music. Tracker, voices and rules are in notes/SIGHT.md; read it first. The app release waits for the owner.
 
 **Every day, phase 12 of the ideas list (on the website since 2026-12-23, in the app as 2.2.0, build 71; owner 2026-12-23: "Start phase 12"):** start my day, do one thing, memory house, teach it back, read around it, check this teaching. Tracker, design and what was not tried are in notes/DAILY.md; read it first. Website, server and app are built with tests passing. Waiting for the owner's look at ten sample checks.

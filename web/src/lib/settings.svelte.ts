@@ -12,6 +12,10 @@ export interface Place {
 
 interface Stored {
   theme: ThemeName;
+  /** The screening room, an optional look (lib/room): the key of its theme, or '' for the classic look. */
+  room: string;
+  /** The offer to try the screening room was answered. */
+  roomAsked: boolean;
   textSize: number;
   lineSpacing: number;
   font: 'classic' | 'clear';
@@ -70,6 +74,8 @@ export const MAX_TEXT = 40;
 export const LINE_SPACINGS = [1, 1.15, 1.3];
 
 const defaults: Stored = {
+  room: '',
+  roomAsked: false,
   theme: 'dark',
   textSize: 19,
   lineSpacing: 1,

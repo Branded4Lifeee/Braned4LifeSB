@@ -6,7 +6,7 @@
   import { t as tr, msg } from './i18n/index.svelte';
   import LanguagePicker from './i18n/LanguagePicker.svelte';
 
-  let { open = $bindable(false), held }: { open: boolean; held: string[] } = $props();
+  let { open = $bindable(false), held, room = false }: { open: boolean; held: string[]; /** The screening room is on, and has its own themes. */ room?: boolean } = $props();
   const spacingNames = [msg('spacing|Close'), msg('spacing|Roomy'), msg('spacing|Airy')];
 </script>
 
@@ -18,6 +18,9 @@
     <input type="checkbox" bind:checked={settings.focus} />
   </label>
 
+  {#if room}
+    {#await import('./room') then { Looks }}<Looks />{/await}
+  {:else}
   <h3>{tr('Look')}</h3>
   <div class="chips">
     {#each settings.own ? [...themeNames, 'mine' as ThemeName] : themeNames as name}
@@ -32,6 +35,7 @@
       </button>
     {/each}
   </div>
+  {/if}
 
   <h3 id="size-label">{tr('Text size')}</h3>
   <div class="size">

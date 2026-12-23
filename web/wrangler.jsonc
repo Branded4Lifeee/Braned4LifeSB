@@ -32,6 +32,7 @@
       "/StudyBible/life*",
       "/StudyBible/home*",
       "/StudyBible/daily*",
+      "/StudyBible/today*",
       "/StudyBible/sight*",
       "/StudyBible/data/held/*",
       "/StudyBible/api/*",

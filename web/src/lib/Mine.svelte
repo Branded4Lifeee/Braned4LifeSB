@@ -1,5 +1,7 @@
 <script lang="ts">
   import Support from './Support.svelte';
+  import Invite from './room/Invite.svelte';
+  import { newLook } from './preview';
   import KidsSwitch from './KidsSwitch.svelte';
   import { countUp } from './count';
   import { t, msg, lang, locale } from './i18n/index.svelte';
@@ -360,6 +362,17 @@
 
 
   <Support />
+  {#if newLook && !('B4L' in globalThis)}
+  <section aria-labelledby="room-title">
+    <h2 id="room-title">{t('The screening room')}</h2>
+    {#if settings.room}
+      <p class="quiet">{settings.kids ? t('It comes back when Kids mode is off.') : t('Pick a theme here, or with the palette button on your home screen.')}</p>
+      {#await import('./room') then { Looks }}<Looks leave={() => (settings.room = '')} />{/await}
+    {:else}
+      <Invite inSettings />
+    {/if}
+  </section>
+  {/if}
   <KidsSwitch />
   <Reminder />
   <section class="access" aria-labelledby="access-title">

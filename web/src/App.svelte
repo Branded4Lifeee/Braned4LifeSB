@@ -32,6 +32,7 @@
   import { startSync } from './lib/user/sync.svelte';
   import { loadAccount, accountState } from './lib/user/account.svelte';
   import { unread, watchUnread, refreshUnread } from './lib/messages.svelte';
+  import { ROOM_LOOKS, roomLook } from './lib/room/looks';
   import Report from './lib/Report.svelte';
   import { openReport, watchErrors } from './lib/report.svelte';
   import RingBanner from './lib/RingBanner.svelte';
@@ -79,7 +80,7 @@
   let pathRoute = $state(pathAt(location.pathname));
   /** The item open in a view that has one: a place on the map, a chart. */
   const subAt = (path: string) => {
-    const m = /^\/(?:settings|explore|maps|charts|kinds|compare|retold|guides|topics|articles|learn|aramaic|stories|prayerbook|group|sermons|shared|packs|studies|church|now|discover|listen|page|games|live|world|life|home|daily|sight)\/([^/]+)/.exec(local(path))?.[1];
+    const m = /^\/(?:today|settings|explore|maps|charts|kinds|compare|retold|guides|topics|articles|learn|aramaic|stories|prayerbook|group|sermons|shared|packs|studies|church|now|discover|listen|page|games|live|world|life|home|daily|sight)\/([^/]+)/.exec(local(path))?.[1];
     return m ? decodeURIComponent(m) : null;
   };
   let subKey: string | null = $state(subAt(location.pathname));
@@ -138,11 +139,12 @@
   // The five places of the dock, in order, so moving between them can slide
   // the way the finger would expect.
   const TAB_OF: Partial<Record<View, number>> = { today: 0, read: 1, explore: 2, together: 3, mine: 4 };
+  const ROOM_TABS: Partial<Record<View, number>> = { today: 0, read: 1, search: 2, mine: 3 };
   function moveTo(next: View) {
     if (!newLook) return 'pick';
     const buttons = [...(dockEl?.querySelectorAll('button') ?? [])];
     const from = buttons.findIndex((b) => b.classList.contains('on'));
-    const to = TAB_OF[next] ?? -1;
+    const to = (screening ? ROOM_TABS : TAB_OF)[next] ?? -1;
     if (from < 0 || to < 0 || from === to) return 'pick';
     return to > from ? 'tab-next' : 'tab-prev';
   }
@@ -162,15 +164,56 @@
     history.pushState(null, '', addressOf(next));
   }
 
-  const t = $derived(themeOf(settings.theme, settings.own));
+  // The screening room (lib/room), an optional look: rows of posters for a home,
+  // and four tabs. The app has its own look, and a Sabbath and the children's
+  // home keep the classic one.
+  const screening = $derived(!inApp && newLook && !resting && !settings.kids ? roomLook(settings.room) : null);
+  // Asked for once, not for each theme, so changing the theme leaves the page as it is.
+  const roomOn = $derived(!!screening);
+  const roomKit = $derived(roomOn ? import('./lib/room') : null);
+  const atHome = $derived(!!screening && view === 'today' && !subKey);
+  const finding = $derived(!!screening && view === 'search' && !searchFor);
+  let allBooks = $state(false);
+  /** The page now open, as the screening room's posters name it. */
+  const pageKey = $derived(['world', 'life', 'home', 'daily', 'sight', 'now', 'discover', 'listen', 'page'].includes(view) ? `${view}/${subKey ?? ''}` : subKey ? '' : view);
+  const ALONE = ['read', 'search', 'messages', 'live', 'games', 'maps', 'settings', 'about', 'privacy', 'terms', 'now/sos', 'now/breathe'];
+
+  function openPoster(v: string) {
+    if (v === 'siege') openSiege();
+    else if (v === 'today') openSub('today', 'page');
+    else if (v === 'paths') openPath(null);
+    else if (v === 'plans') openPlan(null);
+    else if (v.includes('/')) openSub(v.split('/')[0] as View, v.split('/')[1]);
+    else {
+      searchFor = '';
+      show(v as View);
+    }
+  }
+  /** A tab of the screening room. One already open goes back to its top. */
+  function tab(next: View) {
+    if (next === 'search') searchFor = '';
+    if (view === next && !subKey) return scrollTo({ top: 0, behavior: calm() ? 'auto' : 'smooth' });
+    if (view !== next) return show(next);
+    subKey = null;
+    scrollTo({ top: 0, behavior: 'instant' });
+    history.pushState(null, '', addressOf(next));
+  }
+  function leaveRoom() {
+    settings.room = '';
+    scrollTo({ top: 0, behavior: 'instant' });
+  }
+
+  const t = $derived(screening ?? themeOf(settings.theme, settings.own));
   const book = $derived(books.find((b) => b.id === place.book));
 
   // Colours from the chosen look.
   $effect(() => {
     const root = document.documentElement;
     root.dataset.theme = settings.theme;
+    if (screening) root.dataset.room = screening.key;
+    else delete root.dataset.room;
     for (const [k, v] of Object.entries(t)) {
-      if (typeof v === 'string' && k !== 'label') root.style.setProperty(`--${k === 'headingFont' ? 'heading-font' : k}`, v);
+      if (typeof v === 'string' && k !== 'label' && k !== 'key') root.style.setProperty(`--${k === 'headingFont' ? 'heading-font' : k}`, v);
     }
     root.style.colorScheme = t.dark ? 'dark' : 'light';
     document.querySelector('meta[name="theme-color"]')?.setAttribute('content', t.base);
@@ -278,6 +321,7 @@
   $effect(() => {
     void view;
     void resting;
+    void screening;
     void tr('Today');
     void tick().then(placeEmber);
   });
@@ -350,17 +394,17 @@
   actions={[
     ...(siege.on ? [{ id: 'siege', title: tr('Ask Siege'), run: () => openSiege() }] : []),
     { id: 'display', title: tr('Reading display'), run: () => (display = true) },
-    ...themeNames.map((name) => ({ id: `look-${name}`, title: tr('Look: {name}', { name: tr(themes[name].label) }), hint: settings.theme === name ? '✓' : undefined, run: () => (settings.theme = name) })),
+    ...(screening ? ROOM_LOOKS.map((l) => ({ id: `room-${l.key}`, title: tr('Look: {name}', { name: tr(l.label) }), hint: settings.room === l.key ? '✓' : l.scenic ? tr('With scenery') : undefined, run: () => (settings.room = l.key) })) : themeNames.map((name) => ({ id: `look-${name}`, title: tr('Look: {name}', { name: tr(themes[name].label) }), hint: settings.theme === name ? '✓' : undefined, run: () => (settings.theme = name) }))),
   ]}
 />
 {:else}
 <Jump {books} go={(p) => go(p, 'pick')} />
 {/if}
-<Aurora base={t.base} glow={t.glow} />
-{#if newLook && t.dark && view !== 'read'}<Embers glow={t.glow} />{/if}
+{#if screening}<div class="rm-wall" aria-hidden="true"></div>{:else}<Aurora base={t.base} glow={t.glow} />{/if}
+{#if newLook && !screening && t.dark && view !== 'read'}<Embers glow={t.glow} />{/if}
 
 <a class="skip" href="#main">{tr('Skip to the page')}</a>
-{#if !inApp}
+{#if !inApp && !atHome && !finding}
 <header class="bar">
   <span class="mark" class:saving={status.state === 'saving'} title={status.state === 'failed' ? tr('Not saved') : tr('Saved on this device')}>
     <img src={at('brand/mark.webp')} alt="" width="28" height="28" />
@@ -393,7 +437,7 @@
 
 {#snippet room(key: string)}
   {#await import('./lib/Rooms.svelte') then { default: Rooms }}
-    {#key key}<Rooms page={key} {books} {country} go={(p) => go(p, 'pick')} back={() => (key === 'begin' ? show('today') : view === 'today' ? show('explore') : openSub('explore', view === 'home' && settings.kids ? null : view))} visit={(v) => (v.includes('/') ? openSub(v.split('/')[0] as View, v.split('/')[1]) : show(v as View))} sabbath={(until) => { settings.sabbath = until ?? 0; minute = Date.now(); }} />{/key}
+    {#key key}<Rooms page={key} {books} {country} go={(p) => go(p, 'pick')} back={() => (key === 'begin' ? show('today') : screening || view === 'today' ? show(screening ? 'today' : 'explore') : openSub('explore', view === 'home' && settings.kids ? null : view))} visit={(v) => (v.includes('/') ? openSub(v.split('/')[0] as View, v.split('/')[1]) : show(v as View))} sabbath={(until) => { settings.sabbath = until ?? 0; minute = Date.now(); }} />{/key}
   {/await}
 {/snippet}
 
@@ -411,6 +455,10 @@
       {@render room('sabbath')}
     {:else if (view === 'world' || view === 'life' || view === 'home' || view === 'daily' || view === 'sight') && subKey}
       {@render room(subKey)}
+    {:else if atHome && roomKit}
+      {#await roomKit then { Home }}<Home {books} open={openPoster} leave={leaveRoom} />{/await}
+    {:else if finding && roomKit}
+      {#await roomKit then { Find }}<Find open={openPoster} search={(words) => { searchFor = words; scrollTo({ top: 0, behavior: 'instant' }); }} />{/await}
     {:else if view === 'mine' || view === 'settings'}
       <Mine part={view === 'settings' ? 'settings' : 'yours'} sub={view === 'settings' ? subKey : null} openSettings={(k) => openSub('settings', k)} {books} go={(p) => go(p, 'pick')} {incoming} {syncCode} openMemory={() => show('memory')} openPaths={() => openPath(null)} openPlans={() => openPlan(null)} openView={(v) => (v === 'studies' ? openSub('studies', null) : show(v))} />
     {:else if view === 'together'}
@@ -421,7 +469,7 @@
       {#await import('./lib/Messages.svelte') then { default: Messages }}<Messages openAccount={() => openSub('settings', 'account')} openLive={(k) => openSub('live', k)} />{/await}
     {:else if (view === 'now' || view === 'discover' || view === 'listen' || view === 'page') && subKey}
       {@const room = view}
-      {#await import('./lib/moments/Moments.svelte') then { default: Moments }}<Moments {room} page={subKey} {books} {country} go={(p) => go(p, 'pick')} back={() => openSub('explore', room)} />{/await}
+      {#await import('./lib/moments/Moments.svelte') then { default: Moments }}<Moments {room} page={subKey} {books} {country} go={(p) => go(p, 'pick')} back={() => (screening ? show('today') : openSub('explore', room))} />{/await}
     {:else if view === 'games'}
       {#await import('./lib/Games.svelte') then { default: Games }}<Games game={subKey} go={(p) => go(p, 'pick')} close={() => show('explore')} signIn={() => openSub('settings', 'account')} went={(k) => ((subKey = k), history.pushState(null, '', at(k ? `games/${k}` : 'games')))} />{/await}
     {:else if view === 'daily' || view === 'sight' || view === 'world' || view === 'life' || view === 'home' || view === 'explore' || view === 'study' || view === 'now' || view === 'discover' || view === 'listen' || view === 'page'}
@@ -532,6 +580,9 @@
     {:else}
       <Reader {books} {place} {go} {held} clip={() => openSub('listen', 'clip')} openPage={(k) => openSub('page', k)} openDaily={settings.kids ? undefined : (k) => openSub('daily', k)} />
     {/if}
+    {#if roomKit && !atHome && !ALONE.includes(pageKey)}
+      {#await roomKit then { Beside }}<Beside view={pageKey} open={openPoster} />{/await}
+    {/if}
   {/if}
 </main>
 
@@ -548,6 +599,20 @@
 <nav class="dock" aria-label={tr('Sections')} bind:this={dockEl}>
   <span class="ember" class:on={newLook && ember.on} class:ready={ember.ready} style:translate={`${ember.x}px ${ember.y}px`} style:width={`${ember.w}px`} style:height={`${ember.h}px`} aria-hidden="true"></span>
   <a class="home" href={at('')} onclick={(e) => { e.preventDefault(); show('today'); }} aria-hidden="true" tabindex="-1"><img src={at('brand/mark.webp')} alt="" width="34" height="34" /><span>Branded 4 Life</span></a>
+  {#if screening}
+  <button class:on={view !== 'read' && view !== 'search' && !['mine', 'settings', 'studies', 'sermons', 'church', 'journal', 'recap', 'notebook', 'about', 'privacy', 'terms'].includes(view)} aria-current={atHome ? 'page' : undefined} onclick={() => tab('today')}>
+    <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M4 10.5 12 4l8 6.5V20h-5.5v-5.5h-5V20H4z" /></svg>{tr('Home')}{#if unread.count}<span class="unread" aria-label={tr('{n} unread messages', { n: unread.count })}>{unread.count > 99 ? '99+' : unread.count}</span>{/if}
+  </button>
+  <button class:on={view === 'read'} aria-current={view === 'read' ? 'page' : undefined} onclick={() => tab('read')}>
+    <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M2 5c3-1.5 7-1.5 10 1 3-2.5 7-2.5 10-1v14c-3-1.5-7-1.5-10 1-3-2.5-7-2.5-10-1z" /><path d="M12 6v14" /></svg>{tr('Bible')}
+  </button>
+  <button class:on={view === 'search'} aria-current={view === 'search' ? 'page' : undefined} onclick={() => tab('search')}>
+    <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>{tr('Search')}
+  </button>
+  <button class:on={['mine', 'settings', 'studies', 'sermons', 'church', 'journal', 'recap', 'notebook', 'about', 'privacy', 'terms'].includes(view)} aria-current={view === 'mine' ? 'page' : undefined} onclick={() => tab('mine')}>
+    <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7" /></svg>{tr('You')}
+  </button>
+  {:else}
   <button class:on={view === 'today'} aria-current={view === 'today' ? 'page' : undefined} onclick={() => show('today')}>
     <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="12" r="4" /><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4" /></svg>{tr('Today')}
   </button>
@@ -569,6 +634,7 @@
     <svg class="ico" viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><circle cx="12" cy="8" r="4" /><path d="M4 21c0-4 3.6-7 8-7s8 3 8 7" /></svg>{tr('You')}
   </button>
   {/if}
+  {/if}
   {#key status.saves}
     <span class="saved" class:show={status.state === 'saved'} class:failed={status.state === 'failed'} role="status">
       {status.state === 'failed' ? tr('Not saved') : tr('Saved on this device')}
@@ -578,10 +644,15 @@
 {/if}
 
 {#if books.length}
-  <BookSheet bind:open={pickBook} {books} current={place} go={(p) => go(p, 'pick')} />
+  {#if roomKit}
+    {#await roomKit then { Books }}<Books bind:open={pickBook} {books} current={place} go={(p) => go(p, 'pick')} all={() => (allBooks = true)} />{/await}
+    <BookSheet bind:open={allBooks} {books} current={place} go={(p) => go(p, 'pick')} />
+  {:else}
+    <BookSheet bind:open={pickBook} {books} current={place} go={(p) => go(p, 'pick')} />
+  {/if}
 {/if}
 <Report />
-<DisplaySheet bind:open={display} {held} />
+<DisplaySheet bind:open={display} {held} room={!!screening} />
 <ListenBar {books} />
 {#if books.length && siege.on && !resting}
   <Siege {books} {country} go={(p) => go(p, 'pick')} openAccount={() => openSub('settings', 'account')} openSermon={(id) => openSub('sermons', id)} />
