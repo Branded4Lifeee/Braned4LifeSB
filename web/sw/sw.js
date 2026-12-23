@@ -67,6 +67,23 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
+  // What makes Siege's voice: kept the first time it is used.
+  if (/^assets\/(ort-wasm|speaker\.worker)/.test(path)) {
+    event.respondWith(
+      (async () => {
+        const kept = await caches.match(request, { ignoreVary: true });
+        if (kept) return kept;
+        const r = await fetch(request);
+        if (r.ok) {
+          const copy = r.clone();
+          event.waitUntil(caches.open(SHELL).then((c) => c.put(request, copy)).catch(() => {}));
+        }
+        return r;
+      })(),
+    );
+    return;
+  }
+
   // ignoreVary: a module script asks with an Origin header the kept copy lacks.
   event.respondWith(caches.match(request, { ignoreVary: true }).then((kept) => kept ?? fetch(request)));
 });

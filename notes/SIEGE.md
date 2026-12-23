@@ -104,3 +104,15 @@ The system prompt asks Siege to end each answer with one line `NEXT: question | 
 ## Siege lite and offline Siege
 - Siege lite (website and app): when the server can't be reached, ask() answers from the device: refs in the question with Tyndale notes, a person article, meaning-search verses. Web: web/src/lib/siege/lite.ts (askLite in siege.svelte.ts). App: lib/siege/siege_lite.dart via Siege.lite (set in shell.dart). Answers carry `lite: true` and show a "Siege lite, offline" tag. siege.on is remembered (web localStorage b4l.siege.on, app Settings.siegeOn) so Siege still opens offline.
 - Offline Siege (app only, opt-in): lib/siege/offline_siege.dart downloads Qwen2.5-1.5B-Instruct q4_k_m GGUF (Apache-2.0, 1,117,320,736 bytes, sha256 6a1a2eb6…407e) from Hugging Face into app support dir, resumable, and runs it with the llamadart package (llama.cpp, CPU only; pubspec hooks.user_defines trims the native runtime). Siege.offline streams the answer; context = liteContext() (lite findings with verse text). Answers carry `device: true`. Download / Pause / Remove card in Siege settings. User-facing text never names the model.
+
+## Siege's voice (phase 9 of the ideas list)
+
+The owner's rule (2026-12-22): never the phone's or browser's own voice. The owner picked the voice from a sample of four: `am_fenrir`, speed 0.93. If the voice cannot run, Siege stays silent and the answer is read.
+
+- The voice is made on the person's device, so it costs nothing and the answer is not sent anywhere. Cloud speech was ruled out: one answer would use about a quarter of the free daily allowance.
+- Website: `web/src/lib/siege/voice/`. `spoken.ts` turns an answer into short pieces (chips become spoken names, quoted verses are read in full), `sounds.ts` turns text into the voice's sounds, `speaker.worker.ts` makes the sound off the page, `voice.svelte.ts` fetches and keeps the files (93 MB, once, after the person says yes), plays the pieces in order, and uses up to three workers so the voice keeps ahead. English only for now.
+- `GET /api/siege/voice/<file>` gives the files: from R2 (`siege-voice/`) after the first time, one fixed version.
+- Talking (`Talk.svelte`, `ear.ts`): records a 16 kHz WAV of at most 45 seconds, ends about 1.3 seconds after the person stops, `POST /api/siege/hear` turns it into words, then the normal question runs with `spoken: true` (a short answer made to be heard), it is said aloud, and it listens again. After an answer with helplines it stops and waits.
+- Limits: 8 spoken questions a day signed out, 40 signed in (`siege_use.hears`, migration 0015), and each one is also a normal question. Recordings are never kept. About 47 neurons a minute of speech.
+- Measured on one processor thread: 1.2 seconds of work for each second of speech, which is why sentences are made side by side.
+- Tests: `web/tests/siege-voice.test.ts`.

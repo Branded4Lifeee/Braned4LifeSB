@@ -94,6 +94,7 @@
         <li>Without an account, your conversations stay in your browser. The server keeps only a count of questions per day, linked to a scrambled form of your internet address, for a week, so everyone gets a fair share.</li>
         <li>With an account, your conversations and any short facts you chose to keep (you tap Keep each time) are stored in your account until you delete them, in Siege's settings or by deleting the account. They are in your account download too.</li>
         <li>Siege is never asked to keep anything about health, relationships, money or other private matters, and nothing at all from a message where you may be in danger.</li>
+        <li>If you talk with Siege, the recording of your question is sent to be turned into words and is then dropped. It is not kept. Siege's own voice is made on your device, so the answer it speaks is not sent anywhere.</li>
         <li>With no connection, Siege lite answers on your device from the Bible and study notes already there. Nothing is sent.</li>
         <li>In the Android app you can choose to download offline Siege (about 1.1 GB) in Siege's settings. The file comes from an outside site that hosts such files, which sees your internet address like any download. After that, offline answers are written on your phone and nothing you ask leaves it. Remove frees the space.</li>
       </ul>

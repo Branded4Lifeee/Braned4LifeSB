@@ -1,0 +1,104 @@
+// Siege's own voice: what it says, how it listens, and the server's part.
+import { describe, expect, it } from 'vitest';
+import { pieces, sentences, spokenName } from '../src/lib/siege/voice/spoken';
+import { ids, sounds, MOST_SOUNDS } from '../src/lib/siege/voice/sounds';
+import { Turn } from '../src/lib/siege/voice/ear';
+import { hear, voiceFile, MOST_SOUND } from '../worker/siege/hear';
+import { siteUsed, HEARS } from '../worker/siege/guard';
+import { requestNote } from '../worker/siege/prompt';
+import { fakeD1 } from './d1';
+
+const look = {
+  name: (r: string) => (r === '1CO.13.4-7' ? '1 Corinthians 13:4–7' : 'John 3:16'),
+  verse: async () => 'For God so loved the world.',
+  word: async () => 'agape',
+};
+
+describe('what Siege says', () => {
+  it('says references the way people do', () => {
+    expect(spokenName('1 Corinthians 13:4–7')).toBe('First Corinthians 13 4 to 7');
+    expect(spokenName('Psalm 23')).toBe('Psalm 23');
+  });
+
+  it('reads chips, quotes and words out, with no marks left', async () => {
+    const list = await pieces('## Love\n**Paul** says so in [[1CO.13.4-7]]. The word is [[w:G26]].\n[[q:JHN.3.16]]', look);
+    const all = list.map((p) => p.text).join(' ');
+    expect(all).toBe('Love. Paul says so in First Corinthians 13 4 to 7. The word is agape. John 3 16. For God so loved the world.');
+    expect(all).not.toMatch(/[[\]*#]/);
+  });
+
+  it('starts with a short piece and never makes a very long one', async () => {
+    const list = await pieces(`${'He walked on the water, and looked at the wind, '.repeat(12)}and sank.`, look);
+    expect(list[0].text.length).toBeLessThanOrEqual(81);
+    expect(Math.max(...list.map((p) => p.text.length))).toBeLessThanOrEqual(171);
+  });
+
+  it('keeps names with a full stop whole', () => {
+    expect(sentences('St. Paul wrote it. Then he left.')).toEqual(['St. Paul wrote it.', 'Then he left.']);
+  });
+
+  it('turns text into numbers the voice knows', async () => {
+    const s = await sounds('Peace, “friend”.', async (x) => [x.trim()]);
+    expect(s).toContain(',');
+    const n = ids('a'.repeat(900));
+    expect(n.length).toBe(MOST_SOUNDS + 2);
+    expect([n[0], n.at(-1)]).toEqual([0, 0]);
+  });
+});
+
+describe('listening', () => {
+  const run = (levels: (ms: number) => number, until = 60000) => {
+    const turn = new Turn(0);
+    for (let now = 0; now <= until; now += 50) {
+      const r = turn.hear(levels(now), now);
+      if (r !== 'on') return [r, now];
+    }
+    return ['on', until];
+  };
+  it('ends a little after the person stops', () => {
+    const [r, at] = run((ms) => (ms > 1000 && ms < 4000 ? 0.12 : 0.004)) as [string, number];
+    expect(r).toBe('end');
+    expect(at).toBeGreaterThan(5000);
+    expect(at).toBeLessThan(5700);
+  });
+  it('waits through a short pause for thought', () => {
+    expect((run((ms) => ((ms > 1000 && ms < 2000) || (ms > 3000 && ms < 5000) ? 0.12 : 0.004)) as [string, number])[1]).toBeGreaterThan(6000);
+  });
+  it('gives up when nobody speaks, even with a knock', () => {
+    expect(run((ms) => (ms === 2000 ? 0.5 : 0.005))[0]).toBe('nothing');
+  });
+});
+
+describe('the server', () => {
+  const now = Date.parse('2026-12-23T12:00:00Z');
+  const ask = (body: Uint8Array<ArrayBuffer> = new Uint8Array(100), type = 'audio/wav') =>
+    new Request('https://x/hear', { method: 'POST', body, headers: { 'content-type': type, 'cf-connecting-ip': '1.2.3.4' } });
+  const ai = (text: string) => ({ run: async () => ({ text, transcription_info: { duration: 30 } }) });
+
+  it('writes down a question and counts what it cost', async () => {
+    const DB = fakeD1() as never;
+    const r = await hear(ask(), { AI: ai(' Why did Peter sink? '), DB }, null, 'en', now);
+    expect(await r.json()).toEqual({ text: 'Why did Peter sink?' });
+    expect(await siteUsed(DB, now)).toBe(24);
+  });
+  it('hears nothing in noise', async () => {
+    const r = await hear(ask(), { AI: ai('Thank you.'), DB: fakeD1() as never }, null, 'en', now);
+    expect(await r.json()).toEqual({ text: '' });
+  });
+  it('refuses other files, long ones, and too many', async () => {
+    const env = { AI: ai('Hi there'), DB: fakeD1() as never };
+    expect((await hear(ask(undefined, 'text/html'), env, null, 'en', now)).status).toBe(415);
+    expect((await hear(ask(new Uint8Array(MOST_SOUND + 1)), env, null, 'en', now)).status).toBe(413);
+    for (let i = 0; i < HEARS.signedOut; i++) expect((await hear(ask(), env, null, 'en', now)).status).toBe(200);
+    expect((await hear(ask(), env, null, 'en', now)).status).toBe(429);
+  });
+  it('gives only its own voice files', async () => {
+    expect((await voiceFile('../secrets', undefined)).status).toBe(404);
+    expect((await voiceFile('constructor', undefined)).status).toBe(404);
+    const r = await voiceFile('fenrir-1', undefined, undefined, (async () => new Response('x')) as never);
+    expect(r.headers.get('content-length')).toBe('522240');
+  });
+  it('asks for an answer made to be heard', () => {
+    expect(requestNote({ lang: 'en', settings: { spoken: true }, deeper: false, today: '2026-12-23' })).toMatch(/heard, not read/);
+  });
+});

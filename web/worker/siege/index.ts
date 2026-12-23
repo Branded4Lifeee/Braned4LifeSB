@@ -5,6 +5,8 @@
 //   POST /ask         a question; answers as a stream of server-sent events:
 //                     crisis, status, delta, done, error (see notes/SIEGE.md)
 //   POST /sermon      a sermon plan, unlocked accounts only; the same stream
+//   POST /hear        a spoken question, turned into words (hear.ts)
+//   GET  /voice/<f>   the files of Siege's own voice (hear.ts)
 //   GET  /job/<id>    the rest of that stream, after a lost connection (job.ts)
 //   /admin/...        the owner's list of unlocked accounts (access.ts)
 //
@@ -24,6 +26,7 @@ import { systemPrompt, requestNote, sermonNote, groupNote, AUDIENCES, type Setti
 import { paidReady, richReady, runPaidLoop, PaidFailed, centsThisMonth, monthlyCap, addCents, type PaidEnv } from './paid';
 import { allowance, count, whoIs, siteUsed, addSiteUse, siteOpen } from './guard';
 import { currentSession, type D1Database } from '../account';
+import { hear, voiceFile } from './hear';
 import { inDangerText } from './danger';
 import { adminRoutes, tierOf, type AccessEnv } from './access';
 import { memoryRoutes, propose, memoriesFor, recentTitles, REMEMBER_SPEC, type MemoryFiles } from './memory';
@@ -87,6 +90,12 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
   }
   if (path === '/devotional' && request.method === 'GET') return devotional(request, env, ctx, now);
   if (path === '/ask' && request.method === 'POST') return ask(request, env, ctx, now);
+  if (path.startsWith('/voice/') && request.method === 'GET') return voiceFile(path.slice(7), env.FILES as never, ctx);
+  if (path === '/hear' && request.method === 'POST') {
+    if (!ready(env)) return Response.json({ error: 'off' }, { status: 503 });
+    const lang = new URL(request.url).searchParams.get('lang') ?? 'en';
+    return hear(request, { AI: env.AI!, DB: env.DB! }, await user(env, request, now), LANGS.has(lang) ? lang : 'en', now, ctx);
+  }
   if (path === '/path' && request.method === 'POST') return buildPath(request, env, ctx, now);
   if (path === '/sermon' && request.method === 'POST') return sermon(request, env, ctx, now);
   if (path.startsWith('/job/') && request.method === 'GET') return resume(env, jobId(path.slice(5)), Number(new URL(request.url).searchParams.get('from')));
@@ -133,6 +142,7 @@ function readAsk(raw: unknown): AskBody | null {
       length: s.length === 'short' || s.length === 'long' ? s.length : 'normal',
       memory: s.memory !== false,
       kids: s.kids === true,
+      spoken: s.spoken === true,
     },
   };
 }

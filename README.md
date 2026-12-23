@@ -314,7 +314,7 @@ Not as an app. On an iPhone, open [the website](https://branded4life.net/StudyBi
 - Map shapes: Natural Earth (public domain)
 - Story books: [unfoldingWord® Open Bible Stories](https://www.openbiblestories.org), CC BY-SA 4.0, with the words unchanged. Pictures © [Sweet Publishing](https://sweetpublishing.com), CC BY-SA 3.0, made smaller for phones
 - Engravings: Gustave Doré (1832–1883), from The Doré Gallery of Bible Illustrations, Project Gutenberg eBook 8710 (public domain)
-- Computer voices: Kokoro-82M (Apache License 2.0)
+- Computer voices, and Siege's voice: Kokoro-82M (Apache License 2.0), run on the website with ONNX Runtime (MIT) and phonemizer.js (Apache License 2.0)
 - King James Version (public domain except in the United Kingdom, where the rights are the Crown's) and American Standard Version of 1901 (public domain)
 - Radio station list: [Radio Browser](https://www.radio-browser.info); stations play from their broadcasters
 

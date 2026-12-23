@@ -66,6 +66,8 @@ export interface Settings {
   memory?: boolean;
   /** Kids mode is on where the question was asked. */
   kids?: boolean;
+  /** Asked out loud: the answer is heard, not read. */
+  spoken?: boolean;
 }
 
 /** The note sent with each request, after the system prompt. */
@@ -87,7 +89,11 @@ export function requestNote(o: {
     lines.push(
       'Kids mode is on: a child is probably asking. Answer warmly and simply for about ages 6 to 11: short sentences, everyday words, about 120 words, one Bible verse they can remember, and one small thing to do or pray today. Tell Bible stories as stories. Leave out frightening detail; for hard questions (death, suffering, why people are punished) be gentle and honest and suggest asking a parent or trusted grown-up too. Never ask for their name, age, school or where they live.',
     );
-  if (o.deeper) lines.push('The person asked to go deeper: give a fuller, more scholarly answer (up to about 600 words) and use more lookups.');
+  if (o.settings.spoken)
+    lines.push(
+      'This is a spoken conversation: the answer is heard, not read. Talk the way a person talks: 50 to 110 words, whole sentences, no lists, headings or bold. Quote at most one verse with [[q:...]], and name at most two others. If what they said was cut off or unclear, say so in one sentence and ask what they meant.',
+    );
+  else if (o.deeper) lines.push('The person asked to go deeper: give a fuller, more scholarly answer (up to about 600 words) and use more lookups.');
   else if (o.settings.length === 'short') lines.push('The person prefers short answers: about 100 words.');
   else if (o.settings.length === 'long') lines.push('The person prefers fuller answers: up to about 400 words.');
   if (o.from) lines.push(`The person opened Siege from ${o.from}; questions are probably about it.`);

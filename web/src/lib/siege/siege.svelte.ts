@@ -333,7 +333,7 @@ async function* follow(first: ReadableStream<Uint8Array>, job: string): AsyncGen
   throw new Error('lost');
 }
 
-export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
+export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask', spoken = false) {
   const text = question.trim();
   if (!text || siege.busy) return;
   if (!navigator.onLine) {
@@ -368,7 +368,7 @@ export async function ask(question: string, mode: 'ask' | 'deeper' = 'ask') {
         mode,
         from: siege.from?.ref ?? null,
         lang: lang.code,
-        settings: { ...siege.settings, kids: appSettings.kids },
+        settings: { ...siege.settings, kids: appSettings.kids, spoken },
       }),
     });
     if (!r.ok || !r.body) {

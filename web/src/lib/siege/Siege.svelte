@@ -14,10 +14,15 @@
   import SiegeTools, { TOOLS, type Tool } from './SiegeTools.svelte';
   import Brain from './Brain.svelte';
   import { stageOf, type Stage } from './brain';
+  import Talk from './voice/Talk.svelte';
+  import { canVoice, hushSiege, lookForVoice, removeVoice, sayPieces, unlockSound, voice, VOICE_MB } from './voice/voice.svelte';
+  import { canHear } from './voice/ear';
+  import { lookups } from './voice/lookups';
+  import { pieces } from './voice/spoken';
 
   let { books, country = null, go, openAccount, openSermon }: { books: Book[]; country?: string | null; go: (p: Place) => void; openAccount: () => void; openSermon: (id: string) => void } = $props();
 
-  let view: 'chat' | 'history' | 'settings' | 'sermon' | 'tool' = $state('chat');
+  let view: 'chat' | 'history' | 'settings' | 'sermon' | 'tool' | 'talk' = $state('chat');
   let tool: Tool = $state('four');
   let draft = $state('');
   let list: HTMLElement | undefined = $state();
@@ -82,6 +87,36 @@
     } catch {}
   }
 
+  // Siege's own voice: fetched once, after the person says yes to its size.
+  let wanted: { kind: 'say'; s: Said } | { kind: 'talk' } | null = $state(null);
+  let mute = $state('');
+  $effect(() => {
+    if (siege.open) void lookForVoice();
+    else {
+      hushSiege();
+      if (view === 'talk') view = 'chat';
+    }
+  });
+
+  function wantVoice(w: NonNullable<typeof wanted>) {
+    mute = '';
+    unlockSound();
+    if (!voice.kept) wanted = w;
+    else useVoice(w);
+  }
+  function useVoice(w: NonNullable<typeof wanted>) {
+    wanted = null;
+    unlockSound();
+    if (w.kind === 'talk') {
+      hushSiege();
+      view = 'talk';
+    } else if (voice.saying === w.s.at) hushSiege();
+    else
+      sayPieces(w.s.at, pieces(w.s.content, lookups(byCode, nameOf))).catch(() => {
+        mute = navigator.onLine ? t('Siege’s voice could not start on this device.') : t('Siege’s voice needs a connection the first time.');
+      });
+  }
+
   const starters = $derived(
     siege.from
       ? [t('Explain {ref}', { ref: siege.from.name }), t('What are the original words in {ref}?', { ref: siege.from.name }), t('How do different traditions read {ref}?', { ref: siege.from.name })]
@@ -140,6 +175,8 @@
 
     {#if view === 'sermon'}
       <SermonPlanner {nameOf} {byCode} open={openInReader} {openAccount} {openSermon} close={() => (siege.open = false)} />
+    {:else if view === 'talk'}
+      <Talk {byCode} {nameOf} {country} {errorText} close={() => (view = 'chat')} />
     {:else if view === 'tool'}
       <SiegeTools {tool} about={siege.from?.name ?? ''} busy={siege.busy} send={(text) => { newConversation(); void send(text); }} back={() => (view = 'chat')} />
     {:else if view === 'history'}
@@ -204,6 +241,9 @@
             {/await}
           </section>
         {/if}
+        {#if voice.kept}
+          <p class="quiet small">{t('Siege’s voice is kept on this device ({mb} MB).', { mb: VOICE_MB })} <button class="link" onclick={removeVoice}>{t('Remove it')}</button></p>
+        {/if}
         <p class="quiet small">{t('Siege is an AI trained on the Bible, made only for this app. It can still make mistakes, so check the verses and talk with your pastor.')}</p>
         <p class="quiet small">{siege.signedIn ? t('Your conversations and the facts you keep are stored in your account until you delete them. Deleting your account removes them.') : t('What you ask is sent to answer it and is not stored on the server. Only a count of questions is kept, for fair use.')}</p>
       </div>
@@ -216,6 +256,12 @@
             <p class="lede">{t('I’m Siege. I can open any passage with you, explain the original words, compare what different Christians believe, or help you think something through.')}</p>
             {#if siege.from}<p class="quiet">{t('About {ref}', { ref: siege.from.name })}</p>{/if}
             {#if !online}<p class="litebar"><i aria-hidden="true"></i>{t('Offline. Siege lite answers from the Bible and study notes on this device.')}</p>{/if}
+            {#if online && canVoice() && canHear()}
+              <button class="plan speak" onclick={() => wantVoice({ kind: 'talk' })}>
+                <strong>{t('Talk with Siege')}</strong>
+                <span>{t('Ask out loud and hear Siege answer in its own voice.')}</span>
+              </button>
+            {/if}
             <div class="starters">
               {#each starters as s}<button onclick={() => send(s)}>{s}</button>{/each}
             </div>
@@ -255,6 +301,7 @@
                   </div>
                 {/if}
                 <div class="after">
+                  {#if canVoice()}<button onclick={() => wantVoice({ kind: 'say', s })} aria-pressed={voice.saying === s.at}>{voice.saying !== s.at ? t('Listen') : voice.heard ? t('Stop') : voice.state === 'fetching' ? t('Getting the voice, {n}%', { n: Math.round(voice.got * 100) }) : t('Getting ready…')}</button>{/if}
                   <button onclick={() => copy(s, i)}>{copied === i ? t('Copied') : t('Copy')}</button>
                   {#if i === conversation.said.length - 1 && !siege.busy && siege.unlocked}<button onclick={() => send(t('Please go deeper.'), 'deeper')}>{t('Go deeper')}</button>{/if}
                 </div>
@@ -282,6 +329,13 @@
         {/if}
         {#if !conversation && siege.error}<p class="error" role="alert">{errorText}</p>{/if}
       </div>
+      {#if wanted}
+        <div class="getvoice" role="group" aria-label={t('Siege’s voice')}>
+          <p><strong>{t('Get Siege’s voice?')}</strong> {t('A one-time download of {mb} MB. After that Siege speaks on this device.', { mb: VOICE_MB })}</p>
+          <div><button class="yes" onclick={() => useVoice(wanted!)}>{t('Get the voice')}</button><button onclick={() => (wanted = null)}>{t('Not now')}</button></div>
+        </div>
+      {/if}
+      {#if mute}<p class="quiet small mute" role="alert">{mute}</p>{/if}
       <form class="ask" onsubmit={(e) => { e.preventDefault(); void send(); }}>
         <textarea
           bind:this={input}
@@ -295,6 +349,11 @@
         <button type="submit" disabled={!draft.trim() || siege.busy} aria-label={t('Send')}>
           <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" /></svg>
         </button>
+        {#if conversation && online && canVoice() && canHear()}
+          <button type="button" class="mic" disabled={siege.busy} onclick={() => wantVoice({ kind: 'talk' })} aria-label={t('Talk with Siege')}>
+            <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3zM6 11a6 6 0 0 0 12 0M12 17v4" /></svg>
+          </button>
+        {/if}
       </form>
       {#if siege.left}<p class="left">{siege.left.unlimited ? t('No daily limit') : t('{n} questions left today', { n: siege.left.asks })}{#if conversation}<button class="link" onclick={newConversation}>{t('New conversation')}</button>{/if}</p>{/if}
     {/if}
@@ -338,6 +397,7 @@
   .starters button { text-align: left; min-height: 44px; padding: var(--space-2) var(--space-4); border-radius: var(--radius); border: 1px solid var(--line); background: color-mix(in srgb, var(--surface) 60%, transparent); color: var(--text); font: inherit; cursor: pointer; }
   .starters button:hover { border-color: var(--accent); }
   .plan { display: grid; gap: 4px; margin-top: var(--space-4); padding: var(--space-3) var(--space-4); text-align: left; border-radius: var(--radius); border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); background: color-mix(in srgb, var(--accent) 10%, transparent); color: var(--text); font: inherit; cursor: pointer; }
+  .plan.speak { width: 100%; }
   .plan strong { color: var(--accent); }
   .plan span { color: var(--muted); font-size: 0.9rem; }
   .me { align-self: flex-end; max-width: 85%; margin: 0; padding: var(--space-2) var(--space-3); border-radius: 16px 16px 4px 16px; background: color-mix(in srgb, var(--accent) 22%, var(--surface)); white-space: pre-wrap; }
@@ -378,6 +438,13 @@
   .ask button { width: 46px; height: 46px; border-radius: 50%; border: none; background: var(--accent); color: var(--base, #000); cursor: pointer; }
   .ask button:disabled { opacity: 0.4; cursor: default; }
   .ask svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+  .ask .mic { background: none; border: 1px solid var(--accent); color: var(--accent); }
+  .getvoice { display: grid; gap: var(--space-2); margin: 0 var(--space-4); padding: var(--space-3) var(--space-4); border-radius: var(--radius); border: 1px solid color-mix(in srgb, var(--accent) 55%, transparent); background: color-mix(in srgb, var(--accent) 10%, var(--surface)); font-size: 0.92rem; }
+  .getvoice p { margin: 0; line-height: 1.45; }
+  .getvoice div { display: flex; gap: var(--space-2); }
+  .getvoice button { min-height: 44px; padding: 0 var(--space-4); border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--text); font: inherit; cursor: pointer; }
+  .getvoice .yes { background: var(--accent); border-color: var(--accent); color: var(--base, #000); font-weight: 600; }
+  .mute { margin: 0; padding: 0 var(--space-4) var(--space-2); }
   .left { display: flex; justify-content: space-between; margin: 0; padding: 0 var(--space-4) var(--space-2); font-size: 0.8rem; color: var(--muted); }
   .link { padding: 0; border: none; background: none; color: var(--accent); font: inherit; cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
   .newchat { min-height: 44px; border-radius: 999px; border: 1px solid var(--accent); background: none; color: var(--accent); font: inherit; cursor: pointer; }

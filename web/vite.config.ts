@@ -11,6 +11,9 @@ function filesIn(dir: string, root: string): string[] {
   });
 }
 
+/** Siege's voice is big and asked for only by people who use it: kept when first used, not with the app. */
+const VOICE_FILE = /(ort-wasm|speaker\.worker)[^/]*$/;
+
 /** Writes sw.js with this build's files and a version made from them. */
 function serviceWorker(): Plugin {
   return {
@@ -19,7 +22,7 @@ function serviceWorker(): Plugin {
     generateBundle(_, bundle) {
       const pub = join(__dirname, 'public');
       const files = [
-        ...Object.keys(bundle).filter((f) => !f.endsWith('.map')),
+        ...Object.keys(bundle).filter((f) => !f.endsWith('.map') && !VOICE_FILE.test(f)),
         ...['fonts', 'icons', 'brand'].flatMap((d) => filesIn(join(pub, d), pub)),
         'manifest.webmanifest',
       ].sort();
@@ -37,6 +40,7 @@ export default defineConfig({
   // The study Bible is served at /StudyBible/; the landing page (landing/) at /.
   base: '/StudyBible/',
   plugins: [svelte(), serviceWorker()],
+  worker: { format: 'es' },
   build: { target: 'es2022', outDir: 'dist/StudyBible', emptyOutDir: true, assetsInlineLimit: 0 },
   test: { include: ['tests/**/*.test.ts'], environment: 'node' },
 });

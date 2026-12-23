@@ -8,6 +8,9 @@ export const LIMITS = {
   signedIn: { asks: 10, sermons: 3 },
 };
 
+/** Spoken questions turned into words, a day. */
+export const HEARS = { signedOut: 8, signedIn: 40 };
+
 /** Workers AI's free allocation is 10,000 neurons a day; Siege stops a little short of it. */
 export const DAILY_NEURONS = 9_500;
 /** Signed-out use stops earlier, so signed-in people keep some of the day. */
@@ -45,11 +48,16 @@ export async function allowance(db: D1Database, who: string, signedIn: boolean, 
   return { asks: Math.max(0, limit.asks - (row?.asks ?? 0)), sermons: Math.max(0, limit.sermons - (row?.sermons ?? 0)), resets: resetsAt(now) };
 }
 
-export async function count(db: D1Database, who: string, kind: 'asks' | 'sermons', now: number) {
+export async function count(db: D1Database, who: string, kind: 'asks' | 'sermons' | 'hears', now: number) {
   await db
     .prepare(`INSERT INTO siege_use (who, day, ${kind}) VALUES (?, ?, 1) ON CONFLICT (who, day) DO UPDATE SET ${kind} = ${kind} + 1`)
     .bind(who, today(now))
     .run();
+}
+
+export async function hearsToday(db: D1Database, who: string, now: number): Promise<number> {
+  const row = await db.prepare('SELECT hears FROM siege_use WHERE who = ? AND day = ?').bind(who, today(now)).first<{ hears: number }>();
+  return row?.hears ?? 0;
 }
 
 export async function siteUsed(db: D1Database, now: number): Promise<number> {

@@ -29,6 +29,8 @@
     "@simplewebauthn/browser": "^14.2.0",
     "@simplewebauthn/server": "^14.2.0",
     "idb": "^8.0.4",
+    "onnxruntime-web": "^1.31.1",
+    "phonemizer": "^1.2.1",
     "qrcode-generator": "^2.0.4",
     "three": "^0.188.0"
   }
