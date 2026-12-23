@@ -122,7 +122,8 @@ class MessagesScreen extends StatefulWidget {
   /// The count on Together, brought up to date as conversations are read.
   final Unread? unread;
 
-  /// A messages link this screen was opened with: ('join', code) or ('u', code).
+  /// A messages link this screen was opened with: ('join', code), ('u', code)
+  /// or ('c', id).
   final (String, String)? link;
   final Duration every;
 
@@ -217,6 +218,7 @@ class _MessagesScreenState extends State<MessagesScreen> {
 
   Future<void> _openLink((String, String) link) async {
     final (kind, code) = link;
+    if (kind == 'c') return _open(code);
     if (kind == 'u') {
       try {
         final id = await api.directByCode(code);

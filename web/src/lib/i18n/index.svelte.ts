@@ -34,6 +34,9 @@ export function fromBrowser(tags: readonly string[] = typeof navigator === 'unde
 
 function stored(): Lang | null {
   try {
+    // The Android app opens these pages in the language of its own menus.
+    const app = 'B4L' in globalThis ? new URLSearchParams(location.search).get('app') : null;
+    if (isLang(app)) localStorage.setItem(KEY, app);
     const v = localStorage.getItem(KEY);
     return isLang(v) ? v : null;
   } catch {

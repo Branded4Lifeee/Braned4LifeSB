@@ -55,8 +55,9 @@ flutter {
     source = "../.."
 }
 
-// Passkeys for the optional account (Passkeys.kt).
+// Passkeys for the optional account (Passkeys.kt), and notifications (Push.kt).
 dependencies {
     implementation("androidx.credentials:credentials:1.5.0")
     implementation("androidx.credentials:credentials-play-services-auth:1.5.0")
+    implementation("com.google.firebase:firebase-messaging:26.0.3")
 }

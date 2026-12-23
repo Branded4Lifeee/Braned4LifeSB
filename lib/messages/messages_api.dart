@@ -482,12 +482,17 @@ String? codeFrom(String text) => RegExp(
   r'([a-z0-9]{10})\s*/?\s*$',
 ).firstMatch(text.trim().toLowerCase())?[1];
 
-/// What a branded4life.net messages link opens: ('join', code) or ('u', code).
+/// What a branded4life.net messages link opens: ('join', code), ('u', code),
+/// or ('c', id) for a conversation a notification is about.
 (String, String)? messagesLinkIn(String text) {
   final m = RegExp(
     r'branded4life\.net/StudyBible/messages/(join|u)/([a-z0-9]{10})\b',
   ).firstMatch(text);
-  return m == null ? null : (m[1]!, m[2]!);
+  if (m != null) return (m[1]!, m[2]!);
+  final c = RegExp(
+    r'branded4life\.net/StudyBible/messages/([a-z0-9]{12})\b',
+  ).firstMatch(text);
+  return c == null ? null : ('c', c[1]!);
 }
 
 /// Unread messages, for the count on Together. Asked once a minute while

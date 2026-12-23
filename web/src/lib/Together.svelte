@@ -15,6 +15,7 @@
     openPlan,
     openStudy,
     openMessages,
+    openLive,
   }: {
     /** Opens the reader at the chapter last read. */
     read: () => void;
@@ -24,6 +25,8 @@
     openStudy: (id: string | null) => void;
     /** Opens Messages: groups and private conversations. */
     openMessages: () => void;
+    /** Opens Live together, or one of its pages. */
+    openLive: (key: string | null) => void;
   } = $props();
 
   let groups: { key: string; title: string; counts: Counts | null }[] = $state([]);
@@ -85,6 +88,14 @@
       <span>{unread.count ? t('{n} unread messages', { n: unread.count }) : t('Your groups and private conversations')}</span>
     </span>
     {#if unread.count}<span class="count">{unread.count > 99 ? '99+' : unread.count}</span>{/if}
+  </button>
+
+  <button class="messages" onclick={() => openLive(null)}>
+    <span class="glyph" aria-hidden="true">●</span>
+    <span class="words">
+      <strong>{t('Live together')}</strong>
+      <span>{t('Watch parties, sermons on every phone, game shows, the prayer hour')}</span>
+    </span>
   </button>
 
   <section class="friend">

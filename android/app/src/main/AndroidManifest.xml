@@ -35,7 +35,7 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
             <intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/></intent-filter>
-            <intent-filter android:autoVerify="true"><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="https"/><data android:host="branded4life.net"/><data android:host="www.branded4life.net"/><data android:pathPrefix="/s/"/><data android:pathPrefix="/StudyBible/group/"/><data android:pathPrefix="/StudyBible/messages/"/></intent-filter>
+            <intent-filter android:autoVerify="true"><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="https"/><data android:host="branded4life.net"/><data android:host="www.branded4life.net"/><data android:pathPrefix="/s/"/><data android:pathPrefix="/StudyBible/group/"/><data android:pathPrefix="/StudyBible/messages/"/><data android:pathPrefix="/StudyBible/live"/></intent-filter>
             <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="b4l" android:host="signin"/></intent-filter>
             <meta-data android:name="flutter_deeplinking_enabled" android:value="false"/>
             <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
@@ -47,6 +47,9 @@
             android:value="2" />
         <receiver android:name=".InstallReceiver" android:exported="false"/>
         <receiver android:name=".ReminderReceiver" android:exported="false"><intent-filter><action android:name="android.intent.action.BOOT_COMPLETED"/><action android:name="android.intent.action.MY_PACKAGE_REPLACED"/><action android:name="android.intent.action.TIME_SET"/><action android:name="android.intent.action.TIMEZONE_CHANGED"/></intent-filter></receiver>
+        <meta-data android:name="firebase_messaging_auto_init_enabled" android:value="false"/>
+        <meta-data android:name="firebase_analytics_collection_enabled" android:value="false"/>
+        <service android:name=".PushService" android:exported="false"><intent-filter><action android:name="com.google.firebase.MESSAGING_EVENT"/></intent-filter></service>
         <service android:name=".PlaybackService" android:exported="false" android:foregroundServiceType="mediaPlayback"/>
         <service android:name=".AlarmService" android:exported="false" android:foregroundServiceType="mediaPlayback"/>
         <provider android:name=".ShareProvider" android:authorities="net.branded4life.studybible.share" android:exported="false" android:grantUriPermissions="true"/>

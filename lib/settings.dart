@@ -457,6 +457,13 @@ class Settings extends ChangeNotifier {
   String get oauthVerifier => _store.getString('account.oauth') ?? '';
   set oauthVerifier(String value) => _store.setString('account.oauth', value);
 
+  /// Whether this phone is told about messages and groups, and whether it was
+  /// offered (lib/live/push.dart).
+  bool get pushOn => _store.getBool('push.on') ?? false;
+  set pushOn(bool value) => _store.setBool('push.on', value);
+  bool get pushOffered => _store.getBool('push.offered') ?? false;
+  set pushOffered(bool value) => _store.setBool('push.offered', value);
+
   /// Whether keeping notes in the account was turned off on this phone.
   bool get accountNotesOff => _store.getBool('account.notesOff') ?? false;
   set accountNotesOff(bool value) => _store.setBool('account.notesOff', value);

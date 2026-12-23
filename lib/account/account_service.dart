@@ -267,6 +267,9 @@ class Account extends ChangeNotifier {
   final PasskeyDevice passkeys;
   final OpenSignInPage openPage;
 
+  /// Run before signing out, while this phone may still ask the server.
+  Future<void> Function()? beforeSignOut;
+
   AccountStatus status = AccountStatus.unknown;
   AccountInfo? info;
   bool busy = false;
@@ -435,6 +438,7 @@ class Account extends ChangeNotifier {
   });
 
   Future<void> signOut() => _work(() async {
+    await beforeSignOut?.call();
     try {
       await _call('POST', '/logout', {});
     } on AccountException {

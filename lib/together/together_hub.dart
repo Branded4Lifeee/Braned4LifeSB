@@ -28,11 +28,15 @@ class TogetherHub extends StatelessWidget {
     required this.onFriend,
     this.unread,
     this.onMessages,
+    this.onLive,
   });
 
   /// Unread messages, and opening Messages.
   final Unread? unread;
   final VoidCallback? onMessages;
+
+  /// Opens Live together: rooms, groups and the whole church.
+  final VoidCallback? onLive;
 
   final BibleRepository repository;
   final Settings settings;
@@ -79,6 +83,15 @@ class TogetherHub extends StatelessWidget {
           TabHeader(title: t('Together')),
           if (onMessages case final open?)
             _MessagesCard(unread: unread, onTap: open),
+          if (onLive case final open?)
+            GalleryRow(
+              leading: const Icon(Icons.sensors),
+              title: t('Live together'),
+              under: t(
+                'Watch parties, sermons on every phone, game shows, the prayer hour',
+              ),
+              onTap: open,
+            ),
           _FriendCard(onFriend: onFriend),
           _Label(t('Your groups')),
           if (groups.isEmpty)

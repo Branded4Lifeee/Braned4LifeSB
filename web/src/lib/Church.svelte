@@ -10,7 +10,17 @@
   import { makeShare, updateShare, canEdit } from './shares';
   import { calm } from './motion';
 
-  let { books, go, opened = null, onopen }: { books: Book[]; go: (p: Place) => void; opened?: string | null; onopen: (k: string | null) => void } = $props();
+  let liveProblem = $state('');
+  /** A sermon room: the church follows the leader's verse on its phones. */
+  async function goLive() {
+    try {
+      const { startRoom } = await import('./live/room.svelte');
+      openLive(`room-${await startRoom('sermon')}`);
+    } catch (e) {
+      liveProblem = t((e as Error).message);
+    }
+  }
+  let { books, go, opened = null, onopen, openLive }: { openLive: (key: string) => void; books: Book[]; go: (p: Place) => void; opened?: string | null; onopen: (k: string | null) => void } = $props();
 
   let list: Service[] = $state([]);
   let draft: Service | null = $state(null);
@@ -129,6 +139,8 @@
       <h1>{t('Lead the service')}</h1>
       <p class="lede">{t('Plan the songs, readings, prayers and sermon. Put each part on the projector a screen at a time, and send the church a link to follow along.')}</p>
       <button class="cta" onclick={() => onopen('new')}>{t('Plan a service')}</button>
+      <button class="cta second" onclick={goLive}>{t('Go live on every phone')}</button>
+      {#if liveProblem}<p role="alert">{liveProblem}</p>{/if}
     </header>
     {#if list.length}
       <h2 class="sub">{t('Your services')}</h2>
@@ -306,5 +318,6 @@
   .link button { min-height: 40px; padding: 0 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--raised); color: var(--text); }
   .fail { color: #ff9b8a; }
   .danger { margin-top: 28px; min-height: 44px; padding: 0 16px; border-radius: 12px; border: 1px solid #ff9b8a55; background: none; color: #ff9b8a; }
+  .second { background: none; border: 1px solid var(--accent); color: var(--text); }
   button:focus-visible, input:focus-visible, textarea:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 </style>

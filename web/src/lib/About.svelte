@@ -78,6 +78,16 @@
         <li><strong>Share links.</strong> Something you share by a branded4life.net/s/ link (a study, or an invitation to read together) is saved on this site under a random address, so anyone with the link can open it. Your device keeps a key that lets you change or delete it; only a scrambled form of that key is kept on the server. An invitation to read together holds only the chapter, never the room code.</li>
       </ul>
 
+      <h2>Messages and live together</h2>
+      <ul>
+        <li><strong>Messages.</strong> What you write or record in a group or private conversation is stored so its members can see it, until you take it back or delete your account. Reported messages are kept for us to read.</li>
+        <li><strong>Notifications.</strong> If you turn them on, we keep the address your browser or phone gives for sending them, linked to your account. Your browser's push service (Google, Mozilla, Apple or Microsoft) passes them on. For browsers, the words are locked so that service cannot read them. For the Android app they go through Google's Firebase and never carry the words of a message, only that there is one and who or which group it is from. Turning notifications off removes the address.</li>
+        <li><strong>Live rooms.</strong> A room keeps the first names, answers and questions given in it until six hours after it was last used, then clears itself. The leader does not see who asked a question or how anyone voted.</li>
+        <li><strong>What you make together.</strong> The serve board, relays, shared Bible notes, stories, church pages and a Bible you hand down are stored until you or a leader remove them, or you delete your account. Anyone with the link can open the ones shared by link.</li>
+        <li><strong>Pass the verse and the whole Bible in one night.</strong> These count people and places using a random number from your browser and the rough area Cloudflare guesses from your internet address. Pass the verse keeps the city only in scrambled form. The night's map keeps a point rounded to two degrees, over a hundred miles across. The prayer hour keeps your time zone for three days or a little longer.</li>
+        <li><strong>Quiet check-in.</strong> Only if you ask for it: when your account has not been used for a week, the one friend you chose is told.</li>
+      </ul>
+
       <h2>Siege, the Bible teacher</h2>
       <p>When you ask Siege something, your question and the conversation so far are sent to answer it. Questions are answered by AI that runs on Cloudflare. Sermon plans may be written by an AI service the site pays for, which does not use what is sent to it for training. Neither keeps what you ask for this site.</p>
       <ul>
@@ -99,7 +109,7 @@
 
       <h2>Questions</h2>
       <p>Write to <a href="mailto:help@branded4life.net">help@branded4life.net</a>.</p>
-      <p class="quiet">Last changed December 15, 2026, to describe notes kept in your account and signing in with Google and Facebook.</p>
+      <p class="quiet">Last changed December 23, 2026, to describe messages, notifications and live rooms.</p>
     </article>
   {:else if page === 'terms'}
     <article>

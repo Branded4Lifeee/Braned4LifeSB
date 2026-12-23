@@ -21,6 +21,8 @@ import { APP_CERTS } from './app-cert';
 import { serveCopy, deleteAll, type Env as FilesEnv } from './sync';
 import { forgetUser, exportUser, type MemoryFiles } from './siege/memory';
 import { forgetMessages, exportMessages, tidyMessages } from './messages';
+import { forgetThings, exportThings } from './things';
+import { forgetPush } from './push';
 import { oauth, waysIn, type OAuthEnv } from './oauth';
 
 /** The little of D1 used here (the tests run it on SQLite). */
@@ -80,7 +82,7 @@ const MAX_PASSKEYS = 10;
 const MAX_SESSIONS = 20;
 
 /** Requests per hour from one address, by action. */
-export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600, oauth: 30, syncPut: 600, share: 60, group: 30, chat: 240, message: 600, msgGroup: 20, msgJoin: 30 };
+export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600, oauth: 30, syncPut: 600, share: 60, group: 30, chat: 240, message: 600, msgGroup: 20, msgJoin: 30, voice: 120, push: 60, live: 600, liveOpen: 400, room: 30, roomLook: 300 };
 
 /** Where an account's notes are kept in the R2 bucket. */
 const notesAt = (user: string) => `notes/${user}/`;
@@ -563,7 +565,7 @@ export async function account(request: Request, rest: string, env: Env, now = Da
     const siege = await exportUser(db, env.FILES as unknown as MemoryFiles | undefined, session.user).catch(() => null);
     const messages = await exportMessages(db, session.user).catch(() => null);
     return json(
-      { what: 'Your Branded 4 Life account', made: new Date(now).toISOString(), ...data, notes, siege, messages },
+      { what: 'Your Branded 4 Life account', made: new Date(now).toISOString(), ...data, notes, siege, messages, together: await exportThings(db, session.user).catch(() => null) },
       200,
       { 'content-disposition': 'attachment; filename="branded-4-life-account.json"' },
     );
@@ -575,6 +577,8 @@ export async function account(request: Request, rest: string, env: Env, now = Da
     if (env.FILES) await deleteAll({ FILES: env.FILES }, notesAt(session.user));
     await forgetUser(db, env.FILES as unknown as MemoryFiles | undefined, session.user);
     await forgetMessages(db, session.user);
+    await forgetThings(db, session.user);
+    await forgetPush(db, session.user);
     await db.batch([
       db.prepare('DELETE FROM sessions WHERE user = ?').bind(session.user),
       db.prepare('DELETE FROM sync_wraps WHERE user = ?').bind(session.user),

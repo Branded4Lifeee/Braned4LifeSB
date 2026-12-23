@@ -8,6 +8,8 @@ import 'study/share_study.dart' show offerStudy, openSharedLink;
 import 'data/study_share.dart' show readStudy, studyCodeStart;
 import 'plans/group_plans.dart' show groupIdInLink;
 import 'plans_screen.dart' show openGroupLink;
+import 'live/live_page.dart';
+import 'live/push.dart';
 import 'messages/messages_api.dart';
 import 'messages/messages_screen.dart';
 import 'dart:math';
@@ -338,7 +340,13 @@ class _ShellState extends State<Shell>
           unawaited(precacheImage(heroArt(room.art), context));
         }
       }
-      account.load();
+      account.beforeSignOut = () => Push.stop(widget.settings);
+      account.load().then((_) {
+        // The address Google gives a phone changes now and then.
+        if (account.signedIn && widget.settings.pushOn) {
+          Push.register(widget.settings).ignore();
+        }
+      });
       account.addListener(_accountForUnread);
       _unreadTimer = Timer.periodic(const Duration(minutes: 1), (_) {
         if (WidgetsBinding.instance.lifecycleState ==
@@ -508,6 +516,32 @@ class _ShellState extends State<Shell>
     _show(from ?? _today);
   }
 
+  /// Opens Live together, or one of its pages.
+  Future<void> openLive([String path = 'live']) async {
+    final choice = await Navigator.of(context).push<LiveChoice>(
+      MaterialPageRoute(
+        builder: (_) => LivePage(settings: widget.settings, path: path),
+      ),
+    );
+    if (!mounted) return;
+    switch (choice) {
+      case LiveRead(:final passage):
+        _read(passage);
+      case LiveMessages(:final id):
+        await openMessages(('c', id));
+      case LiveAccount():
+        await Navigator.of(context).push(
+          MaterialPageRoute<void>(
+            builder: (_) => AccountScreen(account: account),
+          ),
+        );
+        // Back to the page that asked for it.
+        if (mounted && account.signedIn) await openLive(path);
+      case null:
+        break;
+    }
+  }
+
   /// Opens Messages, with an invite or message link when one came in.
   Future<void> openMessages((String, String)? link) async {
     await Navigator.of(context).push(
@@ -517,6 +551,7 @@ class _ShellState extends State<Shell>
       ),
     );
     unread.refresh();
+    if (mounted && account.signedIn) await offerPush(context, widget.settings);
   }
 
   /// One of the four buttons on the emergency verses widget.
@@ -578,7 +613,13 @@ class _ShellState extends State<Shell>
       case WidgetOpen.signin:
         break;
       case WidgetOpen.shared:
-        // A group's invite or someone's message link.
+        // A live room, a church page, a verse passed on.
+        if (livePathIn(target.text!) case final path?) {
+          _show(_together);
+          openLive(path);
+          return;
+        }
+        // A group's invite, someone's message link, or a notification.
         if (messagesLinkIn(target.text!) case final link?) {
           _show(_together);
           openMessages(link);
@@ -876,6 +917,7 @@ class _ShellState extends State<Shell>
                 () => TogetherHub(
                   unread: unread,
                   onMessages: () => openMessages(null),
+                  onLive: openLive,
                   repository: widget.repository,
                   settings: widget.settings,
                   userData: widget.userData,

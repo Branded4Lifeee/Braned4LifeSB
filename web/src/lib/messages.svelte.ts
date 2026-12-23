@@ -24,6 +24,9 @@ export interface Message {
   mine: boolean;
   praying: number;
   iPray: boolean;
+  /** Seconds of speech, for a voice note. */
+  voice?: number | null;
+  answered?: boolean;
 }
 export interface Summary {
   id: string;

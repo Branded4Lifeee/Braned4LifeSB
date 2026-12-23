@@ -12,6 +12,8 @@
   import { at } from './base';
   import { calm } from './motion';
   import Sheet from './Sheet.svelte';
+  import VoicePlay from './live/VoicePlay.svelte';
+  import VoiceRecord from './live/VoiceRecord.svelte';
   import { accountState, COLOURS } from './user/account.svelte';
   import {
     inbox, openConvo, send, takeBack, praying, report, change, newInvite, stopInvite, setRole, removeMember, makeGroup, peekInvite, joinGroup,
@@ -19,7 +21,7 @@
     type Summary, type Message, type Member, type Opened, type Person,
   } from './messages.svelte';
 
-  let { openAccount }: { openAccount: () => void } = $props();
+  let { openAccount, openLive }: { openAccount: () => void; openLive: (key: string) => void } = $props();
 
   type Route = { kind: 'list' } | { kind: 'convo'; id: string } | { kind: 'join'; code: string } | { kind: 'user'; code: string };
   function routeAt(path: string): Route {
@@ -534,6 +536,7 @@
         {/each}
       </ol>
     {/if}
+    <button class="link" onclick={() => openLive('notify')}>{tr('Notifications')}</button>
     <button class="link" onclick={showBlocked}>{tr('Blocked people')}</button>
   {/if}
 </div>
@@ -622,8 +625,9 @@
           {#if !sameAsAbove}<p class="who" style="--c: {COLOURS[m.from.colour]}">{m.mine ? tr('You') : m.from.name} <time>{when(m.at)}</time></p>{/if}
           <button class="bubble" onclick={() => { picked = m; pickOpen = true; }} aria-label={tr('Message from {name}. Tap for more.', { name: m.mine ? tr('You') : m.from.name })}>
             {#if m.prayer}<span class="tag">{tr('Prayer request')}</span>{/if}
-            <span class="text">{m.text}</span>
+            <span class="text">{m.voice === null || m.voice === undefined ? m.text : tr('Voice note')}</span>
           </button>
+          {#if m.voice}<VoicePlay convo={(route as { id: string }).id} n={m.n} seconds={m.voice} />{/if}
           {#if m.prayer}
             <button class="pray" class:on={m.iPray} aria-pressed={m.iPray} onclick={() => pray(m)}>
               <span class="dot" aria-hidden="true"></span>
@@ -644,7 +648,8 @@
           <span aria-hidden="true">🙏</span><span class="sr">{tr('Ask for prayer')}</span>
         </button>
         <textarea bind:value={text} rows="1" maxlength="1000" placeholder={prayer ? tr('What should they pray for?') : tr('Write a message')} aria-label={tr('Message')} onkeydown={keys}></textarea>
-        <button class="go round" disabled={sending || !text.trim()} aria-label={tr('Send')}>↑</button>
+        {#if text.trim() || sending}<button class="go round" disabled={sending} aria-label={tr('Send')}>↑</button>
+        {:else}<VoiceRecord convo={(route as { id: string }).id} {prayer} failed={(why) => (convoProblem = why)} sent={(message) => { prayer = false; convoProblem = ''; fresh = new Set([message.n]); messages = [...messages.filter((x) => x.n !== message.n), message].sort((a, b) => a.n - b.n); void scrollDown(true); }} />{/if}
       </form>
     {/if}
 
@@ -672,6 +677,7 @@
     <Sheet bind:open={details} label={tr('About this conversation')}>
       {#if convo}
         <div class="form">
+          <button class="go" onclick={() => { const id = convo!.id; details = false; openLive(`group-${id}`); }}>{convo.kind === 'group' ? tr('Wall of lights, relay, serve board') : tr('Our Bible, quiet check-in')}</button>
           {#if convo.kind === 'group'}
             {#if renaming}
               <form class="form flat" onsubmit={saveGroup}>

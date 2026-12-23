@@ -20,7 +20,7 @@ A "Messages" page in Together, on the website (/StudyBible/messages) and in the 
 ## How it works
 
 - Server: web/worker/messages.ts under /StudyBible/api/messages, D1 tables in worker/migrations/0011_messages.sql. Every call needs the account session (cookie on the site, Bearer token in the app).
-- New messages are fetched by polling: every 4 seconds in an open conversation, every 20 seconds on the list, and the unread badge once a minute and when the app comes back. There are no push notifications yet.
+- New messages are fetched by polling: every 4 seconds in an open conversation, every 20 seconds on the list, and the unread badge once a minute and when the app comes back. Notifications: worker/push.ts, see notes/LIVE.md.
 - Kept: the newest 2,000 messages of each conversation. Deleting the account deletes the person's messages, memberships, private conversations, blocks and message link; their reports are kept without their name. Accounts unused for 2 years go the same way.
 - Limits: 600 messages an hour per account, 20 new groups an hour, 30 joins an hour, 1,000 characters a message, 200 members a group.
 
@@ -43,6 +43,9 @@ All under /StudyBible/api/messages.
 | PATCH /c/<id> `{title, about, muted}` | rename (owner/admin), mute (anyone) |
 | POST /c/<id>/invite, DELETE /c/<id>/invite | new invite link, or none |
 | DELETE /c/<id>/m/<n> | takes back your own (owner/admin: anyone's in a group) |
+| POST /c/<id>/voice?seconds=N&prayer=0 or 1 | sends a voice note (the sound is the body) |
+| GET /c/<id>/m/<n>/voice | its sound, for members |
+| POST /c/<id>/m/<n>/answered | the one who asked marks a prayer answered, again to undo |
 | POST /c/<id>/m/<n>/praying | "I'm praying", again to undo |
 | POST /c/<id>/m/<n>/report `{reason}` | reports a message |
 | PUT /c/<id>/members/<user> `{role}` | owner makes someone admin or member |
@@ -51,4 +54,4 @@ All under /StudyBible/api/messages.
 
 ## Where it stands (2026-12-16)
 
-All built and pushed: server, website, app, links. The app part reaches phones with the next release. Not done: push notifications (would need Firebase Cloud Messaging), a page to read reports (read the `reports` table in D1 for now), and the graphify graph was not rebuilt in this pass.
+All built and pushed: server, website, app, links. The app part reaches phones with the next release. Since 2026-12-22 (migration 0012): notifications, voice notes (kept in R2 under `voice/<conversation>/`, 90 seconds and 2 MB at most, deleted with the message) and prayer requests marked answered. Not done: a page to read reports (read the `reports` table in D1 for now), and the graphify graph was not rebuilt in this pass.

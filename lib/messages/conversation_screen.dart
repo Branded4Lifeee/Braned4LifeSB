@@ -7,6 +7,7 @@ import 'dart:async';
 
 import 'package:flutter/material.dart';
 
+import '../live/push.dart';
 import '../i18n/i18n.dart';
 import 'messages_api.dart';
 import 'messages_screen.dart';
@@ -50,12 +51,14 @@ class _ConversationScreenState extends State<ConversationScreen> {
   @override
   void initState() {
     super.initState();
+    Push.showing(widget.id);
     _pull(first: true);
     _timer = Timer.periodic(widget.every, (_) => _pull());
   }
 
   @override
   void dispose() {
+    Push.showing(null);
     _timer?.cancel();
     scroll.dispose();
     field.dispose();

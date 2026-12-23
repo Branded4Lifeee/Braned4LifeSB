@@ -23,7 +23,7 @@ import kotlin.concurrent.thread
  * tile (VerseTile.kt) and words shared from other apps; sharing, files and the daily reminder
  * (DeviceChannel.kt); playing recordings and radio (Playback.kt); the sounds under the reading
  * (Sounds.kt); and
- * passkeys for the optional account (Passkeys.kt).
+ * passkeys for the optional account (Passkeys.kt); and notifications (Push.kt).
  */
 class MainActivity : FlutterActivity() {
     private var widgets: MethodChannel? = null
@@ -163,6 +163,8 @@ class MainActivity : FlutterActivity() {
             .setMethodCallHandler(device)
         MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/passkeys")
             .setMethodCallHandler(Passkeys(this))
+        MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/push")
+            .setMethodCallHandler(PushChannel(applicationContext))
         EventChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/shake")
             .setStreamHandler(Shake(applicationContext).also { shake = it })
         val channel = MethodChannel(flutterEngine.dartExecutor.binaryMessenger, "b4l/update")

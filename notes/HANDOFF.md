@@ -21,6 +21,8 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
+**Live together, phase 6 of the ideas list (website and app written 2026-12-22; owner said "Start phase 6"):** 23 features: live rooms, group boards, church pages, voice notes and notifications. The list, design and Firebase setup are in notes/LIVE.md; read it first. The app part ships only with the next release the owner approves. Still to do: try it on a phone; Messages in the app gets voice notes with the Messages overhaul.
+
 **Games, phase 4 of the ideas list (done, released as 1.11.0, build 62, owner approved 2026-12-22; owner said "Start phase 4 and push when done these games should be fun, and fully immersive and active"):** 23 games in one hall under Explore, Games. The list, design and rules are in notes/GAMES.md; read it first. After changing a game, run `npm run games` in web/. Still to do: try the app part on a phone, above all the 3D rooms, the sound and the back button; sync progress between website and app if the owner wants it.
 
 **A smarter page, phase 3 of the ideas list (done, released as 1.10.0, build 61, owner approved 2026-12-22; owner said "Start and push stage 3 when ready"):** 25 features, speaker colors (C3) first. The list, status and design are in notes/SMARTER_PAGE.md; read it first. All 25 are written and pushed for the website and the app. Still to do: try the app part on a phone.

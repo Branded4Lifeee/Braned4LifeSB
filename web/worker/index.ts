@@ -12,10 +12,14 @@ import { shares, sharePage } from './shares';
 import { siege } from './siege/index';
 import { kofi } from './siege/kofi';
 import { groupChat } from './chat';
-import { messagesApi } from './messages';
+import { messagesApi, tidyVoices } from './messages';
+import { pushApi, sendQueued } from './push';
+import { liveApi, daily, noon } from './things';
+import { roomsApi } from './rooms';
 import { publicStudies } from './public';
 
 export { Room } from './room';
+export { LiveRoom } from './liveroom';
 export { SiegeJob } from './siege/job';
 
 interface Env {
@@ -25,6 +29,10 @@ interface Env {
   DB?: D1Database;
   /** Reading rooms (worker/room.ts). Missing on a preview made before the first live publish with them. */
   ROOMS?: DurableObjectNamespace;
+  /** Live rooms (worker/liveroom.ts). */
+  LIVE?: DurableObjectNamespace;
+  /** Sends notifications to the Android app (worker/push.ts). */
+  FIREBASE_SERVICE_ACCOUNT?: string;
   /** Siege's Bible database (worker/siege). Missing until the Website workflow has loaded it. */
   BIBLE?: D1Database;
   /** Cloudflare Workers AI, for Siege. */
@@ -131,10 +139,15 @@ export default {
     if (chatAt) return groupChat(request, chatAt[1], chatAt[2] ?? '', env as never);
     if (path === `${APP}api/groups` && request.method === 'POST' && (await tooMany(env, 'group', request))) return TOO_MANY();
     if (path.startsWith(`${APP}api/groups`)) return groups(request, path.slice(`${APP}api/groups`.length), env);
-    if (path === `${APP}api/messages` || path.startsWith(`${APP}api/messages/`)) return messagesApi(request, path.slice(`${APP}api/messages`.length), env as never);
+    if (path === `${APP}api/messages` || path.startsWith(`${APP}api/messages/`)) return messagesApi(request, path.slice(`${APP}api/messages`.length), env as never, Date.now(), (p) => ctx.waitUntil(p));
+    if (path === `${APP}api/push` || path.startsWith(`${APP}api/push/`)) return pushApi(request, path.slice(`${APP}api/push`.length), env as never);
+    if (path === `${APP}api/rooms` || path.startsWith(`${APP}api/rooms/`)) return roomsApi(request, path.slice(`${APP}api/rooms`.length), env as never, (p) => ctx.waitUntil(p));
+    if (path.startsWith(`${APP}api/live/`)) return liveApi(request, path.slice(`${APP}api/live`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/account` || path.startsWith(`${APP}api/account/`)) return account(request, path.slice(`${APP}api/account`.length), env);
     if (path === `${APP}api/shares` && request.method === 'POST' && (await tooMany(env, 'share', request))) return TOO_MANY();
     if (path === `${APP}api/shares` || path.startsWith(`${APP}api/shares/`)) return shares(request, path.slice(`${APP}api/shares`.length), env as never);
+    // The short address people type from a big screen.
+    if (path === '/live' || path === '/live/') return Response.redirect(`${url.origin}${APP}live`, 302);
     if (path.startsWith('/s/')) return sharePage(request, path.slice(3).replace(/\/$/, ''), env as never);
     if (path.startsWith(`${APP}api/together/`)) {
       const id = path.slice(`${APP}api/together/`.length);
@@ -171,6 +184,20 @@ export default {
       return r;
     }
     return response;
+  },
+
+  // Every minute (wrangler.jsonc): notifications still waiting; each half hour
+  // the prayer hour; once a day friends gone quiet, and tidying.
+  async scheduled(event: ScheduledController, env: Env): Promise<void> {
+    if (!env.DB) return;
+    const db = env.DB as unknown as AccountDb;
+    const at = new Date(event.scheduledTime);
+    await sendQueued(db, env as never, event.scheduledTime);
+    if (at.getUTCMinutes() % 30 === 0) await noon(db, env as never, event.scheduledTime);
+    if (at.getUTCHours() === 16 && at.getUTCMinutes() === 7) {
+      await daily(db, env as never, event.scheduledTime);
+      if (env.FILES) await tidyVoices(db, env.FILES as never, event.scheduledTime);
+    }
   },
 } satisfies ExportedHandler<Env>;
 

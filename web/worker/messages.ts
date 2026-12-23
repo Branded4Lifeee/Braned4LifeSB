@@ -4,11 +4,25 @@
 // link, run by an owner and admins. Private conversations are between two
 // accounts, opened with a person's message link or from a group both are in.
 // There is no search of accounts. New messages are fetched by polling.
+import { notify } from './push';
 import { currentSession, fail, json, overLimit, readBody, type D1Database } from './account';
 
 export interface MessagesEnv {
   DB?: D1Database;
+  /** Where voice notes are kept, under voice/<conversation>/. */
+  FILES?: {
+    put(key: string, value: ArrayBuffer, options?: { httpMetadata?: { contentType?: string } }): Promise<unknown>;
+    get(key: string): Promise<{ body: ReadableStream | null; httpMetadata?: { contentType?: string } } | null>;
+    delete(key: string | string[]): Promise<void>;
+    list(options: { prefix: string; cursor?: string; limit?: number }): Promise<{ objects: { key: string; uploaded: Date }[]; truncated: boolean; cursor?: string }>;
+  };
+  FIREBASE_SERVICE_ACCOUNT?: string;
 }
+
+/** Voice notes: a minute and a half at most, in what phones record. */
+const VOICE_SECONDS = 90;
+const VOICE_BYTES = 2_000_000;
+const VOICE_TYPES = ['audio/webm', 'audio/mp4', 'audio/ogg', 'audio/aac', 'audio/mpeg'];
 
 export const LONGEST = 1000;
 const TITLE = 60;
@@ -63,6 +77,9 @@ export interface Message {
   mine: boolean;
   praying: number;
   iPray: boolean;
+  /** Seconds of speech, for a voice note. */
+  voice: number | null;
+  answered: boolean;
 }
 
 /** One row on the list of conversations. */
@@ -119,12 +136,12 @@ async function members(db: D1Database, convo: string, me: string): Promise<Membe
 }
 
 async function messages(db: D1Database, convo: string, me: string, after: number): Promise<Message[]> {
-  const select = `SELECT c.n, c.user, u.name, u.colour, c.text, c.prayer, c.at,
+  const select = `SELECT c.n, c.user, u.name, u.colour, c.text, c.prayer, c.at, c.voice, c.seconds, c.answered,
     (SELECT count(*) FROM convo_praying p WHERE p.n = c.n) AS praying,
     (SELECT count(*) FROM convo_praying p WHERE p.n = c.n AND p.user = ?) AS mine_praying
     FROM convo_messages c LEFT JOIN users u ON u.id = c.user
     WHERE c.convo = ? AND c.user NOT IN (SELECT blocked FROM blocks WHERE user = ?)`;
-  type Row = { n: number; user: string; name: string | null; colour: number | null; text: string; prayer: number; at: number; praying: number; mine_praying: number };
+  type Row = { n: number; user: string; name: string | null; colour: number | null; text: string; prayer: number; at: number; praying: number; mine_praying: number; voice: string | null; seconds: number | null; answered: number | null };
   const rows = after
     ? (await db.prepare(`${select} AND c.n > ? ORDER BY c.n LIMIT ${PAGE}`).bind(me, convo, me, after).all<Row>()).results
     : (await db.prepare(`${select} ORDER BY c.n DESC LIMIT ${FIRST}`).bind(me, convo, me).all<Row>()).results.reverse();
@@ -137,6 +154,8 @@ async function messages(db: D1Database, convo: string, me: string, after: number
     mine: r.user === me,
     praying: r.praying,
     iPray: !!r.mine_praying,
+    voice: r.voice ? r.seconds ?? 0 : null,
+    answered: !!r.answered,
   }));
 }
 
@@ -281,7 +300,36 @@ export async function exportMessages(db: D1Database, user: string) {
   return sent.results.map((m) => ({ in: m.kind === 'group' ? m.title : 'a private conversation', text: m.text, prayer: !!m.prayer, at: new Date(m.at).toISOString() }));
 }
 
-export async function messagesApi(request: Request, rest: string, env: MessagesEnv, now = Date.now()): Promise<Response> {
+/** Notifies the others in a conversation, except who muted it or blocked the writer. */
+async function tellMembers(db: D1Database, env: MessagesEnv, convo: Convo, from: Person, text: string, prayer: boolean, now: number) {
+  const rows = await db
+    .prepare('SELECT user FROM convo_members WHERE convo = ? AND user != ? AND muted = 0 AND user NOT IN (SELECT user FROM blocks WHERE blocked = ?)')
+    .bind(convo.id, from.id, from.id)
+    .all<{ user: string }>();
+  const group = convo.kind === 'group';
+  const words = `${prayer ? '🙏 ' : ''}${text.length > 160 ? `${text.slice(0, 157)}…` : text}`;
+  await notify(db, env, rows.results.map((r) => r.user), 'messages', { title: group ? convo.title : from.name, body: group ? `${from.name}: ${words}` : words, plain: prayer ? 'A new prayer request' : 'A new message', open: `messages/${convo.id}`, tag: convo.id }, now);
+}
+
+/** Once a day: voice notes whose message is gone, whichever way it went. */
+export async function tidyVoices(db: D1Database, files: NonNullable<MessagesEnv['FILES']>, now = Date.now()) {
+  let cursor: string | undefined;
+  for (let page = 0; page < 10; page++) {
+    const got = await files.list({ prefix: 'voice/', cursor, limit: 500 });
+    const old = got.objects.filter((o) => o.uploaded.getTime() < now - 3_600_000).map((o) => o.key);
+    const kept = new Set<string>();
+    for (let i = 0; i < old.length; i += 80) {
+      const some = old.slice(i, i + 80);
+      for (const r of (await db.prepare(`SELECT voice FROM convo_messages WHERE voice IN (${some.map(() => '?').join(',')})`).bind(...some).all<{ voice: string }>()).results) kept.add(r.voice);
+    }
+    const gone = old.filter((k) => !kept.has(k));
+    if (gone.length) await files.delete(gone);
+    if (!got.truncated) return;
+    cursor = got.cursor;
+  }
+}
+
+export async function messagesApi(request: Request, rest: string, env: MessagesEnv, now = Date.now(), later: (p: Promise<unknown>) => void = () => {}): Promise<Response> {
   const db = env.DB;
   if (!db) return fail('Messages are not on yet.', 503);
   const parts = rest.split('/').filter(Boolean);
@@ -399,25 +447,51 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
     });
   }
 
-  if (!sub.length && method === 'POST') {
-    const body = await readBody(request);
-    const text = clean(body?.text, LONGEST);
-    if (!text) return fail('Write something first.', 400);
+  const voicePost = sub[0] === 'voice' && sub.length === 1 && method === 'POST';
+  if ((!sub.length && method === 'POST') || voicePost) {
+    let text = '';
+    let prayer = 0;
+    let voice: string | null = null;
+    let seconds: number | null = null;
+    let sound: ArrayBuffer | null = null;
+    const type = (request.headers.get('content-type') ?? '').split(';')[0].trim();
+    if (voicePost) {
+      if (!env.FILES) return fail('Voice notes are not on yet.', 503);
+      const asked = new URL(request.url).searchParams;
+      prayer = asked.get('prayer') === '1' ? 1 : 0;
+      seconds = Math.min(VOICE_SECONDS, Math.max(1, Math.round(Number(asked.get('seconds')) || 1)));
+      if (!VOICE_TYPES.includes(type) || Number(request.headers.get('content-length') ?? 0) > VOICE_BYTES) return fail('That recording cannot be sent.', 400);
+      sound = await request.arrayBuffer();
+      if (!sound.byteLength || sound.byteLength > VOICE_BYTES) return fail('That recording cannot be sent.', 400);
+      voice = `voice/${convo.id}/${newCode(16)}`;
+      // What an app from before voice notes shows.
+      text = `🎙 ${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')}`;
+    } else {
+      const body = await readBody(request);
+      text = clean(body?.text, LONGEST);
+      if (!text) return fail('Write something first.', 400);
+      prayer = body?.prayer === true ? 1 : 0;
+    }
     if (other) {
       if (await blockedEither(db, me, other)) return fail('You cannot message this person.', 403);
       // They may have left the conversation: bring them back so they see it.
       await db.prepare('INSERT OR IGNORE INTO convo_members (convo, user, role, joined) VALUES (?, ?, ?, ?)').bind(convo.id, other, 'member', now).run();
     }
     if (await overLimit(db, 'message', request, now, me)) return fail('Too many messages. Wait a while and try again.', 429);
-    const prayer = body?.prayer === true ? 1 : 0;
-    const row = await db.prepare('INSERT INTO convo_messages (convo, user, text, prayer, at) VALUES (?, ?, ?, ?, ?) RETURNING n').bind(convo.id, me, text, prayer, now).first<{ n: number }>();
+    if (voice) {
+      if (await overLimit(db, 'voice', request, now, me)) return fail('Too many messages. Wait a while and try again.', 429);
+      await env.FILES!.put(voice, sound!, { httpMetadata: { contentType: type } });
+    }
+    const row = await db.prepare('INSERT INTO convo_messages (convo, user, text, prayer, at, voice, seconds) VALUES (?, ?, ?, ?, ?, ?, ?) RETURNING n').bind(convo.id, me, text, prayer, now, voice, seconds).first<{ n: number }>();
     await db.batch([
       db.prepare('UPDATE convos SET last = ? WHERE id = ?').bind(now, convo.id),
       db.prepare('UPDATE convo_members SET seen = ? WHERE convo = ? AND user = ?').bind(row!.n, convo.id, me),
       db.prepare('DELETE FROM convo_messages WHERE convo = ? AND n <= (SELECT n FROM convo_messages WHERE convo = ? ORDER BY n DESC LIMIT 1 OFFSET ?)').bind(convo.id, convo.id, KEEP),
     ]);
     const me_ = await db.prepare('SELECT id, name, colour FROM users WHERE id = ?').bind(me).first<Person>();
-    const message: Message = { n: row!.n, from: me_ ?? { id: me, name: 'You', colour: 0 }, text, prayer: !!prayer, at: now, mine: true, praying: 0, iPray: false };
+    const from = me_ ?? { id: me, name: 'You', colour: 0 };
+    later(tellMembers(db, env, convo, from, voice ? (prayer ? 'A spoken prayer' : 'A voice note') : text, !!prayer, now));
+    const message: Message = { n: row!.n, from, text, prayer: !!prayer, at: now, mine: true, praying: 0, iPray: false, voice: seconds, answered: false };
     return json({ message }, 201);
   }
 
@@ -479,7 +553,7 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
   if (sub[0] === 'm' && sub.length >= 2) {
     const n = Number(sub[1]);
     if (!Number.isInteger(n) || n < 1) return fail('Not found', 404);
-    const msg = await db.prepare('SELECT n, user, text, prayer FROM convo_messages WHERE n = ? AND convo = ?').bind(n, convo.id).first<{ n: number; user: string; text: string; prayer: number }>();
+    const msg = await db.prepare('SELECT n, user, text, prayer, voice, answered FROM convo_messages WHERE n = ? AND convo = ?').bind(n, convo.id).first<{ n: number; user: string; text: string; prayer: number; voice: string | null; answered: number | null }>();
     if (!msg) return fail('That message is gone.', 404);
 
     if (sub.length === 2 && method === 'DELETE') {
@@ -487,7 +561,20 @@ export async function messagesApi(request: Request, rest: string, env: MessagesE
       const may = msg.user === me || (convo.kind === 'group' && lead && theirs?.role !== 'owner' && !(theirs?.role === 'admin' && mine.role !== 'owner'));
       if (!may) return fail('Only the person who wrote this can take it back.', 403);
       await db.prepare('DELETE FROM convo_messages WHERE n = ?').bind(n).run();
+      if (msg.voice) await env.FILES?.delete(msg.voice);
       return json({ ok: true });
+    }
+
+    if (sub.length === 3 && sub[2] === 'voice' && method === 'GET') {
+      const file = msg.voice ? await env.FILES?.get(msg.voice) : null;
+      if (!file) return fail('That message is gone.', 404);
+      return new Response(file.body, { headers: { 'content-type': file.httpMetadata?.contentType ?? 'audio/webm', 'cache-control': 'private, max-age=86400', 'x-content-type-options': 'nosniff' } });
+    }
+
+    if (sub.length === 3 && sub[2] === 'answered' && method === 'POST') {
+      if (!msg.prayer || msg.user !== me) return fail('Only the person who asked can mark this answered.', 403);
+      await db.prepare('UPDATE convo_messages SET answered = ? WHERE n = ?').bind(msg.answered ? null : now, n).run();
+      return json({ answered: !msg.answered });
     }
 
     if (sub.length === 3 && sub[2] === 'praying' && method === 'POST') {

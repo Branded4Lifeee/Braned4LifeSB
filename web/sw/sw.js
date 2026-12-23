@@ -70,3 +70,44 @@ self.addEventListener('fetch', (event) => {
   // ignoreVary: a module script asks with an Origin header the kept copy lacks.
   event.respondWith(caches.match(request, { ignoreVary: true }).then((kept) => kept ?? fetch(request)));
 });
+
+// Notifications (worker/push.ts). Nothing is shown for a conversation that is
+// open in front of the reader already.
+self.addEventListener('push', (event) => {
+  event.waitUntil(
+    (async () => {
+      let note = {};
+      try {
+        note = event.data.json();
+      } catch {
+        /* Shown without words below: a browser wants something for every push. */
+      }
+      const open = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+      if (note.open && open.some((c) => c.focused && new URL(c.url).pathname === BASE + note.open)) return;
+      await self.registration.showNotification(note.title || 'Branded 4 Life', {
+        body: note.body || '',
+        tag: note.tag,
+        renotify: !!note.tag,
+        icon: `${BASE}icons/icon-192.png`,
+        data: { open: note.open || '' },
+      });
+    })(),
+  );
+});
+
+self.addEventListener('notificationclick', (event) => {
+  event.notification.close();
+  const url = new URL(BASE + (event.notification.data?.open ?? ''), location.origin);
+  // Only ever a page of this site.
+  if (url.origin !== location.origin || !url.pathname.startsWith(BASE)) return;
+  event.waitUntil(
+    (async () => {
+      const open = await self.clients.matchAll({ type: 'window', includeUncontrolled: true });
+      const here = open.find((c) => new URL(c.url).pathname.startsWith(BASE));
+      if (here) {
+        await here.focus();
+        here.postMessage({ open: url.pathname });
+      } else await self.clients.openWindow(url.href);
+    })(),
+  );
+});

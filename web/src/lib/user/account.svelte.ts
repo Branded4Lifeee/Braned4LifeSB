@@ -120,7 +120,8 @@ export function deviceLabel(ua = navigator.userAgent): string {
 export async function loadAccount(force = false) {
   let flagged = false;
   try {
-    flagged = localStorage.getItem(FLAG) === '1';
+    // In the app's own window the app has signed it in.
+    flagged = localStorage.getItem(FLAG) === '1' || 'B4L' in globalThis;
   } catch {
     /* No storage. */
   }
@@ -238,6 +239,8 @@ export async function signOutDevice(id: string) {
 }
 
 export async function signOut() {
+  // This browser must not go on getting the account's notifications.
+  await import('../live/notify.svelte').then((n) => n.stopPush()).catch(() => undefined);
   await call('POST', '/logout', {}).catch(() => undefined);
   signedOutHere();
 }

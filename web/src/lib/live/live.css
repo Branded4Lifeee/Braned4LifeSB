@@ -1,0 +1,44 @@
+/* Live together: its own room of the site, lit from one side like a stage. */
+.lv { max-width: 760px; }
+.lv .hero { position: relative; isolation: isolate; overflow: hidden; margin: var(--space-3) 0 var(--space-5); padding: 40px 24px 26px; border-radius: 28px; border: 1px solid color-mix(in srgb, var(--accent) 32%, var(--line)); background: radial-gradient(90% 80% at 88% -10%, color-mix(in srgb, var(--glow) 42%, transparent), transparent 68%), linear-gradient(200deg, color-mix(in srgb, var(--accent) 12%, var(--surface)), var(--base)); box-shadow: var(--elev-2); }
+.lv .hero h1 { margin: 0 0 10px; font-size: clamp(2.4rem, 10vw, 3.8rem); line-height: 0.98; letter-spacing: -0.02em; text-wrap: balance; }
+.lv .hero p { margin: 0 0 18px; max-width: 36em; line-height: 1.5; color: color-mix(in srgb, var(--text) 84%, var(--muted)); }
+.lv .hero h1 + .line { margin-top: 18px; }
+.lv form + .quiet, .lv .go + .quiet { margin-top: 14px; }
+.lv .hero p:last-child { margin-bottom: 0; }
+.lv .go, .lv .ghost { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 48px; padding: 0 22px; border-radius: 999px; font: inherit; font-weight: 700; cursor: pointer; text-decoration: none; transition: transform 140ms var(--ease-out), opacity 140ms; }
+.lv .go { border: 0; background: var(--accent); color: var(--base); box-shadow: 0 12px 30px -14px var(--accent); }
+.lv .ghost { border: 1px solid color-mix(in srgb, var(--text) 28%, transparent); background: color-mix(in srgb, var(--base) 40%, transparent); color: var(--text); }
+.lv .small { min-height: 40px; padding: 0 16px; font-size: 0.92rem; }
+.lv .go:active, .lv .ghost:active, .lv .tile:active { transform: scale(0.97); }
+.lv .go:disabled, .lv .ghost:disabled { opacity: 0.45; }
+.lv .line { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.lv .tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(158px, 1fr)); gap: 12px; margin: var(--space-3) 0 var(--space-5); padding: 0; list-style: none; }
+.lv .tile { position: relative; display: grid; align-content: end; gap: 4px; width: 100%; min-height: 138px; padding: 16px; overflow: hidden; border-radius: 22px; border: 1px solid color-mix(in srgb, var(--accent) 22%, var(--line)); background: radial-gradient(110% 90% at 100% 0%, color-mix(in srgb, var(--accent) 20%, transparent), transparent 62%), var(--surface); color: var(--text); font: inherit; text-align: start; cursor: pointer; transition: transform 140ms var(--ease-out), border-color 200ms; }
+.lv .tile svg { position: absolute; top: 14px; right: 14px; width: 30px; height: 30px; fill: none; stroke: var(--accent); stroke-width: 1.5; stroke-linecap: round; stroke-linejoin: round; }
+.lv .tile strong { font-family: var(--reading-font); font-size: 1.18rem; font-weight: 600; line-height: 1.15; }
+.lv .tile span { color: var(--muted); font-size: 0.86rem; line-height: 1.35; }
+@media (hover: hover) { .lv .tile:hover { border-color: var(--accent); } }
+.lv .card { margin: 0 0 14px; padding: 18px; border-radius: 22px; border: 1px solid var(--line); background: var(--surface); }
+.lv .card > :first-child { margin-top: 0; }
+.lv .card > :last-child { margin-bottom: 0; }
+.lv .card h3 { margin: 0 0 6px; font-family: var(--reading-font); font-size: 1.3rem; font-weight: 600; line-height: 1.2; }
+.lv .card p { margin: 0 0 12px; line-height: 1.5; }
+.lv .field { display: grid; gap: 6px; margin: 0 0 14px; font-size: 0.9rem; color: var(--muted); }
+.lv input:not([type='checkbox']), .lv select, .lv textarea { width: 100%; min-height: 48px; padding: 10px 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--base); color: var(--text); font: inherit; font-size: 1rem; }
+.lv textarea { min-height: 90px; resize: vertical; line-height: 1.5; }
+.lv .line input:not([type='checkbox']), .lv .line select { flex: 1 1 180px; width: auto; }
+.lv .switch { display: flex; align-items: center; justify-content: space-between; gap: 14px; min-height: 56px; border-bottom: 1px solid color-mix(in srgb, var(--line) 60%, transparent); }
+.lv .switch:last-child { border-bottom: 0; }
+.lv .switch span { display: grid; }
+.lv .switch small { color: var(--muted); }
+.lv .switch input { flex: none; width: 24px; height: 24px; accent-color: var(--accent); }
+.lv .bad { color: #ff9b8a; }
+.lv .ok { color: var(--accent); }
+.lv .words { font-family: var(--reading-font); font-size: clamp(1.35rem, 5.2vw, 2.1rem); line-height: 1.36; text-wrap: pretty; }
+.lv .ref { color: var(--accent); font-weight: 700; }
+.lv .tabs { display: flex; gap: 6px; margin: 0 0 14px; padding-bottom: 4px; overflow-x: auto; scrollbar-width: none; }
+.lv .tabs button { flex: none; min-height: 42px; padding: 0 16px; border-radius: 999px; border: 1px solid var(--line); background: none; color: var(--text); font: inherit; cursor: pointer; }
+.lv .tabs button[aria-pressed='true'] { background: var(--text); border-color: var(--text); color: var(--base); font-weight: 700; }
+.lv ul.plain, .lv ol.plain { margin: 0; padding: 0; list-style: none; }
+.lv .tile strong { padding-inline-end: 30px; }

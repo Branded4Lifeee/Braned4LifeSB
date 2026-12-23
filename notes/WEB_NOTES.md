@@ -92,3 +92,5 @@ Chrome (one-time 5 US dollar fee) and Edge (free): their dashboards are made for
 
 ## Running it
 `cd web && npm ci && npm run dev` (copies fonts and icons from `assets/` and `docs/site/img/`). `npm test`, `npm run check`, `npm run build`.
+
+Live together, notifications and the secret `FIREBASE_SERVICE_ACCOUNT`: notes/LIVE.md.
