@@ -2,7 +2,8 @@
 // It passes the introductions between the people in a call and sleeps
 // between them.
 import { DurableObject } from 'cloudflare:workers';
-import { endCall, MOST_IN_CALL, type Db } from './calls';
+import { endCall, MOST_IN_CALL } from './calls';
+import { notify, type PushEnv } from './push';
 
 interface Peer {
   peer: string;
@@ -15,8 +16,10 @@ interface Peer {
 
 const PEER = () => Array.from(crypto.getRandomValues(new Uint8Array(8)), (b) => (b % 36).toString(36)).join('');
 
-export class CallRoom extends DurableObject<{ DB?: Db }> {
-  constructor(ctx: DurableObjectState, env: { DB?: Db }) {
+type Env = { DB?: D1Database; FIREBASE_SERVICE_ACCOUNT?: string };
+
+export class CallRoom extends DurableObject<Env> {
+  constructor(ctx: DurableObjectState, env: Env) {
     super(ctx, env);
     ctx.setWebSocketAutoResponse(new WebSocketRequestResponsePair('ping', 'pong'));
   }
@@ -43,7 +46,22 @@ export class CallRoom extends DurableObject<{ DB?: Db }> {
     const people = new Set(this.peers().map((x) => x.p.user));
     const now = Date.now();
     await db.prepare('UPDATE calls SET seen = ? WHERE convo = ?').bind(now, convo).run();
-    if (people.size >= 2) await db.prepare('UPDATE calls SET answered = ? WHERE convo = ? AND answered IS NULL').bind(now, convo).run();
+    if (people.size >= 2) {
+      const r = await db.prepare('UPDATE calls SET answered = ? WHERE convo = ? AND answered IS NULL').bind(now, convo).run();
+      if (r.meta?.changes) await this.stopRinging(convo);
+    }
+  }
+
+  /** Stops the ringing on members' phones: the call was answered or has ended. */
+  private async stopRinging(convo: string) {
+    const db = this.env.DB;
+    if (!db) return;
+    try {
+      const rows = await db.prepare('SELECT user FROM convo_members WHERE convo = ?').bind(convo).all<{ user: string }>();
+      await notify(db, this.env as PushEnv, rows.results.map((r) => r.user), 'messages', { title: '', body: '', open: '', tag: `call-${convo}`, stop: true });
+    } catch {
+      /* The ringing stops by itself after 45 seconds. */
+    }
   }
 
   async fetch(request: Request): Promise<Response> {
@@ -111,6 +129,7 @@ export class CallRoom extends DurableObject<{ DB?: Db }> {
     if (!rest.length && convo && this.env.DB) {
       await endCall(this.env.DB, convo, Date.now());
       await this.ctx.storage.deleteAlarm();
+      await this.stopRinging(convo);
     }
   }
 

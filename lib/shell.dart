@@ -382,6 +382,14 @@ class _ShellState extends State<Shell>
         // The address Google gives a phone changes now and then.
         if (account.signedIn && widget.settings.pushOn) {
           Push.register(widget.settings).ignore();
+          final device = DeviceScope.of(context);
+          if (mounted && device != null) {
+            offerLockScreenCalls(
+              context,
+              device,
+              once: widget.settings,
+            ).ignore();
+          }
         }
       });
       account.addListener(_accountForUnread);

@@ -86,6 +86,7 @@ class _CallScreenState extends State<CallScreen> {
 
   @override
   void dispose() {
+    unawaited(const Device().overLock(false));
     _tick?.cancel();
     _hangUp(pop: false);
     self.dispose();
@@ -353,11 +354,12 @@ class _CallScreenState extends State<CallScreen> {
       case 'left':
         _drop(m['peer'] as String? ?? '');
       case 'state':
-        final r = remotes.where((x) => x.peer == m['from']).firstOrNull;
+        final p = m['peer'] is Map ? m['peer'] as Map : const {};
+        final r = remotes.where((x) => x.peer == p['peer']).firstOrNull;
         if (r != null && mounted) {
           setState(() {
-            r.muted = m['muted'] == true;
-            r.video = m['video'] == true;
+            r.muted = p['muted'] == true;
+            r.video = p['video'] == true;
           });
         }
       case 'declined':

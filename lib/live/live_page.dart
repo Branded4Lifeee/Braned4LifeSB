@@ -135,9 +135,7 @@ class _LivePageState extends State<LivePage> {
   Future<void> _load() async {
     setState(() => failed = ready = false);
     await Push.session(widget.settings.accountToken);
-    await _window.open(
-      Uri.parse('$_site${widget.path}?app=${Menus.code}'),
-    );
+    await _window.open(Uri.parse('$_site${widget.path}?app=${Menus.code}'));
   }
 
   void _loaded(bool ok) {
@@ -192,6 +190,8 @@ class _LivePageState extends State<LivePage> {
         return;
       }
       settings.pushOn = await Push.register(settings);
+      if (settings.pushOn && mounted)
+        await offerLockScreenCalls(context, device);
     }
     if (mounted) await _tellPush();
   }
@@ -276,4 +276,40 @@ Future<void> offerPush(BuildContext context, Settings settings) async {
   );
   if (yes != true || !await device.allowNotifications()) return;
   settings.pushOn = await Push.register(settings);
+  if (settings.pushOn && context.mounted) {
+    await offerLockScreenCalls(context, device);
+  }
+}
+
+/// Newer Android phones ask before an app's calls may fill the lock screen.
+Future<void> offerLockScreenCalls(
+  BuildContext context,
+  Device device, {
+  Settings? once,
+}) async {
+  if (once != null && once.lockCallsOffered) return;
+  if (await device.fullScreenCalls() || !context.mounted) return;
+  once?.lockCallsOffered = true;
+  final yes = await showDialog<bool>(
+    context: context,
+    builder: (context) => AlertDialog(
+      title: Text(t('Show calls on the lock screen?')),
+      content: Text(
+        t(
+          'So a call rings full screen, like a phone call, even when the phone is locked. Turn on the switch on the next page.',
+        ),
+      ),
+      actions: [
+        TextButton(
+          onPressed: () => Navigator.of(context).pop(false),
+          child: Text(t('Not now')),
+        ),
+        FilledButton(
+          onPressed: () => Navigator.of(context).pop(true),
+          child: Text(t('Open settings')),
+        ),
+      ],
+    ),
+  );
+  if (yes == true) await device.fullScreenCalls(open: true);
 }

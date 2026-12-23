@@ -21,6 +21,8 @@ export interface Note {
   open: string;
   /** Notes with the same tag replace each other. */
   tag: string;
+  /** Takes the note with this tag away (a call that was answered or ended); phones only. */
+  stop?: boolean;
 }
 interface Device {
   id: string;
@@ -195,7 +197,7 @@ async function sendPhone(env: PushEnv, d: Device, note: Note, now: number): Prom
     method: 'POST',
     headers: { authorization: `Bearer ${await googleToken(a, now)}`, 'content-type': 'application/json' },
     // Data only: the app shows it, so it can say nothing while it is open there.
-    body: JSON.stringify({ message: { token: d.address, data: { title: note.title, body: note.plain ?? note.body, open: note.open, tag: note.tag }, android: { priority: 'HIGH', ttl: '86400s' } } }),
+    body: JSON.stringify({ message: { token: d.address, data: { title: note.title, body: note.plain ?? note.body, open: note.open, tag: note.tag, ...(note.stop ? { stop: '1' } : {}) }, android: { priority: 'HIGH', ttl: '86400s' } } }),
   });
   return r.status !== 404;
 }
@@ -204,6 +206,7 @@ async function sendTo(db: D1Database, env: PushEnv, devices: Device[], note: (d:
   await Promise.all(
     devices.map(async (d) => {
       try {
+        if (d.kind === 'web' && note(d).stop) return;
         const there = d.kind === 'web' ? await sendWeb(db, d, note(d), now) : await sendPhone(env, d, note(d), now);
         if (!there) await db.prepare('DELETE FROM push_devices WHERE id = ?').bind(d.id).run();
       } catch {

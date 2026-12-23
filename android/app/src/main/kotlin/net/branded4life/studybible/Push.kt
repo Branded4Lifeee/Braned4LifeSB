@@ -8,7 +8,13 @@ import android.content.Context
 import android.content.BroadcastReceiver
 import android.content.Intent
 import android.media.AudioAttributes
+import android.media.AudioManager
+import android.media.Ringtone
 import android.media.RingtoneManager
+import android.os.Handler
+import android.os.Looper
+import android.os.VibrationEffect
+import android.os.Vibrator
 import android.net.Uri
 import android.os.Build
 import android.webkit.CookieManager
@@ -33,6 +39,7 @@ class PushChannel(private val context: Context) : MethodChannel.MethodCallHandle
                 Push.showing?.let {
                     Push.clear(context, it)
                     Push.clear(context, "call-$it")
+                    Ringer.stop(context)
                 }
                 result.success(null)
             }
@@ -80,6 +87,11 @@ object Push {
         val tag = data["tag"] ?: open
         if (tag == showing) return
         val manager = context.getSystemService(Context.NOTIFICATION_SERVICE) as? NotificationManager ?: return
+        if (data["stop"] == "1") {
+            Ringer.stop(context)
+            manager.cancel(tag, 1)
+            return
+        }
         if (tag.startsWith("call-")) return ring(context, manager, title, data["body"].orEmpty(), open, tag)
         val builder = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             manager.createNotificationChannel(
@@ -123,26 +135,21 @@ object Push {
 
 /** Someone is calling: rings like a phone call, over the lock screen, for 45 seconds. */
 private fun ring(context: Context, manager: NotificationManager, title: String, body: String, open: String, tag: String) {
-    val sound = RingtoneManager.getDefaultUri(RingtoneManager.TYPE_RINGTONE)
+    // The channel itself is silent: the ringing below goes on until answered,
+    // declined, ended or 45 seconds have passed.
     val builder = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+        manager.deleteNotificationChannel("calls")
         manager.createNotificationChannel(
-            NotificationChannel("calls", context.getString(R.string.push_calls), NotificationManager.IMPORTANCE_HIGH).apply {
-                setSound(
-                    sound,
-                    AudioAttributes.Builder()
-                        .setUsage(AudioAttributes.USAGE_NOTIFICATION_RINGTONE)
-                        .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
-                        .build(),
-                )
-                enableVibration(true)
-                vibrationPattern = longArrayOf(0, 900, 600, 900, 600)
+            NotificationChannel("ringing", context.getString(R.string.push_calls), NotificationManager.IMPORTANCE_HIGH).apply {
+                setSound(null, null)
+                enableVibration(false)
                 lockscreenVisibility = Notification.VISIBILITY_PUBLIC
             },
         )
-        Notification.Builder(context, "calls")
+        Notification.Builder(context, "ringing")
     } else {
         @Suppress("DEPRECATION")
-        Notification.Builder(context).setPriority(Notification.PRIORITY_MAX).setSound(sound)
+        Notification.Builder(context).setPriority(Notification.PRIORITY_MAX)
     }
     fun opening(code: Int) = PendingIntent.getActivity(
         context,
@@ -173,14 +180,79 @@ private fun ring(context: Context, manager: NotificationManager, title: String, 
         .addAction(Notification.Action.Builder(null, context.getString(R.string.push_decline), decline).build())
         .addAction(Notification.Action.Builder(null, context.getString(R.string.push_answer), opening(44)).build())
     if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) builder.setTimeoutAfter(45_000)
-    val note = builder.build()
-    note.flags = note.flags or Notification.FLAG_INSISTENT
-    manager.notify(tag, 1, note)
+    manager.notify(tag, 1, builder.build())
+    Ringer.start(context, tag)
+}
+
+/** The ringtone and buzz of an incoming call, on until stopped or 45 seconds. */
+object Ringer {
+    private var tone: Ringtone? = null
+    private var tag: String? = null
+    private val main = Handler(Looper.getMainLooper())
+    private val giveUp = Runnable { tag?.let { stopAndClear(it) } }
+    private var app: Context? = null
+
+    @Synchronized
+    fun start(context: Context, callTag: String) {
+        stop(context)
+        app = context.applicationContext
+        tag = callTag
+        val audio = context.getSystemService(Context.AUDIO_SERVICE) as? AudioManager
+        val mode = audio?.ringerMode ?: AudioManager.RINGER_MODE_NORMAL
+        if (mode == AudioManager.RINGER_MODE_NORMAL) {
+            try {
+                tone = RingtoneManager.getRingtone(context, RingtoneManager.getDefaultUri(RingtoneManager.TYPE_RINGTONE))?.apply {
+                    audioAttributes = AudioAttributes.Builder()
+                        .setUsage(AudioAttributes.USAGE_NOTIFICATION_RINGTONE)
+                        .setContentType(AudioAttributes.CONTENT_TYPE_SONIFICATION)
+                        .build()
+                    if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.P) isLooping = true
+                    play()
+                }
+            } catch (error: Exception) {
+                tone = null
+            }
+        }
+        if (mode != AudioManager.RINGER_MODE_SILENT) {
+            @Suppress("DEPRECATION")
+            (context.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator)?.let {
+                if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
+                    it.vibrate(VibrationEffect.createWaveform(longArrayOf(0, 900, 700), 0))
+                } else {
+                    it.vibrate(longArrayOf(0, 900, 700), 0)
+                }
+            }
+        }
+        main.postDelayed(giveUp, 45_000)
+    }
+
+    @Synchronized
+    fun stop(context: Context) {
+        main.removeCallbacks(giveUp)
+        try {
+            tone?.stop()
+        } catch (error: Exception) {
+            // Already stopped.
+        }
+        tone = null
+        if (tag != null) {
+            @Suppress("DEPRECATION")
+            (context.getSystemService(Context.VIBRATOR_SERVICE) as? Vibrator)?.cancel()
+        }
+        tag = null
+    }
+
+    private fun stopAndClear(callTag: String) {
+        val context = app ?: return
+        stop(context)
+        Push.clear(context, callTag)
+    }
 }
 
 /** Decline on a ringing call: stops the ringing. */
 class DeclineCall : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
+        Ringer.stop(context)
         intent.getStringExtra("tag")?.let { Push.clear(context, it) }
     }
 }

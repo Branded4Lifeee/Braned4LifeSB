@@ -41,10 +41,31 @@ class MainActivity : FlutterActivity() {
             if (intent.action == Intent.ACTION_SEND || intent.action == Intent.ACTION_VIEW) intent.action = null
         }
         super.onCreate(savedInstanceState)
+        forCall(intent)
+    }
+
+    /** A call answered from the lock screen opens over it, with the screen on. */
+    private fun forCall(intent: Intent?) {
+        if (intent?.dataString?.contains("?call=") != true) return
+        Ringer.stop(this)
+        overLock(true)
+    }
+
+    fun overLock(on: Boolean) {
+        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O_MR1) {
+            setShowWhenLocked(on)
+            setTurnScreenOn(on)
+        } else {
+            @Suppress("DEPRECATION")
+            val flags = android.view.WindowManager.LayoutParams.FLAG_SHOW_WHEN_LOCKED or
+                android.view.WindowManager.LayoutParams.FLAG_TURN_SCREEN_ON
+            if (on) window.addFlags(flags) else window.clearFlags(flags)
+        }
     }
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
+        forCall(intent)
         if (listening) {
             takeTarget(intent)?.let { widgets?.invokeMethod("open", it) }
         } else {

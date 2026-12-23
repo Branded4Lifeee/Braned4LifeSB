@@ -83,6 +83,29 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
             )
             "allowNotifications" -> allowNotifications(result)
             "allowCall" -> allowCall(call.arguments == true, result)
+            "overLock" -> {
+                (activity as? MainActivity)?.overLock(call.arguments == true)
+                result.success(null)
+            }
+            // Android 14 and later ask once whether calls may fill the lock screen.
+            "fullScreenCalls" -> {
+                val manager = activity.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
+                if (Build.VERSION.SDK_INT >= 34 && !manager.canUseFullScreenIntent()) {
+                    if (call.arguments == true) {
+                        try {
+                            activity.startActivity(
+                                Intent(android.provider.Settings.ACTION_MANAGE_APP_USE_FULL_SCREEN_INTENT)
+                                    .setData(android.net.Uri.parse("package:${activity.packageName}")),
+                            )
+                        } catch (error: Exception) {
+                            // No such page on this phone.
+                        }
+                    }
+                    result.success(false)
+                } else {
+                    result.success(true)
+                }
+            }
             "notificationSettings" -> {
                 openNotificationSettings()
                 result.success(null)

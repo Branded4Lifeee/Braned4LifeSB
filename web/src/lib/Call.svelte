@@ -160,8 +160,9 @@
       } else if (m.type === 'signal') await signal(m.from!, m.data!);
       else if (m.type === 'left') drop(m.peer as string);
       else if (m.type === 'state') {
-        const r = remotes.find((x) => x.peer === m.from);
-        if (r) Object.assign(r, { muted: !!m.muted, video: !!m.video });
+        const p = m.peer as Peer;
+        const r = remotes.find((x) => x.peer === p?.peer);
+        if (r) Object.assign(r, { muted: !!p.muted, video: !!p.video });
       } else if (m.type === 'declined' && !remotes.length && phase === 'ringing') {
         problem = tr('They cannot answer now.');
         hangUp();

@@ -62,6 +62,25 @@ class Device {
     }
   }
 
+  /// Lets the app show over the lock screen during a call, or stops it.
+  Future<void> overLock(bool on) async {
+    try {
+      await channel.invokeMethod<void>('overLock', on);
+    } on Object {
+      // Older app shell.
+    }
+  }
+
+  /// Whether calls may fill the lock screen (Android 14 asks once). With
+  /// [open], shows the page where it is allowed.
+  Future<bool> fullScreenCalls({bool open = false}) async {
+    try {
+      return await channel.invokeMethod<bool>('fullScreenCalls', open) ?? true;
+    } on Object {
+      return true;
+    }
+  }
+
   Future<void> openNotificationSettings() =>
       channel.invokeMethod<void>('notificationSettings');
 

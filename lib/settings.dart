@@ -481,6 +481,11 @@ class Settings extends ChangeNotifier {
   bool get pushOffered => _store.getBool('push.offered') ?? false;
   set pushOffered(bool value) => _store.setBool('push.offered', value);
 
+  /// Whether calls on the lock screen were offered (Android 14 asks once).
+  bool get lockCallsOffered => _store.getBool('push.lockCallsOffered') ?? false;
+  set lockCallsOffered(bool value) =>
+      _store.setBool('push.lockCallsOffered', value);
+
   /// Whether keeping notes in the account was turned off on this phone.
   bool get accountNotesOff => _store.getBool('account.notesOff') ?? false;
   set accountNotesOff(bool value) => _store.setBool('account.notesOff', value);
