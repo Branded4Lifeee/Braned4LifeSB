@@ -48,3 +48,6 @@ export async function stopPush() {
 export async function savePrefs(change: Partial<Prefs>) {
   push.prefs = (await ask<{ prefs: Prefs }>('PATCH', 'push', { ...change, zone: -new Date().getTimezoneOffset() })).prefs;
 }
+
+/** Sends a test notification to every device of yours, and says what each push service answered. */
+export const testPush = () => ask<{ phone: boolean; results: { kind: 'web' | 'fcm'; answer: string }[] }>('POST', 'push/test', {});

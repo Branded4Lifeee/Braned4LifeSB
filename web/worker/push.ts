@@ -252,6 +252,29 @@ export async function pushApi(request: Request, rest: string, env: PushEnv, now 
     await db.prepare('INSERT OR REPLACE INTO push_prefs (user, messages, groups, nudges, hour, zone) VALUES (?, ?, ?, ?, ?, ?)').bind(me, ...PREFS.map((k) => (next[k] ? 1 : 0)), zone).run();
     return json({ prefs: next });
   }
+  // A test note to each of your devices, saying what each push service answered.
+  if (rest === '/test' && method === 'POST') {
+    const devices = (await db.prepare('SELECT id, kind, address, p256dh, auth FROM push_devices WHERE user = ? ORDER BY made DESC').bind(me).all<Device>()).results;
+    const note: Note = { title: 'Branded 4 Life', body: 'Notifications work on this device.', open: 'live/notify', tag: 'test' };
+    const results = await Promise.all(
+      devices.map(async (d) => {
+        try {
+          if (d.kind === 'web') return { kind: d.kind, answer: (await sendWeb(db, d, note, now)) ? 'sent' : 'gone' };
+          const a = firebase(env);
+          if (!a) return { kind: d.kind, answer: 'no-firebase' };
+          const r = await fetch(`https://fcm.googleapis.com/v1/projects/${a.project_id}/messages:send`, {
+            method: 'POST',
+            headers: { authorization: `Bearer ${await googleToken(a, now)}`, 'content-type': 'application/json' },
+            body: JSON.stringify({ message: { token: d.address, data: { title: note.title, body: note.body, open: note.open, tag: note.tag }, android: { priority: 'HIGH', ttl: '600s' } } }),
+          });
+          return { kind: d.kind, answer: r.ok ? 'sent' : `refused ${r.status} ${(await r.text()).slice(0, 200)}` };
+        } catch (e) {
+          return { kind: d.kind, answer: `error ${(e as Error).message}`.slice(0, 200) };
+        }
+      }),
+    );
+    return json({ phone: !!firebase(env), results });
+  }
   if (rest === '/device' && (method === 'PUT' || method === 'DELETE')) {
     const address = typeof body.address === 'string' ? body.address : '';
     if (!address || address.length > 1000) return fail('That did not work. Try again.', 400);

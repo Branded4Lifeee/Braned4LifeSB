@@ -3468,5 +3468,11 @@
  "Finish recording": "Aufnahme beenden",
  "Record": "Aufnehmen",
  "Tap to record": "Zum Aufnehmen tippen",
- "The microphone is not allowed. Allow it in the settings of this device, and try again.": "Das Mikrofon ist nicht erlaubt. Erlaube es in den Einstellungen dieses Geräts und versuch es noch einmal."
+ "The microphone is not allowed. Allow it in the settings of this device, and try again.": "Das Mikrofon ist nicht erlaubt. Erlaube es in den Einstellungen dieses Geräts und versuch es noch einmal.",
+ "Send a test notification": "Testbenachrichtigung senden",
+ "No device of yours is set to get notifications. Turn them on above.": "Keines deiner Geräte ist für Benachrichtigungen eingerichtet. Schalte sie oben ein.",
+ "Sent. It should show on your devices in a moment, even with the app closed.": "Gesendet. Sie sollte gleich auf deinen Geräten erscheinen, auch wenn die App geschlossen ist.",
+ "Phone app": "Handy-App",
+ "Browser": "Browser",
+ "sent": "gesendet"
 }

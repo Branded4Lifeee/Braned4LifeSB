@@ -2,7 +2,7 @@
   // Which notifications to get, and turning them on for this device.
   import { t } from '../i18n/index.svelte';
   import { inApp, tellApp } from './api';
-  import { push, loadPush, startPush, stopPush, savePrefs, canPush, type Prefs } from './notify.svelte';
+  import { push, loadPush, startPush, stopPush, savePrefs, canPush, testPush, type Prefs } from './notify.svelte';
 
   let problem = $state('');
   let busy = $state(false);
@@ -24,6 +24,17 @@
     ['nudges', t('A friend has gone quiet'), t('Only friends who asked you to look out for them')],
     ['hour', t('The prayer hour'), t('Each day at noon')],
   ]);
+  let tested: { kind: string; answer: string }[] | null = $state(null);
+  async function test() {
+    busy = true;
+    problem = '';
+    try {
+      tested = (await testPush()).results;
+    } catch (e) {
+      say(e);
+    }
+    busy = false;
+  }
   async function flip() {
     busy = true;
     problem = '';
@@ -46,3 +57,13 @@
   {#each KINDS as [k, name, under] (k)}<label class="switch"><span>{name}<small>{under}</small></span><input type="checkbox" checked={push.prefs[k]} onchange={(e) => void savePrefs({ [k]: e.currentTarget.checked }).catch(say)} /></label>{/each}
 </div>
 <p class="quiet">{t('Conversations you mute stay quiet.')}</p>
+<p><button class="ghost" disabled={busy} onclick={test}>{t('Send a test notification')}</button></p>
+{#if tested}
+  <div class="card" role="status">
+    {#if !tested.length}<p>{t('No device of yours is set to get notifications. Turn them on above.')}</p>
+    {:else}
+      <p>{t('Sent. It should show on your devices in a moment, even with the app closed.')}</p>
+      <ul>{#each tested as d, i (i)}<li>{d.kind === 'fcm' ? t('Phone app') : t('Browser')}: {d.answer === 'sent' ? t('sent') : d.answer}</li>{/each}</ul>
+    {/if}
+  </div>
+{/if}
