@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.1 (2026-12-23)
+- Calls now ring like a phone call: your ringtone and vibration keep going for up to 45 seconds, even with the app closed, until someone answers, declines or hangs up.
+- Answering opens the call over the lock screen. On Android 14 and newer, the app asks once to allow full-screen calls.
+- When one person answers, the other phones stop ringing.
+- Phone notifications now arrive when the app is closed.
+
 ## 2.0.0 (2026-12-23)
 - Three new rooms in Explore, with 42 new pages. They work with no connection.
 - Time and place: stand where it happened, a scoreboard of every king, follow the ark, Holy Week hour by hour, the tide of empires, battle maps, the night sky, a Bible kitchen, the vault of lost books, a guided descent through Enoch, and more.

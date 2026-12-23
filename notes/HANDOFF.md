@@ -18,6 +18,7 @@
 
 
 ## Working log (keep this current)
+- 2026-12-23 messaging thread: released 2.0.1 (build 69), the call ringing fix.
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
