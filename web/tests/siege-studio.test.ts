@@ -27,6 +27,14 @@ describe('two views on a question', () => {
     expect(t.sides[1].answer).toBe('Like so.');
     expect(t.plain).toMatch(/^God is/);
   });
+  it('answers what all Christians confess instead of weighing it', () => {
+    expect(s.parseTrial('QUESTION: Did Jesus rise?\nCORE: Yes, bodily.\nPROOF: [[JHN.20.27]] | He shows His hands.\nSTAKE: Hope.', books)).toEqual({ question: 'Did Jesus rise?', core: 'Yes, bodily.', evidence: [{ ref: 'JHN.20.27', says: 'He shows His hands.' }], stake: 'Hope.' });
+  });
+  it('puts the checked lines in place, and drops a passage that does not fit', () => {
+    const e = (ref: string) => ({ ref, says: 'An old line.' });
+    const out = s.readProof('1: The eleven worshiped, and some doubted.\n2: DROP\n**3:** DROP', [[e('MAT.28.17'), e('ACT.9.3')], [e('JHN.3.16')]], books);
+    expect(out).toEqual([[{ ref: 'MAT.28.17', says: 'The eleven worshiped, and some doubted.' }], [e('JHN.3.16')]]);
+  });
   it('is nothing with only one side, and passes on a refusal', () => {
     expect(s.parseTrial(side('A', 'JHN.3.16').join('\n'), books)).toBeNull();
     expect(s.parseTrial('REFUSE: Not that one. Ask about mercy.', books)).toEqual({ refused: 'Not that one. Ask about mercy.' });

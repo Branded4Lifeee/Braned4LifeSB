@@ -8,6 +8,7 @@ import { siege } from '../siege.svelte';
 export interface Quiz { q: string; options: string[]; right: number; why: string; ref: string | null }
 export interface TrialSide { name: string; opening: string; evidence: { ref: string; says: string }[]; cross: string; answer: string }
 export interface Trial { question: string; sides: [TrialSide, TrialSide]; common: string; plain?: string; stake: string }
+export interface Confessed { question: string; core: string; evidence: { ref: string; says: string }[]; stake: string }
 export interface Score { scripture: number; scriptureWhy: string; kindness: number; kindnessWhy: string; best: string; stronger: string; verses: { ref: string; why: string }[] }
 export interface Line { who: 'me' | 'siege'; text: string }
 export interface CourseDay { ref: string; title: string; aim: string }
@@ -114,6 +115,6 @@ export const rightOf = (quiz: Quiz[], picked: (number | null)[]) => quiz.filter(
 // Kept outside the panels, so opening a verse in the reader and coming back
 // finds the views, the argument or the lesson where it was left.
 
-export const views = $state({ question: '', busy: false, problem: '', crisis: false, found: null as Trial | null, part: 0 });
+export const views = $state({ question: '', busy: false, problem: '', crisis: false, found: null as Trial | null, sure: null as Confessed | null, part: 0 });
 export const ring = $state({ topic: '', level: 'fair' as 'gentle' | 'fair' | 'tough', said: [] as Line[], started: false, draft: '', busy: '' as '' | 'turn' | 'score', problem: '', crisis: false, score: null as Score | null });
 export const desk = $state({ goal: '', days: 7, id: null as string | null, day: null as number | 'exam' | null, busy: '' as '' | 'course' | 'lesson' | 'exam', problem: '', crisis: false, again: null as { key: string; quiz: Quiz; day: number; picked: number | null } | null });

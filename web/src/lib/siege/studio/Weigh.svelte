@@ -9,9 +9,9 @@
   import UrgentHelp from '../../UrgentHelp.svelte';
   import Brain from '../Brain.svelte';
   import Verse from '../Verse.svelte';
-  import { failedText, views, make, StudioError, type Trial } from './studio.svelte';
+  import { failedText, views, make, ring, StudioError, type Confessed, type Trial } from './studio.svelte';
 
-  let { byCode, nameOf, open, country, back, talkOver }: { byCode: Map<string, Book>; nameOf: (ref: string) => string; open: (ref: string) => void; country: string | null; back: () => void; talkOver: (question: string) => void } = $props();
+  let { byCode, nameOf, open, country, back, talkOver, argue }: { byCode: Map<string, Book>; nameOf: (ref: string) => string; open: (ref: string) => void; country: string | null; back: () => void; argue: () => void; talkOver: (question: string) => void } = $props();
 
   const IDEAS = [msg('If God is good, why is there suffering?'), msg('Can a saved person ever be lost?'), msg('Do we choose God, or does God choose us?'), msg('Should Christians ever go to war?'), msg('Does God still do miracles today?')];
 
@@ -25,8 +25,9 @@
     views.problem = '';
     views.crisis = false;
     try {
-      const r = await make<Trial | { refused: string }>('trial', { question: views.question });
+      const r = await make<Trial | Confessed | { refused: string }>('trial', { question: views.question });
       if ('refused' in r) views.problem = r.refused;
+      else if ('core' in r) views.sure = r;
       else {
         views.found = r;
         views.part = 0;
@@ -46,6 +47,22 @@
 <div class="studio" bind:this={top}>
   {#if views.busy}
     <div class="working"><Brain stage="searching" also={['reading', 'deciding']} size="large" /><h3>{t('Siege is gathering the passages')}</h3><p class="soft">{t('This takes up to a minute.')}</p></div>
+  {:else if views.sure}
+    <button class="backlink" onclick={() => (views.sure = null)}>‹ {t('Back')}</button>
+    <h3>{views.sure.question || views.question}</h3>
+    <section class="speech">
+      <h4>{t('What Christians everywhere confess')}</h4>
+      <p class="say">{views.sure.core}</p>
+      {#each views.sure.evidence as e (e.ref)}
+        <div class="exhibit">
+          <p>{e.says}</p>
+          <Verse ref={e.ref} name={nameOf(e.ref)} {byCode} quote open={() => open(e.ref)} />
+        </div>
+      {/each}
+      {#if views.sure.stake}<h4>{t('Why it matters')}</h4><p>{views.sure.stake}</p>{/if}
+    </section>
+    <button class="main" onclick={() => { ring.topic = views.question; argue(); }}>{t('Practice answering it')}</button>
+    <div class="pills"><button onclick={() => ((views.sure = null), (views.question = ''))}>{t('Another question')}</button></div>
   {:else if !views.found}
     <button class="backlink" onclick={back}>‹ {t('Back')}</button>
     <h3>{t('Weigh it in Scripture')}</h3>
@@ -107,6 +124,7 @@
   nav button:last-child { grid-column: 1 / -1; }
   nav button { min-height: 46px; padding: 6px 10px; border-radius: 14px; border: 1px solid var(--line); background: none; color: var(--muted); font: inherit; font-size: 0.9rem; line-height: 1.2; cursor: pointer; }
   nav button[aria-current] { border-color: var(--side, var(--accent)); color: var(--side, var(--accent)); background: color-mix(in srgb, var(--side, var(--accent)) 12%, transparent); font-weight: 700; }
+  .speech:not(.s0, .s1) { --side: var(--accent); }
   .speech { display: grid; gap: var(--space-3); padding: var(--space-4); border-radius: 22px; background: linear-gradient(180deg, color-mix(in srgb, var(--side) 15%, transparent), color-mix(in srgb, var(--side) 3%, transparent)); }
   .speech h4 { color: var(--side); }
   .exhibit { display: grid; gap: 10px; padding-top: var(--space-3); border-top: 1px solid color-mix(in srgb, var(--side) 30%, transparent); }

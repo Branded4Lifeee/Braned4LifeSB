@@ -122,7 +122,7 @@ export function trialNote(b: TrialBody): string {
   return [
     `Lay out this question from Scripture, with two views side by side: ${b.question}`,
     'For a question Christians answer differently, take the two main Christian views and present each as its best teachers would, fairly, never hinting which is right. This is study, not a contest: no court, jury, winner or verdict in your words.',
-    'What all Christians confess (God, the Trinity, Jesus as God and man, His death and resurrection, salvation by grace, the truth of Scripture) is never an open question. If the question touches that, SIDE A is the doubt or objection stated fairly, SIDE B is the Christian answer, and PLAIN says clearly what the Bible teaches.',
+    'What all Christians confess (God, the Trinity, Jesus as God and man, His death and bodily resurrection, salvation by grace, the truth of Scripture) is never an open question with two views. If the question asks whether one of these is true, write only these lines instead: QUESTION: the question. CORE: 60 to 90 words on what the Bible teaches and why Christians are sure of it. Three PROOF: lines shaped like the EVIDENCE lines. STAKE: as below.',
     'If the question asks you to argue for hatred, cruelty, abuse or harm to anyone, or is not about the Bible, faith or how to live, write only this line: REFUSE: one kind sentence saying why, and what to ask instead.',
     PLAIN,
     'QUESTION: the question, short and neutral',
@@ -144,28 +144,68 @@ export function trialNote(b: TrialBody): string {
   ].join('\n');
 }
 
-export function parseTrial(text: string, books: Book[]): Trial | { refused: string } | null {
+/** A question on what all Christians confess: answered, not weighed. */
+export interface Confessed {
+  question: string;
+  core: string;
+  evidence: { ref: string; says: string }[];
+  stake: string;
+}
+
+export function parseTrial(text: string, books: Book[]): Trial | Confessed | { refused: string } | null {
   const all = lines(text);
   const refused = first(all, 'REFUSE', books);
   if (refused) return { refused };
-  const side = (x: 'A' | 'B'): TrialSide => {
+  const passages = (key: string) => {
     const seen = new Set<string>();
-    return {
-      name: first(all, `SIDE ${x}`, books),
-      opening: first(all, `OPENING ${x}`, books),
-      evidence: all
-        .filter(([k]) => k === `EVIDENCE ${x}`)
-        .map(([, p]) => ({ ref: refIn(p, books) ?? '', says: bare(wordy(p).join(' '), books) }))
-        .filter((e) => e.ref && e.says && !seen.has(e.ref) && !!seen.add(e.ref))
-        .slice(0, 4),
-      cross: first(all, `CROSS ${x}`, books),
-      answer: first(all, `ANSWER ${x}`, books),
-    };
+    return all
+      .filter(([k]) => k === key)
+      .map(([, p]) => ({ ref: refIn(p, books) ?? '', says: bare(wordy(p).join(' '), books) }))
+      .filter((e) => e.ref && e.says && !seen.has(e.ref) && !!seen.add(e.ref))
+      .slice(0, 4);
   };
+  const core = first(all, 'CORE', books);
+  if (core) {
+    const evidence = passages('PROOF');
+    return evidence.length ? { question: first(all, 'QUESTION', books), core, evidence, stake: first(all, 'STAKE', books) } : null;
+  }
+  const side = (x: 'A' | 'B'): TrialSide => ({
+    name: first(all, `SIDE ${x}`, books),
+    opening: first(all, `OPENING ${x}`, books),
+    evidence: passages(`EVIDENCE ${x}`),
+    cross: first(all, `CROSS ${x}`, books),
+    answer: first(all, `ANSWER ${x}`, books),
+  });
   const sides: [TrialSide, TrialSide] = [side('A'), side('B')];
   // Two views with nothing under one of them is not fair: better none at all.
   if (sides.some((s) => !s.name || !s.opening || !s.evidence.length)) return null;
   return { question: first(all, 'QUESTION', books), sides, common: first(all, 'COMMON', books), plain: first(all, 'PLAIN', books), stake: first(all, 'STAKE', books) };
+}
+
+type Shown = { ref: string; says: string };
+
+/** Asks for each line about a passage to be written again with the passage's own words in view, since models misremember verses. */
+export function proofNote(items: { ref: string; says: string; words: string; view: string }[], lang: string): string {
+  return [
+    'Check these lines against the real words of each passage. For every number write one line: the number, a colon, and one sentence that says truly what the passage says (who speaks, to whom, what happens) and why the view leans on it. If the passage does not support the view at all, write the number, a colon and DROP. Write nothing else.',
+    ...items.map((x, i) => `${i + 1}. VIEW: ${x.view}\nPASSAGE ${x.ref}: ${x.words.slice(0, 900)}\nLINE: ${x.says}`),
+    `Write the sentences in ${LANGUAGE_NAMES[langOf(lang)]}.`,
+  ].join('\n\n');
+}
+
+/** Puts the checked lines in place; a dropped passage goes, unless it was the last one there. */
+export function readProof(text: string, lists: Shown[][], books: Book[]): Shown[][] {
+  const said = new Map<number, string>();
+  for (const l of text.split('\n')) {
+    const m = /^\W*(\d{1,2})\s*[:.)]\s*(.+)$/.exec(l.trim());
+    if (m) said.set(Number(m[1]), bare(m[2].replace(/\*\*/g, ''), books));
+  }
+  let n = 0;
+  return lists.map((list) => {
+    const all = list.map((e) => ({ e, now: said.get(++n) }));
+    const kept = all.filter((x) => !/^DROP\b/i.test(x.now ?? '')).map(({ e, now }) => ({ ref: e.ref, says: now && now.length > 15 ? now : e.says }));
+    return kept.length ? kept : list;
+  });
 }
 
 // ---------- Argue with me ----------

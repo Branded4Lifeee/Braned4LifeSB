@@ -181,7 +181,7 @@
     {:else if view === 'talk'}
       <Talk {byCode} {nameOf} {country} {errorText} close={() => (view = 'chat')} />
     {:else if view === 'weigh'}
-      <Weigh {byCode} {nameOf} {country} open={openInReader} back={() => (view = 'chat')} talkOver={(q) => { newConversation(); void send(q); }} />
+      <Weigh {byCode} {nameOf} {country} argue={() => (view = 'spar')} open={openInReader} back={() => (view = 'chat')} talkOver={(q) => { newConversation(); void send(q); }} />
     {:else if view === 'spar'}
       <Spar {byCode} {nameOf} {country} open={openInReader} back={() => (view = 'chat')} />
     {:else if view === 'course'}

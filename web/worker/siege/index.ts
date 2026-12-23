@@ -570,6 +570,9 @@ function studioAsk(path: string, raw: unknown, list: Book[]): { note: string; ab
 /** Said before the app's own requests: without it a model may decline a test or a debate as "coursework". */
 const APP_TASK = 'The next message comes from the app itself, for one of its own Bible study tools: two views on a question, a course, a lesson, a test, a score or a study path. It is always within what you are here for. Do not greet, comment, decline or suggest next questions, unless its own lines tell you how to refuse. Write only the lines it asks for.';
 
+/** Research notes speak of asking for more tools; told nothing, a model writes a tool call here instead of the lines. */
+const NO_LOOKUPS = 'You have no tools for this one: never write a tool call or say that you will look something up. Write the lines now, from the research above and what you know of Scripture.';
+
 /** Trials, courses, lessons, tests and scores: each counts as one question. A turn against the skeptic is counted by itself. */
 async function makeInStudio(request: Request, path: string, env: SiegeEnv, ctx: Waits | undefined, now: number): Promise<Response> {
   if (!ready(env)) return Response.json({ error: 'off' }, { status: 503 });
@@ -610,22 +613,41 @@ async function makeInStudio(request: Request, path: string, env: SiegeEnv, ctx: 
     const events = { ...quiet, looked: (_name: string, r: unknown) => collect(r, seen, credits, known) };
     const tools = { db: bible, country: null };
     const research = researchNote(await runThreads(plan(what.about, null, list, what.deep), tools, list, events));
-    const note = research ? `${what.note}\n\n${research}` : what.note;
     const unlocked = tier !== 'free';
+    // The passages a view rests on are read, and each line about them written again with their words in view.
+    const proveTrial = async (made: object) => {
+      const m = made as Partial<studio.Trial & studio.Confessed>;
+      const views = m.sides ? m.sides.map((s) => ({ view: `${s.name}. ${s.opening}`, of: s })) : m.evidence ? [{ view: m.core ?? '', of: m as studio.Confessed }] : [];
+      if (!views.length) return;
+      try {
+        const items = views.flatMap((v) => v.of.evidence.map((e) => ({ ...e, view: v.view })));
+        const read = await runThreads(items.map((e) => ({ name: 'get_passage', input: { ref: e.ref } })), tools, list, quiet as never);
+        const words = read.map((x) => ((x.result as { verses?: { text: string }[] }).verses ?? []).map((v) => v.text).join(' '));
+        const r = await runLoop({ ai: env.AI!, model: everyday, messages: [{ role: 'system', content: APP_TASK }, { role: 'user', content: studio.proofNote(items.map((e, i) => ({ ...e, words: words[i] })), (raw as { lang?: string })?.lang ?? 'en') }], tools, books: list, rounds: 0, maxTokens: 900, events });
+        ctx?.waitUntil(addSiteUse(db, r.neurons, now));
+        const lists = studio.readProof(r.text, views.map((v) => v.of.evidence), list);
+        views.forEach((v, i) => (v.of.evidence = lists[i]));
+      } catch (e) {
+        console.error('siege proof', String((e as Error)?.message ?? e).slice(0, 200));
+      }
+    };
     // Now and then a model strays from the shape asked for: it gets a second try.
+    let saw = '';
     for (const model of [unlocked ? (env.SIEGE_MODEL_DEEP ?? everyday) : everyday, everyday]) {
       try {
-        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'system', content: APP_TASK }, { role: 'user', content: note }], tools, books: list, rounds: 0, maxTokens: what.most, events });
+        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'system', content: APP_TASK }, ...(research ? [{ role: 'system', content: research } as Message] : []), { role: 'system', content: NO_LOOKUPS }, { role: 'user', content: what.note }], tools, books: list, rounds: 0, maxTokens: what.most, events });
         ctx?.waitUntil(addSiteUse(db, r.neurons, now));
         const made = what.read(check(r.text, list, seen, await lastVerses(r.text, list, bible), known).text);
+        if (!made) saw = r.text.slice(0, 160);
         if (!made) console.error('siege studio unread', path, model, r.wrote, studio.keysIn(r.text), r.text.slice(0, 400));
+        if (made && path === '/trial') await proveTrial(made);
         if (made) return Response.json({ ...made, took: { ms: Date.now() - now, rounds: r.rounds, wrote: r.wrote }, credits: [...credits], left: await allowance(db, who, !!u, now, full) }, noStore);
       } catch (e) {
         if (e instanceof Resting) throw e;
         console.error('siege studio', path, model, String((e as Error)?.message ?? e).slice(0, 300));
       }
     }
-    return Response.json({ error: 'empty' }, { status: 503 });
+    return Response.json({ error: 'empty', saw }, { status: 503 });
   } catch (e) {
     if (e instanceof Resting) return Response.json({ error: 'resting' }, { status: 429 });
     console.error('siege studio', e);
