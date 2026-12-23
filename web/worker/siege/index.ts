@@ -609,11 +609,13 @@ async function makeInStudio(request: Request, path: string, env: SiegeEnv, ctx: 
     const research = researchNote(await runThreads(plan(what.about, null, list, what.deep), tools, list, events));
     const note = research ? `${what.note}\n\n${research}` : what.note;
     const unlocked = tier !== 'free';
-    for (const model of [...new Set((unlocked ? [env.SIEGE_MODEL_DEEP, everyday] : [everyday]).filter((m): m is string => !!m))]) {
+    // Now and then a model strays from the shape asked for: it gets a second try.
+    for (const model of [unlocked ? (env.SIEGE_MODEL_DEEP ?? everyday) : everyday, everyday]) {
       try {
-        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'user', content: note }], tools, books: list, rounds: what.deep ? 1 : 0, maxTokens: what.most, events });
+        const r = await runLoop({ ai: env.AI!, model, messages: [{ role: 'system', content: systemPrompt(list) }, { role: 'user', content: note }], tools, books: list, rounds: 0, maxTokens: what.most, events });
         ctx?.waitUntil(addSiteUse(db, r.neurons, now));
         const made = what.read(check(r.text, list, seen, await lastVerses(r.text, list, bible), known).text);
+        if (!made) console.error('siege studio unread', path, model, r.wrote, studio.keysIn(r.text), r.text.slice(0, 400));
         if (made) return Response.json({ ...made, took: { ms: Date.now() - now, rounds: r.rounds, wrote: r.wrote }, credits: [...credits], left: await allowance(db, who, !!u, now, full) }, noStore);
       } catch (e) {
         if (e instanceof Resting) throw e;

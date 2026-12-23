@@ -39,7 +39,19 @@ function lines(text: string): [string, string[]][] {
   }
   return out;
 }
-const first = (all: [string, string[]][], key: string) => all.find(([k]) => k === key)?.[1].join(' | ') ?? '';
+/** Words for a card that shows its verse apart: passage tokens inside them are taken out. */
+const bare = (s: string) => s.replace(/\s*\(?\s*(?:\[\[[^\]]*\]\][\s,;]*)+\)?/g, ' ').replace(/\s+([.,;:!?])/g, '$1').replace(/\s+/g, ' ').trim();
+/** The first passage named anywhere in these words. */
+const refIn = (parts: string[], books: Book[]) => {
+  for (const m of parts.join(' ').matchAll(/\[\[[^\]]*\]\]/g)) {
+    const r = refOf(m[0], books);
+    if (r) return r;
+  }
+  return null;
+};
+const first = (all: [string, string[]][], key: string) => bare(all.find(([k]) => k === key)?.[1].join(' | ') ?? '');
+/** The capital words that were found, to see in the logs why a piece could not be read. */
+export const keysIn = (text: string) => [...new Set(lines(text).map(([k]) => k))].join(', ');
 
 export interface Quiz {
   q: string;
@@ -54,7 +66,7 @@ export interface Quiz {
 function quizzes(all: [string, string[]][], books: Book[]): Quiz[] {
   return all
     .filter(([k]) => k === 'QUIZ')
-    .map(([, p]) => ({ q: p[0], options: p.slice(1, 4), right: 'ABC'.indexOf((p[4] ?? '').replace(/[^A-C]/g, '').slice(0, 1) || '-'), why: p[5] ?? '', ref: refOf(p[6], books) }))
+    .map(([, p]) => ({ q: p[0], options: p.slice(1, 4), right: 'ABC'.indexOf((p[4] ?? '').replace(/[^A-C]/g, '').slice(0, 1) || '-'), why: bare(p[5] ?? ''), ref: refIn(p.slice(5), books) }))
     .filter((x) => x.q && x.options.length === 3 && x.options.every(Boolean) && new Set(x.options).size === 3 && x.right >= 0)
     .map((x) => ({ ...x, options: x.options.map((o) => o.replace(/^[A-C][.)]\s*/, '')) }));
 }
@@ -94,17 +106,21 @@ export function trialNote(b: TrialBody): string {
     `Put this question on trial, as a fair courtroom where the person is the jury: ${b.question}`,
     'Choose the two strongest positions that thoughtful people really hold on it. For a question Christians answer differently, take the two main Christian views. For a challenge to the faith, one side brings the challenge and the other answers it. Argue each side as well as its best defenders would, from Scripture, and never hint at which one should win.',
     'If the question asks you to argue for hatred, cruelty, abuse or harm to anyone, or is not about the Bible, faith or how to live, write only this line: REFUSE: one kind sentence saying why, and what to ask instead.',
-    'Look the passages up first. ' + PLAIN,
+    PLAIN,
     'QUESTION: the question, short and neutral',
     'SIDE A: a name for this position, two to five words',
     'OPENING A: its opening speech, 50 to 80 words, spoken to the jury',
     'EVIDENCE A: [[BOOK.C.V-V]] | one sentence on what this passage shows for this side',
     'CROSS A: the hardest honest question the other side asks it',
     'ANSWER A: how it answers, 25 to 50 words',
-    'SIDE B:, OPENING B:, EVIDENCE B:, CROSS B: and ANSWER B: in the same way',
+    'SIDE B: a name for the other position',
+    'OPENING B: its opening speech, 50 to 80 words',
+    'EVIDENCE B: [[BOOK.C.V-V]] | one sentence on what this passage shows for this side',
+    'CROSS B: the hardest honest question side A asks it',
+    'ANSWER B: how it answers, 25 to 50 words',
     'COMMON: one or two sentences on what both sides hold together',
     'STAKE: one sentence on why the question matters for how a person lives',
-    'Give each side exactly three EVIDENCE lines, each a different passage of one to six verses.',
+    'Give each side exactly three EVIDENCE lines, each a different passage of one to six verses. Start with the QUESTION line, and write both sides in full.',
     write(b.lang),
   ].join('\n');
 }
@@ -120,7 +136,7 @@ export function parseTrial(text: string, books: Book[]): Trial | { refused: stri
       opening: first(all, `OPENING ${x}`),
       evidence: all
         .filter(([k]) => k === `EVIDENCE ${x}`)
-        .map(([, p]) => ({ ref: refOf(p[0], books) ?? '', says: p.slice(1).join(' ') }))
+        .map(([, p]) => ({ ref: refIn(p, books) ?? '', says: bare(p.join(' ')) }))
         .filter((e) => e.ref && e.says && !seen.has(e.ref) && !!seen.add(e.ref))
         .slice(0, 4),
       cross: first(all, `CROSS ${x}`),
@@ -199,7 +215,7 @@ export function scoreNote(b: SparBody): string {
     'What was said:',
     ...b.said.map((s) => `${s.who === 'me' ? 'PERSON' : 'SKEPTIC'}: ${s.text.replace(/\s+/g, ' ')}`),
     '',
-    'Look up the passages that would have helped them most. ' + PLAIN,
+    'Think of the passages that would have helped them most. ' + PLAIN,
     'SCRIPTURE: a whole number from 0 to 10 | one sentence on how well they used the Bible, naming what they said',
     'KINDNESS: a whole number from 0 to 10 | one sentence on how kindly and patiently they spoke',
     'BEST: the best thing they said, and why it worked, in one or two sentences',
@@ -229,7 +245,7 @@ export function parseScore(text: string, books: Book[]): Score | null {
     stronger: first(all, 'STRONGER'),
     verses: all
       .filter(([key]) => key === 'VERSE')
-      .map(([, p]) => ({ ref: refOf(p[0], books) ?? '', why: p.slice(1).join(' ') }))
+      .map(([, p]) => ({ ref: refIn(p, books) ?? '', why: bare(p.join(' ')) }))
       .filter((v) => v.ref)
       .slice(0, 3),
   };
@@ -263,7 +279,7 @@ export function courseNote(b: CourseBody): string {
   return [
     `Plan a Bible course: ${b.goal}`,
     `It lasts exactly ${b.days} days, one sitting of about ten minutes a day. If the goal names a book of the Bible, go through that book in order and cover its main movements from beginning to end. If it is a topic, build it up step by step.`,
-    'Look up what you need first. ' + PLAIN,
+    PLAIN,
     'TITLE: a short title for the course',
     'INTRO: one or two sentences on what the person will understand by the end',
     'DAY: [[BOOK.C.V-V]] | a short title | one sentence on what this day teaches',
@@ -351,7 +367,7 @@ export function examNote(b: ExamBody): string {
     `Write the final test of the Bible course "${b.course}": ten questions across all of it, easier ones first.`,
     'What was taught:',
     ...b.days.map((d, i) => `Day ${i + 1}: [[${d.ref}]] ${d.title}. ${d.aim}`),
-    'Look up the passages you ask about. ' + PLAIN,
+    PLAIN,
     QUIZ_SHAPE,
     QUIZ_RULES,
     write(b.lang),

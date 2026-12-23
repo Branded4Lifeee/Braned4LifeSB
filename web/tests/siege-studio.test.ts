@@ -32,6 +32,15 @@ describe('the courtroom', () => {
   });
 });
 
+describe('what models really write', () => {
+  it('finds a verse left inside the words, and takes it out of them', () => {
+    const t = s.parseTrial(TRIAL.replace('[[JHN.3.16]] | It shows this.', 'It shows this ([[JHN.3.16]]).'), books) as s.Trial;
+    expect(t.sides[0].evidence).toEqual([{ ref: 'JHN.3.16', says: 'It shows this.' }]);
+    const l = s.parseLesson(`${'He came at night to ask about life. '.repeat(8)}\n${QUIZ.replace('by night. | [[JHN.3.1-2]]', 'by night [[JHN.3.2]].')}`, books);
+    expect(l!.quiz[0]).toMatchObject({ why: 'He came to Jesus by night.', ref: 'JHN.3.2' });
+  });
+});
+
 describe('the skeptic', () => {
   const me = { who: 'me', text: 'Because he rose.' };
   const it_ = { who: 'siege', text: 'Why?' };
