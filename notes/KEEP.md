@@ -3,7 +3,7 @@
 Owner, 2026-12-24: "Start phase 14". From the ideas list: K13 study wall, K15 printed Bible, K16 voices on the verse, K17 sermon page, J12 tap cards. The shirts (J13) are worked on elsewhere.
 
 ## Where it stands
-Built on the website, the server and in the app, with tests. The owner chose "Website and app 2.5.0 now" on 2026-12-24: it goes out as 2.5.0 (build 74).
+Built on the website, the server and in the app, with tests. The owner chose "Website and app 2.5.0 now" on 2026-12-24: live on the website and released as 2.5.0 (build 74) the same day.
 
 Never tried on a real phone: writing to an NFC card, recording a whole sermon with the screen on, choosing a recording in the app, printing on paper.
 

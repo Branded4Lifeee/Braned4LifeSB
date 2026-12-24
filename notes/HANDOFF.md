@@ -22,7 +22,7 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
-**Make it and keep it, phase 14 of the ideas list (built 2026-12-24; owner: "Start phase 14"):** a study wall, a printed Bible book, voices on the verse, sermon pages, tap cards. How it works, the rules and what was never tried on a phone are in notes/KEEP.md; read it first. The owner chose "Website and app 2.5.0 now" on 2026-12-24 (build 74).
+**Make it and keep it, phase 14 of the ideas list (built 2026-12-24; owner: "Start phase 14"):** a study wall, a printed Bible book, voices on the verse, sermon pages, tap cards. How it works, the rules and what was never tried on a phone are in notes/KEEP.md; read it first. The owner chose "Website and app 2.5.0 now" on 2026-12-24 (build 74). Live on the website and released as 2.5.0 (build 74) on 2026-12-24.
 
 **The screening room (on the website since 2026-12-23 and built in the app 2026-12-24, off by default; owner chose both styles, then "do it for app 2"):** an optional look with rows of pictures instead of menus, in 15 themes, turned on from Today or Settings. How it works is in notes/SCREENING_ROOM.md. The classic look stays the default. In the app as 2.4.0 (build 73; owner chose "Release 2.4.0 now"). Still to do: a look on a real phone.
 
