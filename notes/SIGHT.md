@@ -1,6 +1,6 @@
 # Sight and sound (phase 13 of the owner's ideas list)
 
-Owner 2026-12-23: "Start phase 13". Samples came first. On the first voices: "These samples sound too white". On the next: "Black deep". Then chose "Build it, psalms spoken" and, for the website, each part as it is finished. The app release waits for the owner's word.
+Owner 2026-12-23: "Start phase 13". Samples came first. On the first voices: "These samples sound too white". On the next: "Black deep". Then chose "Build it, psalms spoken" and, for the website, each part as it is finished. The app release, 2.3.0, was approved the same evening.
 
 | Part | What | State |
 |---|---|---|

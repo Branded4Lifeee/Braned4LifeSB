@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.3.0 (2026-12-23)
+- Full cast: hear the Gospel of Mark with a voice of its own for everyone who speaks. Choose it where you choose who reads.
+- Sight and sound, a new room in Explore, with five things in it.
+- Word films: ten passages as moving words that act out what they say. Each can be saved as a video.
+- Stand inside it: ten scenes in 3D sound for headphones, from the Red Sea to the storm on the lake.
+- Psalms over music: ten psalms spoken over harp and strings, with the words lit as they are said.
+- Walk the painting: 66 paintings, one detail at a time, with a voice that says what is there and what the painter added.
+- Then and now: 86 old photographs of Bible places, with the map beneath them.
+- Pictures and sound come from the website the first time you open them, and stay on your phone after that.
+
 ## 2.2.0 (2026-12-23)
 - Start my day: one button on Today, and 5, 10 or 20 minutes of verse, reading, memory, prayer and a closing thought play by themselves.
 - Do one thing: at the end of a chapter, one small thing to do because of it. If you ask for it, one reminder in the evening, with Done, Tomorrow and Let it go.
