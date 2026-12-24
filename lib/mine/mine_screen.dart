@@ -25,6 +25,8 @@ import 'accessibility_screen.dart';
 import '../account/account_service.dart';
 import '../sync/sync_service.dart';
 import '../report/report_sheet.dart';
+import '../room/looks.dart';
+import '../room/looks_picker.dart';
 import '../settings.dart';
 import '../siege/support_card.dart';
 import '../tour/tour_target.dart';
@@ -109,7 +111,7 @@ class MineScreen extends StatelessWidget {
                   icon: const Icon(Icons.settings_outlined),
                   onPressed: () => Navigator.of(
                     context,
-                  ).push<void>(MaterialPageRoute(builder: _settingsPage)),
+                  ).push<void>(MaterialPageRoute(builder: settingsPage)),
                 ),
               ),
             ),
@@ -297,7 +299,7 @@ class MineScreen extends StatelessWidget {
   );
 
   /// Saving, sync, downloads, widgets, the tour and About, behind the gear.
-  Widget _settingsPage(BuildContext context) => GalleryScaffold(
+  Widget settingsPage(BuildContext context) => GalleryScaffold(
     title: t('Settings'),
     plain: true,
     body: ListenableBuilder(
@@ -344,6 +346,19 @@ class MineScreen extends StatelessWidget {
                   onTap: () => _open(
                     context,
                     (_) => AccessibilityScreen(settings: settings),
+                  ),
+                ),
+                GalleryRow(
+                  key: const ValueKey('screening-room'),
+                  leading: const Icon(Icons.movie_filter_outlined),
+                  title: t('The screening room'),
+                  under: switch (roomLook(settings.room)) {
+                    final look? => t(look.label),
+                    null => t('A new look, in 15 themes'),
+                  },
+                  onTap: () => _open(
+                    context,
+                    (_) => RoomSettingsScreen(settings: settings),
                   ),
                 ),
                 KidsModeTile(settings: settings),

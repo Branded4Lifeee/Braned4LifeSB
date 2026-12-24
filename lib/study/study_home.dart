@@ -72,9 +72,11 @@ class StudyHome extends StatelessWidget {
     if (picked != null && context.mounted) onGo(picked);
   }
 
-  @override
-  Widget build(BuildContext context) {
-    final bands = <(String, String, String, int, WidgetBuilder)>[
+  /// The page of one way of studying, by its id.
+  Widget pageOf(BuildContext page, String id) =>
+      _bands().firstWhere((band) => band.$1 == id).$5(page);
+
+  List<(String, String, String, int, WidgetBuilder)> _bands() => [
       (
         'side',
         t('Side by side'),
@@ -276,6 +278,10 @@ class StudyHome extends StatelessWidget {
         ),
       ),
     ];
+
+  @override
+  Widget build(BuildContext context) {
+    final bands = _bands();
     final shown = switch (only) {
       null => bands,
       final ids => [

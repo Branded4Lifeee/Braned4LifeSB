@@ -14,10 +14,10 @@ class Embers extends StatefulWidget {
   final Color colour;
 
   /// Tests run without them, since an endless animation never settles.
-  static final bool _testing = Platform.environment.containsKey('FLUTTER_TEST');
+  static final bool testing = Platform.environment.containsKey('FLUTTER_TEST');
 
   static bool on(BuildContext context) =>
-      !_testing && Backdrop.animate && !MediaQuery.disableAnimationsOf(context);
+      !testing && Backdrop.animate && !MediaQuery.disableAnimationsOf(context);
 
   @override
   State<Embers> createState() => _EmbersState();

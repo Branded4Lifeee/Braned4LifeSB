@@ -62,6 +62,8 @@ flutter:
     - assets/sounds/trumpet.mp3
     - assets/games/
     - assets/rooms/
+    - assets/room/
+    - assets/room/pictures/
     - assets/kjv.db.gz
     - assets/layout.db.gz
     - assets/topics.db.gz
@@ -119,6 +121,33 @@ flutter:
     - family: B4LMarks
       fonts:
         - asset: assets/fonts/B4LMarks.ttf
+    # The screening room's headings (lib/room/looks.dart).
+    - family: SofiaExtraCondensed
+      fonts:
+        - asset: assets/fonts/SofiaExtraCondensed.ttf
+          weight: 800
+    - family: Rokkitt
+      fonts:
+        - asset: assets/fonts/Rokkitt.ttf
+          weight: 700
+    - family: GrenzeGotisch
+      fonts:
+        - asset: assets/fonts/GrenzeGotisch.ttf
+          weight: 600
+    - family: RoomGlass
+      fonts:
+        - asset: assets/fonts/RoomGlass.ttf
+    - family: RoomScroll
+      fonts:
+        - asset: assets/fonts/RoomScroll.ttf
+    - family: ElMessiri
+      fonts:
+        - asset: assets/fonts/ElMessiri.ttf
+          weight: 600
+    - family: Philosopher
+      fonts:
+        - asset: assets/fonts/Philosopher.ttf
+          weight: 700
 
 # Offline Siege (lib/siege/offline_siege.dart) runs GGUF files with llama.cpp
 # on the CPU only, so the app carries the smallest native runtime.

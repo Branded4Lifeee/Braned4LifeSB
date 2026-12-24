@@ -30,6 +30,7 @@ import '../prayer/daily_prayer_screen.dart';
 import '../siege/siege_screen.dart';
 import '../siege/siege_service.dart';
 import '../study/calendar_screen.dart';
+import '../room/looks_picker.dart';
 import '../settings.dart';
 import '../stories/picture_store.dart';
 import '../study/paths_content.dart';
@@ -163,6 +164,8 @@ class TodayScreen extends StatelessWidget {
                 child: RiseLetters(_greeting(time)),
               ),
               _verseOfDay(context, time, today),
+              if (settings.room.isEmpty && !settings.roomAsked)
+                RoomInvite(settings: settings),
               DayStart(
                 settings: settings,
                 now: time,

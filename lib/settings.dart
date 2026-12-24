@@ -40,8 +40,19 @@ class Settings extends ChangeNotifier {
   /// Wears a look made from a picture.
   void wear(Recipe look) {
     _store.setString('appearance', Appearance.mine.name);
+    // The screening room has themes of its own, which would hide it.
+    _store.setString('room', '');
     _save(_store.setString('ownLook', lookCode(look)));
   }
+
+  /// The screening room's theme (lib/room/looks.dart); empty for the classic
+  /// look.
+  String get room => _store.getString('room') ?? '';
+  set room(String value) => _save(_store.setString('room', value));
+
+  /// Whether the offer to try the screening room was answered.
+  bool get roomAsked => _store.getBool('roomAsked') ?? false;
+  set roomAsked(bool value) => _save(_store.setBool('roomAsked', value));
 
   // The smarter page (lib/page).
 

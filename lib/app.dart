@@ -7,6 +7,7 @@ import 'device/device.dart';
 import 'home_widgets/home_widgets.dart';
 import 'page/look.dart';
 import 'report/problems.dart';
+import 'room/looks.dart';
 import 'settings.dart';
 import 'settings_scope.dart';
 import 'shell.dart';
@@ -78,7 +79,9 @@ class B4LStudyBibleApp extends StatelessWidget {
       device: device,
       child: ListenableBuilder(
         listenable: settings,
-        builder: (context, _) => Pictured(
+        builder: (context, _) {
+          final room = roomOf(settings);
+          return Pictured(
           child: MaterialApp(
             // Above every page, so that art anywhere finds its downloads.
             builder: (context, child) => SettingsScope(
@@ -88,7 +91,8 @@ class B4LStudyBibleApp extends StatelessWidget {
                 child: Pictures(
                   store: pictureStore,
                   child: WoodGrain(
-                    on: settings.appearance == Appearance.woodsy,
+                    on: room == null &&
+                        settings.appearance == Appearance.woodsy,
                     child: child!,
                   ),
                 ),
@@ -96,7 +100,9 @@ class B4LStudyBibleApp extends StatelessWidget {
             ),
             debugShowCheckedModeBanner: false,
             title: 'Branded 4 Life Study Bible',
-            themeMode: switch (settings.appearance) {
+            themeMode: room != null
+                ? (room.dark ? ThemeMode.dark : ThemeMode.light)
+                : switch (settings.appearance) {
               Appearance.system => ThemeMode.system,
               Appearance.dark || Appearance.woodsy => ThemeMode.dark,
               Appearance.light || Appearance.sepia => ThemeMode.light,
@@ -108,14 +114,17 @@ class B4LStudyBibleApp extends StatelessWidget {
               paper: settings.appearance == Appearance.sepia
                   ? sepiaPaper
                   : null,
-              own: _own,
+              own: room?.colors ?? _own,
+              headings: room?.headings,
               easy: settings.easyReading,
               contrast: settings.strongContrast,
             ),
             darkTheme: appTheme(
               Brightness.dark,
-              woodsy: settings.appearance == Appearance.woodsy,
-              own: _own,
+              woodsy: room == null &&
+                  settings.appearance == Appearance.woodsy,
+              own: room?.colors ?? _own,
+              headings: room?.headings,
               easy: settings.easyReading,
               contrast: settings.strongContrast,
             ),
@@ -133,7 +142,8 @@ class B4LStudyBibleApp extends StatelessWidget {
               showTour: showTour,
             ),
           ),
-        ),
+        );
+        },
       ),
     );
   }

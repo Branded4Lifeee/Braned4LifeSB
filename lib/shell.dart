@@ -28,6 +28,7 @@ import 'data/user_data.dart';
 import 'device/device.dart';
 import 'device/note_lock.dart';
 import 'home_widgets/home_widgets.dart';
+import 'home_widgets/looks_screen.dart';
 import 'explore/explore_screen.dart';
 import 'mine/mine_screen.dart';
 import 'moments/pages.dart';
@@ -38,6 +39,12 @@ import 'offline/downloads.dart';
 import 'offline/extras.dart';
 import 'offline/offline_screen.dart';
 import 'radio/directory.dart';
+import 'room/books.dart';
+import 'room/find.dart';
+import 'room/home.dart';
+import 'room/looks.dart';
+import 'room/nav.dart';
+import 'room/pages.dart';
 import 'rooms/rest_screen.dart';
 import 'page/around.dart';
 import 'rooms/daily.dart';
@@ -65,10 +72,9 @@ import 'tour/tour_overlay.dart';
 import 'ui/embers.dart';
 import 'tour/tour_steps.dart';
 import 'tour/tour_target.dart';
-import 'ui/gallery.dart' show heroArt;
+import 'ui/gallery.dart' show GalleryScaffold, heroArt;
 import 'ui/gallery_nav.dart';
 import 'ui/top_bar.dart';
-import 'reader/book_picker.dart';
 import 'reader/display_sheet.dart';
 import 'update/update_views.dart';
 import 'update/updates.dart';
@@ -925,7 +931,14 @@ class _ShellState extends State<Shell>
       listenable: widget.settings,
       builder: (context, _) => TopBar(
         place: book.chapters > 1 ? '${book.name} ${at.chapter}' : book.name,
-        onPlace: () => pick(BookPicker(books: widget.repository.books)),
+        onPlace: () async {
+          final picked = await pickChapter(
+            context,
+            widget.repository,
+            widget.settings,
+          );
+          if (picked != null && mounted) _read(picked);
+        },
         onSearch: () => pick(
           SearchScreen(
             repository: widget.repository,
@@ -1008,13 +1021,110 @@ class _ShellState extends State<Shell>
     }
   }
 
+  MineScreen _minePage() => MineScreen(
+    repository: widget.repository,
+    settings: widget.settings,
+    userData: widget.userData,
+    onGo: _read,
+    onListen: _listenList,
+    downloads: _downloads,
+    homeWidgets: widget.homeWidgets,
+    // The tour walks through the classic look.
+    onTour: roomOf(widget.settings) == null ? () => _enterStep(0) : null,
+    updates: widget.updates,
+    sync: sync,
+    account: account,
+  );
+
+  /// Null where nothing can be downloaded.
+  WidgetBuilder? get _downloads =>
+      widget.pictureStore == null && widget.voiceStore == null
+      ? null
+      : (_) => OfflineScreen(
+          repository: widget.repository,
+          downloads: downloads,
+        );
+
+  /// Today, as its tab or, in the screening room, as a page that [page] closes.
+  Widget _todayPage([BuildContext? page]) {
+    void after(VoidCallback then) {
+      if (page != null) Navigator.of(page).pop();
+      then();
+    }
+
+    return TodayScreen(
+      repository: widget.repository,
+      settings: widget.settings,
+      userData: widget.userData,
+      updates: widget.updates,
+      pictureStore: widget.pictureStore,
+      onGo: (passage) => after(() => _read(passage)),
+      onResume: () => after(() => _show(_reader)),
+      onHear: (passage) => _listen(passage, 0),
+      onTogether: () => after(() => _show(_together)),
+    );
+  }
+
+  Widget _roomHome(RoomLook look) => RoomHome(
+    look: look,
+    repository: widget.repository,
+    settings: widget.settings,
+    pages: _roomPages(),
+    siege: siege,
+    onListen: (passage) => _listen(passage, 0),
+  );
+
+  /// Every page the screening room's posters open.
+  RoomPages _roomPages() => RoomPages(
+    repository: widget.repository,
+    settings: widget.settings,
+    userData: widget.userData,
+    account: account,
+    verse: () => reader.currentState!.focus,
+    onGo: _read,
+    storyBook: _storyBook,
+    onListen: _listenList,
+    places: {
+      'read': () => _show(_reader),
+      'search': _search,
+      'mine': () => _show(_mine),
+      'together': () => _show(_together),
+      'messages': () => openMessages(null),
+      'live': openLive,
+      'siege': () => askSiege(context),
+      'radio': radio == null || widget.repository.inUk ? null : _openRadio,
+    },
+    screens: {
+      'today': (page) => GalleryScaffold(
+        title: t('Today'),
+        plain: true,
+        body: ListenableBuilder(
+          listenable: widget.settings,
+          builder: (_, _) => _todayPage(page),
+        ),
+      ),
+      'settings': (page) => _minePage().settingsPage(page),
+      'app/downloads': _downloads,
+      'app/widgets': switch (widget.homeWidgets) {
+        final homeWidgets? => (_) => WidgetLooksScreen(
+          settings: widget.settings,
+          homeWidgets: homeWidgets,
+        ),
+        null => null,
+      },
+    },
+  );
+
   @override
   Widget build(BuildContext context) {
     // Tabs other than the reader are only built while shown.
     Widget when(int index, Widget Function() screen) =>
         tab == index ? screen() : const SizedBox.shrink();
+    final room = _resting ? null : roomOf(widget.settings);
+    // The screening room's own pages reach up under the phone's bar.
+    final bare = room != null && (tab == _today || tab == _explore);
     final scaffold = Scaffold(
-      appBar: tab == _reader
+      appBar: tab == _reader || bare
           ? null
           : PreferredSize(
               preferredSize: Size.fromHeight(
@@ -1043,7 +1153,7 @@ class _ShellState extends State<Shell>
             children: [
               when(
                 _today,
-                () => ListenableBuilder(
+                () => room != null ? _roomHome(room) : ListenableBuilder(
                   listenable: widget.settings,
                   builder: (context, _) => widget.settings.kidsMode
                       ? KidsHome(
@@ -1098,17 +1208,7 @@ class _ShellState extends State<Shell>
                                 }
                               : null,
                         )
-                      : TodayScreen(
-                          repository: widget.repository,
-                          settings: widget.settings,
-                          userData: widget.userData,
-                          updates: widget.updates,
-                          pictureStore: widget.pictureStore,
-                          onGo: _read,
-                          onResume: () => _show(_reader),
-                          onHear: (passage) => _listen(passage, 0),
-                          onTogether: () => _show(_together),
-                        ),
+                      : _todayPage(),
                 ),
               ),
               ReaderScreen(
@@ -1125,7 +1225,12 @@ class _ShellState extends State<Shell>
               ),
               when(
                 _explore,
-                () => ExploreScreen(
+                () => room != null ? RoomFind(
+                  look: room,
+                  pages: _roomPages(),
+                  siege: siege,
+                  onSearch: _search,
+                ) : ExploreScreen(
                   repository: widget.repository,
                   settings: widget.settings,
                   userData: widget.userData,
@@ -1156,25 +1261,7 @@ class _ShellState extends State<Shell>
               ),
               when(
                 _mine,
-                () => MineScreen(
-                  repository: widget.repository,
-                  settings: widget.settings,
-                  userData: widget.userData,
-                  onGo: _read,
-                  onListen: _listenList,
-                  downloads:
-                      widget.pictureStore == null && widget.voiceStore == null
-                      ? null
-                      : (_) => OfflineScreen(
-                          repository: widget.repository,
-                          downloads: downloads,
-                        ),
-                  homeWidgets: widget.homeWidgets,
-                  onTour: () => _enterStep(0),
-                  updates: widget.updates,
-                  sync: sync,
-                  account: account,
-                ),
+                _minePage,
               ),
             ],
           ),
@@ -1195,6 +1282,22 @@ class _ShellState extends State<Shell>
                 icon: const Icon(Icons.bedtime_outlined),
                 label: Text(t('It is quiet now')),
               ),
+            )
+          else if (room != null)
+            RoomNav(
+              look: room,
+              // Together has a poster on Home.
+              index: switch (tab) {
+                _reader => 1,
+                _explore => 2,
+                _mine => 3,
+                _ => 0,
+              },
+              counts: unread,
+              onChanged: (next) {
+                _cameFrom = null;
+                _show(const [_today, _reader, _explore, _mine][next]);
+              },
             )
           else
             TourTarget(
@@ -1232,7 +1335,7 @@ class _ShellState extends State<Shell>
               child: scaffold,
             ),
             // Sparks rise over the dark look, except while reading.
-            if (dark && tab != _reader)
+            if (dark && tab != _reader && room == null)
               Embers(colour: Theme.of(context).colorScheme.primary),
             // The Sabbath switch: only reading and prayer.
             if (_resting && tab != _reader)

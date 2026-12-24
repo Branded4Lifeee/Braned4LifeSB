@@ -62,6 +62,9 @@ String headingFont(BuildContext context) =>
 /// The clear typeface of the easy reading help.
 const clearFont = 'AtkinsonHyperlegible';
 
+/// Headings of the screening room: each theme has letters of its own.
+typedef RoomFont = ({String family, FontWeight weight, double scale});
+
 ThemeData appTheme(
   Brightness brightness, {
   Color? paper,
@@ -69,6 +72,7 @@ ThemeData appTheme(
   bool easy = false,
   bool contrast = false,
   OwnLook? own,
+  RoomFont? headings,
 }) {
   if (woodsy) brightness = Brightness.dark;
   if (own != null) brightness = own.dark ? Brightness.dark : Brightness.light;
@@ -182,12 +186,14 @@ ThemeData appTheme(
       TextStyle(
         fontFamily: easy
             ? clearFont
+            : headings != null
+            ? headings.family
             : woodsy
             ? woodsyHeadings
             : serif,
         fontFamilyFallback: const ['B4LMarks'],
-        fontSize: size,
-        fontWeight: weight,
+        fontSize: headings == null || easy ? size : size * headings.scale,
+        fontWeight: headings == null || easy ? weight : headings.weight,
         height: 1.2,
         color: scheme.onSurface,
       );

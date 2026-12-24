@@ -127,6 +127,10 @@ class AboutScreen extends StatelessWidget {
       'Spectral, Noto Serif Hebrew, Atkinson Hyperlegible (Braille Institute of America), Zilla Slab (Mozilla Foundation) and a few bracket marks from Cardo, SIL Open Font License 1.1.',
     ),
     (
+      'Letters of the screening room',
+      'Sofia Sans Extra Condensed, Rokkitt, Grenze Gotisch, Federo, IM Fell DW Pica (Igino Marini), El Messiri and Philosopher, SIL Open Font License 1.1.',
+    ),
+    (
       'People and places',
       'STEPBible proper names data (TIPNR), www.STEPBible.org, CC BY 4.0. Short descriptions only, with markup removed.',
     ),

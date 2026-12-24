@@ -36,6 +36,7 @@ import '../search_screen.dart';
 import '../page/around.dart';
 import '../rooms/daily.dart';
 import '../rooms/rooms_page.dart';
+import '../room/books.dart';
 import '../settings.dart';
 import '../study/chapter_map.dart';
 import '../study/living_panel.dart';
@@ -44,7 +45,6 @@ import '../tour/tour_target.dart';
 import '../ui/gallery.dart';
 import '../voice/player.dart';
 import '../voice/voice_sheet.dart';
-import 'book_picker.dart';
 import 'display_sheet.dart';
 import 'omitted_note.dart';
 import 'verse_tile.dart';
@@ -641,7 +641,12 @@ class ReaderScreenState extends State<ReaderScreen> {
   }
 
   Future<void> _pickPassage() async {
-    await _openFrom(BookPicker(books: widget.repository.books), jump);
+    final picked = await pickChapter(
+      context,
+      widget.repository,
+      widget.settings,
+    );
+    if (picked != null && mounted) jump(picked);
   }
 
   /// Shows a screen that may return a passage to read.

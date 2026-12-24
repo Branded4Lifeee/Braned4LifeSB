@@ -172,9 +172,11 @@ void main() {
     }
     final (settings, _) = await pump(tester, data: data);
     expect(find.text('Keep your notes safe'), findsOneWidget);
-    await tester.ensureVisible(find.text('Not now'));
+    // The offer of the screening room above it has one too.
+    final notNow = find.text('Not now').last;
+    await tester.ensureVisible(notNow);
     await tester.pumpAndSettle();
-    await tester.tap(find.text('Not now'));
+    await tester.tap(notNow);
     await tester.pumpAndSettle();
     expect(find.text('Keep your notes safe'), findsNothing);
     expect(settings.backupQuiet, dayNumber(DateTime.now()) + 30);

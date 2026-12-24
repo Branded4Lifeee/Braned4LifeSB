@@ -201,7 +201,8 @@ class ExploreScreen extends StatelessWidget {
     if (picked != null && context.mounted) onGo(picked);
   }
 
-  Widget _room(BuildContext page, ExploreRoom room) {
+  /// The page behind a room's tile.
+  Widget roomPage(BuildContext page, ExploreRoom room) {
     void go(Passage passage) => Navigator.of(page).pop(passage);
     final bands = room.bands;
     if (room.key == 'stories') return _stories(page);
@@ -425,7 +426,7 @@ class ExploreScreen extends StatelessWidget {
         title: t(room.title),
         under: t(room.under),
         height: room.wide ? 156 : 176,
-        onTap: () => _open(context, (page) => _room(page, room)),
+        onTap: () => _open(context, (page) => roomPage(page, room)),
       );
       if (room.wide) {
         flush();

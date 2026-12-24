@@ -2,6 +2,8 @@ import 'package:flutter/material.dart';
 
 import '../data/bible_repository.dart';
 import '../offline/extras.dart';
+import '../room/looks.dart';
+import '../room/looks_picker.dart';
 import '../settings.dart';
 import '../i18n/i18n.dart';
 
@@ -211,18 +213,21 @@ class _DisplaySheetState extends State<DisplaySheet> {
             value: settings.textSize,
             onChanged: (value) => settings.textSize = value,
           ),
-          Wrap(
-            spacing: 8,
-            children: [
-              for (final appearance in Appearance.values)
-                // The reader's own is offered once it has been made.
-                if (appearance != Appearance.mine || settings.own != null)
-                  ChoiceChip(
-                    label: Text(
-                      appearance == Appearance.mine
-                          ? t('Yours')
-                          : appearance.name,
-                    ),
+          if (roomOf(settings) != null)
+            RoomLooks(settings: settings)
+          else
+            Wrap(
+              spacing: 8,
+              children: [
+                for (final appearance in Appearance.values)
+                  // The reader's own is offered once it has been made.
+                  if (appearance != Appearance.mine || settings.own != null)
+                    ChoiceChip(
+                      label: Text(
+                        appearance == Appearance.mine
+                            ? t('Yours')
+                            : appearance.name,
+                      ),
                     selected: settings.appearance == appearance,
                     onSelected: (_) => settings.appearance = appearance,
                   ),
