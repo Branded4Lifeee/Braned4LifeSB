@@ -14,7 +14,7 @@ An optional look for the website and the Android app, off unless someone turns i
 
 ## In the Android app
 
-Owner, 2026-12-24: "I like these do it for app 2". Built the same day, off by default, for the next app release (2.4.0, which waits for the owner).
+Owner, 2026-12-24: "I like these do it for app 2". Built the same day, off by default, released as 2.4.0 (build 73).
 
 - Code: `lib/room/`. `looks.dart` (the 15 themes; `roomOf(settings)` says which is on, or null for the classic look), `rows.dart` (the posters), `pages.dart` (opens the same pages the classic look opens), `home.dart`, `find.dart`, `books.dart`, `nav.dart`, `looks_picker.dart` (picker, invite, Settings page), `scenery.dart`, `picture.dart`.
 - `lib/shell.dart` swaps Today and Explore for `RoomHome` and `RoomFind` and the bar for `RoomNav`. The tabs keep their numbers, so links, notifications and widgets work in both looks. Today is a poster that opens as a page.

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.4.0 (2026-12-23)
+- The screening room: a new look you can choose, with rows of pictures instead of menus. Tap "Try it" on Today, or find it in Settings.
+- 15 themes: eight color themes, from the original black to deep water, and seven with scenery such as candles, a swinging lantern, stained glass and an old scroll.
+- Four places along the foot: Home, Bible, Search and You. Books are chosen by their pictures.
+- Search asks what you need, with doors such as "I can't sleep" and "Take me there".
+- Nothing changes unless you turn it on, and "Back to the classic look" is always in Settings and in the theme picker.
+
 ## 2.3.0 (2026-12-23)
 - Full cast: hear the Gospel of Mark with a voice of its own for everyone who speaks. Choose it where you choose who reads.
 - Sight and sound, a new room in Explore, with five things in it.
