@@ -270,6 +270,9 @@ def main():
         # A dozen verses to a job: a machine may be taken away within the hour.
         jobs = []
         for chapter in chosen:
+            if ":" in chapter:
+                jobs.append(chapter)
+                continue
             of = max(1, round(len(book.chapters[int(chapter)]) / 12))
             jobs += [f"{chapter}:{n}/{of}" for n in range(1, of + 1)]
         print("chapters=" + json.dumps(jobs))

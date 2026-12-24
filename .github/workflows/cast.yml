@@ -17,10 +17,10 @@ on:
         description: "Its code, such as MRK"
         default: MRK
       chapters:
-        description: "Only these chapters, such as 4,5; nothing is published then, unless the next is filled in"
+        description: "Only these chapters, such as 4,5 or 4:1/3; nothing is published then, unless the next is filled in"
         default: ""
       earlier:
-        description: "The number of an earlier run whose chapters go with these"
+        description: "The numbers of earlier runs whose chapters go with these, with spaces between"
         default: ""
       release:
         description: "Lines: the release to leave them on"
@@ -84,13 +84,14 @@ jobs:
           merge-multiple: true
           path: ${{ runner.temp }}/made
       - if: inputs.earlier != ''
-        uses: actions/download-artifact@v8
-        with:
-          run-id: ${{ inputs.earlier }}
-          github-token: ${{ github.token }}
-          pattern: made-*
-          merge-multiple: true
-          path: ${{ runner.temp }}/made
+        run: |
+          for run in $EARLIER; do
+            gh run download "$run" -R "$GITHUB_REPOSITORY" -p 'made-*' -D "$RUNNER_TEMP/earlier/$run"
+          done
+          find "$RUNNER_TEMP/earlier" -type f -exec cp -n {} "$RUNNER_TEMP/made/" \;
+        env:
+          EARLIER: ${{ inputs.earlier }}
+          GH_TOKEN: ${{ github.token }}
       - run: python cast.py pack --book "$BOOK" --made "$RUNNER_TEMP/made" --out "$RUNNER_TEMP/out" --release audio-cast
         working-directory: tool/voices
         env:
