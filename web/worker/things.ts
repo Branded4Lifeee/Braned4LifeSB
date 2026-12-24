@@ -169,7 +169,8 @@ async function groupPage(db: D1Database, convo: string, me: string, lead: boolea
   const people = (await db.prepare('SELECT u.id, u.name, u.colour FROM convo_members m JOIN users u ON u.id = m.user WHERE m.convo = ? ORDER BY m.joined').bind(convo).all<{ id: string; name: string; colour: number }>()).results;
   const out: Data[] = [];
   for (const t of rows) {
-    if (t.kind === 'bible') continue;
+    // Voices on verses have their own page and rules (said.ts).
+    if (t.kind === 'bible' || t.kind === 'said') continue;
     const data = JSON.parse(t.data) as Data;
     if (t.kind === 'mentor' && !lead && data.guide !== me && data.friend !== me) continue;
     const all = await marks(db, t.id);
@@ -378,7 +379,8 @@ export async function liveApi(request: Request, rest: string, env: LiveEnv, late
 
   if (first !== 'thing' || !THING.test(second ?? '')) return fail('Not found', 404);
   const t = await thing(db, second);
-  if (!t) return fail('There is nothing at this link any more.', 404);
+  // Those with recordings are answered by said.ts and pulpit.ts alone.
+  if (!t || t.kind === 'said' || t.kind === 'talk') return fail('There is nothing at this link any more.', 404);
   const data = JSON.parse(t.data) as Data;
   const mine = !!who && t.user === who;
   const inConvo = t.convo && me ? await role(db, t.convo, me) : null;

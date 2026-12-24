@@ -9,6 +9,7 @@ import 'study/share_study.dart' show offerStudy, openSharedLink;
 import 'data/study_share.dart' show readStudy, studyCodeStart;
 import 'plans/group_plans.dart' show groupIdInLink;
 import 'plans_screen.dart' show openGroupLink;
+import 'keep/keep.dart';
 import 'live/live_page.dart';
 import 'live/push.dart';
 import 'messages/messages_api.dart';
@@ -346,6 +347,8 @@ class _ShellState extends State<Shell>
     LiveHooks.open = openLive;
     LiveHooks.messages = openMessages;
     SiegeHooks.quiet = _quiet;
+    SiegeHooks.pin = _pinAnswer;
+    VoiceHooks.open = openLive;
     MomentHooks.speech = speech;
     MomentHooks.quiet = _quiet;
     MomentHooks.player = player;
@@ -492,6 +495,8 @@ class _ShellState extends State<Shell>
       LiveHooks.open = null;
       LiveHooks.messages = null;
       SiegeHooks.quiet = null;
+      SiegeHooks.pin = null;
+      VoiceHooks.open = null;
     }
     if (MomentHooks.speech == speech) {
       MomentHooks.speech = null;
@@ -631,6 +636,8 @@ class _ShellState extends State<Shell>
     if (!mounted) return;
     switch (choice) {
       case LiveRead(:final passage):
+        // It may have been opened from a page over the shell.
+        Navigator.of(context).popUntil((route) => route.isFirst);
         _read(passage);
       case LiveMessages(:final link):
         await openMessages(link);
@@ -750,6 +757,12 @@ class _ShellState extends State<Shell>
       case WidgetOpen.picture:
         _checkTeaching(RoomGiven(picture: target.picture));
       case WidgetOpen.shared:
+        // A tap card.
+        if (tapPlaceIn(target.text!, widget.repository.books)
+            case final at?) {
+          _read(at);
+          return;
+        }
         // A live room, a church page, a verse passed on.
         if (livePathIn(target.text!) case final path?) {
           _show(_together);
@@ -866,6 +879,23 @@ class _ShellState extends State<Shell>
     );
     if (to != null && mounted) _read(to);
   }
+
+  /// An answer of Siege's, on the study wall.
+  void _pinAnswer(String question, String answer) => unawaited(
+    openKeep(
+      context,
+      'wall',
+      repository: widget.repository,
+      settings: widget.settings,
+      userData: widget.userData,
+      given: RoomGiven(pin: {'k': 'siege', 't': question, 's': answer}),
+      onGo: (to) {
+        if (!mounted) return;
+        Navigator.of(context).popUntil((route) => route.isFirst);
+        _read(to);
+      },
+    ),
+  );
 
   Future<void> _openShare(String id) async {
     final picked = await openSharedLink(

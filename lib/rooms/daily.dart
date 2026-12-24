@@ -26,6 +26,9 @@ class RoomGiven {
     this.place,
     this.minutes,
     this.claims,
+    this.pin,
+    this.wall,
+    this.prayer,
   });
 
   /// Words or a picture another app shared.
@@ -39,6 +42,14 @@ class RoomGiven {
   /// A teaching someone else had checked, from a shared link.
   final Object? claims;
 
+  /// Something to pin on the study wall: {k, t, s, ref}.
+  final Map<String, Object?>? pin;
+
+  /// A study wall and a prayer from a shared link: {title, wall} and
+  /// {title, text}.
+  final Map<String, Object?>? wall;
+  final Map<String, Object?>? prayer;
+
   Map<String, Object?> toJson() => {
     'text': ?text,
     'picture': ?writeRoomFile(
@@ -48,6 +59,9 @@ class RoomGiven {
       'place': {'book': at.book, 'chapter': at.chapter, 'verse': ?at.verse},
     'minutes': ?minutes,
     'claims': ?claims,
+    'pin': ?pin,
+    'wall': ?wall,
+    'prayer': ?prayer,
   };
 }
 

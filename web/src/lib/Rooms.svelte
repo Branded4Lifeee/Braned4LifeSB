@@ -7,6 +7,7 @@
   import { chapter, load, type Book } from './data';
   import { calm } from './motion';
   import { daily } from './daily';
+  import { making } from './making';
   import { settings, type Place } from './settings.svelte';
   import { hush, say } from './speech';
   import { dropFile, keepFile, keptFile } from './user/files';
@@ -80,6 +81,7 @@
       sabbath,
       resting: settings.sabbath,
       ...daily(books),
+      ...making(books),
       site: `${location.origin}${at('')}`,
     }),
   );

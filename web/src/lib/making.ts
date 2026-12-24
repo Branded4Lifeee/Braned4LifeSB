@@ -1,0 +1,54 @@
+// What "Make it and keep it" (src/rooms, notes/KEEP.md) asks of the website.
+import type { Host } from '../rooms/host';
+import type { KeptWall } from '../rooms/wall';
+import { at } from './base';
+import { allEngravings, crossRefs, type Book } from './data';
+import { namesLike } from './search';
+import { allMarks, getValue, setValue } from './user/store';
+
+interface Tags {
+  write(what: { records: { recordType: 'url'; data: string }[] }, options: { signal: AbortSignal }): Promise<void>;
+}
+let stop: AbortController | null = null;
+
+export function making(books: Book[]): Pick<Host, 'marks' | 'asset' | 'engravings' | 'links' | 'names' | 'walls' | 'saveWall' | 'dropWall' | 'tag' | 'tagStop'> {
+  const walls = async () => (await getValue<KeptWall[]>('walls')) ?? [];
+  return {
+    marks: async (book) => (await allMarks()).filter((m) => m.book === book).map(({ chapter, verse, highlight, note }) => ({ chapter, verse, highlight, note })),
+    async asset(name) {
+      const r = await fetch(at(name.startsWith('fonts/') ? name : `data/${name}`)).catch(() => null);
+      return r?.ok ? r.blob() : null;
+    },
+    engravings: async () => (await allEngravings()).map(({ n, title }) => ({ n, title })),
+    async links(p) {
+      const code = new Map(books.map((b) => [b.id, b.code]));
+      return (await crossRefs(p.book, p.chapter, p.verse ?? 1)).flatMap((r) => {
+        // A link to a few verses holds for each of them.
+        const last = r.end && r.end > r.verse ? Math.min(r.end, r.verse + 20) : r.verse;
+        return Array.from({ length: last - r.verse + 1 }, (_, i) => `${code.get(r.book)} ${r.chapter}:${r.verse + i}`);
+      });
+    },
+    names: async (like) => (await namesLike(like, 8)).map((n) => ({ name: n.name, about: n.summary })),
+    walls,
+    async saveWall(wall) {
+      await setValue('walls', [wall, ...(await walls()).filter((w) => w.id !== wall.id)]);
+    },
+    async dropWall(id) {
+      await setValue('walls', (await walls()).filter((w) => w.id !== id));
+    },
+    async tag(url) {
+      const Reader = (window as unknown as { NDEFReader?: new () => Tags }).NDEFReader;
+      if (!Reader) return 'none';
+      stop?.abort();
+      stop = new AbortController();
+      try {
+        await new Reader().write({ records: [{ recordType: 'url', data: url }] }, { signal: stop.signal });
+        return 'done';
+      } catch (error) {
+        const name = error instanceof DOMException ? error.name : '';
+        return name === 'AbortError' ? 'stopped' : name === 'NotReadableError' ? 'off' : name === 'NotSupportedError' ? 'none' : 'failed';
+      }
+    },
+    tagStop: () => stop?.abort(),
+  };
+}

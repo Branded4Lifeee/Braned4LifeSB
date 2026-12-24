@@ -2,7 +2,7 @@
 // same list (lib/rooms/rooms.dart; test/rooms_test.dart checks they match).
 import { msg } from '../lib/i18n/msg';
 
-export type Wing = 'daily' | 'sight' | 'world' | 'life' | 'home';
+export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home';
 export interface RoomPage {
   wing: Wing;
   key: string;
@@ -16,6 +16,7 @@ export interface RoomPage {
 const at = (wing: Wing) => (key: string, title: string, under: string, also: string, icon: string): RoomPage => ({ wing, key, title, under, also, icon });
 const daily = at('daily');
 const sight = at('sight');
+const make = at('make');
 const world = at('world');
 const life = at('life');
 const home = at('home');
@@ -32,6 +33,9 @@ export const ROOM_PAGES: RoomPage[] = [
   sight('then', msg('Then and now'), msg('86 old photographs of the places, and the map beneath them'), 'photographs photos old holy land jerusalem galilee matson history', 'M4 7h4l2-2h4l2 2h4v12H4z M12 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6z'),
   sight('scenes', msg('Stand inside it'), msg('Ten scenes in 3D sound, for headphones'), '3d audio spatial listen headphones storm jericho lions den', 'M4 15v-3a8 8 0 0 1 16 0v3 M4 14h3v6H4z M17 14h3v6h-3z'),
   sight('psalms', msg('Psalms over music'), msg('Ten psalms, spoken over harp and strings'), 'psalm music song calm sleep pray harp 23 91 121', 'M9 18V6l10-2v12 M9 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z M19 16a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z'),
+  make('wall', msg('Study wall'), msg('Pin verses, names and pictures, and tie them with thread'), 'detective board pin thread string connect corkboard investigation', 'M4 4h16v16H4z M8 8h.1 M16 9h.1 M12 16h.1 M8 8l8 1-4 7z'),
+  make('print', msg('Print a Bible book'), msg('With your highlights and notes in the margin'), 'pdf paper gift dedication margins notes home printer', 'M7 9V4h10v5 M5 9h14v8h-3 M8 17H5V9 M8 14h8v6H8z'),
+  make('tap', msg('Tap cards'), msg('A card or a sticker that opens a verse'), 'nfc tag qr code sticker business card write', 'M4 6h11v13H4z M18 9a5 5 0 0 1 0 7 M20.5 6.5a9 9 0 0 1 0 12 M7 10h5'),
   world('stand', msg('Stand here'), msg('Choose a place and see all that happened there'), 'place history events jerusalem map', 'M12 21c5-5 7-8 7-11a7 7 0 1 0-14 0c0 3 2 6 7 11z M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z'),
   world('kings', msg('Kings scoreboard'), msg('Every king, his years and his verdict'), 'kings of israel judah reign list', 'M4 18V8l4 4 4-7 4 7 4-4v10z'),
   world('ark', msg('Follow the ark'), msg('From Sinai to the temple, stop by stop'), 'ark of the covenant journey', 'M4 11h16v7H4z M3 11h18 M8 11V7h8v4 M2 15h20'),
@@ -91,6 +95,13 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
       [msg('To watch'), ['films']],
       [msg('To hear'), ['scenes', 'psalms']],
       [msg('To look at'), ['paintings', 'then']],
+    ],
+  },
+  make: {
+    title: msg('Make it and keep it'),
+    groups: [
+      [msg('To work it out'), ['wall']],
+      [msg('To hold in your hand'), ['print', 'tap']],
     ],
   },
   world: {

@@ -5,6 +5,7 @@ import '../data/bible_repository.dart';
 import '../data/user_data.dart';
 import '../games/games_page.dart';
 import '../i18n/i18n.dart';
+import '../live/live_page.dart' show LiveHooks;
 import '../library/library_screen.dart';
 import '../moments/pages.dart';
 import '../moments/stage.dart' show openOver;
@@ -65,6 +66,14 @@ final exploreRooms = [
     msg('Sight and sound'),
     msg('Walk through paintings, and see the places a hundred years ago'),
     88,
+    [],
+    true,
+  ),
+  ExploreRoom(
+    'make',
+    msg('Make it and keep it'),
+    msg('A study wall, a printed book, sermons, voices and tap cards'),
+    36,
     [],
     true,
   ),
@@ -226,7 +235,7 @@ class ExploreScreen extends StatelessWidget {
       return _cards(
         page,
         room,
-        groups,
+        room.key == 'make' ? [...groups, _heard] : groups,
         (key) => RoomsPage(
           key,
           repository: repository,
@@ -269,6 +278,25 @@ class ExploreScreen extends StatelessWidget {
     );
   }
 
+  /// Two of the live pages, which are not rooms (web/src/lib/live).
+  static final (String?, List<MomentCard>) _heard = (
+    msg('To be heard'),
+    [
+      (
+        key: 'live/sermon',
+        title: msg('Sermon pages'),
+        under: msg('Record it, and it becomes a page to share'),
+        icon: Icons.mic_none,
+      ),
+      (
+        key: 'live/voices',
+        title: msg('Voices on the verse'),
+        under: msg('Your group’s own voices, beside the words'),
+        icon: Icons.record_voice_over_outlined,
+      ),
+    ],
+  );
+
   /// The small pages for one moment or one question, as cards.
   Widget _cards(
     BuildContext page,
@@ -292,7 +320,9 @@ class ExploreScreen extends StatelessWidget {
                     icon: card.icon,
                     title: t(card.title),
                     under: t(card.under),
-                    onTap: () => openOver(page, open(card.key)),
+                    onTap: () => card.key.startsWith('live/')
+                        ? LiveHooks.open?.call(card.key)
+                        : openOver(page, open(card.key)),
                   ),
               ],
             ),

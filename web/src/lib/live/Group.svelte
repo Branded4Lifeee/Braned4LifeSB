@@ -93,6 +93,7 @@
     <button class="go" onclick={() => live('watch')}>{t('Open a live room')}</button>
     <button class="ghost" onclick={() => openMessages(convo)}>{t('Messages')}</button>
     <button class="ghost" onclick={() => open(`bible-${convo}`)}>{t('Our Bible')}</button>
+    {#if page && !direct}<button class="ghost" onclick={() => open('voices')}>{t('Voices')}</button>{/if}
   </div>
 </header>
 {#if problem}<p class="bad" role="alert">{problem}</p>{/if}

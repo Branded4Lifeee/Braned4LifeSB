@@ -16,6 +16,8 @@ import '../data/layout.dart';
 import '../data/progress.dart';
 import '../data/streak.dart';
 import '../data/user_data.dart';
+import '../keep/keep.dart';
+import '../keep/voices.dart';
 import '../lists/lists_screen.dart';
 import '../moments/last_page.dart';
 import '../moments/measure_sheet.dart';
@@ -134,6 +136,7 @@ class ReaderScreenState extends State<ReaderScreen> {
   @override
   void dispose() {
     together.removeListener(_withFriends);
+    Voices.verses.removeListener(_redraw);
     _dwell?.cancel();
     inView.dispose();
     _middle.dispose();
@@ -513,6 +516,7 @@ class ReaderScreenState extends State<ReaderScreen> {
     super.initState();
     _load(widget.settings.lastPassage);
     together.addListener(_withFriends);
+    Voices.verses.addListener(_redraw);
     if (AroundIt.now.value == null) {
       AroundIt.load().then((_) {
         if (mounted) setState(() {});
@@ -529,6 +533,10 @@ class ReaderScreenState extends State<ReaderScreen> {
         if (mounted) setState(() {});
       }).ignore();
     }
+  }
+
+  void _redraw() {
+    if (mounted) setState(() {});
   }
 
   /// The last chapter a friend turned to that this page followed.
@@ -984,6 +992,8 @@ class ReaderScreenState extends State<ReaderScreen> {
         }
       }
     }
+    Voices.refresh(settings.accountToken).ignore();
+    final voiced = Voices.on(passage);
     final numberChars = verses.fold(
       2,
       (most, verse) => verse.label.length > most ? verse.label.length : most,
@@ -1092,6 +1102,14 @@ class ReaderScreenState extends State<ReaderScreen> {
                                     passage.book,
                                   ),
                             ink: ink,
+                            onVoices:
+                                !_focus && voiced.contains(verse.number)
+                                ? () => VoiceHooks.open?.call(
+                                    'live/voices-'
+                                    '${widget.repository.book(passage.book).code}'
+                                    '_${passage.chapter}_${verse.number}',
+                                  )
+                                : null,
                             margin: switch (asides[verse.number]) {
                               final notes? when verse.label != '0' => AsideRow(
                                 asides: notes,

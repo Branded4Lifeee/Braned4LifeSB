@@ -270,6 +270,10 @@ function joinKept(base: Kept, local: Kept, remote: Kept, j: Joined): Kept {
     (l: KeptService, r: KeptService) => (l.at >= r.at ? l : r),
     j,
   );
+  // A wall is changed as a whole: the newer one wins. A side without any list
+  // of walls (an older version) changed nothing.
+  const byId = (k: Kept) => byKey(k.walls ?? base.walls ?? [], (w) => w.id, (w) => w);
+  const walls = local.walls || remote.walls || base.walls ? keyed(byId(base), byId(local), byId(remote), (l, r) => (l.at >= r.at ? l : r), j) : null;
   const pairs = (b: [string, string][], l: [string, string][], r: [string, string][]) =>
     [...keyed(new Map(b), new Map(l), new Map(r), (x) => x, j).entries()] as [string, string][];
   return {
@@ -279,6 +283,7 @@ function joinKept(base: Kept, local: Kept, remote: Kept, j: Joined): Kept {
     listed: set(base.listed, local.listed, remote.listed),
     groups: pairs(base.groups, local.groups, remote.groups),
     names: pairs(base.names, local.names, remote.names),
+    ...(walls ? { walls: [...walls.values()] } : {}),
   };
 }
 

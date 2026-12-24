@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.5.0 (2026-12-24)
+- Make it and keep it: a new room in Explore, with five things in it.
+- Study wall: pin verses, names, engravings, photos and answers from Siege to a dark wall, and tie them with red thread. Faint threads show links the Bible itself makes. Share it as a picture or a link.
+- Print a Bible book: a whole book with your highlights, your notes in the margin, a dedication and a family page. For a printer at home or a print shop.
+- Voices on the verse: say in under a minute what a verse carried you through. A leader of your group listens first, then your group sees a small light beside the verse.
+- Sermon pages: record a sermon, or open a recording, and it becomes a page with the outline, the verses and a player that follows along, and three clips to share. You put it right before anyone sees it.
+- Tap cards: write a verse, a prayer or a study to a blank NFC card or sticker. Any phone that touches it opens the page, with no app needed. There is a square code to print too.
+
 ## 2.4.0 (2026-12-23)
 - The screening room: a new look you can choose, with rows of pictures instead of menus. Tap "Try it" on Today, or find it in Settings.
 - 15 themes: eight color themes, from the original black to deep water, and seven with scenery such as candles, a swinging lantern, stained glass and an old scroll.

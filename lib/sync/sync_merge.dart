@@ -820,6 +820,18 @@ Kept _joinKept(Kept base, Kept local, Kept remote, _Joined j) {
     (l, r, _) => (l['at'] as int) >= (r['at'] as int) ? l : r,
     j,
   );
+  // A wall is changed as a whole, as an order of service is. A side without
+  // any list of walls (an older version) changed nothing.
+  List<Map<String, Object?>> of(Kept k) => k.walls ?? base.walls ?? const [];
+  final walls = local.walls == null && remote.walls == null && base.walls == null
+      ? null
+      : _keyed<Map<String, Object?>>(
+          _byKey(of(base), idOf, self),
+          _byKey(of(local), idOf, self),
+          _byKey(of(remote), idOf, self),
+          (l, r, _) => (l['at'] as int) >= (r['at'] as int) ? l : r,
+          j,
+        );
   List<Pair> pairs(List<Pair> b, List<Pair> l, List<Pair> r) {
     Map<String, String> m(List<Pair> p) => {for (final (a, v) in p) a: v};
     return [
@@ -841,6 +853,7 @@ Kept _joinKept(Kept base, Kept local, Kept remote, _Joined j) {
     listed: _set(base.listed, local.listed, remote.listed),
     groups: pairs(base.groups, local.groups, remote.groups),
     names: pairs(base.names, local.names, remote.names),
+    walls: walls?.values.toList(),
   );
 }
 

@@ -7,6 +7,7 @@
 // plus `kv` for what the app keeps in its settings (plans, learning cards)
 // and `snapshots`, the last few automatic backups.
 
+import type { KeptWall } from '../../rooms/wall';
 import { msg } from '../i18n/msg';
 import { openDB, type DBSchema, type IDBPDatabase, type IDBPTransaction } from 'idb';
 import {
@@ -279,6 +280,7 @@ async function collectKept(kv: Pick<KvLike, 'get'>, keys: string[]): Promise<Kep
     listed: Object.keys(((await kv.get('publicListed')) as Record<string, boolean> | undefined) ?? {}),
     groups,
     names,
+    walls: ((await kv.get('walls')) as KeptWall[] | undefined) ?? [],
   });
 }
 
@@ -286,6 +288,7 @@ async function collectKept(kv: Pick<KvLike, 'get'>, keys: string[]): Promise<Kep
 async function applyKept(kv: KvLike, keys: string[], k: Kept) {
   await kv.put(k.services, 'services');
   await kv.put(k.days, 'readingDays');
+  if (k.walls) await kv.put(k.walls, 'walls');
   await kv.put(Object.fromEntries(k.links), 'shareKeys');
   await kv.put(Object.fromEntries(k.listed.map((id) => [id, true])), 'publicListed');
   const groups = new Map(k.groups);
@@ -485,6 +488,8 @@ export async function restoreBackup(text: string): Promise<Restored> {
     const services = new Map(here.services.map((x) => [x.id, x]));
     for (const n of b.kept.services) if (!services.has(n.id) || n.at > services.get(n.id)!.at) services.set(n.id, n);
     const both = (a: [string, string][], b: [string, string][]) => [...new Map([...b, ...a]).entries()] as [string, string][];
+    const walls = new Map((here.walls ?? []).map((x) => [x.id, x]));
+    for (const n of b.kept.walls ?? []) if (!walls.has(n.id) || n.at > walls.get(n.id)!.at) walls.set(n.id, n);
     await applyKept(kv, keys, writeKept({
       services: [...services.values()],
       days: [...here.days, ...b.kept.days],
@@ -492,6 +497,7 @@ export async function restoreBackup(text: string): Promise<Restored> {
       listed: [...here.listed, ...b.kept.listed],
       groups: both(here.groups, b.kept.groups),
       names: both(here.names, b.kept.names),
+      walls: [...walls.values()],
     }));
   }
   await tx.done;

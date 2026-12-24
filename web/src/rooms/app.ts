@@ -110,6 +110,16 @@ window.b4lRooms = (from) => {
     remember: (title, cards) => ask('remember', { title, cards }),
     photo: async (where) => unpacked(await ask('photo', where)),
     awake: (on) => tell('awake', on),
+    marks: (book) => ask('marks', book),
+    asset: async (name) => unpacked(await ask('asset', name)),
+    engravings: () => ask('engravings'),
+    links: (place) => ask('links', place),
+    names: (like) => ask('names', like),
+    walls: () => ask('walls'),
+    saveWall: (wall) => ask('saveWall', wall),
+    dropWall: (id) => ask('dropWall', id),
+    tag: async (url) => (await ask<Awaited<ReturnType<Host['tag']>> | null>('tag', url)) ?? 'failed',
+    tagStop: () => tell('tagStop'),
     site: 'https://branded4life.net/StudyBible/',
   };
   setHost(host);

@@ -328,6 +328,11 @@ class Settings extends ChangeNotifier {
   String get services => _store.getString('services') ?? '[]';
   set services(String value) => _save(_store.setString('services', value));
 
+  /// The study walls (web/src/rooms/wall.ts), as JSON; they follow the
+  /// account.
+  String get walls => _store.getString('walls') ?? '[]';
+  set walls(String value) => _save(_store.setString('walls', value));
+
   /// Whether the server had Siege on when last asked.
   bool get siegeOn => _store.getBool('siegeOn') ?? false;
   set siegeOn(bool value) => _save(_store.setBool('siegeOn', value));

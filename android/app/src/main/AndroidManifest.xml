@@ -21,6 +21,9 @@
     <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION"/>
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <!-- Tap cards (lib/keep/). -->
+    <uses-permission android:name="android.permission.NFC"/>
+    <uses-feature android:name="android.hardware.nfc" android:required="false"/>
     <uses-feature android:name="android.hardware.location" android:required="false"/>
     <uses-feature android:name="android.hardware.location.gps" android:required="false"/>
     <uses-feature android:name="android.hardware.sensor.stepcounter" android:required="false"/>
@@ -52,7 +55,7 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
             <intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/><data android:mimeType="image/*"/></intent-filter>
-            <intent-filter android:autoVerify="true"><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="https"/><data android:host="branded4life.net"/><data android:host="www.branded4life.net"/><data android:pathPrefix="/s/"/><data android:pathPrefix="/StudyBible/group/"/><data android:pathPrefix="/StudyBible/messages/"/><data android:pathPrefix="/StudyBible/live"/></intent-filter>
+            <intent-filter android:autoVerify="true"><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="https"/><data android:host="branded4life.net"/><data android:host="www.branded4life.net"/><data android:pathPrefix="/s/"/><data android:pathPrefix="/t/"/><data android:pathPrefix="/StudyBible/group/"/><data android:pathPrefix="/StudyBible/messages/"/><data android:pathPrefix="/StudyBible/live"/></intent-filter>
             <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="b4l" android:host="signin"/></intent-filter>
             <meta-data android:name="flutter_deeplinking_enabled" android:value="false"/>
             <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>

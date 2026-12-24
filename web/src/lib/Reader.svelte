@@ -13,6 +13,8 @@
   import { chapterRead } from './plans';
   import { aroundOf } from './page/around.svelte';
   import { give } from './daily';
+  import { accountState } from './user/account.svelte';
+  import { loadSaid, spokenOn } from './live/said.svelte';
   import { noteReadingDay } from './streak';
   import { chapterMarks, chaptersRead, onChange, markRead, markUnread, isRead, type Mark } from './user/store';
   import { measuresIn, type Tapped } from './moments/moments';
@@ -42,12 +44,16 @@
     clip,
     openPage,
     openDaily,
-  }: { books: Book[]; place: Place; go: (p: Place, from?: 'next' | 'prev' | 'pick') => void; held: string[]; clip?: () => void; openPage?: (key: string) => void; openDaily?: (key: string) => void } = $props();
+    openMake,
+  }: { books: Book[]; place: Place; go: (p: Place, from?: 'next' | 'prev' | 'pick') => void; held: string[]; clip?: () => void; openPage?: (key: string) => void; openDaily?: (key: string) => void; openMake?: (view: string) => void } = $props();
 
   let verses: Verse[] = $state([]);
   let other: Map<number, string> = $state(new Map());
   let otherNote = $state('');
   let shown: Place | null = $state(null);
+  // Verses the reader's groups have spoken on carry a small light.
+  $effect(() => { if (openMake && accountState.status === 'in') void loadSaid().catch(() => {}); });
+  const voiced = $derived(openMake && shown ? spokenOn((shown as Place).book, (shown as Place).chapter) : new Set<number>());
   let rulerY = $state(0);
   let presenting = $state(false);
   /** One verse at a time, full screen. */
@@ -609,6 +615,9 @@
           {#if friendMarks.has(number(v))}
             <span class="friend" title={tr('A friend marked this verse')} aria-label={tr('A friend marked this verse')}>{friendMarks.get(number(v))?.who}</span>
           {/if}
+          {#if voiced.has(number(v)) && !focus}
+            <button class="lit" title={tr('Hear your group on this verse')} aria-label={tr('Hear your group on this verse')} onclick={(e) => { e.stopPropagation(); openMake?.(`live/voices-${books.find((x) => x.id === shown?.book)?.code}_${shown?.chapter}_${number(v)}`); }}></button>
+          {/if}
           {#if m && (m.bookmarked || m.note) && !focus}
             <span class="marks" aria-label={[m.bookmarked && tr('Bookmarked'), m.note && tr('Has a note')].filter(Boolean).join(', ')}>
               {#if m.bookmarked}★{/if}{#if m.note}✎{/if}
@@ -696,6 +705,15 @@
         onclose={() => (selected = null)}
         onask={siege.on && b ? () => { openSiege({ ref: `${b.code}.${shown!.chapter}.${number(v)}`, name: `${b.name} ${shown!.chapter}:${v.label}` }); selected = null; } : undefined}
         onclip={clip && (() => { clipOf({ book: shown!.book, chapter: shown!.chapter, verse: number(v) }); selected = null; clip!(); })}
+        onkeep={openMake && b ? (what) => {
+          const at = { book: shown!.book, chapter: shown!.chapter, verse: number(v) };
+          const code = b.code;
+          const pin = { k: 'verse' as const, t: `${b.name} ${at.chapter}:${v.label}`, s: v.english.replace(/\s+/g, ' ').trim(), ref: `${code} ${at.chapter}:${at.verse}` };
+          selected = null;
+          if (what === 'voices') return openMake(`live/voices-${code}_${at.chapter}_${at.verse}`);
+          give(what === 'tap' ? { place: at } : { pin });
+          openMake(`make/${what}`);
+        } : undefined}
         onxray={() => {
           xray = { book: shown!.book, chapter: shown!.chapter, verse: number(v) };
           selected = null;
@@ -854,6 +872,9 @@
   .verse[data-fh='2'] > .line span { text-decoration-color: rgb(66 165 245 / 0.85); }
   .verse[data-fh='3'] > .line span { text-decoration-color: rgb(236 64 122 / 0.85); }
   .verse.friend-picked { box-shadow: inset -3px 0 0 color-mix(in srgb, var(--accent) 70%, transparent); }
+  .lit { float: right; width: 44px; height: 44px; margin: -8px -10px -10px 2px; border: 0; background: radial-gradient(circle, #ffe2a6 0 3px, #ff9d3f 4px 5px, rgb(255 157 63 / 0.32) 6px, transparent 17px); cursor: pointer; animation: lit 3.4s ease-in-out infinite alternate; }
+  @keyframes lit { from { opacity: 0.7; } }
+  @media (prefers-reduced-motion: reduce) { .lit { animation: none; } }
   .friend {
     float: right;
     width: 1.4rem;

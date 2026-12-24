@@ -83,7 +83,7 @@ const MAX_PASSKEYS = 10;
 const MAX_SESSIONS = 20;
 
 /** Requests per hour from one address, by action. */
-export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600, oauth: 30, syncPut: 600, share: 60, group: 30, chat: 240, message: 600, msgGroup: 20, msgJoin: 30, voice: 120, push: 60, live: 600, liveOpen: 400, room: 30, roomLook: 300, media: 120, call: 30, coins: 300, tale: 60, taleLook: 600, problem: 20, circle: 60, pairs: 200 };
+export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600, oauth: 30, syncPut: 600, share: 60, group: 30, chat: 240, message: 600, msgGroup: 20, msgJoin: 30, voice: 120, push: 60, live: 600, liveOpen: 400, room: 30, roomLook: 300, media: 120, call: 30, coins: 300, tale: 60, taleLook: 600, problem: 20, circle: 60, pairs: 200, said: 60, talk: 300 };
 
 /** Where an account's notes are kept in the R2 bucket. */
 const notesAt = (user: string) => `notes/${user}/`;

@@ -20,6 +20,7 @@ class Kept {
     this.listed = const [],
     this.groups = const [],
     this.names = const [],
+    this.walls,
   });
 
   /// {id, title, date, items: [{id, kind, title, text}], share?, at}.
@@ -37,6 +38,10 @@ class Kept {
 
   /// Group id and the first name this person shows it.
   final List<Pair> names;
+
+  /// Study walls, {id, title, data, at}; null from a version without them,
+  /// which must not count as deleting any.
+  final List<Map<String, Object?>>? walls;
 
   static const none = Kept();
 
@@ -89,6 +94,7 @@ class Kept {
       listed: strings(raw['listed']),
       groups: pairs(raw['groups']),
       names: pairs(raw['names']),
+      walls: _walls(raw['walls']),
     );
   }
 
@@ -125,6 +131,7 @@ class Kept {
       'listed': {...listed}.toList()..sort(),
       'groups': sorted(groups),
       'names': sorted(names),
+      if (walls case final walls?) 'walls': [...walls]..sort(byId),
     };
   }
 
@@ -162,6 +169,7 @@ class Kept {
           if (settings.groupName(id) case final name when name.isNotEmpty)
             (id, name),
       ],
+      walls: wallsIn(settings),
     );
   }
 
@@ -169,6 +177,7 @@ class Kept {
   void applyTo(Settings settings) {
     settings.services = jsonEncode(toJson()['services']);
     settings.readingDays = toJson()['days'] as List<String>;
+    if (walls != null) settings.walls = jsonEncode(toJson()['walls']);
     final keys = {for (final (id, key) in links) id: key};
     for (final id in settings.shareKeyIds()) {
       if (!keys.containsKey(id)) settings.setShareKey(id, null);
@@ -208,14 +217,48 @@ class Kept {
         for (final (a, b) in mine) a: b,
       }.entries.map((e) => (e.key, e.value)),
     ];
+    final walls = {
+      for (final w in this.walls ?? const <Map<String, Object?>>[]) w['id']: w,
+    };
+    for (final w in other.walls ?? const <Map<String, Object?>>[]) {
+      final had = walls[w['id']];
+      if (had == null || (w['at'] as int) > (had['at'] as int)) {
+        walls[w['id']] = w;
+      }
+    }
     return Kept(
       services: services.values.toList(),
+      walls: this.walls == null && other.walls == null
+          ? null
+          : walls.values.toList(),
       days: [...days, ...other.days],
       links: both(links, other.links),
       listed: [...listed, ...other.listed],
       groups: both(groups, other.groups),
       names: both(names, other.names),
     );
+  }
+}
+
+List<Map<String, Object?>>? _walls(Object? raw) => raw is! List
+    ? null
+    : [
+        for (final w in raw)
+          if (w case {
+            'id': final String id,
+            'title': final String title,
+            'data': final String data,
+            'at': final int at,
+          })
+            {'id': id, 'title': title, 'data': data, 'at': at},
+      ];
+
+/// The study walls on this phone (web/src/rooms/wall.ts).
+List<Map<String, Object?>> wallsIn(Settings settings) {
+  try {
+    return _walls(jsonDecode(settings.walls)) ?? const [];
+  } on FormatException {
+    return const [];
   }
 }
 

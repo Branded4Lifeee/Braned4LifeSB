@@ -18,6 +18,10 @@ import { pushApi, sendQueued } from './push';
 import { liveApi, daily, noon } from './things';
 import { roomsApi } from './rooms';
 import { talesApi, tidyTales } from './tales';
+import { saidApi } from './said';
+import { pulpitApi } from './pulpit';
+import { tidyKept } from './kept';
+import { tap } from './tap';
 import { publicStudies } from './public';
 import { coinsApi } from './coins';
 import { problemsApi, tidyProblems } from './problems';
@@ -162,6 +166,8 @@ export default {
     if (path === `${APP}api/push` || path.startsWith(`${APP}api/push/`)) return pushApi(request, path.slice(`${APP}api/push`.length), env as never);
     if (path === `${APP}api/rooms` || path.startsWith(`${APP}api/rooms/`)) return roomsApi(request, path.slice(`${APP}api/rooms`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/tales` || path.startsWith(`${APP}api/tales/`)) return talesApi(request, path.slice(`${APP}api/tales`.length), env as never);
+    if (path === `${APP}api/said` || path.startsWith(`${APP}api/said/`)) return saidApi(request, path.slice(`${APP}api/said`.length), env as never, (p) => ctx.waitUntil(p));
+    if (path === `${APP}api/pulpit` || path.startsWith(`${APP}api/pulpit/`)) return pulpitApi(request, path.slice(`${APP}api/pulpit`.length), env as never);
     if (path.startsWith(`${APP}api/live/`)) return liveApi(request, path.slice(`${APP}api/live`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/problems` || path.startsWith(`${APP}api/problems/`)) return problemsApi(request, path.slice(`${APP}api/problems`.length), env as never);
     if (path === `${APP}api/circle` || path.startsWith(`${APP}api/circle/`)) return circleApi(request, path.slice(`${APP}api/circle`.length), env as never, (p) => ctx.waitUntil(p));
@@ -172,6 +178,7 @@ export default {
     if (path === `${APP}api/shares` || path.startsWith(`${APP}api/shares/`)) return shares(request, path.slice(`${APP}api/shares`.length), env as never);
     // The short address people type from a big screen.
     if (path === '/live' || path === '/live/') return Response.redirect(`${url.origin}${APP}live`, 302);
+    if (path.startsWith('/t/')) return tap(request, path.slice(3));
     if (path.startsWith('/s/')) return sharePage(request, path.slice(3).replace(/\/$/, ''), env as never);
     if (path.startsWith(`${APP}api/together/`)) {
       const id = path.slice(`${APP}api/together/`.length);
@@ -224,6 +231,8 @@ export default {
       await daily(db, env as never, event.scheduledTime);
       await tidyPairs(db, event.scheduledTime);
       await tidyProblems(db, env.FILES as never, event.scheduledTime);
+      if (env.FILES) await tidyKept(db, env.FILES as never, 'said', event.scheduledTime);
+      if (env.FILES) await tidyKept(db, env.FILES as never, 'talks', event.scheduledTime);
       if (env.FILES) await tidyVoices(db, env.FILES as never, event.scheduledTime);
       if (env.FILES) await tidyMedia(db as never, env.FILES as never, event.scheduledTime);
     }

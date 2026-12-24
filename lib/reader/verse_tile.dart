@@ -45,6 +45,7 @@ class VerseTile extends StatelessWidget {
     this.onLongPress,
     this.ink,
     this.margin,
+    this.onVoices,
   });
 
   final Verse verse;
@@ -96,6 +97,10 @@ class VerseTile extends StatelessWidget {
 
   /// Notes that stand under the verse.
   final Widget? margin;
+
+  /// Someone in the reader's group has spoken on this verse: a small light
+  /// that opens what they said.
+  final VoidCallback? onVoices;
 
   @override
   Widget build(BuildContext context) {
@@ -255,6 +260,7 @@ class VerseTile extends StatelessWidget {
       if (mark.note.isNotEmpty) _icon(Icons.note),
       for (final (initial, colour) in friendMarks)
         _friend(theme, initial, colour),
+      if (onVoices case final open?) _light(open),
     ];
     final lines = inLines && !isTitle
         ? setting.lines(text)
@@ -557,6 +563,38 @@ class VerseTile extends StatelessWidget {
             color: Colors.black,
             fontStyle: FontStyle.normal,
             height: 1,
+          ),
+        ),
+      ),
+    ),
+  );
+
+  InlineSpan _light(VoidCallback open) => WidgetSpan(
+    alignment: PlaceholderAlignment.middle,
+    child: Semantics(
+      button: true,
+      label: t('Hear your group on this verse'),
+      child: GestureDetector(
+        behavior: HitTestBehavior.opaque,
+        onTap: open,
+        child: SizedBox(
+          width: 44,
+          height: textSize * 1.4,
+          child: const Center(
+            child: DecoratedBox(
+              decoration: BoxDecoration(
+                shape: BoxShape.circle,
+                color: Color(0xFFFFE2A6),
+                boxShadow: [
+                  BoxShadow(
+                    color: Color(0xB3FF9D3F),
+                    blurRadius: 12,
+                    spreadRadius: 3,
+                  ),
+                ],
+              ),
+              child: SizedBox.square(dimension: 8),
+            ),
           ),
         ),
       ),

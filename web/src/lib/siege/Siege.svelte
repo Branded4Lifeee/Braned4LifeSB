@@ -34,7 +34,7 @@
   import { lookups } from './voice/lookups';
   import { pieces } from './voice/spoken';
 
-  let { books, country = null, go, openAccount, openSermon }: { books: Book[]; country?: string | null; go: (p: Place) => void; openAccount: () => void; openSermon: (id: string) => void } = $props();
+  let { books, country = null, go, openAccount, openSermon, pinIt }: { books: Book[]; country?: string | null; go: (p: Place) => void; openAccount: () => void; openSermon: (id: string) => void; pinIt?: (pin: { k: 'siege'; t: string; s: string }) => void } = $props();
 
   let view: 'chat' | 'history' | 'settings' | 'sermon' | 'tool' | 'talk' | 'weigh' | 'spar' | 'course' | 'listen' | 'see' | 'study' | 'map' = $state('chat');
   /** The answer whose second language is open. */
@@ -383,6 +383,7 @@
                 <div class="after">
                   {#if canVoice()}<button onclick={() => wantVoice({ kind: 'say', s })} aria-pressed={voice.saying === s.at}>{voice.saying !== s.at ? t('Listen') : voice.heard ? t('Stop') : voice.state === 'fetching' ? t('Getting the voice, {n}%', { n: Math.round(voice.got * 100) }) : t('Getting ready…')}</button>{/if}
                   <button onclick={() => copy(s, i)}>{copied === i ? t('Copied') : t('Copy')}</button>
+                  {#if !kids && pinIt}<button onclick={() => { const from = conversation; siege.open = false; pinIt({ k: 'siege', t: from.said[i - 1]?.content ?? from.title, s: plainText(s.content, nameOf) }); }}>{t('Pin to wall')}</button>{/if}
                   {#if !kids && sending !== s.at}<button onclick={() => (sending = s.at)}>{t('Ask a real person')}</button>{/if}
                   {#if !s.lite && other !== s.at}<button onclick={() => (other = s.at)}>{t('Another language')}</button>{/if}
                   {#if i === conversation.said.length - 1 && !siege.busy && siege.unlocked}<button onclick={() => send(t('Please go deeper.'), 'deeper')}>{t('Go deeper')}</button>{/if}

@@ -30,10 +30,18 @@
     groups: WINGS[key].groups.map(([label, keys]) => [label, keys.map((k) => ROOM_PAGES.find((p) => p.key === k)!).map((p): Item => [`${key}/${p.key}`, p.title, p.under])]),
   });
 
+  // With two of the live pages, which are not rooms (src/lib/live).
+  const MAKE = wing('make', msg('A study wall, a printed book, sermons, voices and tap cards'), '036');
+  MAKE.groups!.push([msg('To be heard'), [
+    ['live/sermon', msg('Sermon pages'), msg('Record it, and it becomes a page to share')],
+    ['live/voices', msg('Voices on the verse'), msg('Your group’s own voices, beside the words')],
+  ]]);
+
   const ROOMS: Room[] = [
     { key: 'books', title: msg('Every book'), under: msg('All 232, by tradition and age'), art: '063', wide: true, view: 'library' },
     wing('daily', msg('Start my day, one thing to do, a memory house'), '093'),
     wing('sight', msg('Walk through paintings, and see the places a hundred years ago'), '088'),
+    MAKE,
     { key: 'games', title: msg('Games'), under: msg('Daily puzzle, sword drill, cards and the scribe’s desk'), art: '052', wide: true, view: 'games' },
     { key: 'stories', title: msg('Stories'), under: msg('Seven picture books'), art: '057', view: 'stories' },
     {
@@ -190,6 +198,8 @@
   };
 
   for (const p of MOMENT_PAGES) ICON[viewOf(p)] = p.icon;
+  ICON['live/sermon'] = 'M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z M6 11a6 6 0 0 0 12 0 M12 17v4 M8 21h8';
+  ICON['live/voices'] = 'M4 5h16v11h-8l-5 4v-4H4z M8 9v3 M11 8v5 M14 9v3 M17 10v1';
   for (const p of ROOM_PAGES) ICON[`${p.wing}/${p.key}`] = p.icon;
   const go = (v: string) => {
     const [view, key] = v.split('/');

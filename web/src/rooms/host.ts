@@ -4,6 +4,7 @@
 export { t } from '../lib/i18n/index.svelte';
 export { msg } from '../lib/i18n/msg';
 import type { Checked } from './parts/claims';
+import type { KeptWall, Pin, Wall } from './wall';
 
 export interface Place {
   book: number;
@@ -31,6 +32,12 @@ export interface Given {
   minutes?: number;
   /** A teaching someone else had checked. */
   claims?: Checked[];
+  /** Something to pin on the study wall. */
+  pin?: Pick<Pin, 'k' | 't' | 's' | 'ref'>;
+  /** A wall someone shared. */
+  wall?: { title: string; wall: Wall };
+  /** A prayer someone shared. */
+  prayer?: { title: string; text: string };
 }
 export interface Host {
   /** Inside the Android app. */
@@ -102,6 +109,24 @@ export interface Host {
   photo(from: 'camera' | 'album'): Promise<Blob | null>;
   /** Keeps the screen from sleeping. */
   awake(on: boolean): void;
+  // What "Make it and keep it" asks for (notes/KEEP.md).
+  /** What the reader marked in a book; null when their notes stayed locked. */
+  marks(book: number): Promise<{ chapter: number; verse: number; highlight: number | null; note: string }[] | null>;
+  /** One of the app's own files: "fonts/Spectral-Regular.ttf" or "art/thumb/015.webp". */
+  asset(name: string): Promise<Blob | null>;
+  /** Every engraving, by its number. */
+  engravings(): Promise<{ n: number; title: string }[]>;
+  /** The verses a verse is linked with, as "ROM 5:8". */
+  links(place: Place): Promise<string[]>;
+  /** People and places whose name is like this. */
+  names(like: string): Promise<{ name: string; about: string }[]>;
+  /** The study walls, which follow the account. */
+  walls(): Promise<KeptWall[]>;
+  saveWall(wall: KeptWall): Promise<void>;
+  dropWall(id: string): Promise<void>;
+  /** Writes an address to the tag held to the phone; waits until one is. */
+  tag(url: string): Promise<'done' | 'none' | 'off' | 'locked' | 'small' | 'failed' | 'stopped'>;
+  tagStop(): void;
   /** The site's own address, ending in /StudyBible/. */
   site: string;
 }

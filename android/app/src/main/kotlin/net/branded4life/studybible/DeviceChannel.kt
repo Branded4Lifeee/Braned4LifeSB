@@ -28,6 +28,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
     private var toWrite: String? = null
     private val lock = NoteLock(activity)
     private val senses = RoomSenses(activity)
+    private val tags = TagWriter(activity)
 
     override fun onMethodCall(call: MethodCall, result: MethodChannel.Result) {
         when (call.method) {
@@ -74,6 +75,19 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
                     .addCategory(Intent.CATEGORY_OPENABLE)
                     .setType("image/*")
                 ask(pick, PHOTO, result)
+            }
+            "openSound" -> {
+                // A recording made elsewhere, handed on by its address: it can
+                // be an hour long, so it is not read here.
+                val pick = Intent(Intent.ACTION_OPEN_DOCUMENT)
+                    .addCategory(Intent.CATEGORY_OPENABLE)
+                    .setType("audio/*")
+                ask(pick, SOUND, result)
+            }
+            "tag" -> tags.write(call.arguments as? String, result)
+            "tagStop" -> {
+                tags.stop()
+                result.success(null)
             }
             "canLock" -> result.success(lock.possible())
             "unlock" -> lock.ask(
@@ -253,7 +267,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
     /** Returns false if the result is someone else's. */
     fun onActivityResult(code: Int, resultCode: Int, data: Intent?): Boolean {
         if (lock.onActivityResult(code, resultCode)) return true
-        if (code != SAVE && code != OPEN && code != PHOTO) return false
+        if (code != SAVE && code != OPEN && code != PHOTO && code != SOUND) return false
         val result = waiting ?: return true
         val text = toWrite
         waiting = null
@@ -261,6 +275,10 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
         val uri = if (resultCode == Activity.RESULT_OK) data?.data else null
         if (uri == null) {
             result.success(if (code == SAVE) false else null)
+            return true
+        }
+        if (code == SOUND) {
+            result.success(uri.toString())
             return true
         }
         // A file kept online can be slow; stay off the main thread.
@@ -395,6 +413,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
         const val LARGEST_PHOTO = 30 * 1024 * 1024
         const val NOTIFY = 4103
         const val CALL = 4104
+        const val SOUND = 4106
         const val LARGEST = 5 * 1024 * 1024
     }
 }

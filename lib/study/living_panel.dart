@@ -9,6 +9,7 @@ import '../data/tyndale.dart';
 import '../data/user_data.dart';
 import '../offline/extras.dart';
 import '../offline/with_extras.dart';
+import '../keep/keep.dart';
 import '../page/xray.dart';
 import '../sound/clip.dart';
 import '../settings_scope.dart';
@@ -298,6 +299,14 @@ class _LivingPanelState extends State<LivingPanel> {
                 '${repository.book(widget.passage.book).code} '
                 '${widget.passage.chapter}:${widget.passage.verse}',
             onClip: () => openClip(context, repository, widget.passage),
+            onKeep: keepVerse(
+              context,
+              repository: repository,
+              userData: widget.userData,
+              passage: widget.passage,
+              words: _verse()?.english ?? '',
+              onGo: widget.onGo,
+            ),
             onXray: () async {
               final to = await Navigator.of(context).push<Passage>(
                 MaterialPageRoute(

@@ -40,6 +40,15 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('then', msg('Then and now'), msg('86 old photographs of the places, and the map beneath them'), Icons.photo_camera_outlined),
     ]),
   ],
+  'make': [
+    (msg('To work it out'), [
+      _room('wall', msg('Study wall'), msg('Pin verses, names and pictures, and tie them with thread'), Icons.push_pin_outlined),
+    ]),
+    (msg('To hold in your hand'), [
+      _room('print', msg('Print a Bible book'), msg('With your highlights and notes in the margin'), Icons.print_outlined),
+      _room('tap', msg('Tap cards'), msg('A card or a sticker that opens a verse'), Icons.nfc),
+    ]),
+  ],
   'world': [
     (msg('On the map'), [
       _room('stand', msg('Stand here'), msg('Choose a place and see all that happened there'), Icons.location_on_outlined),

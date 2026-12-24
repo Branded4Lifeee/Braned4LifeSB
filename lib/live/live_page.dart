@@ -5,11 +5,14 @@ library;
 
 import 'dart:async';
 import 'dart:convert';
+import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
+import 'package:path_provider/path_provider.dart';
 import 'package:url_launcher/url_launcher.dart';
 import 'package:webview_flutter/webview_flutter.dart';
+import 'package:webview_flutter_android/webview_flutter_android.dart';
 
 import '../data/bible_repository.dart';
 import '../device/device.dart';
@@ -20,7 +23,9 @@ import '../messages/pray_panel.dart' show ringSeconds;
 import '../prayer/prayer_journal_screen.dart'
     show Prayer, prayersIn, savePrayers;
 import '../report/report_sheet.dart';
+import '../rooms/rooms_store.dart' show readRoomFile;
 import '../settings.dart';
+import '../siege/siege_engine.dart' show SiegeEngine;
 import 'push.dart';
 
 const _site = 'https://branded4life.net/StudyBible/';
@@ -101,10 +106,35 @@ class _PhoneWindow implements LiveWindow {
       ..addJavaScriptChannel('B4L', onMessageReceived: (m) => heard(m.message))
       // Tells the pages that this app knows `pray`, `answered` and calls
       // (appKnows in web/src/lib/live/api.ts).
-      ..addJavaScriptChannel('B4LPray', onMessageReceived: (_) {});
+      ..addJavaScriptChannel('B4LPray', onMessageReceived: (_) {})
+      // The same for the microphone, choosing a recording and `shareFile`
+      // (appHears there).
+      ..addJavaScriptChannel('B4LMic', onMessageReceived: (_) {});
+    if (controller.platform case final AndroidWebViewController android) {
+      unawaited(android.setMediaPlaybackRequiresUserGesture(false));
+      unawaited(
+        android.setOnShowFileSelector((_) async {
+          try {
+            return [?await const Device().openSound()];
+          } on PlatformException {
+            return const [];
+          }
+        }),
+      );
+    }
   }
 
-  final controller = WebViewController();
+  // Only branded4life.net is shown here, and it asks for the microphone when
+  // Record is pressed; the phone asks the first time.
+  final controller = WebViewController(
+    onPermissionRequest: (request) => unawaited(_allow(request)),
+  );
+
+  static Future<void> _allow(WebViewPermissionRequest request) async =>
+      request.types.every((t) => t == WebViewPermissionResourceType.microphone) &&
+          await const Device().allowCall(video: false)
+      ? request.grant()
+      : request.deny();
 
   @override
   Widget view() => WebViewWidget(controller: controller);
@@ -199,11 +229,31 @@ class _LivePageState extends State<LivePage> {
         _keepAnswered(text, note);
       case ('notify', _):
         unawaited(_flipPush());
+      case ('shareFile', final Map<String, Object?> file):
+        unawaited(_shareFile(file));
+      case ('awake', final bool on):
+        unawaited(SiegeEngine.stayOn(on));
       case ('share', final String text):
         unawaited(
           DeviceScope.of(context)?.share(text) ??
               Clipboard.setData(ClipboardData(text: text)),
         );
+    }
+  }
+
+  /// Puts a clip or a picture where the phone's list of apps can take it.
+  Future<void> _shareFile(Map<String, Object?> asked) async {
+    final file = readRoomFile(asked);
+    final device = DeviceScope.of(context);
+    if (file == null || device == null) return;
+    final name = '${asked['name']}'.replaceAll(RegExp(r'[\\/:*?"<>|]+'), ' ');
+    try {
+      final folder = Directory('${(await getTemporaryDirectory()).path}/share');
+      await folder.create(recursive: true);
+      await File('${folder.path}/$name').writeAsBytes(file.bytes);
+      await device.shareFile(name, file.type.split(';').first);
+    } on Object catch (error) {
+      debugPrint('Live: $error');
     }
   }
 

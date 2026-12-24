@@ -63,6 +63,9 @@ abstract final class SiegeHooks {
 
   /// Ends whatever is playing, so Siege can be heard.
   static VoidCallback? quiet;
+
+  /// Pins a question and its answer on the study wall.
+  static void Function(String question, String answer)? pin;
 }
 
 /// Opens the app's one Siege, if the shell made it; false when it can't.
@@ -829,6 +832,21 @@ class _SiegeScreenState extends State<SiegeScreen> {
                                         );
                                       },
                                     ),
+                                    if (SiegeHooks.pin case final pin?
+                                        when !kids)
+                                      TextButton.icon(
+                                        icon: const Icon(
+                                          Icons.push_pin_outlined,
+                                          size: 18,
+                                        ),
+                                        label: Text(t('Pin to wall')),
+                                        onPressed: () => pin(
+                                          i > 0
+                                              ? c.said[i - 1].content
+                                              : c.title,
+                                          plainTextOf(s.content, bible.name),
+                                        ),
+                                      ),
                                     if (i == c.said.length - 1 &&
                                         !siege.busy &&
                                         siege.unlocked)

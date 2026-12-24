@@ -18,8 +18,9 @@
     onstudy,
     onask,
     onclip,
+    onkeep,
     onxray,
-  }: { book: number; chapter: number; verse: number; title: string; text: string; ref?: string; onclose: () => void; onstudy: () => void; onask?: () => void; onclip?: () => void; onxray?: () => void } = $props();
+  }: { book: number; chapter: number; verse: number; title: string; text: string; ref?: string; onclose: () => void; onstudy: () => void; onask?: () => void; onclip?: () => void; onxray?: () => void; onkeep?: (what: 'wall' | 'tap' | 'voices') => void } = $props();
 
   /** One of the hundred verses quoted by themselves: what stands around it can go along. */
   const around = $derived(ref ? aroundOf(ref) : null);
@@ -191,6 +192,11 @@
       <button class="tool" disabled={drawing} onclick={picture}>{drawing ? t('Drawing…') : t('Verse art')}</button>
       {#if onxray}<button class="tool" onclick={() => { flush(); onxray(); }}>{t('Verse X-ray')}</button>{/if}
       {#if onclip}<button class="tool" onclick={() => { flush(); onclip(); }}>{t('Clip that')}</button>{/if}
+      {#if onkeep}
+        <button class="tool" onclick={() => { flush(); onkeep('wall'); }}>{t('Pin to wall')}</button>
+        <button class="tool" onclick={() => { flush(); onkeep('voices'); }}>{t('Voices')}</button>
+        <button class="tool" onclick={() => { flush(); onkeep('tap'); }}>{t('Tap card')}</button>
+      {/if}
     </div>
     {#if panel === 'list'}
       <div class="panel">

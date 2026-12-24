@@ -8,7 +8,7 @@
   import type { Place } from '../settings.svelte';
   import { accountState } from '../user/account.svelte';
   import { inbox, type Summary } from '../messages.svelte';
-  import { appKnows, inApp, tellApp } from './api';
+  import { appHears, appKnows, inApp, tellApp } from './api';
   import { startRoom } from './room.svelte';
 
   let { page, books, go: goWeb, open, back, openMessages: talkWeb, openAccount: accountWeb }: { page: string | null; books: Book[]; go: (p: Place) => void; open: (key: string | null) => void; back: () => void; openMessages: (id: string) => void; openAccount: () => void } = $props();
@@ -28,7 +28,7 @@
   const id = $derived(page && page.includes('-') ? page.slice(page.indexOf('-') + 1) : null);
   const signedIn = $derived(accountState.status === 'in');
   /** Pages that are about an account's own things. */
-  const needs = $derived(kind === 'group' || kind === 'bible' || kind === 'notify' || kind === 'pray' || kind === 'pairs' || (!id && ['gift', 'night', 'church', 'story', 'season'].includes(kind ?? '')) || (kind === 'season'));
+  const needs = $derived(kind === 'group' || kind === 'bible' || kind === 'notify' || kind === 'pray' || kind === 'pairs' || kind === 'voices' || (kind === 'sermon' && !id) || (!id && ['gift', 'night', 'church', 'story', 'season'].includes(kind ?? '')) || (kind === 'season'));
 
   let code = $state('');
   let problem = $state('');
@@ -79,6 +79,8 @@
     ['gift', msg('Hand it down'), msg('Your marked Bible, sealed until a day'), 'M4 10h16v10H4z M3 7h18v3H3z M12 7v13 M12 7c-5 0-5-4-2-4 2 0 2 4 2 4s0-4 2-4c3 0 3 4-2 4'],
     ['story', msg('Your story'), msg('Your life beside the verses that carried you'), 'M6 4v16 M6 7h11 M6 12h8 M6 17h11'],
     ['debate', msg('Debate night'), msg('Two teams, their verses and a timer'), 'M4 5h10v7H8l-4 3z M20 10v9l-4-3h-6'],
+    ['sermon', msg('Sermon pages'), msg('Record it, and it becomes a page to share'), 'M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z M6 11a6 6 0 0 0 12 0 M12 17v4 M8 21h8'],
+    ['voices', msg('Voices on the verse'), msg('Your group’s own voices, beside the words'), 'M4 5h16v11h-8l-5 4v-4H4z M8 9v3 M11 8v5 M14 9v3 M17 10v1'],
     ['church', msg('Church page'), msg('One link for your whole church'), 'M12 2v5 M10 4h4 M5 21V12l7-5 7 5v9z M10 21v-5h4v5'],
     ['planner', msg('Small church mode'), msg('A ready service anyone can lead'), 'M5 4h14v17H5z M8 8h8 M8 12h8 M8 16h5'],
   ];
@@ -107,6 +109,10 @@
   {:else if kind === 'debate'}{#await import('./Debate.svelte') then { default: Page }}<Page {books} {go} {open} />{/await}
   {:else if kind === 'pray'}{#key id}{#await import('./Pray.svelte') then { default: Page }}<Page {id} {books} {open} {openMessages} />{/await}{/key}
   {:else if kind === 'pairs'}{#await import('./Pairs.svelte') then { default: Page }}<Page {openMessages} />{/await}
+  {:else if (kind === 'voices' || (kind === 'sermon' && !id)) && !appHears}<header class="hero"><h1>{t('Update the app first')}</h1><p>{t('Recording here needs the newest version of the app. You will find it in the app under You, then About.')}</p></header>
+  {:else if kind === 'voices'}{#key id}{#await import('./Voices.svelte') then { default: Page }}<Page at={id} {books} {go} {open} />{/await}{/key}
+  {:else if kind === 'sermon' && id}{#key id}{#await import('./Talk.svelte') then { default: Page }}<Page {id} {books} {go} {open} />{/await}{/key}
+  {:else if kind === 'sermon'}{#await import('./Pulpit.svelte') then { default: Page }}<Page {books} {open} />{/await}
   {:else if kind === 'notify'}{#await import('./Notify.svelte') then { default: Page }}<Page />{/await}
   {:else if kind === 'season' && id}
     <header class="hero"><h1>{t('Join our season')}</h1><p>{t('Which of your groups is joining? Only its owner or an admin can.')}</p></header>

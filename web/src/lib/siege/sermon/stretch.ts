@@ -10,8 +10,12 @@ export class Stretches {
   private quiet = 0;
   private spoke = 0;
   private lately: number[] = [];
+  /** Tenths of a second heard so far, and when the stretch now kept began. */
+  private clock = 0;
+  private began = 0;
 
-  constructor(private done: (sound: Float32Array) => void, private o = { good: 16, most: 28 }) {}
+  /** [done] is also told where in the sound the stretch began and ended, in seconds. */
+  constructor(private done: (sound: Float32Array, from: number, to: number) => void, private o = { good: 16, most: 28 }) {}
 
   hear(sound: Float32Array): number {
     const all = new Float32Array(this.rest.length + sound.length);
@@ -37,6 +41,8 @@ export class Stretches {
     if (speech) this.spoke++;
     // A little quiet stays, so words do not run together.
     if (this.quiet <= 5) this.kept.push(s);
+    if (speech && this.spoke === 1) this.began = this.clock;
+    this.clock++;
     const seconds = this.kept.length / 10;
     if (seconds >= this.o.most || (seconds >= this.o.good && this.quiet >= 3) || (seconds >= 4 && this.quiet >= 20)) this.end();
     return level;
@@ -51,7 +57,7 @@ export class Stretches {
       let top = 0;
       for (const x of out) top = Math.max(top, Math.abs(x));
       if (top > 0.001 && top < 0.5) for (let i = 0; i < out.length; i++) out[i] *= Math.min(12, 0.5 / top);
-      this.done(out);
+      this.done(out, this.began / 10, this.clock / 10);
     }
     this.kept = [];
     this.spoke = 0;

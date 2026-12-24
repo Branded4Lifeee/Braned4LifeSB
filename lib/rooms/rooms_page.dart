@@ -19,6 +19,7 @@ import '../data/bible_repository.dart';
 import '../data/user_data.dart';
 import '../device/device.dart';
 import '../i18n/i18n.dart';
+import '../keep/keep.dart';
 import '../moments/stage.dart';
 import '../prayer/prayer_journal_screen.dart';
 import '../settings.dart';
@@ -261,6 +262,8 @@ class _RoomsPageState extends State<RoomsPage> {
         unawaited(_shareFile(file));
       case ('launch', final String app):
         unawaited(device?.launchApp(app));
+      case ('tagStop', _):
+        unawaited(device?.stopTag());
       case ('sabbath', final int? until):
         widget.settings.sabbath = until ?? 0;
     }
@@ -331,6 +334,16 @@ class _RoomsPageState extends State<RoomsPage> {
               settings: widget.settings,
               userData: data,
             );
+    }
+    if (keepAsks.contains(what)) {
+      return keepFound(
+        what,
+        value,
+        repository: widget.repository,
+        settings: widget.settings,
+        userData: widget.userData,
+        device: device,
+      );
     }
     switch ((what, value)) {
       case ('verses', {'book': final int book, 'chapter': final int chapter}):

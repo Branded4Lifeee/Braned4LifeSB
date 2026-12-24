@@ -48,6 +48,18 @@ class Device {
   /// Asks for a file and returns its text, or null if the reader backed out.
   Future<String?> openFile() => channel.invokeMethod<String>('open');
 
+  /// Asks for a recording and returns its address on the phone, or null if the
+  /// reader backed out.
+  Future<String?> openSound() => channel.invokeMethod<String>('openSound');
+
+  /// Writes [url] to the NFC tag held to the phone, once one is: 'done',
+  /// 'none' (a phone without NFC), 'off', 'locked', 'small', 'failed' or
+  /// 'stopped'.
+  Future<String> writeTag(String url) async =>
+      await channel.invokeMethod<String>('tag', url) ?? 'failed';
+
+  Future<void> stopTag() => channel.invokeMethod<void>('tagStop');
+
   /// Asks to show notifications. False if the phone will not.
   Future<bool> allowNotifications() async =>
       await channel.invokeMethod<bool>('allowNotifications') ?? false;

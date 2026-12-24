@@ -10,6 +10,8 @@
 // Stored as shares/<id>.json: { v: 1, kind, title, body, made, changed, owner }.
 // owner is null until accounts can claim a share.
 
+import { readWall } from '../src/rooms/wall';
+
 export interface ShareObject {
   customMetadata?: Record<string, string>;
   text(): Promise<string>;
@@ -26,7 +28,7 @@ export interface Env {
 
 // list, notes and plan bodies are the study file of web/src/lib/user/share.ts
 // (book codes), the same as the app's lib/data/study_share.dart.
-export const KINDS = ['study', 'plan', 'verse', 'pack', 'sermon', 'friend', 'list', 'notes', 'service', 'check'] as const;
+export const KINDS = ['study', 'plan', 'verse', 'pack', 'sermon', 'friend', 'list', 'notes', 'service', 'check', 'wall', 'prayer'] as const;
 export type Kind = (typeof KINDS)[number];
 export const SHARE_ID = /^[a-z0-9]{10}$/;
 /** A study of 5,000 noted verses fits; anything larger is not a share. */
@@ -106,6 +108,17 @@ export function checkedShare(raw: unknown): { kind: Kind; title: string; body: u
       clean.push({ claim: c.claim, verdict: c.verdict, why: c.why, refs: c.refs });
     }
     return { kind: 'check', title: title.trim(), body: { claims: clean } };
+  }
+  if (kind === 'prayer') {
+    // A few words behind a tap card (web/src/rooms/pages/Tap.svelte).
+    const { text } = body as Record<string, unknown>;
+    if (typeof text !== 'string' || !text.trim() || text.length > 1500) return 'Write something first.';
+    return { kind: 'prayer', title: title.trim(), body: { text: text.trim() } };
+  }
+  if (kind === 'wall') {
+    const wall = readWall(body);
+    if (!wall) return 'That share is empty.';
+    return { kind: 'wall', title: title.trim(), body: wall };
   }
   return { kind: kind as Kind, title: title.trim(), body };
 }
@@ -191,6 +204,8 @@ const WHAT: Record<Kind, string> = {
   notes: 'Notes and highlights',
   service: 'Order of service',
   check: 'A teaching checked against the Bible',
+  wall: 'A study wall',
+  prayer: 'A prayer',
 };
 
 /**

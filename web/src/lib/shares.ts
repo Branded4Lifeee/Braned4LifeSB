@@ -5,7 +5,7 @@ import { at } from './base';
 import { getValue, setValue } from './user/store';
 import { msg } from './i18n/msg';
 
-export type ShareKind = 'study' | 'plan' | 'verse' | 'pack' | 'sermon' | 'friend' | 'list' | 'notes' | 'service' | 'check';
+export type ShareKind = 'study' | 'plan' | 'verse' | 'pack' | 'sermon' | 'friend' | 'list' | 'notes' | 'service' | 'check' | 'wall' | 'prayer';
 export interface Share<B = unknown> {
   id: string;
   kind: ShareKind;

@@ -5,13 +5,10 @@ import { lang } from '../../i18n/index.svelte';
 import { at } from '../../base';
 import { getValue, setValue } from '../../user/store';
 import { siege } from '../siege.svelte';
-import { hasFiles, keepFiles, openFiles } from '../voice/files';
-import { slower, Stretches } from './stretch';
+import { dropEars, follow, hasEars, openEars, readyTap } from './hearing';
+import { Stretches } from './stretch';
 
-const CACHE = 'siege-ears-1';
-const FILES = ['ears-read-1', 'ears-write-1', 'ears-words-1'] as const;
-const BYTES = 77_931_213;
-export const EARS_MB = Math.round(BYTES / 1e6);
+export { canListen, EARS_MB } from './hearing';
 const KEY = 'siegeSermon';
 
 export interface Outline {
@@ -44,8 +41,6 @@ export const sermon = $state({
   why: '',
 });
 
-export const canListen = () => typeof Worker !== 'undefined' && typeof AudioWorkletNode !== 'undefined' && !!navigator.mediaDevices?.getUserMedia && typeof caches !== 'undefined';
-
 const keep = () => setValue(KEY, { words: sermon.words, heard: sermon.heard, at: sermon.at, outline: $state.snapshot(sermon.outline), saved: sermon.saved });
 
 export async function loadSermon() {
@@ -53,7 +48,7 @@ export async function loadSermon() {
   sermon.loaded = true;
   const was = await getValue<Pick<typeof sermon, 'words' | 'heard' | 'at' | 'outline' | 'saved'>>(KEY).catch(() => undefined);
   if (was) Object.assign(sermon, was);
-  sermon.kept = await hasFiles(CACHE, FILES).catch(() => false);
+  sermon.kept = await hasEars();
 }
 
 let worker: Worker | null = null;
@@ -64,15 +59,9 @@ async function wake() {
   if (worker) return;
   sermon.state = sermon.kept ? 'waking' : 'fetching';
   sermon.got = 0;
-  await keepFiles(CACHE, FILES, BYTES, (n) => (sermon.got = n));
-  sermon.kept = true;
-  sermon.state = 'waking';
-  const files = await openFiles(CACHE, FILES);
-  const w = new Worker(new URL('./listener.worker.ts', import.meta.url), { type: 'module' });
-  await new Promise<void>((ok, no) => {
-    w.onerror = (e) => no(new Error(e.message));
-    w.onmessage = (e) => (e.data.type === 'ready' ? ok() : no(new Error(e.data.why)));
-    w.postMessage({ type: 'load', files });
+  const w = await openEars((n) => (sermon.got = n), () => {
+    sermon.kept = true;
+    sermon.state = 'waking';
   });
   w.onmessage = (e) => {
     sermon.behind = Math.max(0, sermon.behind - 1);
@@ -92,9 +81,6 @@ async function wake() {
   worker = w;
 }
 
-// The microphone's sound, handed to the page in small pieces.
-const TAP = `registerProcessor('tap', class extends AudioWorkletProcessor { process(i) { const s = i[0][0]; if (s) this.port.postMessage(s.slice()); return true; } })`;
-
 export async function startListening() {
   if (sermon.state !== 'off') return;
   sermon.problem = '';
@@ -110,7 +96,7 @@ export async function startListening() {
   const ctx = new AudioContext();
   try {
     await wake();
-    await ctx.audioWorklet.addModule(URL.createObjectURL(new Blob([TAP], { type: 'text/javascript' })));
+    await readyTap(ctx);
   } catch (e) {
     mic.getTracks().forEach((x) => x.stop());
     void ctx.close();
@@ -124,43 +110,14 @@ export async function startListening() {
     sermon.behind++;
     worker?.postMessage({ type: 'write', sound, lang: language }, [sound.buffer]);
   });
-  const down = slower(ctx.sampleRate);
-  const source = ctx.createMediaStreamSource(mic);
-  const tap = new AudioWorkletNode(ctx, 'tap');
-  let pile: Float32Array[] = [];
-  let count = 0;
-  tap.port.onmessage = (e: MessageEvent<Float32Array>) => {
-    pile.push(e.data);
-    count += e.data.length;
-    if (count < ctx.sampleRate / 5) return;
-    const all = new Float32Array(count);
-    let i = 0;
-    for (const p of pile) {
-      all.set(p, i);
-      i += p.length;
-    }
-    pile = [];
-    count = 0;
-    sermon.heard += all.length / ctx.sampleRate;
-    sermon.level = Math.min(1, stretches.hear(down(all)) * 12);
-  };
-  source.connect(tap);
-  if (ctx.state !== 'running') await ctx.resume();
-  // The screen stays on: a phone that sleeps stops hearing.
-  let light: WakeLockSentinel | null = null;
-  const stayOn = () => void navigator.wakeLock?.request('screen').then((l) => (light = l), () => {});
-  const back = () => document.visibilityState === 'visible' && stayOn();
-  stayOn();
-  document.addEventListener('visibilitychange', back);
+  const end = await follow(ctx, mic, (sound, seconds) => {
+    sermon.heard += seconds;
+    sermon.level = Math.min(1, stretches.hear(sound) * 12);
+  });
   sermon.at ||= Date.now();
   sermon.state = 'listening';
   stop = () => {
-    document.removeEventListener('visibilitychange', back);
-    void light?.release().catch(() => {});
-    tap.port.onmessage = null;
-    source.disconnect();
-    mic.getTracks().forEach((x) => x.stop());
-    void ctx.close();
+    end();
     stretches.end();
     sermon.level = 0;
   };
@@ -214,6 +171,6 @@ export const noteSaved = (id: string) => {
 };
 
 export async function removeEars() {
-  await caches.delete(CACHE).catch(() => false);
+  await dropEars();
   sermon.kept = false;
 }

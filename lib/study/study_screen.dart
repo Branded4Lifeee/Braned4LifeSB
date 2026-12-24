@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 
+import '../keep/keep.dart';
 import '../art/art_block.dart';
 import '../art/art_places.dart';
 import '../data/bible_repository.dart';
@@ -185,6 +186,14 @@ class _StudyScreenState extends State<StudyScreen> {
                   '${repository.book(passage.book).code} '
                   '${passage.chapter}:${passage.verse}',
               onClip: () => openClip(context, repository, passage),
+              onKeep: keepVerse(
+                context,
+                repository: repository,
+                userData: userData,
+                passage: passage,
+                words: verse.english,
+                onGo: (next) => Navigator.of(context).pop(next),
+              ),
             ),
             ListenableBuilder(
               listenable: userData,

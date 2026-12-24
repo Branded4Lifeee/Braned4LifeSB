@@ -6,11 +6,14 @@
   import { ask, make, mine, drop, put, thing, send, linkTo, type Mine } from './api';
   import { startRoom } from './room.svelte';
   import Qr from './Qr.svelte';
+  import { churchTalks, type TalkBrief } from './pulpit.svelte';
+  import TalkRows from './TalkRows.svelte';
 
   let { id, open }: { id: string | null; open: (key: string) => void } = $props();
   interface Church { name: string; where: string; about: string; times: string[]; links: { title: string; to: string }[] }
   let got: { mine: boolean; data: Church; room: string | null } | null = $state(null);
   let list: Mine[] = $state([]);
+  let talks: TalkBrief[] = $state([]);
   let editing = $state(false);
   let form = $state({ name: '', where: '', about: '', times: '', links: [{ title: '', to: '' }] });
   let problem = $state('');
@@ -21,6 +24,8 @@
     editing = false;
     got = null;
     problem = '';
+    talks = [];
+    if (id) churchTalks(id).then((all) => (talks = all), () => {});
     if (id) thing<NonNullable<typeof got>>(id).then((g) => (got = g), say);
     else mine().then((m) => (list = m.filter((x) => x.kind === 'church')), say);
   });
@@ -77,6 +82,7 @@
   </header>
   {#if got.data.about}<p class="intro">{got.data.about}</p>{/if}
   {#each got.data.links as l (l.to)}<a class="row" href={l.to} rel="noopener">{#if l.to.startsWith('https:')}<strong>{l.title}</strong><span>{new URL(l.to).hostname}</span>{:else}<strong>{l.title}</strong>{/if}</a>{/each}
+  {#if talks.length}<h2>{t('Sermons')}</h2><TalkRows {talks} {open} />{:else if got.mine}<button class="row" onclick={() => open('sermon')}><strong>{t('Put a sermon here')}</strong><span>{t('Record it, and it becomes a page to share')}</span></button>{/if}
   <div class="line foot">
     <button class="ghost small" onclick={async () => (copied = await send(linkTo(`church-${id}`), got!.data.name).catch(() => false))}>{copied ? t('Copied') : t('Send the link')}</button>
     {#if got.mine}<button class="ghost small" onclick={edit}>{t('Change it')}</button><button class="link" onclick={() => confirm(t('Remove this page?')) && void drop(id!).then(() => open('church'))}>{t('Remove')}</button>{/if}

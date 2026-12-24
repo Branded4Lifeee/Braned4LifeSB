@@ -84,6 +84,8 @@
       "/StudyBible/studies*",
       "/StudyBible/shared/*",
       "/s/*",
+      "/t/*",
+      "/StudyBible/make*",
       "/live",
       "/.well-known/assetlinks.json",
       "/StudyBible/sitemap.xml",

@@ -12,11 +12,13 @@
   import Claims from '../rooms/parts/Claims.svelte';
   import { partsOf, type Checked } from '../rooms/parts/claims';
   import { chapter as loadChapter } from './data';
+  import { give } from './daily';
+  import type { Wall } from '../rooms/wall';
   import SharedSermon from './SharedSermon.svelte';
   import SharedService from './SharedService.svelte';
   import type { Place } from './settings.svelte';
 
-  let { id, books, openStudy, go, openSermon }: { id: string; books: Book[]; openStudy: (id: string) => void; go: (p: Place) => void; openSermon: (id: string) => void } = $props();
+  let { id, books, openStudy, go, openSermon, country, visit }: { country: string | null; visit: (view: string) => void; id: string; books: Book[]; openStudy: (id: string) => void; go: (p: Place) => void; openSermon: (id: string) => void } = $props();
   let following = $state(false);
   let busy = $state(false);
   const preview = $derived.by(() => {
@@ -53,6 +55,13 @@
     if (p && b) go({ book: b.id, chapter: p.chapter, verse: p.from });
   }
   let share: Share | null = $state(null);
+  // A wall and a prayer open in the rooms they were made in.
+  const inRoom = $derived((share as Share | null)?.kind === 'wall' ? 'wall' : (share as Share | null)?.kind === 'prayer' ? 'tap' : null);
+  function hand() {
+    if (share?.kind === 'wall') give({ wall: { title: share.title, wall: share.body as Wall } });
+    else if (share) give({ prayer: { title: share.title, text: (share.body as { text: string }).text } });
+    return import('./Rooms.svelte');
+  }
   let problem = $state('');
 
   $effect(() => {
@@ -79,6 +88,9 @@
   });
 </script>
 
+{#if inRoom}
+  {#await hand() then { default: Rooms }}<Rooms page={inRoom} {books} {country} {go} back={() => visit(`make/${inRoom}`)} {visit} sabbath={() => {}} />{/await}
+{:else}
 <div class="pg">
   {#if problem}
     <h1>{t('Shared with you')}</h1>
@@ -109,6 +121,7 @@
     <p class="quiet">{t('Opening…')}</p>
   {/if}
 </div>
+{/if}
 
 <style>
   .intro { font-style: italic; color: var(--muted); }

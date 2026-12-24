@@ -28,7 +28,7 @@ export const ROWS: Record<string, Row> = {
   pray: { title: msg('Pray'), pages: ['prayer', 'prayerbook', 'journal', 'listen/pray', 'life/letters', 'life/answered', 'life/walkpray', 'life/fast', 'now/thanks'] },
   moment: { title: msg('For this moment'), pages: ['guide', 'now/sos', 'now/breathe', 'now/burn', 'now/talk', 'now/rest', 'listen/battle', 'life/grief', 'life/freedom', 'life/swap', 'life/sabbath'] },
   siege: { title: msg('Ask Siege'), pages: ['siege', 'page/witness', 'page/detective', 'listen/minute', 'daily/teach'] },
-  ideas: { title: msg('What it means'), pages: ['guides', 'topics', 'articles', 'connect', 'connections', 'page/thread', 'page/claims', 'page/josephus', 'daily/around', 'daily/check', 'world/prophecy', 'discover/lost', 'discover/cost'] },
+  ideas: { title: msg('What it means'), pages: ['guides', 'topics', 'articles', 'connect', 'connections', 'page/thread', 'page/claims', 'page/josephus', 'daily/around', 'daily/check', 'make/wall', 'world/prophecy', 'discover/lost', 'discover/cost'] },
   words: { title: msg('The first words'), pages: ['dictionary', 'learn', 'aramaic', 'variants', 'quotes', 'discover/word', 'discover/names', 'discover/acrostics', 'page/untranslatable', 'page/puns', 'page/families', 'page/travel'] },
   plans: { title: msg('Learn and keep'), pages: ['plans', 'paths', 'packs', 'memory', 'daily/house', 'life/first', 'life/money', 'life/hand'] },
   bible: { title: msg('The Bible'), pages: ['read', 'library', 'shelf', 'search', 'kinds', 'glance', 'compare', 'retold', 'page/gospels', 'page/chats', 'page/letters', 'page/canon'] },
@@ -38,7 +38,7 @@ export const ROWS: Record<string, Row> = {
   lost: { title: msg('Lost books'), pages: ['world/vault', 'world/descent'] },
   family: { title: msg('Family'), pages: ['stories', 'games', 'home/altar', 'home/tonight', 'home/voice', 'home/draw', 'home/school', 'home/youth', 'home/doors', 'life/marriage', 'discover/coloring'] },
   together: { title: msg('Together'), pages: ['together', 'messages', 'live', 'gallery'] },
-  church: { title: msg('Church and sharing'), pages: ['church', 'sermons', 'home/street', 'home/kit', 'home/card', 'discover/stickers'] },
+  church: { title: msg('Church and sharing'), pages: ['church', 'sermons', 'home/street', 'home/kit', 'make/print', 'make/tap', 'home/card', 'discover/stickers'] },
   you: { title: msg('Yours'), pages: ['mine', 'studies', 'notebook', 'recap', 'page/look', 'settings', 'discover/iphone', 'about', 'privacy', 'terms'] },
 };
 
@@ -194,6 +194,9 @@ export const PICTURE: Record<string, string> = {
   'terms': 'd26',
   'sight/scenes': 'p436176',
   'sight/psalms': 't05252',
+  'make/wall': 'p435776',
+  'make/print': 'p459055',
+  'make/tap': 'p441229',
 };
 
 /** Books as posters, by their English names. The books not here are under "All books". */

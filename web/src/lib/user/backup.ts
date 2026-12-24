@@ -3,6 +3,7 @@
 // lib/data/user_data.dart), so a reader can move between the two.
 // Reading is strict: everything is checked before anything is saved.
 
+import type { KeptWall } from '../../rooms/wall';
 import { msg } from '../i18n/msg';
 
 export interface Mark {
@@ -90,6 +91,8 @@ export interface Kept {
   listed: string[];
   groups: [string, string][];
   names: [string, string][];
+  /** Study walls (rooms/wall.ts); undefined from a version without them. */
+  walls?: KeptWall[];
 }
 export interface KeptService {
   id: string;
@@ -126,7 +129,8 @@ export function readKept(v: unknown): Kept | undefined {
       at,
     });
   }
-  return { services, days: strings(k.days), links: pairs(k.links), listed: strings(k.listed), groups: pairs(k.groups), names: pairs(k.names) };
+  const walls = Array.isArray(k.walls) ? k.walls.filter((w): w is KeptWall => !!w && typeof w === 'object' && typeof w.id === 'string' && typeof w.title === 'string' && typeof w.data === 'string' && typeof w.at === 'number') : undefined;
+  return { services, days: strings(k.days), links: pairs(k.links), listed: strings(k.listed), groups: pairs(k.groups), names: pairs(k.names), ...(walls ? { walls } : {}) };
 }
 
 const byFirst = (a: [string, string], b: [string, string]) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0);
@@ -143,6 +147,7 @@ export function writeKept(k: Kept): Kept {
     listed: [...new Set(k.listed)].sort(alpha),
     groups: [...k.groups].sort(byFirst),
     names: [...k.names].sort(byFirst),
+    ...(k.walls ? { walls: [...k.walls].sort((a, b) => alpha(a.id, b.id)).map((w) => ({ id: w.id, title: w.title, data: w.data, at: w.at })) } : {}),
   };
 }
 

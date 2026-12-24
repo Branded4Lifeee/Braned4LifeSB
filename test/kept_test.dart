@@ -8,7 +8,7 @@ import 'package:shared_preferences/shared_preferences.dart';
 
 /// What the website writes for the same kept section (web tests: kept.test.ts).
 const website =
-    '{"services":[{"id":"s0","title":"Old","date":"","items":[],"share":"abcdefghij","at":2},{"id":"s1","title":"Advent","date":"2026-12-20","items":[{"id":"a","kind":"song","title":"O Come","text":"x"}],"at":5}],"days":["2026-12-01","2026-12-16"],"links":[["aa","k1"],["zz","k2"]],"listed":["a","b"],"groups":[["own.1","g1"]],"names":[["g1","Ann"]]}';
+    '{"services":[{"id":"s0","title":"Old","date":"","items":[],"share":"abcdefghij","at":2},{"id":"s1","title":"Advent","date":"2026-12-20","items":[{"id":"a","kind":"song","title":"O Come","text":"x"}],"at":5}],"days":["2026-12-01","2026-12-16"],"links":[["aa","k1"],["zz","k2"]],"listed":["a","b"],"groups":[["own.1","g1"]],"names":[["g1","Ann"]],"walls":[{"id":"w1","title":"Blood","data":"{}","at":3}]}';
 
 Kept sample() => const Kept(
   services: [
@@ -36,6 +36,9 @@ Kept sample() => const Kept(
   listed: ['b', 'a'],
   groups: [('own.1', 'g1')],
   names: [('g1', 'Ann')],
+  walls: [
+    {'id': 'w1', 'title': 'Blood', 'data': '{}', 'at': 3},
+  ],
 );
 
 BackupData withKept(Kept k) => BackupData(studies: const [], kept: k);
@@ -111,6 +114,28 @@ void main() {
     expect(k.groups, [('own.1', 'g1'), ('own.2', 'g2')]);
     expect(k.names, [('g1', 'Annie')]);
     expect([for (final s in k.services) s['title']], ['Advent I', 'Christmas']);
+  });
+
+  test('walls are joined, and an older version deletes none', () {
+    Map<String, Object?> wall(String id, String title, int at) => {
+      'id': id,
+      'title': title,
+      'data': '{}',
+      'at': at,
+    };
+    final base = withKept(Kept(walls: [wall('a', 'One', 1), wall('b', 'Two', 1)]));
+    final local = withKept(Kept(walls: [wall('a', 'One!', 5)]));
+    final remote = withKept(
+      Kept(walls: [...base.kept!.walls!, wall('c', 'Three', 2)]),
+    );
+    expect(
+      {for (final w in mergeSync(base, local, remote).data.kept!.walls!) w['title']},
+      {'One!', 'Three'},
+    );
+    expect(
+      mergeSync(base, base, withKept(const Kept())).data.kept!.walls,
+      hasLength(2),
+    );
   });
 
   test('is read from the phone and put back', () async {

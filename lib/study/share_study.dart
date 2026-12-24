@@ -398,6 +398,29 @@ Future<Passage?> openSharedLink(
       );
     }
   }
+  // A study wall or a prayer, in the room it was made in.
+  final RoomGiven? given = switch ((share.kind, share.body)) {
+    ('wall', final Map<String, Object?> wall) => RoomGiven(
+      wall: {'title': share.title, 'wall': wall},
+    ),
+    ('prayer', {'text': final String text}) => RoomGiven(
+      prayer: {'title': share.title, 'text': text},
+    ),
+    _ => null,
+  };
+  if (given != null) {
+    return Navigator.of(context).push<Passage>(
+      MaterialPageRoute(
+        builder: (_) => RoomsPage(
+          given.wall == null ? 'tap' : 'wall',
+          repository: repository,
+          settings: settings,
+          userData: userData,
+          given: given,
+        ),
+      ),
+    );
+  }
   return Navigator.of(context).push<Passage>(
     MaterialPageRoute(
       builder: (_) => SharedLinkScreen(

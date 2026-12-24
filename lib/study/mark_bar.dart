@@ -36,6 +36,7 @@ class MarkBar extends StatefulWidget {
     this.language,
     this.onClip,
     this.onXray,
+    this.onKeep,
     this.ref,
   });
 
@@ -44,6 +45,10 @@ class MarkBar extends StatefulWidget {
 
   /// Opens the layers under the verse.
   final VoidCallback? onXray;
+
+  /// Puts the verse on the study wall ('wall') or a tap card ('tap'), or
+  /// opens the voices on it ('voices').
+  final ValueChanged<String>? onKeep;
 
   final UserData userData;
   final Passage passage;
@@ -231,6 +236,23 @@ class _MarkBarState extends State<MarkBar> {
                   icon: const Icon(Icons.layers_outlined),
                   onPressed: onXray,
                 ),
+              if (widget.onKeep case final keep?) ...[
+                IconButton(
+                  tooltip: t('Pin to wall'),
+                  icon: const Icon(Icons.push_pin_outlined),
+                  onPressed: () => keep('wall'),
+                ),
+                IconButton(
+                  tooltip: t('Voices'),
+                  icon: const Icon(Icons.record_voice_over_outlined),
+                  onPressed: () => keep('voices'),
+                ),
+                IconButton(
+                  tooltip: t('Tap card'),
+                  icon: const Icon(Icons.nfc),
+                  onPressed: () => keep('tap'),
+                ),
+              ],
               if (SiegeHooks.bible case final bible?)
                 AskSiegeButton(
                   from: (
