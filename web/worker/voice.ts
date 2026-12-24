@@ -16,7 +16,7 @@ const RECORDED: Record<string, string> = {
   '2PE': '2Pe', '1JN': '1Jn', '2JN': '2Jn', '3JN': '3Jn', JUD: 'Jud', REV: 'Rev',
 };
 const PEOPLE = new Set(['hays', 'souer', 'gilbert']);
-const COMPUTERS = new Set(['af_heart', 'af_bella', 'bf_emma', 'am_michael', 'af_nicole']);
+const COMPUTERS = new Set(['af_heart', 'af_bella', 'bf_emma', 'am_michael', 'af_nicole', 'cast']);
 
 type Index = { v: number; books: Record<string, { asset: string; chapters: Record<string, [number, number, number, string]> }> };
 

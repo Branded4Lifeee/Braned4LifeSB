@@ -24,6 +24,7 @@ export const VOICES: Voice[] = [
   { id: 'hays', name: 'Barry Hays', kind: 'person', about: msg("A person's recording of the 66 books.") },
   { id: 'souer', name: 'Bob Souer', kind: 'person', about: msg("A person's recording of the 66 books.") },
   { id: 'gilbert', name: 'Jordan Gilbert', kind: 'person', about: msg("A person's recording of the 66 books.") },
+  { id: 'cast', name: msg('Full cast'), kind: 'computer', about: msg('Computer voices, a different one for each person. Mark for now; Barry Hays reads the other books.') },
   { id: 'af_heart', name: 'Hannah', kind: 'computer', about: msg('A computer voice, American. Reads every book.') },
   { id: 'af_bella', name: 'Bella', kind: 'computer', about: msg('A computer voice, American. Reads every book.') },
   { id: 'bf_emma', name: 'Emma', kind: 'computer', about: msg('A computer voice, British. Reads every book.') },
@@ -32,13 +33,17 @@ export const VOICES: Voice[] = [
 const WHISPER: Voice = { id: 'af_nicole', name: msg('A whisper'), kind: 'computer', about: '' };
 const MICHAEL: Voice = { id: 'am_michael', name: 'Michael', kind: 'computer', about: msg('A computer voice, American.') };
 
+/** The books the cast reads (castBooks in the app). */
+const CAST = new Set(['MRK']);
+
 export const voiceById = (id: string) => VOICES.find((v) => v.id === id) ?? VOICES[0];
 
 // The 66 books people recorded (recordedBooks in the app).
 const RECORDED = new Set('GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SNG ISA JER LAM EZK DAN HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC MAL MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV'.split(' '));
 
-/** Who actually reads a book: a person's recording covers the 66 books; Michael stands in elsewhere. */
+/** Who actually reads a book: where the cast has none, Barry Hays; a person's recording covers the 66 books; Michael stands in elsewhere. */
 export function readerFor(voice: Voice, book: Book): Voice {
+  if (voice.id === 'cast' && !CAST.has(book.code)) voice = voiceById('hays');
   return voice.kind === 'person' && !RECORDED.has(book.code) ? MICHAEL : voice;
 }
 

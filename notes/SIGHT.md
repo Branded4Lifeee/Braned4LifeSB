@@ -4,7 +4,7 @@ Owner 2026-12-23: "Start phase 13". Samples came first. On the first voices: "Th
 
 | Part | What | State |
 |---|---|---|
-| F2 | The Gospel of Mark read by a cast, then Ruth, Jonah and John | tool written, recording |
+| F2 | The Gospel of Mark read by a cast, then Ruth, Jonah and John | Mark (78 minutes) on the website and ready in the app; choose the voice "Full cast". Ruth, Jonah and John are still to be recorded |
 | F8 | Listen in 3D: ten scenes for headphones | on the website |
 | K6 | Word films: ten passages as moving words | on the website |
 | K4 | Walk the painting: 66 paintings | on the website, with its voice |
@@ -17,6 +17,8 @@ Owner 2026-12-23: "Start phase 13". Samples came first. On the first voices: "Th
 - `tool/voices/cast/`: a short recording for each voice, what is said in it (said.json), and who has which voice in each book (MRK.json). `deep` was designed from a description; `a1` to `a4` are from the Arabic Speech Corpus by Nawar Halabi (CC BY 4.0, name it in the credits); `m` and `f` are from the Swahili recordings of Google's WAXAL corpus (CC BY-SA 4.0, name it too; the short clips here stay under that licence). All are computer voices made by Qwen3-TTS (Apache 2.0) and the pages say so.
 - `tool/voices/cast.py` speaks a chapter. It listens to each line with the matcher and makes a poor one again. Who speaks comes from assets/page.db.gz; a wrong speaker is corrected in `BY_HAND` of tool/page/build_page.py.
 - Workflow "Cast": `book` records a book, one job to a dozen verses, and publishes it as the voice `cast` in the release `audio-cast`. With `chapters` filled in it publishes nothing and leaves the sound as artifacts, unless `earlier` gives the numbers of the runs that hold the rest; a piece is asked for as `4:1/3`. `lines` records tool/sight/lines.json.
+
+- More books: write `cast/<BOOK>.json`, run the workflow, then add the book's code to `CAST` in web/src/lib/listen.svelte.ts and `castBooks` in lib/voice/voices.dart, and to the words about the voice in both. Machines at GitHub are often taken away after half an hour or so: look at the run, and ask for the missing pieces again with `chapters` and `earlier`.
 
 ## Pages
 
