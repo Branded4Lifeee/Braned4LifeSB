@@ -19,6 +19,7 @@ import 'i18n/i18n.dart';
 import 'dart:math';
 
 import 'package:flutter/material.dart';
+import 'package:path_provider/path_provider.dart';
 import 'package:flutter/services.dart';
 
 import 'data/bible_repository.dart';
@@ -38,6 +39,8 @@ import 'moments/sos.dart' show SosVerse;
 import 'moments/stage.dart' show MomentHooks;
 import 'offline/downloads.dart';
 import 'offline/extras.dart';
+import 'offline/give_screen.dart';
+import 'offline/hand_over.dart';
 import 'offline/offline_screen.dart';
 import 'radio/directory.dart';
 import 'room/books.dart';
@@ -1058,6 +1061,7 @@ class _ShellState extends State<Shell>
     onGo: _read,
     onListen: _listenList,
     downloads: _downloads,
+    passOn: _passOn,
     homeWidgets: widget.homeWidgets,
     // The tour walks through the classic look.
     onTour: roomOf(widget.settings) == null ? () => _enterStep(0) : null,
@@ -1073,6 +1077,14 @@ class _ShellState extends State<Shell>
       : (_) => OfflineScreen(
           repository: widget.repository,
           downloads: downloads,
+        );
+
+  /// Null where the app has nowhere of its own to keep what it is given.
+  WidgetBuilder? get _passOn => widget.repository.extras == null
+      ? null
+      : (_) => GiveScreen(
+          handOver: HandOver(folder: getApplicationSupportDirectory),
+          onTaken: downloads.scan,
         );
 
   /// Today, as its tab or, in the screening room, as a page that [page] closes.

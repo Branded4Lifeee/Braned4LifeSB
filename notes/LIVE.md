@@ -38,3 +38,10 @@ Asked for by the owner on 2026-12-22 ("Start phase 6"). 23 features, on the webs
 
 - Try the app part on a phone: notifications, a room, signing in from a live page.
 - Voice notes in the app come with the Messages overhaul.
+
+## The sermon in my language (K18, phase 15)
+
+- The leader's device hears the preacher (`preaching.svelte.ts`, Moonshine, `siege/sermon/quick.ts`) and sends the English words to the room. The sound never leaves it.
+- Each listener's phone translates by itself (`tongue.svelte.ts`, Bergamot) after fetching its language once. Verses the preacher names or quotes are found by `spokenrefs.ts` and shown from a real Bible in that language, never translated.
+- The app gets this through the website's page, like the rest of the live rooms.
+

@@ -1,0 +1,68 @@
+# Branded 4 Life Inside, the edition for prisons and recovery houses
+# (notes/INSIDE.md). Never published by itself: "Run workflow" makes the APK
+# and the printed paths, and keeps them with the run.
+name: Inside
+
+on:
+  workflow_dispatch:
+    inputs:
+      voice:
+        description: How much of the Bible the voice reads (some is the New Testament, Psalms and Proverbs)
+        type: choice
+        options: [some, whole, none]
+        default: some
+  push:
+    branches: [main]
+    paths: [inside/**, .github/workflows/inside.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  android:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: inside
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-java@v6
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: gradle
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.1'
+          cache: true
+      - run: python3 tool/gather.py --voice "${{ inputs.voice || 'none' }}"
+      - run: flutter pub get
+      - run: flutter analyze --no-fatal-infos
+      - run: flutter test
+      - run: flutter build apk --release --target-platform android-arm,android-arm64
+      # The promise of this edition, kept by the finished file and not only by
+      # its source: it may ask Android for nothing.
+      - name: No permission of any kind
+        run: |
+          apk=build/app/outputs/flutter-apk/app-release.apk
+          tool=$(ls "$ANDROID_HOME"/build-tools/*/aapt2 | sort -V | tail -1)
+          asked=$("$tool" dump permissions "$apk" | grep '^uses-permission' \
+            | grep -v 'net.branded4life.inside.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION' || true)
+          [ -z "$asked" ] || { echo "::error::The APK asks for: $asked"; exit 1; }
+          mkdir out && cp "$apk" out/branded-4-life-inside.apk
+      - name: Sign with the permanent key
+        env:
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+        run: |
+          [ -n "$KEYSTORE" ] || { echo "::warning::No signing key set"; exit 0; }
+          echo "$KEYSTORE" | base64 --decode > "$RUNNER_TEMP/release.keystore"
+          signer=$(ls "$ANDROID_HOME"/build-tools/*/apksigner | sort -V | tail -1)
+          "$signer" sign --ks "$RUNNER_TEMP/release.keystore" --ks-key-alias b4l \
+            --ks-pass env:KEYSTORE_PASSWORD out/branded-4-life-inside.apk
+          rm "$RUNNER_TEMP/release.keystore"
+      - uses: actions/upload-artifact@v7
+        with:
+          name: branded-4-life-inside
+          path: inside/out/*.apk

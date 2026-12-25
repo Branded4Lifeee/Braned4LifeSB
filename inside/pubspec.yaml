@@ -1,0 +1,41 @@
+name: inside
+description: The Branded 4 Life Bible for prisons and recovery houses, with no internet at all.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+# Few on purpose, and nothing that can reach a network
+# (notes/INSIDE.md). The build stops if the APK asks for any permission.
+dependencies:
+  flutter:
+    sdk: flutter
+  path_provider: ^2.1.6
+  pointycastle: ^4.0.0
+  sqlite3: ^3.9.2
+
+dev_dependencies:
+  flutter_lints: ^6.0.0
+  flutter_test:
+    sdk: flutter
+
+# assets/ is put together by tool/gather.py and is not in git.
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/inside.db.gz
+    - assets/art/
+    - assets/voice/
+    - paths/
+  fonts:
+    - family: Spectral
+      fonts:
+        - asset: assets/fonts/Spectral-Regular.ttf
+        - asset: assets/fonts/Spectral-SemiBold.ttf
+          weight: 600
+    - family: Atkinson
+      fonts:
+        - asset: assets/fonts/AtkinsonHyperlegible-Regular.ttf
+        - asset: assets/fonts/AtkinsonHyperlegible-Bold.ttf
+          weight: 700

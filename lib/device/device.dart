@@ -27,6 +27,15 @@ class Device {
   Future<void> shareFile(String name, String type) =>
       channel.invokeMethod<void>('shareFile', {'name': name, 'type': type});
 
+  /// Leaves the app's own installer in the share folder as branded-4-life.apk
+  /// and answers the kinds of phone it runs on, such as arm64-v8a.
+  Future<List<String>> copyApp() async =>
+      await channel.invokeListMethod<String>('copyApp') ?? const [];
+
+  /// Asks for a pack another phone gave and copies it into the share folder.
+  /// Answers its path, or null if the reader backed out.
+  Future<String?> openPack() => channel.invokeMethod<String>('openPack');
+
   /// Films what [plan] says into the share folder. See lib/sound/clip.dart.
   Future<void> makeClip(Map<String, Object?> plan) =>
       channel.invokeMethod<void>('clip', plan);

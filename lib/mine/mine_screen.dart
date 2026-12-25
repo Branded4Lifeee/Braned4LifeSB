@@ -45,6 +45,7 @@ class MineScreen extends StatelessWidget {
     required this.onGo,
     this.onListen,
     this.downloads,
+    this.passOn,
     this.homeWidgets,
     this.onTour,
     this.updates,
@@ -62,6 +63,10 @@ class MineScreen extends StatelessWidget {
 
   /// The offline downloads page; null where nothing can be downloaded.
   final WidgetBuilder? downloads;
+
+  /// Giving the app and its downloads to another phone; null where the phone
+  /// can't.
+  final WidgetBuilder? passOn;
 
   /// Null where there are no home screen widgets.
   final HomeWidgets? homeWidgets;
@@ -317,6 +322,13 @@ class MineScreen extends StatelessWidget {
                 under: t('Pictures and voices, kept on your phone'),
                 onTap: () => _open(context, page),
               ),
+            ),
+          if (passOn case final page?)
+            GalleryRow(
+              leading: const Icon(Icons.phonelink_ring_outlined),
+              title: t('Give this app to someone'),
+              under: t('Phone to phone, with no internet'),
+              onTap: () => _open(context, page),
             ),
           KeyedSubtree(
             key: const ValueKey('extras'),

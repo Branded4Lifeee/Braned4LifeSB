@@ -53,6 +53,13 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
                 call.argument<String>("type"),
                 result,
             )
+            "copyApp" -> copyApp(result)
+            "openPack" -> {
+                val open = Intent(Intent.ACTION_OPEN_DOCUMENT)
+                    .addCategory(Intent.CATEGORY_OPENABLE)
+                    .setType("*/*")
+                ask(open, PACK, result)
+            }
             "clip" -> makeClip(call.arguments(), result)
             "watch" -> watch(call.argument<String>("name"), result)
             "save" -> {
@@ -228,6 +235,42 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
         }
     }
 
+    // The app's own installer, left in the share folder to be given to someone.
+    // Answers the kinds of phone it runs on.
+    private fun copyApp(result: MethodChannel.Result) {
+        thread {
+            val made = runCatching {
+                val from = java.io.File(activity.applicationInfo.sourceDir)
+                val folder = ShareProvider.folder(activity).apply { mkdirs() }
+                val to = java.io.File(folder, "branded-4-life.apk")
+                if (to.length() != from.length() || to.lastModified() < from.lastModified()) {
+                    val part = java.io.File(folder, "branded-4-life.part")
+                    from.copyTo(part, true)
+                    part.renameTo(to)
+                }
+                java.util.zip.ZipFile(from).use { zip ->
+                    zip.entries().asSequence().map { it.name }
+                        .filter { it.startsWith("lib/") }
+                        .map { it.split('/')[1] }.distinct().toList()
+                }
+            }
+            activity.runOnUiThread {
+                made.onSuccess { result.success(it) }
+                    .onFailure { result.error("file", it.message, null) }
+            }
+        }
+    }
+
+    // A pack given by another phone, copied to where the app can read all of it.
+    private fun takeIn(uri: Uri): String {
+        val folder = ShareProvider.folder(activity).apply { mkdirs() }
+        val to = java.io.File(folder, "given.b4lpack")
+        val stream = activity.contentResolver.openInputStream(uri)
+            ?: throw IOException("Could not open the file")
+        stream.use { from -> to.outputStream().use { from.copyTo(it, 256 * 1024) } }
+        return to.path
+    }
+
     // A study file or a PDF left in the same folder as the verse pictures.
     private fun shareFile(name: String?, type: String?, result: MethodChannel.Result) {
         if (name == null || type == null ||
@@ -267,7 +310,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
     /** Returns false if the result is someone else's. */
     fun onActivityResult(code: Int, resultCode: Int, data: Intent?): Boolean {
         if (lock.onActivityResult(code, resultCode)) return true
-        if (code != SAVE && code != OPEN && code != PHOTO && code != SOUND) return false
+        if (code != SAVE && code != OPEN && code != PHOTO && code != SOUND && code != PACK) return false
         val result = waiting ?: return true
         val text = toWrite
         waiting = null
@@ -287,6 +330,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
                 val answer: Any = when (code) {
                     SAVE -> write(uri, text ?: "")
                     PHOTO -> bytesOf(uri)
+                    PACK -> takeIn(uri)
                     else -> read(uri)
                 }
                 activity.runOnUiThread { result.success(answer) }
@@ -414,6 +458,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
         const val NOTIFY = 4103
         const val CALL = 4104
         const val SOUND = 4106
+        const val PACK = 4107
         const val LARGEST = 5 * 1024 * 1024
     }
 }

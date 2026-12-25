@@ -109,6 +109,9 @@ class VoiceStore extends ChangeNotifier {
   static Uri releaseAddress(Voice voice, String file) =>
       Uri.parse('$releasesAddress/download/audio-${voice.id}/$file');
 
+  /// Chapters came onto the phone some other way than through here.
+  void scan() => notifyListeners();
+
   Future<Directory> _of(Voice voice) async =>
       Directory('${(await folder()).path}/voices/${voice.id}');
 

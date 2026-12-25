@@ -1,5 +1,6 @@
 analyzer:
   exclude:
+    - inside/**
     - build/**
     - web/**
     - android/**

@@ -37,6 +37,8 @@ class ShareProvider : ContentProvider() {
             "pdf" -> "application/pdf"
             "json" -> "application/json"
             "mp4" -> "video/mp4"
+            "apk" -> "application/vnd.android.package-archive"
+            "b4lpack" -> "application/octet-stream"
             else -> "image/png"
         }
 

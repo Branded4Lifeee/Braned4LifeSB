@@ -32,6 +32,13 @@ class Downloads extends ChangeNotifier {
   final VoiceStore? voices;
   final Extras? extras;
 
+  /// Looks again at what is on the phone, after a pack from another one.
+  Future<void> scan() async {
+    voices?.scan();
+    await pictures?.scan();
+    await extras?.scan();
+  }
+
   final _jobs = <String, Download>{};
   Future<void> _last = Future.value();
 

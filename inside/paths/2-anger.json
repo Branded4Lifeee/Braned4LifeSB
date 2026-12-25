@@ -1,0 +1,136 @@
+{
+ "id": "anger",
+ "title": "When anger comes",
+ "about": "Twenty-one days with the thing that got away from you.",
+ "each": "Day",
+ "art": 31,
+ "first": "If you think you might hurt someone or yourself right now, go to staff, or call out to someone near you. Do that first. This will wait.",
+ "steps": [
+  {
+   "t": "Tell the truth about it",
+   "ref": "PSA 4:4",
+   "x": "The psalm does not say you are never angry. It says do not let it make you sin. Those are two different things.",
+   "do": "What are you angry about? Say all of it to God. Nobody grades this."
+  },
+  {
+   "t": "Slow",
+   "ref": "JAS 1:19",
+   "x": "Quick to listen, slow to speak, slow to anger. It is an order, and it starts with your ears.",
+   "do": "Today, let one person finish talking before you answer."
+  },
+  {
+   "t": "Where it lives",
+   "ref": "PRO 14:29",
+   "x": "Anger is in the body before it is in the mouth. Jaw, fists, chest, heat behind the eyes.",
+   "do": "Where do you feel it first? Name the place. That is your warning light."
+  },
+  {
+   "t": "Ninety seconds",
+   "ref": "PRO 15:18",
+   "x": "The first rush of anger is short. What keeps it burning is what we tell ourselves next.",
+   "do": "Next time: breathe in for four, out for six, ten times, before one word."
+  },
+  {
+   "t": "Leave the room",
+   "ref": "PRO 22:3",
+   "x": "See it coming, and take cover. Walking away is not losing. Sometimes it is the strongest thing a person does all day.",
+   "do": "Choose now where you will go or face when it starts. If you cannot leave, turn, breathe and count."
+  },
+  {
+   "t": "What is under it",
+   "ref": "1KI 19:4",
+   "x": "Elijah was furious, and then he lay down and said he had had enough. Under a lot of anger is fear, shame, hurt, or no sleep.",
+   "do": "Finish this sentence three times: “I was angry, but really I was…”"
+  },
+  {
+   "t": "One week",
+   "ref": "LAM 3:23",
+   "x": "New every morning. That includes the morning after you lost it.",
+   "do": "What was one time this week you could have gone off and did not?"
+  },
+  {
+   "t": "Who taught you",
+   "ref": "EPH 6:4",
+   "x": "Some of us learned anger in the house we grew up in. It explains it. It does not have to be handed on.",
+   "do": "Whose anger do you sound like? What would you have needed from them?"
+  },
+  {
+   "t": "A soft answer",
+   "ref": "PRO 15:1",
+   "x": "Soft is not weak. It takes more control to lower your voice than to raise it.",
+   "do": "Say one hard thing quietly today."
+  },
+  {
+   "t": "Respect",
+   "ref": "1PE 2:23",
+   "x": "They spat on Him and He did not answer back. Nobody has ever called Him weak for it.",
+   "do": "Who gets to decide what you are worth? Write down the answer you want to be true."
+  },
+  {
+   "t": "The part that is right",
+   "ref": "MRK 3:5",
+   "x": "Jesus was angry when people cared more about rules than about a man with a ruined hand. Some things should make you angry.",
+   "do": "Is yours for somebody, or only against somebody?"
+  },
+  {
+   "t": "Say it to God first",
+   "ref": "PSA 13:1",
+   "x": "The psalms shout, accuse and ask why. God kept every one of them in His book.",
+   "do": "Pray out loud or on paper, exactly how you feel. Do not clean it up."
+  },
+  {
+   "t": "The story you tell",
+   "ref": "1CO 13:7",
+   "x": "“He did that on purpose.” Maybe. Maybe he got bad news this morning.",
+   "do": "Think of the last person who set you off. Write two other reasons they might have done it."
+  },
+  {
+   "t": "Two weeks",
+   "ref": "PRO 16:32",
+   "x": "Better than taking a city: ruling your own spirit. That is a fight worth winning.",
+   "do": "What works for you so far? Write it where you will see it."
+  },
+  {
+   "t": "The sun going down",
+   "ref": "EPH 4:26",
+   "x": "Anger kept overnight gets heavier. By morning it has furniture.",
+   "do": "Before you sleep, put one thing down. Say: “God, this one is Yours tonight.”"
+  },
+  {
+   "t": "Revenge",
+   "ref": "ROM 12:19",
+   "x": "“Vengeance is Mine.” He is not saying it does not matter. He is saying it is in better hands than yours.",
+   "do": "What would it cost you to pay them back? What would it cost the people who love you?"
+  },
+  {
+   "t": "What forgiving is not",
+   "ref": "GEN 50:20",
+   "x": "Joseph did not say it was fine. He said, “You intended evil.” Then he let it go. Forgiving is not pretending, and it is not trusting someone who is still dangerous.",
+   "do": "Who comes to mind? You only have to write the name today."
+  },
+  {
+   "t": "Forgiven much",
+   "ref": "MAT 18:33",
+   "x": "We were let off a debt we could never pay. It is hard to hold somebody by the throat while remembering that.",
+   "do": "Thank God for one particular thing He has let go of."
+  },
+  {
+   "t": "When you blow it",
+   "ref": "PRO 28:13",
+   "x": "You will. The question is what you do in the next hour.",
+   "do": "Say it plainly, with no “but”: “I was wrong. I am sorry.”"
+  },
+  {
+   "t": "Make one thing right",
+   "ref": "ROM 12:18",
+   "x": "“If it is possible on your part.” You can only do your part, and nobody can take your part from you.",
+   "do": "Who is one person you hurt with your anger? If a word would help and not harm, write it."
+  },
+  {
+   "t": "A different name",
+   "ref": "EPH 4:31",
+   "x": "Get rid of it, all of it, and put kindness where it was. People will be slow to believe you have changed. Let them take their time.",
+   "do": "What do you want to be known for now? Read what you wrote on day one."
+  }
+ ]
+}
