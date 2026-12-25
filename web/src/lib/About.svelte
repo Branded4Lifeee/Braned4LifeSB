@@ -10,6 +10,8 @@
   // Credits for parts only the website has.
   const WEB_ONLY: [string, string][] = [
     ['three.js', 'The 3D temple and escape rooms, by the three.js authors. MIT License.'],
+    ['Bergamot translator', 'Turns a live sermon into other languages on the listener’s own phone, with Mozilla’s translation models. Mozilla Public License 2.0; its source is at github.com/browsermt/bergamot-translator.'],
+    ['Moonshine', 'Writes a live sermon down on the leader’s own phone, by Useful Sensors. MIT License.'],
     ['SimpleWebAuthn', 'Passkey sign-in for the optional accounts, by Matthew Miller and contributors. MIT License.'],
     ['Letters of the screening room', 'Sofia Sans Extra Condensed, Rokkitt, Grenze Gotisch, Federo, IM Fell DW Pica (Igino Marini), El Messiri and Philosopher, SIL Open Font License 1.1.'],
   ];

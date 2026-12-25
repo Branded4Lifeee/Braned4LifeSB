@@ -13,6 +13,10 @@ import type { D1Database } from '../account';
 // One fixed version of the voice, so every device gets the same files.
 const FROM = 'https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/1939ad2a8e416c0acfeecc08a694d14ef25f2231';
 const EARS = 'https://huggingface.co/onnx-community/whisper-base/resolve/27a07b4b52b3a4c5886134bb4320e93e1a4bbc7c';
+// Moonshine (MIT license): hears a few seconds at a time, for a sermon followed live.
+const QUICK = 'https://huggingface.co/onnx-community/moonshine-base-ONNX/resolve/b1e9b6aae3c3c7298f10c3798393fdf38e8fbbad';
+// Mozilla's translation models (MPL 2.0), packed with gzip.
+const TONGUES = 'https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models';
 const VOICE_FILES: Record<string, { from: string; bytes: number }> = {
   'model-1': { from: `${FROM}/onnx/model_quantized.onnx`, bytes: 92_361_116 },
   'fenrir-1': { from: `${FROM}/voices/am_fenrir.bin`, bytes: 522_240 },
@@ -20,6 +24,25 @@ const VOICE_FILES: Record<string, { from: string; bytes: number }> = {
   'ears-read-1': { from: `${EARS}/onnx/encoder_model_quantized.onnx`, bytes: 23_201_314 },
   'ears-write-1': { from: `${EARS}/onnx/decoder_model_merged_quantized.onnx`, bytes: 53_693_315 },
   'ears-words-1': { from: `${EARS}/vocab.json`, bytes: 1_036_584 },
+  // The quick ears and the languages of a live sermon (src/lib/live/tongue.svelte.ts).
+  'quick-read-1': { from: `${QUICK}/onnx/encoder_model_quantized.onnx`, bytes: 20_513_063 },
+  'quick-write-1': { from: `${QUICK}/onnx/decoder_model_merged_quantized.onnx`, bytes: 42_498_870 },
+  'quick-words-1': { from: `${QUICK}/tokenizer.json`, bytes: 3_761_754 },
+  'say-es-model-1': { from: `${TONGUES}/en-es/retrain_hr_fix_names_CUAEXUHoQum_cFqh-ZAryw/exported/model.enes.intgemm.alphas.bin.gz`, bytes: 22_698_792 },
+  'say-es-list-1': { from: `${TONGUES}/en-es/retrain_hr_fix_names_CUAEXUHoQum_cFqh-ZAryw/exported/lex.50.50.enes.s2t.bin.gz`, bytes: 2_265_250 },
+  'say-es-vocab-1': { from: `${TONGUES}/en-es/retrain_hr_fix_names_CUAEXUHoQum_cFqh-ZAryw/exported/vocab.enes.spm.gz`, bytes: 409_312 },
+  'say-fr-model-1': { from: `${TONGUES}/en-fr/retrain_hr_NLIxDbE1TBGyOTI-zwZagw/exported/model.enfr.intgemm.alphas.bin.gz`, bytes: 23_045_432 },
+  'say-fr-list-1': { from: `${TONGUES}/en-fr/retrain_hr_NLIxDbE1TBGyOTI-zwZagw/exported/lex.50.50.enfr.s2t.bin.gz`, bytes: 2_297_334 },
+  'say-fr-vocab-1': { from: `${TONGUES}/en-fr/retrain_hr_NLIxDbE1TBGyOTI-zwZagw/exported/vocab.enfr.spm.gz`, bytes: 409_706 },
+  'say-de-model-1': { from: `${TONGUES}/en-de/retrain_hr_fix_names_SCgGhxUPQ2WAECHLRtzrMg/exported/model.ende.intgemm.alphas.bin.gz`, bytes: 22_992_073 },
+  'say-de-list-1': { from: `${TONGUES}/en-de/retrain_hr_fix_names_SCgGhxUPQ2WAECHLRtzrMg/exported/lex.50.50.ende.s2t.bin.gz`, bytes: 2_314_750 },
+  'say-de-vocab-1': { from: `${TONGUES}/en-de/retrain_hr_fix_names_SCgGhxUPQ2WAECHLRtzrMg/exported/vocab.ende.spm.gz`, bytes: 413_879 },
+  'say-it-model-1': { from: `${TONGUES}/en-it/retrain_hr_fix_names_GPSr_u8PSmC9fOx1ZDCHoA/exported/model.enit.intgemm.alphas.bin.gz`, bytes: 23_892_889 },
+  'say-it-list-1': { from: `${TONGUES}/en-it/retrain_hr_fix_names_GPSr_u8PSmC9fOx1ZDCHoA/exported/lex.50.50.enit.s2t.bin.gz`, bytes: 2_209_348 },
+  'say-it-vocab-1': { from: `${TONGUES}/en-it/retrain_hr_fix_names_GPSr_u8PSmC9fOx1ZDCHoA/exported/vocab.enit.spm.gz`, bytes: 407_598 },
+  'say-vi-model-1': { from: `${TONGUES}/en-vi/test_prompsit_Ep8JhBQ3QRizDT91JVy8KQ/exported/model.envi.intgemm.alphas.bin.gz`, bytes: 24_244_705 },
+  'say-vi-list-1': { from: `${TONGUES}/en-vi/test_prompsit_Ep8JhBQ3QRizDT91JVy8KQ/exported/lex.50.50.envi.s2t.bin.gz`, bytes: 2_246_027 },
+  'say-vi-vocab-1': { from: `${TONGUES}/en-vi/test_prompsit_Ep8JhBQ3QRizDT91JVy8KQ/exported/vocab.envi.spm.gz`, bytes: 400_183 },
 };
 
 interface VoiceFiles {

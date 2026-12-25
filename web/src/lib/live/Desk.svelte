@@ -12,6 +12,11 @@
   import { LISTEN } from '../sound/listen';
   import { tell, type RoomView } from './room.svelte';
   import { DEBATES } from './content';
+  import { preaching, startPreaching, stopPreaching } from './preaching.svelte';
+  import { canListen, QUICK_MB } from '../siege/sermon/hearing';
+  import { onDestroy } from 'svelte';
+
+  onDestroy(() => preaching.state === 'on' && stopPreaching());
 
   let { room, books, code, verses, index }: { room: RoomView; books: Book[]; code: string; verses: Verse[]; index: number } = $props();
   type Tab = 'verse' | 'slides' | 'poll' | 'quiz' | 'duel' | 'debate';
@@ -140,6 +145,21 @@
       </select>
     </label>
   {:else if tab === 'slides'}
+    <div class="share">
+      <h3>{t('The sermon in their language')}</h3>
+      {#if preaching.state === 'on'}
+        <p role="status">{t('Every phone in the room is getting the words.')} {preaching.slow ? t('This device is too slow to catch them all. Try a newer phone or a laptop.') : ''}</p>
+        <div class="level" aria-hidden="true"><i style="transform: scaleX({preaching.level})"></i></div>
+        <button class="ghost small" onclick={stopPreaching}>{t('Stop sharing the words')}</button>
+      {:else if preaching.state !== 'off'}
+        <p role="status">{preaching.state === 'fetching' ? t('Fetching… {n}%', { n: Math.round(preaching.got * 100) }) : t('Waking up…')}</p>
+      {:else}
+        <p>{t('Put this device near the preacher. It writes the English down and sends only the words, never the sound. Each listener reads them in Spanish, French, German, Italian, Vietnamese or English.')}</p>
+        {#if preaching.problem}<p class="bad" role="alert">{preaching.problem === 'microphone' ? t('The microphone could not be used. Allow it for this site and try again.') : preaching.problem === 'offline' ? t('You are offline. Try again with a connection.') : preaching.problem === 'app' ? t('Update the app first.') : t('This device could not start listening. Try another phone or a laptop.')}</p>{/if}
+        <button class="go small" disabled={!canListen()} onclick={() => void startPreaching()}>{t('Share the words as they are spoken')}</button>
+        <small>{t('{n} MB to fetch the first time. Keep the screen on.', { n: QUICK_MB })}</small>
+      {/if}
+    </div>
     {#if mine.length || plans.length}
       <label class="field">{t('Your sermons and services')}
         <select onchange={(e) => void open(e.currentTarget.value)}>
@@ -197,5 +217,10 @@
   .list button { width: 100%; min-height: 44px; padding: 8px 10px; border: 0; border-radius: 10px; background: none; color: var(--text); font: inherit; text-align: start; cursor: pointer; }
   .list button[aria-current='true'] { background: color-mix(in srgb, var(--accent) 20%, transparent); }
   .list b { color: var(--accent); }
+  .share { display: grid; justify-items: start; gap: 10px; margin: 0 0 18px; padding: 0 0 18px; border-bottom: 1px solid var(--line); }
+  .share p { margin: 0; }
+  .share small { color: var(--muted); }
+  .level { width: 100%; height: 6px; overflow: hidden; border-radius: 6px; background: color-mix(in srgb, var(--text) 14%, transparent); }
+  .level i { display: block; height: 100%; background: var(--accent); transform-origin: left; transition: transform 160ms linear; }
   .end { min-height: 44px; margin-top: 16px; }
 </style>

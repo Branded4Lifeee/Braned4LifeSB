@@ -1,7 +1,7 @@
 // This device's place in a live room (worker/liveroom.ts): one connection that
 // comes back by itself, and the room as the server last showed it.
 import { at } from '../base';
-import type { RoomView } from '../../../worker/roomstate';
+import type { Line, RoomView } from '../../../worker/roomstate';
 import { ask, token } from './api';
 
 export type { RoomView };
@@ -12,6 +12,8 @@ export const live = $state({
   /** How far the server's clock is ahead of this device's. */
   ahead: 0,
   amens: [] as { id: number; name: string }[],
+  /** What the preacher said, in English, as it was heard. */
+  lines: [] as Line[],
 });
 
 let ws: WebSocket | null = null;
@@ -79,6 +81,7 @@ export function leave() {
   live.status = 'off';
   live.room = null;
   live.amens = [];
+  live.lines = [];
 }
 
 async function connect() {
@@ -102,11 +105,21 @@ async function connect() {
   };
   sock.onmessage = (e) => {
     if (ws !== sock || e.data === 'pong') return;
-    const m = JSON.parse(e.data as string) as RoomView | { t: 'amen'; name: string };
+    const m = JSON.parse(e.data as string) as RoomView | { t: 'amen'; name: string } | ({ t: 'said' } & Line) | { t: 'lines'; lines: Line[] };
     if (m.t === 'amen') {
       const id = ++amen;
       live.amens = [...live.amens.slice(-19), { id, name: m.name }];
       setTimeout(() => (live.amens = live.amens.filter((a) => a.id !== id)), 2600);
+      return;
+    }
+    if (m.t === 'said') {
+      live.lines = [...live.lines.slice(-199), { n: m.n, text: m.text }];
+      return;
+    }
+    if (m.t === 'lines') {
+      // After a lost connection only what was missed is new.
+      const last = live.lines.at(-1)?.n ?? 0;
+      live.lines = [...live.lines, ...m.lines.filter((l) => l.n > last)];
       return;
     }
     live.status = 'on';

@@ -84,6 +84,7 @@ export class LiveRoom extends DurableObject {
     }
     server.serializeAttachment({ id, name: cleanName(url.searchParams.get('name')), host: url.searchParams.get('key') === room.key } satisfies Person);
     this.tellNow();
+    if (room.said?.lines.length) server.send(JSON.stringify({ t: 'lines', lines: room.said.lines }));
     return answer();
   }
 
@@ -114,6 +115,8 @@ export class LiveRoom extends DurableObject {
           /* closing */
         }
       }
+      // An amen passes; a preacher's words are kept for those who come in late.
+      if (did.t === 'said') await this.save();
       return;
     }
     // What the leader does shows at once; votes and typing are gathered up.

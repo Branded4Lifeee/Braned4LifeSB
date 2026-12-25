@@ -9,20 +9,28 @@ const FILES = ['ears-read-1', 'ears-write-1', 'ears-words-1'] as const;
 const BYTES = 77_931_213;
 export const EARS_MB = Math.round(BYTES / 1e6);
 
+// The quick ears, for words that must arrive while they are being spoken. They hear English.
+const QUICK_CACHE = 'quick-ears-1';
+const QUICK_FILES = ['quick-read-1', 'quick-write-1', 'quick-words-1'] as const;
+const QUICK_BYTES = 66_773_687;
+export const QUICK_MB = Math.round(QUICK_BYTES / 1e6);
+export const hasQuickEars = () => hasFiles(QUICK_CACHE, QUICK_FILES).catch(() => false);
+
 export const canListen = () => typeof Worker !== 'undefined' && typeof AudioWorkletNode !== 'undefined' && !!navigator.mediaDevices?.getUserMedia && typeof caches !== 'undefined';
 export const hasEars = () => hasFiles(CACHE, FILES).catch(() => false);
 export const dropEars = () => caches.delete(CACHE).catch(() => false);
 
 /** The ears, awake; [got] hears how much of them has come. */
-export async function openEars(got: (part: number) => void, here: () => void): Promise<Worker> {
-  await keepFiles(CACHE, FILES, BYTES, got);
+export async function openEars(got: (part: number) => void, here: () => void, quick = false): Promise<Worker> {
+  const [cache, names, bytes] = quick ? ([QUICK_CACHE, QUICK_FILES, QUICK_BYTES] as const) : ([CACHE, FILES, BYTES] as const);
+  await keepFiles(cache, names, bytes, got);
   here();
-  const files = await openFiles(CACHE, FILES);
+  const files = await openFiles(cache, names);
   const w = new Worker(new URL('./listener.worker.ts', import.meta.url), { type: 'module' });
   await new Promise<void>((ok, no) => {
     w.onerror = (e) => no(new Error(e.message));
     w.onmessage = (e) => (e.data.type === 'ready' ? ok() : no(new Error(e.data.why)));
-    w.postMessage({ type: 'load', files });
+    w.postMessage({ type: 'load', files, quick });
   });
   return w;
 }

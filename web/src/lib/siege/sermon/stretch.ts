@@ -7,6 +7,7 @@ const STEP = RATE / 10;
 export class Stretches {
   private rest = new Float32Array(0);
   private kept: Float32Array[] = [];
+  private loud: number[] = [];
   private quiet = 0;
   private spoke = 0;
   private lately: number[] = [];
@@ -14,8 +15,8 @@ export class Stretches {
   private clock = 0;
   private began = 0;
 
-  /** [done] is also told where in the sound the stretch began and ended, in seconds. */
-  constructor(private done: (sound: Float32Array, from: number, to: number) => void, private o = { good: 16, most: 28 }) {}
+  /** [done] is also told where in the sound the stretch began and ended, in seconds, and whether it ended at a pause. */
+  constructor(private done: (sound: Float32Array, from: number, to: number, paused: boolean) => void, private o: { good: number; most: number; soft?: boolean } = { good: 16, most: 28 }) {}
 
   hear(sound: Float32Array): number {
     const all = new Float32Array(this.rest.length + sound.length);
@@ -40,16 +41,34 @@ export class Stretches {
     this.quiet = speech ? 0 : this.quiet + 1;
     if (speech) this.spoke++;
     // A little quiet stays, so words do not run together.
-    if (this.quiet <= 5) this.kept.push(s);
+    if (this.quiet <= 5) {
+      this.kept.push(s);
+      this.loud.push(level);
+    }
     if (speech && this.spoke === 1) this.began = this.clock;
     this.clock++;
     const seconds = this.kept.length / 10;
-    if (seconds >= this.o.most || (seconds >= this.o.good && this.quiet >= 3) || (seconds >= 4 && this.quiet >= 20)) this.end();
+    if (this.o.soft && seconds >= this.o.most) this.part();
+    else if (seconds >= this.o.most || (seconds >= this.o.good && this.quiet >= 3) || (seconds >= 4 && this.quiet >= 20)) this.end();
     return level;
   }
 
+  /** Ends in the quietest moment of the last two and a half seconds, not in the middle of a word; what follows it waits for the next stretch. */
+  private part() {
+    const from = this.kept.length - 25;
+    let at = from;
+    for (let i = from; i < this.kept.length; i++) if (this.loud[i] <= this.loud[at]) at = i;
+    const kept = this.kept.splice(at + 1);
+    const loud = this.loud.splice(at + 1);
+    this.end(false);
+    this.kept = kept;
+    this.loud = loud;
+    this.spoke = kept.length;
+    this.began = this.clock - kept.length;
+  }
+
   /** Gives what is left, such as when the sermon is over. */
-  end() {
+  end(paused = true) {
     if (this.spoke >= 5) {
       const out = new Float32Array(this.kept.length * STEP);
       this.kept.forEach((s, i) => out.set(s, i * STEP));
@@ -57,9 +76,10 @@ export class Stretches {
       let top = 0;
       for (const x of out) top = Math.max(top, Math.abs(x));
       if (top > 0.001 && top < 0.5) for (let i = 0; i < out.length; i++) out[i] *= Math.min(12, 0.5 / top);
-      this.done(out, this.began / 10, this.clock / 10);
+      this.done(out, this.began / 10, this.clock / 10, paused);
     }
     this.kept = [];
+    this.loud = [];
     this.spoke = 0;
   }
 }

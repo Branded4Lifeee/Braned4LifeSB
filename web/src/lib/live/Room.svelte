@@ -205,6 +205,10 @@
     <div class="amens" aria-hidden="true">{#each live.amens as a (a.id)}<span style="left: {8 + ((a.id * 37) % 84)}%">🙏</span>{/each}</div>
   </div>
 
+  {#if (r.saying || live.lines.length) && !screen}
+    {#await import('./Tongue.svelte') then { default: Tongue }}<Tongue saying={r.saying} {books} {go} />{/await}
+  {/if}
+
   {#if r.poll}
     {@const p = r.poll}
     <section class="card">

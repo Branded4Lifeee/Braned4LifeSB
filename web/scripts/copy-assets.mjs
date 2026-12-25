@@ -39,4 +39,7 @@ for (const [from, to] of copies) {
   mkdirSync(dirname(dest), { recursive: true });
   cpSync(src, dest);
 }
+// The translator of live sermons (src/lib/live/tongue.svelte.ts), as its makers built it.
+mkdirSync(join(out, 'tongue'), { recursive: true });
+for (const f of ['translator-worker.js', 'bergamot-translator-worker.js', 'bergamot-translator-worker.wasm']) cpSync(join(web, 'node_modules/@browsermt/bergamot-translator/worker', f), join(out, 'tongue', f));
 console.log(`copied ${copies.length} shared files`);

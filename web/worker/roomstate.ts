@@ -19,6 +19,10 @@ export interface Question { id: number; text: string; from: string; votes: strin
 export interface Quiz { id: number; q: string; options: string[]; answer: number; ref: string; from: number; until: number; picks: Record<string, { o: number; at: number }>; shown: boolean }
 export interface Duel { ref: string; text: string; from: number; runners: Record<string, { name: string; done: number; slips: number; at: number | null }> }
 
+export interface Line { n: number; text: string }
+/** Enough for someone who comes in late to catch up. */
+export const MOST_LINES = 40;
+
 export interface Room {
   key: string;
   title: string;
@@ -33,6 +37,8 @@ export interface Room {
   quiz: Quiz | null;
   scores: Record<string, { name: string; points: number }>;
   duel: Duel | null;
+  /** The preacher's words as they are spoken: whether they are being shared, and the last of them. */
+  said?: { on: boolean; lines: Line[] };
   next: number;
 }
 
@@ -67,7 +73,7 @@ function reveal(r: Room) {
  * Applies one message from [who]. Returns true when the room changed, or a
  * passing thing for everyone that is not kept (an amen).
  */
-export function apply(r: Room, who: Person, m: Record<string, unknown>, now: number): boolean | { t: 'amen'; name: string } {
+export function apply(r: Room, who: Person, m: Record<string, unknown>, now: number): boolean | { t: 'amen'; name: string } | ({ t: 'said' } & Line) {
   // What anyone may do.
   switch (m.t) {
     case 'amen':
@@ -120,6 +126,16 @@ export function apply(r: Room, who: Person, m: Record<string, unknown>, now: num
       const words = text(m.text, 2000);
       r.card = label || words ? { label, text: words, until: int(m.seconds, 1, 3600) ? now + m.seconds * 1000 : null } : null;
       return true;
+    }
+    case 'saying':
+      r.said = { on: m.on === true, lines: r.said?.lines ?? [] };
+      return true;
+    case 'said': {
+      const words = text(m.text, 1200);
+      if (!r.said?.on || !words) return false;
+      const line = { n: r.next++, text: words };
+      r.said.lines = [...r.said.lines, line].slice(-MOST_LINES);
+      return { t: 'said', ...line };
     }
     case 'sound':
       r.sound = typeof m.name === 'string' && SOUNDS.test(m.name) ? m.name : null;
@@ -202,6 +218,8 @@ export function viewFor(r: Room, who: Person, people: Person[], now: number) {
     place: r.place,
     card: r.card,
     sound: r.sound,
+    /** The words themselves come one at a time, and all at once on the way in. */
+    saying: r.said?.on ?? false,
     asking: r.asking,
     poll: r.poll && { id: r.poll.id, q: r.poll.q, options: r.poll.options, open: r.poll.open, counts: count(r.poll.votes, r.poll.options.length), mine: r.poll.votes[who.id] ?? null },
     questions: r.questions
