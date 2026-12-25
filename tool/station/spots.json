@@ -1,0 +1,18 @@
+[
+ {"id": "id1", "say": "You're riding with Radio Branded. Outlaw gospel, around the clock."},
+ {"id": "id2", "say": "This is Radio Branded. Marked by grace, and not ashamed of it."},
+ {"id": "id3", "say": "Radio Branded. For the runaways, the roughnecks, and the redeemed."},
+ {"id": "id4", "say": "Jesus ate with sinners. Pull up a chair. This is Radio Branded."},
+ {"id": "id5", "say": "Branded for life. You're listening to Radio Branded."},
+ {"id": "id6", "say": "He was numbered with the outlaws, and he did it for you. Radio Branded."},
+ {"id": "id7", "say": "No saint without a past. No sinner without a road home. Radio Branded."},
+ {"id": "id8", "say": "Straight from the Book, and straight down the road. This is Radio Branded."},
+ {"id": "dawn", "show": "dawn", "say": "Morning. Boots on, coffee up. Before the day gets hold of you, let God have it first. This is Saddle Up, on Radio Branded."},
+ {"id": "road", "show": "road", "say": "Open road ahead, and the oldest stories there are. Settle in and ride. This is Open Road, on Radio Branded."},
+ {"id": "noon", "show": "noon", "say": "It's high noon. Whatever you're carrying, set it down a while. Here is Jesus, in the Gospel of Mark. This is High Noon Gospel."},
+ {"id": "outlaws", "show": "outlaws", "say": "David slept in caves. Jonah ran. Samson fell hard. And God came after every one of them. This is Outlaws and Prophets."},
+ {"id": "home", "show": "home", "say": "If you left a long time ago, and you're wondering whether the light's still on, it is. This is The Long Way Home."},
+ {"id": "camp", "show": "camp", "say": "Fire's burning low. Time for the hard questions, and the God who isn't scared of them. This is Campfire."},
+ {"id": "night", "show": "night", "say": "Still awake? So is he. The one who watches over you does not sleep. These are the Psalms. This is Night Riders."},
+ {"id": "weekly", "say": "From Tucson, Arizona, this is Outlaws Welcome. The half hour for people with a past, and the God who is not done with them."}
+]

@@ -71,6 +71,21 @@ class Station {
   /// How many chose it in the last day.
   final int popularity;
 
+  /// Our own station (web/worker/station). It is a plain stream like the
+  /// others, so it plays in the background and in the car the same way.
+  static final branded = Station(
+    id: 'radio-branded',
+    name: 'Radio Branded',
+    url: 'https://branded4life.net/StudyBible/api/station/live.mp3',
+    codec: 'MP3',
+    bitrate: 96,
+    country: 'US',
+    language: 'english',
+    tags: const ['christian', 'bible'],
+  );
+
+  bool get isBranded => id == branded.id;
+
   static const _talk = {
     'talk',
     'talk radio',

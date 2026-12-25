@@ -73,6 +73,7 @@
     ['pairs', msg('Prayer pairs'), msg('Someone to pray for, new each week'), 'M8 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M16 10a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M3 20c0-4 2-6 5-6 2 0 3 1 4 2 1-1 2-2 4-2 3 0 5 2 5 6'],
   ];
   const MORE: [string, string, string, string][] = [
+    ['tv', msg('The big screen'), msg('Paintings, films and readings on your TV'), 'M3 5h18v12H3z M8 21h8 M12 17v4'],
     ['hour', msg('The prayer hour'), msg('Noon, moving round the world'), 'M12 7v5l3 2 M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0'],
     ['night', msg('The whole Bible tonight'), msg('A chapter each, until all 66 books are read'), 'M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z'],
     ['pass', msg('Pass the verse'), msg('See how far one verse travels'), 'M3 12h15 M13 6l6 6-6 6'],
@@ -96,6 +97,7 @@
   {#if needs && !signedIn}
     {#if accountState.status === 'unknown'}<p class="quiet">{t('Loading…')}</p>
     {:else}<header class="hero"><h1>{t('This one needs an account')}</h1><p>{t('So it belongs to you, and your group knows who is who. Live rooms, debates and the prayer hour need none.')}</p><button class="go" onclick={openAccount}>{t('Sign in or make an account')}</button></header>{/if}
+  {:else if kind === 'tv'}{#key id}{#await import('./TvRemote.svelte') then { default: TvRemote }}<TvRemote code={id?.toUpperCase() ?? ''} {books} open={(c) => open(`tv-${c}`)} />{/await}{/key}
   {:else if kind === 'room' && id}{#key id}{#await import('./Room.svelte') then { default: Room }}<Room code={id.toUpperCase()} {books} {go} close={() => open(null)} />{/await}{/key}
   {:else if kind === 'group' && id}{#key id}{#await import('./Group.svelte') then { default: Page }}<Page convo={id} {books} {go} {open} {openMessages} />{/await}{/key}
   {:else if kind === 'bible' && id}{#key id}{#await import('./SharedBible.svelte') then { default: Page }}<Page convo={id} {books} />{/await}{/key}

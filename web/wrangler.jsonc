@@ -87,6 +87,8 @@
       "/t/*",
       "/StudyBible/make*",
       "/live",
+      "/tv",
+      "/radio",
       "/.well-known/assetlinks.json",
       "/StudyBible/sitemap.xml",
       "/robots.txt",

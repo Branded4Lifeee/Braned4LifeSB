@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tv_offline">Pas d\'internet. Vérifiez la connexion du téléviseur, puis appuyez sur OK.</string>
+</resources>

@@ -1,0 +1,15 @@
+@font-face { font-family: 'Spectral'; src: url('/StudyBible/fonts/Spectral-Regular.ttf') format('truetype'); font-weight: 400; }
+@font-face { font-family: 'Spectral'; src: url('/StudyBible/fonts/Spectral-SemiBold.ttf') format('truetype'); font-weight: 600; }
+@font-face { font-family: 'Zilla Slab'; src: url('/StudyBible/fonts/ZillaSlab-SemiBold.ttf') format('truetype'); font-weight: 600; }
+@font-face { font-family: 'Atkinson Hyperlegible'; src: url('/StudyBible/fonts/AtkinsonHyperlegible-Regular.ttf') format('truetype'); font-weight: 400; }
+
+/* Everything is measured in rem, and a rem is a hundredth of the screen's
+   width or so: a TV is one picture seen from the sofa, whatever its size. */
+:root { font-size: min(1.0417vw, 1.852vh); --ink: #f7efe2; --soft: #cfc2ae; --night: #0b0a0c; --lit: #ffb547; }
+*, *::before, *::after { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--night); color: var(--ink); cursor: none; }
+body { font-family: 'Atkinson Hyperlegible', system-ui, sans-serif; font-size: 1.5rem; line-height: 1.45; -webkit-font-smoothing: antialiased; }
+#tv { height: 100%; }
+button { font: inherit; color: inherit; border: 0; background: none; padding: 0; text-align: left; }
+:focus { outline: none; }
+.fill { position: absolute; inset: 0; }

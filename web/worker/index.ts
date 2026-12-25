@@ -4,6 +4,7 @@ import { voice } from './voice';
 import { groups } from './groups';
 import { sync, type Env as SyncEnv } from './sync';
 import { radio } from './radio';
+import { stationApi } from './station';
 import { chapterPage, sitemap, robots } from './seo';
 import { embed, passage, today } from './verses';
 import { account, assetLinks, overLimit, type D1Database as AccountDb } from './account';
@@ -53,6 +54,8 @@ interface Env {
   SIEGE_MODEL?: string;
   SIEGE_MODEL_DEEP?: string;
   SIEGE?: string;
+  /** Where Radio Branded's recordings are, when trying them out before they are published. */
+  STATION_FILES?: string;
 }
 
 // The Android app in R2, kept current by .github/workflows/apk-to-r2.yml.
@@ -150,6 +153,10 @@ export default {
     }
 
     if (path.startsWith(`${APP}api/voice/`)) return voice(request, path.slice(`${APP}api/voice/`.length), ctx);
+    if (path === `${APP}api/station` || path.startsWith(`${APP}api/station/`)) {
+      if (country && UK_COUNTRIES.has(country.toUpperCase())) return Response.json({ error: 'Radio is not offered in the United Kingdom.' }, { status: 451 });
+      return stationApi(request, path.slice(`${APP}api/station`.length), ctx, env.STATION_FILES);
+    }
     if (path === `${APP}api/radio`) {
       if (country && UK_COUNTRIES.has(country.toUpperCase())) return Response.json({ error: 'Christian radio is not offered in the United Kingdom.' }, { status: 451 });
       return radio(request, url.searchParams.get('tag') ?? 'christian', ctx);
@@ -178,6 +185,8 @@ export default {
     if (path === `${APP}api/shares` || path.startsWith(`${APP}api/shares/`)) return shares(request, path.slice(`${APP}api/shares`.length), env as never);
     // The short address people type from a big screen.
     if (path === '/live' || path === '/live/') return Response.redirect(`${url.origin}${APP}live`, 302);
+    if (path === '/tv' || path === '/tv/') return Response.redirect(`${url.origin}${APP}tv`, 302);
+    if (path === '/radio' || path === '/radio/') return Response.redirect(`${url.origin}${APP}radio`, 302);
     if (path.startsWith('/t/')) return tap(request, path.slice(3));
     if (path.startsWith('/s/')) return sharePage(request, path.slice(3).replace(/\/$/, ''), env as never);
     if (path.startsWith(`${APP}api/together/`)) {

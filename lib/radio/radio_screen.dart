@@ -5,6 +5,7 @@ import 'package:flutter/material.dart';
 import '../data/bible_repository.dart';
 import '../settings.dart';
 import '../ui/panels.dart';
+import 'branded_station.dart';
 import 'radio_bar.dart';
 import 'radio_player.dart';
 import 'station.dart';
@@ -159,6 +160,15 @@ class _RadioScreenState extends State<RadioScreen> {
         'needs the internet and uses data; Wi-Fi is best.',
         style: TextStyle(color: theme.colorScheme.onSurfaceVariant),
       ),
+      const SizedBox(height: 16),
+      BrandedStation(
+        state: radio.station?.isBranded ?? false
+            ? radio.state
+            : RadioState.idle,
+        onPlay: () => radio.station?.isBranded ?? false
+            ? (radio.active ? radio.toggle() : radio.play(Station.branded))
+            : radio.play(Station.branded),
+      ),
       if (widget.onKLove case final open?) ...[
         const SizedBox(height: 12),
         Panel(
@@ -185,7 +195,8 @@ class _RadioScreenState extends State<RadioScreen> {
         Panel(children: [for (final each in favorites) tile(each, favorites)]),
       ],
       if (last case final last?
-          when !favorites.any((each) => each.id == last.id)) ...[
+          when !last.isBranded &&
+              !favorites.any((each) => each.id == last.id)) ...[
         const SectionLabel('Last played'),
         Panel(
           children: [

@@ -51,7 +51,7 @@ export interface Person {
 const text = (v: unknown, most: number) => (typeof v === 'string' ? v.replace(/[\u0000-\u0008\u000b-\u001f\u007f\u2028\u2029]/g, '').trim().slice(0, most) : '');
 const int = (v: unknown, lo: number, hi: number): v is number => typeof v === 'number' && Number.isInteger(v) && v >= lo && v <= hi;
 export const cleanName = (v: unknown) => text(v, 24).replace(/\s+/g, ' ');
-export const MODES = ['watch', 'sermon', 'quiz', 'duel', 'debate', 'service'];
+export const MODES = ['watch', 'sermon', 'quiz', 'duel', 'debate', 'service', 'tv'];
 
 export function newRoom(title: unknown, mode: unknown, key: string, now: number): Room {
   return {
@@ -69,15 +69,26 @@ function reveal(r: Room) {
   for (const [id, p] of Object.entries(r.quiz.picks)) if (p.o === r.quiz.answer && r.scores[id]) r.scores[id].points += points(r.quiz, p.at);
 }
 
+/** A phone standing in for a TV's remote: a key, or something to put on. */
+export type TvPress = { t: 'tv'; go: string } | { t: 'tv'; open: string };
+const TV_KEYS = ['up', 'down', 'left', 'right', 'ok', 'back', 'rest'];
+/** film-light, painting-458971, story-01, read-41-4 and the like. */
+const TV_THING = /^[a-z]{2,10}(-[a-z0-9]{1,20}){0,2}$/;
+
 /**
  * Applies one message from [who]. Returns true when the room changed, or a
  * passing thing for everyone that is not kept (an amen).
  */
-export function apply(r: Room, who: Person, m: Record<string, unknown>, now: number): boolean | { t: 'amen'; name: string } | ({ t: 'said' } & Line) {
+export function apply(r: Room, who: Person, m: Record<string, unknown>, now: number): boolean | { t: 'amen'; name: string } | ({ t: 'said' } & Line) | TvPress {
   // What anyone may do.
   switch (m.t) {
     case 'amen':
       return { t: 'amen', name: who.name };
+    // A TV in the living room: whoever is in the room may hold the remote.
+    case 'tv':
+      if (r.mode !== 'tv') return false;
+      if (TV_KEYS.includes(m.go as string)) return { t: 'tv', go: m.go as string };
+      return typeof m.open === 'string' && TV_THING.test(m.open) ? { t: 'tv', open: m.open } : false;
     case 'vote':
       if (!r.poll?.open || !int(m.o, 0, r.poll.options.length - 1)) return false;
       r.poll.votes[who.id] = m.o;

@@ -26,6 +26,7 @@
   import Guide from './lib/Guide.svelte';
   import { pwa, applyUpdate } from './lib/pwa.svelte';
   import ListenBar from './lib/ListenBar.svelte';
+  import { radio as onRadio } from './lib/station/station.svelte';
   import { connectListen } from './lib/listen.svelte';
   import { snapshot } from './lib/user/store';
   import { status } from './lib/user/status.svelte';
@@ -556,7 +557,7 @@
     {:else if view === 'journal'}
       {#await import('./lib/PrayerJournal.svelte') then { default: PrayerJournal }}<PrayerJournal {books} go={(p) => go(p, 'pick')} />{/await}
     {:else if view === 'radio'}
-      {#await import('./lib/study/Radio.svelte') then { default: Radio }}<Radio />{/await}
+      {#await import('./lib/study/Radio.svelte') then { default: Radio }}<Radio {books} go={(p) => go(p, 'pick')} />{/await}
     {:else if view === 'notebook'}
       {#await import('./lib/Notebook.svelte') then { default: Notebook }}<Notebook {books} go={(p) => go(p, 'pick')} />{/await}
     {:else if view === 'devotional'}
@@ -662,6 +663,9 @@
 <Report />
 <DisplaySheet bind:open={display} {held} room={!!screening} />
 <ListenBar {books} />
+{#if onRadio.state !== 'off' && view !== 'radio'}
+  {#await import('./lib/station/Bar.svelte') then { default: Bar }}<Bar onopen={() => show('radio')} />{/await}
+{/if}
 {#if books.length && siege.on && !resting}
   <Siege {books} {country} go={(p) => go(p, 'pick')} openAccount={() => openSub('settings', 'account')} openSermon={(id) => openSub('sermons', id)} pinIt={(pin) => { give({ pin }); openMake('make/wall'); }} />
 {/if}

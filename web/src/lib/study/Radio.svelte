@@ -3,6 +3,12 @@
   // Christian radio (lib/radio/radio_screen.dart). The list of stations comes from
   // this site's server; the sound comes straight from the station chosen.
   import { at } from '../base';
+  import type { Book } from '../data';
+  import type { Place } from '../settings.svelte';
+  import Branded from '../station/Station.svelte';
+  import { radio as branded, stop as stopBranded } from '../station/station.svelte';
+
+  let { books, go }: { books: Book[]; go: (p: Place) => void } = $props();
   type Station = { id: string; name: string; url: string; tags: string[]; country: string; bitrate: number; votes: number };
   const KINDS: [string, string][] = [['christian', msg('All Christian')], ['gospel', msg('Gospel')], ['worship', msg('Worship')], ['praise', msg('Praise')], ['hymn', msg('Hymns')], ['ccm', msg('Contemporary')], ['holy hip', msg('Holy hip hop')]];
 
@@ -37,6 +43,7 @@
 
   function play(s: Station) {
     stop();
+    stopBranded();
     playing = s;
     state_ = 'loading';
     audio = new Audio(s.url);
@@ -51,10 +58,15 @@
     state_ = '';
   }
   $effect(() => stop);
+  // One thing at a time: ours was started.
+  $effect(() => {
+    if (branded.state !== 'off' && playing) stop();
+  });
 </script>
 
 <div class="pg">
-  <h1>{tr('Christian radio')}</h1>
+  <Branded {books} {go} />
+  <h2>{tr('Other stations')}</h2>
   <p class="intro">{tr('Stations from Radio Browser, a free directory run by volunteers. The sound comes straight from the station you choose, so that station can see that you are listening.')}</p>
   <a class="row" href="https://listen.klove.com/" target="_blank" rel="noopener noreferrer"><strong>K-LOVE ↗</strong><span>{tr('Opens K-LOVE\'s own player in a new tab')}</span></a>
   <div class="chips" role="group" aria-label={tr('Kind of station')}>

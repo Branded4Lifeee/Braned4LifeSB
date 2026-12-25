@@ -6,6 +6,7 @@ import 'package:flutter/material.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:b4l_study_bible/data/bible_repository.dart';
 import 'package:b4l_study_bible/data/user_data.dart';
+import 'package:b4l_study_bible/radio/branded_station.dart';
 import 'package:b4l_study_bible/radio/directory.dart';
 import 'package:b4l_study_bible/radio/klove.dart';
 import 'package:b4l_study_bible/radio/radio_player.dart';
@@ -129,7 +130,7 @@ void main() {
   }
 
   Future<void> show(WidgetTester tester, Widget screen) async {
-    tester.view.physicalSize = const Size(360, 740);
+    tester.view.physicalSize = const Size(360, 1400);
     tester.view.devicePixelRatio = 1;
     addTearDown(tester.view.reset);
     await tester.pumpWidget(MaterialApp(home: screen));
@@ -551,7 +552,7 @@ void main() {
       final settings = await newSettings();
       expect(
         carItems(repository, settings, radio: true).map((item) => item.id),
-        ['resume'],
+        ['resume', 'station:radio-branded'],
       );
       settings.follow('john');
       settings.activePlan = 'john';
@@ -561,6 +562,7 @@ void main() {
       expect(items.map((item) => item.id), [
         'resume',
         'today',
+        'station:radio-branded',
         'station:b',
         'station:a',
       ]);
@@ -587,7 +589,7 @@ void main() {
         radioDirectory: FakeDirectory().directory,
       ),
     );
-    expect(audio.car.map((item) => item.id), ['resume', 'station:a']);
+    expect(audio.car.map((item) => item.id), ['resume', 'station:radio-branded', 'station:a']);
 
     audio.chosen!('station:a');
     await tester.pumpAndSettle();
@@ -596,5 +598,32 @@ void main() {
     audio.chosen!('resume');
     await tester.pumpAndSettle();
     expect(find.byType(MiniPlayer), findsOneWidget);
+  });
+
+  testWidgets('our own station comes first and plays with one tap', (
+    tester,
+  ) async {
+    var tapped = 0;
+    await tester.pumpWidget(
+      MaterialApp(
+        home: Scaffold(
+          body: BrandedStation(
+            state: RadioState.idle,
+            onPlay: () => tapped++,
+            ask: () async => (
+              show: 'Open road',
+              title: 'Exodus 14',
+              left: const Duration(minutes: 3),
+            ),
+          ),
+        ),
+      ),
+    );
+    await tester.pump();
+    expect(find.text('Open road · Exodus 14'), findsOneWidget);
+    await tester.tap(find.text('Listen live'));
+    expect(tapped, 1);
+    // It looks again when the chapter ends; leaving the page ends that.
+    await tester.pumpWidget(const SizedBox());
   });
 }

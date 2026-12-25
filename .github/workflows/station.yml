@@ -1,0 +1,48 @@
+# Radio Branded (tool/station). "Run workflow" gets every recording into one kind
+# of MP3 and puts them, with the list the site plays from and the finished weekly
+# shows, on the release radio-1. Run it after shows.txt, spots.json, weekly/ or
+# said/ change. A new weekly show is on the air within the hour.
+name: Station
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install -q numpy scipy soundfile
+      - name: The weekly shows
+        run: |
+          for told in weekly/*.txt; do
+            python episode.py "$told" --out "$RUNNER_TEMP/weekly" --kept "$RUNNER_TEMP/kept"
+          done
+        working-directory: tool/station
+      - name: The station
+        run: python build.py --out "$RUNNER_TEMP/station" --weekly "$RUNNER_TEMP/weekly" --kept "$RUNNER_TEMP/kept"
+        working-directory: tool/station
+      - name: Put them on the release
+        run: |
+          gh release view radio-1 > /dev/null 2>&1 || gh release create radio-1 --prerelease --latest=false --title "Radio Branded" --notes "What the station plays, and the weekly show ready for broadcast. The website reads these files itself."
+          gh release upload radio-1 "$RUNNER_TEMP"/station/*.mp3 --clobber
+          for each in "$RUNNER_TEMP"/weekly/*; do
+            cp "$each" "$RUNNER_TEMP/outlaws-welcome-$(basename "$each")"
+          done
+          gh release upload radio-1 "$RUNNER_TEMP"/outlaws-welcome-* --clobber
+          # Last, so that the list never names what is not there yet.
+          gh release upload radio-1 "$RUNNER_TEMP/station/station.json" --clobber
+        env:
+          GH_TOKEN: ${{ github.token }}

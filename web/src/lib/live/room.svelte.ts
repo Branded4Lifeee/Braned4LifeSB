@@ -1,7 +1,7 @@
 // This device's place in a live room (worker/liveroom.ts): one connection that
 // comes back by itself, and the room as the server last showed it.
 import { at } from '../base';
-import type { Line, RoomView } from '../../../worker/roomstate';
+import type { Line, RoomView, TvPress } from '../../../worker/roomstate';
 import { ask, token } from './api';
 
 export type { RoomView };
@@ -22,6 +22,10 @@ let retry: ReturnType<typeof setTimeout> | undefined;
 let tries = 0;
 let amen = 0;
 let screen = false;
+
+/** Set by the TV page: what to do when a phone presses something. */
+let pressed: ((m: TvPress) => void) | null = null;
+export const onPress = (act: typeof pressed) => (pressed = act);
 
 const KEYS = 'b4l.roomKeys';
 const NAME = 'b4l.togetherName';
@@ -105,13 +109,14 @@ async function connect() {
   };
   sock.onmessage = (e) => {
     if (ws !== sock || e.data === 'pong') return;
-    const m = JSON.parse(e.data as string) as RoomView | { t: 'amen'; name: string } | ({ t: 'said' } & Line) | { t: 'lines'; lines: Line[] };
+    const m = JSON.parse(e.data as string) as RoomView | { t: 'amen'; name: string } | ({ t: 'said' } & Line) | { t: 'lines'; lines: Line[] } | TvPress;
     if (m.t === 'amen') {
       const id = ++amen;
       live.amens = [...live.amens.slice(-19), { id, name: m.name }];
       setTimeout(() => (live.amens = live.amens.filter((a) => a.id !== id)), 2600);
       return;
     }
+    if (m.t === 'tv') return pressed?.(m);
     if (m.t === 'said') {
       live.lines = [...live.lines.slice(-199), { n: m.n, text: m.text }];
       return;

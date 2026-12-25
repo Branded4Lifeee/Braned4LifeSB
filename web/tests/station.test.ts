@@ -1,0 +1,62 @@
+import { describe, expect, it } from 'vitest';
+import { DAY, FRAME, RATE, dayOf, dayStart, onAir, tucson, type Recording, type Station } from '../worker/station/clock';
+
+let at = 0;
+const rec = (title: string, secs: number): Recording => {
+  const size = Math.round((secs * RATE) / FRAME) * FRAME;
+  const r: Recording = [title, '', 'a.mp3', at, size];
+  at += size;
+  return r;
+};
+const show = (id: string, from: number) => ({
+  id, from, name: id, under: '', opens: rec(`${id} opens`, 9),
+  read: Array.from({ length: 12 }, (_, i) => rec(`${id} ${i + 1}`, 150 + i * 37)),
+  own: [rec(`${id} psalm`, 70), rec(`${id} film`, 48)],
+});
+const station: Station = {
+  v: 1,
+  made: 'test',
+  shows: [show('dawn', 5), show('noon', 12), show('night', 23)],
+  names: [rec('name 1', 5), rec('name 2', 6)],
+  hush: rec('hush', 60),
+  weekly: { name: 'Outlaws Welcome', under: '', on: [{ day: 0, hour: 16 }], episodes: [rec('First', 1710), rec('Second', 1710)] },
+};
+// Friday, 25 December 2026, 5 in the morning in Tucson.
+const FRIDAY = Date.UTC(2026, 11, 25, 12) / 1000;
+
+describe('the station clock', () => {
+  it('begins its day at five in Tucson', () => {
+    expect(dayStart(FRIDAY)).toBe(FRIDAY);
+    expect(dayStart(FRIDAY - 1)).toBe(FRIDAY - DAY);
+    expect(dayStart(FRIDAY + DAY - 1)).toBe(FRIDAY);
+    expect(tucson(FRIDAY)).toBe('5 AM');
+    expect(tucson(FRIDAY + 7.5 * 3600)).toBe('12:30 PM');
+  });
+  it('leaves no gap and ends on time, every day', () => {
+    for (let d = 0; d < 20; d++) {
+      const start = FRIDAY + d * DAY;
+      const day = dayOf(station, start);
+      let t = start;
+      for (const p of day) {
+        expect(p.start).toBeCloseTo(t, 3);
+        expect(p.secs).toBeGreaterThan(0);
+        t += p.secs;
+      }
+      expect(t).toBeCloseTo(start + DAY, 3);
+      // The shows start within two minutes and a half of their hour.
+      for (const s of station.shows) expect(day.find((p) => p.recording === s.opens)!.start - (start + (s.from - 5) * 3600)).toBeLessThan(150);
+    }
+  });
+  it('plays the newest weekly show on its day only', () => {
+    const on = (d: number) => dayOf(station, FRIDAY + d * DAY).filter((p) => p.what === 'weekly');
+    expect(on(0)).toEqual([]);
+    expect(on(2).map((p) => p.recording[0])).toEqual(['Second']);
+    expect(on(2)[0].start - (FRIDAY + 2 * DAY + 11 * 3600)).toBeLessThan(600);
+  });
+  it('says what is on now, over the edge of a day too', () => {
+    const [first] = onAir(station, FRIDAY + 4);
+    expect(first.recording[0]).toBe('dawn opens');
+    const late = onAir(station, FRIDAY + DAY - 5, 60);
+    expect(late.at(-1)!.start).toBeGreaterThanOrEqual(FRIDAY + DAY);
+  });
+});

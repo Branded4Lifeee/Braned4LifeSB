@@ -65,7 +65,7 @@ class RadioPlayer extends ChangeNotifier {
     if (blocked()) return;
     if (among != null) lineup = List.of(among);
     settings.radioLast = next;
-    unawaited(directory.chosen(next));
+    if (!next.isBranded) unawaited(directory.chosen(next));
     await _start(next);
   }
 
@@ -86,7 +86,9 @@ class RadioPlayer extends ChangeNotifier {
       await audio.stream(
         station!.url,
         title: station!.name,
-        subtitle: 'Christian radio',
+        subtitle: station!.isBranded
+            ? 'Outlaw Christian radio'
+            : 'Christian radio',
       );
     } catch (error) {
       debugPrint('Radio: $error');

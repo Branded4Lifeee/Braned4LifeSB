@@ -26,13 +26,18 @@ List<Passage>? planReading(BibleRepository repository, Settings settings) {
   return chapters.isEmpty ? null : chapters;
 }
 
-/// The stations the car offers: the kept ones, then the last one played.
+/// The stations the car offers: our own, the kept ones, then the last one played.
 List<Station> carStations(Settings settings) {
   final kept = settings.radioFavorites;
   final last = settings.radioLast;
   return [
-    ...kept,
-    if (last != null && !kept.any((each) => each.id == last.id)) last,
+    Station.branded,
+    for (final each in kept)
+      if (!each.isBranded) each,
+    if (last != null &&
+        !last.isBranded &&
+        !kept.any((each) => each.id == last.id))
+      last,
   ];
 }
 
