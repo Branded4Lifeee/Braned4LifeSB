@@ -19,7 +19,7 @@ MP3 = ("-ac", "1", "-ar", "48000", "-c:a", "libmp3lame", "-b:a", "96k", "-reserv
 FRAME = 288
 LOUD = -16
 # The name of the weekly half hour.
-WEEKLY = "Scars and Mercy"
+WEEKLY = "The Rough Road"
 
 
 def names():

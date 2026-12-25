@@ -133,6 +133,9 @@ def main():
     args = parser.parse_args()
     if args.lines:
         return print(json.dumps(missing(), ensure_ascii=False, indent=1))
+    waiting = [rest[0] for what, rest in script(args.script) if what == "say" and not recorded(rest[0])]
+    if waiting:
+        return print(f"{args.script} is left out: {len(waiting)} of its lines have not been recorded")
     args.out.mkdir(parents=True, exist_ok=True)
     names, own = s.names(), s.own()
     whole = round(args.minutes * 60 * R)
@@ -178,10 +181,7 @@ def main():
             continue
         gap = 0.55
         if what == "say":
-            path = recorded(rest[0])
-            if not path:
-                raise SystemExit(f"{rest[0]} has not been recorded; see --lines")
-            sound = heard(path)
+            sound = heard(recorded(rest[0]))
         elif what == "voice":
             sound = heard(s.SAID / rest)
         elif what == "read":

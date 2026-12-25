@@ -7,8 +7,8 @@
  {"id": "id6", "voice": "gravel", "say": "They counted him with the criminals, and he let them, for you. Radio Branded."},
  {"id": "id7", "voice": "gravel", "say": "No saint without a past. No sinner without a road home. Radio Branded."},
  {"id": "id8", "voice": "roots", "say": "Straight from the Book, and straight down the road. This is Radio Branded."},
- {"id": "id9", "voice": "roots", "say": "Radio Branded. Day and night, at branded four life dot net, slash radio."},
- {"id": "id10", "voice": "gravel", "say": "Know somebody who needs this? Send them to branded four life dot net, slash radio."},
+ {"id": "id9", "voice": "roots", "say": "Radio Branded. Day and night, at branded, the number four, life, dot net, slash radio."},
+ {"id": "id10", "voice": "gravel", "say": "Know somebody who needs this? Send them to branded, the number four, life, dot net, slash radio."},
  {"id": "dawn", "voice": "roots", "show": "dawn", "say": "Morning. Boots on, coffee up. Before the day gets hold of you, let God have it first. This is Saddle Up, on Radio Branded."},
  {"id": "road", "voice": "roots", "show": "road", "say": "Open road ahead, and the oldest stories there are. Settle in and ride. This is Open Road, on Radio Branded."},
  {"id": "noon", "voice": "roots", "show": "noon", "say": "It's high noon. Whatever you're carrying, set it down a while. Here is Jesus, straight from the Gospels. This is High Noon Gospel."},
@@ -16,5 +16,6 @@
  {"id": "home", "voice": "gravel", "show": "home", "say": "If you left a long time ago, and you're wondering whether the light's still on, it is. This is The Long Way Home."},
  {"id": "camp", "voice": "gravel", "show": "camp", "say": "Fire's burning low. Time for the hard questions, and the God who isn't scared of them. This is Campfire."},
  {"id": "night", "voice": "gravel", "show": "night", "say": "Still awake? So is he. The one who watches over you does not sleep. These are the Psalms. This is Night Watch."},
- {"id": "weekly", "voice": "roots", "say": "This is Scars and Mercy. The half hour for people with a past, and the God who is not done with them."}
+ {"id": "weekly", "voice": "roots", "say": "This is The Rough Road. The half hour for people with a past, and the God who is not done with them."},
+ {"id": "close", "voice": "roots", "say": "You can hear us any hour, at branded, the number four, life, dot net, slash radio. This is Radio Branded. There is room for you here. We will see you next week."}
 ]

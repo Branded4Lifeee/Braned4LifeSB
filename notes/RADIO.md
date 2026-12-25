@@ -10,7 +10,7 @@ Owner 2026-12-25: "make like an [outlaw] christian radio station"; "Do online bu
 - To try it before publishing: serve the folder build.py wrote and run `wrangler dev --var STATION_FILES:http://localhost:<port>`.
 - Not offered in the United Kingdom, like the other stations: some pieces quote the King James.
 - Owner 2026-12-25: the station names no town or state anywhere, in words or on the air. Times are "station time".
-- The weekly show is "Scars and Mercy" (owner, 2026-12-25; before that it had another name). A new one every Sunday at 4 PM, again on Wednesday at 7 PM, counted from Sunday 27 December 2026 (`since` in build.py); after the last it starts from the first again.
+- The weekly show is "The Rough Road" (owner, 2026-12-25; before that it had another name). A new one every Sunday at 4 PM, again on Wednesday at 7 PM, counted from Sunday 27 December 2026 (`since` in build.py); after the last it starts from the first again.
 - Owner 2026-12-25: not "outlaw" or "outlaws" anywhere: "idk if we should call it outlaws if we arnt a 1% group". It is the name of a real club. The station says "rough road gospel".
 - The shows read the whole Bible between them, once by each of three readers, and take it up every day where they stopped. Making the readings again (workflow "Station" with `readings` ticked, only after shows.txt changes) takes an hour and a half; without it only the station's own words and the weekly shows are made. Files over 1.5 GB are split, and have the time they were made in their names, so that a listener with the last list is not disturbed.
 - The short address, said on the air, is branded4life.net/radio.
