@@ -44,7 +44,7 @@ def fetch(address, path):
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
         part = path.with_name(path.name + ".part")
-        subprocess.run(["curl", "-sSfL", "--retry", "5", "--retry-all-errors", "-o", str(part), address], check=True)
+        subprocess.run(["curl", "-sSfL", "--retry", "15", "--retry-delay", "12", "--retry-all-errors", "-o", str(part), address], check=True)
         part.rename(path)
     return path
 
