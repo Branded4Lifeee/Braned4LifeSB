@@ -20,7 +20,7 @@ export const radio = $state({
   now: 0,
 });
 
-/** Tucson is seven hours behind UTC all year. */
+/** Station time is seven hours behind UTC all year. */
 export const hourThere = (secs: number) => (((secs / 3600 - 7) % 24) + 24) % 24;
 
 let audio: HTMLAudioElement | null = null;

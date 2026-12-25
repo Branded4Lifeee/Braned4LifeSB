@@ -4091,14 +4091,14 @@
  "Thursdays": "Thứ Năm",
  "Fridays": "Thứ Sáu",
  "Saturdays": "Thứ Bảy",
- "Outlaw Christian radio from Tucson, Arizona. Scripture, day and night, for people with a past.": "Đài Cơ Đốc “ngoài vòng pháp luật” từ Tucson, Arizona. Kinh Thánh, ngày và đêm, cho những người có một quá khứ.",
+ "Outlaw Christian radio. Scripture, day and night, for people with a past.": "Đài Cơ Đốc “ngoài vòng pháp luật”. Kinh Thánh, ngày và đêm, cho những người có một quá khứ.",
  "Listen live": "Nghe trực tiếp",
  "The signal was lost. Try again.": "Mất tín hiệu. Hãy thử lại.",
  "Read along": "Đọc theo",
- "{time} in Tucson": "{time} tại Tucson",
+ "Station time: {time}": "Giờ của đài: {time}",
  "Every week": "Mỗi tuần",
  "This week: {title}": "Tuần này: {title}",
- "All times are Tucson time. Some of the voices are computer voices. The stream uses about 43 MB an hour.": "Tất cả là giờ Tucson. Một số giọng là giọng máy tính. Luồng phát dùng khoảng 43 MB mỗi giờ.",
+ "All times are station time, seven hours behind UTC. Some of the voices are computer voices. The stream uses about 43 MB an hour.": "Tất cả là giờ của đài, chậm hơn UTC bảy giờ. Một số giọng là giọng máy tính. Luồng phát dùng khoảng 43 MB mỗi giờ.",
  "Radio Branded is not on the air right now. Try again in a little while.": "Radio Branded hiện không phát sóng. Hãy thử lại sau ít phút.",
  "Other stations": "Các đài khác"
 }

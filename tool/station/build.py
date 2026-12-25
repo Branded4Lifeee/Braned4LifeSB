@@ -17,7 +17,7 @@ from pathlib import Path
 
 import sound as s
 
-# When the weekly half hour is on, in Tucson; 0 is Sunday.
+# When the weekly half hour is on, in station time; 0 is Sunday.
 WEEKLY = {"name": "Outlaws Welcome", "under": "The half hour for people with a past", "on": [{"day": 0, "hour": 16}, {"day": 3, "hour": 19}]}
 
 

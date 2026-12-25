@@ -120,7 +120,7 @@ class _BrandedStationState extends State<BrandedStation> {
               const SizedBox(height: 72),
               Text(
                 t(
-                  'Outlaw Christian radio from Tucson, Arizona. Scripture, '
+                  'Outlaw Christian radio. Scripture, '
                   'day and night, for people with a past.',
                 ),
                 style: const TextStyle(color: bone, height: 1.4),

@@ -4091,14 +4091,14 @@
  "Thursdays": "Le jeudi",
  "Fridays": "Le vendredi",
  "Saturdays": "Le samedi",
- "Outlaw Christian radio from Tucson, Arizona. Scripture, day and night, for people with a past.": "Radio chrétienne hors-la-loi de Tucson, en Arizona. L’Écriture, jour et nuit, pour ceux qui ont un passé.",
+ "Outlaw Christian radio. Scripture, day and night, for people with a past.": "Radio chrétienne hors-la-loi. L’Écriture, jour et nuit, pour ceux qui ont un passé.",
  "Listen live": "Écouter en direct",
  "The signal was lost. Try again.": "Le signal est perdu. Réessayez.",
  "Read along": "Lire en même temps",
- "{time} in Tucson": "{time} à Tucson",
+ "Station time: {time}": "Heure de la station : {time}",
  "Every week": "Chaque semaine",
  "This week: {title}": "Cette semaine : {title}",
- "All times are Tucson time. Some of the voices are computer voices. The stream uses about 43 MB an hour.": "Toutes les heures sont celles de Tucson. Certaines voix sont des voix d’ordinateur. Le flux consomme environ 43 Mo par heure.",
+ "All times are station time, seven hours behind UTC. Some of the voices are computer voices. The stream uses about 43 MB an hour.": "Toutes les heures sont celles de la station, sept heures de moins que l’UTC. Certaines voix sont des voix d’ordinateur. Le flux consomme environ 43 Mo par heure.",
  "Radio Branded is not on the air right now. Try again in a little while.": "Radio Branded n’est pas à l’antenne pour le moment. Réessayez dans un instant.",
  "Other stations": "Autres stations"
 }

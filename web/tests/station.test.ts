@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { DAY, FRAME, RATE, dayOf, dayStart, onAir, tucson, type Recording, type Station } from '../worker/station/clock';
+import { DAY, FRAME, RATE, dayOf, dayStart, onAir, stationTime, type Recording, type Station } from '../worker/station/clock';
 
 let at = 0;
 const rec = (title: string, secs: number): Recording => {
@@ -21,16 +21,16 @@ const station: Station = {
   hush: rec('hush', 60),
   weekly: { name: 'Outlaws Welcome', under: '', on: [{ day: 0, hour: 16 }], episodes: [rec('First', 1710), rec('Second', 1710)] },
 };
-// Friday, 25 December 2026, 5 in the morning in Tucson.
+// Friday, 25 December 2026, 5 in the morning, station time.
 const FRIDAY = Date.UTC(2026, 11, 25, 12) / 1000;
 
 describe('the station clock', () => {
-  it('begins its day at five in Tucson', () => {
+  it('begins its day at five, station time', () => {
     expect(dayStart(FRIDAY)).toBe(FRIDAY);
     expect(dayStart(FRIDAY - 1)).toBe(FRIDAY - DAY);
     expect(dayStart(FRIDAY + DAY - 1)).toBe(FRIDAY);
-    expect(tucson(FRIDAY)).toBe('5 AM');
-    expect(tucson(FRIDAY + 7.5 * 3600)).toBe('12:30 PM');
+    expect(stationTime(FRIDAY)).toBe('5 AM');
+    expect(stationTime(FRIDAY + 7.5 * 3600)).toBe('12:30 PM');
   });
   it('leaves no gap and ends on time, every day', () => {
     for (let d = 0; d < 20; d++) {

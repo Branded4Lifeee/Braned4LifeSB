@@ -1,6 +1,6 @@
 <script lang="ts">
   // The station's own page: the day as the dial of an old radio, with the
-  // needle where the clock is in Tucson.
+  // needle where the clock is, in station time.
   import type { Book } from '../data';
   import type { Place } from '../settings.svelte';
   import { t } from '../i18n/index.svelte';
@@ -51,7 +51,7 @@
 
   <div class="front">
     <h1>Radio Branded</h1>
-    <p class="tag">{t('Outlaw Christian radio from Tucson, Arizona. Scripture, day and night, for people with a past.')}</p>
+    <p class="tag">{t('Outlaw Christian radio. Scripture, day and night, for people with a past.')}</p>
 
     <div class="deck">
       <button class="go" onclick={() => (away ? play() : stop())}>
@@ -71,7 +71,7 @@
       {#each [5, 11, 17, 23] as h}<b style="left:{along(h)}%">{clock(h)}</b>{/each}
       <em style="left:{along(hour)}%"></em>
     </div>
-    <p class="time">{t('{time} in Tucson', { time: clock(hour) })}</p>
+    <p class="time">{t('Station time: {time}', { time: clock(hour) })}</p>
   </div>
 </section>
 
@@ -93,7 +93,7 @@
       <p class="when">{radio.told.weekly.on.map((w) => `${DAYS[w.day]} ${clock(w.hour)}`).join(' · ')}</p>
     </div>
   {/if}
-  <p class="quiet small">{t('All times are Tucson time. Some of the voices are computer voices. The stream uses about 43 MB an hour.')}</p>
+  <p class="quiet small">{t('All times are station time, seven hours behind UTC. Some of the voices are computer voices. The stream uses about 43 MB an hour.')}</p>
 {/if}
 
 <style>

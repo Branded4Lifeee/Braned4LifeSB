@@ -233,7 +233,7 @@
     {#if verses[verse]}{#key verse}<p class="spoken now" class:long={verses[verse].text.length > 220}>{verses[verse].text}</p>{/key}{/if}
   {:else if it.kind === 'radio'}
     <img class="fill cover slow" src={it.pic} alt="" /><div class="fill shade"></div>
-    <div class="tuned"><h1>Radio Branded</h1><p>{going ? onAir || 'Live from Tucson, Arizona' : 'Off. Press OK to listen.'}</p></div>
+    <div class="tuned"><h1>Radio Branded</h1><p>{going ? onAir || 'Live, day and night' : 'Off. Press OK to listen.'}</p></div>
   {/if}
   {#if trouble}<p class="trouble" role="alert">{trouble}</p>{/if}
   <div class="told" class:gone={!told && going}>

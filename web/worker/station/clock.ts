@@ -2,8 +2,8 @@
 // hears the same thing at the same moment and nothing has to be kept running.
 // notes/RADIO.md says how the recordings are made.
 
-/** Tucson keeps the same time all year: seven hours behind UTC. */
-const TUCSON = 7 * 3600;
+/** Station time is the same all year: seven hours behind UTC. */
+const BEHIND = 7 * 3600;
 /** The station's day begins with its first show, at five in the morning. */
 const DAWN = 5 * 3600;
 export const DAY = 86400;
@@ -18,7 +18,7 @@ export type Recording = [title: string, ref: string, file: string, at: number, s
 
 export interface Show {
   id: string;
-  /** The hour it starts, in Tucson. */
+  /** The hour it starts, in station time. */
   from: number;
   name: string;
   under: string;
@@ -53,7 +53,7 @@ export const secondsOf = (r: Recording) => r[4] / RATE;
 
 /** When the station's day that [now] falls in began. */
 export function dayStart(now: number): number {
-  const shift = TUCSON + DAWN;
+  const shift = BEHIND + DAWN;
   return Math.floor((now - shift) / DAY) * DAY + shift;
 }
 
@@ -73,7 +73,7 @@ export function dayOf(station: Station, start: number): Piece[] {
 
   // The weekly show, at the first gap after its hour.
   const { weekly } = station;
-  const weekday = new Date((start - TUCSON) * 1000).getUTCDay();
+  const weekday = new Date((start - BEHIND) * 1000).getUTCDay();
   const special = weekly.on
     .filter((slot) => slot.day === weekday && slot.hour >= DAWN / 3600 && weekly.episodes.length)
     .map((slot) => start + slot.hour * 3600 - DAWN)
@@ -124,9 +124,9 @@ export function onAir(station: Station, now: number, ahead = 0): Piece[] {
   return pieces.filter((p) => p.start + p.secs > now && p.start <= now + ahead);
 }
 
-/** The hour and minutes in Tucson, as "4 PM" or "4:30 PM". */
-export function tucson(at: number): string {
-  const d = new Date((at - TUCSON) * 1000);
+/** The hour and minutes of station time, as "4 PM" or "4:30 PM". */
+export function stationTime(at: number): string {
+  const d = new Date((at - BEHIND) * 1000);
   const h = d.getUTCHours();
   const m = d.getUTCMinutes();
   return `${h % 12 || 12}${m ? `:${String(m).padStart(2, '0')}` : ''} ${h < 12 ? 'AM' : 'PM'}`;
