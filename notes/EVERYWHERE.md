@@ -1,6 +1,6 @@
 # Phase 15: Everywhere
 
-Owner 2026-12-25: "Start phase 15". Nothing is pushed or released until the owner says so.
+Owner 2026-12-25: "Start phase 15". Owner the same day: "Publish it" (website and app 2.6.0; the prison edition stays unpublished).
 
 | Code | What | State |
 |---|---|---|
