@@ -1,12 +1,14 @@
 # Outlaws Welcome, one: The cave. Read by tool/station/episode.py, which says what the marks mean.
 title | The cave
 ref | 1SA 22:1
+host | roots
 
 own | station-weekly
 say | If life ran you off the road, you are in the right place. If you are riding clean and strong tonight, there is room for you too. Pull in. Cut the engine.
 say | Every week we take half an hour, open the Book, and find somebody who had no business being loved by God, and got loved anyway.
 say | Tonight, a cave. And four hundred men nobody wanted.
 music | 7
+host | gravel
 say | David is a young man. He killed the giant. They sang songs about him in the street. Then King Saul heard the songs, and Saul wanted him dead.
 say | So David runs. No army. No food but the bread a priest gave him. He runs so far, and so scared, that he ends up in Gath. That is Goliath's home town. And when they recognize him there, he scratches at the doors and lets spit run down his beard, so they will think he has lost his mind.
 say | The hero of Israel, drooling on a gate. That is where this story starts.
@@ -60,6 +62,7 @@ say | So here is what I want to leave with you. Nobody here is telling you that 
 say | If you want to come home, then come. You do not need fancy words. You can say these with me, if they are true for you.
 say | Lord Jesus. I have run long enough. I have done wrong, and I cannot fix it. I believe you died for me, and that you are alive. Remember me. Take me in. Teach me to walk with you. Amen.
 music | 5
+host | roots
 say | If you prayed that, tell somebody. Find a church that opens the Bible, and walk in the door just as you are. And if tonight is heavy, and you are thinking about ending your life, please do not sit alone with it. In the United States you can call or text nine, eight, eight, any hour, and somebody will answer.
 own | psalm-121
 music | 8

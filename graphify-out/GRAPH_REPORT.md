@@ -1,7 +1,7 @@
 # Graph Report - Gecko-Bible  (2026-12-25)
 
 ## Corpus Check
-- 1373 files · ~2,100,184 words
+- 1373 files · ~2,100,229 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 328 file(s) not represented in the graph (top: .xml 233, .gz 22, .ttf 20)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `bd3f3818`
+- Built from commit: `bf05d398`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -2346,7 +2346,7 @@ Cohesion: 0.50
 Nodes (3): Pass it phone to phone (J15), Phase 15: Everywhere, The big screen (J18)
 
 ## Knowledge Gaps
-- **8337 isolated node(s):** `appVersion`, `appBuild`, `updates`, `OnAir`, `client` (+8332 more)
+- **8337 isolated node(s):** `build`, `centre`, `color`, `_count`, `createState` (+8332 more)
   These have ≤1 connection - possible missing edges or undocumented components. (Counts symbols only; 13810 node(s) total have ≤1 connection when file, concept and rationale nodes are included.)
 - **48 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
@@ -2354,16 +2354,16 @@ Nodes (3): Pass it phone to phone (J15), Phase 15: Everywhere, The big screen (J
 _Questions this graph is uniquely positioned to answer:_
 
 - **Why does `New in 0.33.0` connect `ShareProvider` to `Branded 4 Life Study Bible handoff`, `MeaningIndex`?**
-  _High betweenness centrality (0.168) - this node is a cross-community bridge._
-- **What connects `appVersion`, `appBuild`, `updates` to the rest of the system?**
+  _High betweenness centrality (0.187) - this node is a cross-community bridge._
+- **What connects `build`, `centre`, `color` to the rest of the system?**
   _8337 weakly-connected nodes found - possible documentation gaps or missing edges._
 - **Should `journey_screen.dart` be split into smaller, more focused modules?**
   _Cohesion score 0.00993531475922716 - nodes in this community are weakly interconnected._
 - **Why does `ShareProvider` connect `ShareProvider` to `.onMethodCall`?**
-  _High betweenness centrality (0.167) - this node is a cross-community bridge._
+  _High betweenness centrality (0.186) - this node is a cross-community bridge._
 - **Should `Today.svelte` be split into smaller, more focused modules?**
   _Cohesion score 0.03071895424836601 - nodes in this community are weakly interconnected._
-- **Why does `Open decisions` connect `Topics.svelte` to `books`, `Branded 4 Life Study Bible handoff`, `Widgets.kt`, `studybible/MainActivity.kt`, `Packs.svelte`, `StudyPanel.svelte`?**
-  _High betweenness centrality (0.163) - this node is a cross-community bridge._
+- **Why does `Study` connect `ShareProvider` to `store.ts`, `Mine.svelte`?**
+  _High betweenness centrality (0.169) - this node is a cross-community bridge._
 - **Should `books` be split into smaller, more focused modules?**
   _Cohesion score 0.0212987012987013 - nodes in this community are weakly interconnected._

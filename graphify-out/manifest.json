@@ -3660,9 +3660,9 @@
     "semantic_hash": ""
   },
   "notes/HANDOFF.md": {
-    "mtime": 1798228867.2219493,
-    "seen": 1798228939.650432,
-    "ast_hash": "e65c16127c1c55c506ad126a67ccd60d",
+    "mtime": 1798231015.678889,
+    "seen": 1798231023.457562,
+    "ast_hash": "4097785100909b881c6a2a541ac738d9",
     "semantic_hash": ""
   },
   "notes/HELPLINES.md": {
@@ -14256,9 +14256,9 @@
     "semantic_hash": ""
   },
   "notes/RADIO.md": {
-    "mtime": 1798228867.213714,
-    "seen": 1798228939.650554,
-    "ast_hash": "4bbbb09a11d575a6808ad45993921601",
+    "mtime": 1798231015.6769352,
+    "seen": 1798231023.4577508,
+    "ast_hash": "34d167dad9848cfe995530820c21df15",
     "semantic_hash": ""
   },
   "tool/station/shows.txt": {
@@ -14313,6 +14313,312 @@
     "mtime": 1798214032.365573,
     "seen": 1798215265.6849077,
     "ast_hash": "3910f7e80d2a8242ead24200d6380f7c",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-01.ogg": {
+    "mtime": 1798230927.447874,
+    "seen": 1798231023.476841,
+    "ast_hash": "ea8ab7cb32dead0f1fd4bddef4881f45",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-02.ogg": {
+    "mtime": 1798230927.567874,
+    "seen": 1798231023.4768426,
+    "ast_hash": "3ce686b148b0cb92594106579ee8c85c",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-03.ogg": {
+    "mtime": 1798230927.647874,
+    "seen": 1798231023.476845,
+    "ast_hash": "facb6babb3d6434d8dc2e50e610bdc87",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-04.ogg": {
+    "mtime": 1798230927.779874,
+    "seen": 1798231023.4768467,
+    "ast_hash": "ec8d904ed8397f83c4dbee93e9d7a0a6",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-05.ogg": {
+    "mtime": 1798230927.9438741,
+    "seen": 1798231023.4768486,
+    "ast_hash": "901705c55f92c7208ec840e7230f2508",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-06.ogg": {
+    "mtime": 1798230928.043874,
+    "seen": 1798231023.4768503,
+    "ast_hash": "19b974936c39c561cb9d77a3029d6e44",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-07.ogg": {
+    "mtime": 1798230928.179874,
+    "seen": 1798231023.4768517,
+    "ast_hash": "0dc97ca4078e0a9af128956359caa99d",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-08.ogg": {
+    "mtime": 1798230928.291874,
+    "seen": 1798231023.476853,
+    "ast_hash": "c8241d96ff2be873fdc9ccc1907cbd8f",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-09.ogg": {
+    "mtime": 1798230928.447874,
+    "seen": 1798231023.4768543,
+    "ast_hash": "7cec661b1b6c8fb08cdc02bc81522819",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-10.ogg": {
+    "mtime": 1798230928.619874,
+    "seen": 1798231023.4768555,
+    "ast_hash": "f0f3d44ea0e48ac6d8aca110f620c545",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-11.ogg": {
+    "mtime": 1798230928.743874,
+    "seen": 1798231023.4768565,
+    "ast_hash": "852a4df13a22d8127d10cd3fa0ae362c",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-12.ogg": {
+    "mtime": 1798230928.875874,
+    "seen": 1798231023.4768581,
+    "ast_hash": "1d4ae620fb4996a7c53e34c15e2c0a9f",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-13.ogg": {
+    "mtime": 1798230928.987874,
+    "seen": 1798231023.4768593,
+    "ast_hash": "458d319a308000632ce3a20075b1d0d4",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-14.ogg": {
+    "mtime": 1798230929.1998742,
+    "seen": 1798231023.476861,
+    "ast_hash": "da39828d6c3d6fe164c1c41b9926819a",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-15.ogg": {
+    "mtime": 1798230929.3078742,
+    "seen": 1798231023.476863,
+    "ast_hash": "6d6eaf6ed6266e73656f46341c8d73bb",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-16.ogg": {
+    "mtime": 1798230929.4438741,
+    "seen": 1798231023.4768643,
+    "ast_hash": "3e5c0d518b520a557f68a10fda52456e",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-17.ogg": {
+    "mtime": 1798230929.5838742,
+    "seen": 1798231023.4768655,
+    "ast_hash": "5e124f0d7be9823ca08ca495d96f1161",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-18.ogg": {
+    "mtime": 1798230929.703874,
+    "seen": 1798231023.4768674,
+    "ast_hash": "8312aca0ba3bb7cbaceaf3c8e46ae25a",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-19.ogg": {
+    "mtime": 1798230929.799874,
+    "seen": 1798231023.4768686,
+    "ast_hash": "d941e557dfc68e1340b2faf7595938e8",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-20.ogg": {
+    "mtime": 1798230929.927874,
+    "seen": 1798231023.4768698,
+    "ast_hash": "5b3c21380d0a27d476fa73fc072c4845",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-21.ogg": {
+    "mtime": 1798230930.095874,
+    "seen": 1798231023.4768715,
+    "ast_hash": "20f464d81ec2ed1f0a8c2a207c3c75e2",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-22.ogg": {
+    "mtime": 1798230930.203874,
+    "seen": 1798231023.4768732,
+    "ast_hash": "4025c592aacb8d41b3168f2b8d4c094f",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-23.ogg": {
+    "mtime": 1798230930.2838743,
+    "seen": 1798231023.4768748,
+    "ast_hash": "ed5258f07dcf6582691cb212eb082727",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-24.ogg": {
+    "mtime": 1798230930.411874,
+    "seen": 1798231023.476876,
+    "ast_hash": "26e446dae5dfcf1715fc887c21c56aaa",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-25.ogg": {
+    "mtime": 1798230930.559874,
+    "seen": 1798231023.4768775,
+    "ast_hash": "c6b3884821e93d88f0df7f65b064ae4b",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-26.ogg": {
+    "mtime": 1798230930.6998742,
+    "seen": 1798231023.4768786,
+    "ast_hash": "b88ad49a7c1de23b52504d7f97b29a8a",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-27.ogg": {
+    "mtime": 1798230930.8398743,
+    "seen": 1798231023.47688,
+    "ast_hash": "3a5a4b6ec21d94d5e00ffbd71526bd6a",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-28.ogg": {
+    "mtime": 1798230931.0158741,
+    "seen": 1798231023.4768817,
+    "ast_hash": "ecd2fd121fca3e6cca2bea8338a37be8",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-29.ogg": {
+    "mtime": 1798230931.1078742,
+    "seen": 1798231023.476883,
+    "ast_hash": "c6dc4a417f29bdabce10cf95d9b5f494",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-30.ogg": {
+    "mtime": 1798230931.2438743,
+    "seen": 1798231023.4768841,
+    "ast_hash": "a0b974f6bbd78f3f914fe6d6884258b8",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-31.ogg": {
+    "mtime": 1798230931.3678741,
+    "seen": 1798231023.4768853,
+    "ast_hash": "d5efc419d16519b369e1d89a5513e6d3",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-32.ogg": {
+    "mtime": 1798230931.5278742,
+    "seen": 1798231023.4768865,
+    "ast_hash": "6b7c806e1ba84b244f4e6a07ffd5b0a5",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-33.ogg": {
+    "mtime": 1798230931.7278743,
+    "seen": 1798231023.4768875,
+    "ast_hash": "1cc9dd37983323121e6ca5d7bfc014bc",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-34.ogg": {
+    "mtime": 1798230931.8558743,
+    "seen": 1798231023.476889,
+    "ast_hash": "de6e95913c49c1c3cb904163ebdc0a16",
+    "semantic_hash": ""
+  },
+  "tool/station/said/001-35.ogg": {
+    "mtime": 1798230931.9718742,
+    "seen": 1798231023.47689,
+    "ast_hash": "d0207691dd32c5a8d5d7789ea1b40000",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-camp.ogg": {
+    "mtime": 1798230932.0798743,
+    "seen": 1798231023.4768922,
+    "ast_hash": "9dce35a2c1e196cc13bc67863f6c534b",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-dawn.ogg": {
+    "mtime": 1798230932.2278743,
+    "seen": 1798231023.4768934,
+    "ast_hash": "d74717fdb77805e2d47a96a91b31ad17",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-home.ogg": {
+    "mtime": 1798230932.3278742,
+    "seen": 1798231023.4768953,
+    "ast_hash": "5b94e97c68b29e3d358d0a1c6b9e474f",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-id1.ogg": {
+    "mtime": 1798230932.4398742,
+    "seen": 1798231023.4768968,
+    "ast_hash": "7a84f25c0ad4e90500380e0ab53b0daa",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-id2.ogg": {
+    "mtime": 1798230932.5358744,
+    "seen": 1798231023.4768982,
+    "ast_hash": "f45f45df72209b651af6210521ba894d",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-id3.ogg": {
+    "mtime": 1798230932.6238742,
+    "seen": 1798231023.4768996,
+    "ast_hash": "c12040e7612ca75bf2aef73027983140",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-id4.ogg": {
+    "mtime": 1798230932.7238743,
+    "seen": 1798231023.4769008,
+    "ast_hash": "f9cf5232e6b6856124291dba38dea7da",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-id5.ogg": {
+    "mtime": 1798230932.8078742,
+    "seen": 1798231023.4769027,
+    "ast_hash": "507772b90a4b6ca5e5931e9297a0f9d0",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-id6.ogg": {
+    "mtime": 1798230932.9078743,
+    "seen": 1798231023.4769044,
+    "ast_hash": "da1366947994190aed828cdf816ce7fb",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-id7.ogg": {
+    "mtime": 1798230933.0198743,
+    "seen": 1798231023.4769058,
+    "ast_hash": "b958b4afa605bf81c824f1077647e481",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-id8.ogg": {
+    "mtime": 1798230933.1118743,
+    "seen": 1798231023.4769077,
+    "ast_hash": "0819e85d3d1033788e0818ba440c1df6",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-night.ogg": {
+    "mtime": 1798230933.2318742,
+    "seen": 1798231023.4769092,
+    "ast_hash": "549ab95dc106ed8b5b6e68dc18d5d560",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-noon.ogg": {
+    "mtime": 1798230933.3638744,
+    "seen": 1798231023.4769106,
+    "ast_hash": "5e42f10cf7f9dc78366652021d1aba2e",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-outlaws.ogg": {
+    "mtime": 1798230933.5038743,
+    "seen": 1798231023.4769118,
+    "ast_hash": "2165bb3632f9d3537496d668c5945e2f",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-road.ogg": {
+    "mtime": 1798230933.6278744,
+    "seen": 1798231023.4769135,
+    "ast_hash": "61c3e99f9bcb64a3e027100a3ef4bbf9",
+    "semantic_hash": ""
+  },
+  "tool/station/said/station-weekly.ogg": {
+    "mtime": 1798230933.7158744,
+    "seen": 1798231023.476915,
+    "ast_hash": "3f220e3cc704b3f391c4d6313f04f4d4",
     "semantic_hash": ""
   },
   "web/package-lock.json": {

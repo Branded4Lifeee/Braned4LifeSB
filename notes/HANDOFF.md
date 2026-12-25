@@ -22,7 +22,7 @@
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
-- 2026-12-25: 2.6.1 (build 76) takes the name of the town off the station everywhere. Next: two new hosts, gravel and roots, are being recorded for the station and its half hour; then run the workflow "Station".
+- 2026-12-25: 2.6.1 (build 76) takes the name of the town off the station everywhere. Two new hosts, gravel and roots, speak on the station and its half hour.
 
 **Everywhere, phase 15 of the ideas list (being built since 2026-12-25; owner: "Start phase 15"):** the sermon in my language, Radio Branded, the big screen edition, pass it phone to phone, the prison and recovery edition. Tracker in notes/EVERYWHERE.md, the station in notes/RADIO.md, the prison and recovery edition in notes/INSIDE.md; read them first. All five are written, version 2.6.0+75 is set, tests pass. Owner 2026-12-25: "Publish it". Live on the website, the radio playing, and released as 2.6.0 (build 75) the same day. The prison edition is not published. After a change to tool/station run the workflow "Station".
 

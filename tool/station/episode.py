@@ -5,6 +5,7 @@
 Writes <name>.mp3 (28:30 to the second, stereo, 192 kbit/s, -16 LUFS) and
 <name>.txt, the cue sheet a station asks for. A line of the script is one of:
 
+    host | gravel          who says the lines from here on: gravel or roots (tool/voices/cast/)
     say | words             the host. Recorded as said/001-<n>.ogg, n counting these lines
     voice | file.m4a        a recording of a person, from said/, in place of the host
     read | hays LUK 15:11-32     verses, read by hays, souer, gilbert or cast
@@ -38,15 +39,18 @@ READERS = {"hays": "Barry Hays", "souer": "Bob Souer", "gilbert": "Jordan Gilber
 
 
 def script(path):
-    """[(what, rest)], with each of the host's lines given its number."""
-    out, said = [], 0
+    """[(what, rest)], with each of the host's lines given its number and voice."""
+    out, said, host = [], 0, "gravel"
     for line in path.read_text().splitlines():
         if not line.strip() or line[0] == "#":
             continue
         what, rest = [bit.strip() for bit in line.split("|", 1)]
+        if what == "host":
+            host = rest
+            continue
         if what == "say":
             said += 1
-            rest = (f"{path.stem[:3]}-{said:02d}", rest)
+            rest = (f"{path.stem[:3]}-{said:02d}", host, rest)
         out.append((what, rest))
     return out
 
@@ -56,10 +60,10 @@ def recorded(name):
 
 
 def missing():
-    lines = {f"station-{line['id']}": line["say"] for line in s.spots()}
+    lines = {f"station-{line['id']}": [line["voice"], line["say"]] for line in s.spots()}
     for path in sorted((s.HERE / "weekly").glob("*.txt")):
-        lines.update(dict(rest for what, rest in script(path) if what == "say"))
-    return {name: ["deep", words] for name, words in lines.items() if not recorded(name)}
+        lines.update({name: [voice, words] for what, rest in script(path) if what == "say" for name, voice, words in [rest]})
+    return {name: line for name, line in lines.items() if not recorded(name)}
 
 
 def heard(path, first=None, last=None):
@@ -201,7 +205,7 @@ def main():
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(R), "-ac", "2", "-i", "pipe:0", "-ar", "44100", "-c:a", "libmp3lame", "-b:a", "192k",
                     "-metadata", f"title={title}", "-metadata", "artist=Radio Branded", "-metadata", "album=Outlaws Welcome", str(path)], input=raw, check=True)
     length = f"{int(args.minutes)}:{round(args.minutes % 1 * 60):02d}"
-    sheet = [title, f"{head['ref']} and others. {length}. Radio Branded, Tucson, Arizona. help@branded4life.net", "", *cues, "",
+    sheet = [title, f"{head['ref']} and others. {length}. Radio Branded. help@branded4life.net", "", *cues, "",
              "The host and some readers are computer voices.",
              "Everything in it may be broadcast without a fee: the readings and the Bible texts are free of copyright in the United States, and the rest was made by the station.",
              "No advertising, no asking for money, nothing for or against anyone in an election."]
