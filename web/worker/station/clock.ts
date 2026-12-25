@@ -36,8 +36,9 @@ export interface Station {
   names: Recording[];
   /** Silence, to end the day on time. */
   hush: Recording;
-  /** The weekly half hour, newest last, and when it is on. */
-  weekly: { name: string; under: string; on: { day: number; hour: number }[]; episodes: Recording[] };
+  /** The weekly half hour, and when it is on. [since] is when the station's day
+   *  of its first Sunday began: a new one every week, then from the first again. */
+  weekly: { since?: number; name: string; under: string; on: { day: number; hour: number }[]; episodes: Recording[] };
 }
 
 export interface Piece {
@@ -79,6 +80,8 @@ export function dayOf(station: Station, start: number): Piece[] {
     .map((slot) => start + slot.hour * 3600 - DAWN)
     .sort((a, b) => a - b);
 
+  const week = weekly.since === undefined ? -1 : Math.max(0, Math.floor((start - weekly.since) / (7 * DAY)));
+
   station.shows.forEach((show, i) => {
     const until = i + 1 < station.shows.length ? start + station.shows[i + 1].from * 3600 - DAWN : end;
     if (show.opens) put(show.name, 'opening', show.opens);
@@ -92,7 +95,7 @@ export function dayOf(station: Station, start: number): Piece[] {
     for (let turnOf = 0; at < until; turnOf++) {
       if (special.length && at >= special[0]) {
         special.shift();
-        put(weekly.name, 'weekly', weekly.episodes[weekly.episodes.length - 1]);
+        put(weekly.name, 'weekly', turn(weekly.episodes, week));
         continue;
       }
       const room = until + over - at;

@@ -51,7 +51,7 @@
 
   <div class="front">
     <h1>Radio Branded</h1>
-    <p class="tag">{t('Outlaw Christian radio. Scripture, day and night, for people with a past.')}</p>
+    <p class="tag">{t('Rough road gospel radio. Scripture, day and night, for people with a past.')}</p>
 
     <div class="deck">
       <button class="go" onclick={() => (away ? play() : stop())}>

@@ -87,7 +87,7 @@ class RadioPlayer extends ChangeNotifier {
         station!.url,
         title: station!.name,
         subtitle: station!.isBranded
-            ? 'Outlaw Christian radio'
+            ? 'Rough road gospel radio'
             : 'Christian radio',
       );
     } catch (error) {

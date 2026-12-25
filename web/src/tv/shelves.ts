@@ -74,7 +74,7 @@ export function shelves(books: Book[], engravings: Engraving[], stories: Stories
     {
       name: 'Listen',
       items: [
-        { key: 'radio', kind: 'radio', title: 'Radio Branded', under: 'Live, day and night', about: 'Outlaw Christian radio. Scripture for people with a past.', pic: drawn('1SA 22:1'), small: drawn('1SA 22:1') },
+        { key: 'radio', kind: 'radio', title: 'Radio Branded', under: 'Live, day and night', about: 'Rough road gospel radio. Scripture for people with a past.', pic: drawn('1SA 22:1'), small: drawn('1SA 22:1') },
         { key: 'books', kind: 'books', title: 'Read me a chapter', under: 'All 66 books', about: 'Pick a book and a chapter. It is read aloud, and the words follow on the screen.', pic: drawn('EXO 34:1'), small: drawn('EXO 34:1') },
         ...(psalms as unknown as Parameters<typeof spoken>[1][]).map((p, i) => spoken('psalm', p, picture(`then-${wide[(i * 5) % wide.length].id}.webp`), picture(`then-${wide[(i * 5) % wide.length].id}-s.webp`))),
         ...(scenes as unknown as Parameters<typeof spoken>[1][]).map((s) => spoken('scene', s, drawn(s.ref), drawn(s.ref))),

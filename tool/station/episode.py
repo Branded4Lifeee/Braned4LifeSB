@@ -9,7 +9,8 @@ Writes <name>.mp3 (28:30 to the second, stereo, 192 kbit/s, -16 LUFS) and
     say | words             the host. Recorded as said/001-<n>.ogg, n counting these lines
     voice | file.m4a        a recording of a person, from said/, in place of the host
     read | hays LUK 15:11-32     verses, read by hays, souer, gilbert or cast
-    own | psalm-23          one of the site's own recordings, or station-<spot>
+    own | psalm-23          one of the site's own recordings, station-<spot>, or a line of another
+                            week, such as 001-33
     music | 6               the tune alone, for so many seconds
     music | fill            the tune, until the half hour is up; the last line
 
@@ -190,7 +191,10 @@ def main():
         elif what == "own":
             path = recorded(rest) or s.PICTURES / f"{rest}.mp3"
             sound, gap = heard(path), 0.9
-            cue("Opening" if rest.startswith("station-") else f"{own[rest][0]} ({own[rest][1]}), King James Bible; made by the station")
+            if rest == "station-weekly":
+                cue("Opening")
+            elif rest in own:
+                cue(f"{own[rest][0]} ({own[rest][1]}), King James Bible; made by the station")
         else:
             raise SystemExit(f"What is {what}?")
         if at + len(sound) > whole:
@@ -201,9 +205,9 @@ def main():
         raise SystemExit("The last line has to be: music | fill")
     path = args.out / f"{args.script.stem}.mp3"
     raw = np.clip(out, -0.97, 0.97).tobytes()
-    title = f"Outlaws Welcome: {head['title']}"
+    title = f"{s.WEEKLY}: {head['title']}"
     subprocess.run(["ffmpeg", "-y", "-v", "error", "-f", "f32le", "-ar", str(R), "-ac", "2", "-i", "pipe:0", "-ar", "44100", "-c:a", "libmp3lame", "-b:a", "192k",
-                    "-metadata", f"title={title}", "-metadata", "artist=Radio Branded", "-metadata", "album=Outlaws Welcome", str(path)], input=raw, check=True)
+                    "-metadata", f"title={title}", "-metadata", "artist=Radio Branded", "-metadata", f"album={s.WEEKLY}", str(path)], input=raw, check=True)
     length = f"{int(args.minutes)}:{round(args.minutes % 1 * 60):02d}"
     sheet = [title, f"{head['ref']} and others. {length}. Radio Branded. help@branded4life.net", "", *cues, "",
              "The host and some readers are computer voices.",

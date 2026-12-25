@@ -696,9 +696,9 @@
     "semantic_hash": ""
   },
   "lib/radio/radio_player.dart": {
-    "mtime": 1798212666.0300772,
-    "seen": 1798215265.682308,
-    "ast_hash": "2671c08a3cc4ea466b79e7f73092ce6e",
+    "mtime": 1798240142.8878078,
+    "seen": 1798240394.621727,
+    "ast_hash": "0fc86f486adecd3e075f89fd6e4664ae",
     "semantic_hash": ""
   },
   "lib/radio/radio_screen.dart": {
@@ -2556,33 +2556,33 @@
     "semantic_hash": ""
   },
   "web/src/lib/i18n/lists/de.json": {
-    "mtime": 1798228822.0701728,
-    "seen": 1798228939.6352305,
-    "ast_hash": "7bb649a1d8c7c1a986dfbbf3be6d4f9c",
+    "mtime": 1798240142.8928504,
+    "seen": 1798240394.6315923,
+    "ast_hash": "df71aa5350545a3fa8c48a602d7cc0a4",
     "semantic_hash": ""
   },
   "web/src/lib/i18n/lists/es.json": {
-    "mtime": 1798228822.062238,
-    "seen": 1798228939.635234,
-    "ast_hash": "c118e5a2b85cf82f15522e34ab296879",
+    "mtime": 1798240142.8906815,
+    "seen": 1798240394.631594,
+    "ast_hash": "8b1254fc1796a48f37fd87ce612abb91",
     "semantic_hash": ""
   },
   "web/src/lib/i18n/lists/fr.json": {
-    "mtime": 1798228822.0782235,
-    "seen": 1798228939.6352375,
-    "ast_hash": "f91a3b2ae9075ee8ebf793d40b7fa767",
+    "mtime": 1798240142.8948045,
+    "seen": 1798240394.6315963,
+    "ast_hash": "72a6ee23d19fa16c86ac1994ce68e2b9",
     "semantic_hash": ""
   },
   "web/src/lib/i18n/lists/it.json": {
-    "mtime": 1798228822.0860806,
-    "seen": 1798228939.6352406,
-    "ast_hash": "4ef33cc99f697d61098242547ed73080",
+    "mtime": 1798240142.8967452,
+    "seen": 1798240394.6315987,
+    "ast_hash": "a4d4f754f8f6275ad37d3c4c809d6cd5",
     "semantic_hash": ""
   },
   "web/src/lib/i18n/lists/vi.json": {
-    "mtime": 1798228822.0944614,
-    "seen": 1798228939.6352434,
-    "ast_hash": "c689e68c1d36becaedd9f9624bcb8b38",
+    "mtime": 1798240142.8981063,
+    "seen": 1798240394.6316016,
+    "ast_hash": "a9b52c77d766dac2e6bcdacfbb2ddd17",
     "semantic_hash": ""
   },
   "web/src/lib/i18n/msg.ts": {
@@ -3456,9 +3456,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798228867.1978383,
-    "seen": 1798228939.649536,
-    "ast_hash": "3b2badfe005de74010aee914181b223e",
+    "mtime": 1798240142.9001548,
+    "seen": 1798240394.6434028,
+    "ast_hash": "288c52976ce11cbb9424942ef90a13c4",
     "semantic_hash": ""
   },
   "README.md": {
@@ -3660,9 +3660,9 @@
     "semantic_hash": ""
   },
   "notes/HANDOFF.md": {
-    "mtime": 1798231015.678889,
-    "seen": 1798231023.457562,
-    "ast_hash": "4097785100909b881c6a2a541ac738d9",
+    "mtime": 1798240384.2905593,
+    "seen": 1798240394.6442347,
+    "ast_hash": "436a401a38231830f6a8f3209f4ee47e",
     "semantic_hash": ""
   },
   "notes/HELPLINES.md": {
@@ -9786,9 +9786,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/cast.yml": {
-    "mtime": 1798211172.544421,
-    "seen": 1798215265.6818612,
-    "ast_hash": "2fad9d1553994a773c9fb935c447e8a2",
+    "mtime": 1798240142.885559,
+    "seen": 1798240394.616885,
+    "ast_hash": "51367c708990f3aafb7710d87124d673",
     "semantic_hash": ""
   },
   "tool/sight/films.py": {
@@ -13926,9 +13926,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/station.yml": {
-    "mtime": 1798212938.5987308,
-    "seen": 1798215265.6818666,
-    "ast_hash": "3731dbbf616ffab158c3dbb75cc7c243",
+    "mtime": 1798240142.8847458,
+    "seen": 1798240394.6169083,
+    "ast_hash": "fffed0eaa9cedac250abf0814250c2e3",
     "semantic_hash": ""
   },
   "android/app/src/main/kotlin/net/branded4life/studybible/TvActivity.kt": {
@@ -14082,9 +14082,9 @@
     "semantic_hash": ""
   },
   "lib/radio/branded_station.dart": {
-    "mtime": 1798228822.031171,
-    "seen": 1798228939.623302,
-    "ast_hash": "122019dbf3fac39027d414a890349842",
+    "mtime": 1798240142.8875828,
+    "seen": 1798240394.6216686,
+    "ast_hash": "44bab59954fb7995c09c9cad2d4c17a8",
     "semantic_hash": ""
   },
   "test/hand_over_test.dart": {
@@ -14100,15 +14100,15 @@
     "semantic_hash": ""
   },
   "tool/station/build.py": {
-    "mtime": 1798228822.0337384,
-    "seen": 1798228939.6313179,
-    "ast_hash": "3413ce1a813eaff0e17aa722ea8b3b5c",
+    "mtime": 1798240142.8843298,
+    "seen": 1798240394.6284025,
+    "ast_hash": "dcfbeec3f0acc9eb6027496d481d1190",
     "semantic_hash": ""
   },
   "tool/station/episode.py": {
-    "mtime": 1798228822.034234,
-    "seen": 1798228939.6313205,
-    "ast_hash": "4a21aced6e0f82dec7ded1c065461ce9",
+    "mtime": 1798240142.884535,
+    "seen": 1798240394.6284053,
+    "ast_hash": "1038d2e24c49580384afe9eab83bbc71",
     "semantic_hash": ""
   },
   "tool/station/names.json": {
@@ -14118,15 +14118,15 @@
     "semantic_hash": ""
   },
   "tool/station/sound.py": {
-    "mtime": 1798212452.1224027,
-    "seen": 1798215265.682885,
-    "ast_hash": "a51532dd2f08c3597443e15c6d9286ce",
+    "mtime": 1798240384.2659514,
+    "seen": 1798240394.6284294,
+    "ast_hash": "fbc1f757374a8557ab2501b66755a534",
     "semantic_hash": ""
   },
   "tool/station/spots.json": {
-    "mtime": 1798228822.0377374,
-    "seen": 1798228939.631347,
-    "ast_hash": "f215a01eb858ca8a0f1526f04074efd8",
+    "mtime": 1798240384.2681468,
+    "seen": 1798240394.6284316,
+    "ast_hash": "54bf5127222bd35b1c84b4b508a22197",
     "semantic_hash": ""
   },
   "web/src/lib/live/Tongue.svelte": {
@@ -14172,9 +14172,9 @@
     "semantic_hash": ""
   },
   "web/src/lib/station/Station.svelte": {
-    "mtime": 1798228822.0417318,
-    "seen": 1798228939.6422079,
-    "ast_hash": "a50b811982765fa5e6a422bab5f38f6e",
+    "mtime": 1798240142.886462,
+    "seen": 1798240394.6365817,
+    "ast_hash": "6f1a0b35ceda55e193460abba65aeb63",
     "semantic_hash": ""
   },
   "web/src/lib/station/station.svelte.ts": {
@@ -14208,9 +14208,9 @@
     "semantic_hash": ""
   },
   "web/src/tv/shelves.ts": {
-    "mtime": 1798228822.049743,
-    "seen": 1798228939.6465266,
-    "ast_hash": "623a2f7e91c8a2f90b320fb2ed48e2dd",
+    "mtime": 1798240142.887005,
+    "seen": 1798240394.6404715,
+    "ast_hash": "7589286713b23adcd35e611518428ab0",
     "semantic_hash": ""
   },
   "web/src/tv/tv.css": {
@@ -14220,9 +14220,9 @@
     "semantic_hash": ""
   },
   "web/tests/station.test.ts": {
-    "mtime": 1798228822.050748,
-    "seen": 1798228939.6480415,
-    "ast_hash": "e9488cdb971fb14f15ddf21f511e0931",
+    "mtime": 1798240142.900466,
+    "seen": 1798240394.6418943,
+    "ast_hash": "517ea73a7bdce4a8d59346a482cd7167",
     "semantic_hash": ""
   },
   "web/tests/tongue.test.ts": {
@@ -14232,15 +14232,15 @@
     "semantic_hash": ""
   },
   "web/worker/station/clock.ts": {
-    "mtime": 1798228828.51261,
-    "seen": 1798228939.6493473,
-    "ast_hash": "26307589774a47f60a4c5d4833271901",
+    "mtime": 1798240046.0821788,
+    "seen": 1798240394.6431794,
+    "ast_hash": "c81ff8bdb2e394b5600cad5b94dd0177",
     "semantic_hash": ""
   },
   "web/worker/station/index.ts": {
-    "mtime": 1798213204.5813968,
-    "seen": 1798215265.6839666,
-    "ast_hash": "20ab6302bc95c7927d76ba0cd55e89c4",
+    "mtime": 1798240142.8862371,
+    "seen": 1798240394.6431818,
+    "ast_hash": "78e2451d56d021baffe6a46c0fb180de",
     "semantic_hash": ""
   },
   "notes/EVERYWHERE.md": {
@@ -14256,21 +14256,21 @@
     "semantic_hash": ""
   },
   "notes/RADIO.md": {
-    "mtime": 1798231015.6769352,
-    "seen": 1798231023.4577508,
-    "ast_hash": "34d167dad9848cfe995530820c21df15",
+    "mtime": 1798240384.296803,
+    "seen": 1798240394.6443813,
+    "ast_hash": "fc8400a7360a91f4f485d960013fb2fd",
     "semantic_hash": ""
   },
   "tool/station/shows.txt": {
-    "mtime": 1798212285.0901957,
-    "seen": 1798215265.68414,
-    "ast_hash": "2644f52f5821b64e0f4e4a4b7e94a8af",
+    "mtime": 1798240142.900711,
+    "seen": 1798240394.645026,
+    "ast_hash": "e99d0cf1e88244f367c42065f15c5d69",
     "semantic_hash": ""
   },
   "tool/station/weekly/001-the-cave.txt": {
-    "mtime": 1798228502.6066682,
-    "seen": 1798228939.6513076,
-    "ast_hash": "4c1003170579751771adad01e7f81ccd",
+    "mtime": 1798240142.9010363,
+    "seen": 1798240394.6450288,
+    "ast_hash": "9a9a3f4940e14396c1189eb7f133d2c7",
     "semantic_hash": ""
   },
   "web/tv.html": {
@@ -14447,18 +14447,6 @@
     "ast_hash": "4025c592aacb8d41b3168f2b8d4c094f",
     "semantic_hash": ""
   },
-  "tool/station/said/001-23.ogg": {
-    "mtime": 1798230930.2838743,
-    "seen": 1798231023.4768748,
-    "ast_hash": "ed5258f07dcf6582691cb212eb082727",
-    "semantic_hash": ""
-  },
-  "tool/station/said/001-24.ogg": {
-    "mtime": 1798230930.411874,
-    "seen": 1798231023.476876,
-    "ast_hash": "26e446dae5dfcf1715fc887c21c56aaa",
-    "semantic_hash": ""
-  },
   "tool/station/said/001-25.ogg": {
     "mtime": 1798230930.559874,
     "seen": 1798231023.4768775,
@@ -14519,12 +14507,6 @@
     "ast_hash": "de6e95913c49c1c3cb904163ebdc0a16",
     "semantic_hash": ""
   },
-  "tool/station/said/001-35.ogg": {
-    "mtime": 1798230931.9718742,
-    "seen": 1798231023.47689,
-    "ast_hash": "d0207691dd32c5a8d5d7789ea1b40000",
-    "semantic_hash": ""
-  },
   "tool/station/said/station-camp.ogg": {
     "mtime": 1798230932.0798743,
     "seen": 1798231023.4768922,
@@ -14541,12 +14523,6 @@
     "mtime": 1798230932.3278742,
     "seen": 1798231023.4768953,
     "ast_hash": "5b94e97c68b29e3d358d0a1c6b9e474f",
-    "semantic_hash": ""
-  },
-  "tool/station/said/station-id1.ogg": {
-    "mtime": 1798230932.4398742,
-    "seen": 1798231023.4768968,
-    "ast_hash": "7a84f25c0ad4e90500380e0ab53b0daa",
     "semantic_hash": ""
   },
   "tool/station/said/station-id2.ogg": {
@@ -14573,12 +14549,6 @@
     "ast_hash": "507772b90a4b6ca5e5931e9297a0f9d0",
     "semantic_hash": ""
   },
-  "tool/station/said/station-id6.ogg": {
-    "mtime": 1798230932.9078743,
-    "seen": 1798231023.4769044,
-    "ast_hash": "da1366947994190aed828cdf816ce7fb",
-    "semantic_hash": ""
-  },
   "tool/station/said/station-id7.ogg": {
     "mtime": 1798230933.0198743,
     "seen": 1798231023.4769058,
@@ -14591,34 +14561,82 @@
     "ast_hash": "0819e85d3d1033788e0818ba440c1df6",
     "semantic_hash": ""
   },
-  "tool/station/said/station-night.ogg": {
-    "mtime": 1798230933.2318742,
-    "seen": 1798231023.4769092,
-    "ast_hash": "549ab95dc106ed8b5b6e68dc18d5d560",
-    "semantic_hash": ""
-  },
-  "tool/station/said/station-noon.ogg": {
-    "mtime": 1798230933.3638744,
-    "seen": 1798231023.4769106,
-    "ast_hash": "5e42f10cf7f9dc78366652021d1aba2e",
-    "semantic_hash": ""
-  },
-  "tool/station/said/station-outlaws.ogg": {
-    "mtime": 1798230933.5038743,
-    "seen": 1798231023.4769118,
-    "ast_hash": "2165bb3632f9d3537496d668c5945e2f",
-    "semantic_hash": ""
-  },
   "tool/station/said/station-road.ogg": {
     "mtime": 1798230933.6278744,
     "seen": 1798231023.4769135,
     "ast_hash": "61c3e99f9bcb64a3e027100a3ef4bbf9",
     "semantic_hash": ""
   },
-  "tool/station/said/station-weekly.ogg": {
-    "mtime": 1798230933.7158744,
-    "seen": 1798231023.476915,
-    "ast_hash": "3f220e3cc704b3f391c4d6313f04f4d4",
+  "tool/station/weekly/002-the-liar.txt": {
+    "mtime": 1798240361.44516,
+    "seen": 1798240394.6450322,
+    "ast_hash": "396d6e24564788215507a71be289cc49",
+    "semantic_hash": ""
+  },
+  "tool/station/weekly/003-the-pit.txt": {
+    "mtime": 1798240361.4453945,
+    "seen": 1798240394.6450348,
+    "ast_hash": "2f833f2ca6f313c42f92576e0ad13bb7",
+    "semantic_hash": ""
+  },
+  "tool/station/weekly/004-the-red-cord.txt": {
+    "mtime": 1798240361.4455373,
+    "seen": 1798240394.6450365,
+    "ast_hash": "1d05f7afc998ebc46e6fe298eb63a662",
+    "semantic_hash": ""
+  },
+  "tool/station/weekly/005-the-runner.txt": {
+    "mtime": 1798240361.4456494,
+    "seen": 1798240394.6450388,
+    "ast_hash": "f0e87f45c4b6a0771a5dd18ca917d2c4",
+    "semantic_hash": ""
+  },
+  "tool/station/weekly/006-the-well.txt": {
+    "mtime": 1798240361.445766,
+    "seen": 1798240394.6450403,
+    "ast_hash": "cf0da7510f727b9e4d09592ff8b41abf",
+    "semantic_hash": ""
+  },
+  "tool/station/weekly/007-strong-man.txt": {
+    "mtime": 1798240361.4458704,
+    "seen": 1798240394.645042,
+    "ast_hash": "aea332dbfa0c46e3e71b8b6541beb5c2",
+    "semantic_hash": ""
+  },
+  "tool/station/weekly/008-the-rooster.txt": {
+    "mtime": 1798240361.445974,
+    "seen": 1798240394.6450434,
+    "ast_hash": "69e48717e8a65ee1faf8ce90cc3f49f1",
+    "semantic_hash": ""
+  },
+  "tool/station/weekly/009-the-hunter.txt": {
+    "mtime": 1798240361.4460742,
+    "seen": 1798240394.645045,
+    "ast_hash": "a0a9c2b8ca68005e3b0b7ea285e4c4bf",
+    "semantic_hash": ""
+  },
+  "tool/station/weekly/010-the-worst-king.txt": {
+    "mtime": 1798240361.446175,
+    "seen": 1798240394.6450465,
+    "ast_hash": "6869947df17d8256666722a180c9c931",
+    "semantic_hash": ""
+  },
+  "tool/station/weekly/011-the-runaway.txt": {
+    "mtime": 1798240361.4462736,
+    "seen": 1798240394.6450481,
+    "ast_hash": "79e8f54a8f1d07cb3b260ab9e92d54c2",
+    "semantic_hash": ""
+  },
+  "tool/station/weekly/012-midnight.txt": {
+    "mtime": 1798240361.4463978,
+    "seen": 1798240394.6450496,
+    "ast_hash": "609b072bc205549a3edf0fb362c1ff4e",
+    "semantic_hash": ""
+  },
+  "tool/station/weekly/013-under-the-tree.txt": {
+    "mtime": 1798240361.446515,
+    "seen": 1798240394.6450512,
+    "ast_hash": "2f22c4e8fee03cd52486a84c6152833a",
     "semantic_hash": ""
   },
   "web/package-lock.json": {

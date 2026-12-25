@@ -99,8 +99,8 @@ function live(list: Station, ctx: ExecutionContext, files: string): Response {
       'cache-control': 'no-store',
       'access-control-allow-origin': '*',
       'icy-name': 'Radio Branded',
-      'icy-genre': 'Outlaw Christian',
-      'icy-url': 'https://branded4life.net/StudyBible/radio',
+      'icy-genre': 'Christian',
+      'icy-url': 'https://branded4life.net/radio',
       'icy-br': '96',
     },
   });

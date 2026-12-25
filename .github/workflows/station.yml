@@ -6,6 +6,11 @@ name: Station
 
 on:
   workflow_dispatch:
+    inputs:
+      readings:
+        description: Make the Bible readings again too (an hour and a half; needed after shows.txt changes)
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -13,7 +18,7 @@ permissions:
 jobs:
   build:
     runs-on: ubuntu-latest
-    timeout-minutes: 120
+    timeout-minutes: 340
     permissions:
       contents: write
     steps:
@@ -32,17 +37,31 @@ jobs:
           done
         working-directory: tool/station
       - name: The station
-        run: python build.py --out "$RUNNER_TEMP/station" --weekly "$RUNNER_TEMP/weekly" --kept "$RUNNER_TEMP/kept"
+        run: |
+          if [ "$READINGS" != true ]; then
+            gh release download radio-1 -p station.json -D "$RUNNER_TEMP/earlier"
+            again=(--from "$RUNNER_TEMP/earlier/station.json")
+          fi
+          rm -rf "$RUNNER_TEMP/kept"
+          python build.py --out "$RUNNER_TEMP/station" --weekly "$RUNNER_TEMP/weekly" --kept "$RUNNER_TEMP/kept" "${again[@]}"
+        env:
+          READINGS: ${{ inputs.readings }}
+          GH_TOKEN: ${{ github.token }}
         working-directory: tool/station
       - name: Put them on the release
         run: |
           gh release view radio-1 > /dev/null 2>&1 || gh release create radio-1 --prerelease --latest=false --title "Radio Branded" --notes "What the station plays, and the weekly show ready for broadcast. The website reads these files itself."
           gh release upload radio-1 "$RUNNER_TEMP"/station/*.mp3 --clobber
           for each in "$RUNNER_TEMP"/weekly/*; do
-            cp "$each" "$RUNNER_TEMP/outlaws-welcome-$(basename "$each")"
+            cp "$each" "$RUNNER_TEMP/radio-branded-weekly-$(basename "$each")"
           done
-          gh release upload radio-1 "$RUNNER_TEMP"/outlaws-welcome-* --clobber
+          gh release upload radio-1 "$RUNNER_TEMP"/radio-branded-weekly-* --clobber
+          gh release download radio-1 -p station.json -O "$RUNNER_TEMP/before.json" || echo '{}' > "$RUNNER_TEMP/before.json"
           # Last, so that the list never names what is not there yet.
           gh release upload radio-1 "$RUNNER_TEMP/station/station.json" --clobber
+          # What neither this list nor the last one plays goes.
+          gh release view radio-1 --json assets --jq '.assets[].name' | grep -v -e '^station.json$' -e '^radio-branded-weekly-' | while read -r name; do
+            grep -qF "\"$name\"" "$RUNNER_TEMP/before.json" "$RUNNER_TEMP/station/station.json" || gh release delete-asset radio-1 "$name" --yes
+          done
         env:
           GH_TOKEN: ${{ github.token }}

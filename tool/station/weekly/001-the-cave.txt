@@ -1,4 +1,4 @@
-# Outlaws Welcome, one: The cave. Read by tool/station/episode.py, which says what the marks mean.
+# The weekly half hour, one: The cave. Read by tool/station/episode.py, which says what the marks mean.
 title | The cave
 ref | 1SA 22:1
 host | roots
@@ -43,9 +43,9 @@ read | souer LUK 23:32-43
 music | 7
 say | Think about what that man had to offer. He could not get down. He could not pay anybody back. He could not be baptized, or join a church, or do one good deed with those hands. All he had was a sentence. Remember me.
 say | And Jesus did not say, we will see. He said, today. Today you will be with me in paradise.
-say | The first one through the gate with him was an outlaw.
+say | The first one through the gate with him was a thief, dying for what he did.
 own | psalm-130
-say | One more outlaw before we go home. This one had no gang left. He lived in a graveyard, and people had chained him up so many times that they had quit trying.
+say | One more before we go home. This one had nobody left. He lived in a graveyard, and people had chained him up so many times that they had quit trying.
 read | cast MRK 5:1-20
 music | 6
 say | Nobody could hold him. Nobody could help him. And Jesus crossed a lake, through a storm, for that one man. When he was done, he got back in the boat.
@@ -67,5 +67,5 @@ say | If you prayed that, tell somebody. Find a church that opens the Bible, and
 own | psalm-121
 music | 8
 say | All the readings tonight are in the Berean Standard Bible. You can read it and hear it, free, at branded four life dot net.
-say | This has been Outlaws Welcome, from Radio Branded. There is room in the cave. We will see you next week.
+say | You can hear us any hour, at branded four life dot net, slash radio. This is Radio Branded. There is room in the cave. We will see you next week.
 music | fill

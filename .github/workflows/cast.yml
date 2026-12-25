@@ -2,7 +2,8 @@
 # "Run workflow" with `book` records a book, one job to a dozen verses, and publishes
 # it with the other voices. With `lines` it records the lines of
 # tool/sight/lines.json and leaves them on the release named there, for
-# tool/sight to mix.
+# tool/sight to mix. With `station` it records what the radio station has still to
+# say (tool/station/episode.py --lines).
 name: Cast
 
 on:
@@ -12,7 +13,7 @@ on:
         description: What to record
         type: choice
         default: book
-        options: [book, lines]
+        options: [book, lines, station]
       book:
         description: "Its code, such as MRK"
         default: MRK
@@ -23,7 +24,7 @@ on:
         description: "The numbers of earlier runs whose chapters go with these, with spaces between"
         default: ""
       release:
-        description: "Lines: the release to leave them on"
+        description: "Lines and station: the release to leave them on (radio-1 for the station)"
         default: sight-lines
 
 permissions:
@@ -99,7 +100,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
 
   lines:
-    if: inputs.what == 'lines'
+    if: inputs.what != 'book'
     runs-on: ubuntu-latest
     timeout-minutes: 340
     permissions:
@@ -113,12 +114,19 @@ jobs:
       - uses: actions/checkout@v7
       - uses: ./.github/actions/cast-setup
       - run: |
-          python cast.py lines --file ../sight/lines.json --part "$PART/12" --out "$RUNNER_TEMP/out"
+          file=../sight/lines.json
+          if [ "$WHAT" = station ]; then
+            pip install -q numpy scipy soundfile
+            file="$RUNNER_TEMP/lines.json"
+            (cd ../station && python episode.py --lines) > "$file"
+          fi
+          python cast.py lines --file "$file" --part "$PART/12" --out "$RUNNER_TEMP/out"
           tar -cf "$RUNNER_TEMP/lines-$PART.tar" -C "$RUNNER_TEMP/out" .
           gh release view "$RELEASE" > /dev/null 2>&1 || gh release create "$RELEASE" --prerelease --latest=false --title "Sight and sound: lines" --notes "Spoken lines, before they are mixed (tool/sight)." || gh release view "$RELEASE" > /dev/null
           gh release upload "$RELEASE" "$RUNNER_TEMP/lines-$PART.tar" --clobber
         working-directory: tool/voices
         env:
           PART: ${{ matrix.part }}
+          WHAT: ${{ inputs.what }}
           RELEASE: ${{ inputs.release }}
           GH_TOKEN: ${{ github.token }}

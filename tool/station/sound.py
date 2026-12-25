@@ -18,6 +18,8 @@ SAID = HERE / "said"
 MP3 = ("-ac", "1", "-ar", "48000", "-c:a", "libmp3lame", "-b:a", "96k", "-reservoir", "0", "-write_xing", "0", "-id3v2_version", "0", "-map_metadata", "-1", "-f", "mp3")
 FRAME = 288
 LOUD = -16
+# The name of the weekly half hour.
+WEEKLY = "Scars and Mercy"
 
 
 def names():

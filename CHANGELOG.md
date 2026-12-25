@@ -4,7 +4,7 @@
 - Radio Branded: new words on the station card in Radio.
 
 ## 2.6.0 (2026-12-25)
-- Radio Branded: our own station, on the air day and night. Outlaw Christian radio with Scripture, stories and psalms for people with a past, and a new half-hour show, Outlaws Welcome. It is first in Radio, and plays in the car.
+- Radio Branded: our own station, on the air day and night. Gospel radio with Scripture, stories and psalms for people with a past, and a new half-hour show every week. It is first in Radio, and plays in the car.
 - Give this app to someone: hand the app to a person beside you, phone to phone, with no internet. Then pass on voices, pictures and study books too. The other phone checks every part, so nobody can be given a changed Bible.
 - The sermon in my language: in a live room, the preacher's words come up on every phone as they are spoken, in English, Spanish, French, German, Italian or Vietnamese, with the verses from a real Bible. You can hear it in your ear.
 - The big screen: Branded 4 Life on your TV, with paintings, word films, readings, stories and the radio. It needs only the arrows on your remote, and your phone can be the remote. Left alone, it turns into a picture frame. Open branded4life.net/tv, or install the app on an Android TV.

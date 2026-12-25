@@ -19,7 +19,7 @@ const station: Station = {
   shows: [show('dawn', 5), show('noon', 12), show('night', 23)],
   names: [rec('name 1', 5), rec('name 2', 6)],
   hush: rec('hush', 60),
-  weekly: { name: 'Outlaws Welcome', under: '', on: [{ day: 0, hour: 16 }], episodes: [rec('First', 1710), rec('Second', 1710)] },
+  weekly: { name: 'Weekly', under: '', on: [{ day: 0, hour: 16 }], episodes: [rec('First', 1710), rec('Second', 1710)] },
 };
 // Friday, 25 December 2026, 5 in the morning, station time.
 const FRIDAY = Date.UTC(2026, 11, 25, 12) / 1000;
@@ -52,6 +52,11 @@ describe('the station clock', () => {
     expect(on(0)).toEqual([]);
     expect(on(2).map((p) => p.recording[0])).toEqual(['Second']);
     expect(on(2)[0].start - (FRIDAY + 2 * DAY + 11 * 3600)).toBeLessThan(600);
+  });
+  it('plays a new weekly show every week, then starts over', () => {
+    const weekly = { ...station.weekly, since: FRIDAY + 2 * DAY };
+    const on = (d: number) => dayOf({ ...station, weekly }, FRIDAY + d * DAY).filter((p) => p.what === 'weekly').map((p) => p.recording[0]);
+    expect([on(2), on(9), on(16)]).toEqual([['First'], ['Second'], ['First']]);
   });
   it('says what is on now, over the edge of a day too', () => {
     const [first] = onAir(station, FRIDAY + 4);

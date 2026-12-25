@@ -1,18 +1,20 @@
 [
- {"id": "id1", "voice": "gravel", "say": "You're riding with Radio Branded. Outlaw gospel, around the clock."},
+ {"id": "id1", "voice": "gravel", "say": "You're riding with Radio Branded. Rough road gospel, around the clock."},
  {"id": "id2", "voice": "roots", "say": "This is Radio Branded. Marked by grace, and not ashamed of it."},
  {"id": "id3", "voice": "gravel", "say": "Radio Branded. For the runaways, the roughnecks, and the redeemed."},
  {"id": "id4", "voice": "roots", "say": "Jesus ate with sinners. Pull up a chair. This is Radio Branded."},
  {"id": "id5", "voice": "roots", "say": "Branded for life. You're listening to Radio Branded."},
- {"id": "id6", "voice": "gravel", "say": "He was numbered with the outlaws, and he did it for you. Radio Branded."},
+ {"id": "id6", "voice": "gravel", "say": "They counted him with the criminals, and he let them, for you. Radio Branded."},
  {"id": "id7", "voice": "gravel", "say": "No saint without a past. No sinner without a road home. Radio Branded."},
  {"id": "id8", "voice": "roots", "say": "Straight from the Book, and straight down the road. This is Radio Branded."},
+ {"id": "id9", "voice": "roots", "say": "Radio Branded. Day and night, at branded four life dot net, slash radio."},
+ {"id": "id10", "voice": "gravel", "say": "Know somebody who needs this? Send them to branded four life dot net, slash radio."},
  {"id": "dawn", "voice": "roots", "show": "dawn", "say": "Morning. Boots on, coffee up. Before the day gets hold of you, let God have it first. This is Saddle Up, on Radio Branded."},
  {"id": "road", "voice": "roots", "show": "road", "say": "Open road ahead, and the oldest stories there are. Settle in and ride. This is Open Road, on Radio Branded."},
- {"id": "noon", "voice": "roots", "show": "noon", "say": "It's high noon. Whatever you're carrying, set it down a while. Here is Jesus, in the Gospel of Mark. This is High Noon Gospel."},
- {"id": "outlaws", "voice": "gravel", "show": "outlaws", "say": "David slept in caves. Jonah ran. Samson fell hard. And God came after every one of them. This is Outlaws and Prophets."},
+ {"id": "noon", "voice": "roots", "show": "noon", "say": "It's high noon. Whatever you're carrying, set it down a while. Here is Jesus, straight from the Gospels. This is High Noon Gospel."},
+ {"id": "runaways", "voice": "gravel", "show": "runaways", "say": "David slept in caves. Jonah ran. Samson fell hard. And God came after every one of them. This is Runaways and Prophets."},
  {"id": "home", "voice": "gravel", "show": "home", "say": "If you left a long time ago, and you're wondering whether the light's still on, it is. This is The Long Way Home."},
  {"id": "camp", "voice": "gravel", "show": "camp", "say": "Fire's burning low. Time for the hard questions, and the God who isn't scared of them. This is Campfire."},
- {"id": "night", "voice": "gravel", "show": "night", "say": "Still awake? So is he. The one who watches over you does not sleep. These are the Psalms. This is Night Riders."},
- {"id": "weekly", "voice": "roots", "say": "This is Outlaws Welcome. The half hour for people with a past, and the God who is not done with them."}
+ {"id": "night", "voice": "gravel", "show": "night", "say": "Still awake? So is he. The one who watches over you does not sleep. These are the Psalms. This is Night Watch."},
+ {"id": "weekly", "voice": "roots", "say": "This is Scars and Mercy. The half hour for people with a past, and the God who is not done with them."}
 ]
