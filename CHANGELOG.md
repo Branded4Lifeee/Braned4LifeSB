@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.10.0 (2026-12-26)
+- Easy for everyone: a new room in Explore for people who cannot see well, cannot read well, or do not like phones.
+- The one-button Bible: the whole screen is one button. Tap and it reads. Hold it and say "read Psalm 23".
+- The picture menu: pictures that say their own names, and one tap to call someone.
+- Set it up for mom: choose the size, the reading and the people on your phone, and send it to theirs.
+- Pick up where we were: the app can go on reading by itself when it is opened.
+- Plain words: a hard chapter in a few easy sentences first, clearly marked as not the Bible.
+- Giant print booklets: psalms, prayers, John, Christmas and Easter, ready to print.
+- Every page checked for people who use a screen reader, and the faults fixed.
+
 ## 2.9.0 (2026-12-26)
 - Kids and dads: a new room in Explore. Every recording stays on your family's phones.
 - Dad's shelf: record a story once, and your child picks it any night, with no internet. Send the whole shelf to their phone as one file.

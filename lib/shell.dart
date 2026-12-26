@@ -295,7 +295,7 @@ class _ShellState extends State<Shell>
 
   /// Ride mode's buttons. The station and the reading go on by themselves, with
   /// the screen off and from the buttons of a headset.
-  Future<bool> _ride(String what) async {
+  Future<bool> _ride(String what, [Passage? at]) async {
     switch (what) {
       case 'radio':
         final radio = this.radio;
@@ -305,13 +305,25 @@ class _ShellState extends State<Shell>
         return radio.state != RadioState.idle;
       case 'read':
         await radio?.stop();
-        await player.start(widget.settings.lastPassage);
+        await player.start(at ?? widget.settings.lastPassage);
       case 'next':
         await player.skipChapter(1);
       default:
         _quiet();
     }
     return true;
+  }
+
+  /// Opens the room someone chose as the first page, and goes on with the
+  /// reading where that was asked for.
+  void _easyStart() {
+    final settings = widget.settings;
+    if (settings.startRoom.isNotEmpty) {
+      // The room starts the reading itself, once it is shown.
+      unawaited(_openRoom(settings.startRoom));
+    } else if (settings.goOn) {
+      unawaited(_ride('read'));
+    }
   }
 
   /// Ends whatever is playing, so that something else can be heard.
@@ -411,6 +423,7 @@ class _ShellState extends State<Shell>
       unawaited(AroundIt.load());
       _sendCar();
       _lookForUpdate(opening: true);
+      _easyStart();
       unawaited(_fetchBibles());
       sync.start();
       // Explore's pictures, decoded now so the first visit there does not
@@ -792,6 +805,11 @@ class _ShellState extends State<Shell>
           _read(at);
           return;
         }
+        // Something set up on another phone, or a verse someone will say.
+        if (roomLinkIn(target.text!) case (final room, final carried)?) {
+          unawaited(_openRoom(room, null, carried));
+          return;
+        }
         // A live room, a church page, a verse passed on.
         if (livePathIn(target.text!) case final path?) {
           _show(_together);
@@ -896,7 +914,7 @@ class _ShellState extends State<Shell>
 
   Future<void> _checkTeaching(RoomGiven given) => _openRoom('check', given);
 
-  Future<void> _openRoom(String room, [RoomGiven? given]) async {
+  Future<void> _openRoom(String room, [RoomGiven? given, String? link]) async {
     final to = await Navigator.of(context).push<Passage>(
       MaterialPageRoute(
         builder: (_) => RoomsPage(
@@ -905,6 +923,7 @@ class _ShellState extends State<Shell>
           settings: widget.settings,
           userData: widget.userData,
           given: given,
+          link: link,
         ),
       ),
     );

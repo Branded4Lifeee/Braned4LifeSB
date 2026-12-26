@@ -245,7 +245,7 @@
 
 <div class="today">
   {#if newLook}
-    <p class="hello" aria-label={greeting}>{#each [...greeting] as ch, i (i)}<span class="ch" style="--c: {i}" aria-hidden="true">{ch === ' ' ? '\u00a0' : ch}</span>{/each}</p>
+    <p class="hello"><span class="sr">{greeting}</span>{#each [...greeting] as ch, i (i)}<span class="ch" style="--c: {i}" aria-hidden="true">{ch === ' ' ? '\u00a0' : ch}</span>{/each}</p>
   {:else}
     <p class="hello">{greeting}</p>
   {/if}
@@ -258,7 +258,7 @@
       <div class="words">
         <h2 id="vod-title">{t('Verse of the day')}</h2>
         {#if newLook}
-          <p class="vod" lang="en" aria-label={v.text}>{#each v.text.split(' ') as word, i (i)}<span class="w" style="--w: {i}" aria-hidden="true">{word}</span>{' '}{/each}</p>
+          <p class="vod" lang="en"><span class="sr">{v.text}</span>{#each v.text.split(' ') as word, i (i)}<span class="w" style="--w: {i}" aria-hidden="true">{word}</span>{' '}{/each}</p>
         {:else}
           <p class="vod" lang="en">{v.text}</p>
         {/if}
@@ -436,6 +436,7 @@
 </div>
 
 <style>
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .today {
     max-width: 720px;
     margin: 0 auto;

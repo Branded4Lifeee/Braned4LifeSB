@@ -26,6 +26,6 @@
 
 <style>
   article { border-left: 4px solid var(--c) !important; }
-  .mark { justify-self: start; padding: 3px 12px; border-radius: 99px; font-size: 0.8rem; font-weight: 700; color: #fff; background: color-mix(in srgb, var(--c) 78%, #000); }
+  .mark { justify-self: start; padding: 3px 12px; border-radius: 99px; font-size: 0.8rem; font-weight: 700; color: #fff; background: color-mix(in srgb, var(--c) 66%, #000); }
   .btn { justify-self: start; margin-top: 8px; }
 </style>

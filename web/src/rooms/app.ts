@@ -14,6 +14,8 @@ interface From {
   books: BookName[];
   country: string | null;
   kids: boolean;
+  /** What came after # in the link that opened the room. */
+  link?: string | null;
   resting: number;
   theme: ThemeName;
   own: Recipe | null;
@@ -61,7 +63,7 @@ window.b4lRooms = (from) => {
     app: true,
     calm: from.access.includes('calm') || matchMedia('(prefers-reduced-motion: reduce)').matches,
     kids: from.kids,
-    link: null,
+    link: from.link ?? null,
     country: from.country,
     books: from.books,
     verses: (book, chapter) => ask('verses', { book, chapter }),
@@ -80,6 +82,7 @@ window.b4lRooms = (from) => {
     answered: () => ask('answered'),
     share: async (text) => (tell('share', text), false),
     shareFile: async (file, name) => tell('shareFile', { name, ...(await packed(file)) }),
+    ease: (change) => ask('ease', change ?? {}),
     say: (text, lang, rate) => ask('say', { text, lang: lang ?? 'en', rate: rate ?? 1 }),
     hush: () => tell('hush'),
     here: () => ask('here'),
@@ -104,7 +107,7 @@ window.b4lRooms = (from) => {
     read: (place) => ask('read', place),
     due: () => ask('due'),
     learning: async () => (await ask<Place[] | null>('learning')) ?? [],
-    ride: async (what) => (await ask<boolean | null>('ride', what)) === true,
+    ride: async (what, place) => (await ask<boolean | null>('ride', { what, place })) === true,
     practised: (place, knew) => ask('practised', { ...place, knew }),
     learn: (places) => ask('learn', places),
     praying: () => ask('praying'),

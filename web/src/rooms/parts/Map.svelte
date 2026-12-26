@@ -21,7 +21,7 @@
   const h = $derived(now.span / 1.12);
 </script>
 
-<svg class="map" viewBox="{now.x - now.span / 2} {now.y - h / 2} {now.span} {h}" role="img" aria-label={label}>
+<svg class="map" viewBox="{now.x - now.span / 2} {now.y - h / 2} {now.span} {h}" role="group" aria-label={label}>
   <path class="coast" d={LAND.coast} stroke-width={now.span / 320} />
   <path class="river" d={LAND.river} stroke-width={now.span / 420} />
   <path class="lake" d={LAND.lake} stroke-width={now.span / 380} />

@@ -23,7 +23,7 @@
 <HelpFirst country={host.country} />
 <p class="lead gap">{t('Every one of these opens the group’s own finder. Pick a day, pick a place, and go once.')}</p>
 {#if us}
-  <div class="card help"><h3>{t('Need treatment, not a meeting?')}</h3><p>{t('In the United States this line is free, private and open day and night. They find places near you, with or without insurance.')}</p>
+  <div class="card help"><h3 aria-level="2">{t('Need treatment, not a meeting?')}</h3><p>{t('In the United States this line is free, private and open day and night. They find places near you, with or without insurance.')}</p>
     <a class="btn" href="tel:18006624357">{t('Call {number}', { number: '1-800-662-4357' })}</a><a class="btn soft" href="https://findtreatment.gov/" target="_blank" rel="noopener">{t('Search for treatment')}</a></div>
 {/if}
 {#each LIST as g}

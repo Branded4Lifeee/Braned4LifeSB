@@ -172,4 +172,17 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('growing', msg('The growing-up book'), msg('What they said, prayed and drew, printed'), Icons.eco_outlined),
     ]),
   ],
+  'easy': [
+    (msg('No reading needed'), [
+      _room('onebutton', msg('The one-button Bible'), msg('The whole screen is one button. Say what you want to hear'), Icons.radio_button_checked),
+      _room('pictures', msg('The picture menu'), msg('Pictures that say their own names'), Icons.grid_view_outlined),
+    ]),
+    (msg('For someone you love'), [
+      _room('setup', msg('Set it up for mom'), msg('Choose it on your phone, send it to theirs'), Icons.phonelink_setup_outlined),
+      _room('booklets', msg('Giant print booklets'), msg('Psalms, John and prayers, ready to print'), Icons.format_size),
+    ]),
+    (msg('Easier words'), [
+      _room('plain', msg('Plain words'), msg('A chapter in a few easy sentences, before you read it'), Icons.short_text),
+    ]),
+  ],
 };

@@ -11,6 +11,8 @@
 //                         kept once made, and only the first asking counts
 //   POST /child           { q, age, lang }: a child's question, with an answer in
 //                         words for that age and a verse, for a parent to change
+//   POST /plain           { ref, lang }: what a chapter says, in a few easy
+//                         sentences. Kept once made, as /meaning is
 //
 // /check is closed to everyone but the owner until the owner opens it
 // (settings/check.json in R2, from the admin page's Samples).
@@ -41,7 +43,7 @@ interface Waits {
 }
 type Say = (messages: Message[], maxTokens: number) => Promise<string>;
 
-export const DAILY = new Set(['/check', '/teach', '/meaning', '/child']);
+export const DAILY = new Set(['/check', '/teach', '/meaning', '/child', '/plain']);
 const LANGUAGES: Record<string, string> = { en: 'English', es: 'Spanish', de: 'German', fr: 'French', it: 'Italian', vi: 'Vietnamese' };
 const MOST_PICTURE = 1_500_000;
 const MOST_POST = 5000;
@@ -91,6 +93,7 @@ export async function daily(request: Request, path: string, env: DailyEnv, user:
   const full = (await tierOf(db, env, user)) === 'full';
   const left = await allowance(db, who, !!user, now, full);
   if (path === '/meaning') return meaning(request, env, { who, user, full, left: left.asks }, now, ctx);
+  if (path === '/plain') return plain(request, env, { who, user, full, left: left.asks }, now, ctx);
   if (left.asks <= 0 && !full) return Response.json({ error: 'limit', signedIn: !!user, left }, { status: 429 });
   if (!siteOpen(await siteUsed(db, now), !!user, full)) return Response.json({ error: 'resting', left }, { status: 429 });
   const list = await books(env.BIBLE);
@@ -399,4 +402,56 @@ async function forChild(q: string, age: number, lang: string, list: Book[], bibl
     if (verses.length) return made;
   }
   return null;
+}
+
+// Plain words -------------------------------------------------------------------
+
+/** The easy sentences, as the model gave them; null when they are too few, too many, or not plain text. */
+export function readPlain(raw: string): string[] | null {
+  const lines = raw.split('\n').map((l) => /^\W*SAY\W*:\s*(.+)$/i.exec(l.trim())?.[1]?.replace(/[*_#]+/g, '').trim()).filter((l): l is string => !!l);
+  return lines.length >= 3 && lines.length <= 14 && lines.every((l) => l.length >= 5 && l.length <= 260) ? lines : null;
+}
+
+async function plain(request: Request, env: DailyEnv, by: { who: string; user: string | null; full: boolean; left: number }, now: number, ctx?: Waits): Promise<Response> {
+  const body = (await request.json().catch(() => null)) as Record<string, unknown> | null;
+  const list = await books(env.BIBLE);
+  const lang = typeof body?.lang === 'string' && Object.hasOwn(LANGUAGES, body.lang) ? body.lang : 'en';
+  const at = /^(\w{3})\.(\d{1,3})$/.exec(typeof body?.ref === 'string' ? body.ref : '');
+  const book = at && list.find((b) => b.code === at[1]);
+  if (!book || Number(at![2]) < 1 || Number(at![2]) > book.chapters) return Response.json({ error: 'bad request' }, { status: 400 });
+  const name = `${book.code}.${Number(at![2])}`;
+  const kept = `plain/1/${lang}/${name}.json`;
+  const files = env.FILES as Settings | undefined;
+  const headers = { 'cache-control': 'no-store' };
+  const had = await files?.get(kept).catch(() => null);
+  if (had) return Response.json({ lines: JSON.parse(await had.text()) }, { headers });
+  if (by.left <= 0 && !by.full) return Response.json({ error: 'limit', signedIn: !!by.user }, { status: 429 });
+  if (!siteOpen(await siteUsed(env.DB, now), !!by.user, by.full)) return Response.json({ error: 'resting' }, { status: 429 });
+  const row = await env.BIBLE.prepare('SELECT text FROM verse WHERE book = ? AND chapter = ? ORDER BY ord').bind(book.id, Number(at![2])).all<{ text: string }>();
+  const words = row.results.map((v) => v.text).join(' ').slice(0, 14_000);
+  if (!words) return Response.json({ error: 'bad request' }, { status: 400 });
+  const ask = [
+    `Say what this chapter of the Bible says, in ${LANGUAGES[lang]}, for a grown-up who finds reading hard. Four to ten short sentences, in the order of the chapter. Everyday words, one thought in each sentence, about twelve words at most. Explain a hard word instead of using it.`,
+    'Only what the chapter itself says. Add no opinion, no lesson, no advice and nothing from other chapters. Do not soften it and do not make it frightening. Call God God and Jesus Jesus. Do not write as if you were the Bible or God: say who does and says what.',
+    'Write each sentence on its own line and nothing else, with this word in English before it:',
+    'SAY: the sentence',
+    `<chapter name="${book.name} ${at![2]}">\n${words}\n</chapter>`,
+  ].join('\n');
+  try {
+    await count(env.DB, by.who, 'asks', now);
+    const say = sayer(env, list, now, ctx);
+    for (let i = 0; i < 2; i++) {
+      const lines = readPlain(await say([{ role: 'user', content: ask }], 700));
+      if (!lines) continue;
+      const keep = files?.put(kept, JSON.stringify(lines)).catch((e) => console.error('siege plain keep', String(e).slice(0, 200)));
+      if (ctx && keep) ctx.waitUntil(keep);
+      else await keep;
+      return Response.json({ lines }, { headers });
+    }
+    return Response.json({ error: 'empty' }, { status: 503 });
+  } catch (e) {
+    if (e instanceof Resting) return Response.json({ error: 'resting' }, { status: 429 });
+    console.error('siege plain', String((e as Error)?.message ?? e).slice(0, 300));
+    return Response.json({ error: 'server' }, { status: 502 });
+  }
 }

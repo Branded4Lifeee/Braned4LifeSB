@@ -2,7 +2,7 @@
 // same list (lib/rooms/rooms.dart; test/rooms_test.dart checks they match).
 import { msg } from '../lib/i18n/msg';
 
-export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober' | 'heart' | 'heart' | 'dads';
+export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober' | 'heart' | 'heart' | 'dads' | 'easy';
 export interface RoomPage {
   wing: Wing;
   key: string;
@@ -23,6 +23,7 @@ const home = at('home');
 const sober = at('sober');
 const heart = at('heart');
 const dads = at('dads');
+const easy = at('easy');
 
 export const ROOM_PAGES: RoomPage[] = [
   daily('begin', msg('Start my day'), msg('Five, ten or twenty minutes that play by themselves'), 'morning routine session hands free devotion quiet time', 'M8 5l11 7-11 7z M4 5v14'),
@@ -110,6 +111,11 @@ export const ROOM_PAGES: RoomPage[] = [
   dads('both', msg('Learn it together'), msg('One verse a week, and you say it to each other'), 'memory verse child parent week learn', 'M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M17 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z M3 19c0-3 2-5 5-5s5 2 5 5 M14 19c0-2 1-4 3-4s4 1 4 4'),
   dads('firstbible', msg('First Bible day'), msg('A small ceremony, with words to read'), 'first bible gift child dedication ceremony certificate', 'M6 4h12v16H6z M12 8v6 M10 10h4'),
   dads('growing', msg('The growing-up book'), msg('What they said, prayed and drew, printed'), 'baby book memories child drawings yearbook print', 'M12 21v-9 M12 12c0-4 3-6 7-6 0 4-3 6-7 6z M12 15c0-3-2-5-6-5 0 3 2 5 6 5z'),
+  easy('onebutton', msg('The one-button Bible'), msg('The whole screen is one button. Say what you want to hear'), 'blind elder voice hands easy big button speak listen', 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M10 8.5l5.500 3.500-5.500 3.500z'),
+  easy('pictures', msg('The picture menu'), msg('Pictures that say their own names'), 'cannot read picture icons talking menu', 'M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M13 13h7v7h-7z'),
+  easy('setup', msg('Set it up for mom'), msg('Choose it on your phone, send it to theirs'), 'mother father grandparent elder large text setup help phone', 'M7 3h10v18H7z M10 18h4 M10 8l2-2 2 2 M12 6v7'),
+  easy('booklets', msg('Giant print booklets'), msg('Psalms, John and prayers, ready to print'), 'nursing home hospital large print booklet psalms print', 'M5 4h14v16H5z M9 16l3-8 3 8 M10 13h4'),
+  easy('plain', msg('Plain words'), msg('A chapter in a few easy sentences, before you read it'), 'easy simple summary understand plain language', 'M4 6h16v10H9l-5 4z M8 10h8 M8 13h5'),
 ];
 /** The wings, as Explore names them. */
 export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }> = {
@@ -184,6 +190,14 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
       [msg('At bedtime'), ['shelf', 'blessing', 'away', 'homes']],
       [msg('In the day'), ['truck', 'builds', 'jar']],
       [msg('As they grow'), ['both', 'firstbible', 'growing']],
+    ],
+  },
+  easy: {
+    title: msg('Easy for everyone'),
+    groups: [
+      [msg('No reading needed'), ['onebutton', 'pictures']],
+      [msg('For someone you love'), ['setup', 'booklets']],
+      [msg('Easier words'), ['plain']],
     ],
   },
 };

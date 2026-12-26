@@ -284,6 +284,15 @@ class Settings extends ChangeNotifier {
     _save(_store.setBool('strongContrast', value));
   }
 
+  /// The room the app opens in, 'onebutton' or 'pictures' (notes/EASY.md);
+  /// empty for Today.
+  String get startRoom => _store.getString('startRoom') ?? '';
+  set startRoom(String value) => _save(_store.setString('startRoom', value));
+
+  /// The reading goes on by itself when the app is opened.
+  bool get goOn => _store.getBool('goOn') ?? false;
+  set goOn(bool value) => _save(_store.setBool('goOn', value));
+
   /// Words a minute for the pace reader.
   int get pace => (_store.getInt('pace') ?? 180).clamp(60, 420);
   set pace(int value) => _save(_store.setInt('pace', value));

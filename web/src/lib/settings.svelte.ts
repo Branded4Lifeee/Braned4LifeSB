@@ -62,6 +62,10 @@ interface Stored {
   big: boolean;
   /** Accessibility: stronger contrast for text and edges. */
   contrast: boolean;
+  /** The room the site opens in instead of Today: 'onebutton', 'pictures' or ''. */
+  start: string;
+  /** The reading goes on by itself, or with one tap, when the site is opened. */
+  goOn: boolean;
   /** Kids mode: a brighter, simpler home of picture stories, and Siege answering for children. */
   kids: boolean;
   /** Until when the site rests (rooms/pages/Sabbath.svelte); 0 when it does not. */
@@ -75,6 +79,8 @@ export const LINE_SPACINGS = [1, 1.15, 1.3];
 
 const defaults: Stored = {
   room: '',
+  start: '',
+  goOn: false,
   roomAsked: false,
   theme: 'dark',
   textSize: 19,

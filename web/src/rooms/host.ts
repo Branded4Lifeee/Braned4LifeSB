@@ -39,6 +39,19 @@ export interface Given {
   /** A prayer someone shared. */
   prayer?: { title: string; text: string };
 }
+/** What "Set it up for someone" sets on the other device (notes/EASY.md). */
+export interface Ease {
+  /** Larger text and buttons, stronger contrast, nothing that moves. */
+  big: boolean;
+  contrast: boolean;
+  calm: boolean;
+  /** How fast the reading goes, 1 as recorded. */
+  speed: number;
+  /** The room the app opens in: 'onebutton', 'pictures' or '' for Today. */
+  start: string;
+  /** The reading goes on by itself when the app is opened. */
+  goOn: boolean;
+}
 export interface Host {
   /** Inside the Android app. */
   app: boolean;
@@ -110,7 +123,9 @@ export interface Host {
   remember(title: string, cards: { q: string; a: string; ref: string }[]): Promise<void>;
   photo(from: 'camera' | 'album'): Promise<Blob | null>;
   /** Ride mode: the station, the reading aloud, its next chapter, or silence. False when it cannot be heard. */
-  ride(what: 'radio' | 'read' | 'next' | 'stop'): Promise<boolean>;
+  ride(what: 'radio' | 'read' | 'next' | 'stop', place?: Place): Promise<boolean>;
+  /** How this device is set for easier use, after making [change] to it. */
+  ease(change?: Partial<Ease>): Promise<Ease>;
   /** Keeps the screen from sleeping. */
   awake(on: boolean): void;
   // What "Make it and keep it" asks for (notes/KEEP.md).

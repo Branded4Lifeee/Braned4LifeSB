@@ -106,7 +106,7 @@ abstract final class RoomHooks {
   static void Function(BuildContext context, Stories stories, int index)? story;
 
   /// Ride mode: 'radio', 'read', 'next' or 'stop'; false when it cannot be heard.
-  static Future<bool> Function(String what)? ride;
+  static Future<bool> Function(String what, Passage? at)? ride;
 }
 
 class RoomsPage extends StatefulWidget {
@@ -118,6 +118,7 @@ class RoomsPage extends StatefulWidget {
     this.userData,
     this.given,
     this.kids = false,
+    this.link,
     this.store,
     this.open = _PhoneWindow.new,
   });
@@ -129,6 +130,9 @@ class RoomsPage extends StatefulWidget {
 
   /// Shows only what a child is meant to see.
   final bool kids;
+
+  /// What the link that opened the room carried.
+  final String? link;
 
   /// The reader's marks and memory verses, for the Every day rooms.
   final UserData? userData;
@@ -213,6 +217,7 @@ class _RoomsPageState extends State<RoomsPage> {
       ],
       'country': View.of(context).platformDispatcher.locale.countryCode,
       'kids': widget.kids,
+      'link': _room == widget.room ? widget.link : null,
       'resting': settings.sabbath,
       'given': _given?.toJson(),
       'theme': settings.appearance == Appearance.system
@@ -421,8 +426,19 @@ class _RoomsPageState extends State<RoomsPage> {
         return true;
       case ('here', _):
         return device?.here();
-      case ('ride', final String asked):
-        return await RoomHooks.ride?.call(asked) ?? false;
+      case ('ride', {'what': final String asked, 'place': final Object? at}):
+        return await RoomHooks.ride?.call(asked, switch (at) {
+              {'book': final int book, 'chapter': final int chapter} => Passage(
+                book,
+                chapter,
+              ),
+              _ => null,
+            }) ??
+            false;
+      case ('ride', {'what': final String asked}):
+        return await RoomHooks.ride?.call(asked, null) ?? false;
+      case ('ease', final Map<String, Object?> change):
+        return easeOf(widget.settings, change);
       case ('steps', _):
         return device?.steps();
       case ('apps', _):
@@ -475,6 +491,40 @@ class _RoomsPageState extends State<RoomsPage> {
       body: SafeArea(child: _window(context).view()),
     ),
   );
+}
+
+/// Makes [change] to how the app is set for easier use, and says how it is set.
+Map<String, Object?> easeOf(Settings settings, Map<String, Object?> change) {
+  if (change['big'] case final bool on) settings.biggerText = on;
+  if (change['contrast'] case final bool on) settings.strongContrast = on;
+  if (change['calm'] case final bool on) settings.calmMotion = on;
+  if (change['speed'] case final num speed) {
+    settings.voiceSpeed = speed.toDouble().clamp(0.5, 2);
+  }
+  if (change['start'] case final String room
+      when const {'', 'onebutton', 'pictures'}.contains(room)) {
+    settings.startRoom = room;
+  }
+  if (change['goOn'] case final bool on) settings.goOn = on;
+  return {
+    'big': settings.biggerText,
+    'contrast': settings.strongContrast,
+    'calm': settings.calmMotion,
+    'speed': settings.voiceSpeed,
+    'start': settings.startRoom,
+    'goOn': settings.goOn,
+  };
+}
+
+/// The room and what it carries in a link such as
+/// branded4life.net/StudyBible/easy/setup#…, for the rooms that are sent from
+/// one person to another; null for any other link.
+(String room, String? carried)? roomLinkIn(String text) {
+  final match = RegExp(
+    r'branded4life\.net/StudyBible/(?:easy/(setup)|dads/(homes)|heart/(reciting))(?:#([\w.=-]{1,4000}))?',
+  ).firstMatch(text);
+  final room = match?[1] ?? match?[2] ?? match?[3];
+  return room == null ? null : (room, match![4]);
 }
 
 /// Who recorded a story last, which, and the room it is heard in, from what the

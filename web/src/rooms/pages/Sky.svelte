@@ -89,7 +89,7 @@
 <label>{t('{time}, facing {way}', { time: when.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }), way: wind(face) })}<input type="range" min="-3" max="9" step="0.25" bind:value={hour} aria-label={t('Hour of the night')} /></label>
 <div class="seg">{#each sky.groups as x, i}<button aria-pressed={picked === i} onclick={() => choose(i)} lang="en">{x.t}</button>{/each}</div>
 <article class="card" lang="en">
-  <h3>{g.t}</h3>
+  <h3 aria-level="2">{g.t}</h3>
   <span class="eyebrow">{look && look.alt > 8 ? t('Look {way}, {n} degrees up', { way: wind(look.az), n: Math.round(look.alt) }) : t('Below the horizon at this hour')}</span>
   {#if g.word}<p class="note">{g.word}</p>{/if}<p>{g.x}</p><Ref at={g.ref} />
 </article>

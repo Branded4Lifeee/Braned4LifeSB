@@ -165,7 +165,7 @@
 <p class="lead">{t('Stand in front of a painting and be shown what is in it: the faces, the hands, and what the painter added that the Bible does not say.')}</p>
 <p class="note">{t('{n} of {of} seen', { n: seen.length, of: all.length })}</p>
 {#each PART as [title], n}
-  <h3>{title}</h3>
+  <h3 aria-level="2">{title}</h3>
   <div class="wall">
     {#each all.filter((p) => partOf(p) === n) as p (p.id)}
       <button class:seen={seen.includes(p.id)} onclick={() => start(p)}><Pic name="painting-{p.id}-s.webp" alt="" size={p.size} /><span><strong lang="en">{p.t}</strong>{named(p.ref)}</span></button>

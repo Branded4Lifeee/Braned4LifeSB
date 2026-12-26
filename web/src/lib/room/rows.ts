@@ -8,7 +8,7 @@ import { PAGES } from '../menu';
 export const CHANNELS: { key: string; title: string; rows: string[] }[] = [
   { key: 'all', title: msg('row|Everything'), rows: [] },
   { key: 'watch', title: msg('Watch'), rows: ['watch', 'daily'] },
-  { key: 'listen', title: msg('Listen'), rows: ['listen', 'night', 'heart'] },
+  { key: 'listen', title: msg('Listen'), rows: ['listen', 'night', 'heart', 'easy'] },
   { key: 'pray', title: msg('Pray'), rows: ['pray', 'moment', 'sober'] },
   { key: 'study', title: msg('Study'), rows: ['siege', 'ideas', 'words', 'plans', 'bible'] },
   { key: 'places', title: msg('Places'), rows: ['map', 'time', 'then', 'lost'] },
@@ -30,6 +30,7 @@ export const ROWS: Record<string, Row> = {
   sober: { title: msg('The sober road'), pages: ['sober/ride', 'sober/partner', 'sober/year', 'sober/miles', 'sober/slip', 'sober/strong', 'sober/meet', 'sober/log', 'sober/loved'] },
   heart: { title: msg('Memorize it'), pages: ['heart/tracks', 'heart/drills', 'heart/twelve', 'heart/chapter', 'heart/meaning', 'heart/slips', 'heart/myvoice', 'heart/reciting', 'heart/fade', 'heart/helmet'] },
   dads: { title: msg('Kids and dads'), pages: ['dads/shelf', 'dads/blessing', 'dads/away', 'dads/homes', 'dads/truck', 'dads/builds', 'dads/jar', 'dads/both', 'dads/firstbible', 'dads/growing'] },
+  easy: { title: msg('Easy for everyone'), pages: ['easy/onebutton', 'easy/pictures', 'easy/setup', 'easy/booklets', 'easy/plain'] },
   siege: { title: msg('Ask Siege'), pages: ['siege', 'page/witness', 'page/detective', 'listen/minute', 'daily/teach'] },
   ideas: { title: msg('What it means'), pages: ['guides', 'topics', 'articles', 'connect', 'connections', 'page/thread', 'page/claims', 'page/josephus', 'daily/around', 'daily/check', 'make/wall', 'world/prophecy', 'discover/lost', 'discover/cost'] },
   words: { title: msg('The first words'), pages: ['dictionary', 'learn', 'aramaic', 'variants', 'quotes', 'discover/word', 'discover/names', 'discover/acrostics', 'page/untranslatable', 'page/puns', 'page/families', 'page/travel'] },
@@ -229,6 +230,11 @@ export const PICTURE: Record<string, string> = {
   'dads/both': 'p436835',
   'dads/firstbible': 'p436929',
   'dads/growing': 'p436950',
+  'easy/onebutton': 'p437217',
+  'easy/pictures': 'p437739',
+  'easy/setup': 'p437871',
+  'easy/booklets': 'p438338',
+  'easy/plain': 'p459000',
 };
 
 /** Books as posters, by their English names. The books not here are under "All books". */

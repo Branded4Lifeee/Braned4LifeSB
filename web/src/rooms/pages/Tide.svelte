@@ -31,7 +31,7 @@
   {/snippet}
 </Map>
 <div class="line"><button class="btn" onclick={play} aria-label={timer ? t('Pause') : t('Play')}>{timer ? '❚❚' : '▶'}</button><input type="range" min={LO} max={HI} bind:value={y} oninput={stop} style="flex:1;width:auto" aria-label={t('Year')} aria-valuetext={year(Math.round(y))} /></div>
-<article class="card" lang="en"><span class="eyebrow">{t('From {year}', { year: year(near.y) })}</span><h3>{near.t}</h3><p>{near.x}</p><Ref at={near.ref} /></article>
+<article class="card" lang="en"><span class="eyebrow">{t('From {year}', { year: year(near.y) })}</span><h3 aria-level="2">{near.t}</h3><p>{near.x}</p><Ref at={near.ref} /></article>
 <div class="seg" style="margin-top:14px">{#each data.tides as x}<button aria-pressed={x === near} onclick={() => { stop(); y = x.y + 1; }}>{year(x.y)}</button>{/each}</div>
 <p class="note">{t('Borders are drawn wide and simple. The white dot is Jerusalem.')}</p>
 

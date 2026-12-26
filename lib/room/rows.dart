@@ -144,6 +144,17 @@ final roomRows = <RoomRow>[
     ],
   ),
   (
+    key: 'easy',
+    title: msg('Easy for everyone'),
+    pages: [
+      _p('easy/onebutton', msg('The one-button Bible'), 'p437217', 'blind elder voice hands easy big button speak listen'),
+      _p('easy/pictures', msg('The picture menu'), 'p437739', 'cannot read picture icons talking menu'),
+      _p('easy/setup', msg('Set it up for mom'), 'p437871', 'mother father grandparent elder large text setup help phone'),
+      _p('easy/booklets', msg('Giant print booklets'), 'p438338', 'nursing home hospital large print booklet psalms print'),
+      _p('easy/plain', msg('Plain words'), 'p459000', 'easy simple summary understand plain language'),
+    ],
+  ),
+  (
     key: 'siege',
     title: msg('Ask Siege'),
     pages: [
@@ -337,7 +348,7 @@ final roomRows = <RoomRow>[
 final roomChannels = <(String, List<String>)>[
   (msg('row|Everything'), []),
   (msg('Watch'), ['watch', 'daily']),
-  (msg('Listen'), ['listen', 'night', 'heart']),
+  (msg('Listen'), ['listen', 'night', 'heart', 'easy']),
   (msg('Pray'), ['pray', 'moment', 'sober']),
   (msg('Study'), ['siege', 'ideas', 'words', 'plans', 'bible']),
   (msg('Places'), ['map', 'time', 'then', 'lost']),
