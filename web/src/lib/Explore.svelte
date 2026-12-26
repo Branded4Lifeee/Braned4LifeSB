@@ -154,7 +154,7 @@
     wing('wear', msg('Your verse on a shirt, stickers, a story in the collar, a coin'), '059'),
     wing('parish', msg('The week’s study, screens for Sunday, who serves, prayer, visits, weddings'), '082'),
     wing('tongues', msg('The Bible in Spanish out loud, learn English, letters home, learn to read'), '038'),
-    wing('riders', msg('Ride days, made it home, help on the road, groups near you'), '029'),
+    wing('riders', msg('Ride days, made it home, help on the road, groups near you'), '078'),
     wing('giveback', msg('Open books, a Bible for someone, letters inside, your voice'), '063'),
     wing('onair', msg('Shows you missed, what just played, prayers and stories by voice'), '075'),
     wing('home', msg('Family altar, Grandma reads, street mode, the doors'), '082'),
