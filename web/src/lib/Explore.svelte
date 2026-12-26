@@ -146,6 +146,7 @@
       ],
     },
     wing('life', msg('New believer, freedom, grief, letters to God'), '075'),
+    wing('sober', msg('A daily check-in, ten minutes with a craving, meetings'), '064'),
     wing('home', msg('Family altar, Grandma reads, street mode, the doors'), '082'),
     {
       key: 'pray',

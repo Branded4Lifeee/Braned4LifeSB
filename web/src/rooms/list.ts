@@ -2,7 +2,7 @@
 // same list (lib/rooms/rooms.dart; test/rooms_test.dart checks they match).
 import { msg } from '../lib/i18n/msg';
 
-export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home';
+export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober';
 export interface RoomPage {
   wing: Wing;
   key: string;
@@ -20,6 +20,7 @@ const make = at('make');
 const world = at('world');
 const life = at('life');
 const home = at('home');
+const sober = at('sober');
 
 export const ROOM_PAGES: RoomPage[] = [
   daily('begin', msg('Start my day'), msg('Five, ten or twenty minutes that play by themselves'), 'morning routine session hands free devotion quiet time', 'M8 5l11 7-11 7z M4 5v14'),
@@ -78,6 +79,15 @@ export const ROOM_PAGES: RoomPage[] = [
   home('kit', msg('Creator kit'), msg('Studies and series with your own name on them'), 'sermon series template brand slides church', 'M4 4h7v7H4z M13 4h7v7h-7z M4 13h7v7H4z M13 16.5h7 M16.5 13v7'),
   home('card', msg('Verse card for any site'), msg('A daily verse for a church or a blog'), 'embed widget website html code', 'M8 7l-5 5 5 5 M16 7l5 5-5 5 M13 5l-2 14'),
   home('doors', msg('Christmas and Easter doors'), msg('A scene behind each door, one a day'), 'advent calendar christmas easter lent holiday', 'M5 21V6a7 4 0 0 1 14 0v15z M12 3v18 M9.5 12v2 M14.5 12v2'),
+  sober('partner', msg('Partner check-in'), msg('One tap a day, to the one person you choose'), 'accountability sponsor recovery check in shaky good need you', 'M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M3 20c0-4 2-6 5-6s5 2 5 6 M15 11l2.5 2.5L22 9'),
+  sober('ride', msg('Ride it out'), msg('Ten minutes with a craving, with a voice beside you'), 'craving urge temptation relapse urgent help now addiction', 'M3 16c3 0 3-8 6-8s3 8 6 8 3-5 6-5 M3 20h18'),
+  sober('slip', msg('The slip plan'), msg('What to do in the next 24 hours, written beforehand'), 'relapse plan fell overdose recovery emergency', 'M6 3h9l4 4v14H6z M9 12l2 2 4-4 M9 18h6'),
+  sober('strong', msg('A letter from you, sober'), msg('Record it on a strong day, hear it on a weak one'), 'voice recording message to myself recovery', 'M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z M6 11a6 6 0 0 0 12 0 M12 17v4'),
+  sober('miles', msg('Milestones'), msg('30, 60, 90 days, a year: a verse and a picture to share'), 'sober days counter chip coin anniversary recovery', 'M6 21V4 M6 5h11l-2.5 3.5L17 12H6'),
+  sober('year', msg('The daily walk'), msg('A short reading for every day of the first year'), 'recovery devotional daily sober addiction reading year', 'M5 21L9 3 M19 21L15 3 M12 5v2 M12 11v2 M12 17v2'),
+  sober('meet', msg('Find a meeting'), msg('Celebrate Recovery, AA, NA and others, near you'), 'celebrate recovery aa na smart al-anon nar-anon meetings treatment rehab helpline', 'M12 21c5-5 7-8 7-11a7 7 0 1 0-14 0c0 3 2 6 7 11z M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z'),
+  sober('log', msg('The meeting log'), msg('Dates and places, with a sheet to print and sign'), 'court sponsor attendance sheet signature meetings print', 'M5 5h14v15H5z M5 9h14 M9 3v4 M15 3v4 M8 13h8 M8 16h5'),
+  sober('loved', msg('For the family'), msg('When someone you love is still using'), 'family addict alcoholic husband wife son daughter enabling boundaries al-anon', 'M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5 4 4 0 0 1 7 2.5c0 5.5-7 10-7 10z'),
 ];
 /** The wings, as Explore names them. */
 export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }> = {
@@ -128,6 +138,14 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
       [msg('At home'), ['altar', 'tonight', 'voice', 'draw']],
       [msg('For a group'), ['school', 'youth', 'kit']],
       [msg('To share'), ['street', 'card']],
+    ],
+  },
+  sober: {
+    title: msg('The sober road'),
+    groups: [
+      [msg('Every day'), ['partner', 'year', 'miles']],
+      [msg('When it is hard'), ['ride', 'slip', 'strong']],
+      [msg('With other people'), ['meet', 'log', 'loved']],
     ],
   },
 };

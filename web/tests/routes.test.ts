@@ -10,7 +10,7 @@ const routes = JSON.parse(/"run_worker_first":\s*(\[[^\]]*\])/.exec(config)![1].
 const reached = (path: string) => routes.some((r) => (r.endsWith('*') ? path.startsWith(r.slice(0, -1)) : path === r));
 
 describe('app addresses', () => {
-  const pages = ['mine', 'search', 'plans', 'guide', 'prayer', 'feasts', 'light', 'paths', 'memory', 'connections', 'glance', 'maps', 'timeline', 'charts', 'now', 'discover', 'listen', 'page', 'games', 'live', 'world', 'life', 'home', 'daily', 'sight', 'make', 'packs'];
+  const pages = ['mine', 'search', 'plans', 'guide', 'prayer', 'feasts', 'light', 'paths', 'memory', 'connections', 'glance', 'maps', 'timeline', 'charts', 'now', 'discover', 'listen', 'page', 'games', 'live', 'world', 'life', 'home', 'daily', 'sight', 'make', 'sober', 'packs'];
   it('the Worker opens the app for each one, and reaches them all', () => {
     for (const p of pages) {
       expect(isAppPage(`/StudyBible/${p}`), p).toBe(true);

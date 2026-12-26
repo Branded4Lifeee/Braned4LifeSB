@@ -17,7 +17,7 @@ HERE = Path(__file__).parent
 ROOT = HERE.parent.parent
 OUT = ROOT / 'web/src/rooms/content'
 sys.path.insert(0, str(HERE))
-import deep, events, family, paths, world  # noqa: E402
+import deep, events, family, paths, sober, world  # noqa: E402
 
 problems = []
 
@@ -180,6 +180,8 @@ files = {
 # Guided paths
 for p in paths.FIRST + paths.FREEDOM + paths.MONEY: ref(p[1], p[0])
 if len(paths.FIRST) != 30 or len(paths.FREEDOM) != 30: problems.append('a path of thirty days has not thirty')
+for p in sober.YEAR + sober.FAMILY: ref(p[1], p[0])
+if len(sober.YEAR) != 335: problems.append(f'{len(sober.YEAR)} days after the first thirty, not 335')
 grief = rows(paths.GRIEF, 2)
 if len(grief) != 52: problems.append(f'{len(grief)} weeks of grief')
 for g in grief: ref(g[0])
@@ -194,6 +196,7 @@ for h in paths.FAST['hours']: ref(h[2])
 for y in paths.YOUTH: ref(y[2])
 files |= {
     'first': T(paths.FIRST, 't', 'ref', 'x', 'do'), 'freedom': T(paths.FREEDOM, 't', 'ref', 'x', 'do'), 'money': T(paths.MONEY, 't', 'ref', 'x', 'do'),
+    'soberyear': T(sober.YEAR, 't', 'ref', 'x', 'do'), 'soberfamily': T(sober.FAMILY, 't', 'ref', 'x', 'do'),
     'grief': grief, 'marriage': marriage, 'walk': walk, 'swap': swap, 'letters': paths.LETTERS, 'fast': paths.FAST, 'altar': paths.ALTAR,
     'youth': T(paths.YOUTH, 't', 'ice', 'ref', 'art', 'ask', 'dare'),
 }

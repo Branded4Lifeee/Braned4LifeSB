@@ -26,6 +26,7 @@
       <button class="btn soft" onclick={() => { fell = !fell; if (fell && !s.falls.includes(today)) s.falls = [...s.falls, today]; }}>{t('I fell')}</button>
       {#if fell}<div class="grace"><h3>{t('Come here. You are not back at the start.')}</h3><p>{t('Every free day you have had still happened. Nobody took {n} days away from you. Tell one person tonight. Then sleep. Tomorrow is day one more, not day one.', { n: s.free.length })}</p><Ref at="LAM 3:22" /><Ref at="PRO 24:16" /></div>{/if}
     </div>
+    <div class="line even"><button class="btn soft" onclick={() => host.visit('sober/partner')}>{t('Partner check-in')}</button><button class="btn soft" onclick={() => host.visit('sober/meet')}>{t('Find a meeting')}</button></div>
     <p class="note">{t('Everything on this page stays on this device. It is not in your backup, and no one is told.')}</p>
     {#if s.free.length || s.falls.length}<button class="btn soft wide" onclick={() => { if (confirming) { s.free = []; s.falls = []; confirming = false; } else confirming = true; }}>{confirming ? t('Tap again to erase the count') : t('Erase this count')}</button>{/if}
   {/snippet}

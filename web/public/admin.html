@@ -32,22 +32,24 @@
   code { font-size: .85rem; word-break: break-all; }
   .error { color: #c0392b; }
   a { color: var(--accent); }
-  #tabs { display: flex; gap: 8px; margin: 12px 0 20px; }
+  #tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 20px; }
   #tabs[hidden] { display: none; }
-  #tabs button { flex: 1; padding: 0 8px; }
+  #tabs button { flex: 1 1 28%; padding: 0 8px; }
   #tabs [aria-pressed="true"] { background: var(--accent); border-color: var(--accent); color: #fff; }
   .words { font-size: 1.05rem; margin: 0; }
   pre { margin: 0; padding: 10px; border-radius: 10px; background: var(--bg); font-size: .78rem; white-space: pre-wrap; overflow-wrap: anywhere; }
   li img { max-width: 100%; max-height: 420px; border-radius: 10px; border: 1px solid var(--line); justify-self: start; }
   details { display: grid; gap: 8px; }
   details > div { border-top: 1px solid var(--line); padding: 10px 0; display: grid; gap: 6px; }
+  table { width: 100%; border-collapse: collapse; font-variant-numeric: tabular-nums; }
+  th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); font-size: .92rem; }
   summary { min-height: 36px; cursor: pointer; font-weight: 600; }
 </style>
 </head>
 <body>
 <main>
   <h1>Admin</h1>
-  <nav id="tabs" hidden><button data-tab="reports">Reports</button><button data-tab="siege">Siege</button><button data-tab="studies">Studies</button><button data-tab="check">Checks</button></nav>
+  <nav id="tabs" hidden><button data-tab="reports">Reports</button><button data-tab="radio">Radio</button><button data-tab="siege">Siege</button><button data-tab="studies">Studies</button><button data-tab="check">Checks</button></nav>
   <p class="quiet" data-for="siege" hidden>Everyone can ask Siege. Unlocked accounts get Siege's deepest answers, Go deeper and sermon plans, within the daily limits. Full accounts have no daily limit. Only you can make an account Full: nobody gets it by signing up or giving.</p>
   <div id="app"><p class="quiet">Loading…</p></div>
 </main>
@@ -245,6 +247,23 @@
     }
   }
 
+  async function showRadio(el) {
+    el.innerHTML = '<p class="quiet">Loading…</p>';
+    try {
+      const r = await fetch('/StudyBible/api/station/heard', { credentials: 'same-origin' });
+      const data = await r.json().catch(() => ({}));
+      if (!r.ok) throw new Error(data.error || 'Something went wrong.');
+      const week = data.days.slice(0, 7);
+      const sum = (k) => Math.round(week.reduce((n, d) => n + d[k], 0) * 10) / 10;
+      const clock = (h) => `${h % 12 || 12} ${h < 12 ? 'AM' : 'PM'}`;
+      const heard = data.days.filter((d) => d.starts || d.hours);
+      el.innerHTML = `<p class="words"><strong>${many(sum('starts'), 'time')}</strong> tuned in over the last 7 days, <strong>${many(sum('hours'), 'hour')}</strong> heard.</p>
+        ${heard.length ? `<table><thead><tr><th>Day</th><th>Tuned in</th><th>Hours heard</th><th>Busiest</th></tr></thead><tbody>${heard.map((d) => `<tr><td>${esc(new Date(d.day + 'T12:00').toLocaleDateString(undefined, { weekday: 'short', day: 'numeric', month: 'short' }))}</td><td>${d.starts}</td><td>${d.hours}</td><td>${d.most ? `${clock(d.at)}, about ${d.most}` : ''}</td></tr>`).join('')}</tbody></table>` : '<p class="quiet">Nobody has been counted yet. Counting began with this page.</p>'}`;
+    } catch (e) {
+      el.innerHTML = `<p class="error">${esc(e.message)}</p>`;
+    }
+  }
+
   async function start() {
     let me;
     try {
@@ -268,6 +287,11 @@
       <ul id="problems"></ul>
       <h2>Reported messages</h2>
       <ul id="reported"></ul>
+      </section>
+      <section data-for="radio">
+      <h2>Radio Branded</h2>
+      <p class="quiet">Counted without names: how often someone tuned in and stayed half a minute, and how long was heard. One person who comes back is counted again. Days are by station time.</p>
+      <div id="radio"></div>
       </section>
       <section data-for="siege">
       <form id="search"><input name="q" type="search" placeholder="Name, email or account id" autocomplete="off"><button class="primary">Search</button></form>
@@ -295,7 +319,8 @@
       if (tab === 'reports') {
         showProblems(document.getElementById('problems'));
         showReported(document.getElementById('reported'));
-      } else if (tab === 'studies') showStudies(document.getElementById('studies'));
+      } else if (tab === 'radio') showRadio(document.getElementById('radio'));
+      else if (tab === 'studies') showStudies(document.getElementById('studies'));
       else if (tab === 'check') showCheck(document.getElementById('check'));
       else show(list, '');
     };

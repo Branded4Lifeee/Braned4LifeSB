@@ -97,6 +97,21 @@ final roomRows = <RoomRow>[
     ],
   ),
   (
+    key: 'sober',
+    title: msg('The sober road'),
+    pages: [
+      _p('sober/ride', msg('Ride it out'), 'd14', 'craving urge temptation relapse urgent help now addiction'),
+      _p('sober/partner', msg('Partner check-in'), 'd7', 'accountability sponsor recovery check in shaky good need you'),
+      _p('sober/year', msg('The daily walk'), 'd19', 'recovery devotional daily sober addiction reading year'),
+      _p('sober/miles', msg('Milestones'), 'd69', 'sober days counter chip coin anniversary recovery'),
+      _p('sober/slip', msg('The slip plan'), 'd86', 'relapse plan fell overdose recovery emergency'),
+      _p('sober/strong', msg('A letter from you, sober'), 'd81', 'voice recording message to myself recovery'),
+      _p('sober/meet', msg('Find a meeting'), 'd77', 'celebrate recovery aa na smart al-anon nar-anon meetings treatment rehab helpline'),
+      _p('sober/log', msg('The meeting log'), 'd50', 'court sponsor attendance sheet signature meetings print'),
+      _p('sober/loved', msg('For the family'), 'd75', 'family addict alcoholic husband wife son daughter enabling boundaries al-anon'),
+    ],
+  ),
+  (
     key: 'siege',
     title: msg('Ask Siege'),
     pages: [
@@ -291,7 +306,7 @@ final roomChannels = <(String, List<String>)>[
   (msg('row|Everything'), []),
   (msg('Watch'), ['watch', 'daily']),
   (msg('Listen'), ['listen', 'night']),
-  (msg('Pray'), ['pray', 'moment']),
+  (msg('Pray'), ['pray', 'moment', 'sober']),
   (msg('Study'), ['siege', 'ideas', 'words', 'plans', 'bible']),
   (msg('Places'), ['map', 'time', 'then', 'lost']),
   (msg('People'), ['family', 'together', 'church', 'you']),

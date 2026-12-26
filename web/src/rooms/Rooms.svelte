@@ -60,8 +60,17 @@
   import Kit from './pages/Kit.svelte';
   import Card from './pages/Card.svelte';
   import Doors from './pages/Doors.svelte';
+  import Partner from './pages/Partner.svelte';
+  import Ride from './pages/Ride.svelte';
+  import Slip from './pages/Slip.svelte';
+  import Strong from './pages/Strong.svelte';
+  import Miles from './pages/Miles.svelte';
+  import Year from './pages/Year.svelte';
+  import Meet from './pages/Meet.svelte';
+  import Log from './pages/Log.svelte';
+  import Loved from './pages/Loved.svelte';
   let { page, back }: { page: string; back: () => void } = $props();
-  const PAGES: Record<string, Component> = { begin: Begin, deed: Deed, house: House, teach: Teach, around: Around, check: Check, films: Films, paintings: Paintings, psalms: Psalms, scenes: Scenes, then: Then, wall: Wall, print: Print, tap: Tap, stand: Stand, kings: Kings, ark: Ark, found: Found, meanwhile: Meanwhile, week: Week, road: Road, temples: Temples, kitchen: Kitchen, seasons: Seasons, day: Day, walk: Walk, sky: Sky, tide: Tide, battles: Battles, knew: Knew, prophecy: Prophecy, silent: Silent, vault: Vault, descent: Descent, first: First, letters: Letters, answered: Answered, swap: Swap, freedom: Freedom, grief: Grief, fast: Fast, marriage: Marriage, money: Money, sabbath: Sabbath, walkpray: WalkPray, hand: Hand, altar: Altar, school: School, youth: Youth, draw: Draw, voice: Voice, tonight: Tonight, street: Street, kit: Kit, card: Card, doors: Doors };
+  const PAGES: Record<string, Component> = { begin: Begin, deed: Deed, house: House, teach: Teach, around: Around, check: Check, films: Films, paintings: Paintings, psalms: Psalms, scenes: Scenes, then: Then, wall: Wall, print: Print, tap: Tap, stand: Stand, kings: Kings, ark: Ark, found: Found, meanwhile: Meanwhile, week: Week, road: Road, temples: Temples, kitchen: Kitchen, seasons: Seasons, day: Day, walk: Walk, sky: Sky, tide: Tide, battles: Battles, knew: Knew, prophecy: Prophecy, silent: Silent, vault: Vault, descent: Descent, first: First, letters: Letters, answered: Answered, swap: Swap, freedom: Freedom, grief: Grief, fast: Fast, marriage: Marriage, money: Money, sabbath: Sabbath, walkpray: WalkPray, hand: Hand, altar: Altar, school: School, youth: Youth, draw: Draw, voice: Voice, tonight: Tonight, street: Street, kit: Kit, card: Card, doors: Doors, partner: Partner, ride: Ride, slip: Slip, strong: Strong, miles: Miles, year: Year, meet: Meet, log: Log, loved: Loved };
   const info = $derived(ROOM_PAGES.find((p) => p.key === page));
   const Page = $derived(PAGES[page]);
 </script>

@@ -5,6 +5,7 @@ import { groups } from './groups';
 import { sync, type Env as SyncEnv } from './sync';
 import { radio } from './radio';
 import { stationApi } from './station';
+import { heardApi, tallyIn } from './station/heard';
 import { chapterPage, sitemap, robots } from './seo';
 import { embed, passage, today } from './verses';
 import { account, assetLinks, overLimit, type D1Database as AccountDb } from './account';
@@ -155,7 +156,8 @@ export default {
     if (path.startsWith(`${APP}api/voice/`)) return voice(request, path.slice(`${APP}api/voice/`.length), ctx);
     if (path === `${APP}api/station` || path.startsWith(`${APP}api/station/`)) {
       if (country && UK_COUNTRIES.has(country.toUpperCase())) return Response.json({ error: 'Radio is not offered in the United Kingdom.' }, { status: 451 });
-      return stationApi(request, path.slice(`${APP}api/station`.length), ctx, env.STATION_FILES);
+      if (path === `${APP}api/station/heard`) return heardApi(request, env as never);
+      return stationApi(request, path.slice(`${APP}api/station`.length), ctx, env.STATION_FILES, env.DB ? tallyIn(env.DB as never) : undefined);
     }
     if (path === `${APP}api/radio`) {
       if (country && UK_COUNTRIES.has(country.toUpperCase())) return Response.json({ error: 'Christian radio is not offered in the United Kingdom.' }, { status: 451 });

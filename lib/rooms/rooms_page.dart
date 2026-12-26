@@ -51,8 +51,8 @@ class _PhoneWindow implements RoomsWindow {
             if (to == null || to.scheme == 'file' || request.url == _empty) {
               return NavigationDecision.navigate;
             }
-            // A helpline's number, or a page elsewhere.
-            if (to.scheme == 'tel' || to.scheme == 'https') {
+            // A number to call or to text, or a page elsewhere.
+            if (const {'tel', 'sms', 'https'}.contains(to.scheme)) {
               unawaited(launchUrl(to, mode: LaunchMode.externalApplication));
             }
             return NavigationDecision.prevent;

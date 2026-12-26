@@ -20,7 +20,7 @@ describe('the rooms', () => {
     expect(page).not.toMatch(/\bfetch\(/);
   });
   it('every page is in its wing once, and has its own component', () => {
-    expect(ROOM_PAGES.length).toBe(56);
+    expect(ROOM_PAGES.length).toBe(65);
     const placed = Object.entries(WINGS).flatMap(([wing, w]) => w.groups.flatMap(([, keys]) => keys.map((k) => `${wing}/${k}`)));
     expect(placed.sort()).toEqual(ROOM_PAGES.map((p) => `${p.wing}/${p.key}`).sort());
     const frame = readFileSync('src/rooms/Rooms.svelte', 'utf8');

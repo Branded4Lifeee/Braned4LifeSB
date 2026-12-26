@@ -6,7 +6,7 @@
   import { keep } from '../keep.svelte';
   import Ref from './Ref.svelte';
   export interface Step { t: string; ref: string; x: string; do: string }
-  let { id, steps, art, start, end, before }: { id: string; steps: Step[]; art: number[]; start: string; end: string; before?: Snippet } = $props();
+  let { id, steps, art, start, end, before, first = 1 }: { id: string; steps: Step[]; art: number[]; start: string; end: string; before?: Snippet; /** The number of the first day. */ first?: number } = $props();
   const c = keep<{ begun: boolean; done: Record<number, string>; words: Record<number, string> }>(`course.${id}`, { begun: false, done: {}, words: {} });
   const next = $derived.by(() => { const i = steps.findIndex((_, n) => !c.done[n]); return i < 0 ? steps.length : i; });
   let picked = $state<number | null>(null);
@@ -14,6 +14,11 @@
   const s = $derived(steps[i]);
   const count = $derived(Object.keys(c.done).length);
   const rested = $derived(next > 0 && c.done[next - 1] === isoDay() && picked === null && next < steps.length);
+  /** Long paths show their days thirty at a time. */
+  const SPAN = 30;
+  let part = $state<number | null>(null);
+  const here = $derived(steps.length > 60 ? (part ?? Math.floor(i / SPAN)) * SPAN : 0);
+  const shown = $derived(steps.length > 60 ? steps.slice(here, here + SPAN) : steps);
   function finish() {
     c.done[i] = isoDay();
     picked = i;
@@ -24,7 +29,7 @@
 {#if !c.begun}
   <div class="hero" lang="en"><img src={host.art(art[0], true)} alt="" /><h2>{t(start)}</h2></div>
   {@render before?.()}
-  <button class="btn wide" onclick={() => (c.begun = true)}>{t('Begin day 1')}</button>
+  <button class="btn wide go" onclick={() => (c.begun = true)}>{first === 1 ? t('Begin day 1') : t('Begin day {n}', { n: first })}</button>
 {:else}
   <div class="bar"><i style="width:{(count / steps.length) * 100}%"></i></div>
   <p class="note">{t('{n} of {all} days', { n: count, all: steps.length })}</p>
@@ -35,7 +40,7 @@
   {/if}
   {#key i}
     <article lang="en">
-      <div class="hero"><img src={host.art(art[i % art.length], true)} alt="" /><span class="eyebrow">{t('Day {n}', { n: i + 1 })}</span><h2>{s.t}</h2></div>
+      <div class="hero"><img src={host.art(art[i % art.length], true)} alt="" /><span class="eyebrow">{t('Day {n}', { n: i + first })}</span><h2>{s.t}</h2></div>
       <p class="lead">{s.x}</p>
       <div class="card"><Ref at={s.ref} big /></div>
       <div class="card do"><span class="eyebrow">{t('Do this')}</span><p>{s.do}</p>
@@ -51,12 +56,14 @@
   {/if}
   {@render before?.()}
   <h2>{t('Every day')}</h2>
+  {#if steps.length > 60}<label>{t('Which days')}<select value={here / SPAN} onchange={(e) => (part = Number(e.currentTarget.value))}>{#each Array(Math.ceil(steps.length / SPAN)) as _, n}<option value={n}>{t('Days {a} to {b}', { a: n * SPAN + first, b: Math.min(steps.length, (n + 1) * SPAN) + first - 1 })}</option>{/each}</select></label>{/if}
   <div class="days">
-    {#each steps as step, n}<button class:done={c.done[n]} class:on={n === i} onclick={() => { picked = n; scrollTo(0, 0); }} aria-label={t('Day {n}', { n: n + 1 }) + `: ${step.t}`}>{n + 1}</button>{/each}
+    {#each shown as step, k}{@const n = here + k}<button class:done={c.done[n]} class:on={n === i} onclick={() => { picked = n; scrollTo(0, 0); }} aria-label={t('Day {n}', { n: n + first }) + `: ${step.t}`}>{n + first}</button>{/each}
   </div>
 {/if}
 
 <style>
+  .go { margin-top: 12px; }
   article { display: grid; gap: 12px; margin-bottom: 14px; }
   .days { display: grid; grid-template-columns: repeat(auto-fill, minmax(46px, 1fr)); gap: 8px; }
   .days button { aspect-ratio: 1; border-radius: 14px; border: 1px solid var(--line); background: var(--surface); color: var(--muted); font: 600 0.95rem var(--ui-font); cursor: pointer; }

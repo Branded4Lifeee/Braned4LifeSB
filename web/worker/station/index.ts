@@ -11,6 +11,11 @@ const BLOCK = FRAME * 3600;
 const LEAD = 12;
 
 type Fetch = typeof fetch;
+/** Told once when someone has stayed, and again for each few minutes they do (heard.ts). */
+export type Tally = (starts: number, minutes: number) => Promise<unknown>;
+/** Players knock a few times before they settle: only one that stays this long is a listener. */
+const STAYED = 30;
+const EVERY = 300;
 
 async function kept(key: string, make: () => Promise<Response>, ctx: ExecutionContext): Promise<Response | null> {
   const cache = caches.default;
@@ -75,12 +80,13 @@ export async function* sound(list: Station, now: number, ctx: ExecutionContext, 
   }
 }
 
-function live(list: Station, ctx: ExecutionContext, files: string): Response {
+function live(list: Station, ctx: ExecutionContext, files: string, tally?: Tally): Response {
   const { readable, writable } = new TransformStream<Uint8Array, Uint8Array>();
   const writer = writable.getWriter();
   const began = Date.now() / 1000;
   const send = async () => {
     let sent = 0;
+    let told = 0;
     try {
       for await (const part of sound(list, began, ctx, files)) {
         // Four seconds at a time, no faster than it is heard.
@@ -90,6 +96,11 @@ function live(list: Station, ctx: ExecutionContext, files: string): Response {
           const bytes = part.subarray(at, at + RATE * 4);
           await writer.write(bytes);
           sent += bytes.length;
+          const heard = Date.now() / 1000 - began;
+          if (tally && heard >= (told ? told + EVERY : STAYED)) {
+            ctx.waitUntil(tally(told ? 0 : 1, Math.round((heard - told) / 60 * 10) / 10).catch(() => {}));
+            told = heard;
+          }
         }
       }
       await writer.close();
@@ -115,14 +126,14 @@ function live(list: Station, ctx: ExecutionContext, files: string): Response {
 const told = (p: Piece) => ({ start: Math.round(p.start), secs: Math.round(p.secs), show: p.show, what: p.what, title: p.recording[0], ref: p.recording[1] });
 
 /** /StudyBible/api/station and /StudyBible/api/station/live.mp3 */
-export async function stationApi(request: Request, rest: string, ctx: ExecutionContext, files = FILES): Promise<Response> {
+export async function stationApi(request: Request, rest: string, ctx: ExecutionContext, files = FILES, tally?: Tally): Promise<Response> {
   if (request.method !== 'GET' && request.method !== 'HEAD') return new Response(null, { status: 405 });
   if (rest !== '' && rest !== '/live.mp3') return new Response('Not found', { status: 404 });
   const list = await station(ctx, files);
   if (!list) return Response.json({ error: 'Radio Branded is not on the air right now.' }, { status: 503, headers: { 'retry-after': '60' } });
   if (rest === '/live.mp3') {
     if (request.method === 'HEAD') return new Response(null, { headers: { 'content-type': 'audio/mpeg', 'cache-control': 'no-store' } });
-    return live(list, ctx, files);
+    return live(list, ctx, files, tally);
   }
   const now = Date.now() / 1000;
   return Response.json(

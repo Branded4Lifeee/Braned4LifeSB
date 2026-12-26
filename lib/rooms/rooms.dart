@@ -119,4 +119,21 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('card', msg('Verse card for any site'), msg('A daily verse for a church or a blog'), Icons.code),
     ]),
   ],
+  'sober': [
+    (msg('Every day'), [
+      _room('partner', msg('Partner check-in'), msg('One tap a day, to the one person you choose'), Icons.how_to_reg_outlined),
+      _room('year', msg('The daily walk'), msg('A short reading for every day of the first year'), Icons.directions_walk),
+      _room('miles', msg('Milestones'), msg('30, 60, 90 days, a year: a verse and a picture to share'), Icons.flag_outlined),
+    ]),
+    (msg('When it is hard'), [
+      _room('ride', msg('Ride it out'), msg('Ten minutes with a craving, with a voice beside you'), Icons.waves),
+      _room('slip', msg('The slip plan'), msg('What to do in the next 24 hours, written beforehand'), Icons.assignment_outlined),
+      _room('strong', msg('A letter from you, sober'), msg('Record it on a strong day, hear it on a weak one'), Icons.mic_none),
+    ]),
+    (msg('With other people'), [
+      _room('meet', msg('Find a meeting'), msg('Celebrate Recovery, AA, NA and others, near you'), Icons.place_outlined),
+      _room('log', msg('The meeting log'), msg('Dates and places, with a sheet to print and sign'), Icons.edit_calendar_outlined),
+      _room('loved', msg('For the family'), msg('When someone you love is still using'), Icons.volunteer_activism_outlined),
+    ]),
+  ],
 };

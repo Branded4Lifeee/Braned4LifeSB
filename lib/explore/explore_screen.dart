@@ -139,6 +139,12 @@ final exploreRooms = [
     75,
   ),
   ExploreRoom(
+    'sober',
+    msg('The sober road'),
+    msg('A daily check-in, ten minutes with a craving, meetings'),
+    64,
+  ),
+  ExploreRoom(
     'home',
     msg('Family and sharing'),
     msg('Family altar, Grandma reads, street mode, the doors'),

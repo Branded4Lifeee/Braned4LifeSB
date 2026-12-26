@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.7.0 (2026-12-26)
+- The sober road: a new room in Explore for anyone getting free, and for the people who love them. Everything in it stays on your phone.
+- Ride it out: ten minutes with a craving, on a night road that turns to morning, with a voice beside you and your person one tap away.
+- Partner check-in: good, shaky, or I need you. One tap a day, to the one person you choose.
+- The slip plan: written on a clear day, ready for a bad one, with what keeps you alive first.
+- A letter from you, sober: record it on a strong day, hear it on a weak one.
+- Milestones: one day to many years, each with a verse and a picture to share. A slip never takes your days away.
+- The daily walk: a short reading for every day from day 31 to a whole year.
+- Find a meeting, a meeting log you can print and have signed, and three weeks for the family.
+
 ## 2.6.2 (2026-12-25)
 - Radio Branded: the weekly half hour is called The Rough Road, with a new one every week for three months, and the station now reads through the whole Bible.
 - The radio has a short address, branded4life.net/radio.
