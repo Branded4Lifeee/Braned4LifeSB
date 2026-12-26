@@ -136,6 +136,9 @@ def main():
                 head = dict(line.split(" | ", 1) for line in told.read_text().splitlines() if line.startswith(("title | ", "ref | ")))
                 episodes += pack(named(f"weekly-{told.stem}"), [(head["title"], head["ref"], lambda: finished)], pool)
         station["weekly"] = {**WEEKLY, "episodes": episodes}
+        # What people.py put there stays.
+        if args.earlier:
+            station |= {k: v for k, v in json.loads(args.earlier.read_text()).items() if k in ("blocks", "heard")}
     (args.out / "station.json").write_text(json.dumps(station, ensure_ascii=False, separators=(",", ":")))
     print(len(station["names"]), "station names,", len(episodes), "weekly shows")
 

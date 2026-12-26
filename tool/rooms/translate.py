@@ -31,12 +31,12 @@ Rules:
 - Give only the translation, without notes."""
 
 
-def ask(where, lines):
+def ask(where, lines, tongue="Spanish"):
     keys = [str(i) for i in range(1, len(lines) + 1)]
     body = {
         "messages": [
             {"role": "system", "content": RULES},
-            {"role": "user", "content": f'These lines are from the part called "{where}". Answer with the Spanish of each line under its number.\n\n'
+            {"role": "user", "content": f'These lines are from the part called "{where}". Answer with the {tongue} of each line under its number.\n\n'
              + json.dumps(dict(zip(keys, lines)), ensure_ascii=False, indent=0)},
         ],
         "temperature": 0.2,

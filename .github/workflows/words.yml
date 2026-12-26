@@ -1,0 +1,53 @@
+# A first draft, in the five other languages, of the buttons' and pages' words
+# that have none yet (tool/rooms/translate_ui.py). `lines` is a JSON list of the
+# English. It publishes nothing: take the lists, read them, and add them.
+name: Words
+
+on:
+  workflow_dispatch:
+    inputs:
+      lines:
+        description: A JSON list of English lines
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1]
+        code: [de, es, fr, it, vi]
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          mkdir -p "$RUNNER_TEMP/llm" && cd "$RUNNER_TEMP/llm"
+          # The newest release may still be filling up; take the newest that has it.
+          gh api 'repos/ggml-org/llama.cpp/releases?per_page=30' > releases.json
+          url=$(jq -r '[.[].assets[] | select(.name | test("bin-ubuntu-x64[.](tar[.]gz|zip)$"))][0].browser_download_url // empty' releases.json)
+          [ -n "$url" ] || { jq -r '.[0:3][] | .tag_name, .assets[].name' releases.json; exit 1; }
+          curl -sSfLO --retry 5 "$url"
+          for f in *.zip; do [ -e "$f" ] && unzip -q "$f"; done
+          for f in *.tar.gz; do [ -e "$f" ] && tar xzf "$f"; done
+          curl -sSfL --retry 5 -o model.gguf https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/main/gemma-4-12b-it-qat-q4_0.gguf
+          server=$(find . -name llama-server -type f | head -1); chmod +x "$server"
+          LD_LIBRARY_PATH=$(dirname "$server") nohup "$server" -m model.gguf -c 8192 -np 1 -t 4 --jinja --port 8080 > server.log 2>&1 &
+          for i in $(seq 90); do curl -sf http://127.0.0.1:8080/health && break; sleep 2; done
+          curl -sf http://127.0.0.1:8080/health || { tail -40 "$RUNNER_TEMP/llm/server.log"; exit 1; }
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: |
+          jq -c '[to_entries[] | select(.key % 2 == ${{ matrix.part }}) | .value]' <<< "$LINES" > lines.json
+          python3 tool/rooms/translate_ui.py ${{ matrix.code }} lines.json words-${{ matrix.code }}-${{ matrix.part }}.json
+        env:
+          LINES: ${{ inputs.lines }}
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: words-${{ matrix.code }}-${{ matrix.part }}
+          path: words-${{ matrix.code }}-${{ matrix.part }}.json
+          retention-days: 14

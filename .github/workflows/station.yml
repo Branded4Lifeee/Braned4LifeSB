@@ -15,6 +15,9 @@ on:
 permissions:
   contents: read
 
+# Never at the same time as "On the air": both change station.json.
+concurrency: station
+
 jobs:
   build:
     runs-on: ubuntu-latest

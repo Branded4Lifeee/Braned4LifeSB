@@ -1,0 +1,38 @@
+# Every evening before the prayer hour: what listeners sent and the owner let
+# through goes on Radio Branded, and what was taken down goes off
+# (tool/station/people.py). It changes nothing when there is nothing new.
+name: On the air
+
+on:
+  schedule:
+    - cron: "10 4 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: station
+
+jobs:
+  people:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg > /dev/null
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release download radio-1 -p station.json -D "$RUNNER_TEMP/before"
+          (cd tool/station && python3 people.py --out "$RUNNER_TEMP/new" --station "$RUNNER_TEMP/before/station.json")
+          [ -e "$RUNNER_TEMP/new/station.json" ] || exit 0
+          for f in "$RUNNER_TEMP"/new/*.mp3; do [ ! -e "$f" ] || gh release upload radio-1 "$f" --clobber; done
+          gh release upload radio-1 "$RUNNER_TEMP/new/station.json" --clobber
+          # What neither this list nor the last one plays goes.
+          gh release view radio-1 --json assets --jq '.assets[].name' | grep -E '^(people|spanish)-' | while read -r name; do
+            grep -qF "\"$name\"" "$RUNNER_TEMP/before/station.json" "$RUNNER_TEMP/new/station.json" || gh release delete-asset radio-1 "$name" --yes
+          done

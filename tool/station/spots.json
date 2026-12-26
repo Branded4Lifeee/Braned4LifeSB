@@ -17,5 +17,8 @@
  {"id": "camp", "voice": "gravel", "show": "camp", "say": "Fire's burning low. Time for the hard questions, and the God who isn't scared of them. This is Campfire."},
  {"id": "night", "voice": "gravel", "show": "night", "say": "Still awake? So is he. The one who watches over you does not sleep. These are the Psalms. This is Night Watch."},
  {"id": "weekly", "voice": "roots", "say": "This is The Rough Road. The half hour for people with a past, and the God who is not done with them."},
- {"id": "close", "voice": "roots", "say": "You can hear us any hour, at branded, the number four, life, dot net, slash radio. This is Radio Branded. There is room for you here. We will see you next week."}
+ {"id": "close", "voice": "roots", "say": "You can hear us any hour, at branded, the number four, life, dot net, slash radio. This is Radio Branded. There is room for you here. We will see you next week."},
+ {"id": "prayers", "voice": "roots", "say": "It's ten o'clock, and this is the prayer hour. These are real people, and they asked. Wherever you are, pray for them with us."},
+ {"id": "prayed", "voice": "roots", "say": "Father, you heard every one of them. Hold them tonight. In Jesus' name, amen. If you want prayer, leave yours at branded, the number four, life, dot net, slash radio."},
+ {"id": "stories", "voice": "gravel", "say": "No script, no host. Just people telling you what God brought them through. These are Road Stories, on Radio Branded."}
 ]
