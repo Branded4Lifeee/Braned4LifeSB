@@ -20,7 +20,7 @@
   const VERSES = ['ISA 55:11', 'PSA 119:105', 'JHN 8:12', 'JER 29:11', 'ROM 8:1', 'LAM 3:22', 'MAT 11:28', 'PHP 1:6'];
   let to = $state(''), from = $state(''), why = $state(''), note = $state(''), ref = $state(VERSES[0]);
   let verse = $state('');
-  $effect(() => { const r = ref; void wordsOf(r).then((w) => { if (r === ref) verse = w; }); });
+  $effect(() => { const r = ref; verse = ''; void wordsOf(r).then((w) => { if (r === ref) verse = w; }).catch(() => {}); });
   const HOW: [string, string][] = [
     [msg('Pick one that is easy to read'), msg('Large print, plain English or their own language. A cheap one they carry beats a fine one on a shelf.')],
     [msg('Write in the front'), msg('Their name, yours, the day, and one line about why. That page is the one people keep.')],
