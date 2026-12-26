@@ -19,13 +19,13 @@
 
 ## Working log (keep this current)
 - 2026-12-23 messaging thread: released 2.0.1 (build 69), the call ringing fix.
-- 2026-12-26: the 2.17.0 release stopped at the tests: Missed it, Dedicate a psalm, The prayer line and Road stories used pictures other pages already had. They now have their own, in the app and on the website. Next: run Build with "Publish" ticked on main.
+- 2026-12-26: the 2.17.0 release stopped at the tests: Missed it, Dedicate a psalm, The prayer line and Road stories used pictures other pages already had. They now have their own, in the app and on the website. Released as 2.17.0 (build 88) the same day.
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
 - 2026-12-25: 2.6.1 (build 76) takes the name of the town off the station everywhere. Two new hosts, gravel and roots, speak on the station and its half hour. The station reads the whole Bible in rotation and the weekly show The Rough Road has 13 episodes (tool/station/weekly), enough to the end of March 2027. 2.6.2 (build 77) has the words.
 
-**On the radio, stage 11 of the 100 ideas (2026-12-26):** five pages, a podcast, and hours on the station made from what listeners send in, after the owner has heard it. Read the end of notes/RADIO.md. Version 2.17.0, build 88, to be released together with stages 8 to 10 (the first try at the release stopped on 2026-12-26 because four of the radio pages shared pictures with other pages; each now has its own). That was the last stage; what waits on the owner is in each stage's note.
+**On the radio, stage 11 of the 100 ideas (2026-12-26):** five pages, a podcast, and hours on the station made from what listeners send in, after the owner has heard it. Read the end of notes/RADIO.md. Version 2.17.0, build 88, released together with stages 8 to 10 on 2026-12-26. That was the last stage; what waits on the owner is in each stage's note.
 
 **Give back, stage 10 of the 100 ideas (2026-12-26):** six pages, open books, and things people send in that wait for the owner on the admin page (Giving tab). Gifts are closed until it is settled who holds the money. Read notes/GIVEBACK.md. Version 2.16.0, build 87.
 
