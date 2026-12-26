@@ -18,7 +18,7 @@
 
 
 ## Working log (keep this current)
-- 2026-12-26: 2.18.0 (build 89): steps 1 to 3 of the doc "100 features in 10 build steps" (clean up, the tour, speed and care). Read notes/TOUR.md and notes/CARE.md. Steps 4 to 10 wait for the owner's word.
+- 2026-12-26: 2.18.0 (build 89) is out, app and website: steps 1 to 3 of the doc "100 features in 10 build steps" (clean up, the tour, speed and care). Read notes/TOUR.md and notes/CARE.md. Steps 4 to 10 wait for the owner's word.
 - 2026-12-26: comparing Chatterbox (free, open) with ElevenLabs for short lines only; the full Bible keeps a voice we make ourselves (owner). The workflow "Compare voices" records the ElevenLabs lines with the secret ELEVENLABS_API_KEY; nothing live uses it. Waiting for the owner to listen.
 - 2026-12-26: Send a Bible (Give back) is now a gifting page: store picks to have sent, the app as a card, free Bibles by mail. Built and tested, waiting for the owner's yes to go live; the app gets it with its next release. Notes in notes/GIVEBACK.md. After it: requests from prisons and shelters.
 - 2026-12-23 messaging thread: released 2.0.1 (build 69), the call ringing fix.
