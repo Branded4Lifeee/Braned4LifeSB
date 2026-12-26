@@ -9,6 +9,7 @@ from pathlib import Path
 HERE = Path(__file__).parent
 ROOT = HERE.parent.parent
 SITE = "https://branded4life.net/StudyBible/api/voice"
+RELEASES = "https://github.com/Branded4Lifeee/Braned4LifeSB/releases/download"
 PICTURES = ROOT / "web/public/pictures"
 CONTENT = ROOT / "web/src/rooms/content"
 # The lines the station's own voice says (spots.json and weekly/), already recorded.
@@ -40,24 +41,40 @@ def own():
     return found
 
 
-def fetch(address, path):
+def fetch(address, path, *more):
     if not path.exists():
         path.parent.mkdir(parents=True, exist_ok=True)
         part = path.with_name(path.name + ".part")
-        subprocess.run(["curl", "-sSfL", "--retry", "15", "--retry-delay", "12", "--retry-all-errors", "-o", str(part), address], check=True)
+        subprocess.run(["curl", "-sSfL", "--retry", "15", "--retry-delay", "12", "--retry-all-errors", *more, "-o", str(part), address], check=True)
         part.rename(path)
+    return path
+
+
+def packed(voice, code, number, kept, times):
+    """The sound or the timings of a chapter, from the release where the site gets them too."""
+    # One list for each place that asks, since several may ask at once.
+    index = fetch(f"{RELEASES}/audio-{voice}/index.json", kept / f"{voice}-{code}-{number}.{times}.index")
+    book = json.loads(index.read_text())["books"][code]
+    at, sound, timed = book["chapters"][str(number)][:3]
+    first, length = (at + sound, timed) if times else (at, sound)
+    path = fetch(f"{RELEASES}/audio-{voice}/{book['asset']}", kept / f"{voice}-{code}-{number}.{'times' if times else 'ogg'}", "-r", f"{first}-{first + length - 1}")
+    index.unlink(missing_ok=True)
+    if path.stat().st_size != length:
+        path.unlink()
+        raise SystemExit(f"{voice} {code} {number} did not come whole")
     return path
 
 
 def chapter(voice, code, number, kept):
     """The recording of a chapter, kept in the folder [kept]."""
-    kind = "ogg" if voice == "cast" else "mp3"
-    return fetch(f"{SITE}/{voice}/{code}/{number}.{kind}", kept / f"{voice}-{code}-{number}.{kind}")
+    if voice == "cast":
+        return packed(voice, code, number, kept, False)
+    return fetch(f"{SITE}/{voice}/{code}/{number}.mp3", kept / f"{voice}-{code}-{number}.mp3")
 
 
 def verses(voice, code, number, kept):
     """{place in the chapter, from 0: (first second, last second)}"""
-    path = fetch(f"{SITE}/{voice}/{code}/{number}.times", kept / f"{voice}-{code}-{number}.times")
+    path = packed(voice, code, number, kept, True)
     return {v["o"]: (v["s"] / 100, v["e"] / 100) for v in json.loads(gzip.decompress(path.read_bytes()))["verses"]}
 
 

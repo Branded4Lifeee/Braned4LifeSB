@@ -83,7 +83,7 @@ export async function voice(request: Request, rest: string, ctx: ExecutionContex
   if (!m) return new Response('Not found', { status: 404 });
   const [, who, code, chapterText, kind] = m;
   const chapter = Number(chapterText);
-  const notFound = () => new Response("That reading isn't ready yet.", { status: 404, headers: { 'cache-control': 'public, max-age=3600' } });
+  const notFound = () => new Response("That reading isn't ready yet.", { status: 404, headers: { 'cache-control': 'public, max-age=60' } });
 
   if (kind === 'mp3') {
     if (!PEOPLE.has(who) || !RECORDED[code]) return notFound();

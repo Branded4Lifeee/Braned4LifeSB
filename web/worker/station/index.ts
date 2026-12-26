@@ -38,7 +38,13 @@ export async function station(ctx: ExecutionContext, files = FILES, get: Fetch =
 async function block(made: string, file: string, n: number, ctx: ExecutionContext, files: string, get: Fetch): Promise<Uint8Array | null> {
   const r = await kept(`${made}/${file}/${n}`, async () => {
     const from = n * BLOCK;
-    const got = await get(`${files}/${file}`, { headers: { range: `bytes=${from}-${from + BLOCK - 1}` } });
+    const ask = () => get(`${files}/${file}`, { headers: { range: `bytes=${from}-${from + BLOCK - 1}` } });
+    let got = await ask();
+    // Listeners are some seconds ahead, so there is time to ask again.
+    for (let again = 0; got.status !== 206 && again < 3; again++) {
+      await new Promise((done) => setTimeout(done, 1500));
+      got = await ask();
+    }
     if (got.status !== 206) return new Response(null, { status: 502 });
     return new Response(await got.arrayBuffer(), { headers: { 'cache-control': 'public, max-age=2592000' } });
   }, ctx);
