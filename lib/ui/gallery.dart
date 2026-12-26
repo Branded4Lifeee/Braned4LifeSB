@@ -256,6 +256,12 @@ class GalleryRow extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
+    // With large text, what stands at the end goes under the words, so that
+    // they keep the width of the row.
+    final large = MediaQuery.textScalerOf(context).scale(16) > 22;
+    final below = large && trailing is! IconButton && trailing is! Icon
+        ? trailing
+        : null;
     // Each row is a box of its own, like the website's "For today" cards.
     return Padding(
       padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 5),
@@ -297,7 +303,7 @@ class GalleryRow extends StatelessWidget {
                       padding: const EdgeInsets.only(top: 2),
                       child: Text(
                         under,
-                        maxLines: 3,
+                        maxLines: large ? 8 : 3,
                         overflow: TextOverflow.ellipsis,
                         style: TextStyle(
                           fontSize: 13.5,
@@ -306,10 +312,14 @@ class GalleryRow extends StatelessWidget {
                         ),
                       ),
                     ),
+                  if (below != null)
+                    Padding(padding: const EdgeInsets.only(top: 8), child: below),
                 ],
               ),
             ),
-            if (trailing case final trailing?) ...[
+            if (below != null)
+              const SizedBox.shrink()
+            else if (trailing case final trailing?) ...[
               const SizedBox(width: 12),
               trailing,
             ] else if (onTap != null)

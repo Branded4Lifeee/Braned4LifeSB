@@ -46,10 +46,14 @@
   <button class="leave" onclick={close} aria-label={t('Close')}>
     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg>
   </button>
+  <h1 class="named">{label}</h1>
   {@render children()}
 </div>
 
 <style>
+  /* A page with a heading of its own keeps only that one. */
+  .stage:has(:global(h1:not(.named))) > .named { display: none; }
+  .named { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .stage {
     --ink: #f6eee2;
     --soft: #b9aa94;

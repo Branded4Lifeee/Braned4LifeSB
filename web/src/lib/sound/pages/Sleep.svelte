@@ -68,11 +68,11 @@
     {:else}
       <h2 id="under">{t('Under the voice')}</h2>
       <div class="picks" role="radiogroup" aria-labelledby="under">
-        {#each UNDER as [id, name] (id)}<button class="pill" role="radio" aria-checked={sound === id} aria-pressed={sound === id} onclick={() => (sound = id)}>{t(name)}</button>{/each}
+        {#each UNDER as [id, name] (id)}<button class="pill" role="radio" aria-checked={sound === id} onclick={() => (sound = id)}>{t(name)}</button>{/each}
       </div>
       <h2 id="long">{t('Fade to silence after')}</h2>
       <div class="picks" role="radiogroup" aria-labelledby="long">
-        {#each [15, 30, 45, 60] as n (n)}<button class="pill" role="radio" aria-checked={minutes === n} aria-pressed={minutes === n} onclick={() => (minutes = n)}>{t('{n} min', { n })}</button>{/each}
+        {#each [15, 30, 45, 60] as n (n)}<button class="pill" role="radio" aria-checked={minutes === n} onclick={() => (minutes = n)}>{t('{n} min', { n })}</button>{/each}
       </div>
     {/if}
   </div>

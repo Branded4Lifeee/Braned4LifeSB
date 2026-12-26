@@ -248,9 +248,9 @@
 
 <div class="today">
   {#if newLook}
-    <p class="hello"><span class="sr">{greeting}</span>{#each [...greeting] as ch, i (i)}<span class="ch" style="--c: {i}" aria-hidden="true">{ch === ' ' ? '\u00a0' : ch}</span>{/each}</p>
+    <h1 class="hello"><span class="sr">{greeting}</span>{#each greeting.split(' ') as word, w (w)}{w ? ' ' : ''}<span class="whole" aria-hidden="true">{#each [...word] as ch, i (i)}<span class="ch" style="--c: {w * 5 + i}">{ch}</span>{/each}</span>{/each}</h1>
   {:else}
-    <p class="hello">{greeting}</p>
+    <h1 class="hello">{greeting}</h1>
   {/if}
   {#if verse}
     {@const v = verse as { ref: string; text: string; place: Place | null }}
@@ -938,6 +938,10 @@
     font-size: clamp(2.6rem, 12vw, 4rem);
     margin: var(--space-5) var(--space-2) var(--space-2);
     color: var(--text);
+  }
+  .whole {
+    display: inline-block;
+    white-space: nowrap;
   }
   .ch {
     display: inline-block;

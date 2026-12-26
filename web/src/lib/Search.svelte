@@ -258,6 +258,7 @@
 </script>
 
 <div class="search">
+  <h1 class="named">{tr('Search')}</h1>
   <form role="search" onsubmit={submit}>
     <input
       bind:this={field}
@@ -439,6 +440,7 @@
 </div>
 
 <style>
+  .named { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
   .around { display: block; margin-top: 4px; color: var(--accent); font-size: 0.84rem; line-height: 1.4; }
   .search {
     max-width: 720px;

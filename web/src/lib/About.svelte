@@ -210,7 +210,7 @@
   h1 { font-family: var(--heading-font), serif; font-size: clamp(2.2rem, 9vw, 3.2rem); margin: 0 0 var(--space-3); line-height: 1.1; }
   h2 { font-size: 1.1rem; margin: var(--space-5) 0 var(--space-2); }
   .lead { font-size: 1.1rem; }
-  p, li, dd { line-height: 1.6; }
+  p, li, dd { line-height: 1.6; overflow-wrap: anywhere; }
   ul { padding-left: 1.2em; }
   li { margin: var(--space-2) 0; }
   dt { font-weight: 600; margin-top: var(--space-4); }

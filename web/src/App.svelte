@@ -811,7 +811,12 @@
     background: none;
     color: var(--text);
     font-family: var(--heading-font), serif;
-    font-size: 1.08rem;
+    font-size: min(1.08rem, 26px);
+    max-width: 100%;
+    min-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
     font-weight: 500;
     letter-spacing: 0.01em;
     cursor: pointer;
@@ -849,8 +854,9 @@
   .tool.on { color: var(--accent); background: color-mix(in srgb, var(--accent) 14%, transparent); }
   .type {
     font-family: var(--reading-font);
-    font-size: 1.05rem;
+    font-size: min(1.05rem, 24px);
     letter-spacing: 0.02em;
+    white-space: nowrap;
   }
   /* The page fades out under the dock, so its words never sit behind the labels. */
   .dock-fade {
@@ -894,7 +900,9 @@
     background: none;
     color: var(--muted);
     font: inherit;
-    font-size: 0.72rem;
+    /* Capped: five places share the width of the phone. */
+    font-size: min(0.72rem, 14px);
+    overflow-wrap: normal;
     letter-spacing: 0.03em;
     line-height: 1.1;
     cursor: pointer;

@@ -181,7 +181,7 @@
     position: relative;
     display: grid;
     align-content: end;
-    height: clamp(148px, 19.5dvh, 200px);
+    min-height: clamp(148px, 19.5dvh, 200px);
     padding: 0;
     overflow: hidden;
     border: 1px solid color-mix(in srgb, var(--accent) 16%, transparent);
@@ -376,12 +376,18 @@
     opacity: 0.7;
   }
 
+  /* Large text: one door to a row, so that no name is cut. */
+  @media (max-width: 19em) {
+    .doors {
+      grid-template-columns: 1fr;
+    }
+  }
   @media (min-width: 720px) {
     .doors {
       grid-template-columns: repeat(3, 1fr);
     }
     .door {
-      height: 240px;
+      min-height: 240px;
     }
     .pages {
       grid-template-columns: 1fr 1fr;

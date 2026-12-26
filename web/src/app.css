@@ -220,3 +220,12 @@ html[style*='color-scheme: light'] { --voice-god: #8a5a00; --voice-jesus: #b3261
 /* The button Siege points at when it was asked how something is done. */
 .pointed { outline: 3px solid var(--accent); outline-offset: 5px; animation: pointed 1.2s ease-in-out 3; }
 @keyframes pointed { 50% { outline-offset: 11px; } }
+
+/* Large text: a long word breaks rather than push the page sideways, and a
+   field never holds a row wider than the screen. */
+input, select, textarea { min-width: 0; max-width: 100%; }
+label, form { min-width: 0; }
+@media (max-width: 19em) {
+  button, strong, b, label, h1, h2, h3, h4 { overflow-wrap: anywhere; }
+}
+html[data-big] :is(button, strong, b, label, h1, h2, h3, h4) { overflow-wrap: anywhere; }

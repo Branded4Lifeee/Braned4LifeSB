@@ -94,7 +94,9 @@ class _GamesPageState extends State<GamesPage> {
   @override
   void initState() {
     super.initState();
-    MomentHooks.quiet?.call();
+    WidgetsBinding.instance.addPostFrameCallback(
+      (_) => MomentHooks.quiet?.call(),
+    );
     _life = AppLifecycleListener(
       onHide: () => unawaited(_run('window.b4lStill(true);1')),
       onShow: () => unawaited(_run('window.b4lStill(false);1')),
