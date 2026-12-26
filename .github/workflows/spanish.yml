@@ -21,7 +21,11 @@ jobs:
       - uses: actions/checkout@v7
       - run: |
           mkdir -p "$RUNNER_TEMP/llm" && cd "$RUNNER_TEMP/llm"
-          gh release download --repo ggml-org/llama.cpp --pattern '*bin-ubuntu-x64.*'
+          # The newest release may still be filling up; take the newest that has it.
+          gh api 'repos/ggml-org/llama.cpp/releases?per_page=30' > releases.json
+          url=$(jq -r '[.[].assets[] | select(.name | test("bin-ubuntu-x64[.](tar[.]gz|zip)$"))][0].browser_download_url // empty' releases.json)
+          [ -n "$url" ] || { jq -r '.[0:3][] | .tag_name, .assets[].name' releases.json; exit 1; }
+          curl -sSfLO --retry 5 "$url"
           for f in *.zip; do [ -e "$f" ] && unzip -q "$f"; done
           for f in *.tar.gz; do [ -e "$f" ] && tar xzf "$f"; done
           curl -sSfL --retry 5 -o model.gguf https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/main/gemma-4-12b-it-qat-q4_0.gguf
