@@ -18,6 +18,7 @@
 
 
 ## Working log (keep this current)
+- 2026-12-26: comparing Chatterbox (free, open) with ElevenLabs for short lines only; the full Bible keeps a voice we make ourselves (owner). The workflow "Compare voices" records the ElevenLabs lines with the secret ELEVENLABS_API_KEY; nothing live uses it. Waiting for the owner to listen.
 - 2026-12-26: Send a Bible (Give back) is now a gifting page: store picks to have sent, the app as a card, free Bibles by mail. Built and tested, waiting for the owner's yes to go live; the app gets it with its next release. Notes in notes/GIVEBACK.md. After it: requests from prisons and shelters.
 - 2026-12-23 messaging thread: released 2.0.1 (build 69), the call ringing fix.
 - 2026-12-26: the 2.17.0 release stopped at the tests: Missed it, Dedicate a psalm, The prayer line and Road stories used pictures other pages already had. They now have their own, in the app and on the website. Released as 2.17.0 (build 88) the same day.

@@ -1,0 +1,40 @@
+# A few short lines spoken by ElevenLabs, to hear next to our own voices
+# (tool/voices/compare). Started by hand; it uses about 1,500 characters of the
+# month's allowance and leaves the recordings on the release `voice-compare`.
+# With `remove`, it takes that release away again.
+name: Compare voices
+
+on:
+  workflow_dispatch:
+    inputs:
+      remove:
+        description: Take the recordings away again
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - if: inputs.remove
+        run: gh release delete voice-compare --yes --cleanup-tag
+      - if: ${{ !inputs.remove }}
+        uses: actions/checkout@v7
+      - if: ${{ !inputs.remove }}
+        run: |
+          pip install -q requests
+          python tool/voices/compare/eleven.py "$RUNNER_TEMP/out"
+        env:
+          ELEVENLABS_API_KEY: ${{ secrets.ELEVENLABS_API_KEY }}
+      - if: ${{ !inputs.remove }}
+        run: |
+          tar -cf "$RUNNER_TEMP/compare.tar" -C "$RUNNER_TEMP/out" .
+          gh release view voice-compare > /dev/null 2>&1 || gh release create voice-compare --prerelease --latest=false --title "Voices to compare" --notes "A few short test lines."
+          gh release upload voice-compare "$RUNNER_TEMP/compare.tar" --clobber
