@@ -223,7 +223,7 @@ final roomRows = <RoomRow>[
     title: msg('Give back'),
     pages: [
       _p('giveback/openbooks', msg('The open books'), 't09026', 'money donations transparency receipts where does the money go fund'),
-      _p('giveback/sendbible', msg('Send a Bible'), 't09593', 'give donate bible gift buy one round up inscription'),
+      _p('giveback/sendbible', msg('Send a Bible'), 't09593', 'give donate bible gift buy one round up inscription free need request card app present'),
       _p('giveback/lendvoice', msg('Lend your voice'), 't11373', 'volunteer reader record audio bible read aloud blind'),
       _p('giveback/inside', msg('Letters inside'), 't11380', 'prison jail letter pen pal inmate mail ministry'),
       _p('giveback/seen', msg('Seen on the road'), 't16638', 'photo wall gallery shirt sticker customer pictures'),
