@@ -3,6 +3,7 @@
 // /StudyBible/api/station. The recordings and their list are in the release
 // "radio-1" (tool/station/build.py).
 import { DAY, FRAME, RATE, dayOf, dayStart, onAir, type Piece, type Station } from './clock';
+import type { Tally } from './heard';
 
 const FILES = 'https://github.com/Branded4Lifeee/Braned4LifeSB/releases/download/radio-1';
 /** Recordings are fetched and kept this much at a time: 3600 frames, 86 seconds. */
@@ -11,8 +12,6 @@ const BLOCK = FRAME * 3600;
 const LEAD = 12;
 
 type Fetch = typeof fetch;
-/** Told once when someone has stayed, and again for each few minutes they do (heard.ts). */
-export type Tally = (starts: number, minutes: number) => Promise<unknown>;
 /** Players knock a few times before they settle: only one that stays this long is a listener. */
 const STAYED = 30;
 const EVERY = 300;

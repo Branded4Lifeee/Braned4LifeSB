@@ -3,7 +3,8 @@
 // no address, no device, no account. Read on public/admin.html.
 import { currentSession, fail, json, type D1Database } from '../account';
 import { isAdmin, type AccessEnv } from '../siege/access';
-import type { Tally } from '.';
+/** Told once when someone has stayed, and again for each few minutes they do (heard.ts). */
+export type Tally = (starts: number, minutes: number) => Promise<unknown>;
 
 const HOUR = 3_600_000;
 const DAY = 24 * HOUR;
