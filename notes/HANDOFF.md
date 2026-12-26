@@ -20,6 +20,7 @@
 ## Working log (keep this current)
 - 2026-12-23 messaging thread: released 2.0.1 (build 69), the call ringing fix.
 - 2026-12-26: the 2.17.0 release stopped at the tests: Missed it, Dedicate a psalm, The prayer line and Road stories used pictures other pages already had. They now have their own, in the app and on the website. Released as 2.17.0 (build 88) the same day.
+- 2026-12-26: owner asked for the next 100 ideas in 10 phases. The list is in notes/NEXT_100.md. Nothing of it is built; wait for the owner to pick a phase.
 
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
