@@ -190,7 +190,7 @@ final exploreRooms = [
     'riders',
     msg('Road groups'),
     msg('Ride days, made it home, help on the road, groups near you'),
-    29,
+    78,
   ),
   ExploreRoom(
     'giveback',
