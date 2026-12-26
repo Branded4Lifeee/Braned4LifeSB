@@ -1,0 +1,40 @@
+# A first Spanish draft of the rooms' words that have none yet, made on
+# GitHub's own machines (tool/rooms/translate.py). It publishes nothing: take
+# the parts, read them, and add them with `spanish.py merge`.
+name: Spanish
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  draft:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+    steps:
+      - uses: actions/checkout@v7
+      - run: |
+          mkdir -p "$RUNNER_TEMP/llm" && cd "$RUNNER_TEMP/llm"
+          gh release download --repo ggml-org/llama.cpp --pattern '*bin-ubuntu-x64.*'
+          for f in *.zip; do [ -e "$f" ] && unzip -q "$f"; done
+          for f in *.tar.gz; do [ -e "$f" ] && tar xzf "$f"; done
+          curl -sSfL --retry 5 -o model.gguf https://huggingface.co/google/gemma-4-12B-it-qat-q4_0-gguf/resolve/main/gemma-4-12b-it-qat-q4_0.gguf
+          server=$(find . -name llama-server -type f | head -1); chmod +x "$server"
+          LD_LIBRARY_PATH=$(dirname "$server") nohup "$server" -m model.gguf -c 8192 -np 1 -t 4 --jinja --port 8080 > server.log 2>&1 &
+          for i in $(seq 90); do curl -sf http://127.0.0.1:8080/health && break; sleep 2; done
+          curl -sf http://127.0.0.1:8080/health || { tail -40 "$RUNNER_TEMP/llm/server.log"; exit 1; }
+        env:
+          GH_TOKEN: ${{ github.token }}
+      - run: python3 tool/rooms/translate.py ${{ matrix.part }} 16 es-${{ matrix.part }}.json
+      - if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: es-${{ matrix.part }}
+          path: es-${{ matrix.part }}.json
+          retention-days: 14
