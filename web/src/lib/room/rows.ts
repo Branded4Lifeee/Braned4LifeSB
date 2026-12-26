@@ -282,11 +282,11 @@ export const PICTURE: Record<string, string> = {
   'giveback/inside': 't11380',
   'giveback/seen': 't16638',
   'giveback/nexttongue': 't16681',
-  'onair/missed': 'd100',
+  'onair/missed': 't05523',
   'onair/whatwas': 't18959',
-  'onair/dedicate': 't05581',
-  'onair/prayerline': 't05941',
-  'onair/roadstories': 't07509',
+  'onair/dedicate': 'p436966',
+  'onair/prayerline': 't00971',
+  'onair/roadstories': 't01953',
 };
 
 /** Books as posters, by their English names. The books not here are under "All books". */
