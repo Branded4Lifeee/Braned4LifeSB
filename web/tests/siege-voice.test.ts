@@ -116,3 +116,15 @@ describe('the server', () => {
     expect(requestNote({ lang: 'en', settings: { spoken: true }, deeper: false, today: '2026-12-23' })).toMatch(/heard, not read/);
   });
 });
+
+describe('Siege in Spanish', () => {
+  it('works out the sounds of Spanish words', async () => {
+    const { sonidos, numero } = await import('../src/lib/siege/voice/sounds');
+    expect(sonidos('Jehová es mi pastor; nada me faltará.')).toBe('xeoβˈa ˈes mi pastˈoɾ; nˈaða me faltaɾˈa.');
+    expect(sonidos('En lugares de delicados pastos me hará yacer')).toBe('en luɣˈaɾes ðe ðelikˈaðos pˈastos me aɾˈa ʝasˈeɾ');
+    expect(sonidos('valle, muerte, agua, guerra, corazón, chico, aunque')).toBe('bˈaʝe, mwˈeɾte, ˈaɣwa, ɡˈera, koɾasˈon, ʧˈiko, ˈWnke');
+    expect(numero(1909)).toBe('mil novecientos nueve');
+    expect(spokenName('1 Corintios 13:4–7', true)).toBe('Primera de Corintios 13, 4 al 7');
+    for (const c of ids(sonidos('El niño pingüino cruzó 23 ríos: ¿y tú, qué día naciste? Rey, hoy, oí.'))) expect(c).toBeTypeOf('number');
+  });
+});

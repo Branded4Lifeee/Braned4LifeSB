@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import silent from '../content/silent.json';
   import { year } from '../map';
@@ -13,7 +13,7 @@
 
 <div class="bar"><i style="width:{((s.at + 1) / silent.length) * 100}%"></i></div>
 {#key s.at}
-  <div lang="en" class="in">
+  <div lang={tongue()} class="in">
     <div class="hero tall"><img src={host.art(ART[s.at % ART.length], true)} alt="" /><span class="yr">{year(e.y)}</span><h2>{e.t}</h2></div>
     <p class="lead">{e.x}</p>
     <div class="card"><Ref at={e.ref} big /></div>

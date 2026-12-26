@@ -2,7 +2,7 @@
   // The voice says half, you say the rest, and it tells you if you had it.
   // After the first tap nothing has to be looked at or touched.
   import { onDestroy } from 'svelte';
-  import { host, named, refAt, t, wordsOf } from '../host';
+  import { host, named, refAt, t, tongue, wordsOf } from '../host';
   import { FIGHTS, HAD, halfAt, heard, heart, hush, note, share, speak, split } from '../heart';
   import { chime, deaf, listen } from '../ear';
   const s = heart();
@@ -120,7 +120,7 @@
 
 {#if doing}
   <div class="full road" role="dialog" aria-modal="true" aria-label={t('Road drills')}>
-    <p class="ref" lang="en">{ref ? named(ref) : ''}</p>
+    <p class="ref" lang={tongue()}>{ref ? named(ref) : ''}</p>
     <div class="lamp" class:hear={doing === 'hear'} style="--l:{loud}"><i></i></div>
     <p class="now" role="status">{line}</p>
     {#if doing === 'over'}

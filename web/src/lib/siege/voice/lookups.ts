@@ -1,6 +1,8 @@
 // The words Siege's voice needs that are not in the answer itself: the text
 // of the verses it quotes and the sound of the original words it names.
-import { chapter, lexicon, type Book } from '../../data';
+import { chapter, lexicon, translated, type Book } from '../../data';
+import { lang } from '../../i18n/index.svelte';
+import { LIBROS } from '../../i18n/libros';
 import { parseToken } from '../answer';
 import type { Lookups } from './spoken';
 
@@ -8,20 +10,26 @@ import type { Lookups } from './spoken';
 const MOST = 6;
 
 export function lookups(byCode: Map<string, Book>, name: (ref: string) => string): Lookups {
+  const es = lang.code === 'es';
   return {
-    name,
+    es,
+    name(ref) {
+      const b = es && byCode.get(parseToken(ref)?.code ?? '');
+      return b && LIBROS[b.code] ? name(ref).replace(b.name.replace(/^Psalms$/, 'Psalm'), LIBROS[b.code].replace(/^Salmos$/, 'Salmo')).replace(b.name, LIBROS[b.code]) : name(ref);
+    },
     async verse(ref) {
       const p = parseToken(ref);
       const b = p && byCode.get(p.code);
       if (!p || !b) return '';
       const out: string[] = [];
       for (let c = p.c1; c <= p.c2 && out.length < MOST; c++) {
+        const theirs = es ? await translated('spanish', b.id, c).catch(() => new Map<number, string>()) : null;
         for (const v of await chapter(b.id, c)) {
           const n = parseInt(v.label, 10);
           if (Number.isNaN(n) || (c === p.c1 && p.v1 !== null && n < p.v1)) continue;
           const last = p.v2 ?? p.v1;
           if (c === p.c2 && last !== null && n > last) continue;
-          out.push(v.english);
+          out.push(theirs?.get(n) ?? v.english);
           if (out.length >= MOST) break;
         }
       }

@@ -34,7 +34,7 @@
   <p class="where">{ref}</p>
   <h2 class="name">{s.title || t('The week’s study')}</h2>
   {#each s.sum as x, i (i)}<p class="lead">{x}</p>{/each}
-  <ol>{#each s.ask as _, i (i)}<li><textarea rows="3" aria-label={t('Question {n}', { n: i + 1 })} bind:value={s.ask[i]}></textarea></li>{/each}</ol>
+  <ol>{#each s.ask as _, i (i)}<li><textarea rows="1" aria-label={t('Question {n}', { n: i + 1 })} bind:value={s.ask[i]}></textarea></li>{/each}</ol>
   <label>{t('Prayer')}<textarea rows="4" bind:value={s.pray}></textarea></label>
   <button class="btn wide" onclick={async () => (sent = await host.share(text()))}>{t('Send it to the group')}</button>
   {#if sent}<p class="note" role="status">{t('Copied or sent.')}</p>{/if}

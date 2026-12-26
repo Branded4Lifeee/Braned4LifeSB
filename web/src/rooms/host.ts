@@ -3,6 +3,9 @@
 // Nothing else in this folder may reach for the network or the page around it.
 export { t } from '../lib/i18n/index.svelte';
 export { msg } from '../lib/i18n/msg';
+import { setWordsOf, tongue } from './words';
+import { LIBROS } from '../lib/i18n/libros';
+export { tongue };
 import type { Checked } from './parts/claims';
 import type { KeptWall, Pin, Wall } from './wall';
 
@@ -62,8 +65,8 @@ export interface Host {
   link: string | null;
   country: string | null;
   books: BookName[];
-  /** The numbered verses of a chapter, each on one line. */
-  verses(book: number, chapter: number): Promise<{ n: number; text: string }[]>;
+  /** The numbered verses of a chapter, each on one line: in the language of the rooms' words, or the one asked for. */
+  verses(book: number, chapter: number, lang?: string): Promise<{ n: number; text: string; /** Its place in the chapter, as recordings count. */ o: number }[]>;
   open(place: Place): void;
   /** Another part of the app by its name in the menu, such as "games". */
   visit(view: string): void;
@@ -156,7 +159,12 @@ export const artPath = (n: number, large = false) => `art/${LARGE.has(n) && (lar
 
 export let host: Host;
 let state: Record<string, unknown> = {};
-export function setHost(h: Host) {
+/** Call it before the rooms are shown; in Spanish their words are fetched first. */
+export async function setHost(h: Host, lang = 'en') {
+  await setWordsOf(lang).catch(() => {});
+  const verses = h.verses.bind(h);
+  h.verses = (book, chapter, asked) => verses(book, chapter, asked ?? tongue());
+  if (tongue() === 'es') h.books = h.books.map((b) => ({ ...b, name: LIBROS[b.code] ?? b.name }));
   host = h;
   try {
     state = JSON.parse(h.state ?? '{}') ?? {};
@@ -189,7 +197,7 @@ export function placeOf(ref: string): Place | null {
 export function named(ref: string): string {
   const p = placeOf(ref);
   if (!p) return ref;
-  const name = host.books.find((b) => b.id === p.book)!.name.replace(/^Psalms$/, 'Psalm');
+  const name = host.books.find((b) => b.id === p.book)!.name.replace(/^Psalms$/, 'Psalm').replace(/^Salmos$/, 'Salmo');
   return `${name} ${p.chapter}${p.verse ? `:${p.verse}` : ''}`;
 }
 export async function wordsOf(ref: string): Promise<string> {
@@ -202,7 +210,7 @@ export async function wordsOf(ref: string): Promise<string> {
 export function typed(text: string): (Place & { to?: number }) | null {
   const m = /^\s*(\d?\s*\p{L}[\p{L}\s]*?)\.?\s*(\d+)(?:\s*[:.,]\s*(\d+)(?:\s*[-–]\s*(\d+))?)?\s*$/u.exec(text);
   if (!m) return null;
-  const tight = (s: string) => s.toLowerCase().replace(/\s+/g, '');
+  const tight = (s: string) => s.toLowerCase().normalize('NFD').replace(/\p{M}|\s+/gu, '');
   const name = tight(m[1]);
   const book = host.books.find((b) => tight(b.name) === name || b.code.toLowerCase() === name) ?? host.books.find((b) => name.length > 1 && tight(b.name).startsWith(name));
   const chapter = Number(m[2]);

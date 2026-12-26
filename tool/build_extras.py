@@ -5,7 +5,7 @@
 
 The pack holds the longer sounds, the translations other than the King James
 (which ships inside the app), the study notes, the fuller commentary with
-Smith's dictionary, the oldest English Bibles and the search by meaning. The "extras-1" release holds it, and
+Smith's dictionary, the oldest English Bibles and the search by meaning. The "extras-2" release holds it, and
 lib/offline/extras.dart downloads from it. If any of them
 changes, raise the number there and in .github/workflows/build.yml.
 """

@@ -64,3 +64,30 @@ it('takes a week’s study only when every part is there', async () => {
   expect(readWeek(good)).toMatchObject({ pray: 'Lord, meet us too. Amen.', ask: { length: 4 } });
   expect(readWeek(good.replace(/PRAY.*/, ''))).toBeNull();
 });
+
+it('understands the one-button Bible in Spanish', async () => {
+  const { LIBROS } = await import('../src/lib/i18n/libros');
+  const libros = Object.entries(LIBROS).map(([code, name], i) => ({ id: i + 1, code, name, chapters: 150 })) as never;
+  expect(wishOf('Léeme el salmo veintitrés', libros, true)).toEqual({ do: 'read', place: { book: 19, chapter: 23 } });
+  expect(wishOf('Juan tres dieciséis', libros, true)).toEqual({ do: 'read', place: { book: 43, chapter: 3, verse: 16 } });
+  expect(wishOf('primera de Corintios trece', libros, true)).toEqual({ do: 'read', place: { book: 46, chapter: 13 } });
+  expect(wishOf('salmo ciento diecinueve versículo ciento cinco', libros, true)).toEqual({ do: 'read', place: { book: 19, chapter: 119, verse: 105 } });
+  expect(wishOf('Llama a mi hijo', libros, true)).toEqual({ do: 'call', name: 'hijo' });
+  expect(wishOf('¡Basta!', libros, true)).toEqual({ do: 'stop' });
+  expect(wishOf('sigue leyendo', libros, true)).toEqual({ do: 'go' });
+  expect(wishOf('pon la radio', libros, true)).toEqual({ do: 'radio' });
+});
+
+it('takes only the letter from the family bridge', async () => {
+  const { readBridge } = await import('../worker/siege/daily');
+  expect(readBridge('Here it is:\n<letter>\nMija, <b>te quiero</b>.\nPapá\n</letter> I hope this helps')).toBe('Mija, te quiero.\nPapá');
+  expect(readBridge('I cannot do that.')).toBeNull();
+});
+
+it('has the rooms’ words in Spanish, by the same number the tool uses', async () => {
+  const { mark } = await import('../src/rooms/words');
+  const { default: es } = await import('../src/rooms/content/es.json');
+  const { default: battles } = await import('../src/rooms/content/battles.json');
+  expect(mark('Jericho')).toBe('1h3jtpv');
+  expect(Object.keys(es)).toContain(mark(battles[0].t));
+});

@@ -73,7 +73,7 @@ Downloaded 2026-12-04. `ws/` files are saved Wikisource API responses (revision 
 STEPBible-Data commit `5de0a47f35f0fc13dfe1430d104e5db8a4285f9c`, copied to `tipnr/` in the sources folder: `Proper Nouns/TIPNR - Translators Individualised Proper Names with all References - STEPBible.org CC BY.txt`, sha256 `d595b9163d32a400bb0ef96b27a6de58335a63da840b82531fe9f5e1d16a318c`.
 
 ## translations.db.gz
-kjv.db.gz is the King James out of it, and the `extras-1` release holds the others, with study.db, tyndale.db, old.db and meaning.bin (tool/build_extras.py).
+kjv.db.gz is the King James out of it, and the `extras-2` release holds the others, with study.db, tyndale.db, old.db and meaning.bin (tool/build_extras.py).
 
 
 Downloaded 2026-12-05 with the owner's go-ahead. Folder names are those `tool/build_translations.py` reads. eBible lists both as public domain; in the United Kingdom the right to print the King James belongs to the Crown's patentees.
@@ -279,3 +279,5 @@ Used at build time by tool/page; only what is worked out from them is shipped (a
 | https://github.com/scrollmapper/bible_databases (Wycliffe, Tyndale, Geneva1599) | 59b18c5af5845728c275d5b7178ad0d024172b1f | public domain texts |
 
 The Wycliffe psalms are renumbered from the Latin count to the English one. Tyndale has only the books this copy holds.
+
+web/src/rooms/content/world.json: country and state lines from Natural Earth 1:110m (public domain, naturalearthdata.com, github nvkelso/natural-earth-vector), thinned.

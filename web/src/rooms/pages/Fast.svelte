@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import fast from '../content/fast.json';
   import Ref from '../parts/Ref.svelte';
@@ -28,22 +28,22 @@
 
 {#if !k}
   <div class="hero"><img src={host.art(63, true)} alt="" /><h2>{t('Hungry on purpose')}</h2><p>{t('A fast makes room. It does not earn anything.')}</p></div>
-  <div class="warn" lang="en"><h3>{t('Do not fast from food if')}</h3><ul>{#each fast.stop as x}<li>{x}</li>{/each}</ul><p>{t('Ask your doctor first if you are not sure. God asks for your heart, not your health.')}</p></div>
+  <div class="warn" lang={tongue()}><h3>{t('Do not fast from food if')}</h3><ul>{#each fast.stop as x}<li>{x}</li>{/each}</ul><p>{t('Ask your doctor first if you are not sure. God asks for your heart, not your health.')}</p></div>
   <h2>{t('Fast from something else')}</h2>
-  <div class="cards" lang="en">{#each fast.instead as x}<div class="card"><p>{x}</p></div>{/each}</div>
+  <div class="cards" lang={tongue()}>{#each fast.instead as x}<div class="card"><p>{x}</p></div>{/each}</div>
   <h2>{t('Fast from food')}</h2>
-  <div class="cards" lang="en">{#each kinds as x, i}<button class="card" class:on={pick === i} aria-pressed={pick === i} onclick={() => (pick = i)}><strong>{x[0]}</strong><span>{x[2]}</span></button>{/each}</div>
+  <div class="cards" lang={tongue()}>{#each kinds as x, i}<button class="card" class:on={pick === i} aria-pressed={pick === i} onclick={() => (pick = i)}><strong>{x[0]}</strong><span>{x[2]}</span></button>{/each}</div>
   <label>{t('What are you asking God for?')}<textarea bind:value={s.why}></textarea></label>
   <label class="tick"><input type="checkbox" bind:checked={ok} />{t('None of the warnings above are about me, and I will stop if I feel unwell.')}</label>
   <button class="btn wide" disabled={!ok} onclick={begin}>{t('Begin the fast now')}</button>
   {#if s.done}<p class="note">{s.done === 1 ? t('1 fast finished') : t('{n} fasts finished', { n: s.done })}</p>{/if}
 {:else}
-  <div class="dial" style="--p:{part * 360}deg"><div><span class="eyebrow" lang="en">{k[0]}</span><strong>{Math.floor(left / 36e5)}:{String(Math.floor((left % 36e5) / 6e4)).padStart(2, '0')}</strong><span class="note">{left ? t('to go') : t('Finished')}</span></div></div>
+  <div class="dial" style="--p:{part * 360}deg"><div><span class="eyebrow" lang={tongue()}>{k[0]}</span><strong>{Math.floor(left / 36e5)}:{String(Math.floor((left % 36e5) / 6e4)).padStart(2, '0')}</strong><span class="note">{left ? t('to go') : t('Finished')}</span></div></div>
   {#if s.why}<p class="lead">“{s.why}”</p>{/if}
-  <div class="warn" lang="en">{fast.halt}</div>
-  <div class="card nowcard" lang="en"><span class="eyebrow">{t('Now')}</span><h3>{hours[cur][1]}</h3><p>{hours[cur][3]}</p><Ref at={hours[cur][2]} /></div>
+  <div class="warn" lang={tongue()}>{fast.halt}</div>
+  <div class="card nowcard" lang={tongue()}><span class="eyebrow">{t('Now')}</span><h3>{hours[cur][1]}</h3><p>{hours[cur][3]}</p><Ref at={hours[cur][2]} /></div>
   <h2>{t('Prayer times')}</h2>
-  <div lang="en">{#each hours as h, i}<div class="row hour" class:past={i < cur}><strong>{h[1]}</strong><span>{at(h)}</span></div>{/each}</div>
+  <div lang={tongue()}>{#each hours as h, i}<div class="row hour" class:past={i < cur}><strong>{h[1]}</strong><span>{at(h)}</span></div>{/each}</div>
   <button class="btn wide" onclick={() => stop(true)} disabled={left > 0}>{t('I finished')}</button>
   <button class="btn soft wide second" onclick={() => stop(false)}>{t('Stop now. That is all right.')}</button>
 {/if}

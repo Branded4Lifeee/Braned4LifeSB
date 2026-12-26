@@ -2,7 +2,7 @@
 // same list (lib/rooms/rooms.dart; test/rooms_test.dart checks they match).
 import { msg } from '../lib/i18n/msg';
 
-export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober' | 'heart' | 'heart' | 'dads' | 'easy' | 'giveout' | 'wear' | 'parish';
+export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober' | 'heart' | 'heart' | 'dads' | 'easy' | 'giveout' | 'wear' | 'parish' | 'tongues' | 'riders' | 'giveback' | 'onair';
 export interface RoomPage {
   wing: Wing;
   key: string;
@@ -27,6 +27,10 @@ const easy = at('easy');
 const giveout = at('giveout');
 const wear = at('wear');
 const parish = at('parish');
+const tongues = at('tongues');
+const riders = at('riders');
+const giveback = at('giveback');
+const onair = at('onair');
 
 export const ROOM_PAGES: RoomPage[] = [
   daily('begin', msg('Start my day'), msg('Five, ten or twenty minutes that play by themselves'), 'morning routine session hands free devotion quiet time', 'M8 5l11 7-11 7z M4 5v14'),
@@ -140,6 +144,30 @@ export const ROOM_PAGES: RoomPage[] = [
   parish('prayerdesk', msg('The prayer desk'), msg('Each request goes to one person who follows up'), 'prayer request church team follow up intercession', 'M12 21c-5-4-8-7-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 4-3 7-8 11z'),
   parish('homebound', msg('The homebound list'), msg('Visits and calls, so nobody is forgotten'), 'shut in sick elderly nursing home visit pastoral care', 'M4 11l8-7 8 7v9H4z M12 11v5 M9.500 13.500h5'),
   parish('services', msg('Weddings, funerals, baptisms'), msg('Whole orders of service, with readings to choose'), 'wedding vows funeral memorial baptism order of service pastor officiant', 'M12 3v18 M7 8h10 M6 21h12'),
+  tongues('leer', msg('The Bible in Spanish'), msg('Read aloud, with each word lit'), 'biblia en español reina valera escuchar leer spanish audio bible', 'M4 5c3 0 6 1 8 3 2-2 5-3 8-3v13c-3 0-6 1-8 3-2-2-5-3-8-3z M12 8v13'),
+  tongues('english', msg('Learn English with the Bible'), msg('Slow reading, your language underneath, five words a day'), 'aprender ingles esl english lessons apprendre lernen', 'M4 19L9 6l5 13 M6 15h6 M16 9h5 M18.500 9c0 4-1 6-3 8 M17 13c1 2 2 3 4 4'),
+  tongues('bridge', msg('The family bridge'), msg('Write in Spanish, they read it in English, and back'), 'grandma abuela letter translate family grandkids cartas', 'M3 17c3-8 15-8 18 0 M3 17v3 M21 17v3 M8 12.500V20 M16 12.500V20 M12 11v9'),
+  tongues('readjohn', msg('Learn to read with John'), msg('Reading lessons for grown people, all out loud'), 'adult literacy learn to read alphabet phonics letters', 'M5 19V5l7 8 7-8v14 M9 21h6'),
+  riders('rideday', msg('Ride days'), msg('The place, the time, who is coming, a verse at each stop'), 'motorcycle group ride plan route run rally', 'M5 17a3 3 0 1 0 0-.1z M19 17a3 3 0 1 0 0-.1z M5 17l4-7h6l4 7 M9 10L7 6h3'),
+  riders('gothome', msg('Made it home'), msg('One tap tells your people you arrived'), 'safe arrival check in text me when you get home night drive', 'M4 11l8-7 8 7v9H4z M9 15l2 2 4-4'),
+  riders('needhand', msg('Need a hand'), msg('Broken down? One link to your own people'), 'breakdown flat tire tow trailer stranded roadside help', 'M12 3l9 17H3z M12 10v4 M12 17v.500'),
+  riders('near', msg('Groups and churches near you'), msg('Find one, or put yours on the map'), 'bible group map church finder travel boots biker church', 'M12 21c-4-5-7-8-7-12a7 7 0 0 1 14 0c0 4-3 7-7 12z M12 11a2 2 0 1 0 0-4 2 2 0 0 0 0 4z'),
+  riders('chain', msg('The chain'), msg('A chapter, one verse each, joined into one recording'), 'group recite recording voices hospital gift', 'M9 12a4 4 0 0 1 4-4h3a4 4 0 0 1 0 8h-1 M15 12a4 4 0 0 1-4 4H8a4 4 0 0 1 0-8h1'),
+  riders('adopt', msg('Adopt a place'), msg('One shelter or recovery house, and what it needs'), 'shelter donation list needs recovery house nursing home', 'M4 20V9l8-5 8 5v11z M12 17c-3-2-4-3-4-5a2 2 0 0 1 4-1 2 2 0 0 1 4 1c0 2-1 3-4 5z'),
+  riders('sister', msg('Sister churches'), msg('Two small churches pray for each other'), 'church partnership pray trade sermons rural mission', 'M3 20V10l4-4 4 4v10z M13 20V10l4-4 4 4v10z M7 3v3 M17 3v3'),
+  riders('remembered', msg('The memorial wall'), msg('Riders and friends who have died'), 'memorial died fallen rider remember anniversary grief', 'M7 21V8a5 5 0 0 1 10 0v13z M12 7v7 M10 9h4 M4 21h16'),
+  riders('marks', msg('Marks for serving'), msg('For meals, rides and visits, never for miles'), 'serve kindness log good works help', 'M12 4l2.500 5 5.500.800-4 4 1 5.500-5-2.700-5 2.700 1-5.500-4-4 5.500-.800z'),
+  giveback('openbooks', msg('The open books'), msg('What came in, what went out, and the receipts'), 'money donations transparency receipts where does the money go fund', 'M4 5h7a2 2 0 0 1 1 1v14a2 2 0 0 0-1-1H4z M20 5h-7a2 2 0 0 0-1 1v14a2 2 0 0 1 1-1h7z'),
+  giveback('sendbible', msg('Send a Bible'), msg('Put a printed one in someone’s hands'), 'give donate bible gift buy one round up inscription', 'M4 9h16v11H4z M3 6h18v3H3z M12 6v14 M12 6c-3-4-6-1-4 0 M12 6c3-4 6-1 4 0'),
+  giveback('lendvoice', msg('Lend your voice'), msg('Read a chapter for those who cannot'), 'volunteer reader record audio bible read aloud blind', 'M12 15a3 3 0 0 0 3-3V7a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3z M6 12a6 6 0 0 0 12 0 M12 18v3'),
+  giveback('inside', msg('Letters inside'), msg('A page for someone in prison who gets no mail'), 'prison jail letter pen pal inmate mail ministry', 'M3 6h18v12H3z M3 7l9 7 9-7'),
+  giveback('seen', msg('Seen on the road'), msg('Your photos of the Word out there'), 'photo wall gallery shirt sticker customer pictures', 'M4 7h4l2-2h4l2 2h4v12H4z M12 16a3.500 3.500 0 1 0 0-7 3.500 3.500 0 0 0 0 7z'),
+  giveback('nexttongue', msg('What’s next?'), msg('Vote for the next language'), 'language vote translate request portuguese tagalog korean', 'M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18z M3 12h18 M12 3c3 3 3 15 0 18 M12 3c-3 3-3 15 0 18'),
+  onair('missed', msg('Missed it'), msg('Every Rough Road that has been on, and the podcast'), 'podcast episodes listen again radio show archive', 'M4 12a8 8 0 1 0 3-6 M7 3v3h3 M12 8v5l3 2'),
+  onair('whatwas', msg('What was that?'), msg('The passage that just played, and one tap to save it'), 'radio song title now playing recently played', 'M12 19h.010 M9 9a3 3 0 1 1 4.500 2.600c-1 .600-1.500 1.200-1.500 2.400'),
+  onair('dedicate', msg('Dedicate a psalm'), msg('Send someone a psalm, and when it plays'), 'request song dedication radio gift psalm', 'M9 18V6l10-2v12 M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M16 19a3 3 0 1 0 0-6 3 3 0 0 0 0 6z'),
+  onair('prayerline', msg('The prayer line'), msg('Leave a prayer by voice, and pray along at night'), 'prayer request radio voicemail hour', 'M12 21c-5-4-8-7-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 4-3 7-8 11z'),
+  onair('roadstories', msg('Road stories'), msg('Tell what God brought you through, for the air'), 'testimony story record radio welcome', 'M12 15a3 3 0 0 0 3-3V7a3 3 0 0 0-6 0v5a3 3 0 0 0 3 3z M6 12a6 6 0 0 0 12 0 M12 18v3'),
 ];
 /** The wings, as Explore names them. */
 export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }> = {
@@ -245,6 +273,37 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
       [msg('This week'), ['weekstudy', 'monday', 'screens']],
       [msg('People'), ['visitor', 'serving', 'prayerdesk', 'homebound']],
       [msg('The big days'), ['services']],
+    ],
+  },
+  tongues: {
+    title: msg('Two languages'),
+    groups: [
+      [msg('Hear and learn'), ['leer', 'english']],
+      [msg('Family'), ['bridge']],
+      [msg('Reading'), ['readjohn']],
+    ],
+  },
+  riders: {
+    title: msg('Road groups'),
+    groups: [
+      [msg('On the road'), ['rideday', 'gothome', 'needhand']],
+      [msg('Find each other'), ['near']],
+      [msg('Do it together'), ['chain', 'adopt', 'sister']],
+      [msg('Remember and serve'), ['remembered', 'marks']],
+    ],
+  },
+  giveback: {
+    title: msg('Give back'),
+    groups: [
+      [msg('Bibles'), ['openbooks', 'sendbible']],
+      [msg('Your part'), ['lendvoice', 'inside', 'seen', 'nexttongue']],
+    ],
+  },
+  onair: {
+    title: msg('On the radio'),
+    groups: [
+      [msg('Listen'), ['missed', 'whatwas', 'dedicate']],
+      [msg('Your voice'), ['prayerline', 'roadstories']],
     ],
   },
 };

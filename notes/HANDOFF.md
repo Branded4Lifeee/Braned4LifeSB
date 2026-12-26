@@ -11,7 +11,7 @@
 - Repository: Branded4Lifeee/Braned4LifeSB (renamed from Gecko-Bible; the history was started again, so there are no older tags). Every link to it (lib/update/updates.dart, lib/app_info_screen.dart, tool/release_info.py, web/worker/index.ts, web/worker/voice.ts, About, the landing page, README) uses this name.
 - Version 1.7.5+55 in pubspec.yaml and the top of CHANGELOG.md. What changed in 1.0 to 1.7 is in CHANGELOG.md; the sections below are the history of 0.29 to 0.37.
 - Releases: the repository was left with no releases. The app reads update.json from the latest release, story pictures and art from `pictures-1`, and voices from `audio-<voice>`; the website streams voices from the same releases and falls back to the latest release for /download/android. To bring them back: run Build on main with "Publish" ticked (makes v1.7.1 and, if missing, `pictures-1`), then run Voices with "all" (many hours; running it again carries on).
-- "Delete All Releases" (Cleanup-releases.yml) now needs DELETE typed to run and keeps `pictures-1`, `extras-1` and `audio-*` unless "Also delete pictures and voices" is ticked.
+- "Delete All Releases" (Cleanup-releases.yml) now needs DELETE typed to run and keeps `pictures-1`, `extras-2` and `audio-*` unless "Also delete pictures and voices" is ticked.
 - Older formats: backups (`b4lBible`) and study files (`b4lStudy`) from before the rebrand are not read, on purpose.
 - Old phones: builds before 1.7.1 looked for updates at a wrong address and will not offer an update; they need the new APK installed by hand once.
 - Main areas: Siege (notes/SIEGE.md), accounts and sync (notes/ACCOUNTS_DESIGN.md, notes/WEB_NOTES.md), Together (reading with a friend, group plans), five places along the foot (Today, Bible, Explore, Together, You).
@@ -23,6 +23,14 @@
 Rule from the owner: before starting each step and after finishing it, update this log (and the notes the step touches, such as notes/SIEGE.md) and commit, so anyone can pick the work up mid-way. Commits go straight to main as `Branded4Life <help@branded4life.net>` with a plain message. Nothing in the repo names the tools used to write it.
 
 - 2026-12-25: 2.6.1 (build 76) takes the name of the town off the station everywhere. Two new hosts, gravel and roots, speak on the station and its half hour. The station reads the whole Bible in rotation and the weekly show The Rough Road has 13 episodes (tool/station/weekly), enough to the end of March 2027. 2.6.2 (build 77) has the words.
+
+**On the radio, stage 11 of the 100 ideas (2026-12-26):** five pages, a podcast, and hours on the station made from what listeners send in, after the owner has heard it. Read the end of notes/RADIO.md. Version 2.17.0, build 88, released together with stages 8 to 10. That was the last stage; what waits on the owner is in each stage's note.
+
+**Give back, stage 10 of the 100 ideas (2026-12-26):** six pages, open books, and things people send in that wait for the owner on the admin page (Giving tab). Gifts are closed until it is settled who holds the money. Read notes/GIVEBACK.md. Version 2.16.0, build 87.
+
+**Road groups, stage 9 of the 100 ideas (2026-12-26):** nine pages on the sign-up sheets, a map of groups and churches the owner looks over on the admin page (Reports tab), and recordings joined into one. Read notes/ROADGROUPS.md. Version 2.15.0, build 86, released together with stage 8. Next: stage 10, give back.
+
+**Spanish, stage 8 of the 100 ideas (2026-12-26):** the wing Two languages, every room's words in Spanish, Siege's Spanish voice, and 18 Spanish chapters renumbered. Signed passages (23.8) wait for leave from the people who made the videos. Read notes/SPANISH.md. Version 2.14.0, build 85. Next: stage 9, road groups.
 
 **The church kit, stage 7 of the 100 ideas (2026-12-26):** eight pages, three new kinds of sign-up sheet and Siege's week's study. Read notes/CHURCHKIT.md. Version 2.13.0, build 84. Next: stage 8, Spanish.
 

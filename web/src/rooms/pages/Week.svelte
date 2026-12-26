@@ -2,7 +2,7 @@
   // Holy Week as a clock: in the real week it follows the hour; at any other
   // time it can be played through.
   import { onDestroy } from 'svelte';
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import week from '../content/week.json';
   import { addDays, easter } from '../easter';
   import Ref from '../parts/Ref.svelte';
@@ -34,10 +34,10 @@
 {#if live}<p class="lead"><b class="dot"></b>{t('It is Holy Week now.')} {#if soon}{t('Next, at {time}: {what}', { time: soon.h, what: soon.t })}{/if}</p>
 {:else}<p class="lead">{days === 1 ? t('Holy Week begins tomorrow. Then this page follows the real hours.') : t('Holy Week begins in {n} days. Then this page follows the real hours. Until then, play it through.', { n: days })}</p>{/if}
 {#key i}
-  <div class="hero scene" lang="en"><img src={host.art(ART[e.d], true)} alt="" />
+  <div class="hero scene" lang={tongue()}><img src={host.art(ART[e.d], true)} alt="" />
     <span class="eyebrow">{DAYS[e.d]} · {e.guess ? t('about {time}', { time: e.h }) : e.h}</span><h2>{e.t}</h2><p>{e.x}</p></div>
 {/key}
-<div class="card" lang="en"><Ref at={e.ref} big /></div>
+<div class="card" lang={tongue()}><Ref at={e.ref} big /></div>
 <div class="line even">
   <button class="btn soft" disabled={!i} onclick={() => { stop(); picked = i - 1; }}>{t('Back')}</button>
   <button class="btn" onclick={play}>{playing ? t('Pause') : t('Play')}</button>
@@ -46,7 +46,7 @@
 {#if live && picked !== null}<button class="btn soft wide" onclick={() => { stop(); picked = null; }}>{t('Back to now')}</button>{/if}
 {#each DAYS as d, n}
   <h2>{d}</h2>
-  <div class="hours" lang="en">
+  <div class="hours" lang={tongue()}>
     {#each week as x, k}{#if x.d === n}<button class:past={live && k <= liveAt} class:on={k === i} onclick={() => { stop(); picked = k; scrollTo(0, 0); }}><time>{x.h}</time>{x.t}</button>{/if}{/each}
   </div>
 {/each}

@@ -1,6 +1,6 @@
 <script lang="ts">
   // Twelve verses for the fight, one a week, a small thing a day.
-  import { daysTo, host, isoDay, named, placeOf, t } from '../host';
+  import { daysTo, host, isoDay, named, placeOf, t, tongue } from '../host';
   import { FIGHTS, heart } from '../heart';
   import Ref from '../parts/Ref.svelte';
   const s = heart();
@@ -35,7 +35,7 @@
 <h2>{t('The twelve')}</h2>
 <div class="twelve">
   {#each FIGHTS as x, w (x.ref)}
-    <button class:on={s.since && w === on} onclick={() => { if (!s.since) begin(); look = w; scrollTo({ top: 0, behavior: host.calm ? 'auto' : 'smooth' }); }}><img src={host.art(x.art, true)} alt="" loading="lazy" /><span><strong>{t(x.name)}</strong><b lang="en">{named(x.ref)}</b></span>{#if doneIn(w)}<em aria-label={t('{n} of {all}', { n: doneIn(w), all: 7 })}>{doneIn(w)}/7</em>{/if}</button>
+    <button class:on={s.since && w === on} onclick={() => { if (!s.since) begin(); look = w; scrollTo({ top: 0, behavior: host.calm ? 'auto' : 'smooth' }); }}><img src={host.art(x.art, true)} alt="" loading="lazy" /><span><strong>{t(x.name)}</strong><b lang={tongue()}>{named(x.ref)}</b></span>{#if doneIn(w)}<em aria-label={t('{n} of {all}', { n: doneIn(w), all: 7 })}>{doneIn(w)}/7</em>{/if}</button>
   {/each}
 </div>
 

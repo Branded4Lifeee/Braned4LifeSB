@@ -2,6 +2,7 @@
   // A teaching, claim by claim, each with its verdict and its verses. Shown by
   // Check this teaching, and by the page a shared one opens (lib/Shared.svelte).
   import { t } from '../../lib/i18n/index.svelte';
+  import { tongue } from '../words';
   import type { Checked } from './claims';
   let { claims, words, name, open }: { claims: Checked[]; words: (ref: string) => Promise<string>; name: (ref: string) => string; open: (ref: string) => void } = $props();
   const VERDICT = $derived({ scripture: t('In Scripture'), context: t('Out of context'), absent: t('Not in the Bible'), debated: t('Christians differ on this'), unsure: t('Not settled by these verses') });
@@ -15,7 +16,7 @@
       <h3>{c.claim}</h3>
       {#if c.why}<p>{c.why}</p>{/if}
       {#each c.refs as ref (ref)}
-        <blockquote lang="en">{#await words(ref) then w}{w}{/await}<button onclick={() => open(ref)}>{name(ref)}</button></blockquote>
+        <blockquote lang={tongue()}>{#await words(ref) then w}{w}{/await}<button onclick={() => open(ref)}>{name(ref)}</button></blockquote>
       {/each}
     </li>
   {/each}

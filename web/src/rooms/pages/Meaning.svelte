@@ -1,7 +1,7 @@
 <script lang="ts">
   // What each line means, before its words are learned. Siege asks, you answer
   // in your own words, and then you see what it means.
-  import { host, named, placeOf, t, wordsOf } from '../host';
+  import { host, named, placeOf, t, tongue, wordsOf } from '../host';
   import { heart } from '../heart';
   import { siegeProblem } from '../siege';
   import PickVerse from '../parts/PickVerse.svelte';
@@ -32,16 +32,16 @@
 </script>
 
 {#if ref && busy}
-  <h2 lang="en">{named(ref)}</h2>
-  <p class="big" lang="en">{#await wordsOf(ref) then w}{w}{/await}</p>
+  <h2 lang={tongue()}>{named(ref)}</h2>
+  <p class="big" lang={tongue()}>{#await wordsOf(ref) then w}{w}{/await}</p>
   <p class="lead" role="status">{t('Siege is reading it with you…')}</p>
 {:else if ref && problem}
   <p class="warn" role="alert">{problem}</p>
   <button class="btn wide" onclick={() => choose(ref)}>{t('Try again')}</button>
   <button class="btn soft wide top" onclick={() => (ref = '')}>{t('Another verse')}</button>
 {:else if ref && i < lines.length}
-  <p class="ref"><span lang="en">{named(ref)}</span> · {t('{n} of {all}', { n: i + 1, all: lines.length })}</p>
-  <p class="big" lang="en">{#each lines as l, k (k)}<span class:now={k === i}>{l.line}</span>{' '}{/each}</p>
+  <p class="ref"><span lang={tongue()}>{named(ref)}</span> · {t('{n} of {all}', { n: i + 1, all: lines.length })}</p>
+  <p class="big" lang={tongue()}>{#each lines as l, k (k)}<span class:now={k === i}>{l.line}</span>{' '}{/each}</p>
   <h3>{lines[i].ask}</h3>
   {#if shown}
     <p class="lead means" role="status">{lines[i].means}</p>
@@ -51,8 +51,8 @@
     <button class="btn wide" onclick={() => (shown = true)}>{mine.trim() ? t('Show me what it means') : t('I am not sure. Show me.')}</button>
   {/if}
 {:else if ref && lines.length}
-  <div class="hero"><img src={host.art(82, true)} alt="" /><h2 lang="en">{named(ref)}</h2><p>{t('You know what it says. Now the words will have something to hold on to.')}</p></div>
-  <div class="cards">{#each lines as l}<div class="card"><strong lang="en">{l.line}</strong><p>{l.means}</p></div>{/each}</div>
+  <div class="hero"><img src={host.art(82, true)} alt="" /><h2 lang={tongue()}>{named(ref)}</h2><p>{t('You know what it says. Now the words will have something to hold on to.')}</p></div>
+  <div class="cards">{#each lines as l}<div class="card"><strong lang={tongue()}>{l.line}</strong><p>{l.means}</p></div>{/each}</div>
   <button class="btn wide" onclick={learn} disabled={added}>{added ? t('It is in Learn by heart') : t('Learn this one by heart')}</button>
   <button class="btn soft wide top" onclick={() => (ref = '')}>{t('Another verse')}</button>
 {:else}

@@ -1,6 +1,6 @@
 <script lang="ts">
   // Round and long stickers to print at home, or art for one patch.
-  import { host, named, t } from '../host';
+  import { host, named, t, tongue } from '../host';
   import give from '../content/wear.json';
   import Look from '../parts/Look.svelte';
   import Made from '../parts/Made.svelte';
@@ -34,7 +34,7 @@
 <div class="two">{#each [['round', t('Round')], ['long', t('Long')]] as [k, x] (k)}<button class="btn" class:soft={shape !== k} aria-pressed={shape === k} onclick={() => (shape = k as 'long')}>{x}</button>{/each}</div>
 <Look {draw} label={p.big} />
 <div class="dots" role="group" aria-label={t('Color')}>{#each TONES as [c, , , x], i (c)}<button style="--i:{c}" aria-pressed={tone === i} aria-label={x()} onclick={() => (tone = i)}></button>{/each}</div>
-<div class="list" role="group" aria-label={t('Words')} lang="en">{#each give as x, i (x.k)}<button class="pick" aria-pressed={at === i} onclick={() => (at = i)}><strong>{x.big}</strong><span>{named(x.ref)}</span></button>{/each}</div>
+<div class="list" role="group" aria-label={t('Words')} lang={tongue()}>{#each give as x, i (x.k)}<button class="pick" aria-pressed={at === i} onclick={() => (at = i)}><strong>{x.big}</strong><span>{named(x.ref)}</span></button>{/each}</div>
 <Made name="stickers-{p.k}.pdf" label={t('Make a sheet of stickers')} make={async () => sheetsPdf([await sheet(4)], size, p.big)} />
 <Made soft name="{shape === 'round' ? 'patch' : 'sticker'}-{p.k}.png" label={shape === 'round' ? t('Save the art for a patch') : t('Save the art for a sticker shop')} make={async () => printFile(await one(2400))} />
 {#if shape === 'round'}<p class="note">{t('Wear it as one patch by itself. A patch with a bar above it and a bar below is how motorcycle clubs mark their members, and they take that seriously.')}</p>{/if}

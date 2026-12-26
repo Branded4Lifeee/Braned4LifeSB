@@ -1,6 +1,6 @@
 <script lang="ts">
   // Type the event once; get a poster, a picture to post and a slide.
-  import { host, named, t, wordsOf } from '../host';
+  import { host, named, t, tongue, wordsOf } from '../host';
   import { keep } from '../keep.svelte';
   import give from '../content/giveout.json';
   import Look from '../parts/Look.svelte';
@@ -25,7 +25,7 @@
   const MORE = [...new Set(LIST.map((x) => x.art))];
 </script>
 
-<div class="kinds" role="group" aria-label={t('What is it?')}>{#each LIST as x (x.k)}<button lang="en" aria-pressed={s.k === x.k} onclick={() => { s.k = x.k; art = 0; }}>{x.big}</button>{/each}</div>
+<div class="kinds" role="group" aria-label={t('What is it?')}>{#each LIST as x (x.k)}<button lang={tongue()} aria-pressed={s.k === x.k} onclick={() => { s.k = x.k; art = 0; }}>{x.big}</button>{/each}</div>
 <label>{t('When')}<input type="text" bind:value={s.when} maxlength="50" placeholder="Saturday, June 6, 5 PM" /></label>
 <label>{t('Where')}<input type="text" bind:value={s.where} maxlength="60" placeholder="12 Main Street, out back" /></label>
 <label>{t('Who is putting it on')}<input type="text" bind:value={s.who} maxlength="50" /></label>

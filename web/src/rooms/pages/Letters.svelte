@@ -1,7 +1,7 @@
 <script lang="ts">
   // Write, press the wax, and choose the day it opens. Until then even its
   // writer cannot read it here.
-  import { daysTo, host, isoDay, t } from '../host';
+  import { daysTo, host, isoDay, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import prompts from '../content/letters.json';
   interface Letter { id: string; text: string; made: string; opens: string; read: boolean; reply: string }
@@ -32,7 +32,7 @@
 {:else}
   {#if !s.draft}<p class="lead">{t('Say it as it is. When you press the seal, the letter closes until the day you choose.')}</p>{/if}
   <div class="paper write" class:sealing><textarea bind:value={s.draft} placeholder={t('Dear God…')} aria-label={t('Your letter')} disabled={sealing}></textarea><i class="wax" aria-hidden="true">✝</i></div>
-  {#if !s.draft}<div class="chips" lang="en">{#each prompts as p}<button onclick={() => (s.draft = p.replace('…', ' '))}>{p}</button>{/each}</div>{/if}
+  {#if !s.draft}<div class="chips" lang={tongue()}>{#each prompts as p}<button onclick={() => (s.draft = p.replace('…', ' '))}>{p}</button>{/each}</div>{/if}
   <label>{t('Open it on')}<input type="date" bind:value={opens} min={today} /></label>
   <div class="chips">{#each [[1, t('In a month')], [6, t('In six months')], [12, t('In a year')]] as [n, w]}<button aria-pressed={opens === later(n as number)} onclick={() => (opens = later(n as number))}>{w}</button>{/each}</div>
   <button class="btn wide" disabled={!s.draft.trim() || !opens || opens <= today || sealing} onclick={seal}>{t('Press the seal')}</button>

@@ -2,7 +2,7 @@
   // The whole screen is one button. Tap: it reads, or stops. Hold and talk:
   // it does what you say.
   import { onDestroy, onMount } from 'svelte';
-  import { host, named, placeOf, refAt, t, type Place } from '../host';
+  import { host, named, placeOf, refAt, t, tongue, type Place } from '../host';
   import { easy, dial } from '../easy';
   import { chime, deaf, finish, listen, wakeEar } from '../ear';
   import { personIn, wishOf } from '../spoken';
@@ -57,7 +57,7 @@
     }
     mode = 'rest';
     said = `“${got.text}”`;
-    const w = wishOf(got.text, host.books);
+    const w = wishOf(got.text, host.books, tongue() === 'es');
     if (!w || w.do === 'help') return void tell(HELP());
     if (w.do === 'read') { await tell(named(refAt({ book: w.place.book, chapter: w.place.chapter }))); return void read(w.place); }
     if (w.do === 'go' || w.do === 'again') return void read(at);
@@ -97,7 +97,7 @@
 <div class="full one" class:on class:hear={mode === 'hear'}>
   <button class="all" style="--l:{loud}" onpointerdown={down} onpointerup={up} onpointercancel={up} onkeydown={(e) => key(e, 'down')} onkeyup={(e) => key(e, 'up')} oncontextmenu={(e) => e.preventDefault()} aria-describedby="onebutton-tip">
     <span class="disc" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d={mode === 'hear' ? 'M12 3a3 3 0 0 1 3 3v6a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z M6 11h2a4 4 0 0 0 8 0h2a6 6 0 0 1-5 5.900V21h-2v-4.100A6 6 0 0 1 6 11z' : on ? 'M7 5h4v14H7z M13 5h4v14h-4z' : 'M8 4.500l12 7.500-12 7.500z'} /></svg></span>
-    <span class="name" lang="en">{mode === 'hear' ? '' : label}</span>
+    <span class="name" lang={tongue()}>{mode === 'hear' ? '' : label}</span>
     <span class="what">{mode === 'hear' ? t('I am listening') : mode === 'think' ? t('One moment…') : on ? t('Tap to stop') : t('Tap to hear it')}</span>
     <span class="tip" id="onebutton-tip">{said || t('Hold and say: read Psalm 23')}</span>
   </button>

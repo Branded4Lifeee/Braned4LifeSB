@@ -3,6 +3,8 @@ import 'dart:async';
 import 'package:flutter/material.dart';
 
 import '../data/bible_repository.dart';
+import '../i18n/i18n.dart';
+import '../rooms/rooms.dart';
 import '../settings.dart';
 import '../ui/panels.dart';
 import 'branded_station.dart';
@@ -19,6 +21,7 @@ class RadioScreen extends StatefulWidget {
     required this.settings,
     required this.repository,
     this.onKLove,
+    this.onRoom,
   });
 
   final RadioPlayer radio;
@@ -27,6 +30,9 @@ class RadioScreen extends StatefulWidget {
 
   /// Opens K-LOVE's own player inside the app.
   final VoidCallback? onKLove;
+
+  /// Opens one of the station's own pages (lib/rooms/rooms.dart, 'onair').
+  final void Function(String room)? onRoom;
 
   @override
   State<RadioScreen> createState() => _RadioScreenState();
@@ -169,6 +175,24 @@ class _RadioScreenState extends State<RadioScreen> {
             ? (radio.active ? radio.toggle() : radio.play(Station.branded))
             : radio.play(Station.branded),
       ),
+      if (widget.onRoom case final open?) ...[
+        const SizedBox(height: 12),
+        SingleChildScrollView(
+          scrollDirection: Axis.horizontal,
+          child: Row(
+            spacing: 8,
+            children: [
+              for (final (_, cards) in roomWings['onair']!)
+                for (final card in cards)
+                  ActionChip(
+                    avatar: Icon(card.icon),
+                    label: Text(t(card.title)),
+                    onPressed: () => open(card.key),
+                  ),
+            ],
+          ),
+        ),
+      ],
       if (widget.onKLove case final open?) ...[
         const SizedBox(height: 12),
         Panel(

@@ -2,7 +2,7 @@
   // What a chapter says, in a few easy sentences. It is not Scripture, and the
   // page never lets the two be mixed up.
   import { onDestroy } from 'svelte';
-  import { host, refAt, named, placeOf, t, typed } from '../host';
+  import { host, named, placeOf, refAt, t, tongue, typed } from '../host';
   import { siegeProblem } from '../siege';
   const START = ['PSA 23', 'LUK 15', 'JHN 3', 'GEN 1', 'ROM 8', 'EXO 20'];
   let ref = $state('');
@@ -45,7 +45,7 @@
 
 <form onsubmit={choose}><input type="text" bind:value={which} aria-label={t('A chapter')} placeholder={t('Any chapter, such as Psalm 1')} /><button class="btn" disabled={!which.trim()}>{t('Open')}</button></form>
 {#if ref}
-  <h2 lang="en">{named(ref)}</h2>
+  <h2 lang={tongue()}>{named(ref)}</h2>
   <section class="plain" aria-label={t('Plain words, not Scripture')}>
     <p class="tag">{t('Plain words. This is not the Bible.')}</p>
     {#if busy}<p class="say">{t('One moment…')}</p>
@@ -57,12 +57,12 @@
     {#if lines.length}<p class="note">{t('Siege, an AI trained on the Bible, wrote these lines to help you begin. It can be wrong. The Bible’s own words are below.')}</p>{/if}
   </section>
   <h2>{t('The Bible’s own words')}</h2>
-  <div class="bible" lang="en">{#each verses as v (v.n)}<p><sup>{v.n}</sup>{v.text}</p>{/each}</div>
+  <div class="bible" lang={tongue()}>{#each verses as v (v.n)}<p><sup>{v.n}</sup>{v.text}</p>{/each}</div>
   <div class="line even"><button class="btn soft" onclick={() => host.ride('read', placeOf(ref)!)}>{t('Hear the chapter')}</button><button class="btn soft" onclick={next}>{t('Next chapter')}</button></div>
 {:else}
   {#if bad}<p class="warn" role="alert">{bad}</p>{/if}
   <p class="lead">{t('A hard chapter, said in a few easy sentences first. Then you read it, or hear it, in the Bible’s own words.')}</p>
-  <div class="cards two" lang="en">{#each START as r (r)}<button class="card" onclick={() => open(r)}><strong>{named(r)}</strong></button>{/each}</div>
+  <div class="cards two" lang={tongue()}>{#each START as r (r)}<button class="card" onclick={() => open(r)}><strong>{named(r)}</strong></button>{/each}</div>
 {/if}
 
 <style>

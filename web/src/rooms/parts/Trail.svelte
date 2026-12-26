@@ -1,7 +1,7 @@
 <script lang="ts">
   // A road followed stop by stop: the map glides along, the story under it.
   import type { Snippet } from 'svelte';
-  import { t, host } from '../host';
+  import { host, t, tongue } from '../host';
   import { around, project } from '../map';
   import { legPath } from '../../lib/visual/journeys';
   import Map from './Map.svelte';
@@ -24,7 +24,7 @@
 </Map>
 <input type="range" min="0" max={stops.length - 1} bind:value={i} aria-label={t('Stop')} aria-valuetext={s.n} />
 {#key i}
-  <article class="card stop" class:calm={host.calm} aria-live="polite" lang="en">
+  <article class="card stop" class:calm={host.calm} aria-live="polite" lang={tongue()}>
     <span class="eyebrow">{t('Stop {n} of {all}', { n: i + 1, all: stops.length })}</span>
     <h3>{s.n}</h3>
     <p>{s.x}</p>

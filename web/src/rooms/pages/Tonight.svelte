@@ -2,7 +2,7 @@
   // Someone far away reads a story to a child. Three people see three pages:
   // the parent who makes the link, the relative who records, and the child.
   import { onMount } from 'svelte';
-  import { host, t, type Story } from '../host';
+  import { host, t, tongue, type Story } from '../host';
   import { keep } from '../keep.svelte';
   import Play from '../parts/Play.svelte';
   import Recorder from '../parts/Recorder.svelte';
@@ -81,7 +81,7 @@
 </script>
 
 {#snippet book(x: Story)}
-  <div class="tale" lang="en"><img class="thumb" src={host.storyArt(x.id)} alt="" />{#each x.frames as f}<p>{f}</p>{/each}</div>
+  <div class="tale" lang={tongue()}><img class="thumb" src={host.storyArt(x.id)} alt="" />{#each x.frames as f}<p>{f}</p>{/each}</div>
 {/snippet}
 
 {#if guest}
@@ -92,9 +92,9 @@
     <p class="lead big">{t('{name} would love to hear you read.', { name: asked.child })}</p>
     <label>{t('What do they call you?')}<input type="text" bind:value={by} maxlength="40" placeholder={t('Grandma, Uncle Joe…')} /></label>
     {#if !S}
-      <h2>{t('Choose a story')}</h2><div class="cards two" lang="en">{#each stories as x (x.id)}<button class="card" onclick={() => { story = x.id; scrollTo(0, 0); }}><img class="thumb" src={host.storyArt(x.id)} alt="" loading="lazy" /><strong>{x.title}</strong></button>{/each}</div>
+      <h2>{t('Choose a story')}</h2><div class="cards two" lang={tongue()}>{#each stories as x (x.id)}<button class="card" onclick={() => { story = x.id; scrollTo(0, 0); }}><img class="thumb" src={host.storyArt(x.id)} alt="" loading="lazy" /><strong>{x.title}</strong></button>{/each}</div>
     {:else}
-      <h2 lang="en">{S.title}</h2>
+      <h2 lang={tongue()}>{S.title}</h2>
       {#if tape}
         <!-- svelte-ignore a11y_media_has_caption --><audio controls src={tape.url}></audio>
         <div class="line even"><button class="btn" disabled={sending} onclick={send}>{sending ? t('Sending…') : t('Send it to {name}', { name: asked.child })}</button><button class="btn soft" disabled={sending} onclick={() => (tape = null)}>{t('Record again')}</button></div>
@@ -106,13 +106,13 @@
     {/if}
   {:else if bad}<p class="gone">{bad}</p>{/if}
 {:else if P}
-  <div class="hero"><img src={host.storyArt(P.story)} alt="" /><span class="eyebrow">{P.by}</span><h2 lang="en">{title(P.story)}</h2></div>
+  <div class="hero"><img src={host.storyArt(P.story)} alt="" /><span class="eyebrow">{P.by}</span><h2 lang={tongue()}>{title(P.story)}</h2></div>
   <Play name={P.id} label={title(P.story)} />
   {@const st = stories.find((x) => x.id === P.story)}{#if st}{@render book(st)}{/if}
   <button class="btn soft wide" onclick={() => (playing = null)}>{t('Back to the stories')}</button>
 {:else}
   {#if s.tapes.length}
-    <div class="cards">{#each s.tapes as x (x.id)}<button class="hero pick" onclick={() => { playing = x.id; scrollTo(0, 0); }}><img src={host.storyArt(x.story)} alt="" /><span class="eyebrow">{t('{name} reads', { name: x.by })}</span><h2 lang="en">{title(x.story)}</h2></button>
+    <div class="cards">{#each s.tapes as x (x.id)}<button class="hero pick" onclick={() => { playing = x.id; scrollTo(0, 0); }}><img src={host.storyArt(x.story)} alt="" /><span class="eyebrow">{t('{name} reads', { name: x.by })}</span><h2 lang={tongue()}>{title(x.story)}</h2></button>
       {#if !host.kids}<button class="link" onclick={async () => { if (sure !== x.id) return void (sure = x.id); await host.drop(x.id); s.tapes = s.tapes.filter((y) => y.id !== x.id); }}>{sure === x.id ? t('Tap again to delete') : t('Delete')}</button>{/if}{/each}</div>
   {/if}
   {#if !host.kids}

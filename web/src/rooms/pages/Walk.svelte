@@ -2,7 +2,7 @@
   // Daily steps carry you along a road of the Bible. The phone counts them in
   // the app; on the website they are typed in.
   import { onMount } from 'svelte';
-  import { host, isoDay, t } from '../host';
+  import { host, isoDay, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import { around, project } from '../map';
   import { at, JOURNEYS, legPath } from '../../lib/visual/journeys';
@@ -56,7 +56,7 @@
 
 {#if !road}
   <div class="hero"><img src={host.art(59, true)} alt="" /><h2>{t('They walked it. So can you.')}</h2><p>{host.app ? t('Your phone counts your steps. Every step moves you along the real road.') : t('Add your steps each day, and they move you along the real road. The app counts them for you.')}</p></div>
-  <div class="cards" lang="en">{#each JOURNEYS as j}<button class="card" onclick={() => { s.road = j.id; void look(); scrollTo(0, 0); }}><strong>{j.title}</strong><span>{j.line}</span><span class="eyebrow">{n(total(j))} km · {n(total(j) * STEPS_KM)} {t('steps')}</span></button>{/each}</div>
+  <div class="cards" lang={tongue()}>{#each JOURNEYS as j}<button class="card" onclick={() => { s.road = j.id; void look(); scrollTo(0, 0); }}><strong>{j.title}</strong><span>{j.line}</span><span class="eyebrow">{n(total(j))} km · {n(total(j) * STEPS_KM)} {t('steps')}</span></button>{/each}</div>
 {:else}
   <Map view={around([me as [number, number], pts[Math.min(pts.length - 1, where.leg)], pts[Math.min(pts.length - 1, where.leg + 1)]], 1.6, 1.8)} label={road.title}>
     {#snippet children(span)}
@@ -70,7 +70,7 @@
   </Map>
   <div class="figures"><div><strong>{n(steps)}</strong><span>{t('steps so far')}</span></div><div><strong>{n(today)}</strong><span>{t('today')}</span></div><div><strong>{done.toFixed(1)}</strong><span>km</span></div></div>
   <div class="bar"><i style="width:{Math.min(100, (done / total(road)) * 100)}%"></i></div>
-  <article class="card at" lang="en">
+  <article class="card at" lang={tongue()}>
     {#if where.leg >= road.stops.length - 1}<span class="eyebrow">{t('You made it')}</span>
     {:else}<span class="eyebrow">{t('{n} km to {place}', { n: where.left.toFixed(1), place: road.stops[where.leg + 1].name })}</span>{/if}
     <h3>{road.stops[where.leg].name}</h3><p>{road.stops[where.leg].note}</p><Ref at={road.stops[where.leg].ref} />

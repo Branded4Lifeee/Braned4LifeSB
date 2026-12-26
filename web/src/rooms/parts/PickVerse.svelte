@@ -1,6 +1,6 @@
 <script lang="ts">
   // Which verse: one you are learning, one of the twelve, or any other.
-  import { host, named, refAt, t, typed, wordsOf } from '../host';
+  import { host, named, refAt, t, tongue, typed, wordsOf } from '../host';
   import { FIGHTS } from '../heart';
   let { chosen, only }: { chosen: (ref: string) => void; only?: string[] } = $props();
   let said = $state('');
@@ -18,7 +18,7 @@
 
 {#if mine.length && !only}
   <h2>{t('Verses you are learning')}</h2>
-  <div class="chips">{#each mine as ref (ref)}<button onclick={() => chosen(ref)} lang="en">{named(ref)}</button>{/each}</div>
+  <div class="chips">{#each mine as ref (ref)}<button onclick={() => chosen(ref)} lang={tongue()}>{named(ref)}</button>{/each}</div>
 {/if}
 <h2>{t('Twelve verses for the fight')}</h2>
 <div class="chips">{#each FIGHTS.filter((f) => !only || only.includes(f.ref)) as f (f.ref)}<button onclick={() => chosen(f.ref)}>{t(f.name)}</button>{/each}</div>

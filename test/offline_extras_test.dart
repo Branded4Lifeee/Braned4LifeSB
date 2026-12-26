@@ -61,7 +61,7 @@ void main() {
     void Function(int received, int? total)? onProgress,
   }) async {
     asked.add(address.pathSegments.last);
-    expect(address.path, contains('/releases/download/extras-1/'));
+    expect(address.path, contains('/releases/download/extras-2/'));
     if (!online) throw const SocketException('offline');
     final bytes = File(
       '${release.path}/${address.pathSegments.last}',

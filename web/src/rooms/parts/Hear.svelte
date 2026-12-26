@@ -1,5 +1,5 @@
 <script lang="ts" module>
-  import { host as page } from '../host';
+  import { host as page, tongue } from '../host';
   export interface Heard {
     id: string;
     ref: string;
@@ -92,7 +92,7 @@
 <div class="full" role="dialog" aria-modal="true" aria-label={it.t}>
   {#await backdrop(art) then src}{#if src}<img class="back" class:calm={host.calm} {src} alt="" />{/if}{/await}
   <button class="shut" aria-label={t('Close')} onclick={shut}>✕</button>
-  <div class="text" lang="en">
+  <div class="text" lang={tongue()}>
     <h2>{it.t}</h2>
     {#each it.lines as l, n}
       <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_noninteractive_element_interactions -->

@@ -59,8 +59,14 @@ def fetch(url, path, tries=4):
             time.sleep(10 * (attempt + 1))
 
 
-def title(book, chapter):
+def title(book, chapter, voice=""):
     """What is said before a chapter."""
+    if voice.startswith("es_"):
+        first, _, rest = catalog.SPANISH[book.code].partition(" ")
+        name = f"{({'1': 'Primera', '2': 'Segunda', '3': 'Tercera'})[first]} de {rest}" if rest else first
+        if book.code == "PSA":
+            return f"Salmo {chapter}."
+        return f"{name}." if len(book.chapters) == 1 else f"{name}, capítulo {chapter}."
     name = book.name
     first, _, rest = name.partition(" ")
     if first in _ORDINALS and rest:
@@ -74,7 +80,7 @@ def title(book, chapter):
 
 def spoken_chapter(book, chapter, voice):
     """Reads a chapter with a computer voice: (sound at 24 kHz, timed verses, sureness)."""
-    parts = [silence(0.25), speak(for_speech(title(book, chapter)), voice), silence(0.55)]
+    parts = [silence(0.25), speak(for_speech(title(book, chapter, voice)), voice), silence(0.55)]
     length = sum(len(p) for p in parts)
     timed, sureness = [], []
     for verse in book.chapters[chapter]:
@@ -178,6 +184,8 @@ def main():
         return
 
     books = book_text.load()
+    if args.voice.startswith("es_"):
+        books = book_text.spanish(books)
     done = set()
     if args.release:
         ensure_release(args.release, args.voice)

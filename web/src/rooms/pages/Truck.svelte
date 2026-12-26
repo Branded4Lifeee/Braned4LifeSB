@@ -2,7 +2,7 @@
   // Five minutes of talk for the drive. The phone reads it aloud, so nobody
   // looks at a screen.
   import { onDestroy } from 'svelte';
-  import { host, named, t } from '../host';
+  import { host, named, t, tongue } from '../host';
   import { dad, TRUCK, type Talk } from '../dads';
   const s = dad();
   const FOR = [{ k: 'small', t: () => t('Ages 3 to 6') }, { k: 'big', t: () => t('Ages 7 to 11') }, { k: 'teen', t: () => t('Teenagers') }] as const;
@@ -25,8 +25,8 @@
   <div class="full" role="dialog" aria-modal="true" aria-label={T.t}>
     <button class="shut" onclick={end} aria-label={t('Close')}>✕</button>
     <div class="talk">
-      <p class="where" lang="en">{T.t}</p>
-      {#key step}<p class="words" lang="en">{words}</p>{/key}
+      <p class="where" lang={tongue()}>{T.t}</p>
+      {#key step}<p class="words" lang={tongue()}>{words}</p>{/key}
       <div class="steps" aria-hidden="true">{#each [0, 1, 2, 3] as i}<i class:on={i <= step}></i>{/each}</div>
       <button class="next" onclick={next}>{step === 0 ? t('Ask the first question') : step === 3 ? t('That was a good talk') : t('Next question')}</button>
       <button class="again" onclick={speak}>{t('Say that again')}</button>
@@ -37,7 +37,7 @@
   <div class="seg">{#each FOR as f (f.k)}<button aria-pressed={who === f.k} onclick={() => (who = f.k)}>{f.t()}</button>{/each}</div>
   <button class="btn wide" onclick={any}>{t('Pick one and go')}</button>
   <p class="note">{t('Start it while you are parked. After that, let your child press the button.')}</p>
-  <ul>{#each list as { x, i } (i)}<li><button onclick={() => start(i)}><strong lang="en">{x.t}</strong><small lang="en">{named(x.ref)}</small>{#if s.talked[i]}<span>{t('Talked about')}</span>{/if}</button></li>{/each}</ul>
+  <ul>{#each list as { x, i } (i)}<li><button onclick={() => start(i)}><strong lang={tongue()}>{x.t}</strong><small lang={tongue()}>{named(x.ref)}</small>{#if s.talked[i]}<span>{t('Talked about')}</span>{/if}</button></li>{/each}</ul>
 {/if}
 
 <style>

@@ -1,7 +1,7 @@
 <script lang="ts">
   // Your own voice saying a verse, round and round, for the car.
   import { onDestroy } from 'svelte';
-  import { host, isoDay, named, t, wordsOf } from '../host';
+  import { host, isoDay, named, t, tongue, wordsOf } from '../host';
   import { heart } from '../heart';
   import PickVerse from '../parts/PickVerse.svelte';
   import Recorder from '../parts/Recorder.svelte';
@@ -61,8 +61,8 @@
 </script>
 
 {#if making}
-  <h2 lang="en">{named(making)}</h2>
-  <blockquote lang="en">{#await wordsOf(making) then w}{w}{/await}</blockquote>
+  <h2 lang={tongue()}>{named(making)}</h2>
+  <blockquote lang={tongue()}>{#await wordsOf(making) then w}{w}{/await}</blockquote>
   <div class="card"><Recorder {done} /></div>
   <p class="note">{t('Say the verse, then its name. Say it the way you would say it to a friend.')}</p>
   {#if failed}<p class="warn" role="alert">{t('There was no room to keep that recording on this device.')}</p>{/if}
@@ -75,7 +75,7 @@
       {#each refs as ref (ref)}
         <li class:on={now === ref}>
           <button class="play" onclick={() => (now === ref && playing.length === 1 ? stop() : loop([ref]))} aria-label={now === ref ? t('Stop') : t('Play {name}', { name: named(ref) })}><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d={now === ref ? 'M6 6h12v12H6z' : 'M8 5l12 7-12 7z'} /></svg></button>
-          <span><strong lang="en">{named(ref)}</strong><small>{t('{n} seconds', { n: s.voice[ref].secs })}</small></span>
+          <span><strong lang={tongue()}>{named(ref)}</strong><small>{t('{n} seconds', { n: s.voice[ref].secs })}</small></span>
           <button class="less" onclick={() => (making = ref)}>{t('Record again')}</button>
           <button class="less" onclick={() => remove(ref)}>{sure === ref ? t('Tap again to delete') : t('Delete')}</button>
         </li>

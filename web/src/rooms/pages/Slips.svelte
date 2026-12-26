@@ -1,6 +1,6 @@
 <script lang="ts">
   // Only the words you miss, each in its own line, until they stop slipping.
-  import { host, named, t, wordsOf } from '../host';
+  import { host, named, t, tongue, wordsOf } from '../host';
   import { bare, heart, note, split } from '../heart';
   const s = heart();
   interface Ask { ref: string; at: number; before: string; word: string; after: string; pick: string[] }
@@ -47,9 +47,9 @@
 {#if asks && i < asks.length}
   {@const a = asks[i]}
   <div class="bar"><i style="width:{(i / asks.length) * 100}%"></i></div>
-  <p class="ref" lang="en">{named(a.ref)}</p>
-  <p class="big" lang="en">{a.before}<span class="hole" class:right>{right ? a.word : ' '}</span>{a.after}</p>
-  <div class="picks" lang="en">{#each a.pick as w (w)}<button class:wrong={wrong === w} class:right={right && w === a.word} onclick={() => choose(w)}>{w}</button>{/each}</div>
+  <p class="ref" lang={tongue()}>{named(a.ref)}</p>
+  <p class="big" lang={tongue()}>{a.before}<span class="hole" class:right>{right ? a.word : ' '}</span>{a.after}</p>
+  <div class="picks" lang={tongue()}>{#each a.pick as w (w)}<button class:wrong={wrong === w} class:right={right && w === a.word} onclick={() => choose(w)}>{w}</button>{/each}</div>
   <p class="note" role="status">{right ? t('That is it.') : wrong ? t('Not that one. Say the line aloud and try again.') : ''}</p>
   <button class="btn soft wide" onclick={() => (asks = null)}>{t('Stop here')}</button>
 {:else if asks}
@@ -60,8 +60,8 @@
   <button class="btn wide" onclick={() => start()}>{total === 1 ? t('Work on 1 word') : t('Work on {n} words', { n: total })}</button>
   <div class="cards">
     {#each refs as ref (ref)}
-      <button class="card" onclick={() => start(ref)}><strong lang="en">{named(ref)}</strong>
-        {#await wordsOf(ref) then text}<p class="verse" lang="en">{#each split(text) as w, n (n)}<span class:miss={s.slips[ref][n]}>{w.word}</span>{w.after}{/each}</p>{/await}</button>
+      <button class="card" onclick={() => start(ref)}><strong lang={tongue()}>{named(ref)}</strong>
+        {#await wordsOf(ref) then text}<p class="verse" lang={tongue()}>{#each split(text) as w, n (n)}<span class:miss={s.slips[ref][n]}>{w.word}</span>{w.after}{/each}</p>{/await}</button>
     {/each}
   </div>
 {:else}

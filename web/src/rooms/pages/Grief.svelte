@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { daysTo, host, isoDay, t } from '../host';
+  import { daysTo, host, isoDay, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import weeks from '../content/grief.json';
   import Ref from '../parts/Ref.svelte';
@@ -36,8 +36,8 @@
   <button class="btn wide" disabled={!since} onclick={() => { s.who = who.trim(); s.since = since; }}>{t('Walk with me')}</button>
 {:else}
   {#if near}<div class="card near"><span class="eyebrow">{near.left === 0 ? t('Today') : near.left === 1 ? t('Tomorrow') : t('In {n} days', { n: near.left })}</span><h3>{near.what}</h3><p>{t('This one may be heavy. Plan something small, tell a friend, and let yourself off everything else.')}</p><Ref at="PSA 56:8" /></div>{/if}
-  {#key i}<div class="hero"><img src={host.art(ART[i % ART.length], true)} alt="" /><span class="eyebrow">{t('Week {n}', { n: i + 1 })}{s.who ? ` · ${s.who}` : ''}</span><h2 class="w" lang="en">{weeks[i][1]}</h2></div>
-    <div class="card" lang="en"><Ref at={weeks[i][0]} big /></div>
+  {#key i}<div class="hero"><img src={host.art(ART[i % ART.length], true)} alt="" /><span class="eyebrow">{t('Week {n}', { n: i + 1 })}{s.who ? ` · ${s.who}` : ''}</span><h2 class="w" lang={tongue()}>{weeks[i][1]}</h2></div>
+    <div class="card" lang={tongue()}><Ref at={weeks[i][0]} big /></div>
     <label>{s.who ? t('Something you remember about {name}', { name: s.who }) : t('Something you want to remember')}<textarea value={s.words[i] ?? ''} oninput={(e) => (s.words[i] = e.currentTarget.value)}></textarea></label>{/key}
   <div class="line even"><button class="btn soft" disabled={!i} onclick={() => (picked = i - 1)}>{t('Back')}</button><button class="btn soft" disabled={i >= week} onclick={() => (picked = i + 1)}>{t('Next')}</button></div>
   <h2>{t('The hard dates')}</h2>

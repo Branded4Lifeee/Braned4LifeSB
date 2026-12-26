@@ -1,7 +1,7 @@
 <script lang="ts">
   // One door a day up to Christmas, or through Holy Week. Behind each is a
   // scene and a verse.
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import doors from '../content/doors.json';
   import { season } from '../easter';
@@ -35,7 +35,7 @@
   {/each}
 </div>
 {#if L && look !== null}
-  <div class="full scene" lang="en"><img src={host.art(L.art, true)} alt="" class:calm={host.calm} /><i></i><button class="shut" onclick={() => (look = null)} aria-label={t('Close')}>✕</button>
+  <div class="full scene" lang={tongue()}><img src={host.art(L.art, true)} alt="" class:calm={host.calm} /><i></i><button class="shut" onclick={() => (look = null)} aria-label={t('Close')}>✕</button>
     <article><span class="eyebrow">{L.t || t('Door {n}', { n: look + 1 })}</span><h2>{L.x}</h2><Ref at={L.ref} big /><div class="line even"><button class="btn soft" disabled={!look} onclick={() => look!--}>{t('Back')}</button><button class="btn" disabled={look + 1 >= upto} onclick={() => { look!++; s.open[id(look!)] = true; }}>{t('Next door')}</button></div></article></div>
 {/if}
 

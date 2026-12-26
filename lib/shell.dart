@@ -350,6 +350,7 @@ class _ShellState extends State<Shell>
     settings: widget.settings,
     repository: widget.repository,
     onKLove: _openKLove,
+    onRoom: _openRoom,
   );
 
   /// A chapter heard to its end counts as read.

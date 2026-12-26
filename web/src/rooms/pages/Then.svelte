@@ -1,7 +1,7 @@
 <script lang="ts">
   // Then and now: old photographs of the places, and the map beneath them
   // (notes/SIGHT.md). The pictures are made by tool/sight/photos.py.
-  import { host, named, t } from '../host';
+  import { host, named, t, tongue } from '../host';
   import photos from '../content/then.json';
   import { LANDMARKS } from '../../lib/visual/map';
   import { around, LAND, project } from '../map';
@@ -75,7 +75,7 @@
     <article>
       <span class="eyebrow">{now.place} · {years(now)}</span>
       <h2>{now.t}</h2>
-      <p class="lead" lang="en">{now.x}</p>
+      <p class="lead" lang={tongue()}>{now.x}</p>
       <Ref at={now.ref} />
       <div class="line even"><button class="btn soft" onclick={() => step(-1)}>{t('Previous')}</button><button class="btn" onclick={() => step(1)}>{t('Next')}</button></div>
       <button class="btn soft wide" onclick={() => (open = null)}>{t('All the photographs')}</button>
@@ -97,7 +97,7 @@
   {#if place}<div class="line"><h3>{place}</h3><button class="btn soft" onclick={() => (place = '')}>{t('Every place')}</button></div>{/if}
   <div class="wall">
     {#each shown as p (p.id)}
-      <button onclick={() => show(p)}><Pic name="then-{p.id}-s.webp" alt="" size={p.size} /><span><strong lang="en">{p.t}</strong>{named(p.ref)}</span></button>
+      <button onclick={() => show(p)}><Pic name="then-{p.id}-s.webp" alt="" size={p.size} /><span><strong lang={tongue()}>{p.t}</strong>{named(p.ref)}</span></button>
     {/each}
   </div>
 {/if}

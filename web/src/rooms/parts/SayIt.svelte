@@ -2,7 +2,7 @@
   // Say it aloud, and see which words were there. When it cannot be checked,
   // the verse is shown and the person taps what they missed.
   import { onDestroy } from 'svelte';
-  import { t } from '../host';
+  import { t, tongue } from '../host';
   import { HAD, heard, share, split } from '../heart';
   import { chime, deaf, finish, listen } from '../ear';
   let { text, done, label }: { text: string; done: (got: boolean[]) => void; label?: string } = $props();
@@ -39,11 +39,11 @@
   <button class="btn soft wide" onclick={finish}>{t('That was all of it')}</button>
 {:else if doing === 'mark'}
   {#if why}<p class="note">{why}</p>{/if}
-  <p class="words" lang="en">{#each words as w, i (i)}<button class:miss={!got[i]} aria-pressed={!got[i]} onclick={() => (got[i] = !got[i])}>{w.word}</button>{w.after}{/each}</p>
+  <p class="words" lang={tongue()}>{#each words as w, i (i)}<button class:miss={!got[i]} aria-pressed={!got[i]} onclick={() => (got[i] = !got[i])}>{w.word}</button>{w.after}{/each}</p>
   <button class="btn wide" onclick={marked}>{got.every(Boolean) ? t('I had every word') : t('These are the ones I missed')}</button>
 {:else}
   {#if doing === 'shown'}
-    <p class="words said" lang="en">{#each words as w, i (i)}<span class:miss={!got[i]}>{w.word}</span>{w.after}{/each}</p>
+    <p class="words said" lang={tongue()}>{#each words as w, i (i)}<span class:miss={!got[i]}>{w.word}</span>{w.after}{/each}</p>
     <p class="lead" role="status">{share(got) === 1 ? t('Every word.') : share(got) >= HAD ? t('You had it. One or two words to polish.') : t('Not yet. The marked words are the ones to work on.')}</p>
   {/if}
   {#if why}<p class="warn" role="alert">{why}</p>{/if}

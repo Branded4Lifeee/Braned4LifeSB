@@ -41,15 +41,19 @@ def shards(codes, books, limit):
         yield shard
 
 
-def main(chosen):
+def main(chosen, only=""):
     books = book_text.load()
+    spanish = book_text.spanish(books)
+    only = {code.strip() for code in only.split(",") if code.strip()}
     groups = {"all": [*catalog.PEOPLE, *catalog.COMPUTER], "people": list(catalog.PEOPLE),
               "computer": list(catalog.COMPUTER)}
     voices = groups.get(chosen, chosen.split(","))
     jobs = []
     for voice in voices:
         limit = RECORDED_PER_JOB if voice in catalog.PEOPLE else SPOKEN_PER_JOB
-        for n, shard in enumerate(shards(books_for(voice, books), books, limit), 1):
+        text = spanish if voice.startswith("es_") else books
+        codes = [code for code in books_for(voice, text) if not only or code in only]
+        for n, shard in enumerate(shards(codes, text, limit), 1):
             jobs.append({"voice": voice, "release": f"audio-{voice}", "part": n, "books": ",".join(shard)})
     if len(jobs) > 256:
         sys.exit(f"{len(jobs)} jobs is more than GitHub allows")
@@ -59,4 +63,4 @@ def main(chosen):
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "all")
+    main(*(sys.argv[1:3] or ["all"]))

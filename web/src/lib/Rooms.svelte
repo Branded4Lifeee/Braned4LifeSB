@@ -4,7 +4,8 @@
   import Rooms from '../rooms/Rooms.svelte';
   import { artPath, flush, setHost } from '../rooms/host';
   import { at } from './base';
-  import { chapter, load, type Book } from './data';
+  import { chapter, load, translated, TRANSLATION_LANG, type Book } from './data';
+  import { lang } from './i18n/index.svelte';
   import { calm } from './motion';
   import { daily } from './daily';
   import { making } from './making';
@@ -21,10 +22,14 @@
       app: false,
       calm: calm(),
       kids: settings.kids,
-      link: ['tonight', 'reciting', 'homes', 'setup', 'crew', 'story', 'visitor', 'serving', 'prayerdesk'].includes(page ?? '') ? location.hash.slice(1) || null : null,
+      link: ['tonight', 'reciting', 'homes', 'setup', 'crew', 'story', 'visitor', 'serving', 'prayerdesk', 'bridge', 'rideday', 'gothome', 'needhand', 'near', 'chain', 'adopt', 'sister', 'remembered', 'missed', 'dedicate'].includes(page ?? '') ? location.hash.slice(1) || null : null,
       country,
       books,
-      verses: async (b, c) => (await chapter(b, c)).filter((v) => parseInt(v.label, 10) > 0 && v.english.trim()).map((v) => ({ n: parseInt(v.label, 10), text: v.english.replace(/\s+/g, ' ').trim() })),
+      async verses(b, c, tongue) {
+        const code = Object.keys(TRANSLATION_LANG).find((k) => TRANSLATION_LANG[k] === tongue && tongue !== 'en');
+        const other = code ? await translated(code, b, c).catch(() => null) : null;
+        return (await chapter(b, c)).map((v, o) => ({ ...v, o })).filter((v) => parseInt(v.label, 10) > 0 && v.english.trim()).map((v) => ({ o: v.o, n: parseInt(v.label, 10), text: (other?.get(parseInt(v.label, 10)) ?? v.english).replace(/\s+/g, ' ').trim() }));
+      },
       open: go,
       visit,
       state: state ?? null,
@@ -83,7 +88,7 @@
       ...daily(books),
       ...making(books),
       site: `${location.origin}${at('')}`,
-    }),
+    }, lang.code),
   );
   addEventListener('pagehide', flush);
   onDestroy(() => {

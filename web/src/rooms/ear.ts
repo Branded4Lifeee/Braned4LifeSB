@@ -3,7 +3,7 @@
 // People stop to think in the middle of a verse, so it waits a little longer.
 import { openEar, type Ear } from '../lib/siege/voice/ear';
 import { toWav } from '../lib/siege/voice/sound';
-import { host } from './host';
+import { host, tongue } from './host';
 
 export type Said = { text: string } | { why: 'limit' | 'offline' | 'silent' | 'mic' };
 let ear: Ear | null = null;
@@ -30,7 +30,7 @@ export function chime(up = true) {
   return new Promise<void>((done) => setTimeout(done, 320));
 }
 
-export async function listen(level: (n: number) => void = () => {}): Promise<Said> {
+export async function listen(level: (n: number) => void = () => {}, lang: string = tongue()): Promise<Said> {
   wakeEar();
   try {
     ear = await openEar(ctx!, level, 2200);
@@ -40,7 +40,7 @@ export async function listen(level: (n: number) => void = () => {}): Promise<Sai
   const got = await ear.heard;
   ear = null;
   if (!got) return { why: 'silent' };
-  const r = await host.api('POST', '/siege/hear?for=verse&lang=en', await toWav(got)).catch(() => ({ status: 0, data: null }));
+  const r = await host.api('POST', `/siege/hear?for=verse&lang=${lang}`, await toWav(got)).catch(() => ({ status: 0, data: null }));
   if (r.status === 200) return r.data?.text ? { text: String(r.data.text) } : { why: 'silent' };
   return { why: r.status === 429 ? 'limit' : 'offline' };
 }

@@ -1,7 +1,7 @@
 <script lang="ts">
   // The oldest way to remember: walk through your own home, and leave a verse
   // in each room. The photos stay on this device.
-  import { host, named, refAt, t, typed, wordsOf } from '../host';
+  import { host, named, refAt, t, tongue, typed, wordsOf } from '../host';
   import { keep } from '../keep.svelte';
   import { MOST_ROOMS, placesOf, shareOut, small, wordsIn, type House, type Room } from '../house';
   import Kept from '../parts/Kept.svelte';
@@ -103,14 +103,14 @@
   <p class="eyebrow">{t('{n} of {all}', { n: putting + 1, all: plan.length })}</p>
   <h2 class="tap">{t('Tap where it should stand')}</h2>
   <button class="spot" onclick={put} aria-label={t('Put {ref} in this room', { ref: titleOf(plan[putting].ref, plan[putting].to) })}>{#key putting}<Kept name={photos[putting]} />{/key}</button>
-  <p class="lead" lang="en"><b>{titleOf(plan[putting].ref, plan[putting].to)}</b><br />{#await wordsOf(plan[putting].ref) then w}{w}{/await}</p>
+  <p class="lead" lang={tongue()}><b>{titleOf(plan[putting].ref, plan[putting].to)}</b><br />{#await wordsOf(plan[putting].ref) then w}{w}{/await}</p>
 {:else if making}
   <h2>{t('1. Photograph your home, in the order you walk it')}</h2>
   {#if photos.length}<ol class="photos">{#each photos as p, i (p)}<li><Kept name={p} /><b>{i + 1}</b>{#if i}<button class="move" onclick={() => first(i)} aria-label={t('Move photo {n} earlier', { n: i + 1 })}>←</button>{/if}<button class="off" onclick={() => remove(p)} aria-label={t('Remove photo {n}', { n: i + 1 })}>✕</button></li>{/each}</ol>{/if}
   {#if photos.length < MOST_ROOMS}<div class="line even"><button class="btn" disabled={busy} onclick={() => add('camera')}>{t('Take a photo')}</button><button class="btn soft" disabled={busy} onclick={() => add('album')}>{t('From the album')}</button></div>{/if}
   {#if photos.length > 1}
     <h2>{t('2. Choose what lives there')}</h2>
-    <div class="cards two">{#each READY as [ref, to]}<button class="card" onclick={() => choose(named(ref), Number(to))}><strong lang="en">{named(ref)}–{to}</strong></button>{/each}</div>
+    <div class="cards two">{#each READY as [ref, to]}<button class="card" onclick={() => choose(named(ref), Number(to))}><strong lang={tongue()}>{named(ref)}–{to}</strong></button>{/each}</div>
     <form class="line" onsubmit={(e) => { e.preventDefault(); void choose(said); }}><input type="text" bind:value={said} placeholder={t('Psalm 23, or Romans 8:31-39')} aria-label={t('A passage')} style="flex:1;width:auto" /><button class="btn">{t('This one')}</button></form>
     <button class="btn soft wide" onclick={mine}>{t('The verses I am already learning')}</button>
   {:else}<p class="note">{t('Two photos are enough to begin. The front door first, then where your eyes go next.')}</p>{/if}
@@ -131,7 +131,7 @@
         <div class="words">
           <h2>{titleOf(room.ref, room.to)}</h2>
           {#if shown}
-            {#await words then w}<p lang="en">{#each w ?? [] as x, n}<span style="--n:{n}">{x}</span>{' '}{/each}</p>{/await}
+            {#await words then w}<p lang={tongue()}>{#each w ?? [] as x, n}<span style="--n:{n}">{x}</span>{' '}{/each}</p>{/await}
             <div class="line even"><button class="btn" onclick={() => judge(true)}>{t('I knew it')}</button><button class="btn soft" onclick={() => judge(false)}>{t('Not yet')}</button></div>
           {:else}
             <p class="ask">{t('Say the words that live here.')}</p>

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import kitchen from '../content/kitchen.json';
   import Ref from '../parts/Ref.svelte';
   let open = $state<number | null>(null);
@@ -10,7 +10,7 @@
 
 {#if r}
   <button class="btn soft" onclick={() => { open = null; ticked = {}; }}>{t('All the recipes')}</button>
-  <div lang="en">
+  <div lang={tongue()}>
     <h2 class="nm">{r.t}</h2><p class="lead">{r.x}</p><p class="eyebrow">{r.time}</p>
     <div class="card"><Ref at={r.ref} /></div>
     <h2>{t('You need')}</h2>
@@ -21,7 +21,7 @@
   <button class="btn wide" onclick={share}>{t('Send the recipe')}</button>
 {:else}
   <div class="hero"><img src={host.art(82, true)} alt="" /><h2>{t('Taste and see')}</h2><p>{t('Food the Bible names, made in an ordinary kitchen.')}</p></div>
-  <div class="cards" lang="en">{#each kitchen as k, i}<button class="card" onclick={() => { open = i; scrollTo(0, 0); }}><strong>{k.t}</strong><span>{k.x}</span><span class="eyebrow">{k.time}</span></button>{/each}</div>
+  <div class="cards" lang={tongue()}>{#each kitchen as k, i}<button class="card" onclick={() => { open = i; scrollTo(0, 0); }}><strong>{k.t}</strong><span>{k.x}</span><span class="eyebrow">{k.time}</span></button>{/each}</div>
 {/if}
 
 <style>

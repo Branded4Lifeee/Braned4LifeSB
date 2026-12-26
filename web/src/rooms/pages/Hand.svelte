@@ -2,7 +2,7 @@
   // Copy a book of the Bible by hand, verse by verse, and end with a book in
   // your own writing.
   import { untrack } from 'svelte';
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import Pen, { type Stroke } from '../parts/Pen.svelte';
   const BOOKS = host.books.filter((b) => b.id <= 66 || (b.id >= 1 && b.section === 'Apocrypha'));
@@ -40,7 +40,7 @@
 
 {#if reading}
   {#await verses then vs}
-    <div class="own"><h2 lang="en">{book.name} {s.chapter}</h2><p class="note">{t('In your own hand')}</p>
+    <div class="own"><h2 lang={tongue()}>{book.name} {s.chapter}</h2><p class="note">{t('In your own hand')}</p>
       {#each vs.filter((v) => pages[id(v.n)]?.length) as v (v.n)}
         {@const st = pages[id(v.n)]}
         <button aria-label={t('Verse {n}', { n: v.n })} onclick={() => { s.at = v.n; reading = false; }}><Pen strokes={st} high={Math.max(...st.flatMap((x) => x.p.filter((_, i) => i % 2))) + 60} label={t('Verse {n}', { n: v.n })} locked /></button>
@@ -53,7 +53,7 @@
   <div class="line even"><select value={s.book} onchange={(e) => { s.book = Number(e.currentTarget.value); s.chapter = 1; s.at = 1; }} aria-label={t('Book')}>{#each BOOKS as b}<option value={b.id}>{b.name}</option>{/each}</select><select value={s.chapter} onchange={(e) => { s.chapter = Number(e.currentTarget.value); s.at = 1; }} aria-label={t('Chapter')}>{#each Array(book.chapters) as _, i}<option value={i + 1}>{i + 1}</option>{/each}</select></div>
   {#await verses then vs}
     {@const v = vs.find((x) => x.n === s.at) ?? vs[0]}
-    <p class="copy" lang="en"><sup>{v?.n}</sup> {v?.text}</p>
+    <p class="copy" lang={tongue()}><sup>{v?.n}</sup> {v?.text}</p>
     {#key id(s.at)}<Pen bind:strokes {high} ink={s.ink} ruled label={t('Write verse {n} here', { n: s.at })} onlift={save} />{/key}
     <div class="line tools">{#each INKS as c}<button class="ink" style="background:{c}" aria-pressed={s.ink === c} aria-label={t('Ink')} onclick={() => (s.ink = c)}></button>{/each}
       <button class="btn soft" disabled={!strokes.length} onclick={() => { strokes = strokes.slice(0, -1); save(); }}>{t('Undo')}</button><button class="btn soft" onclick={() => (high += 240)}>{t('More paper')}</button></div>
@@ -61,7 +61,7 @@
     <div class="bar"><i style="width:{(vs.filter((x) => pages[id(x.n)]?.length).length / vs.length) * 100}%"></i></div>
     <button class="btn soft wide gap" disabled={!vs.some((x) => pages[id(x.n)]?.length)} onclick={() => { reading = true; scrollTo(0, 0); }}>{t('Read it in my own hand')}</button>
   {/await}
-  {#if books.length}<h2>{t('Your handwritten book')}</h2><div class="cards two" lang="en">{#each books as b}<button class="card" onclick={() => { s.book = b.book; s.chapter = b.chapter; s.at = 1; reading = true; scrollTo(0, 0); }}><strong>{host.books.find((x) => x.id === b.book)?.name} {b.chapter}</strong><span>{t('{n} verses', { n: b.n })}</span></button>{/each}</div>{/if}
+  {#if books.length}<h2>{t('Your handwritten book')}</h2><div class="cards two" lang={tongue()}>{#each books as b}<button class="card" onclick={() => { s.book = b.book; s.chapter = b.chapter; s.at = 1; reading = true; scrollTo(0, 0); }}><strong>{host.books.find((x) => x.id === b.book)?.name} {b.chapter}</strong><span>{t('{n} verses', { n: b.n })}</span></button>{/each}</div>{/if}
 {/if}
 
 <style>

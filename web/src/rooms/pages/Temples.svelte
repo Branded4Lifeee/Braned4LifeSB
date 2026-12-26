@@ -1,6 +1,6 @@
 <script lang="ts">
   // Four floor plans at one scale. The slider melts one into the next.
-  import { t } from '../host';
+  import { t, tongue } from '../host';
   import temples from '../content/temples.json';
   import Ref from '../parts/Ref.svelte';
   type Part = [string, string, number, number, number, number, string, string];
@@ -33,8 +33,8 @@
   {/each}
 </svg>
 <input type="range" min="0" max={temples.length - 1} step="0.01" bind:value={at} oninput={() => (picked = null)} onchange={() => (at = near)} aria-label={t('Time')} aria-valuetext={T.t} />
-<div class="seg">{#each temples as x, k}<button aria-pressed={near === k} onclick={() => { at = k; picked = null; }} lang="en">{x.t}</button>{/each}</div>
-<div lang="en">
+<div class="seg">{#each temples as x, k}<button aria-pressed={near === k} onclick={() => { at = k; picked = null; }} lang={tongue()}>{x.t}</button>{/each}</div>
+<div lang={tongue()}>
   {#if picked}<article class="card"><h3>{picked[0]}</h3><p>{picked[7]}</p><Ref at={picked[6]} /></article>{/if}
   <span class="eyebrow">{T.when}</span><h2 class="nm">{T.t}</h2><p class="lead">{T.x}</p><Ref at={T.ref} />
   <h2>{t('Tap a part')}</h2>

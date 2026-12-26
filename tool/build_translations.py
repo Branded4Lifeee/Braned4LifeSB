@@ -13,6 +13,7 @@ numbers are the English ones: a chapter that does not is left out (see
 """
 
 import gzip
+import json
 import re
 import shutil
 import sqlite3
@@ -109,6 +110,14 @@ def main(sources):
                 print(f"  chapters left out: {len(dropped)} {dropped[:12]}")
             print(f"  in the main text only: {len(missing)} {missing[:12]}")
             print(f"  in this one only: {len(extra)} {extra[:24]}")
+        # Spanish chapters the edition numbers as the Hebrew does (a verse of one
+        # chapter opens the next), set by hand to the main text's numbers.
+        for usfm, chapters in json.loads((ROOT / "tool/spanish_fixes.json").read_text()).items():
+            book_id = [b[0] for b in BOOKS].index(usfm) + 1
+            for chapter, verses in chapters.items():
+                db.execute("DELETE FROM verse WHERE code='spanish' AND book=? AND chapter=?", (book_id, chapter))
+                db.executemany("INSERT INTO verse VALUES('spanish',?,?,?,?)",
+                               [(book_id, chapter, n, text) for n, text in enumerate(verses, 1)])
         db.commit()
         db.execute("VACUUM")
         db.close()

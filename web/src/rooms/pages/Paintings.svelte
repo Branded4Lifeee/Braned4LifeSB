@@ -2,7 +2,7 @@
   // Walk the painting: the picture moves from one detail to the next while a
   // voice tells what is there and what the painter added (notes/SIGHT.md).
   import { onDestroy } from 'svelte';
-  import { host, named, recall, put, t } from '../host';
+  import { host, named, put, recall, t, tongue } from '../host';
   import list from '../content/paintings.json';
   import Pic from '../parts/Pic.svelte';
   import Ref from '../parts/Ref.svelte';
@@ -168,7 +168,7 @@
   <h3 aria-level="2">{title}</h3>
   <div class="wall">
     {#each all.filter((p) => partOf(p) === n) as p (p.id)}
-      <button class:seen={seen.includes(p.id)} onclick={() => start(p)}><Pic name="painting-{p.id}-s.webp" alt="" size={p.size} /><span><strong lang="en">{p.t}</strong>{named(p.ref)}</span></button>
+      <button class:seen={seen.includes(p.id)} onclick={() => start(p)}><Pic name="painting-{p.id}-s.webp" alt="" size={p.size} /><span><strong lang={tongue()}>{p.t}</strong>{named(p.ref)}</span></button>
     {/each}
   </div>
 {/each}
@@ -185,13 +185,13 @@
     </div>
     <div class="words">
       {#if free}
-        <h2 lang="en">{open.t}</h2>
+        <h2 lang={tongue()}>{open.t}</h2>
         <p class="who">{open.by}, {open.year}</p>
         <p class="note">{t('Now look for yourself. Move it with one finger, and use two to come closer.')}</p>
         <Ref at={open.ref} />
         <div class="line even"><button class="btn soft" onclick={toggle}>{t('Again')}</button>{#if after}<button class="btn" onclick={() => start(after)}>{t('Next painting')}</button>{/if}</div>
       {:else}
-        {#key stop}<div class="say"><span class="tag" class:added={said?.added}>{said?.added ? t('The painter added this') : stop === 0 ? `${open.by}, ${open.year}` : named(open.ref)}</span><p lang="en" aria-live="polite">{said?.x}</p></div>{/key}
+        {#key stop}<div class="say"><span class="tag" class:added={said?.added}>{said?.added ? t('The painter added this') : stop === 0 ? `${open.by}, ${open.year}` : named(open.ref)}</span><p lang={tongue()} aria-live="polite">{said?.x}</p></div>{/key}
         <div class="run">
           <button onclick={toggle} aria-label={going ? t('Pause') : t('Play')}><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor" aria-hidden="true"><path d={going ? 'M7 5h4v14H7z M13 5h4v14h-4z' : 'M8 5l12 7-12 7z'} /></svg></button>
           <span class="dots">{#each open.stops as _, n}<button class:on={n === stop} class:past={n < stop} aria-label={t('Stop {n}', { n: n + 1 })} onclick={() => go(n)}><i></i></button>{/each}</span>

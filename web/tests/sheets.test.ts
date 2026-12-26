@@ -1,5 +1,5 @@
 import { expect, it } from 'vitest';
-import { sheetsApi, tidySheets, wanted } from '../worker/sheets';
+import { homeTick, sheetsApi, tidySheets, wanted } from '../worker/sheets';
 import { fakeD1 } from './d1';
 
 const ask = async (DB: unknown, path: string, body: unknown, now?: number) => {
@@ -63,4 +63,61 @@ it('the prayer desk: only the maker reads the requests and gives them out', asyn
   await ask(db, `/${made.id}/note`, { key: made.key, n: 1, data: { who: 'Lou' } });
   expect((await ask(db, `/${made.id}`, { key: made.key })).data.lines[0]).toMatchObject({ text: 'My brother', who: 'Lou' });
   expect((await ask(db, `/${made.id}`, { me: one.me })).data.lines[0].who).toBeUndefined();
+});
+
+it('a list anyone can find waits until it was looked at, and keeps the meeting place for those told yes', async () => {
+  const db = fakeD1();
+  const about = { what: 'group', area: 'North side', spot: '40.71283,-74.00602', words: 'Bikers and friends', place: '12 Oak St', meet: '12 Oak St, side door' };
+  const made = (await ask(db, '', { kind: 'near', title: 'Tuesday group', about })).data;
+  expect((await ask(db, '/near', {})).data.all).toEqual([]);
+  expect((await ask(db, `/${made.id}/show`, { yes: true })).status).toBe(403);
+  await db.prepare('UPDATE sheets SET listed = 2').run();
+  expect((await ask(db, '/near', {})).data.all).toEqual([{ id: made.id, title: 'Tuesday group', what: 'group', area: 'North side', spot: '40.7,-74.0', words: 'Bikers and friends' }]);
+  const ann = (await ask(db, `/${made.id}/line`, { data: { name: 'Ann', reach: '555 0100' } })).data;
+  const seen = async (b: object) => (await ask(db, `/${made.id}`, b)).data;
+  expect((await seen({})).lines).toEqual([]);
+  expect((await seen({ me: ann.me })).about.meet).toBeUndefined();
+  await ask(db, `/${made.id}/note`, { key: made.key, n: 1, data: { yes: '1' } });
+  expect((await seen({ me: ann.me })).about.meet).toBe('12 Oak St, side door');
+  expect((await seen({})).about.meet).toBeUndefined();
+  // New words are looked at again.
+  await ask(db, `/${made.id}/change`, { key: made.key, title: 'Tuesday group', about: { ...about, words: 'Something else' } });
+  expect((await ask(db, '/near', {})).data.all).toEqual([]);
+});
+
+it('counts what people bring to a place, not how many bring it', async () => {
+  const db = fakeD1();
+  const { id } = (await ask(db, '', { kind: 'place', title: 'Hope House', about: { needs: ['Socks|10'] } })).data;
+  expect((await ask(db, `/${id}/line`, { data: { name: 'Ann', thing: 'Socks', count: '6' } })).status).toBe(200);
+  expect((await ask(db, `/${id}/line`, { data: { name: 'Bo', thing: 'Socks', count: '5' } })).status).toBe(409);
+  expect((await ask(db, `/${id}/line`, { data: { name: 'Bo', thing: 'Socks', count: '4' } })).status).toBe(200);
+});
+
+it('takes one recording for each verse of a chain, by a ticket used once', async () => {
+  const db = fakeD1();
+  const kept = new Map<string, ArrayBuffer>();
+  const FILES = { put: async (k: string, v: ArrayBuffer) => void kept.set(k, v instanceof ArrayBuffer ? v : await new Response(v).arrayBuffer()), get: async (k: string) => (kept.has(k) ? { body: new Response(kept.get(k)).body, httpMetadata: { contentType: 'audio/webm' } } : null), delete: async (k: string) => void kept.delete(k), list: async () => ({ objects: [...kept.keys()].map((key) => ({ key, uploaded: new Date(0) })), truncated: false }) };
+  const { id } = (await ask(db, '', { kind: 'chain', title: 'Psalm 1', about: { ref: 'PSA 1', parts: ['1', '2'] } })).data;
+  const mine = (await ask(db, `/${id}/line`, { data: { name: 'Ann', part: '1' } })).data;
+  const send = () => sheetsApi(new Request('https://x/', { method: 'POST', headers: { 'x-b4l': '1', 'content-type': 'audio/webm' }, body: new Uint8Array([0x1a, 0x45, 0xdf, 0xa3, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0]) }), `/${id}/sound/${mine.ticket}`, { DB: db, FILES } as never);
+  expect((await send()).status).toBe(200);
+  expect((await send()).status).toBe(404);
+  const { sound, ticket } = (await ask(db, `/${id}`, {})).data.lines[0];
+  expect(ticket).toBeUndefined();
+  expect((await sheetsApi(new Request('https://x/'), `/${id}/sound/${sound}`, { DB: db, FILES } as never)).headers.get('content-type')).toBe('audio/webm');
+  await tidySheets(db as never, Date.now(), FILES as never);
+  expect(kept.size).toBe(1);
+  await tidySheets(db as never, Date.now() + 200 * 86_400_000, FILES as never);
+  expect(kept.size).toBe(0);
+});
+
+it('asks once who is not home, after the time they gave', async () => {
+  const db = fakeD1();
+  const due = Date.now() + 3_600_000;
+  const { id } = (await ask(db, '', { kind: 'home', title: 'Sunday ride', about: { due: String(due) }, ends: due + 86_400_000 })).data;
+  const waits = async () => (await db.prepare('SELECT due FROM sheets WHERE id = ?').bind(id).first<{ due: number | null }>())!.due;
+  await homeTick(db as never, {}, due - 1);
+  expect(await waits()).toBe(due);
+  await homeTick(db as never, {}, due + 1);
+  expect(await waits()).toBeNull();
 });

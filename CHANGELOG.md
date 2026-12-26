@@ -1,5 +1,44 @@
 # Changelog
 
+## 2.17.0 (2026-12-26)
+- On the radio: a new room in Explore.
+- Missed it: every Rough Road that has been on, to hear again, and an address for your podcast app.
+- What was that: the passage that just played on Radio Branded, and one tap to save it.
+- Dedicate a psalm: send someone a psalm and the hour it plays, by their own clock.
+- The prayer line: leave a prayer by voice for the prayer hour, and pray along at night.
+- Road stories: tell what God brought you through, or record a welcome for the show. A person listens to each one first.
+
+## 2.16.0 (2026-12-26)
+- Give back: a new room in Explore.
+- The open books: every gift and what it bought, with the receipts.
+- Send a Bible: how to get one to someone who has none, inside or out.
+- Lend your voice: read a chapter for people who listen.
+- Letters inside: write to someone in prison, with the rules most prisons share, and print it.
+- Seen on the road: photos from readers.
+- The next language: say which one should come after Spanish.
+
+## 2.15.0 (2026-12-26)
+- Road groups: a new room in Explore.
+- Ride days: one link with the place, the time, who is coming and a verse at each stop.
+- Made it home: one tap tells your people. Whoever has not tapped by the hour is asked, and the rest are told to call.
+- Need a hand: broken down, one link tells your own people what is wrong and where.
+- Groups and churches near you: a map anyone can search. A person looks at each one before it shows, and a group's meeting place shows only after its leader says yes.
+- The chain: a group says a chapter, one verse each, and it becomes one recording.
+- Adopt a place: what one shelter or recovery house needs, and who brings it.
+- Sister churches: two small churches pray for each other and trade sermons.
+- The memorial wall, for riders and friends who have died.
+- Marks for serving: for meals, rides and visits, never for miles, and only for you.
+
+## 2.14.0 (2026-12-26)
+- Two languages: a new room in Explore.
+- The Bible in Spanish, read aloud with each word lit as it is said.
+- Every room in Spanish: choose Español in Settings and the pages, not only the buttons, are in Spanish.
+- Siege talks and listens in Spanish, and so does the one-button Bible.
+- The family bridge: write in your language, your family reads and hears it in theirs, and writes back.
+- Learn English with the Bible: thirty lessons with slow reading, five words a day and speaking practice.
+- Learn to read with John: twenty-six lessons for grown people, all out loud.
+- The Spanish Bible had verses out of step in 18 chapters. They are right now.
+
 ## 2.13.0 (2026-12-26)
 - The church kit: a new room in Explore for anyone who leads a church or a small group.
 - The week's study: Sunday's sermon becomes a short summary, five questions and a prayer. Sermon pages you recorded can have one too.

@@ -2,7 +2,7 @@
   // You know a passage when you can say it to someone else. A minute aloud,
   // and Siege shows what you caught and what you missed.
   import { toWav, wav } from '../../lib/siege/voice/sound';
-  import { host, named, refAt, t, typed, type Place } from '../host';
+  import { host, named, refAt, t, tongue, typed, type Place } from '../host';
   import { siegeProblem } from '../siege';
   import Recorder from '../parts/Recorder.svelte';
   import Ref from '../parts/Ref.svelte';
@@ -66,7 +66,7 @@
 </script>
 
 {#if got}
-  <p class="eyebrow" lang="en">{name}</p>
+  <p class="eyebrow" lang={tongue()}>{name}</p>
   <div class="score"><strong>{caught.length}<small>/{got.points.length}</small></strong><p class="lead">{got.word}</p></div>
   {#if caught.length}<h2>{t('What you caught')}</h2><ul>{#each caught as p}<li class="yes">{p.says}</li>{/each}</ul>{/if}
   {#if missed.length}<h2>{t('What you missed')}</h2><div class="cards">{#each missed as p}<div class="card"><p>{p.says}</p>{#if p.ref}<Ref at={place(p.ref)} />{/if}</div>{/each}</div>{#if kept}<p class="note">{t('Siege asks you about these again tomorrow, under Things to remember.')}</p>{/if}{/if}
@@ -74,13 +74,13 @@
   <button class="btn wide top" onclick={() => { got = null; read = false; words = ''; }}>{t('Try it again')}</button>
   <button class="btn soft wide top" onclick={() => { got = null; at = null; words = ''; }}>{t('Another passage')}</button>
 {:else if at && !read}
-  <h2 lang="en">{name}</h2>
+  <h2 lang={tongue()}>{name}</h2>
   <p class="lead">{t('Read it once or twice. Then close it, and explain it aloud as if to a friend.')}</p>
-  {#await all then vs}<div class="text" lang="en">{#each vs ?? [] as v}<p><sup>{v.n}</sup> {v.text}</p>{/each}</div>{/await}
+  {#await all then vs}<div class="text" lang={tongue()}>{#each vs ?? [] as v}<p><sup>{v.n}</sup> {v.text}</p>{/each}</div>{/await}
   <button class="btn wide low" onclick={() => { read = true; scrollTo(0, 0); }}>{t('Close it, I am ready')}</button>
   <button class="btn soft wide top" onclick={() => (at = null)}>{t('Another passage')}</button>
 {:else if at}
-  <div class="hero"><img src={host.art(61, true)} alt="" /><span class="eyebrow">{t('About a minute')}</span><h2 lang="en">{name}</h2><p>{t('Tell it in your own words: what happens, what it says about God, why it matters.')}</p></div>
+  <div class="hero"><img src={host.art(61, true)} alt="" /><span class="eyebrow">{t('About a minute')}</span><h2 lang={tongue()}>{name}</h2><p>{t('Tell it in your own words: what happens, what it says about God, why it matters.')}</p></div>
   {#if busy}<p class="lead" role="status">{busy === 'hear' ? t('Writing down what you said…') : t('Reading the passage beside it…')}</p>
   {:else}
     <Recorder done={(file) => void hear(file)} />
@@ -92,7 +92,7 @@
   <p class="note">{t('Your recording is written down and dropped. It counts as one question to Siege.')}</p>
 {:else}
   <div class="hero"><img src={host.art(61, true)} alt="" /><h2>{t('You know it when you can teach it')}</h2><p>{t('Explain a passage aloud for a minute. Siege shows what you caught, what you missed, and anything you added.')}</p></div>
-  <div class="cards two">{#each START as [ref, to]}<button class="card" onclick={() => choose(typed(`${named(ref)}-${to}`))}><strong lang="en">{named(ref)}–{to}</strong></button>{/each}</div>
+  <div class="cards two">{#each START as [ref, to]}<button class="card" onclick={() => choose(typed(`${named(ref)}-${to}`))}><strong lang={tongue()}>{named(ref)}–{to}</strong></button>{/each}</div>
   <form class="line" onsubmit={(e) => { e.preventDefault(); choose(typed(said)); }}><input type="text" bind:value={said} placeholder={t('Psalm 23, or Romans 8:31-39')} aria-label={t('A passage')} style="flex:1;width:auto" /><button class="btn">{t('This one')}</button></form>
   {#if problem}<p class="warn" role="alert">{problem}</p>{/if}
 {/if}

@@ -2,7 +2,7 @@
   // What to pray as you pass each place. Pins are marked by standing there; on
   // the next walk the page speaks up when you come near one.
   import { onDestroy } from 'svelte';
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import places from '../content/walk.json';
   import Ref from '../parts/Ref.svelte';
@@ -32,14 +32,14 @@
 </script>
 
 {#if p}
-  <article class="card big" lang="en"><span class="eyebrow">{p[1]}</span><h3>{p[3]}</h3><p>{p[4]}</p><Ref at={p[2]} /></article>
+  <article class="card big" lang={tongue()}><span class="eyebrow">{p[1]}</span><h3>{p[3]}</h3><p>{p[4]}</p><Ref at={p[2]} /></article>
   <div class="line even"><button class="btn" onclick={() => (now = null)}>{t('Amen. Walk on.')}</button><button class="btn soft" onclick={() => pin(p[0])}>{t('Remember this spot')}</button></div>
 {:else}
   <div class="hero"><img src={host.art(59, true)} alt="" /><h2>{t('Pray for the street you live on')}</h2><p>{t('Tap what you are passing. It tells you what to pray.')}</p></div>
 {/if}
 {#if lost}<p class="warn">{t('Your place could not be read. Tapping the places below works without it.')}</p>{/if}
 <h2>{t('I am passing')}</h2>
-<div class="cards two" lang="en">{#each places as x}<button class="card" class:on={prayed.includes(x[0])} onclick={() => show(x[0])}><strong>{prayed.includes(x[0]) ? '✓ ' : ''}{x[1]}</strong></button>{/each}</div>
+<div class="cards two" lang={tongue()}>{#each places as x}<button class="card" class:on={prayed.includes(x[0])} onclick={() => show(x[0])}><strong>{prayed.includes(x[0]) ? '✓ ' : ''}{x[1]}</strong></button>{/each}</div>
 <h2>{t('Let it speak as you pass')}</h2>
 <p class="note">{s.pins.length ? t('{n} spots remembered. Start a walk and it speaks when you come near one.', { n: s.pins.length }) : t('When you stand at a place, tap it and then “Remember this spot”. On your next walk it speaks up by itself.')}</p>
 <label class="tick"><input type="checkbox" bind:checked={aloud} />{t('Read the prayer aloud')}</label>

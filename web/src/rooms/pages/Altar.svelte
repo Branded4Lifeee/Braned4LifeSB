@@ -1,6 +1,6 @@
 <script lang="ts">
   // Ten minutes, five parts, one after another, with something for each age.
-  import { host, isoDay, daysTo, t } from '../host';
+  import { daysTo, host, isoDay, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import altar from '../content/altar.json';
   import lessons from '../content/lessons.json';
@@ -21,7 +21,7 @@
 </script>
 
 {#if step < 0}
-  <div class="hero" lang="en"><img src={host.storyArt(l.id)} alt="" /><span class="eyebrow">{t('Tonight, ten minutes')}</span><h2>{title[l.id] ?? ''}</h2><p>{l.one}</p></div>
+  <div class="hero" lang={tongue()}><img src={host.storyArt(l.id)} alt="" /><span class="eyebrow">{t('Tonight, ten minutes')}</span><h2>{title[l.id] ?? ''}</h2><p>{l.one}</p></div>
   <button class="btn wide" onclick={() => { step = 0; scrollTo(0, 0); }}>{s.nights.includes(isoDay()) ? t('Do it again') : t('Gather everyone')}</button>
   <div class="line even"><button class="btn soft" onclick={() => move--}>{t('Another story')}</button><button class="btn soft" onclick={() => (setup = !setup)}>{t('Who is here?')}</button></div>
   {#if setup}
@@ -31,7 +31,7 @@
 {:else}
   <div class="steps">{#each PARTS as p, i}<i class:on={i <= step} title={p}></i>{/each}</div>
   {#key step}
-    <article class="part" lang="en">
+    <article class="part" lang={tongue()}>
       <span class="eyebrow">{PARTS[step]} · {t('{n} min', { n: MIN[step] })}</span>
       {#if step === 0}<h2>{pick(altar.open)}</h2>
       {:else if step === 1}<img class="thumb" src={host.storyArt(l.id)} alt="" /><h2>{title[l.id] ?? ''}</h2><Ref at={l.ref} big /><button class="btn soft wide" onclick={() => host.visit(`stories/s${Number(l.id)}`)}>{t('Read the whole story')}</button>

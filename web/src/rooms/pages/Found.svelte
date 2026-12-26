@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import found from '../content/found.json';
   import Ref from '../parts/Ref.svelte';
   const NAMES: Record<string, string> = { sure: t('Certain'), likely: t('Likely'), debated: t('Debated') };
@@ -11,7 +11,7 @@
 
 <div class="hero"><img src={host.art(45)} alt="" /><h2>{t('Stones that remember')}</h2><p>{t('Marked by how sure scholars are, including the ones that may be wrong.')}</p></div>
 <div class="seg"><button aria-pressed={kind === 'all'} onclick={() => (kind = 'all')}>{t('Everything')}</button>{#each Object.keys(NAMES) as k}<button aria-pressed={kind === k} onclick={() => (kind = k)}>{NAMES[k]} ({found.filter((f) => f.sure === k).length})</button>{/each}</div>
-<div class="cards" lang="en">
+<div class="cards" lang={tongue()}>
   {#each list as f (f.t)}
     <article class="card" style="--c:{COLOR[f.sure]}">
       <span class="mark">{NAMES[f.sure]}</span>

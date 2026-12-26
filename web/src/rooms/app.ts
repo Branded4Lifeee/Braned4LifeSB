@@ -50,8 +50,10 @@ const packed = (file: Blob) => new Promise<{ type: string; data: string }>((give
 });
 const unpacked = (got: { type: string; data: string } | null) => (got ? new Blob([Uint8Array.from(atob(got.data), (x) => x.charCodeAt(0))], { type: got.type }) : null);
 
+let begun = false;
 window.b4lRooms = (from) => {
-  if (document.querySelector('.rm')) return;
+  if (begun) return;
+  begun = true;
   const root = document.documentElement;
   root.lang = from.lang;
   setWords(from.lang);
@@ -66,7 +68,7 @@ window.b4lRooms = (from) => {
     link: from.link ?? null,
     country: from.country,
     books: from.books,
-    verses: (book, chapter) => ask('verses', { book, chapter }),
+    verses: (book, chapter, lang) => ask('verses', { book, chapter, lang: lang ?? 'en' }),
     open: (place) => tell('open', place),
     visit: (view) => tell('visit', view),
     state: from.state,
@@ -127,8 +129,7 @@ window.b4lRooms = (from) => {
     tagStop: () => tell('tagStop'),
     site: 'https://branded4life.net/StudyBible/',
   };
-  setHost(host);
-  mount(Rooms, { target: document.body, props: { page: from.page, back: () => tell('close') } });
+  void setHost(host, from.lang).then(() => mount(Rooms, { target: document.body, props: { page: from.page, back: () => tell('close') } }));
 };
 /** Closes whatever covers the room; false when nothing does. */
 window.b4lInside = () => {

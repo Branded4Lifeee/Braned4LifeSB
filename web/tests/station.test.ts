@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { DAY, FRAME, RATE, dayOf, dayStart, onAir, stationTime, type Recording, type Station } from '../worker/station/clock';
+import { aired, nextOf, DAY, FRAME, RATE, dayOf, dayStart, onAir, stationTime, type Recording, type Station } from '../worker/station/clock';
 
 let at = 0;
 const rec = (title: string, secs: number): Recording => {
@@ -63,5 +63,31 @@ describe('the station clock', () => {
     expect(first.recording[0]).toBe('dawn opens');
     const late = onAir(station, FRIDAY + DAY - 5, 60);
     expect(late.at(-1)!.start).toBeGreaterThanOrEqual(FRIDAY + DAY);
+  });
+});
+
+describe('what listeners send, and shows heard later', () => {
+  const r = (title: string, secs: number, ref = ''): Recording => [title, ref, 'people.mp3', 0, secs * RATE];
+  it('plays a block at its hour, the next ones the next night', () => {
+    const with2 = { ...station, blocks: [{ id: 'prayers', name: 'The prayer hour', under: '', hour: 22, opens: r('open', 10), items: [r('a', 30), r('b', 30), r('c', 30)], closes: r('close', 10), most: 2 }] };
+    const on = (d: number) => dayOf(with2, FRIDAY + d * DAY).filter((p) => p.what === 'block');
+    expect(on(0).map((p) => p.recording[0])).toEqual(['open', expect.any(String), expect.any(String), 'close']);
+    expect(on(0)[0].start).toBeGreaterThanOrEqual(FRIDAY + 17 * 3600);
+    expect(new Set([...on(0), ...on(1)].map((p) => p.recording[0])).size).toBe(5);
+    const day = dayOf(with2, FRIDAY);
+    expect(day.at(-1)!.start + day.at(-1)!.secs).toBeCloseTo(FRIDAY + DAY, 3);
+  });
+  it('lists a weekly show only once it has been on', () => {
+    const show = (n: string): Recording => [n, 'GEN 1:1', `weekly-00${n}-the-cave-202612260000.mp3`, 0, 1710 * RATE];
+    const with3 = { ...station, weekly: { ...station.weekly, since: FRIDAY + 2 * DAY, on: [{ day: 0, hour: 16 }], episodes: [show('1'), show('2')] } };
+    expect(aired(with3, FRIDAY + 2 * DAY + 11 * 3600)).toEqual([]);
+    expect(aired(with3, FRIDAY + 2 * DAY + 12 * 3600).map((e) => e.slug)).toEqual(['001-the-cave']);
+    expect(aired(with3, FRIDAY + 10 * DAY).map((e) => e.slug)).toEqual(['002-the-cave', '001-the-cave']);
+  });
+  it('says when a chapter comes next', () => {
+    const ref = station.shows[0].read[0][1].split(':')[0];
+    const [first] = nextOf(station, ref, FRIDAY);
+    expect(first.recording[1].startsWith(ref)).toBe(true);
+    expect(first.start).toBeGreaterThan(FRIDAY);
   });
 });

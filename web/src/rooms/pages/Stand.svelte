@@ -1,6 +1,6 @@
 <script lang="ts">
   // Choose a place, then scroll through everything that happened there.
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import data from '../content/events.json';
   import { around, project, year } from '../map';
   import Map from '../parts/Map.svelte';
@@ -54,7 +54,7 @@
   <button class="btn soft wide up" onclick={() => { place = null; person = null; }}>{t('Choose another place')}</button>
   <h2 class="name">{place ?? person}</h2>
   <p class="note">{list.length === 1 ? t('One thing happened here') : place ? t('{n} things happened here, oldest first', { n: list.length }) : t('{n} moments, oldest first', { n: list.length })}{#if place && PLACES[place][2]}. {t('The exact spot is not certain.')}{/if}</p>
-  <ol lang="en">
+  <ol lang={tongue()}>
     {#each list as e (e.ref + e.t)}
       <li>
         <span class="when">{e.y == null ? t('Long ago') : year(e.y)}</span>

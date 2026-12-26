@@ -14,3 +14,15 @@ Owner 2026-12-25: "make like an [outlaw] christian radio station"; "Do online bu
 - Owner 2026-12-25: not "outlaw" or "outlaws" anywhere: "idk if we should call it outlaws if we arnt a 1% group". It is the name of a real club. The station says "rough road gospel".
 - The shows read the whole Bible between them, once by each of three readers, and take it up every day where they stopped. Making the readings again (workflow "Station" with `readings` ticked, only after shows.txt changes) takes an hour and a half; without it only the station's own words and the weekly shows are made. Files over 1.5 GB are split, and have the time they were made in their names, so that a listener with the last list is not disturbed. The workflow deletes files that neither the new list nor the last one names, and the site asks for the list every ten minutes, so leave ten minutes between two runs.
 - The short address, said on the air, is branded4life.net/radio.
+
+## On the radio (stage 11 of the 100 ideas, 2026-12-26)
+
+The wing `onair`: missed, whatwas, dedicate, prayerline, roadstories.
+
+- `api/station` also answers `/shows`, `/show/<name>.mp3` (seeks), `/podcast.xml` (picture: web/public/podcast.jpg), `/next?ref=PSA 23` (the next times in two weeks) and `?back=3` (what was on).
+- `blocks` in station.json are hours put over the week's plan: the prayer hour at 10 PM, Road stories on Saturdays and Sundays at 5 PM, and the Spanish hours at 6 AM and 8 PM. `people.py` makes them, run by the workflow "On the air" at 9:10 PM station time every evening. A block without recordings is not there, and the week's plan plays. "Station" keeps them. The two workflows never run together.
+- What people record goes to `api/give/sent/prayer|story|hello` and waits for the owner on admin.html, tab Giving. Listen to all of it first: no full names of others, no open court cases, nobody in danger. Someone in danger is called back or prayed for in person, not played.
+- "Praying along" is a count for one night, without who.
+- The Spanish hours start by themselves when the release `audio-es_alex` has chapters. Rough Road in Spanish waits for the owner's choice of voice.
+- The lines `prayers`, `prayed` and `stories` in spots.json have to be recorded with "Cast" (`station`); without them a block starts with the first recording.
+- Waiting for the owner: music on the station (16.10); a phone number to call in (23.10), which costs money each minute; sending the page for FM stations to anyone (16.9).

@@ -4,6 +4,7 @@
   import type { Book } from '../data';
   import type { Place } from '../settings.svelte';
   import { t } from '../i18n/index.svelte';
+  import { at } from '../base';
   import { current, hourThere, play, radio, stop, watch } from './station.svelte';
 
   let { books, go }: { books: Book[]; go: (p: Place) => void } = $props();
@@ -75,6 +76,10 @@
   </div>
 </section>
 
+<nav class="more" aria-label={t('More from the station')}>
+  <a href={at('onair/whatwas')}>{t('What was that?')}</a><a href={at('onair/missed')}>{t('Missed it')}</a><a href={at('onair/prayerline')}>{t('The prayer line')}</a><a href={at('onair/dedicate')}>{t('Dedicate a psalm')}</a><a href={at('onair/roadstories')}>{t('Road stories')}</a>
+</nav>
+
 {#if radio.told}
   {#if next.length}
     <h2>{t('Coming up')}</h2>
@@ -120,6 +125,9 @@
   .dial b { position: absolute; top: 14px; padding-left: 6px; font: 500 0.82rem var(--ui-font); color: #d8bf98; white-space: nowrap; }
   .dial em { position: absolute; top: 0; bottom: -6px; width: 3px; margin-left: -1px; background: #e2571f; transition: left 1s linear; }
   .time { margin: 14px 0 0; color: #d8bf98; font-variant-numeric: tabular-nums; }
+  .more { display: flex; flex-wrap: wrap; gap: 8px; margin: var(--space-4) 0 0; }
+  .more a { display: inline-flex; align-items: center; min-height: 48px; padding: 0 16px; border: 1px solid var(--line); border-radius: 8px; background: var(--raised); color: var(--text); font-weight: 600; text-decoration: none; transition: transform var(--dur-1) var(--ease-out); }
+  .more a:active { transform: scale(0.98); }
   ol, ul { list-style: none; margin: 0; padding: 0; }
   li { display: grid; grid-template-columns: 84px 1fr; gap: var(--space-3); padding: 12px 0; border-bottom: 1px solid color-mix(in srgb, var(--line) 55%, transparent); }
   time { color: var(--muted); font-variant-numeric: tabular-nums; }

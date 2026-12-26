@@ -1,6 +1,6 @@
 <script lang="ts">
   // Posters and folded tracts to print at home and leave where people are.
-  import { host, named, t, wordsOf } from '../host';
+  import { host, named, t, tongue, wordsOf } from '../host';
   import give from '../content/giveout.json';
   import Look from '../parts/Look.svelte';
   import Made from '../parts/Made.svelte';
@@ -30,7 +30,7 @@
 <p class="lead">{t('Print one and tape it up at work, at the laundry or by a coffee pot. They are free, and you may copy them as often as you like.')}</p>
 <div class="two">{#each [['poster', t('Posters')], ['tract', t('Folded tracts')]] as [k, x] (k)}<button class="btn" class:soft={kind !== k} aria-pressed={kind === k} onclick={() => { kind = k as 'poster'; at = 0; }}>{x}</button>{/each}</div>
 <Look {draw} label={list[at].big} />
-<div class="reel" role="group" aria-label={kind === 'poster' ? t('Posters') : t('Folded tracts')}>{#each list as p, i (p.k)}<button aria-pressed={at === i} onclick={() => (at = i)}><img src={host.art(p.art)} alt="" loading="lazy" /><span lang="en">{p.big}</span></button>{/each}</div>
+<div class="reel" role="group" aria-label={kind === 'poster' ? t('Posters') : t('Folded tracts')}>{#each list as p, i (p.k)}<button aria-pressed={at === i} onclick={() => (at = i)}><img src={host.art(p.art)} alt="" loading="lazy" /><span lang={tongue()}>{p.big}</span></button>{/each}</div>
 {#if kind === 'poster'}<div class="inks" role="group" aria-label={t('Color of the large words')}>{#each INKS as c, i (c)}<button style="--i:{c}" aria-pressed={ink === c} aria-label={NAMES[i]()} onclick={() => (ink = c)}></button>{/each}</div>{/if}
 <label>{t('Your church or group, if you want it on there')}<input type="text" bind:value={who} maxlength="60" /></label>
 {#if kind === 'poster'}

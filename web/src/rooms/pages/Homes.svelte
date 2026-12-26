@@ -1,7 +1,7 @@
 <script lang="ts">
   // The same story on the same night at both homes. Nothing is sent: both
   // phones count from the same day.
-  import { host, isoDay, t, type Story } from '../host';
+  import { host, isoDay, t, tongue, type Story } from '../host';
   import { codeOf, dad, fromCode, storyOn } from '../dads';
   const s = dad();
   let stories = $state<Story[]>([]);
@@ -31,9 +31,9 @@
 </script>
 
 {#if s.homes && S}
-  <div class="hero"><img src={host.storyArt(S.id)} alt="" /><h2 lang="en">{S.title}</h2><p>{t('Tonight, at both homes')}</p></div>
-  <div class="tale" lang="en">{#each S.frames as f}<p>{f}</p>{/each}</div>
-  {#if N}<p class="note">{t('Tomorrow:')} <span lang="en">{N.title}</span></p>{/if}
+  <div class="hero"><img src={host.storyArt(S.id)} alt="" /><h2 lang={tongue()}>{S.title}</h2><p>{t('Tonight, at both homes')}</p></div>
+  <div class="tale" lang={tongue()}>{#each S.frames as f}<p>{f}</p>{/each}</div>
+  {#if N}<p class="note">{t('Tomorrow:')} <span lang={tongue()}>{N.title}</span></p>{/if}
   {#if !host.kids}
     <h2>{t('A line to the other home')}</h2>
     <label>{t('Something they said or asked. Only good news goes here.')}<input type="text" bind:value={note} maxlength="200" placeholder={t('She asked where the dove slept.')} /></label>
@@ -53,7 +53,7 @@
   <form onsubmit={join}><input type="text" bind:value={code} maxlength="20" aria-label={t('The code')} placeholder="S07-261226" autocapitalize="characters" autocomplete="off" /><button class="btn" disabled={!code.trim()}>{t('Use it')}</button></form>
   {#if bad}<p class="warn" role="alert">{t('That code is not right. It looks like S07-261226.')}</p>{/if}
   <h2>{t('Or start here')}</h2>
-  <label>{t('The first story')}<select bind:value={first} lang="en">{#each stories as x, i (x.id)}<option value={i}>{i + 1}. {x.title}</option>{/each}</select></label>
+  <label>{t('The first story')}<select bind:value={first} lang={tongue()}>{#each stories as x, i (x.id)}<option value={i}>{i + 1}. {x.title}</option>{/each}</select></label>
   <button class="btn wide" disabled={!stories.length} onclick={() => { s.homes = { first, day: isoDay() }; scrollTo(0, 0); }}>{t('Read this one tonight')}</button>
   <p class="note">{t('The two phones never talk to each other. Neither home can see what the other one does.')}</p>
 {/if}

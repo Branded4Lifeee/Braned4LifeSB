@@ -1,6 +1,6 @@
 <script lang="ts">
   // The first four meetings of a Bible group, written out, and a leader's page.
-  import { host, named, placeOf, t } from '../host';
+  import { host, named, placeOf, t, tongue } from '../host';
   import give from '../content/giveout.json';
   import Paper from '../parts/Paper.svelte';
   import { GREY, type Block } from '../print/plain';
@@ -20,7 +20,7 @@
 
 <div class="hero"><img src={host.art(61, true)} alt="" /><h2>{t('Two people are enough to begin')}</h2><p>{t('Four meetings are written out for you. Read what is here, ask the questions, and keep to the hour.')}</p></div>
 <div class="tabs" role="group" aria-label={t('Meetings')}>{#each give.meetings as _, i (i)}<button class="btn" class:soft={at !== i} aria-pressed={at === i} onclick={() => (at = i)} aria-label={t('Meeting {n}', { n: i + 1 })}>{i + 1}</button>{/each}</div>
-<article lang="en">
+<article lang={tongue()}>
   <h2>{m.t}</h2>
   <div class="card"><h3>{t('To open')}</h3><p>{m.open}</p></div>
   <div class="card"><h3>{t('Read it out loud')}</h3><p>{m.x}</p><details><summary>{span(m.ref)}</summary><p class="bible">{#await words(m.ref) then v}{#each v as x (x.n)}<sup>{x.n}</sup>{x.text} {/each}{/await}</p></details></div>
@@ -30,7 +30,7 @@
 </article>
 <Paper name="Start a Bible group" label={t('Print all four meetings')} blocks={sheets} />
 <h2>{t('For the leader')}</h2>
-{#each give.leader as l (l.t)}<details class="card lead-page" lang="en"><summary>{l.t}</summary><p>{l.x}</p></details>{/each}
+{#each give.leader as l (l.t)}<details class="card lead-page" lang={tongue()}><summary>{l.t}</summary><p>{l.x}</p></details>{/each}
 <div class="line even"><button class="btn" onclick={() => host.visit('groups')}>{t('Make a group in the app')}</button><button class="btn soft" onclick={() => host.visit('giveout/flyer')}>{t('Make a flyer')}</button></div>
 
 <style>

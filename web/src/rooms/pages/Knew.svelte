@@ -1,6 +1,6 @@
 <script lang="ts">
   // One person in the middle, everyone they dealt with around them. Tap to move.
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import data from '../content/web.json';
   const web = data.web as unknown as [string, string, string][];
   const near = new Map<string, { who: string; say: string }[]>();
@@ -29,19 +29,19 @@
 
 <input type="search" bind:value={typed} placeholder={t('Find a person')} aria-label={t('Find a person')} />
 {#if found.length}<div class="chips">{#each found as n}<button onclick={() => go(n)}>{n}</button>{/each}</div>{/if}
-<div class="web" class:calm={host.calm} lang="en">
+<div class="web" class:calm={host.calm} lang={tongue()}>
   <svg viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">{#each ring as x (me + x.who)}<line x1="50" y1="50" x2={x.x} y2={x.y} />{/each}</svg>
   {#each ring as x, i (me + x.who)}<button style="left:{x.x}%;top:{x.y}%;--n:{i}" onclick={() => go(x.who)}>{x.who}</button>{/each}
   {#key me}<strong>{me}</strong>{/key}
 </div>
 <h2>{t('What ties them')}</h2>
-<div class="cards" lang="en">{#each all as x}<button class="card" onclick={() => { go(x.who); scrollTo(0, 0); }}><p>{x.say}</p></button>{/each}</div>
+<div class="cards" lang={tongue()}>{#each all as x}<button class="card" onclick={() => { go(x.who); scrollTo(0, 0); }}><p>{x.say}</p></button>{/each}</div>
 <h2>{t('How far apart are they?')}</h2>
 <div class="line even"><select bind:value={from} onchange={() => (asked = true)} aria-label={t('First person')}>{#each names as n}<option>{n}</option>{/each}</select><select bind:value={to} onchange={() => (asked = true)} aria-label={t('Second person')}>{#each names as n}<option>{n}</option>{/each}</select></div>
 {#if !asked}<button class="btn wide" onclick={() => (asked = true)}>{t('Find the way')}</button>
 {:else if path}
   <p class="lead">{path.length === 2 ? t('They knew each other.') : path.length < 2 ? '' : t('{n} steps apart', { n: path.length - 1 })}</p>
-  <ol lang="en">{#each path.slice(1) as n, i}<li>{near.get(path[i])!.find((x) => x.who === n)!.say}</li>{/each}</ol>
+  <ol lang={tongue()}>{#each path.slice(1) as n, i}<li>{near.get(path[i])!.find((x) => x.who === n)!.say}</li>{/each}</ol>
 {:else}<p class="lead">{t('No road between them in this web.')}</p>{/if}
 
 <style>

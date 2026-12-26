@@ -49,7 +49,7 @@
 <body>
 <main>
   <h1>Admin</h1>
-  <nav id="tabs" hidden><button data-tab="reports">Reports</button><button data-tab="radio">Radio</button><button data-tab="siege">Siege</button><button data-tab="studies">Studies</button><button data-tab="check">Checks</button></nav>
+  <nav id="tabs" hidden><button data-tab="reports">Reports</button><button data-tab="radio">Radio</button><button data-tab="siege">Siege</button><button data-tab="studies">Studies</button><button data-tab="check">Checks</button><button data-tab="give">Giving</button></nav>
   <p class="quiet" data-for="siege" hidden>Everyone can ask Siege. Unlocked accounts get Siege's deepest answers, Go deeper and sermon plans, within the daily limits. Full accounts have no daily limit. Only you can make an account Full: nobody gets it by signing up or giving.</p>
   <div id="app"><p class="quiet">Loading…</p></div>
 </main>
@@ -224,6 +224,94 @@
     }
   }
 
+  async function showWaiting(listEl) {
+    listEl.innerHTML = '<p class="quiet">Loading…</p>';
+    try {
+      const r = await fetch('/StudyBible/api/sheets/waiting', { credentials: 'same-origin' });
+      const { waiting } = await r.json();
+      if (!r.ok) throw new Error('Something went wrong.');
+      listEl.innerHTML = waiting.length ? '' : '<p class="quiet">Nothing is waiting.</p>';
+      const send = (id, yes) => fetch('/StudyBible/api/sheets/' + id + '/show', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json', 'x-b4l': '1' }, body: JSON.stringify({ yes }) }).then((x) => { if (!x.ok) throw new Error('Something went wrong.'); });
+      for (const w of waiting) {
+        const li = document.createElement('li');
+        const a = w.about;
+        li.innerHTML = `
+          <div class="top"><span class="name">${esc(w.title)}</span><span class="badge">${a.what === 'church' ? 'church' : 'group'}</span></div>
+          <p class="words">${esc(a.words || '')}</p>
+          <div class="quiet">${esc([a.area, a.when, a.place].filter(Boolean).join(' · '))}</div>
+          <div class="quiet">Where they meet (only for people they say yes to): ${esc(a.meet || 'not said')}</div>
+          <div class="row"><button>Put it on the map</button><button>No</button></div>
+          <p class="error" hidden></p>`;
+        const [yes, no] = li.querySelectorAll('.row button');
+        act(li, yes, () => send(w.id, true));
+        act(li, no, () => send(w.id, false));
+        listEl.append(li);
+      }
+    } catch (e) {
+      listEl.innerHTML = `<p class="error">${esc(e.message)}</p>`;
+    }
+  }
+
+  async function giving(path, body) {
+    const file = body instanceof Blob;
+    const r = await fetch('/StudyBible/api/give' + path, { method: body ? 'POST' : 'GET', credentials: 'same-origin', headers: body ? { 'content-type': file ? body.type : 'application/json', 'x-b4l': '1' } : {}, body: body ? (file ? body : JSON.stringify(body)) : undefined });
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) throw new Error(data.error || 'Something went wrong.');
+    return data;
+  }
+  async function showGive(el) {
+    const listEl = document.getElementById('sentin');
+    try {
+      const { waiting } = await giving('/waiting');
+      listEl.innerHTML = waiting.length ? '' : '<p class="quiet">Nothing is waiting.</p>';
+      for (const w of waiting) {
+        const li = document.createElement('li');
+        const src = `/StudyBible/api/give/sent/${esc(w.id)}/file`;
+        li.innerHTML = `
+          <div class="top"><span class="name">${esc(w.data.name || 'No name')}</span><span class="badge">${({ photo: 'photo', prayer: 'prayer for the radio', story: 'story for the radio', hello: 'welcome for the radio' })[w.kind] || esc(w.data.ref)}</span></div>
+          <p class="words">${esc(w.data.words || '')}</p>
+          ${w.kind === 'photo' ? `<img loading="lazy" alt="Photo" src="${src}">` : `<audio controls preload="none" src="${src}" style="width:100%"></audio>`}
+          <div class="row"><button>Show it</button><button>No, erase it</button></div><p class="error" hidden></p>`;
+        const [yes, no] = li.querySelectorAll('.row button');
+        act(li, yes, () => giving(`/sent/${w.id}/show`, {}));
+        act(li, no, () => giving(`/sent/${w.id}/drop`, {}));
+        listEl.append(li);
+      }
+      const { entries, sum, gifts } = await giving('');
+      const money = (n) => '$' + (n / 100).toFixed(2);
+      el.innerHTML = `
+        <h2>The open books</h2>
+        <p class="quiet">Everything here is public. Never write a giver’s name or where a Bible went. In: ${money(sum.came)} · out: ${money(sum.went)} · Bibles: ${sum.bibles}</p>
+        <form id="entry"><input name="day" type="date" required><select name="way"><option value="in">Came in</option><option value="out">Went out</option></select><input name="money" type="number" step="0.01" min="0" placeholder="Dollars" required><input name="what" placeholder="What for" maxlength="160" required><input name="bibles" type="number" min="0" placeholder="Bibles sent with it (0 if none)"><label class="quiet">Receipt <input name="receipt" type="file" accept="image/*"></label><button class="primary">Write it down</button><p class="error" hidden></p></form>
+        <ul id="entries"></ul>
+        <h2>Asking for gifts</h2>
+        <p class="quiet">Off until you know who may hold the money. Ask an accountant first, and do not call a gift tax deductible before you are told it is.</p>
+        <form id="gifts"><label><input name="open" type="checkbox" ${gifts ? 'checked' : ''}> Ask for gifts</label><input name="holder" placeholder="Who holds the money" value="${esc(gifts?.holder ?? '')}"><input name="url" type="url" placeholder="Where a gift is made (https://…)" value="${esc(gifts?.url ?? '')}"><input name="price" type="number" step="0.01" min="0" placeholder="Dollars for one Bible" value="${gifts?.price || ''}"><input name="perShirt" type="number" step="0.01" min="0" placeholder="Dollars from each shirt" value="${gifts?.perShirt || ''}"><button class="primary">Save</button><p class="error" hidden></p></form>`;
+      const list = el.querySelector('#entries');
+      for (const e of entries) {
+        const li = document.createElement('li');
+        li.innerHTML = `<div class="top"><span class="name">${e.way === 'in' ? '+' : '−'}${money(e.cents)}</span><span class="badge">${esc(e.day)}</span></div><p class="words">${esc(e.what)}${e.bibles ? ` · ${many(e.bibles, 'Bible')}` : ''}${e.receipt ? ' · receipt kept' : ''}</p><div class="row"><button>Take it out</button></div><p class="error" hidden></p>`;
+        act(li, li.querySelector('.row button'), () => giving(`/entry/${e.id}/drop`, {}));
+        list.append(li);
+      }
+      const sent = (form, run) => { form.onsubmit = async (e) => { e.preventDefault(); const err = form.querySelector('.error'); err.hidden = true; try { await run(form.elements); await showGive(el); } catch (x) { err.textContent = x.message; err.hidden = false; } }; };
+      sent(el.querySelector('#entry'), async (f) => {
+        const { id } = await giving('/entry', { day: f.day.value, way: f.way.value, cents: Math.round(Number(f.money.value) * 100), what: f.what.value, bibles: Number(f.bibles.value) || 0 });
+        const photo = f.receipt.files[0];
+        if (photo) {
+          const pic = await createImageBitmap(photo);
+          const k = Math.min(1, 1600 / Math.max(pic.width, pic.height));
+          const c = Object.assign(document.createElement('canvas'), { width: pic.width * k, height: pic.height * k });
+          c.getContext('2d').drawImage(pic, 0, 0, c.width, c.height);
+          await giving(`/entry/${id}/receipt`, await new Promise((r) => c.toBlob(r, 'image/jpeg', 0.85)));
+        }
+      });
+      sent(el.querySelector('#gifts'), (f) => giving('/set', { open: f.open.checked, holder: f.holder.value, url: f.url.value, price: Number(f.price.value), perShirt: Number(f.perShirt.value) }));
+    } catch (e) {
+      listEl.innerHTML = `<p class="error">${esc(e.message)}</p>`;
+    }
+  }
+
   async function showReported(listEl) {
     listEl.innerHTML = '<p class="quiet">Loading…</p>';
     try {
@@ -285,6 +373,9 @@
       <h2>Problems</h2>
       <p class="quiet">What people sent with “Something’s wrong”. Repeats are together, and what most people met is on top.</p>
       <ul id="problems"></ul>
+      <h2>Groups and churches for the map</h2>
+      <p class="quiet">People find these on the map only after you say yes.</p>
+      <ul id="waiting"></ul>
       <h2>Reported messages</h2>
       <ul id="reported"></ul>
       </section>
@@ -303,6 +394,12 @@
       <p class="quiet">Studies people listed in the public gallery, newest first. Three reports hide one on their own; take down anything that should not be there.</p>
       <ul id="studies"></ul>
       </section>
+      <section data-for="give">
+      <h2>Photos and readings</h2>
+      <p class="quiet">Nobody sees or hears these until you say yes. Say no to anything with a child in it, a plate number or an address.</p>
+      <ul id="sentin"></ul>
+      <div id="give"></div>
+      </section>
       <section data-for="check">
       <h2>Check this teaching</h2>
       <p class="quiet">Ten sample posts. Run them, read what Siege says, and open it to everyone when you are happy with it.</p>
@@ -318,9 +415,11 @@
       loaded.add(tab);
       if (tab === 'reports') {
         showProblems(document.getElementById('problems'));
+        showWaiting(document.getElementById('waiting'));
         showReported(document.getElementById('reported'));
       } else if (tab === 'radio') showRadio(document.getElementById('radio'));
       else if (tab === 'studies') showStudies(document.getElementById('studies'));
+      else if (tab === 'give') showGive(document.getElementById('give'));
       else if (tab === 'check') showCheck(document.getElementById('check'));
       else show(list, '');
     };

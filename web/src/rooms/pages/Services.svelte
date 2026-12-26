@@ -1,6 +1,6 @@
 <script lang="ts">
   // Whole orders of service for a wedding, a funeral and a baptism.
-  import { host, named, placeOf, t } from '../host';
+  import { host, named, placeOf, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import give from '../content/parish.json';
   import Paper from '../parts/Paper.svelte';
@@ -39,7 +39,7 @@
 <label>{two ? t('First name of one') : t('Name')}<input type="text" value={s.names[s.kind] ?? ''} oninput={(e) => (s.names = { ...s.names, [s.kind]: e.currentTarget.value })} maxlength="40" /></label>
 {#if two}<label>{t('First name of the other')}<input type="text" value={s.names.second ?? ''} oninput={(e) => (s.names = { ...s.names, second: e.currentTarget.value })} maxlength="40" /></label>{/if}
 <Paper name={s.kind} label={t('Print the service')} blocks={sheets} />
-<div lang="en">{#each parts as x (x.p)}<section><h2>{x.p}</h2>{#each x.list as o, i (i)}
+<div lang={tongue()}>{#each parts as x (x.p)}<section><h2>{x.p}</h2>{#each x.list as o, i (i)}
   {#if o.who === '*'}<p class="do">{o.x}</p>
   {:else}<div class="say"><b>{o.who}</b>
     {#if o.refs}{#if o.refs.length > 1}<div class="chips" role="group" aria-label={t('Choose a reading')}>{#each o.refs as r (r)}<button aria-pressed={pick(o.refs) === r} onclick={() => (s.read = { ...s.read, [s.kind]: r })}>{span(r)}</button>{/each}</div>{/if}<p>{#await words(pick(o.refs)) then w}{w}{/await}</p><small>{span(pick(o.refs))}</small>

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import kings from '../content/kings.json';
   import Ref from '../parts/Ref.svelte';
   let who = $state('all');
@@ -15,7 +15,7 @@
 <div class="hero"><img src={host.art(36, true)} alt="" /><h2>{t('{all} rulers. {n} did right.', { all: kings.length, n: kings.filter((k) => k.good > 0).length })}</h2></div>
 <div class="seg">{#each [['all', t('Everyone')], ['one', t('All Israel')], ['judah', t('Judah')], ['israel', t('Israel')], ['good', t('The good ones')]] as [k, n]}<button aria-pressed={who === k} onclick={() => (who = k)}>{n}</button>{/each}</div>
 <div class="seg"><button aria-pressed={sort === 'time'} onclick={() => (sort = 'time')}>{t('In order of time')}</button><button aria-pressed={sort === 'long'} onclick={() => (sort = 'long')}>{t('Longest reign first')}</button></div>
-<ol lang="en">
+<ol lang={tongue()}>
   {#each list as k, i (k.n + k.a)}
     <li class:open={open === k.n + k.a}>
       <button onclick={() => (open = open === k.n + k.a ? null : k.n + k.a)} aria-expanded={open === k.n + k.a}>

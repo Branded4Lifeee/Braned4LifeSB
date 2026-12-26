@@ -36,7 +36,7 @@ const host = (over: Partial<Host> = {}) =>
 
 describe('Start my day', () => {
   it('fills the time and no more', async () => {
-    host();
+    await host();
     for (const minutes of [5, 10, 20]) {
       const beats = await build({ ...FIRST, minutes, sessions: 1 }, null);
       const secs = beats.reduce((n, b) => n + long(b.say ?? b.text) + b.rest, 0);
@@ -47,18 +47,18 @@ describe('Start my day', () => {
     }
   });
   it('goes on where it stopped, and after the end of a chapter', async () => {
-    host();
+    await host();
     const five = await build({ ...FIRST }, null);
     const stopped = five.filter((b) => b.kind === 'reading').at(-1)!.next!;
     expect(stopped.verse).toBeGreaterThan(5);
     const next = await build({ ...FIRST, from: stopped }, null);
     expect(next.find((b) => b.kind === 'reading')!.place).toEqual(stopped);
-    host({ reading: async () => ({ plan: null, chapters: [{ book: 43, chapter: 1 }] }) });
+    await host({ reading: async () => ({ plan: null, chapters: [{ book: 43, chapter: 1 }] }) });
     const own = await build({ ...FIRST, minutes: 20, from: { book: 62, chapter: 5, verse: 29 } }, null);
     expect(own.filter((b) => b.ends).map((b) => b.next)).toEqual([{ book: 62, chapter: 1, verse: 1 }]);
   });
   it('offers less of what is skipped', async () => {
-    host();
+    await host();
     const s = { ...FIRST, skips: { memory: 3 }, sessions: 1 };
     expect((await build(s, null)).some((b) => b.kind === 'memory')).toBe(false);
     expect(wanted({ ...s, sessions: 3 }, 'memory')).toBe(true);
@@ -70,8 +70,8 @@ describe('Start my day', () => {
 });
 
 describe('what the rooms hold', () => {
-  it('things to do come from the chapter first', () => {
-    host();
+  it('things to do come from the chapter first', async () => {
+    await host();
     const all = deedsFor({ book: 43, chapter: 13 }, '2026-12-23');
     expect(all[0].ref).toMatch(/^JHN 13:/);
     expect(new Set(all.map((d) => d.what)).size).toBe(deeds.length);
@@ -85,8 +85,8 @@ describe('what the rooms hold', () => {
     expect(shareOut(1, 6, 4)).toEqual([[1, 1], [2, 3], [4, 4], [5, 6]]);
     expect(shareOut(8, 9, 10)).toEqual([[8, 8], [9, 9]]);
   });
-  it('reads a passage as people type it', () => {
-    host();
+  it('reads a passage as people type it', async () => {
+    await host();
     expect(typed('Psalm 23')).toEqual({ book: 19, chapter: 23, verse: undefined, to: undefined });
     expect(typed('rom 8:31-39')).toEqual({ book: 45, chapter: 8, verse: 31, to: 39 });
     expect(typed('1 John 4.8')).toMatchObject({ book: 62, chapter: 4, verse: 8 });

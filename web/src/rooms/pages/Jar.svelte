@@ -1,7 +1,7 @@
 <script lang="ts">
   // A child drops a hard question in. A parent gets a first answer in words for
   // that age, changes it, and is the one who says it.
-  import { host, isoDay, named, t } from '../host';
+  import { host, isoDay, named, t, tongue } from '../host';
   import { dad, JAR } from '../dads';
   import { siegeProblem } from '../siege';
   import Ref from '../parts/Ref.svelte';
@@ -62,7 +62,7 @@
     {#each s.jar as x, i (i)}<button class="q" class:told={x.told} onclick={() => { on = i; bad = ''; danger = false; scrollTo(0, 0); }}><strong>{x.q}</strong>{#if x.told}<span>{t('Talked about')}</span>{/if}</button>{/each}
     <h2>{t('Hard ones, with a first answer ready')}</h2>
     <input type="search" bind:value={seek} aria-label={t('Search the questions')} placeholder={t('Search the questions')} />
-    <div lang="en">{#each found as { x, i } (i)}<div class="ans"><button class="q" aria-expanded={ready === i} onclick={() => (ready = ready === i ? -1 : i)}><strong>{x.q}</strong></button>{#if ready === i}<p class="lead">{x.a}</p><p><Ref at={x.ref} /></p><button class="btn soft" onclick={() => { s.jar = [{ q: x.q, day: isoDay(), a: x.a, ref: x.ref }, ...s.jar]; ready = -1; on = 0; scrollTo(0, 0); }}>{t('Make it mine')}</button>{/if}</div>{/each}</div>
+    <div lang={tongue()}>{#each found as { x, i } (i)}<div class="ans"><button class="q" aria-expanded={ready === i} onclick={() => (ready = ready === i ? -1 : i)}><strong>{x.q}</strong></button>{#if ready === i}<p class="lead">{x.a}</p><p><Ref at={x.ref} /></p><button class="btn soft" onclick={() => { s.jar = [{ q: x.q, day: isoDay(), a: x.a, ref: x.ref }, ...s.jar]; ready = -1; on = 0; scrollTo(0, 0); }}>{t('Make it mine')}</button>{/if}</div>{/each}</div>
   {/if}
 {/if}
 

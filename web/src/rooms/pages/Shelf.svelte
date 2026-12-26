@@ -1,7 +1,7 @@
 <script lang="ts">
   // Stories in a parent's own voice, on this phone, for any night. A child sees
   // only the covers.
-  import { host, isoDay, recall, t, type Story } from '../host';
+  import { host, isoDay, recall, t, tongue, type Story } from '../host';
   import { clock, dad, pack, type Tape } from '../dads';
   import Listen from '../parts/Listen.svelte';
   import PackIn from '../parts/PackIn.svelte';
@@ -58,14 +58,14 @@
     <button class="btn" disabled={!title.trim()}>{t('Record this one')}</button>
   </form>
   <h2>{t('Or one from the Bible, with the words to read')}</h2>
-  <div class="cards two" lang="en">{#each stories as x (x.id)}<button class="card" onclick={() => { story = x.id; step = 'record'; scrollTo(0, 0); }}><img class="thumb" src={host.storyArt(x.id)} alt="" loading="lazy" /><strong>{x.title}</strong></button>{/each}</div>
+  <div class="cards two" lang={tongue()}>{#each stories as x (x.id)}<button class="card" onclick={() => { story = x.id; step = 'record'; scrollTo(0, 0); }}><img class="thumb" src={host.storyArt(x.id)} alt="" loading="lazy" /><strong>{x.title}</strong></button>{/each}</div>
   <button class="btn soft wide" onclick={() => (step = '')}>{t('Back')}</button>
 {:else if step === 'record'}
   <h2 lang={S ? 'en' : undefined}>{S?.title ?? title}</h2>
   <label>{t('What do they call you?')}<input type="text" bind:value={s.by} maxlength="40" placeholder={t('Dad, Papa, Mom…')} /></label>
   <div class="sticky card mic"><Recorder {done} /></div>
   {#if failed}<p class="warn" role="alert">{failed}</p>{/if}
-  {#if S}<div class="tale" lang="en"><img class="thumb" src={host.storyArt(S.id)} alt="" />{#each S.frames as f}<p>{f}</p>{/each}</div>
+  {#if S}<div class="tale" lang={tongue()}><img class="thumb" src={host.storyArt(S.id)} alt="" />{#each S.frames as f}<p>{f}</p>{/each}</div>
   {:else}<p class="lead">{t('Tell it the way you would at the side of the bed. Mistakes are fine. They will listen for your voice, not for your reading.')}</p>{/if}
   <button class="btn soft wide" onclick={() => (step = 'choose')}>{t('Choose a different story')}</button>
 {:else}

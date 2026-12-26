@@ -1,6 +1,6 @@
 <script lang="ts">
   // The farming year as a wheel: tap a month, or let today's come up.
-  import { t } from '../host';
+  import { t, tongue } from '../host';
   import months from '../content/seasons.json';
   import Ref from '../parts/Ref.svelte';
   // Nisan starts in the second half of March, near enough for a farmer.
@@ -28,7 +28,7 @@
   <text x="100" y="109" text-anchor="middle" font-size="6.5" class="s">{m.ours}</text>
 </svg>
 {#if i === now}<p class="note mid">{t('About now, in Israel')}</p>{/if}
-<div lang="en">
+<div lang={tongue()}>
   <div class="cards">
     <article class="card"><span class="eyebrow">{t('The sky')}</span><p>{m.sky}</p></article>
     <article class="card"><span class="eyebrow">{t('The fields')}</span><p>{m.farm}</p></article>

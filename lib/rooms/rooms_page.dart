@@ -380,13 +380,28 @@ class _RoomsPageState extends State<RoomsPage> {
     }
     switch ((what, value)) {
       case ('verses', {'book': final int book, 'chapter': final int chapter}):
+        final other = menuTranslations[(value as Map)['lang']];
+        // In the language of the rooms' words, once that Bible is on the phone.
+        if (other != null && !widget.repository.has(other)) {
+          try {
+            await widget.repository.extras?.get('bible/${other.name}');
+          } on Object {
+            // Without a connection the English stands.
+          }
+        }
+        final theirs = other == null
+            ? const <int, String>{}
+            : widget.repository.translated(other, Passage(book, chapter));
         return [
           for (final verse in widget.repository.chapter(Passage(book, chapter)))
             if (int.tryParse(verse.label.split(RegExp(r'\D')).first)
                 case final n? when n > 0 && verse.english.trim().isNotEmpty)
               {
                 'n': n,
-                'text': verse.english.replaceAll(RegExp(r'\s+'), ' ').trim(),
+                'o': verse.ord,
+                'text': (theirs[n] ?? verse.english)
+                    .replaceAll(RegExp(r'\s+'), ' ')
+                    .trim(),
               },
         ];
       case ('stories', _):
@@ -521,7 +536,7 @@ Map<String, Object?> easeOf(Settings settings, Map<String, Object?> change) {
 /// one person to another; null for any other link.
 (String room, String? carried)? roomLinkIn(String text) {
   final match = RegExp(
-    r'branded4life\.net/StudyBible/(?:easy/(setup)|dads/(homes)|heart/(reciting)|(?:wear|parish)/(crew|story|visitor|serving|prayerdesk))(?:#([\w.=-]{1,4000}))?',
+    r'branded4life\.net/StudyBible/(?:easy/(setup)|dads/(homes)|heart/(reciting)|(?:wear|parish|tongues|riders|onair)/(crew|story|visitor|serving|prayerdesk|bridge|rideday|gothome|needhand|near|chain|adopt|sister|remembered|missed|dedicate))(?:#([\w.=-]{1,4000}))?',
   ).firstMatch(text);
   final room = match?[1] ?? match?[2] ?? match?[3] ?? match?[4];
   return room == null ? null : (room, match![5]);

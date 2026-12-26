@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { host, t, type Story } from '../host';
+  import { host, t, tongue, type Story } from '../host';
   import { keep } from '../keep.svelte';
   import Pen, { line, type Stroke } from '../parts/Pen.svelte';
   const kept = keep<Record<string, Stroke[][]>>('draw', {});
@@ -33,14 +33,14 @@
 </script>
 
 {#if story && book}
-  <div class="bookish" lang="en"><h2>{story.title}</h2>{#if s.by}<p>{t('Pictures by {name}', { name: s.by })}</p>{/if}
+  <div class="bookish" lang={tongue()}><h2>{story.title}</h2>{#if s.by}<p>{t('Pictures by {name}', { name: s.by })}</p>{/if}
     {#each scenes as f, i}<figure><Pen strokes={kept[id!]?.[i] ?? []} high={750} label={t('Picture {n}', { n: i + 1 })} locked /><figcaption>{f}</figcaption></figure>{/each}
     <p class="end">{t('The end')}</p></div>
   <button class="btn wide" onclick={send}>{t('Send the book')}</button>
   <button class="btn soft wide gap" onclick={() => { book = false; id = null; }}>{t('Draw another story')}</button>
 {:else if story}
   <span class="eyebrow">{t('Page {n} of {all}', { n: page + 1, all: scenes.length })}</span>
-  <p class="tale" lang="en">{scenes[page]}</p>
+  <p class="tale" lang={tongue()}>{scenes[page]}</p>
   <button class="link hear" onclick={() => host.say(scenes[page], 'en', 0.9)}>{t('Read it to me')}</button>
   {#key page}<Pen bind:strokes high={750} {ink} {size} label={t('Draw here')} onlift={save} />{/key}
   <div class="inks">{#each INKS as c}<button style="background:{c}" aria-pressed={ink === c} aria-label={t('Color')} onclick={() => (ink = c)}></button>{/each}</div>
@@ -49,7 +49,7 @@
 {:else}
   <p class="lead">{t('Pick a story, draw the pictures, and it becomes your own book.')}</p>
   <label>{t('Who is drawing?')}<input type="text" bind:value={s.by} maxlength="30" /></label>
-  <div class="cards two" lang="en">{#each stories as x (x.id)}<button class="card" class:on={kept[x.id]} onclick={() => open(x.id)}><img class="thumb" src={host.storyArt(x.id)} alt="" loading="lazy" /><strong>{x.title}</strong></button>{/each}</div>
+  <div class="cards two" lang={tongue()}>{#each stories as x (x.id)}<button class="card" class:on={kept[x.id]} onclick={() => open(x.id)}><img class="thumb" src={host.storyArt(x.id)} alt="" loading="lazy" /><strong>{x.title}</strong></button>{/each}</div>
 {/if}
 
 <style>

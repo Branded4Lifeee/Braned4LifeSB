@@ -27,7 +27,8 @@ import { tap } from './tap';
 import { publicStudies } from './public';
 import { coinsApi } from './coins';
 import { problemsApi, tidyProblems } from './problems';
-import { sheetsApi, tidySheets } from './sheets';
+import { giveApi, tidyGive } from './giveback';
+import { homeTick, sheetsApi, tidySheets } from './sheets';
 import { circleApi } from './circle';
 import { pairsApi, pairsTick, tidyPairs } from './pairs';
 
@@ -180,7 +181,8 @@ export default {
     if (path === `${APP}api/pulpit` || path.startsWith(`${APP}api/pulpit/`)) return pulpitApi(request, path.slice(`${APP}api/pulpit`.length), env as never);
     if (path.startsWith(`${APP}api/live/`)) return liveApi(request, path.slice(`${APP}api/live`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/problems` || path.startsWith(`${APP}api/problems/`)) return problemsApi(request, path.slice(`${APP}api/problems`.length), env as never);
-    if (path === `${APP}api/sheets` || path.startsWith(`${APP}api/sheets/`)) return sheetsApi(request, path.slice(`${APP}api/sheets`.length), env as never);
+    if (path === `${APP}api/sheets` || path.startsWith(`${APP}api/sheets/`)) return sheetsApi(request, path.slice(`${APP}api/sheets`.length), env as never, Date.now(), (p) => ctx.waitUntil(p));
+    if (path === `${APP}api/give` || path.startsWith(`${APP}api/give/`)) return giveApi(request, path.slice(`${APP}api/give`.length), env as never);
     if (path === `${APP}api/circle` || path.startsWith(`${APP}api/circle/`)) return circleApi(request, path.slice(`${APP}api/circle`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/pairs` || path.startsWith(`${APP}api/pairs/`)) return pairsApi(request, path.slice(`${APP}api/pairs`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/coins` || path.startsWith(`${APP}api/coins/`)) return coinsApi(request, path.slice(`${APP}api/coins`.length), env as never);
@@ -238,12 +240,14 @@ export default {
     const at = new Date(event.scheduledTime);
     await sendQueued(db, env as never, event.scheduledTime);
     await pairsTick(db, env as never, event.scheduledTime).catch(() => {});
+    await homeTick(db, env as never, event.scheduledTime).catch(() => {});
     if (at.getUTCMinutes() % 30 === 0) await noon(db, env as never, event.scheduledTime);
     if (at.getUTCHours() === 16 && at.getUTCMinutes() === 7) {
       if (env.FILES) await tidyTales(db, env.FILES as never, event.scheduledTime);
       await daily(db, env as never, event.scheduledTime);
       await tidyPairs(db, event.scheduledTime);
-      await tidySheets(db, event.scheduledTime).catch(() => {});
+      await tidySheets(db, event.scheduledTime, env.FILES as never).catch(() => {});
+      if (env.FILES) await tidyGive(db, env.FILES as never, event.scheduledTime).catch(() => {});
       await tidyProblems(db, env.FILES as never, event.scheduledTime);
       if (env.FILES) await tidyKept(db, env.FILES as never, 'said', event.scheduledTime);
       if (env.FILES) await tidyKept(db, env.FILES as never, 'talks', event.scheduledTime);

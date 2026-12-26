@@ -56,7 +56,7 @@ class Extras extends ChangeNotifier {
   final Future<Directory> Function() folder;
   final Fetch _fetch;
 
-  static const release = 'extras-1';
+  static const release = 'extras-2';
 
   /// The sounds that are in the app: short ones, wanted on the instant, and
   /// the birds that the verse alarm wakes to. The same as in pubspec.yaml.
@@ -130,6 +130,8 @@ class Extras extends ChangeNotifier {
   /// Sounds.kt reads the same place.
   Future<File> _fileFor(String name) async {
     final to = '${(await folder()).path}/extras/$name';
+    // The Spanish Bible was set right in extras-2, under a name of its own.
+    if (name == 'bible/spanish') return File('$to-2.db');
     return File(name.startsWith('sound/') ? '$to.mp3' : '$to.db');
   }
 
@@ -143,7 +145,12 @@ class Extras extends ChangeNotifier {
         if (file is! File) continue;
         final name = file.uri.pathSegments.last;
         if (name.endsWith('.part')) continue;
-        _have['$kind/${name.split('.').first}'] = file;
+        if (name == 'spanish.db') {
+          await file.delete();
+          continue;
+        }
+        final key = name.split('.').first.replaceFirst(RegExp(r'-2$'), '');
+        _have['$kind/$key'] = file;
       }
     }
     notifyListeners();

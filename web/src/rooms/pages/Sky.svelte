@@ -1,7 +1,7 @@
 <script lang="ts">
   // Tonight's sky from where you are, with the stars the Bible names.
   import { onMount } from 'svelte';
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import sky from '../content/sky.json';
   import Ref from '../parts/Ref.svelte';
@@ -87,8 +87,8 @@
 
 <canvas bind:this={canvas} aria-label={t('The sky, facing {way}', { way: wind(face) })} onpointerdown={(e) => { from = e.clientX; canvas?.setPointerCapture(e.pointerId); }} onpointermove={(e) => { if (e.buttons) { face = (face - (e.clientX - from) * 0.28 + 360) % 360; from = e.clientX; } }}></canvas>
 <label>{t('{time}, facing {way}', { time: when.toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }), way: wind(face) })}<input type="range" min="-3" max="9" step="0.25" bind:value={hour} aria-label={t('Hour of the night')} /></label>
-<div class="seg">{#each sky.groups as x, i}<button aria-pressed={picked === i} onclick={() => choose(i)} lang="en">{x.t}</button>{/each}</div>
-<article class="card" lang="en">
+<div class="seg">{#each sky.groups as x, i}<button aria-pressed={picked === i} onclick={() => choose(i)} lang={tongue()}>{x.t}</button>{/each}</div>
+<article class="card" lang={tongue()}>
   <h3 aria-level="2">{g.t}</h3>
   <span class="eyebrow">{look && look.alt > 8 ? t('Look {way}, {n} degrees up', { way: wind(look.az), n: Math.round(look.alt) }) : t('Below the horizon at this hour')}</span>
   {#if g.word}<p class="note">{g.word}</p>{/if}<p>{g.x}</p><Ref at={g.ref} />

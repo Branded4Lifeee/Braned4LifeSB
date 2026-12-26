@@ -1,7 +1,7 @@
 <script lang="ts">
   // Pick a template, change any words, add a name and a colour, and send the
   // pictures and the text.
-  import { host, named, placeOf, t, wordsOf } from '../host';
+  import { host, named, placeOf, t, tongue, wordsOf } from '../host';
   import { keep } from '../keep.svelte';
   import kits from '../content/kit.json';
   interface Part { t: string; ref: string; ask: string }
@@ -41,7 +41,7 @@
   <div class="line">{#each COLOURS as c}<button class="ink" style="background:{c}" aria-label={t('Color')} aria-pressed={s.colour === c} onclick={() => (s.colour = c)}></button>{/each}</div>
   {#each m.parts as p, i}
     <article class="card part" style="--c:{s.colour}">
-      <div class="face" lang="en"><span>{m.title} · {i + 1}</span><strong>{p.t}</strong><p>{#await code(p.ref) ? wordsOf(code(p.ref)) : ''}{:then w}{w}{/await}</p><em>{code(p.ref) ? named(code(p.ref)) : ''}</em><small>{s.by}</small></div>
+      <div class="face" lang={tongue()}><span>{m.title} · {i + 1}</span><strong>{p.t}</strong><p>{#await code(p.ref) ? wordsOf(code(p.ref)) : ''}{:then w}{w}{/await}</p><em>{code(p.ref) ? named(code(p.ref)) : ''}</em><small>{s.by}</small></div>
       <label>{t('Heading')}<input type="text" bind:value={p.t} maxlength="60" /></label>
       <label>{t('Verse')}<input type="text" value={code(p.ref) ? named(code(p.ref)) : p.ref} onchange={(e) => (p.ref = code(e.currentTarget.value) || e.currentTarget.value)} /></label>
       <label>{t('Question')}<input type="text" bind:value={p.ask} maxlength="200" /></label>
@@ -53,7 +53,7 @@
   <button class="link" onclick={() => { if (!sure) return void (sure = true); s.mine = s.mine.filter((x) => x.id !== open); open = null; sure = false; }}>{sure ? t('Tap again to delete') : t('Delete this series')}</button>
 {:else}
   <p class="lead">{t('Pick a shape. Change every word. Put your own name and color on it.')}</p>
-  <div class="cards" lang="en">{#each kits as k}<button class="card" onclick={() => begin(k)}><strong>{k.t}</strong><span>{k.x}</span></button>{/each}</div>
+  <div class="cards" lang={tongue()}>{#each kits as k}<button class="card" onclick={() => begin(k)}><strong>{k.t}</strong><span>{k.x}</span></button>{/each}</div>
   {#if s.mine.length}<h2>{t('Yours')}</h2><div class="cards">{#each s.mine as x (x.id)}<button class="card" onclick={() => { open = x.id; scrollTo(0, 0); }}><strong>{x.title || t('No title yet')}</strong><span>{t('{n} parts', { n: x.parts.length })}</span></button>{/each}</div>{/if}
 {/if}
 

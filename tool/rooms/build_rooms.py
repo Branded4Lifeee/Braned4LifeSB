@@ -17,7 +17,7 @@ HERE = Path(__file__).parent
 ROOT = HERE.parent.parent
 OUT = ROOT / 'web/src/rooms/content'
 sys.path.insert(0, str(HERE))
-import dads, deep, events, family, giveout, parish, paths, sober, wear, world  # noqa: E402
+import dads, deep, events, family, giveout, parish, paths, sober, tongues, wear, world  # noqa: E402
 
 problems = []
 
@@ -301,6 +301,15 @@ def service(text):
         else: out.append({'part': part, 'who': who, 'x': x})
     return out
 files['parish'] = {'wedding': service(parish.WEDDING), 'funeral': service(parish.FUNERAL), 'baptism': service(parish.BAPTISM)}
+
+# Two languages: English lessons, and reading with John
+def split(x): return [w.strip() for w in x.split(',') if w.strip()]
+files['tongues'] = {
+    'english': [{'t': a, 'ref': span(b, a), 'words': [[x.strip() for x in w.split('=')] for w in split(c)]} for a, b, c in rows(tongues.ENGLISH, 3)],
+    'read': [{'new': split(a), 'key': split(b), 'words': split(c), 'sight': split(d), 'line': e, 'ref': span(f, a)} for a, b, c, d, e, f in rows(tongues.READ, 6)],
+}
+for u in files['tongues']['read']:
+    if len(u['key']) != len(u['new']): problems.append(f"read {u['new']}: a word for each letter")
 
 if problems:
     print('\n'.join(problems))

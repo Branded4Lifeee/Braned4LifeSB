@@ -1,7 +1,7 @@
 <script lang="ts">
   // On a call: one says the verse, the other phone follows and marks what is
   // missed. The two pages never talk to each other; the two people do.
-  import { host, named, placeOf, t, wordsOf } from '../host';
+  import { host, named, placeOf, t, tongue, wordsOf } from '../host';
   import { heart, note, split } from '../heart';
   import PickVerse from '../parts/PickVerse.svelte';
   import SayIt from '../parts/SayIt.svelte';
@@ -25,7 +25,7 @@
 
 {#snippet verse(tap: boolean)}
   {#if words}{#await words then all}
-    <p class="big" lang="en">{#each all as w, i (i)}<button disabled={!tap} class:miss={missed[i]} aria-pressed={!!missed[i]} onclick={() => (missed[i] = !missed[i])}>{w.word}</button>{w.after}{/each}</p>
+    <p class="big" lang={tongue()}>{#each all as w, i (i)}<button disabled={!tap} class:miss={missed[i]} aria-pressed={!!missed[i]} onclick={() => (missed[i] = !missed[i])}>{w.word}</button>{w.after}{/each}</p>
     {#if side === 'say' && !kept}<button class="btn wide" onclick={() => keepThem(all.length)}>{count ? t('Keep these to work on') : t('I had every word')}</button>{/if}
   {/await}{/if}
 {/snippet}
@@ -37,14 +37,14 @@
 {:else if !ref}
   <PickVerse chosen={choose} />
 {:else if side === 'listen'}
-  <p class="ref" lang="en">{named(ref)}</p>
+  <p class="ref" lang={tongue()}>{named(ref)}</p>
   <p class="lead">{t('Let them get to the end. Tap a word when they miss it or change it.')}</p>
   {@render verse(true)}
   <p class="lead" role="status">{count ? t('When they finish, tell them these words.') : t('Not a word missed so far. Tell them so.')}</p>
   {#if ears && words}{#await words then all}<div class="card"><SayIt text={all.map((w) => w.word + w.after).join('')} label={t('Listen on the loudspeaker')} done={(got) => (missed = got.map((x) => !x))} /></div>{/await}
   {:else}<button class="btn soft wide" onclick={() => (ears = true)}>{t('Let this phone listen too')}</button><p class="note">{t('Put the call on the loudspeaker of another phone near this one. It writes down what is said, marks the misses, and drops the recording.')}</p>{/if}
 {:else}
-  <p class="ref" lang="en">{named(ref)}</p>
+  <p class="ref" lang={tongue()}>{named(ref)}</p>
   <p class="lead">{t('Send them this, call them, and say it with your eyes off the screen.')}</p>
   <button class="btn wide" onclick={send}>{t('Send them the words to follow')}</button>
   {#if copied}<p class="note" role="status">{t('Copied. Paste it into a message to them.')}</p>{/if}

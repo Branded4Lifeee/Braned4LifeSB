@@ -63,7 +63,7 @@ The "Check the Android project" step in build.yml fails if any of these go.
   `symbols` artifact of each Build; `flutter symbolize` needs them to read a
   crash report.
 - Longer sounds and the translations other than the King James are not in the
-  APK. tool/build_extras.py packs them for the `extras-1` release, which the
+  APK. tool/build_extras.py packs them for the `extras-2` release, which the
   `extras` job makes at the first publish, and lib/offline/extras.dart fetches
   each when it is first wanted. pubspec.yaml lists the sounds that stay in.
   assets/kjv.db.gz comes from `tool/build_extras.py --kjv`; run it again if

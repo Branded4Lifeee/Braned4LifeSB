@@ -33,8 +33,8 @@ def main():
         for key, item in json.loads(get(f"pictures-1/{kind}.json"))["items"].items():
             lines[f"picture/{kind}/{key}"] = item["sha256"]
     # The databases travel packed and are kept unpacked: it is the kept file that is handed on.
-    pack = get("extras-1/extras.pack")
-    for name, item in json.loads(get("extras-1/extras.json"))["items"].items():
+    pack = get("extras-2/extras.pack")
+    for name, item in json.loads(get("extras-2/extras.json"))["items"].items():
         part = pack[item["at"]:item["at"] + item["length"]]
         assert hashlib.sha256(part).hexdigest() == item["sha256"], name
         lines[f"extra/{name}"] = hashlib.sha256(part if name.startswith("sound/") else gzip.decompress(part)).hexdigest()

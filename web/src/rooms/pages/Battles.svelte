@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onDestroy } from 'svelte';
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import battles from '../content/battles.json';
   import Ref from '../parts/Ref.svelte';
   type Unit = [string, string, string];
@@ -19,8 +19,8 @@
   onDestroy(stop);
 </script>
 
-<div class="seg" lang="en">{#each battles as x, k}<button aria-pressed={k === b} onclick={() => { stop(); b = k; i = 0; }}>{x.t}</button>{/each}</div>
-<div class="field" class:calm={host.calm} role="img" aria-label={steps[i][0]} lang="en">
+<div class="seg" lang={tongue()}>{#each battles as x, k}<button aria-pressed={k === b} onclick={() => { stop(); b = k; i = 0; }}>{x.t}</button>{/each}</div>
+<div class="field" class:calm={host.calm} role="img" aria-label={steps[i][0]} lang={tongue()}>
   <svg viewBox="0 0 100 100" aria-hidden="true">
     {#each B.ground as raw}
       {@const g = raw as [string, ...any[]]}
@@ -38,7 +38,7 @@
     {#if spot[k]}<span class="unit" style="left:{spot[k]![0]}%;top:{spot[k]![1]}%;--c:{SIDE[u[1]]}"><i></i>{u[2]}</span>{/if}
   {/each}
 </div>
-<article class="card" lang="en" aria-live="polite">
+<article class="card" lang={tongue()} aria-live="polite">
   <span class="eyebrow">{B.t} · {B.when} · {i + 1}/{steps.length}</span>
   <p class="say">{steps[i][0]}</p><Ref at={steps[i][1]} />
 </article>

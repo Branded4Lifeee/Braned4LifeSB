@@ -140,7 +140,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
 
   # What the app fetches when it is first wanted (lib/offline/extras.dart), made
-  # once: later publishes find the "extras-1" release and leave it be. Raise the
+  # once: later publishes find the "extras-2" release and leave it be. Raise the
   # number here and in extras.dart when a sound or a translation changes.
   extras:
     if: startsWith(github.ref, 'refs/tags/v') || (inputs.publish && github.ref == 'refs/heads/main')
@@ -154,12 +154,12 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - run: |
-          have=$(gh release view extras-1 --json assets --jq '.assets | length' 2>/dev/null || echo 0)
+          have=$(gh release view extras-2 --json assets --jq '.assets | length' 2>/dev/null || echo 0)
           if [ "$have" = 2 ]; then exit 0; fi
           python3 tool/build_extras.py out
           # A release left half made by an earlier run is replaced.
-          gh release delete extras-1 --yes --cleanup-tag 2>/dev/null || true
-          gh release create extras-1 out/extras.json out/extras.pack \
+          gh release delete extras-2 --yes --cleanup-tag 2>/dev/null || true
+          gh release create extras-2 out/extras.json out/extras.pack \
             --target "$GITHUB_SHA" --prerelease --latest=false --title "Sounds and translations" \
             --notes "Longer sounds and the translations other than the King James, which the app downloads when they are first wanted. Where each comes from is in notes/SOURCES.lock.md."
 

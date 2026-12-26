@@ -181,6 +181,30 @@ final exploreRooms = [
     82,
   ),
   ExploreRoom(
+    'tongues',
+    msg('Two languages'),
+    msg('The Bible in Spanish out loud, learn English, letters home, learn to read'),
+    38,
+  ),
+  ExploreRoom(
+    'riders',
+    msg('Road groups'),
+    msg('Ride days, made it home, help on the road, groups near you'),
+    29,
+  ),
+  ExploreRoom(
+    'giveback',
+    msg('Give back'),
+    msg('Open books, a Bible for someone, letters inside, your voice'),
+    63,
+  ),
+  ExploreRoom(
+    'onair',
+    msg('On the radio'),
+    msg('Shows you missed, what just played, prayers and stories by voice'),
+    75,
+  ),
+  ExploreRoom(
     'home',
     msg('Family and sharing'),
     msg('Family altar, Grandma reads, street mode, the doors'),

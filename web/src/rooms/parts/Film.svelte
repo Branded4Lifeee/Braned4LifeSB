@@ -2,7 +2,7 @@
   // A short film made on the spot: an engraving, a slow camera, and the verse
   // arriving a few words at a time.
   import { onMount } from 'svelte';
-  import { host, named, t, wordsOf } from '../host';
+  import { host, named, t, tongue, wordsOf } from '../host';
   let { at, art, title, close }: { at: string; art: number; title: string; close: () => void } = $props();
   let words = $state<string[]>([]);
   let i = $state(-1);
@@ -18,7 +18,7 @@
   });
 </script>
 
-<div class="full film" class:calm={host.calm} lang="en">
+<div class="full film" class:calm={host.calm} lang={tongue()}>
   <img src={host.art(art, true)} alt="" /><i></i>
   <button class="shut" onclick={close} aria-label={t('Close')}>✕</button>
   <div class="say">

@@ -2,7 +2,7 @@
   // One small step a day: the day's page, and the days behind it. Nothing is
   // lost by missing one; the next step waits.
   import type { Snippet } from 'svelte';
-  import { host, t, isoDay } from '../host';
+  import { host, isoDay, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import Ref from './Ref.svelte';
   export interface Step { t: string; ref: string; x: string; do: string }
@@ -27,7 +27,7 @@
 </script>
 
 {#if !c.begun}
-  <div class="hero" lang="en"><img src={host.art(art[0], true)} alt="" /><h2>{t(start)}</h2></div>
+  <div class="hero" lang={tongue()}><img src={host.art(art[0], true)} alt="" /><h2>{t(start)}</h2></div>
   {@render before?.()}
   <button class="btn wide go" onclick={() => (c.begun = true)}>{first === 1 ? t('Begin day 1') : t('Begin day {n}', { n: first })}</button>
 {:else}
@@ -39,7 +39,7 @@
     <p class="lead">{t('That is enough for today. Tomorrow’s step is ready when you are.')}</p>
   {/if}
   {#key i}
-    <article lang="en">
+    <article lang={tongue()}>
       <div class="hero"><img src={host.art(art[i % art.length], true)} alt="" /><span class="eyebrow">{t('Day {n}', { n: i + first })}</span><h2>{s.t}</h2></div>
       <p class="lead">{s.x}</p>
       <div class="card"><Ref at={s.ref} big /></div>

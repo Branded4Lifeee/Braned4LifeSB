@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { host, isoDay, t } from '../host';
+  import { host, isoDay, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import Play from '../parts/Play.svelte';
   import Recorder from '../parts/Recorder.svelte';
@@ -31,11 +31,11 @@
   <div class="line even"><select bind:value={s.book} onchange={() => (s.chapter = 1)} aria-label={t('Book')}>{#each host.books.filter((b) => b.id <= 83) as b}<option value={b.id}>{b.name}</option>{/each}</select><select bind:value={s.chapter} aria-label={t('Chapter')}>{#each Array(book.chapters) as _, i}<option value={i + 1}>{i + 1}</option>{/each}</select></div>
   <div class="sticky card mic"><Recorder {done} /></div>
   {#if failed}<p class="warn">{t('There was no room to keep that recording on this device.')}</p>{/if}
-  {#await verses then vs}<div class="text" lang="en">{#each vs as v}<p><sup>{v.n}</sup> {v.text}</p>{/each}</div>{/await}
+  {#await verses then vs}<div class="text" lang={tongue()}>{#each vs as v}<p><sup>{v.n}</sup> {v.text}</p>{/each}</div>{/await}
 {:else if !list.length}
   <div class="hero"><img src={host.art(63, true)} alt="" /><h2>{t('One day they will want to hear your voice')}</h2><p>{t('Record a chapter. Then another. It becomes a Bible in the voices of your family.')}</p></div>
 {:else}
-  <div class="cards">{#each list as x (x.id)}<article class="card"><h3 lang="en">{name(x)}</h3><span class="note">{x.by ? `${x.by} · ` : ''}{long(x.secs)}</span>
+  <div class="cards">{#each list as x (x.id)}<article class="card"><h3 lang={tongue()}>{name(x)}</h3><span class="note">{x.by ? `${x.by} · ` : ''}{long(x.secs)}</span>
     {#if playing === x.id}<Play name={x.id} label={name(x)} />{:else}<button class="btn soft" onclick={() => (playing = x.id)}>▶ {t('Listen')}</button>{/if}
     <div class="line"><button class="link" onclick={() => send(x)}>{t('Send or save it')}</button><button class="link" onclick={() => remove(x)}>{sure === x.id ? t('Tap again to delete') : t('Delete')}</button></div></article>{/each}</div>
   <p class="note">{t('Recordings are kept on this device only. Send yourself a copy of the ones you could not bear to lose.')}</p>

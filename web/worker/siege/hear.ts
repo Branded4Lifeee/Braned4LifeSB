@@ -21,6 +21,8 @@ const TONGUES = 'https://storage.googleapis.com/moz-fx-translations-data--303e-p
 const VOICE_FILES: Record<string, { from: string; bytes: number }> = {
   'model-1': { from: `${FROM}/onnx/model_quantized.onnx`, bytes: 92_361_116 },
   'fenrir-1': { from: `${FROM}/voices/am_fenrir.bin`, bytes: 522_240 },
+  // Spanish, from the same maker.
+  'alex-1': { from: `${FROM}/voices/em_alex.bin`, bytes: 522_240 },
   // The ears that write a sermon down on the person's own device (src/lib/siege/sermon).
   'ears-read-1': { from: `${EARS}/onnx/encoder_model_quantized.onnx`, bytes: 23_201_314 },
   'ears-write-1': { from: `${EARS}/onnx/decoder_model_merged_quantized.onnx`, bytes: 53_693_315 },
@@ -89,7 +91,7 @@ function base64(bytes: Uint8Array): string {
 }
 
 /** What is heard in silence and noise: not a question. */
-const NOTHING = /^(thank you|thanks for watching|you|bye|\W*)[.!]*$/i;
+const NOTHING = /^(gracias\.?( por ver( el video)?)?|subtítulos.*|thank you|thanks for watching|you|bye|\W*)[.!]*$/i;
 
 export async function hear(request: Request, env: AccessEnv & { AI: AiBinding; DB: D1Database }, user: string | null, lang: string, now: number, ctx?: Waits, verse = false): Promise<Response> {
   const most = verse ? MOST_VERSE : MOST_SOUND;
@@ -113,7 +115,7 @@ export async function hear(request: Request, env: AccessEnv & { AI: AiBinding; D
       language: lang,
       vad_filter: true,
       // Never the verse itself: the machine would write down what it expects to hear.
-      initial_prompt: verse ? 'A Bible verse, said from memory.' : 'A question about the Bible, for Siege.',
+      initial_prompt: lang === 'es' ? (verse ? 'Un versículo de la Biblia, dicho de memoria.' : 'Una pregunta sobre la Biblia, para Siege.') : verse ? 'A Bible verse, said from memory.' : 'A question about the Bible, for Siege.',
     })) as { text?: unknown; transcription_info?: { duration?: number } };
     const minutes = Math.max(0.1, Math.min(2, Number(out?.transcription_info?.duration ?? 60) / 60));
     const used = addSiteUse(env.DB, minutes * NEURONS_A_MINUTE, now);

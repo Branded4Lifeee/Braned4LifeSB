@@ -228,4 +228,58 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('services', msg('Weddings, funerals, baptisms'), msg('Whole orders of service, with readings to choose'), Icons.church_outlined),
     ]),
   ],
+  'tongues': [
+    (msg('Hear and learn'), [
+      _room('leer', msg('The Bible in Spanish'), msg('Read aloud, with each word lit'), Icons.menu_book_outlined),
+      _room('english', msg('Learn English with the Bible'), msg('Slow reading, your language underneath, five words a day'), Icons.translate),
+    ]),
+    (msg('Family'), [
+      _room('bridge', msg('The family bridge'), msg('Write in Spanish, they read it in English, and back'), Icons.connect_without_contact_outlined),
+    ]),
+    (msg('Reading'), [
+      _room('readjohn', msg('Learn to read with John'), msg('Reading lessons for grown people, all out loud'), Icons.abc),
+    ]),
+  ],
+  'riders': [
+    (msg('On the road'), [
+      _room('rideday', msg('Ride days'), msg('The place, the time, who is coming, a verse at each stop'), Icons.two_wheeler_outlined),
+      _room('gothome', msg('Made it home'), msg('One tap tells your people you arrived'), Icons.home_outlined),
+      _room('needhand', msg('Need a hand'), msg('Broken down? One link to your own people'), Icons.car_crash_outlined),
+    ]),
+    (msg('Find each other'), [
+      _room('near', msg('Groups and churches near you'), msg('Find one, or put yours on the map'), Icons.location_on_outlined),
+    ]),
+    (msg('Do it together'), [
+      _room('chain', msg('The chain'), msg('A chapter, one verse each, joined into one recording'), Icons.link_outlined),
+      _room('adopt', msg('Adopt a place'), msg('One shelter or recovery house, and what it needs'), Icons.house_outlined),
+      _room('sister', msg('Sister churches'), msg('Two small churches pray for each other'), Icons.diversity_1_outlined),
+    ]),
+    (msg('Remember and serve'), [
+      _room('remembered', msg('The memorial wall'), msg('Riders and friends who have died'), Icons.local_florist_outlined),
+      _room('marks', msg('Marks for serving'), msg('For meals, rides and visits, never for miles'), Icons.volunteer_activism_outlined),
+    ]),
+  ],
+  'giveback': [
+    (msg('Bibles'), [
+      _room('openbooks', msg('The open books'), msg('What came in, what went out, and the receipts'), Icons.menu_book_outlined),
+      _room('sendbible', msg('Send a Bible'), msg('Put a printed one in someone’s hands'), Icons.card_giftcard_outlined),
+    ]),
+    (msg('Your part'), [
+      _room('lendvoice', msg('Lend your voice'), msg('Read a chapter for those who cannot'), Icons.record_voice_over_outlined),
+      _room('inside', msg('Letters inside'), msg('A page for someone in prison who gets no mail'), Icons.mark_email_unread_outlined),
+      _room('seen', msg('Seen on the road'), msg('Your photos of the Word out there'), Icons.photo_camera_outlined),
+      _room('nexttongue', msg('What’s next?'), msg('Vote for the next language'), Icons.how_to_vote_outlined),
+    ]),
+  ],
+  'onair': [
+    (msg('Listen'), [
+      _room('missed', msg('Missed it'), msg('Every Rough Road that has been on, and the podcast'), Icons.history_outlined),
+      _room('whatwas', msg('What was that?'), msg('The passage that just played, and one tap to save it'), Icons.help_outline),
+      _room('dedicate', msg('Dedicate a psalm'), msg('Send someone a psalm, and when it plays'), Icons.queue_music_outlined),
+    ]),
+    (msg('Your voice'), [
+      _room('prayerline', msg('The prayer line'), msg('Leave a prayer by voice, and pray along at night'), Icons.settings_phone_outlined),
+      _room('roadstories', msg('Road stories'), msg('Tell what God brought you through, for the air'), Icons.mic_none_outlined),
+    ]),
+  ],
 };

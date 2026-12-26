@@ -1,7 +1,7 @@
 <script lang="ts">
   // Down through 1 Enoch, a stage at a time, in the book's own words.
   import { onDestroy } from 'svelte';
-  import { host, named, t } from '../host';
+  import { host, named, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import stages from '../content/enoch.json';
   import Ref from '../parts/Ref.svelte';
@@ -23,11 +23,11 @@
 
 <div class="hero"><img src={host.art(6, true)} alt="" /><h2>{t('Down through the book of Enoch')}</h2><p>{t('Fourteen stages. Each one says plainly whether the Bible quotes it, echoes it, or leaves it out.')}</p></div>
 <button class="btn wide" onclick={() => (down = true)}>{s.at ? t('Go on from stage {n}', { n: s.at + 1 }) : t('Begin the descent')}</button>
-<div class="cards" lang="en">{#each stages as x, i}<button class="card" class:on={i === s.at} onclick={() => { go(i); down = true; }}><strong>{i + 1}. {x.t}</strong><span>{x.kind}</span></button>{/each}</div>
+<div class="cards" lang={tongue()}>{#each stages as x, i}<button class="card" class:on={i === s.at} onclick={() => { go(i); down = true; }}><strong>{i + 1}. {x.t}</strong><span>{x.kind}</span></button>{/each}</div>
 <p class="note">{t('Only the Ethiopian church counts 1 Enoch as Scripture. Reading it is not the same as believing it.')}</p>
 
 {#if down}
-  <div class="full deep" style="--l:{e.light};--d:{s.at / (stages.length - 1)}" lang="en">
+  <div class="full deep" style="--l:{e.light};--d:{s.at / (stages.length - 1)}" lang={tongue()}>
     <button class="shut" onclick={() => { down = false; go(s.at); }} aria-label={t('Close')}>✕</button>
     <div class="shaft" class:calm={host.calm} aria-hidden="true">{#each Array(7) as _, i}<i style="--i:{i}"></i>{/each}</div>
     {#key s.at}

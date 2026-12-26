@@ -194,6 +194,54 @@ final roomRows = <RoomRow>[
     ],
   ),
   (
+    key: 'tongues',
+    title: msg('Two languages'),
+    pages: [
+      _p('tongues/leer', msg('The Bible in Spanish'), 't05581', 'biblia en español reina valera escuchar leer spanish audio bible'),
+      _p('tongues/english', msg('Learn English with the Bible'), 't05601', 'aprender ingles esl english lessons apprendre lernen'),
+      _p('tongues/bridge', msg('The family bridge'), 't05691', 'grandma abuela letter translate family grandkids cartas'),
+      _p('tongues/readjohn', msg('Learn to read with John'), 't05934', 'adult literacy learn to read alphabet phonics letters'),
+    ],
+  ),
+  (
+    key: 'riders',
+    title: msg('Road groups'),
+    pages: [
+      _p('riders/rideday', msg('Ride days'), 't05941', 'motorcycle group ride plan route run rally'),
+      _p('riders/gothome', msg('Made it home'), 't06397', 'safe arrival check in text me when you get home night drive'),
+      _p('riders/needhand', msg('Need a hand'), 't06521', 'breakdown flat tire tow trailer stranded roadside help'),
+      _p('riders/near', msg('Groups and churches near you'), 't06745', 'bible group map church finder travel boots biker church'),
+      _p('riders/chain', msg('The chain'), 't06774', 'group recite recording voices hospital gift'),
+      _p('riders/adopt', msg('Adopt a place'), 't07368', 'shelter donation list needs recovery house nursing home'),
+      _p('riders/sister', msg('Sister churches'), 't07446', 'church partnership pray trade sermons rural mission'),
+      _p('riders/remembered', msg('The memorial wall'), 't07509', 'memorial died fallen rider remember anniversary grief'),
+      _p('riders/marks', msg('Marks for serving'), 't07524', 'serve kindness log good works help'),
+    ],
+  ),
+  (
+    key: 'giveback',
+    title: msg('Give back'),
+    pages: [
+      _p('giveback/openbooks', msg('The open books'), 't09026', 'money donations transparency receipts where does the money go fund'),
+      _p('giveback/sendbible', msg('Send a Bible'), 't09593', 'give donate bible gift buy one round up inscription'),
+      _p('giveback/lendvoice', msg('Lend your voice'), 't11373', 'volunteer reader record audio bible read aloud blind'),
+      _p('giveback/inside', msg('Letters inside'), 't11380', 'prison jail letter pen pal inmate mail ministry'),
+      _p('giveback/seen', msg('Seen on the road'), 't16638', 'photo wall gallery shirt sticker customer pictures'),
+      _p('giveback/nexttongue', msg('What’s next?'), 't16681', 'language vote translate request portuguese tagalog korean'),
+    ],
+  ),
+  (
+    key: 'onair',
+    title: msg('On the radio'),
+    pages: [
+      _p('onair/missed', msg('Missed it'), 'd100', 'podcast episodes listen again radio show archive'),
+      _p('onair/whatwas', msg('What was that?'), 't18959', 'radio song title now playing recently played'),
+      _p('onair/dedicate', msg('Dedicate a psalm'), 't05581', 'request song dedication radio gift psalm'),
+      _p('onair/prayerline', msg('The prayer line'), 't05941', 'prayer request radio voicemail hour'),
+      _p('onair/roadstories', msg('Road stories'), 't07509', 'testimony story record radio welcome'),
+    ],
+  ),
+  (
     key: 'siege',
     title: msg('Ask Siege'),
     pages: [
@@ -387,11 +435,11 @@ final roomRows = <RoomRow>[
 final roomChannels = <(String, List<String>)>[
   (msg('row|Everything'), []),
   (msg('Watch'), ['watch', 'daily']),
-  (msg('Listen'), ['listen', 'night', 'heart', 'easy']),
+  (msg('Listen'), ['listen', 'night', 'heart', 'easy', 'onair']),
   (msg('Pray'), ['pray', 'moment', 'sober']),
-  (msg('Study'), ['siege', 'ideas', 'words', 'plans', 'bible', 'parish']),
+  (msg('Study'), ['siege', 'ideas', 'words', 'plans', 'bible', 'parish', 'tongues']),
   (msg('Places'), ['map', 'time', 'then', 'lost']),
-  (msg('People'), ['family', 'together', 'church', 'you', 'dads', 'giveout', 'wear']),
+  (msg('People'), ['family', 'together', 'church', 'you', 'dads', 'giveout', 'wear', 'riders', 'giveback']),
 ];
 
 /// Books as posters, by their English names. The others are under "All books".

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { host, named, t } from '../host';
+  import { host, named, t, tongue } from '../host';
   import all from '../content/prophecies.json';
   import Ref from '../parts/Ref.svelte';
   const list = all as [string, string, string][];
@@ -20,14 +20,14 @@
 </svg>
 <input type="range" min="0" max={list.length - 1} bind:value={i} aria-label={t('Prophecy')} aria-valuetext={p[0]} />
 {#key i}
-  <div lang="en">
+  <div lang={tongue()}>
     <h2 class="nm">{p[0]}</h2>
     <div class="pair"><article class="card"><span class="eyebrow">{t('Promised')}</span><Ref at={p[1]} /></article><article class="card"><span class="eyebrow">{t('Kept')}</span><Ref at={p[2]} /></article></div>
   </div>
 {/key}
 <div class="line even"><button class="btn soft" disabled={!i} onclick={() => i--}>{t('Back')}</button><button class="btn" disabled={i === list.length - 1} onclick={() => i++}>{t('Next')}</button></div>
 <h2>{t('All of them')}</h2>
-<div class="cards" lang="en">{#each list as x, k}<button class="card" class:on={k === i} onclick={() => { i = k; scrollTo(0, 0); }}><strong>{x[0]}</strong><span>{named(x[1])} · {named(x[2])}</span></button>{/each}</div>
+<div class="cards" lang={tongue()}>{#each list as x, k}<button class="card" class:on={k === i} onclick={() => { i = k; scrollTo(0, 0); }}><strong>{x[0]}</strong><span>{named(x[1])} · {named(x[2])}</span></button>{/each}</div>
 <p class="note">{t('These are the lines the New Testament draws, or that Christians have long drawn. Jewish readers understand many of these passages differently.')}</p>
 
 <style>

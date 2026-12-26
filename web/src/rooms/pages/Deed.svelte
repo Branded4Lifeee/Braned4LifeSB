@@ -1,7 +1,7 @@
 <script lang="ts">
   // After a chapter, one small thing to do today, and in the evening a kind
   // question. No points, and nothing to catch up on.
-  import { host, isoDay, daysTo, named, t, type Place } from '../host';
+  import { daysTo, host, isoDay, named, t, tongue, type Place } from '../host';
   import { keep } from '../keep.svelte';
   import { askAt, deedsFor, NO_DEEDS, type DeedState } from '../deeds';
   import Ref from '../parts/Ref.svelte';
@@ -58,7 +58,7 @@
 {:else}
   <div class="hero"><img src={host.art(75, true)} alt="" /><h2>{t('One small thing to do today')}</h2>{#if title}<p>{t('From {chapter}', { chapter: title })}</p>{/if}</div>
   {#if thanks}<p class="lead" role="status">{thanks}</p>{/if}
-  {#key from}<div class="cards">{#each ideas as d (d.what)}<button class="card" onclick={() => choose(d.what, d.ref)}><strong lang="en">{d.what}</strong><span>{named(d.ref)}</span></button>{/each}</div>{/key}
+  {#key from}<div class="cards">{#each ideas as d (d.what)}<button class="card" onclick={() => choose(d.what, d.ref)}><strong lang={tongue()}>{d.what}</strong><span>{named(d.ref)}</span></button>{/each}</div>{/key}
   <button class="btn soft wide" onclick={() => (from += 3)}>{t('Show me others')}</button>
   <form onsubmit={(e) => { e.preventDefault(); if (own.trim()) choose(own.trim(), code); }}><label>{t('Or write your own')}<input type="text" bind:value={own} maxlength="160" /></label>{#if own.trim()}<button class="btn wide">{t('I will do this')}</button>{/if}</form>
 {/if}

@@ -1,5 +1,5 @@
 <script lang="ts">
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import lessons from '../content/lessons.json';
   import Ref from '../parts/Ref.svelte';
   let open = $state<string | null>(null);
@@ -14,7 +14,7 @@
 
 {#if l}
   <button class="btn soft noprint" onclick={() => (open = null)}>{t('All the lessons')}</button>
-  <div lang="en">
+  <div lang={tongue()}>
     <div class="hero"><img src={host.storyArt(l.id)} alt="" /><h2>{name(l.id)}</h2><p>{l.one}</p></div>
     <Ref at={l.ref} big /><button class="btn soft wide noprint" onclick={() => host.visit(`stories/s${Number(l.id)}`)}>{t('Show the picture story')}</button>
     <h2>{t('The lesson')}</h2>
@@ -27,6 +27,6 @@
 {:else}
   <p class="lead">{t('Fifty stories. Each one is a whole class: pictures, questions for three ages, a craft, a game and a slip to take home.')}</p>
   <input type="search" bind:value={typed} placeholder={t('Find a story')} aria-label={t('Find a story')} />
-  <div class="cards two" lang="en">{#each shown as x (x.id)}<button class="card" onclick={() => { open = x.id; scrollTo(0, 0); }}><img class="thumb" src={host.storyArt(x.id)} alt="" loading="lazy" /><strong>{name(x.id)}</strong></button>{/each}</div>
+  <div class="cards two" lang={tongue()}>{#each shown as x (x.id)}<button class="card" onclick={() => { open = x.id; scrollTo(0, 0); }}><img class="thumb" src={host.storyArt(x.id)} alt="" loading="lazy" /><strong>{name(x.id)}</strong></button>{/each}</div>
 {/if}
 <style>.slip { border-style: dashed !important; border-width: 2px !important; } .slip strong { font-family: var(--reading-font); font-size: 1.2rem; }</style>

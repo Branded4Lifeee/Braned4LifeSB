@@ -16,7 +16,10 @@ on:
         description: Which voices to make and publish
         type: choice
         default: all
-        options: [all, people, computer, hays, souer, gilbert, af_heart, af_bella, bf_emma, am_michael, af_nicole]
+        options: [all, people, computer, hays, souer, gilbert, af_heart, af_bella, bf_emma, am_michael, af_nicole, es_alex]
+      books:
+        description: Only these books, such as PSA,JHN (empty for all)
+        default: ""
 
 jobs:
   sample:
@@ -46,10 +49,11 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - id: plan
-        run: python3 plan.py "$CHOSEN" >> "$GITHUB_OUTPUT"
+        run: python3 plan.py "$CHOSEN" "$ONLY" >> "$GITHUB_OUTPUT"
         working-directory: tool/voices
         env:
           CHOSEN: ${{ inputs.voices }}
+          ONLY: ${{ inputs.books }}
 
   make:
     needs: plan

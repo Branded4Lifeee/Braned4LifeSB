@@ -1,6 +1,6 @@
 <script lang="ts">
   import { onMount } from 'svelte';
-  import { host, isoDay, t } from '../host';
+  import { host, isoDay, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
   import verses from '../content/swap.json';
   import Ref from '../parts/Ref.svelte';
@@ -37,7 +37,7 @@
   {/if}
 {:else if asking}
   <p class="eyebrow">{t('Before {app}', { app: s.app.name })}</p>
-  {#key i}<div class="card big" lang="en"><Ref at={verses[i][0]} big /><p>{verses[i][1]}</p></div>{/key}
+  {#key i}<div class="card big" lang={tongue()}><Ref at={verses[i][0]} big /><p>{verses[i][1]}</p></div>{/key}
   <div class="bar"><i style="width:{(1 - wait / 20) * 100}%"></i></div>
   <button class="btn wide gap" onclick={stay}>{t('I will stay out')}</button>
   <button class="btn soft wide gap" disabled={wait > 0} onclick={openIt}>{t('Open it for {n} minutes', { n: s.minutes })}</button>

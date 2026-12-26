@@ -8,7 +8,9 @@ import { listen, pause as pauseListen } from '../../listen.svelte';
 import type { Piece } from './spoken';
 
 const CACHE = 'siege-voice-1';
-const FILES = ['model-1', 'fenrir-1'] as const;
+/** Each language Siege speaks has a voice of its own; the rest of the files are shared. */
+const SPEAKS: Record<string, string> = { en: 'fenrir-1', es: 'alex-1' };
+const files = () => ['model-1', SPEAKS[lang.code] ?? SPEAKS.en];
 const BYTES = 92_883_356;
 /** How many megabytes the voice weighs, for the page to say. */
 export const VOICE_MB = Math.round(BYTES / 1e6);
@@ -31,18 +33,18 @@ export const voice = $state({
   why: '',
 });
 
-/** Siege speaks English for now, in browsers that can make sound this way. */
-export const canVoice = () => lang.code === 'en' && typeof Worker !== 'undefined' && typeof AudioContext !== 'undefined' && typeof WebAssembly !== 'undefined' && typeof caches !== 'undefined';
+/** Siege speaks English and Spanish, in browsers that can make sound this way. */
+export const canVoice = () => lang.code in SPEAKS && typeof Worker !== 'undefined' && typeof AudioContext !== 'undefined' && typeof WebAssembly !== 'undefined' && typeof caches !== 'undefined';
 
 export async function lookForVoice() {
   if (!canVoice() || voice.kept) return;
   try {
-    voice.kept = await hasFiles(CACHE, FILES);
+    voice.kept = await hasFiles(CACHE, files());
   } catch {}
 }
 
 async function fetchFiles() {
-  await keepFiles(CACHE, FILES, BYTES, (n) => (voice.got = n));
+  await keepFiles(CACHE, files(), BYTES, (n) => (voice.got = n));
   voice.kept = true;
 }
 
@@ -59,6 +61,8 @@ interface Maker {
 }
 let makers: Maker[] = [];
 let waking: Promise<void> | null = null;
+/** The language the makers have their voice for. */
+let madeFor = 'en';
 let ctx: AudioContext | null = null;
 let out: GainNode | null = null;
 
@@ -91,14 +95,22 @@ export function unlockSound(): AudioContext {
 
 /** Gets the voice ready to speak, fetching it the first time. */
 export function wakeVoice(): Promise<void> {
-  if (voice.state === 'ready') return Promise.resolve();
+  if (voice.state === 'ready' && madeFor === lang.code) return Promise.resolve();
+  if (voice.state === 'ready') {
+    // The menus changed language: the other voice is fetched and woken.
+    for (const m of makers) m.worker.terminate();
+    makers = [];
+    voice.kept = false;
+    voice.state = 'off';
+  }
   waking ??= (async () => {
     try {
       voice.state = voice.kept ? 'waking' : 'fetching';
       voice.got = 0;
+      madeFor = lang.code;
       await fetchFiles();
       voice.state = 'waking';
-      const [model, sound] = await openFiles(CACHE, FILES);
+      const [model, sound] = await openFiles(CACHE, files());
       makers = [await start(model, sound)];
       voice.state = 'ready';
       // The others join when they are ready; the voice does not wait for them.
@@ -171,7 +183,7 @@ function pump() {
         } else play(r);
       }
     };
-    m.worker.postMessage({ type: 'say', id, text: r.list[id].text, speed: SPEED });
+    m.worker.postMessage({ type: 'say', id, text: r.list[id].text, speed: SPEED, lang: madeFor });
   }
 }
 

@@ -14,7 +14,7 @@ from pathlib import Path
 CONTENT = Path(__file__).resolve().parents[2] / "web/src/rooms/content"
 OUT = CONTENT / "es.json"
 # In English recordings, or holding every language already (LEFT in words.ts).
-LEFT = {"es", "films", "tracks", "psalms", "scenes3d", "street", "land", "store", "tongues", "web"}
+LEFT = {"es", "world", "films", "tracks", "psalms", "scenes3d", "street", "land", "store", "tongues", "web"}
 SKIP = {"id", "k", "ref", "refs", "c", "light", "sure", "fx", "h", "by", "code", "at", "words", "kind_"}
 REF = re.compile(r"(?:[1-3]?[A-Z]{2,3} \d+(?::\d+)?(?:-\d+)?[; ]*)+")
 

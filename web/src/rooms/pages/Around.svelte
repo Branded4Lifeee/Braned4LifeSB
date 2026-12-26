@@ -2,7 +2,7 @@
   // The hundred verses quoted by themselves most often, each with who it was
   // said to and what stands before and after it.
   import around from '../../lib/page/around.json';
-  import { host, named, t } from '../host';
+  import { host, named, t, tongue } from '../host';
   import Ref from '../parts/Ref.svelte';
   const all = Object.entries(around as unknown as Record<string, Record<string, string[]>>);
   const lang = document.documentElement.lang.slice(0, 2);
@@ -21,7 +21,7 @@
         <Ref at={ref} big />
         <dl><dt>{t('Who is speaking, and to whom')}</dt><dd>{lines[0]}</dd><dt>{t('Just before')}</dt><dd>{lines[1]}</dd><dt>{t('Just after')}</dt><dd>{lines[2]}</dd></dl>
       </article>
-    {:else}<button class="card" onclick={() => (open = ref)}><strong lang="en">{named(ref)}</strong><span>{lines[0]}</span></button>{/if}
+    {:else}<button class="card" onclick={() => (open = ref)}><strong lang={tongue()}>{named(ref)}</strong><span>{lines[0]}</span></button>{/if}
   {:else}<p class="gone">{t('Not one of the hundred. Open it in the reader and read a few lines more.')}</p>{/each}
 </div>
 

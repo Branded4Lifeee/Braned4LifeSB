@@ -1,7 +1,7 @@
 <script lang="ts">
   // Live one day as someone else: the light changes with the hour, and small
   // choices show what that life was like.
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import lives from '../content/lives.json';
   import Ref from '../parts/Ref.svelte';
   type Scene = [number, string, string, string, string?, [string, string][]?];
@@ -18,9 +18,9 @@
 
 {#if !life || !s}
   <p class="lead">{t('Pick a life. You wake up in it.')}</p>
-  {#each lives as l, n}<button class="hero pick" lang="en" onclick={() => { who = n; step(0); scrollTo(0, 0); }}><img src={host.art(ARTS[n], true)} alt="" /><span class="eyebrow">{l.when}</span><h2>{l.t}</h2></button>{/each}
+  {#each lives as l, n}<button class="hero pick" lang={tongue()} onclick={() => { who = n; step(0); scrollTo(0, 0); }}><img src={host.art(ARTS[n], true)} alt="" /><span class="eyebrow">{l.when}</span><h2>{l.t}</h2></button>{/each}
 {:else}
-  <div class="full" style="--a:{sky(s[0])[0]};--b:{sky(s[0])[1]}" lang="en">
+  <div class="full" style="--a:{sky(s[0])[0]};--b:{sky(s[0])[1]}" lang={tongue()}>
     <button class="shut" onclick={() => (who = null)} aria-label={t('Close')}>✕</button>
     <i class="sun" class:moon={s[0] < 6 || s[0] >= 19} style="left:{((s[0] % 24) / 24) * 100}%;top:{10 + Math.abs((s[0] % 24) - 13) * 1.3}%"></i>
     {#key i}

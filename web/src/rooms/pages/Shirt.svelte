@@ -1,7 +1,7 @@
 <script lang="ts">
   // Any verse, set for a shirt: shown on cloth, and saved as a file any print
   // shop can use.
-  import { host, named, refAt, t, typed } from '../host';
+  import { host, named, refAt, t, tongue, typed } from '../host';
   import { keep } from '../keep.svelte';
   import give from '../content/wear.json';
   import Look from '../parts/Look.svelte';
@@ -42,7 +42,7 @@
 {#if s.layout !== 'picture'}
   <h2>{t('Which words are large?')}</h2>
   <p class="note">{half ? t('Now tap the last word.') : t('Tap the first word, then the last.')}</p>
-  <div class="words" lang="en">{#each words as w, i (i)}<button aria-pressed={i >= s.from && i <= s.to} onclick={() => tap(i)}>{w}</button>{/each}</div>
+  <div class="words" lang={tongue()}>{#each words as w, i (i)}<button aria-pressed={i >= s.from && i <= s.to} onclick={() => tap(i)}>{w}</button>{/each}</div>
 {/if}
 {#if s.layout !== 'words'}
   <h2>{t('Which picture?')}</h2>

@@ -1,6 +1,6 @@
 <script lang="ts">
   // Every book outside the usual Bible as an artifact on a shelf.
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import vault from '../content/vault.json';
   const sections = vault.sections as unknown as Record<string, [string, string]>;
   const own = vault.books as unknown as Record<string, [string, string]>;
@@ -17,7 +17,7 @@
 </script>
 
 {#if b && facts}
-  <div class="case" lang="en">
+  <div class="case" lang={tongue()}>
     <div class="glass" class:calm={host.calm}><div class="book" style="--c:{tint(b)}"><span>{b.name}</span></div></div>
     <span class="eyebrow">{b.section}</span><h2>{b.name}</h2>
     <dl>{#if b.date}<dt>{t('Written')}</dt><dd>{b.date}</dd>{/if}<dt>{t('How it came to us')}</dt><dd>{facts[0]}</dd><dt>{t('Who kept it')}</dt><dd>{facts[1]}</dd><dt>{t('Length')}</dt><dd>{b.chapters === 1 ? t('1 chapter') : t('{n} chapters', { n: b.chapters })}</dd></dl>
@@ -27,8 +27,8 @@
 {:else}
   <p class="lead">{t('{n} books outside the usual Bible. Each has a story of its own: how old it is, where it turned up, and who kept it.', { n: all.length })}</p>
   <input type="search" bind:value={typed} placeholder={t('Find a book')} aria-label={t('Find a book')} />
-  {#if !typed.trim()}<div class="seg" lang="en">{#each SECT as s}<button aria-pressed={s === shelf} onclick={() => (shelf = s)}>{s}</button>{/each}</div><p class="note" lang="en">{sections[shelf][1]}</p>{/if}
-  <div class="shelf" lang="en">{#each books as x (x.id)}<button style="--c:{tint(x)}" onclick={() => { open = x.id; scrollTo(0, 0); }}><span>{x.name}</span></button>{/each}</div>
+  {#if !typed.trim()}<div class="seg" lang={tongue()}>{#each SECT as s}<button aria-pressed={s === shelf} onclick={() => (shelf = s)}>{s}</button>{/each}</div><p class="note" lang={tongue()}>{sections[shelf][1]}</p>{/if}
+  <div class="shelf" lang={tongue()}>{#each books as x (x.id)}<button style="--c:{tint(x)}" onclick={() => { open = x.id; scrollTo(0, 0); }}><span>{x.name}</span></button>{/each}</div>
   {#if !books.length}<p class="gone">{t('No book by that name here.')}</p>{/if}
 {/if}
 

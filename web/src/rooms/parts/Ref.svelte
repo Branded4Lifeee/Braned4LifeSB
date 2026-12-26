@@ -1,11 +1,11 @@
 <script lang="ts">
   // A verse in the Bible's own words, with its name under it, which opens it.
-  import { named, openRef, wordsOf } from '../host';
+  import { named, openRef, tongue, wordsOf } from '../host';
   let { at, big = false, bare = false }: { at: string; big?: boolean; bare?: boolean } = $props();
 </script>
 
 <figure class:big>
-  {#if !bare}<blockquote lang="en">{#await wordsOf(at)}&nbsp;{:then w}{w}{:catch}&nbsp;{/await}</blockquote>{/if}
+  {#if !bare}<blockquote lang={tongue()}>{#await wordsOf(at)}&nbsp;{:then w}{w}{:catch}&nbsp;{/await}</blockquote>{/if}
   <button onclick={() => openRef(at)}>{named(at)}</button>
 </figure>
 

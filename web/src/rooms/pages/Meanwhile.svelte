@@ -1,8 +1,11 @@
 <script lang="ts">
-  import { host, t } from '../host';
+  import { host, t, tongue } from '../host';
   import all from '../content/meanwhile.json';
   import { year } from '../map';
   import Ref from '../parts/Ref.svelte';
+  /** The places' names in Spanish; the file keeps them in English. */
+  const DONDE: Record<string, string> = { Sudan: 'Sudán', Britain: 'Britania', Mexico: 'México', Persia: 'Persia', Tunisia: 'Túnez', Greece: 'Grecia', 'The Americas': 'Las Américas', Egypt: 'Egipto', Lebanon: 'Líbano', Italy: 'Italia', Africa: 'África', Ethiopia: 'Etiopía', Turkey: 'Turquía', Iraq: 'Irak', Peru: 'Perú', Babylon: 'Babilonia' };
+  const place = (x: string) => (tongue() === 'es' ? DONDE[x] : undefined) ?? x;
   let i = $state(4);
   const m = $derived(all[i]);
 </script>
@@ -12,12 +15,12 @@
   <input type="range" min="0" max={all.length - 1} bind:value={i} aria-label={t('Year')} aria-valuetext={year(m.y)} />
 </div>
 {#key i}
-  <div lang="en" class="now" class:calm={host.calm}>
+  <div lang={tongue()} class="now" class:calm={host.calm}>
     <h2 class="big">{m.t}</h2>
     <Ref at={m.ref} />
     <p class="eyebrow and">{t('Meanwhile')}</p>
     <div class="cards">
-      {#each Object.entries(m.else) as [where, what], n (where)}<article class="card" style="--n:{n}"><h3>{where}</h3><p>{what}</p></article>{/each}
+      {#each Object.entries(m.else) as [where, what], n (where)}<article class="card" style="--n:{n}"><h3>{place(where)}</h3><p>{what}</p></article>{/each}
     </div>
   </div>
 {/key}

@@ -1,6 +1,6 @@
 <script lang="ts">
   // A small code inside a shirt opens this: the story and the verse behind it.
-  import { host, named, openRef, placeOf, t } from '../host';
+  import { host, named, openRef, placeOf, t, tongue } from '../host';
   import give from '../content/wear.json';
   import Listen from '../parts/Ref.svelte';
   import Look from '../parts/Look.svelte';
@@ -24,9 +24,9 @@
   <button class="btn wide" onclick={() => openRef(free)}>{t('Read the chapter')}</button>
 {:else if at < 0}
   <p class="lead">{t('A shirt starts a question. Sew or pin a small tag inside it, and whoever asks can scan it and hear the whole story.')}</p>
-  <div class="cards two">{#each give as x, i (x.k)}<button class="card pic" lang="en" onclick={() => { at = i; scrollTo(0, 0); }}><img src={host.art(x.art)} alt="" loading="lazy" /><strong>{x.t}</strong><span>{named(x.ref)}</span></button>{/each}</div>
+  <div class="cards two">{#each give as x, i (x.k)}<button class="card pic" lang={tongue()} onclick={() => { at = i; scrollTo(0, 0); }}><img src={host.art(x.art)} alt="" loading="lazy" /><strong>{x.t}</strong><span>{named(x.ref)}</span></button>{/each}</div>
 {:else}
-  <article lang="en">
+  <article lang={tongue()}>
     <div class="hero"><img src={host.art(p.art, true)} alt="" /><h2>{p.t}</h2></div>
     <p class="tale">{p.x}</p>
     <Listen at={p.ref} big />

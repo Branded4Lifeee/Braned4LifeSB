@@ -4,7 +4,7 @@ import { BUILDS, codeOf, fromCode, NIGHTS, pack, storyOn, TRUCK, unpack } from '
 import { readChild } from '../worker/siege/daily';
 
 const files: Record<string, Blob> = { a: new Blob(['first voice'], { type: 'audio/webm' }), b: new Blob(['second'], { type: 'audio/webm' }) };
-setHost({ state: null, save: () => {}, kept: async (n: string) => files[n] ?? null } as unknown as Host);
+await setHost({ state: null, save: () => {}, verses: async () => [], kept: async (n: string) => files[n] ?? null } as unknown as Host);
 
 describe('Kids and dads', () => {
   it('has what it promises', () => {

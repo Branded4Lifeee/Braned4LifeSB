@@ -1,6 +1,6 @@
 <script lang="ts">
   // The oldest bedtime words there are, over one child, by name.
-  import { host, named, placeOf, t } from '../host';
+  import { host, named, placeOf, t, tongue } from '../host';
   import { dad } from '../dads';
   import Child from '../parts/Child.svelte';
   import Listen from '../parts/Listen.svelte';
@@ -38,8 +38,8 @@
   <div class="hero"><img src={host.art(82, true)} alt="" /><h2>{t('Say it over them every night')}</h2><p>{t('Twenty seconds, with a hand on their head. Record it too, for the nights you are not there.')}</p></div>
   <Child {s} bind:name={child} />
   {#if child}
-    <blockquote lang="en"><b>{child}.</b> {words}</blockquote>
-    <div class="seg">{#each WORDS as _, i (i)}<button aria-pressed={pick === i} onclick={() => (pick = i)} lang="en">{label(i)}</button>{/each}</div>
+    <blockquote lang={tongue()}><b>{child}.</b> {words}</blockquote>
+    <div class="seg">{#each WORDS as _, i (i)}<button aria-pressed={pick === i} onclick={() => (pick = i)} lang={tongue()}>{label(i)}</button>{/each}</div>
     <p class="lead">{t('Then add one line of your own: something they did today that you are proud of.')}</p>
     {#if s.bless[child] && !again}
       <button class="btn wide" onclick={() => (playing = child)}>{t('Play it for {name}', { name: child })}</button>

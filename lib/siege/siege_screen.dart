@@ -414,8 +414,8 @@ class _SiegeScreenState extends State<SiegeScreen> {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     final kids = siege.settings.kidsMode;
-    // Siege's voice speaks English for now.
-    final speaks = Menus.code == 'en';
+    // The languages Siege's voice speaks.
+    final speaks = const {'en', 'es'}.contains(Menus.code);
     return ListenableBuilder(
       listenable: siege,
       builder: (context, _) {

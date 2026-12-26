@@ -55,7 +55,7 @@ void main() {
     final site = File('web/src/rooms/list.ts').readAsStringSync();
     final theirs = {
       for (final m in RegExp(
-        r"^  (world|life|home|daily|sight|make|sober|heart|dads|easy|giveout|wear|parish)\('(\w+)', msg\('([^']*)'\), msg\('([^']*)'\)",
+        r"^  (world|life|home|daily|sight|make|sober|heart|dads|easy|giveout|wear|parish|tongues|riders|giveback|onair)\('(\w+)', msg\('([^']*)'\), msg\('([^']*)'\)",
         multiLine: true,
       ).allMatches(site))
         '${m[1]}/${m[2]}': (m[3], m[4]),
@@ -66,7 +66,7 @@ void main() {
           for (final card in cards)
             '$wing/${card.key}': (card.title, card.under),
     };
-    expect(ours.length, 111);
+    expect(ours.length, 135);
     expect(ours, theirs);
   });
 
@@ -204,7 +204,7 @@ void main() {
     await tester.pumpAndSettle();
     final verses = window.answer(1)! as List;
     expect(verses.length, 57);
-    expect(verses[34], {'n': 35, 'text': 'Jesus wept.'});
+    expect(verses[34], {'n': 35, 'text': 'Jesus wept.', 'o': 34});
     expect(window.answer(2), [
       {'text': 'rain', 'day': '2026-05-02'},
     ]);
@@ -215,7 +215,7 @@ void main() {
 
     window.tell('save', '{"letters":{}}');
     expect(settings.rooms, '{"letters":{}}');
-    window.tell('sabbath', 11110000000000);
+    window.tell('sabbath', 11510000000000);
     expect(resting(settings), isTrue);
     window.tell('sabbath');
     expect(resting(settings), isFalse);

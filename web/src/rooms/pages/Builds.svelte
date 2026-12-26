@@ -1,6 +1,6 @@
 <script lang="ts">
   // Twenty things to make on a Saturday, each with its story.
-  import { host, isoDay, named, t, wordsOf } from '../host';
+  import { host, isoDay, named, t, tongue, wordsOf } from '../host';
   import { BUILDS, dad } from '../dads';
   import Paper from '../parts/Paper.svelte';
   import type { Block } from '../print/plain';
@@ -19,15 +19,15 @@
 </script>
 
 {#if B}
-  <div class="hero"><img src={host.storyArt(B.story)} alt="" /><h2 lang="en">{B.t}</h2><p lang="en">{B.time} · {t('Ages')} {B.ages}</p></div>
+  <div class="hero"><img src={host.storyArt(B.story)} alt="" /><h2 lang={tongue()}>{B.t}</h2><p lang={tongue()}>{B.time} · {t('Ages')} {B.ages}</p></div>
   <h2>{t('What you need')}</h2>
-  {#each B.need as x (x)}<label class="tick" lang="en"><input type="checkbox" bind:checked={have[`${on}${x}`]} />{x}</label>{/each}
-  <div class="card adult"><strong>{t('The grown-up part')}</strong><p lang="en">{B.adult}</p></div>
+  {#each B.need as x (x)}<label class="tick" lang={tongue()}><input type="checkbox" bind:checked={have[`${on}${x}`]} />{x}</label>{/each}
+  <div class="card adult"><strong>{t('The grown-up part')}</strong><p lang={tongue()}>{B.adult}</p></div>
   <h2>{t('How to make it')}</h2>
-  <ol lang="en">{#each B.steps as x}<li>{x}</li>{/each}</ol>
+  <ol lang={tongue()}>{#each B.steps as x}<li>{x}</li>{/each}</ol>
   <h2>{t('While the glue dries')}</h2>
-  <p class="big" lang="en">{#await wordsOf(B.ref) then w}{w}{/await} <cite>{named(B.ref)}</cite></p>
-  <p class="lead" lang="en">{B.talk}</p>
+  <p class="big" lang={tongue()}>{#await wordsOf(B.ref) then w}{w}{/await} <cite>{named(B.ref)}</cite></p>
+  <p class="lead" lang={tongue()}>{B.talk}</p>
   <button class="btn wide" class:soft={s.built[on]} onclick={() => { if (s.built[on]) delete s.built[on]; else s.built[on] = isoDay(); }}>{s.built[on] ? t('We built it. Tap to undo.') : t('We built it')}</button>
   <div class="gap"></div>
   <Paper soft name={B.t} label={t('Print the plan')} blocks={sheet} />
@@ -35,7 +35,7 @@
 {:else}
   <p class="lead">{t('Wood, scraps and an hour or two. Each one goes with a story, so there is something to talk about while the glue dries.')}</p>
   {#if n}<p class="note">{t('{n} of 20 built', { n })}</p>{/if}
-  <div class="grid">{#each BUILDS as b, i (b.t)}<button class:done={s.built[i]} onclick={() => { on = i; scrollTo(0, 0); }}><img src={host.storyArt(b.story)} alt="" loading="lazy" /><span><strong lang="en">{b.t}</strong><small lang="en">{b.time} · {b.ages}</small></span></button>{/each}</div>
+  <div class="grid">{#each BUILDS as b, i (b.t)}<button class:done={s.built[i]} onclick={() => { on = i; scrollTo(0, 0); }}><img src={host.storyArt(b.story)} alt="" loading="lazy" /><span><strong lang={tongue()}>{b.t}</strong><small lang={tongue()}>{b.time} · {b.ages}</small></span></button>{/each}</div>
 {/if}
 
 <style>

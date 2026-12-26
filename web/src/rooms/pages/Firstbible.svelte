@@ -1,7 +1,7 @@
 <script lang="ts">
   // Handing a child their first Bible: ten minutes, with words for everyone,
   // and a page to keep in the front of it.
-  import { host, isoDay, named, placeOf, t, wordsOf } from '../host';
+  import { host, isoDay, named, placeOf, t, tongue, wordsOf } from '../host';
   import { dad } from '../dads';
   import { markPicture } from '../marks';
   import Child from '../parts/Child.svelte';
@@ -48,11 +48,11 @@
 <Child {s} bind:name={child} />
 <label>{t('The day')}<input type="date" bind:value={day} /></label>
 <label>{t('Who is it from?')}<input type="text" bind:value={s.by} maxlength="40" placeholder={t('Dad, Papa, Mom…')} /></label>
-<label>{t('The verse for the front')}<select bind:value={ref} lang="en">{#each PICKS.filter((r) => placeOf(r)) as r}<option value={r}>{named(r)}</option>{/each}</select></label>
+<label>{t('The verse for the front')}<select bind:value={ref} lang={tongue()}>{#each PICKS.filter((r) => placeOf(r)) as r}<option value={r}>{named(r)}</option>{/each}</select></label>
 <label>{t('A line from you')}<textarea bind:value={line} maxlength="240" style="min-height:96px" placeholder={t('You can leave this empty')}></textarea></label>
 
 <h2>{t('What happens')}</h2>
-<ol>{#each STEPS as [a, b], i (i)}<li><strong>{a}</strong>{#if b}<p>{b}</p>{:else}<p class="verse" lang="en">{#await wordsOf(ref) then w}{w}{/await} <cite>{named(ref)}</cite></p>{/if}</li>{/each}</ol>
+<ol>{#each STEPS as [a, b], i (i)}<li><strong>{a}</strong>{#if b}<p>{b}</p>{:else}<p class="verse" lang={tongue()}>{#await wordsOf(ref) then w}{w}{/await} <cite>{named(ref)}</cite></p>{/if}</li>{/each}</ol>
 <Paper name={t('First Bible day')} label={t('Print the page and the words')} blocks={sheet} />
 <button class="btn soft wide top" disabled={busy || !child} onclick={picture}>{t('A picture to send to family')}</button>
 

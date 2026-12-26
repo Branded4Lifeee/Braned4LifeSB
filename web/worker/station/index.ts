@@ -2,7 +2,7 @@
 // site, the app, cars, speakers and, one day, a transmitter; and what is on, at
 // /StudyBible/api/station. The recordings and their list are in the release
 // "radio-1" (tool/station/build.py).
-import { DAY, FRAME, RATE, dayOf, dayStart, onAir, type Piece, type Station } from './clock';
+import { DAY, FRAME, RATE, aired, dayOf, dayStart, nextOf, onAir, secondsOf, type Piece, type Station } from './clock';
 import type { Tally } from './heard';
 
 const FILES = 'https://github.com/Branded4Lifeee/Braned4LifeSB/releases/download/radio-1';
@@ -124,10 +124,41 @@ function live(list: Station, ctx: ExecutionContext, files: string, tally?: Tally
 
 const told = (p: Piece) => ({ start: Math.round(p.start), secs: Math.round(p.secs), show: p.show, what: p.what, title: p.recording[0], ref: p.recording[1] });
 
-/** /StudyBible/api/station and /StudyBible/api/station/live.mp3 */
+const xml = (s: string) => s.replace(/[<>&"']/g, (c) => `&#${c.charCodeAt(0)};`);
+const SITE = 'https://branded4life.net/StudyBible';
+/** The weekly show as a podcast. */
+export function podcast(list: Station, now: number): string {
+  const { name, under } = list.weekly;
+  const about = `${under}. Every week: one story from the Bible about somebody God was not done with. From Radio Branded.`;
+  const items = aired(list, now).map(({ slug, at, recording: [title, ref, , , size] }) => {
+    const secs = Math.round(size / RATE);
+    return `<item><title>${xml(title)}</title><description>${xml(ref)}</description><guid isPermaLink="false">rough-road-${xml(slug)}</guid><pubDate>${new Date(at * 1000).toUTCString()}</pubDate><link>${SITE}/onair/missed#${xml(slug)}</link><enclosure url="${SITE}/api/station/show/${xml(slug)}.mp3" length="${size}" type="audio/mpeg"/><itunes:duration>${secs}</itunes:duration></item>`;
+  });
+  return `<?xml version="1.0" encoding="UTF-8"?><rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>${xml(name)}</title><link>${SITE}/onair/missed</link><atom:link href="${SITE}/api/station/podcast.xml" rel="self" type="application/rss+xml"/><language>en</language><description>${xml(about)}</description><itunes:author>Radio Branded</itunes:author><itunes:explicit>false</itunes:explicit><itunes:category text="Religion &amp; Spirituality"><itunes:category text="Christianity"/></itunes:category><itunes:image href="${SITE}/podcast.jpg"/>${items.join('')}</channel></rss>`;
+}
+
+/** One finished show out of the file it is in, or the part of it a player asks for. */
+async function episode(request: Request, list: Station, slug: string, files: string, get: Fetch): Promise<Response> {
+  const found = aired(list, Date.now() / 1000).find((e) => e.slug === slug);
+  if (!found) return new Response('Not found', { status: 404 });
+  const [, , file, first, size] = found.recording;
+  const asked = /^bytes=(\d*)-(\d*)$/.exec(request.headers.get('range') ?? '');
+  let from = 0, to = size - 1;
+  if (asked && asked[1]) { from = Number(asked[1]); if (asked[2]) to = Math.min(to, Number(asked[2])); }
+  else if (asked?.[2]) from = Math.max(0, size - Number(asked[2]));
+  if (from > to) return new Response(null, { status: 416, headers: { 'content-range': `bytes */${size}` } });
+  const headers: Record<string, string> = { 'content-type': 'audio/mpeg', 'accept-ranges': 'bytes', 'content-length': String(to - from + 1), 'cache-control': 'public, max-age=86400', 'access-control-allow-origin': '*', ...(asked ? { 'content-range': `bytes ${from}-${to}/${size}` } : {}) };
+  if (request.method === 'HEAD') return new Response(null, { status: asked ? 206 : 200, headers });
+  const got = await get(`${files}/${file}`, { headers: { range: `bytes=${first + from}-${first + to}` } });
+  if (got.status !== 206) return new Response(null, { status: 502 });
+  return new Response(got.body, { status: asked ? 206 : 200, headers });
+}
+
+/** /StudyBible/api/station and what is under it: live.mp3, shows, show/<name>.mp3, podcast.xml, next?ref=PSA 23 */
 export async function stationApi(request: Request, rest: string, ctx: ExecutionContext, files = FILES, tally?: Tally): Promise<Response> {
   if (request.method !== 'GET' && request.method !== 'HEAD') return new Response(null, { status: 405 });
-  if (rest !== '' && rest !== '/live.mp3') return new Response('Not found', { status: 404 });
+  const show = /^\/show\/([a-z0-9-]{4,60})\.mp3$/.exec(rest)?.[1];
+  if (!show && !['', '/live.mp3', '/shows', '/podcast.xml', '/next'].includes(rest)) return new Response('Not found', { status: 404 });
   const list = await station(ctx, files);
   if (!list) return Response.json({ error: 'Radio Branded is not on the air right now.' }, { status: 503, headers: { 'retry-after': '60' } });
   if (rest === '/live.mp3') {
@@ -135,9 +166,23 @@ export async function stationApi(request: Request, rest: string, ctx: ExecutionC
     return live(list, ctx, files, tally);
   }
   const now = Date.now() / 1000;
+  if (show) return episode(request, list, show, files, fetch);
+  const open = { 'cache-control': 'public, max-age=300', 'access-control-allow-origin': '*' };
+  if (rest === '/podcast.xml') return new Response(podcast(list, now), { headers: { ...open, 'content-type': 'application/rss+xml; charset=utf-8' } });
+  if (rest === '/shows') return Response.json({ name: list.weekly.name, shows: aired(list, now).map(({ slug, at, recording: r }) => ({ slug, at, title: r[0], ref: r[1], secs: Math.round(secondsOf(r)) })) }, { headers: open });
+  const url = new URL(request.url);
+  if (rest === '/next') {
+    const ref = url.searchParams.get('ref') ?? '';
+    if (!/^[A-Z0-9]{3} \d{1,3}$/.test(ref)) return new Response('Not found', { status: 404 });
+    return Response.json({ time: now, next: nextOf(list, ref, now).map(told) }, { headers: { ...open, 'cache-control': 'public, max-age=60' } });
+  }
+  const back = Math.min(6, Math.max(0, Number(url.searchParams.get('back')) || 0)) * 3600;
+  const was = back ? [...(now - back < dayStart(now) ? dayOf(list, dayStart(now) - DAY) : []), ...dayOf(list, dayStart(now))].filter((p) => p.start + p.secs > now - back && p.start <= now && p.what !== 'name' && p.what !== 'hush').map(told) : undefined;
   return Response.json(
     {
       time: now,
+      ...(was ? { was } : {}),
+      ...(list.blocks?.length ? { blocks: list.blocks.map(({ id, name, under, hour, days }) => ({ id, name, under, hour, days })) } : {}),
       on: onAir(list, now, 3 * 3600).filter((p) => p.what !== 'name' && p.what !== 'hush').map(told),
       shows: list.shows.map(({ id, from, name, under }) => ({ id, from, name, under })),
       weekly: { name: list.weekly.name, under: list.weekly.under, on: list.weekly.on, latest: list.weekly.episodes.at(-1)?.[0] ?? null },

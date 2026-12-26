@@ -10,7 +10,12 @@ export interface Piece {
 }
 
 /** "1 Corinthians 13:4–7" the way a person says it. */
-export function spokenName(name: string): string {
+export function spokenName(name: string, es = false): string {
+  if (es)
+    return name
+      .replace(/^([123]) /, (_, n) => `${['Primera', 'Segunda', 'Tercera'][n - 1]} de `)
+      .replace(/(\d+):(\d+)/g, '$1, $2')
+      .replace(/\s*[–-]\s*/g, ' al ');
   return name
     .replace(/^1 /, 'First ')
     .replace(/^2 /, 'Second ')
@@ -40,7 +45,7 @@ function cut(s: string, most: number): string[] {
 
 /** Sentences, not broken after "St." or an initial. */
 export function sentences(s: string): string[] {
-  const parts = s.split(/(?<=[.!?…]["”’')]*)\s+(?=["“‘'(]*[A-Z0-9])/);
+  const parts = s.split(/(?<=[.!?…]["”’')]*)\s+(?=["“‘'(¿¡]*[A-ZÁÉÍÓÚÑ0-9])/);
   const out: string[] = [];
   for (const p of parts) {
     if (out.length && /(^|\s)(?:[A-Z]|St|Dr|Mr|Mrs|Ms|vs|cf|ch|v)\.$/.test(out[out.length - 1])) out[out.length - 1] += ` ${p}`;
@@ -51,6 +56,8 @@ export function sentences(s: string): string[] {
 
 export interface Lookups {
   name: (ref: string) => string;
+  /** In Spanish. */
+  es?: boolean;
   /** The words of a passage. */
   verse: (ref: string) => Promise<string>;
   /** How an original word sounds, or ''. */
@@ -66,14 +73,14 @@ export async function pieces(answer: string, look: Lookups): Promise<Piece[]> {
   for (const b of blocks(answer)) {
     if (b.kind === 'quote') {
       const words = (await look.verse(b.ref).catch(() => '')).trim();
-      add(`${spokenName(look.name(b.ref))}.`, 0.35);
+      add(`${spokenName(look.name(b.ref), look.es)}.`, 0.35);
       if (words) add(words, 0.7);
       continue;
     }
     let s = '';
     for (const p of b.parts) {
       if (p.t === 'text') s += p.s;
-      else if (p.t === 'ref') s += spokenName(look.name(p.ref));
+      else if (p.t === 'ref') s += spokenName(look.name(p.ref), look.es);
       else s += (await look.word(p.strong).catch(() => '')) || '';
     }
     s = s.replace(/\(\s*\)/g, '').replace(/\s+([.,;:!?])/g, '$1').replace(/\s+/g, ' ').trim();

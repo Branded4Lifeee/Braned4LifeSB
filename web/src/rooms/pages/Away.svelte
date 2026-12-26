@@ -1,7 +1,7 @@
 <script lang="ts">
   // Thirty nights in a parent's voice, recorded in one evening. The child opens
   // one a night. They travel to the child's phone as one file.
-  import { host, isoDay, named, t, wordsOf } from '../host';
+  import { host, isoDay, named, t, tongue, wordsOf } from '../host';
   import { dad, minutes, NIGHTS, nightOf, pack, type Nights } from '../dads';
   import Child from '../parts/Child.svelte';
   import Listen from '../parts/Listen.svelte';
@@ -66,10 +66,10 @@
 
 {#if on >= 0 && M}
   <p class="count">{t('Night {n} of 30', { n: on + 1 })}</p>
-  <h2 lang="en">{NIGHTS[on].t}</h2>
-  <blockquote lang="en">{#await wordsOf(NIGHTS[on].ref) then w}{w}{/await} <cite>{named(NIGHTS[on].ref)}</cite></blockquote>
-  <p class="lead" lang="en">{NIGHTS[on].read}</p>
-  <p class="lead say" lang="en">“{NIGHTS[on].say}”</p>
+  <h2 lang={tongue()}>{NIGHTS[on].t}</h2>
+  <blockquote lang={tongue()}>{#await wordsOf(NIGHTS[on].ref) then w}{w}{/await} <cite>{named(NIGHTS[on].ref)}</cite></blockquote>
+  <p class="lead" lang={tongue()}>{NIGHTS[on].read}</p>
+  <p class="lead say" lang={tongue()}>“{NIGHTS[on].say}”</p>
   {#key on}<div class="sticky low card"><Recorder {done} /></div>{/key}
   {#if failed}<p class="warn" role="alert">{failed}</p>{/if}
   <div class="line even"><button class="btn soft" onclick={() => (on = -1)}>{t('Stop here')}</button><button class="btn soft" onclick={() => { on = (on + 1) % 30; scrollTo(0, 0); }}>{t('Skip this one')}</button></div>
@@ -77,7 +77,7 @@
   {#each ready as { x, i } (i)}
     {@const now = open(x)}{@const last = now.at(-1)}
     {#if last !== undefined}
-      <button class="tonight" onclick={() => (playing = { set: i, n: last })}><img src={pic(last)} alt="" /><span><small>{x.child ? t('For {name}', { name: x.child }) : ''}</small><strong lang="en">{NIGHTS[last].t}</strong><small>{x.heard[last] ? t('Heard. A new one opens tomorrow.') : t('Tonight’s is ready')}</small></span></button>
+      <button class="tonight" onclick={() => (playing = { set: i, n: last })}><img src={pic(last)} alt="" /><span><small>{x.child ? t('For {name}', { name: x.child }) : ''}</small><strong lang={tongue()}>{NIGHTS[last].t}</strong><small>{x.heard[last] ? t('Heard. A new one opens tomorrow.') : t('Tonight’s is ready')}</small></span></button>
       <div class="dots">{#each Object.keys(x.tapes).map(Number).sort((a, b) => a - b) as n, k (n)}<button disabled={!now.includes(n)} class:heard={x.heard[n]} onclick={() => (playing = { set: i, n })} aria-label={t('Night {n} of 30', { n: k + 1 })}>{k + 1}</button>{/each}</div>
     {/if}
     {#if !host.kids}<button class="less" onclick={() => remove(i)}>{sure === i ? t('Tap again to delete') : t('Delete these nights')}</button>{/if}

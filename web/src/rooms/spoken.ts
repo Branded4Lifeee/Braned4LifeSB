@@ -12,6 +12,29 @@ export type Wish =
 const ONES = 'zero one two three four five six seven eight nine ten eleven twelve thirteen fourteen fifteen sixteen seventeen eighteen nineteen'.split(' ');
 const TENS = '_ _ twenty thirty forty fifty sixty seventy eighty ninety'.split(' ');
 const FIRST: Record<string, string> = { first: '1', second: '2', third: '3', '1st': '1', '2nd': '2', '3rd': '3' };
+const UNOS = 'cero uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece catorce quince dieciseis diecisiete dieciocho diecinueve veinte veintiuno veintidos veintitres veinticuatro veinticinco veintiseis veintisiete veintiocho veintinueve'.split(' ');
+const DIEZ = '_ _ _ treinta cuarenta cincuenta sesenta setenta ochenta noventa'.split(' ');
+const PRIMERO: Record<string, string> = { primera: '1', primero: '1', primer: '1', segunda: '2', segundo: '2', tercera: '3', tercero: '3', tercer: '3' };
+/** "ciento diecinueve" to "119". */
+export function cifras(text: string): string {
+  const out: string[] = [];
+  let sum = 0;
+  let had = false;
+  const end = () => { if (had) out.push(String(sum)); sum = 0; had = false; };
+  const words = text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').replace(/[-–]/g, ' ').replace(/[.,;:?!¿¡]+/g, ' ').split(/\s+/).filter(Boolean);
+  words.forEach((w, i) => {
+    const one = UNOS.indexOf(w);
+    const ten = DIEZ.indexOf(w);
+    if (w === 'cien' || w === 'ciento') { end(); sum = 100; had = true; }
+    else if (one >= 0) { if (had && !(sum === 100 || (words[i - 1] === 'y' && one < 10))) end(); sum += one; had = true; }
+    else if (ten > 2) { if (had && sum !== 100) end(); sum += ten * 10; had = true; }
+    else if (w === 'y' && had && sum % 100 >= 30 && UNOS.indexOf(words[i + 1]) > 0) return;
+    else { end(); out.push(PRIMERO[w] ?? w); }
+  });
+  end();
+  return out.join(' ').replace(/\b([123]) (?:de|a los|carta a los) /g, '$1 ');
+}
+
 /** "one hundred and nineteen" to "119", wherever it stands in [text]. */
 export function digits(text: string): string {
   const out: string[] = [];
@@ -42,11 +65,11 @@ function off(a: string, b: string): number {
   }
   return row[b.length];
 }
-const ALSO: Record<string, string> = { psalms: 'PSA', psalm: 'PSA', songs: 'PSA', revelations: 'REV', acts: 'ACT', 'the acts': 'ACT', 'song of songs': 'SNG', 'song of solomon': 'SNG', job: 'JOB', jobe: 'JOB', phillipians: 'PHP' };
+const ALSO: Record<string, string> = { psalms: 'PSA', psalm: 'PSA', songs: 'PSA', revelations: 'REV', acts: 'ACT', 'the acts': 'ACT', 'song of songs': 'SNG', 'song of solomon': 'SNG', salmo: 'PSA', cantar: 'SNG', 'cantar de los cantares': 'SNG', 'los hechos': 'ACT', mateo: 'MAT', revelacion: 'REV', 'san juan': 'JHN', 'san mateo': 'MAT', 'san marcos': 'MRK', 'san lucas': 'LUK', job: 'JOB', jobe: 'JOB', phillipians: 'PHP' };
 
 /** The passage named in [text]: "read me psalm 23", "john three sixteen". */
-export function passageIn(text: string, books: BookName[]): Place | null {
-  const words = flat(digits(text).replace(/[:.,]/g, ' ')).split(/\s+/);
+export function passageIn(text: string, books: BookName[], es = false): Place | null {
+  const words = flat((es ? cifras : digits)(text).replace(/[:.,]/g, ' ')).split(/\s+/);
   let best: { at: number; long: number; book: BookName; miss: number } | null = null;
   for (let i = 0; i < words.length; i++)
     for (let n = Math.min(4, words.length - i); n; n--) {
@@ -60,14 +83,31 @@ export function passageIn(text: string, books: BookName[]): Place | null {
       }
     }
   if (!best) return null;
-  const rest = words.slice(best.at + best.long).filter((w) => w !== 'chapter' && w !== 'verse' && w !== 'number');
+  const rest = words.slice(best.at + best.long).filter((w) => w !== 'chapter' && w !== 'verse' && !/^(number|capitulo|versiculo|numero|el|y)$/.test(w));
   const chapter = /^\d+$/.test(rest[0] ?? '') ? Number(rest[0]) : 1;
   if (chapter < 1 || chapter > best.book.chapters) return null;
   return { book: best.book.id, chapter, ...(/^\d+$/.test(rest[1] ?? '') ? { verse: Number(rest[1]) } : {}) };
 }
 
-export function wishOf(text: string, books: BookName[]): Wish {
+export function wishOf(text: string, books: BookName[], es = false): Wish {
   const s = ` ${flat(text)} `;
+  if (es) {
+    const call = /\b(?:llama|llamar|llame|marca|marcar|telefonea)(?: a| al)?(?: mi| la| el)? ([a-z ]+?) *$/.exec(s.trim());
+    if (call) return { do: 'call', name: call[1] };
+    const place = passageIn(text, books, true);
+    if (place) return { do: 'read', place };
+    const has = (r: RegExp) => r.test(s);
+    if (has(/ (para|parar|alto|basta|silencio|callate|detente|pausa) /)) return { do: 'stop' };
+    if (has(/ (siguiente|proximo|adelante|salta) /)) return { do: 'next' };
+    if (has(/ (atras|anterior|antes) /)) return { do: 'back' };
+    if (has(/ (otra vez|de nuevo|repite|desde el principio|desde el comienzo) /)) return { do: 'again' };
+    if (has(/ (radio|musica|estacion|emisora|cancion|canciones) /)) return { do: 'radio' };
+    if (has(/ (historia|historias|cuento) /)) return { do: 'story' };
+    if (has(/ (ora|orar|oracion|reza|rezar|padre nuestro) /)) return { do: 'pray' };
+    if (has(/ (sigue|seguir|continua|continuar|lee|leer|leeme|empieza|biblia|donde ibamos) /)) return { do: 'go' };
+    if (has(/ (ayuda|que puedo) /)) return { do: 'help' };
+    return null;
+  }
   const call = /\b(?:call|phone|ring|dial) (?:up )?(?:my )?([a-z ]+?) *$/.exec(s.trim());
   if (call) return { do: 'call', name: call[1] };
   const place = passageIn(text, books);
