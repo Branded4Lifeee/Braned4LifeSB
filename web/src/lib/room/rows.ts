@@ -50,7 +50,7 @@ export const ROWS: Record<string, Row> = {
   family: { title: msg('Family'), pages: ['stories', 'games', 'home/altar', 'home/tonight', 'home/voice', 'home/draw', 'home/school', 'home/youth', 'home/doors', 'life/marriage', 'discover/coloring'] },
   together: { title: msg('Together'), pages: ['together', 'messages', 'live', 'gallery'] },
   church: { title: msg('Church and sharing'), pages: ['church', 'sermons', 'home/street', 'home/kit', 'make/print', 'make/tap', 'home/card', 'discover/stickers'] },
-  you: { title: msg('Yours'), pages: ['mine', 'studies', 'notebook', 'recap', 'page/look', 'settings', 'discover/iphone', 'about', 'privacy', 'terms'] },
+  you: { title: msg('Yours'), pages: ['mine', 'studies', 'notebook', 'recap', 'page/look', 'settings', 'easy/gone', 'easy/lock', 'easy/safe', 'easy/bells', 'easy/offline', 'discover/iphone', 'about', 'privacy', 'terms'] },
 };
 
 // Each page's picture: d is an engraving (its number), p a painting and t an
@@ -208,6 +208,11 @@ export const PICTURE: Record<string, string> = {
   'recap': 't10178',
   'page/look': 'p436416',
   'settings': 'd1',
+  'easy/gone': 'd73',
+  'easy/lock': 'd39',
+  'easy/safe': 'd40',
+  'easy/bells': 't07380',
+  'easy/offline': 'd8',
   'discover/iphone': 't05938',
   'about': 't07068',
   'privacy': 'd91',

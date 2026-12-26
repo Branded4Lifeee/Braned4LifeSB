@@ -43,5 +43,10 @@
 {"say":["phone addiction","scrolling too much","off my phone"],"open":["life/swap","life/sabbath"]},
 {"say":["spanish","español","my family speaks spanish"],"open":["tongues/leer","tongues/bridge","giveout/streetcards"]},
 {"say":["christmas","easter"],"open":["home/doors","world/week","feasts"]},
-{"say":["give a bible","someone needs a bible"],"open":["giveback/sendbible","make/print"]}
+{"say":["give a bible","someone needs a bible"],"open":["giveback/sendbible","make/print"]},
+{"say":["deleted by mistake","i lost my note","undo","get it back"],"open":["easy/gone"]},
+{"say":["lock","password","someone reads my phone","keep it private"],"open":["easy/lock","easy/safe"]},
+{"say":["new phone","backup","my phone broke"],"open":["easy/safe","settings"]},
+{"say":["notification","reminder","remind me","quiet at night"],"open":["easy/bells"]},
+{"say":["no signal","no internet","offline","airplane","download"],"open":["easy/offline"]}
 ]

@@ -24,6 +24,7 @@ import { forgetMessages, exportMessages, tidyMessages } from './messages';
 import { forgetThings, exportThings } from './things';
 import { exportCoins } from './coins';
 import { forgetPush } from './push';
+import { forgetVault } from './vault';
 import { oauth, waysIn, type OAuthEnv } from './oauth';
 
 /** The little of D1 used here (the tests run it on SQLite). */
@@ -83,7 +84,7 @@ const MAX_PASSKEYS = 10;
 const MAX_SESSIONS = 20;
 
 /** Requests per hour from one address, by action. */
-export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600, oauth: 30, syncPut: 600, share: 60, group: 30, chat: 240, message: 600, msgGroup: 20, msgJoin: 30, voice: 120, push: 60, live: 600, liveOpen: 400, room: 30, roomLook: 300, media: 120, call: 30, coins: 300, tale: 60, taleLook: 600, problem: 20, circle: 60, pairs: 200, said: 60, talk: 300, sheet: 20, sheetLine: 200, sentIn: 20, vote: 10, praying: 6 };
+export const LIMITS: Record<string, number> = { register: 10, login: 30, change: 120, email: 10, emailTo: 5, notes: 600, oauth: 30, syncPut: 600, share: 60, group: 30, chat: 240, message: 600, msgGroup: 20, msgJoin: 30, voice: 120, push: 60, live: 600, liveOpen: 400, room: 30, roomLook: 300, media: 120, call: 30, coins: 300, tale: 60, taleLook: 600, problem: 20, circle: 60, pairs: 200, said: 60, talk: 300, sheet: 20, sheetLine: 200, sentIn: 20, vote: 10, praying: 6, vault: 600 };
 
 /** Where an account's notes are kept in the R2 bucket. */
 const notesAt = (user: string) => `notes/${user}/`;
@@ -576,6 +577,7 @@ export async function account(request: Request, rest: string, env: Env, now = Da
     const body = await readBody(request);
     if (body?.confirm !== 'delete') return fail('That did not work. Try again.', 400);
     if (env.FILES) await deleteAll({ FILES: env.FILES }, notesAt(session.user));
+    if (env.FILES) await forgetVault(env.FILES, session.user);
     await forgetUser(db, env.FILES as unknown as MemoryFiles | undefined, session.user);
     await forgetMessages(db, session.user);
     await forgetThings(db, session.user);

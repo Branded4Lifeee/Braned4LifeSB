@@ -1,7 +1,7 @@
 // The rooms: the app's one-file copy is up to date, every page has a place in
 // Explore, and a story recorded far away reaches only the family it is for.
 import { describe, expect, it } from 'vitest';
-import { existsSync, readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 // @ts-expect-error A plain script, without types.
 import { OUT, stamp } from '../scripts/rooms.mjs';
 import { easter, season } from '../src/rooms/easter';
@@ -20,11 +20,14 @@ describe('the rooms', () => {
     expect(page).not.toMatch(/\bfetch\(/);
   });
   it('every page is in its wing once, and has its own component', () => {
-    expect(ROOM_PAGES.length).toBe(135);
+    expect(ROOM_PAGES.length).toBe(140);
     const placed = Object.entries(WINGS).flatMap(([wing, w]) => w.groups.flatMap(([, keys]) => keys.map((k) => `${wing}/${k}`)));
     expect(placed.sort()).toEqual(ROOM_PAGES.map((p) => `${p.wing}/${p.key}`).sort());
-    const frame = readFileSync('src/rooms/Rooms.svelte', 'utf8');
-    for (const p of ROOM_PAGES) expect(frame, p.key).toMatch(new RegExp(`\\b${p.key}: \\w+[,\\s]`));
+    const there = readdirSync('src/rooms/pages').map((n) => n.slice(0, -7).toLowerCase());
+    for (const p of ROOM_PAGES) {
+      expect(there).toContain(p.key);
+      expect(existsSync(`../assets/rooms/page-${p.key}.js`), p.key).toBe(true);
+    }
   });
   it('a large engraving is asked for only where there is one', () => {
     for (let n = 1; n <= 93; n++) if (artPath(n, true).includes('hero')) expect(existsSync(`../assets/${artPath(n, true)}`), String(n)).toBe(true);

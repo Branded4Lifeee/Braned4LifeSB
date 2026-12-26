@@ -1,0 +1,2 @@
+b4lGive("part-letters-BTn7vT7k.js",function(require,module,exports){var e=require("./part-rolldown-runtime-BeOu8PzR.js").t({default:()=>t}),t=[`Dear God, right now I am afraid of…`,`Dear God, thank You for…`,`Dear God, I do not understand why…`,`Dear God, by the time I open this I hope…`,`Dear God, please look after…`,`Dear God, I want to remember…`];Object.defineProperty(exports,"n",{enumerable:!0,get:function(){return e}}),Object.defineProperty(exports,"t",{enumerable:!0,get:function(){return t}});
+});

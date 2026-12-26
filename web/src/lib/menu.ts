@@ -63,7 +63,7 @@ export const PAGES: Page[] = [
   { view: 'stories', title: msg('Story books'), part: 'library', also: 'children pictures' },
   { view: 'together', title: msg('Together'), part: 'together', also: 'friends group share room' },
   { view: 'mine', title: msg('You'), part: 'you', also: 'notes highlights bookmarks' },
-  { view: 'settings', title: msg('Settings'), part: 'you', also: 'account preferences options sync' },
+  { view: 'settings', title: msg('Settings'), part: 'you', also: 'account preferences options sync text size letters bigger language dark light look' },
   { view: 'studies', title: msg('Your studies'), part: 'you' },
   { view: 'gallery', title: msg('Public studies'), part: 'together', also: 'gallery community shared studies follow' },
   { view: 'sermons', title: msg('Sermon notes'), part: 'you', also: 'preach' },

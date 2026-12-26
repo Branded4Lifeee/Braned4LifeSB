@@ -14,6 +14,7 @@
   import { onChange, memories } from './user/store';
   import { saving } from './user/status.svelte';
   import BackupNudge from './BackupNudge.svelte';
+  import ForYou from './guide/ForYou.svelte';
   import DayStart from './DayStart.svelte';
   import Invite from './room/Invite.svelte';
   import { settings as chosen } from './settings.svelte';
@@ -43,6 +44,7 @@
     openTogether,
     openDevotional,
     openMoment,
+    openPage,
     held = [],
   }: {
     books: Book[];
@@ -55,6 +57,7 @@
     openFeasts: () => void;
     openLight: () => void;
     openMoment: (room: 'now' | 'discover' | 'home' | 'life' | 'daily', key: string) => void;
+    openPage: (view: string) => void;
     openPath: (id: string | null, step?: number | null) => void;
     openMemory: () => void;
     openYours: () => void;
@@ -280,6 +283,7 @@
   {/if}
 
   {#if newLook && !chosen.room && !chosen.roomAsked && !chosen.kids && !('B4L' in globalThis)}<Invite />{/if}
+  <ForYou open={openPage} />
   <DayStart open={(key) => openMoment('daily', key)} />
 
   <section class="next" aria-labelledby="next-title">

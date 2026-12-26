@@ -184,6 +184,13 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
     (msg('Easier words'), [
       _room('plain', msg('Plain words'), msg('A chapter in a few easy sentences, before you read it'), Icons.short_text),
     ]),
+    (msg('Keep it safe'), [
+      _room('gone', msg('Bring it back'), msg('Deleted by mistake? It waits here for 30 days'), Icons.restore),
+      _room('lock', msg('Lock a room'), msg('A number or your fingerprint opens it'), Icons.lock_outline),
+      _room('safe', msg('Locked backup'), msg('Private things, locked with your own code'), Icons.shield_outlined),
+      _room('bells', msg('Reminders'), msg('Every reminder in one place, and quiet hours'), Icons.notifications_none),
+      _room('offline', msg('Take it with me'), msg('Choose what works without a connection'), Icons.download_outlined),
+    ]),
   ],
   'giveout': [
     (msg('To print and give'), [

@@ -2,6 +2,7 @@
 // The reader's own work (notes, marks, plans) is kept in IndexedDB instead.
 import { isThemeName, type ThemeName } from './themes';
 import type { Recipe } from './page/look';
+import { power } from './power.svelte';
 
 export interface Place {
   book: number;
@@ -68,6 +69,14 @@ interface Stored {
   goOn: boolean;
   /** Kids mode: a brighter, simpler home of picture stories, and Siege answering for children. */
   kids: boolean;
+  /** What brought them here (assets/guide/tours.json): 'new', 'sober', 'ride', 'parent', 'lead' or ''. */
+  why: string;
+  /** Rooms turned off, as "church.wear" (lib/doors.ts). */
+  hide: string[];
+  /** No pictures or sound unless asked for. */
+  lowData: boolean;
+  /** Still and true black while the battery is low (power.svelte.ts). */
+  saver: boolean;
   /** Until when the site rests (rooms/pages/Sabbath.svelte); 0 when it does not. */
   sabbath: number;
 }
@@ -112,14 +121,18 @@ const defaults: Stored = {
   big: false,
   contrast: false,
   kids: false,
+  why: '',
+  hide: [],
+  lowData: false,
+  saver: true,
   sabbath: 0,
 };
 
 /** Puts the accessibility choices on <html>, where app.css reads them. */
-export function applyAccess(s: Pick<Stored, 'easy' | 'calm' | 'big' | 'contrast' | 'kids'>) {
+export function applyAccess(s: Pick<Stored, 'easy' | 'calm' | 'big' | 'contrast' | 'kids' | 'lowData' | 'saver'>) {
   const d = document.documentElement.dataset;
-  for (const k of ['easy', 'calm', 'big', 'contrast', 'kids'] as const) {
-    if (s[k]) d[k] = '1';
+  for (const k of ['easy', 'calm', 'big', 'contrast', 'kids', 'lowData'] as const) {
+    if (s[k] || (k === 'calm' && s.saver && power.low)) d[k] = '1';
     else delete d[k];
   }
 }
@@ -130,6 +143,7 @@ function read(): Stored {
     const s = { ...defaults, ...raw };
     if (!isThemeName(s.theme) || (s.theme === 'mine' && !s.own)) s.theme = defaults.theme;
     s.textSize = Math.min(MAX_TEXT, Math.max(MIN_TEXT, Number(s.textSize) || defaults.textSize));
+    if (!Array.isArray(s.hide)) s.hide = [];
     if (!LINE_SPACINGS.includes(s.lineSpacing)) s.lineSpacing = 1;
     return s;
   } catch {

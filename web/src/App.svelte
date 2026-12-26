@@ -5,20 +5,24 @@
   import Reader from './lib/Reader.svelte';
   import BookSheet from './lib/BookSheet.svelte';
   import DisplaySheet from './lib/DisplaySheet.svelte';
+  import { power, thrifty } from './lib/power.svelte';
   import { themes, themeNames, themeOf } from './lib/themes';
   import { books as loadBooks, type Book } from './lib/data';
   import { settings, persistSettings, type Place } from './lib/settings.svelte';
   import { parse, href } from './lib/route.svelte';
   import { at, local } from './lib/base';
   import Mine from './lib/Mine.svelte';
-  import Explore from './lib/Explore.svelte';
+  import Doors from './lib/Doors.svelte';
+  import Help from './lib/guide/Help.svelte';
+  import Tour from './lib/guide/Tour.svelte';
+  import { whereIs } from './lib/doors';
+  import { opened as noteOpened } from './lib/shelf.svelte';
   import Search from './lib/Search.svelte';
   import Command from './lib/Command.svelte';
   import Jump from './lib/Jump.svelte';
   import { newLook } from './lib/preview';
   import Embers from './lib/Embers.svelte';
   import { tick } from 'svelte';
-  import Tour from './lib/Tour.svelte';
   import Today from './lib/Today.svelte';
   import Siege from './lib/siege/Siege.svelte';
   import { siege, loadStatus as loadSiege, openSiege } from './lib/siege/siege.svelte';
@@ -178,6 +182,7 @@
   // The screening room (lib/room), an optional look: rows of posters for a home,
   // and four tabs. The app has its own look, and a Sabbath and the children's
   // home keep the classic one.
+  const uk = $derived(['GB', 'UK', 'GG', 'JE', 'IM'].includes(((country as string | null) ?? '').toUpperCase()));
   const screening = $derived(!inApp && newLook && !resting && !settings.kids ? roomLook(settings.room) : null);
   // Asked for once, not for each theme, so changing the theme leaves the page as it is.
   const roomOn = $derived(!!screening);
@@ -188,6 +193,37 @@
   /** The page now open, as the screening room's posters name it. */
   const pageKey = $derived(['world', 'life', 'home', 'daily', 'sight', 'make', 'sober', 'heart', 'dads', 'easy', 'giveout', 'wear', 'parish', 'tongues', 'riders', 'giveback', 'onair', 'now', 'discover', 'listen', 'page'].includes(view) ? `${view}/${subKey ?? ''}` : subKey ? '' : view);
   const ALONE = ['read', 'search', 'messages', 'live', 'games', 'maps', 'settings', 'about', 'privacy', 'terms', 'now/sos', 'now/breathe'];
+
+  /** Any page by its name in the menu: "maps", or "sober/ride" in two parts. */
+  function visit(v: string, k?: string | null) {
+    const [first, key = k ?? null] = v.split('/');
+    if (first === 'paths') openPath(null);
+    else if (first === 'plans') openPlan(null);
+    else if (key) openSub(first as View, key);
+    else show(first as View);
+  }
+  /** Opens a page and points at its first button (Siege was asked how). */
+  function point(v: string) {
+    visit(v);
+    let tries = 0;
+    const look = setInterval(() => {
+      const it = document.querySelector<HTMLElement>('main .btn:not(.soft), main button.primary, main .primary-wide');
+      if (!it && ++tries < 20) return;
+      clearInterval(look);
+      if (!it) return;
+      it.scrollIntoView({ block: 'center', behavior: calm() ? 'auto' : 'smooth' });
+      it.classList.add('pointed');
+      setTimeout(() => it.classList.remove('pointed'), 6000);
+    }, 200);
+  }
+  /** Back to the section of Explore a page stands in. */
+  function upFrom(v: string) {
+    const at = whereIs(v);
+    if (!at && v.startsWith('easy/')) return show('settings');
+    openSub('explore', at ? `${at[0].key}.${at[1].key}` : null);
+  }
+  const helpView = $derived(subKey && !['explore', 'plans', 'paths', 'today', 'settings', 'studies', 'stories', 'games', 'aramaic', 'sermons'].includes(view) ? `${view}/${subKey}` : view);
+  $effect(() => noteOpened(helpView));
 
   function openPoster(v: string) {
     if (v === 'siege') openSiege();
@@ -214,7 +250,8 @@
     scrollTo({ top: 0, behavior: 'instant' });
   }
 
-  const t = $derived(screening ?? themeOf(settings.theme, settings.own));
+  const chosen = $derived(themeOf(settings.theme, settings.own));
+  const t = $derived(screening ?? (power.low && settings.saver ? thrifty(chosen) : chosen));
   const book = $derived(books.find((b) => b.id === place.book));
 
   // Colours from the chosen look.
@@ -389,15 +426,15 @@
   }}
 />
 
-{#if touring}
-  <Tour done={() => { touring = false; try { localStorage.setItem('b4l.toured', '1'); localStorage.removeItem('b4l.tour'); } catch {} }} />
+{#if touring && books.length}
+  <Tour {books} {view} open={visit} go={(p) => go(p, 'pick')} done={() => { touring = false; try { localStorage.setItem('b4l.toured', '1'); localStorage.removeItem('b4l.tour'); } catch {} }} />
 {/if}
 {#if newLook}
 <Command
   bind:open={menu}
   {books}
   go={(p) => go(p, 'pick')}
-  show={(v) => (v === 'paths' ? openPath(null) : v === 'plans' ? openPlan(null) : v.includes('/') ? openSub(v.split('/')[0] as View, v.split('/')[1]) : show(v as View))}
+  show={visit}
   search={(words) => {
     searchFor = words;
     show('search');
@@ -442,13 +479,14 @@
       <svg viewBox="0 0 24 24" width="21" height="21" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z" /><path d="M12 7.5v6M9.5 9.5h5" /></svg>
     </button>
   {/if}
+  {#if view !== 'read'}<Help view={helpView} />{/if}
   <button class="tool type" onclick={() => (display = true)} aria-label={tr('Reading display')} aria-haspopup="dialog">Aa</button>
 </header>
 {/if}
 
 {#snippet room(key: string)}
   {#await import('./lib/Rooms.svelte') then { default: Rooms }}
-    {#key `${key} ${handed}`}<Rooms page={key} {books} {country} go={(p) => go(p, 'pick')} back={() => (key === 'begin' ? show('today') : screening || view === 'today' ? show(screening ? 'today' : 'explore') : openSub('explore', view === 'home' && settings.kids ? null : view))} visit={(v) => (v.includes('/') ? openSub(v.split('/')[0] as View, v.split('/')[1]) : show(v as View))} sabbath={(until) => { settings.sabbath = until ?? 0; minute = Date.now(); }} />{/key}
+    {#key `${key} ${handed}`}<Rooms page={key} {books} {country} go={(p) => go(p, 'pick')} back={() => (key === 'begin' ? show('today') : screening || view === 'today' ? show(screening ? 'today' : 'explore') : settings.kids ? show('today') : upFrom(`${view}/${key}`))} visit={visit} sabbath={(until) => { settings.sabbath = until ?? 0; minute = Date.now(); }} />{/key}
   {/await}
 {/snippet}
 
@@ -471,7 +509,7 @@
     {:else if finding && roomKit}
       {#await roomKit then { Find }}<Find open={openPoster} search={(words) => { searchFor = words; scrollTo({ top: 0, behavior: 'instant' }); }} />{/await}
     {:else if view === 'mine' || view === 'settings'}
-      <Mine part={view === 'settings' ? 'settings' : 'yours'} sub={view === 'settings' ? subKey : null} openSettings={(k) => openSub('settings', k)} {books} go={(p) => go(p, 'pick')} {incoming} {syncCode} openMemory={() => show('memory')} openPaths={() => openPath(null)} openPlans={() => openPlan(null)} openView={(v) => (v === 'studies' ? openSub('studies', null) : show(v))} />
+      <Mine {visit} part={view === 'settings' ? 'settings' : 'yours'} sub={view === 'settings' ? subKey : null} openSettings={(k) => openSub('settings', k)} {books} go={(p) => go(p, 'pick')} {incoming} {syncCode} openMemory={() => show('memory')} openPaths={() => openPath(null)} openPlans={() => openPlan(null)} openView={(v) => (v === 'studies' ? openSub('studies', null) : show(v))} />
     {:else if view === 'together'}
       {#await import('./lib/Together.svelte') then { default: Together }}<Together read={() => show('read')} openPlan={(k) => openPlan(k)} openStudy={(id) => openSub('studies', id)} openMessages={() => show('messages')} openLive={(k) => openSub('live', k)} />{/await}
     {:else if view === 'live'}
@@ -480,11 +518,11 @@
       {#await import('./lib/Messages.svelte') then { default: Messages }}<Messages openAccount={() => openSub('settings', 'account')} openLive={(k) => openSub('live', k)} />{/await}
     {:else if (view === 'now' || view === 'discover' || view === 'listen' || view === 'page') && subKey}
       {@const room = view}
-      {#await import('./lib/moments/Moments.svelte') then { default: Moments }}<Moments {room} page={subKey} {books} {country} go={(p) => go(p, 'pick')} back={() => (screening ? show('today') : openSub('explore', room))} />{/await}
+      {#await import('./lib/moments/Moments.svelte') then { default: Moments }}<Moments {room} page={subKey} {books} {country} go={(p) => go(p, 'pick')} back={() => (screening ? show('today') : upFrom(`${room}/${subKey}`))} />{/await}
     {:else if view === 'games'}
       {#await import('./lib/Games.svelte') then { default: Games }}<Games game={subKey} go={(p) => go(p, 'pick')} close={() => show('explore')} signIn={() => openSub('settings', 'account')} went={(k) => ((subKey = k), history.pushState(null, '', at(k ? `games/${k}` : 'games')))} />{/await}
     {:else if view === 'daily' || view === 'sight' || view === 'make' || view === 'sober' || view === 'heart' || view === 'dads' || view === 'easy' || view === 'giveout' || view === 'wear' || view === 'parish' || view === 'tongues' || view === 'riders' || view === 'giveback' || view === 'onair' || view === 'world' || view === 'life' || view === 'home' || view === 'explore' || view === 'study' || view === 'now' || view === 'discover' || view === 'listen' || view === 'page'}
-      <Explore {country} {held} opened={view === 'explore' ? subKey : view} onopen={(k) => openSub('explore', k)} open={(v, k) => (v === 'paths' ? openPath(null) : v === 'plans' ? openPlan(null) : k ? openSub(v as View, k) : show(v as View))} />
+      <Doors hidden={(v) => (v === 'radio' && uk) || (v === 'light' && held.includes('kjv'))} opened={view === 'explore' ? subKey : view} onopen={(k) => openSub('explore', k)} open={visit} />
     {:else if view === 'today' && settings.kids}
       {#await import('./lib/KidsHome.svelte') then { default: KidsHome }}<KidsHome {books} go={(p) => go(p, 'pick')} openStory={(k) => openSub('stories', k)} openTapes={(room) => openSub(room === 'tonight' ? 'home' : 'dads', room)} />{/await}
     {:else if view === 'today'}
@@ -504,6 +542,7 @@
         openTogether={() => show('together')}
         openDevotional={() => show('devotional')}
         openMoment={(room, key) => openSub(room, key)}
+        openPage={visit}
         {held}
       />
     {:else if view === 'prayer'}
@@ -669,7 +708,7 @@
   {#await import('./lib/station/Bar.svelte') then { default: Bar }}<Bar onopen={() => show('radio')} />{/await}
 {/if}
 {#if books.length && siege.on && !resting}
-  <Siege {books} {country} go={(p) => go(p, 'pick')} openAccount={() => openSub('settings', 'account')} openSermon={(id) => openSub('sermons', id)} pinIt={(pin) => { give({ pin }); openMake('make/wall'); }} />
+  <Siege showPage={point} {books} {country} go={(p) => go(p, 'pick')} openAccount={() => openSub('settings', 'account')} openSermon={(id) => openSub('sermons', id)} pinIt={(pin) => { give({ pin }); openMake('make/wall'); }} />
 {/if}
 
 <style>

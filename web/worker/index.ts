@@ -26,6 +26,7 @@ import { tidyKept } from './kept';
 import { tap } from './tap';
 import { publicStudies } from './public';
 import { coinsApi } from './coins';
+import { vaultApi } from './vault';
 import { problemsApi, tidyProblems } from './problems';
 import { giveApi, tidyGive } from './giveback';
 import { homeTick, sheetsApi, tidySheets } from './sheets';
@@ -181,6 +182,7 @@ export default {
     if (path === `${APP}api/pulpit` || path.startsWith(`${APP}api/pulpit/`)) return pulpitApi(request, path.slice(`${APP}api/pulpit`.length), env as never);
     if (path.startsWith(`${APP}api/live/`)) return liveApi(request, path.slice(`${APP}api/live`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/problems` || path.startsWith(`${APP}api/problems/`)) return problemsApi(request, path.slice(`${APP}api/problems`.length), env as never);
+    if (path === `${APP}api/vault` || path.startsWith(`${APP}api/vault/`)) return vaultApi(request, path.slice(`${APP}api/vault`.length), env as never);
     if (path === `${APP}api/sheets` || path.startsWith(`${APP}api/sheets/`)) return sheetsApi(request, path.slice(`${APP}api/sheets`.length), env as never, Date.now(), (p) => ctx.waitUntil(p));
     if (path === `${APP}api/give` || path.startsWith(`${APP}api/give/`)) return giveApi(request, path.slice(`${APP}api/give`.length), env as never);
     if (path === `${APP}api/circle` || path.startsWith(`${APP}api/circle/`)) return circleApi(request, path.slice(`${APP}api/circle`.length), env as never, (p) => ctx.waitUntil(p));

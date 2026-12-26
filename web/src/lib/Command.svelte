@@ -9,6 +9,7 @@
   import type { Place } from './settings.svelte';
   import { reference } from './search';
   import { placeName } from './refs';
+  import { pagesFor } from './guide/guide.svelte';
   import { PAGES, PARTS, fit, type Part } from './menu';
 
   let {
@@ -101,6 +102,10 @@
       return [...back, ...starts.filter((r) => !seen.has(r.id)).map((r) => ({ ...r, group: t('Go to') })), ...actions.slice(0, 4).map(actionRow)];
     }
     const out: Row[] = [];
+    for (const v of pagesFor(q)) {
+      const p = PAGES.find((x) => x.view === v);
+      if (p) out.push({ ...pageRow(p), group: t('For this') });
+    }
     const place = reference(q, books);
     if (place && /\d/.test(q)) {
       const name = `${placeName(place, books)}${place.verse ? `:${place.verse}` : ''}`;
@@ -117,7 +122,7 @@
     if (!(place && /\d/.test(q))) for (const b of scored(books, (b) => [b.name, b.code], 4)) out.push(bookRow(b));
     else for (const b of scored(books, (b) => [b.name], 3)) if (b.id !== place.book) out.push(bookRow(b));
     if (bookWords !== q && !place) for (const b of scored(books, (b) => [b.name], 2)) if (!out.some((r) => r.id === `book:${b.id}`)) out.push(bookRow(b));
-    for (const p of scored(PAGES, (p) => [t(p.title), p.title, ...(p.also ?? '').split(' ')], 6)) out.push(pageRow(p));
+    for (const p of scored(PAGES, (p) => [t(p.title), p.title, ...(p.also ?? '').split(' ')], 6)) if (!out.some((r) => r.id === `page:${p.view}`)) out.push(pageRow(p));
     for (const a of scored(actions, (a) => [a.title], 3)) out.push(actionRow(a));
     out.push({ id: 'search', group: t('Search'), title: t('Search the Bible for “{words}”', { words: q }), icon: 'search', run: () => search(q) });
     return out;

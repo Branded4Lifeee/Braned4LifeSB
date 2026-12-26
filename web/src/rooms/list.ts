@@ -123,6 +123,11 @@ export const ROOM_PAGES: RoomPage[] = [
   easy('setup', msg('Set it up for mom'), msg('Choose it on your phone, send it to theirs'), 'mother father grandparent elder large text setup help phone', 'M7 3h10v18H7z M10 18h4 M10 8l2-2 2 2 M12 6v7'),
   easy('booklets', msg('Giant print booklets'), msg('Psalms, John and prayers, ready to print'), 'nursing home hospital large print booklet psalms print', 'M5 4h14v16H5z M9 16l3-8 3 8 M10 13h4'),
   easy('plain', msg('Plain words'), msg('A chapter in a few easy sentences, before you read it'), 'easy simple summary understand plain language', 'M4 6h16v10H9l-5 4z M8 10h8 M8 13h5'),
+  easy('gone', msg('Bring it back'), msg('Deleted by mistake? It waits here for 30 days'), 'undo restore deleted trash bin recover lost note recording', 'M4 12a8 8 0 1 0 3-6.2 M4 4v5h5 M12 8v4l3 2'),
+  easy('lock', msg('Lock a room'), msg('A number or your fingerprint opens it'), 'pin password private hide fingerprint lock secret', 'M6 11V8a6 6 0 0 1 12 0v3 M5 11h14v10H5z M12 15v2'),
+  easy('safe', msg('Locked backup'), msg('Private things, locked with your own code'), 'backup copy encrypted new phone restore save private code', 'M4 4h16v15H4z M12 8a3.5 3.5 0 1 0 0 7 3.5 3.5 0 0 0 0-7z M7 19v2 M17 19v2'),
+  easy('bells', msg('Reminders'), msg('Every reminder in one place, and quiet hours'), 'notification alarm alert do not disturb quiet hours notes', 'M6 17V11a6 6 0 0 1 12 0v6l2 2H4z M10 21h4'),
+  easy('offline', msg('Take it with me'), msg('Choose what works without a connection'), 'download offline no signal airplane travel save data', 'M12 4v11 M7 10l5 5 5-5 M4 20h16'),
   giveout('prints', msg('Free posters and tracts'), msg('Print one at home and leave it somewhere'), 'poster tract print hang wall gospel free', 'M6 3h12v14H6z M9 21h6 M9 7h6 M9 11h6'),
   giveout('flyer', msg('A flyer in a minute'), msg('Type the event, get a poster, a post and a slide'), 'event poster social post slide church announcement cookout', 'M4 5h16v11H4z M8 20h8 M12 16v4 M8 9h8 M8 12h5'),
   giveout('streetcards', msg('Pocket cards'), msg('Ten to a sheet, in Spanish and five more languages'), 'spanish street card evangelism wallet business card tarjetas', 'M3 7h18v11H3z M6 11h6 M6 14h4 M15 11h3v3h-3z'),
@@ -250,6 +255,7 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
       [msg('No reading needed'), ['onebutton', 'pictures']],
       [msg('For someone you love'), ['setup', 'booklets']],
       [msg('Easier words'), ['plain']],
+      [msg('Keep it safe'), ['gone', 'lock', 'safe', 'bells', 'offline']],
     ],
   },
   giveout: {
@@ -307,3 +313,22 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
     ],
   },
 };
+
+/** Pages that do nearly the same thing stand behind one card, and share a row of names at the top of the page. */
+export const JOINED: { title: string; under: string; keys: string[] }[] = [
+  { title: msg('Print and hand out'), under: msg('Posters, flyers, pocket cards and a shelter kit'), keys: ['prints', 'flyer', 'streetcards', 'shelter'] },
+  { title: msg('Your voice for your kids'), under: msg('Stories, a blessing, thirty nights, two homes'), keys: ['shelf', 'blessing', 'away', 'homes'] },
+  { title: msg('Ride days'), under: msg('The plan, the captain’s sheet, and everyone home'), keys: ['rideday', 'captain', 'gothome'] },
+  { title: msg('Your voice on the radio'), under: msg('A prayer, a story, or a psalm for someone'), keys: ['prayerline', 'roadstories', 'dedicate'] },
+  { title: msg('Hear it again'), under: msg('Shows you missed, and what just played'), keys: ['missed', 'whatwas'] },
+  { title: msg('Kings and empires'), under: msg('Every king, the empires, and the years between'), keys: ['kings', 'tide', 'meanwhile', 'silent'] },
+  { title: msg('Until it stays'), under: msg('The words you miss, and saying it to someone'), keys: ['slips', 'fade', 'reciting'] },
+  { title: msg('By heart in the car'), under: msg('Drills, beats and your own voice, hands free'), keys: ['drills', 'tracks', 'myvoice'] },
+  { title: msg('Shirts, stickers and coins'), under: msg('Your verse on something you can hold'), keys: ['shirt', 'stickers', 'coin'] },
+  { title: msg('Lost books'), under: msg('Every book left out, and a way through Enoch'), keys: ['vault', 'descent'] },
+  { title: msg('Read it right'), under: msg('What stands around a verse, and is that post true'), keys: ['around', 'check'] },
+  { title: msg('People to look after'), under: msg('Prayer requests, visits and new faces'), keys: ['prayerdesk', 'homebound', 'visitor'] },
+  { title: msg('Give a Bible'), under: msg('One for someone, and where the money goes'), keys: ['sendbible', 'openbooks'] },
+  { title: msg('Your record'), under: msg('Milestones, and the meetings you went to'), keys: ['miles', 'log'] },
+];
+export const joinedWith = (key: string) => JOINED.find((j) => j.keys.includes(key)) ?? null;

@@ -8,6 +8,7 @@ import { LIBROS } from '../lib/i18n/libros';
 export { tongue };
 import type { Checked } from './parts/claims';
 import type { KeptWall, Pin, Wall } from './wall';
+import { binned, NO_BIN, watched, type Bin } from './care';
 
 export interface Place {
   book: number;
@@ -77,6 +78,22 @@ export interface Host {
   keep(name: string, file: Blob): Promise<void>;
   kept(name: string): Promise<Blob | null>;
   drop(name: string): Promise<void>;
+  /** The names of all of them. */
+  keptNames(): Promise<string[]>;
+  /** Deletes at once what was waiting to be deleted (care.ts). */
+  empty?(): Promise<void>;
+  // What "Keep it safe" asks for (notes/CARE.md).
+  /** Notes, prayers and lists deleted outside the rooms, newest first. */
+  gone(): Promise<{ id: string; what: string; text: string; at: number }[]>;
+  /** Puts one back; null deletes them all for good. */
+  bringBack(id: string | null): Promise<boolean>;
+  /** Asks for the phone's fingerprint, face or screen lock; null where there is none. */
+  unlock(title: string): Promise<boolean | null>;
+  /** When the daily reading reminder comes, in minutes after midnight, after setting it to [to]; undefined where there is none. */
+  daily(to?: number | null): Promise<number | null | undefined>;
+  /** What can be kept for when there is no connection. */
+  takes(): Promise<{ id: string; title: string; mb: number; have: boolean; share: number | null }[]>;
+  take(id: string): Promise<void>;
   /** An engraving's address. */
   art(n: number, large?: boolean): string;
   storyArt(id: string): string;
@@ -105,6 +122,8 @@ export interface Host {
   /** Until when it rests; 0 when it does not. */
   resting: number;
   given: Given | null;
+  /** In the app: what each page is for, how it works and an example. */
+  help?: Record<string, string[]>;
   // What Every day fills a session from (notes/DAILY.md).
   /** The place of the verse of the day. */
   verse(): Promise<string | null>;
@@ -155,7 +174,7 @@ export interface Host {
 
 /** The engravings there is a large copy of. The website has no small one of these. */
 const LARGE = new Set([6, 15, 31, 36, 38, 44, 46, 52, 57, 58, 59, 61, 63, 64, 68, 69, 75, 78, 82, 84, 88, 91, 92, 93]);
-export const artPath = (n: number, large = false) => `art/${LARGE.has(n) && (large || !host?.app) ? 'hero' : 'thumb'}/${String(n).padStart(3, '0')}.webp`;
+export const artPath = (n: number, large = false, small = false) => `art/${LARGE.has(n) && (large || (!host?.app && !small)) ? 'hero' : 'thumb'}/${String(n).padStart(3, '0')}.webp`;
 
 export let host: Host;
 let state: Record<string, unknown> = {};
@@ -171,10 +190,13 @@ export async function setHost(h: Host, lang = 'en') {
   } catch {
     state = {};
   }
+  watched(h, { get: recall, put });
 }
 export const recall = <T>(key: string, first: T): T => (key in state ? (state[key] as T) : first);
 let timer: ReturnType<typeof setTimeout> | null = null;
 export function put(key: string, value: unknown) {
+  const bin = binned(recall<Bin>('bin', NO_BIN), key, state[key], value);
+  if (bin) state.bin = bin;
   state[key] = value;
   if (timer) clearTimeout(timer);
   timer = setTimeout(flush, 250);
@@ -184,8 +206,11 @@ export function flush() {
   if (!timer) return;
   clearTimeout(timer);
   timer = null;
-  host.save(JSON.stringify(state));
+  host.state = JSON.stringify(state);
+  host.save(host.state);
 }
+/** Everything the rooms keep, for "Bring it back". */
+export const everything = () => state;
 
 /** "2SA 7:16" as a place, with the verse it ends on. */
 export function placeOf(ref: string): Place | null {

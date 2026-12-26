@@ -32,9 +32,12 @@
   import { canVoice, hushSiege, lookForVoice, removeVoice, sayPieces, unlockSound, voice, VOICE_MB } from './voice/voice.svelte';
   import { canHear } from './voice/ear';
   import { lookups } from './voice/lookups';
+  import { howTo } from '../guide/howto';
+  import { g, helpFor } from '../guide/guide.svelte';
+  import { PAGES } from '../menu';
   import { pieces } from './voice/spoken';
 
-  let { books, country = null, go, openAccount, openSermon, pinIt }: { books: Book[]; country?: string | null; go: (p: Place) => void; openAccount: () => void; openSermon: (id: string) => void; pinIt?: (pin: { k: 'siege'; t: string; s: string }) => void } = $props();
+  let { books, country = null, go, openAccount, openSermon, pinIt, showPage }: { showPage?: (view: string) => void; books: Book[]; country?: string | null; go: (p: Place) => void; openAccount: () => void; openSermon: (id: string) => void; pinIt?: (pin: { k: 'siege'; t: string; s: string }) => void } = $props();
 
   let view: 'chat' | 'history' | 'settings' | 'sermon' | 'tool' | 'talk' | 'weigh' | 'spar' | 'course' | 'listen' | 'see' | 'study' | 'map' = $state('chat');
   /** The answer whose second language is open. */
@@ -54,6 +57,8 @@
   });
   let tool: Tool = $state('four');
   let draft = $state('');
+  /** A question about the app itself, and the page that answers it. */
+  let how = $state<{ view: string; asked: string } | null>(null);
   let list: HTMLElement | undefined = $state();
   let input: HTMLTextAreaElement | undefined = $state();
   let copied: number | null = $state(null);
@@ -88,7 +93,10 @@
 
   async function send(text = draft, mode: 'ask' | 'deeper' = 'ask') {
     if (!text.trim() || siege.busy) return;
+    const page = mode === 'ask' && !kids && showPage && how?.asked !== text ? howTo(text, t) : null;
+    how = page ? { view: page, asked: text } : null;
     draft = '';
+    if (how) return;
     view = 'chat';
     const going = ask(text, mode);
     await tick();
@@ -419,6 +427,13 @@
         </div>
       {/if}
       {#if mute}<p class="quiet small mute" role="alert">{mute}</p>{/if}
+      {#if how}
+        {@const lines = helpFor(how.view)}
+        <div class="getvoice" role="status">
+          <p><strong>{t(PAGES.find((p) => p.view === how?.view)?.title ?? '')}</strong> {lines ? g(lines[1]) : ''}</p>
+          <div><button class="yes" onclick={() => { const v = how!.view; how = null; if (!matchMedia('(min-width: 1000px)').matches) siege.open = false; showPage?.(v); }}>{t('Show me')}</button><button onclick={() => send(how!.asked)}>{t('Ask Siege instead')}</button></div>
+        </div>
+      {/if}
       <form class="ask" onsubmit={(e) => { e.preventDefault(); void send(); }}>
         <textarea
           bind:this={input}

@@ -391,7 +391,7 @@
   const number = (v: Verse) => parseInt(v.label, 10);
   const artAt = $derived.by(() => {
     const at = new Map<number, Engraving[]>();
-    if (focus || !settings.showArt) return at;
+    if (focus || !settings.showArt || settings.lowData) return at;
     for (const a of art) {
       const i = verses.findIndex((v) => number(v) >= a.from);
       if (i >= 0) at.set(i, [...(at.get(i) ?? []), a]);

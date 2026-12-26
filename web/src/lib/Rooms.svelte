@@ -10,9 +10,10 @@
   import { daily } from './daily';
   import { making } from './making';
   import { settings, type Place } from './settings.svelte';
+  import { takeIt, takesNow } from './takes';
   import { hush, say } from './speech';
-  import { dropFile, keepFile, keptFile } from './user/files';
-  import { getValue, setValue, type Prayer } from './user/store';
+  import { dropFile, keepFile, keptFile, keptFiles } from './user/files';
+  import { binNow, getValue, setValue, unbin, type Prayer } from './user/store';
 
   let { page, books, country, go, back, visit, sabbath }: { page: string; books: Book[]; country: string | null; go: (p: Place) => void; back: () => void; visit: (view: string) => void; sabbath: (until: number | null) => void } = $props();
   const notes = new Map<string, ReturnType<typeof setTimeout>>();
@@ -37,7 +38,14 @@
       keep: keepFile,
       kept: keptFile,
       drop: dropFile,
-      art: (n, large) => at(`data/${artPath(n, large)}`),
+      keptNames: keptFiles,
+      gone: async () => (await binNow()).map(({ id, what, text, at }) => ({ id, what, text, at })),
+      bringBack: unbin,
+      unlock: async () => null,
+      daily: async () => undefined,
+      takes: () => takesNow(books),
+      take: (id) => takeIt(books, id),
+      art: (n, large) => at(`data/${artPath(n, large && !settings.lowData, settings.lowData)}`),
       storyArt: (id) => at(`data/stories/story-${id}.webp`),
       stories: async () => (await load<{ stories: { id: string; title: string; from: string; frames: string[] }[] }>('stories.json')).stories,
       answered: async () => ((await getValue<Prayer[]>('prayers')) ?? []).filter((p) => p.answered).map((p) => ({ text: p.text, day: p.answered })),

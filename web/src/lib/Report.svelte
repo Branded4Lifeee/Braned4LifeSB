@@ -42,7 +42,9 @@
   }
 </script>
 
-{#if report.stuck && !report.open}
+{#if report.waits}
+  <div class="stuck" role="status"><span>{t('No connection. This page opens by itself when it is back.')}</span></div>
+{:else if report.stuck && !report.open}
   <div class="stuck" role="alert">
     <span>{t('Part of this page did not load.')}</span>
     <button onclick={() => location.reload()}>{t('Try again')}</button>

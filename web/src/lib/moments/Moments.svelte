@@ -18,7 +18,7 @@
 {:else if info?.key === 'sleep'}{#await import('../sound/pages/Sleep.svelte') then { default: Page }}<Page close={back} />{/await}
 {:else}
   <div class="pg">
-    <button class="back" onclick={back}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{room === 'now' ? t('For this moment') : room === 'listen' ? t('Listen') : room === 'page' ? t('A smarter page') : t('Discover')}</button>
+    <button class="back" onclick={back}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{t('Back')}</button>
     {#if info}
       <h1>{t(info.title)}</h1>
       {#if info.key === 'sos'}{#await import('./Sos.svelte') then { default: Page }}<Page {books} {go} {country} />{/await}

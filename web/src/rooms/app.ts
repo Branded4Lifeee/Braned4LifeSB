@@ -1,5 +1,5 @@
-// The rooms inside the app: this page is one file, assets/rooms/index.html,
-// shown by lib/rooms/rooms_page.dart, which answers through `B4L`.
+// The rooms inside the app: this page is assets/rooms/index.html, with a small
+// file for each room beside it (scripts/rooms.mjs), shown by lib/rooms/rooms_page.dart, which answers through `B4L`.
 import { mount } from 'svelte';
 import Rooms from './Rooms.svelte';
 import { artPath, flush, setHost, type BookName, type Given, type Host, type Place, type Story } from './host';
@@ -17,6 +17,7 @@ interface From {
   /** What came after # in the link that opened the room. */
   link?: string | null;
   resting: number;
+  help?: Record<string, string[]>;
   theme: ThemeName;
   own: Recipe | null;
   /** Which of easier reading, calm motion, bigger text and strong contrast are on. */
@@ -56,7 +57,7 @@ window.b4lRooms = (from) => {
   begun = true;
   const root = document.documentElement;
   root.lang = from.lang;
-  setWords(from.lang);
+  const words = setWords(from.lang).catch(() => {});
   for (const [k, v] of Object.entries(themeOf(from.theme, from.own))) if (typeof v === 'string' && k !== 'label') root.style.setProperty(`--${k === 'headingFont' ? 'heading-font' : k}`, v);
   root.style.colorScheme = themeOf(from.theme, from.own).dark ? 'dark' : 'light';
   for (const k of from.access) root.dataset[k] = '1';
@@ -78,6 +79,13 @@ window.b4lRooms = (from) => {
     },
     kept: async (name) => unpacked(await ask('kept', name)),
     drop: (name) => ask('drop', name),
+    keptNames: async () => (await ask<string[] | null>('keptNames')) ?? [],
+    gone: async () => (await ask<Awaited<ReturnType<Host['gone']>> | null>('gone')) ?? [],
+    bringBack: async (id) => (await ask('bringBack', id ?? '')) === true,
+    unlock: (title) => ask('unlock', title),
+    daily: (to) => ask('daily', to === undefined ? null : { to }),
+    takes: async () => (await ask<Awaited<ReturnType<Host['takes']>> | null>('takes')) ?? [],
+    take: (id) => ask('take', id),
     art: (n, large) => `../${artPath(n, large)}`,
     storyArt: (id) => `../stories/story-${id}.webp`,
     stories: () => ask<Story[]>('stories'),
@@ -103,6 +111,7 @@ window.b4lRooms = (from) => {
     fetchFile: async (path) => unpacked(await ask('file', path)),
     sabbath: (until) => tell('sabbath', until),
     resting: from.resting,
+    help: from.help,
     given: from.given && { ...from.given, picture: unpacked(from.given.picture ?? null) ?? undefined },
     verse: () => ask('verse'),
     reading: () => ask('reading'),
@@ -129,7 +138,7 @@ window.b4lRooms = (from) => {
     tagStop: () => tell('tagStop'),
     site: 'https://branded4life.net/StudyBible/',
   };
-  void setHost(host, from.lang).then(() => mount(Rooms, { target: document.body, props: { page: from.page, back: () => tell('close') } }));
+  void words.then(() => setHost(host, from.lang)).then(() => mount(Rooms, { target: document.body, props: { page: from.page, back: () => tell('close') } }));
 };
 /** Closes whatever covers the room; false when nothing does. */
 window.b4lInside = () => {

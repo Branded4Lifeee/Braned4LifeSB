@@ -1,4 +1,6 @@
 <script lang="ts">
+  import GuideRooms from './guide/Rooms.svelte';
+  import Care from './guide/Care.svelte';
   import Support from './Support.svelte';
   import Invite from './room/Invite.svelte';
   import { newLook } from './preview';
@@ -10,6 +12,7 @@
   import { openReport } from './report.svelte';
   import AccountPanel from './AccountPanel.svelte';
   import { accountState, COLOURS } from './user/account.svelte';
+  import { plain } from './menu';
   import { syncState } from './user/sync.svelte';
   import { pwa, install, packFiles, packKept, downloadPack } from './pwa.svelte';
   // What the reader has made, and keeping it safe: backups in the Android
@@ -49,6 +52,7 @@
     part = 'yours',
     sub = null,
     openSettings,
+    visit,
   }: {
     books: Book[];
     go: (p: Place) => void;
@@ -62,6 +66,7 @@
     part?: 'yours' | 'settings';
     /** A page inside Settings: 'account'. */
     sub?: string | null;
+    visit?: (view: string) => void;
     openSettings?: (sub: string | null) => void;
   } = $props();
 
@@ -293,6 +298,21 @@
       sessionStorage.setItem('b4l.youTab', k);
     } catch {}
   }
+  // One list you can search: sections without the words typed step aside.
+  let finding = $state('');
+  let none = $state(false);
+  let root: HTMLElement | undefined = $state();
+  $effect(() => {
+    const words = plain(finding).split(/\s+/).filter(Boolean);
+    if (part !== 'settings' || sub || !root) return;
+    let shown = 0;
+    for (const el of root.querySelectorAll<HTMLElement>(':scope > section, :scope > nav')) {
+      const has = plain(el.textContent ?? '');
+      el.hidden = !words.every((w) => has.includes(w));
+      if (!el.hidden) shown++;
+    }
+    none = shown === 0;
+  });
   const allAccess = $derived(settings.easy && settings.calm && settings.big && settings.contrast);
 </script>
 
@@ -316,7 +336,7 @@
   </button>
 {/snippet}
 
-<div class="mine" class:settings={part === 'settings'}>
+<div class="mine" class:settings={part === 'settings'} bind:this={root}>
   {#if part === 'settings' && sub === 'account'}
     <button class="back" onclick={() => openSettings?.(null)}>
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{t('Settings')}
@@ -328,6 +348,8 @@
       <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{t('You')}
     </button>
     <h1>{t('Settings')}</h1>
+    <input class="find" type="search" bind:value={finding} placeholder={t('Find a setting')} aria-label={t('Find a setting')} />
+    {#if none}<p class="quiet">{t('No setting has that word.')}</p>{/if}
 
     <nav class="more" aria-label={t('Account and sync')}>
       <button onclick={() => openSettings?.('account')}>
@@ -373,6 +395,8 @@
     {/if}
   </section>
   {/if}
+  <GuideRooms />
+  <Care open={(v) => visit?.(v)} />
   <KidsSwitch />
   <Reminder />
   <section class="access" aria-labelledby="access-title">
@@ -403,10 +427,6 @@
     <button class="tourbtn" onclick={openReport}>{t('Tell us what broke')}</button>
   </section>
 
-  <section aria-labelledby="tour-title">
-    <h2 id="tour-title">{t('Tour')}</h2>
-    <button class="tourbtn" onclick={() => { localStorage.setItem('b4l.tour', 'again'); location.assign(at('')); }}>{t('Take the tour again')}</button>
-  </section>
 
   <section aria-labelledby="offline-title">
     <h2 id="offline-title">{t('Use it offline')}</h2>
@@ -638,6 +658,8 @@
 </div>
 
 <style>
+  .find { width: 100%; min-height: 52px; margin: var(--space-3) 0 var(--space-4); padding: 0 var(--space-4); border: 1px solid var(--line); border-radius: var(--radius); background: var(--surface); color: var(--text); font: inherit; }
+  .mine :global([hidden]) { display: none !important; }
   .head {
     display: flex;
     align-items: center;

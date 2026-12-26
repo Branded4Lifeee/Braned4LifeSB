@@ -133,6 +133,10 @@ export async function getMark(book: number, chapter: number, verse: number): Pro
 
 export async function saveMark(book: number, chapter: number, verse: number, mark: Mark) {
   const d = await db();
+  if (!mark.note.trim()) {
+    const was = await d.get('marks', [book, chapter, verse]);
+    if (was?.note.trim()) await bin([{ what: 'note', text: was.note.trim(), data: { book, chapter, verse } }]);
+  }
   if (empty(mark)) await d.delete('marks', [book, chapter, verse]);
   else await d.put('marks', { ...mark, book, chapter, verse, at: Date.now() });
   changed('marks');
@@ -194,6 +198,41 @@ export async function items(list: number) {
   return rows.sort((a, b) => a.pos - b.pos);
 }
 
+// What was deleted waits 30 days (rooms/pages/Gone.svelte), on this device only.
+
+export interface Binned {
+  id: string;
+  what: 'note' | 'prayer' | 'sermon' | 'study';
+  text: string;
+  at: number;
+  data: unknown;
+}
+const BIN_DAYS = 30 * 86_400_000;
+const BINNED: Record<string, Binned['what']> = { prayers: 'prayer', sermons: 'sermon', studies: 'study' };
+const titleOf = (x: object) => String((x as { title?: string }).title || (x as { text?: string }).text || '').trim();
+export const binNow = async () => ((await getValue<Binned[]>('bin')) ?? []).filter((x) => x.at > Date.now() - BIN_DAYS);
+async function bin(some: Omit<Binned, 'id' | 'at'>[]) {
+  const at = Date.now();
+  await setQuiet('bin', [...some.map((x, i) => ({ ...x, at, id: `${at.toString(36)}-${i}` })), ...(await binNow())].slice(0, 200));
+}
+/** Puts one deleted thing back; without [id], deletes them all for good. */
+export async function unbin(id: string | null): Promise<boolean> {
+  const all = await binNow();
+  if (id === null) return await setQuiet('bin', []), true;
+  const one = all.find((x) => x.id === id);
+  if (!one) return false;
+  if (one.what === 'note') {
+    const { book, chapter, verse } = one.data as { book: number; chapter: number; verse: number };
+    const now = await getMark(book, chapter, verse);
+    await saveMark(book, chapter, verse, { ...now, note: now.note.trim() ? `${now.note.trim()}\n\n${one.text}` : one.text });
+  } else {
+    const key = Object.keys(BINNED).find((k) => BINNED[k] === one.what)!;
+    await setValue(key, [...((await getValue<object[]>(key)) ?? []), { ...(one.data as object), at: Date.now() }]);
+  }
+  await setQuiet('bin', all.filter((x) => x.id !== id));
+  return true;
+}
+
 // Small values: plans, learning cards, when a backup was last saved.
 
 export async function getValue<T>(key: string): Promise<T | undefined> {
@@ -201,6 +240,12 @@ export async function getValue<T>(key: string): Promise<T | undefined> {
 }
 
 export async function setValue(key: string, value: unknown) {
+  const what = BINNED[key];
+  if (what && Array.isArray(value)) {
+    const was = ((await getValue<{ id?: string }[]>(key)) ?? []) as { id?: string }[];
+    const left = new Set(value.map((x: { id?: string }) => x?.id));
+    if (value.length < was.length) await bin(was.filter((x) => x.id && !left.has(x.id)).map((x) => ({ what, text: titleOf(x), data: x })));
+  }
   await (await db()).put('kv', value, key);
   changed('kv');
 }

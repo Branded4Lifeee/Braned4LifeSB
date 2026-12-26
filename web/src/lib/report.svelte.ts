@@ -9,7 +9,7 @@ import { ask, inApp } from './live/api';
 const KEY = 'b4l.errors';
 const MOST = 5;
 
-export const report = $state({ open: false, page: '', /** A page or part that did not load. */ stuck: false });
+export const report = $state({ open: false, page: '', /** A page or part that did not load. */ stuck: false, /** The connection went; the page opens by itself when it is back. */ waits: false });
 
 /** An error as kept: its first lines, with quoted words and addresses taken out. */
 export function plainError(e: unknown): string {
@@ -50,8 +50,11 @@ export function watchErrors() {
   addEventListener('error', (e) => e.error && keep(e.error));
   addEventListener('unhandledrejection', (e) => {
     keep(e.reason);
-    if (PART.test(String((e.reason as Error)?.message ?? e.reason)) && navigator.onLine) report.stuck = true;
+    if (!PART.test(String((e.reason as Error)?.message ?? e.reason))) return;
+    if (navigator.onLine) report.stuck = true;
+    else report.waits = true;
   });
+  addEventListener('online', () => report.waits && location.reload());
 }
 
 /** The page's address without what is private in it: which conversation, group, link or search. */

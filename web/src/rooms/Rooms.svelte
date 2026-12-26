@@ -1,154 +1,72 @@
 <script lang="ts">
-  // The frame around each room: its way back, its name and the page itself.
-  import type { Component } from 'svelte';
+  // The frame around each room: its way back, its name, its neighbours and
+  // the page itself.
   import './rooms.css';
-  import { host, t } from './host';
-  import { ROOM_PAGES, WINGS } from './list';
-  import Begin from './pages/Begin.svelte';
-  import Deed from './pages/Deed.svelte';
-  import House from './pages/House.svelte';
-  import Teach from './pages/Teach.svelte';
-  import Around from './pages/Around.svelte';
-  import Check from './pages/Check.svelte';
-  import Films from './pages/Films.svelte';
-  import Paintings from './pages/Paintings.svelte';
-  import Psalms from './pages/Psalms.svelte';
-  import Scenes from './pages/Scenes.svelte';
-  import Then from './pages/Then.svelte';
-  import Wall from './pages/Wall.svelte';
-  import Print from './pages/Print.svelte';
-  import Tap from './pages/Tap.svelte';
-  import Stand from './pages/Stand.svelte';
-  import Kings from './pages/Kings.svelte';
-  import Ark from './pages/Ark.svelte';
-  import Found from './pages/Found.svelte';
-  import Meanwhile from './pages/Meanwhile.svelte';
-  import Week from './pages/Week.svelte';
-  import Road from './pages/Road.svelte';
-  import Temples from './pages/Temples.svelte';
-  import Kitchen from './pages/Kitchen.svelte';
-  import Seasons from './pages/Seasons.svelte';
-  import Day from './pages/Day.svelte';
-  import Walk from './pages/Walk.svelte';
-  import Sky from './pages/Sky.svelte';
-  import Tide from './pages/Tide.svelte';
-  import Battles from './pages/Battles.svelte';
-  import Knew from './pages/Knew.svelte';
-  import Prophecy from './pages/Prophecy.svelte';
-  import Silent from './pages/Silent.svelte';
-  import Vault from './pages/Vault.svelte';
-  import Descent from './pages/Descent.svelte';
-  import First from './pages/First.svelte';
-  import Letters from './pages/Letters.svelte';
-  import Answered from './pages/Answered.svelte';
-  import Swap from './pages/Swap.svelte';
-  import Freedom from './pages/Freedom.svelte';
-  import Grief from './pages/Grief.svelte';
-  import Fast from './pages/Fast.svelte';
-  import Marriage from './pages/Marriage.svelte';
-  import Money from './pages/Money.svelte';
-  import Sabbath from './pages/Sabbath.svelte';
-  import WalkPray from './pages/WalkPray.svelte';
-  import Hand from './pages/Hand.svelte';
-  import Altar from './pages/Altar.svelte';
-  import School from './pages/School.svelte';
-  import Youth from './pages/Youth.svelte';
-  import Draw from './pages/Draw.svelte';
-  import Voice from './pages/Voice.svelte';
-  import Tonight from './pages/Tonight.svelte';
-  import Street from './pages/Street.svelte';
-  import Kit from './pages/Kit.svelte';
-  import Card from './pages/Card.svelte';
-  import Doors from './pages/Doors.svelte';
-  import Partner from './pages/Partner.svelte';
-  import Ride from './pages/Ride.svelte';
-  import Slip from './pages/Slip.svelte';
-  import Strong from './pages/Strong.svelte';
-  import Miles from './pages/Miles.svelte';
-  import Year from './pages/Year.svelte';
-  import Meet from './pages/Meet.svelte';
-  import Log from './pages/Log.svelte';
-  import Loved from './pages/Loved.svelte';
-  import Tracks from './pages/Tracks.svelte';
-  import Drills from './pages/Drills.svelte';
-  import Twelve from './pages/Twelve.svelte';
-  import Chapter from './pages/Chapter.svelte';
-  import Meaning from './pages/Meaning.svelte';
-  import Slips from './pages/Slips.svelte';
-  import Myvoice from './pages/Myvoice.svelte';
-  import Reciting from './pages/Reciting.svelte';
-  import Fade from './pages/Fade.svelte';
-  import Helmet from './pages/Helmet.svelte';
-  import Shelf from './pages/Shelf.svelte';
-  import Blessing from './pages/Blessing.svelte';
-  import Away from './pages/Away.svelte';
-  import Homes from './pages/Homes.svelte';
-  import Truck from './pages/Truck.svelte';
-  import Builds from './pages/Builds.svelte';
-  import Jar from './pages/Jar.svelte';
-  import Both from './pages/Both.svelte';
-  import Firstbible from './pages/Firstbible.svelte';
-  import Growing from './pages/Growing.svelte';
-  import Onebutton from './pages/Onebutton.svelte';
-  import Pictures from './pages/Pictures.svelte';
-  import Setup from './pages/Setup.svelte';
-  import Booklets from './pages/Booklets.svelte';
-  import Plain from './pages/Plain.svelte';
-  import Prints from './pages/Prints.svelte';
-  import Flyer from './pages/Flyer.svelte';
-  import Streetcards from './pages/Streetcards.svelte';
-  import Shelter from './pages/Shelter.svelte';
-  import Bikes from './pages/Bikes.svelte';
-  import Captain from './pages/Captain.svelte';
-  import Startgroup from './pages/Startgroup.svelte';
-  import Homeagain from './pages/Homeagain.svelte';
-  import Shirt from './pages/Shirt.svelte';
-  import Stickers from './pages/Stickers.svelte';
-  import Coin from './pages/Coin.svelte';
-  import Crew from './pages/Crew.svelte';
-  import Story from './pages/Story.svelte';
-  import Weekstudy from './pages/Weekstudy.svelte';
-  import Monday from './pages/Monday.svelte';
-  import Screens from './pages/Screens.svelte';
-  import Visitor from './pages/Visitor.svelte';
-  import Serving from './pages/Serving.svelte';
-  import Prayerdesk from './pages/Prayerdesk.svelte';
-  import Homebound from './pages/Homebound.svelte';
-  import Services from './pages/Services.svelte';
-  import Leer from './pages/Leer.svelte';
-  import English from './pages/English.svelte';
-  import Bridge from './pages/Bridge.svelte';
-  import Readjohn from './pages/Readjohn.svelte';
-  import Rideday from './pages/Rideday.svelte';
-  import Gothome from './pages/Gothome.svelte';
-  import Needhand from './pages/Needhand.svelte';
-  import Near from './pages/Near.svelte';
-  import Chain from './pages/Chain.svelte';
-  import Adopt from './pages/Adopt.svelte';
-  import Sister from './pages/Sister.svelte';
-  import Remembered from './pages/Remembered.svelte';
-  import Marks from './pages/Marks.svelte';
-  import Openbooks from './pages/Openbooks.svelte';
-  import Sendbible from './pages/Sendbible.svelte';
-  import Lendvoice from './pages/Lendvoice.svelte';
-  import Inside from './pages/Inside.svelte';
-  import Seen from './pages/Seen.svelte';
-  import Nexttongue from './pages/Nexttongue.svelte';
-  import Missed from './pages/Missed.svelte';
-  import Whatwas from './pages/Whatwas.svelte';
-  import Dedicate from './pages/Dedicate.svelte';
-  import Prayerline from './pages/Prayerline.svelte';
-  import Roadstories from './pages/Roadstories.svelte';
+  import { host, recall, t } from './host';
+  import { joinedWith, ROOM_PAGES } from './list';
+  import { loadPage } from './load';
+  import { locked, NO_LOCK, OPEN_FOR, type Lock } from './care';
+  import { opened } from './opened.svelte';
+  import Locked from './parts/Locked.svelte';
+  import Fixline from './parts/Fixline.svelte';
   let { page, back }: { page: string; back: () => void } = $props();
-  const PAGES: Record<string, Component> = { begin: Begin, deed: Deed, house: House, teach: Teach, around: Around, check: Check, films: Films, paintings: Paintings, psalms: Psalms, scenes: Scenes, then: Then, wall: Wall, print: Print, tap: Tap, stand: Stand, kings: Kings, ark: Ark, found: Found, meanwhile: Meanwhile, week: Week, road: Road, temples: Temples, kitchen: Kitchen, seasons: Seasons, day: Day, walk: Walk, sky: Sky, tide: Tide, battles: Battles, knew: Knew, prophecy: Prophecy, silent: Silent, vault: Vault, descent: Descent, first: First, letters: Letters, answered: Answered, swap: Swap, freedom: Freedom, grief: Grief, fast: Fast, marriage: Marriage, money: Money, sabbath: Sabbath, walkpray: WalkPray, hand: Hand, altar: Altar, school: School, youth: Youth, draw: Draw, voice: Voice, tonight: Tonight, street: Street, kit: Kit, card: Card, doors: Doors, partner: Partner, ride: Ride, slip: Slip, strong: Strong, miles: Miles, year: Year, meet: Meet, log: Log, loved: Loved, tracks: Tracks, drills: Drills, twelve: Twelve, chapter: Chapter, meaning: Meaning, slips: Slips, myvoice: Myvoice, reciting: Reciting, fade: Fade, helmet: Helmet, shelf: Shelf, blessing: Blessing, away: Away, homes: Homes, truck: Truck, builds: Builds, jar: Jar, both: Both, firstbible: Firstbible, growing: Growing, onebutton: Onebutton, pictures: Pictures, setup: Setup, booklets: Booklets, plain: Plain, prints: Prints, flyer: Flyer, streetcards: Streetcards, shelter: Shelter, bikes: Bikes, captain: Captain, startgroup: Startgroup, homeagain: Homeagain, shirt: Shirt, stickers: Stickers, coin: Coin, crew: Crew, story: Story, weekstudy: Weekstudy, monday: Monday, screens: Screens, visitor: Visitor, serving: Serving, prayerdesk: Prayerdesk, homebound: Homebound, services: Services, leer: Leer, english: English, bridge: Bridge, readjohn: Readjohn, rideday: Rideday, gothome: Gothome, needhand: Needhand, near: Near, chain: Chain, adopt: Adopt, sister: Sister, remembered: Remembered, marks: Marks, openbooks: Openbooks, sendbible: Sendbible, lendvoice: Lendvoice, inside: Inside, seen: Seen, nexttongue: Nexttongue, missed: Missed, whatwas: Whatwas, dedicate: Dedicate, prayerline: Prayerline, roadstories: Roadstories };
-  const info = $derived(ROOM_PAGES.find((p) => p.key === page));
-  const Page = $derived(PAGES[page]);
+  // svelte-ignore state_referenced_locally
+  let here = $state(page);
+  let helping = $state(false);
+  let tries = $state(0);
+  let fixing = $state(false);
+  const info = $derived(ROOM_PAGES.find((p) => p.key === here));
+  const joined = $derived(host.link || host.kids ? null : joinedWith(here));
+  const got = $derived((void tries, loadPage(here)));
+  // The help the app hands over; the website has its own ? in the bar.
+  const help = $derived(host.help?.[here]);
+  // A link someone sent opens as it is; what is kept here opens with the number.
+  const shut = $derived(!!info && !host.link && locked(recall<Lock>('lock', NO_LOCK), info.wing, info.key) && Date.now() - opened.at > OPEN_FOR);
+  $effect(() => () => {
+    if (opened.at) opened.at = Date.now();
+  });
+  const fix = async (was: string, better: string) => (await host.api('POST', '/problems', { app: host.app ? 'app' : 'web', page: `fix ${info?.wing}/${here} ${document.documentElement.lang}`, words: `${was}\n→ ${better}` })).status === 201;
+  function turn(key: string) {
+    here = key;
+    helping = false;
+  }
+  $effect(() => {
+    // The connection is back: try again without being asked.
+    const again = () => (tries += 1);
+    addEventListener('online', again);
+    return () => removeEventListener('online', again);
+  });
 </script>
 
 <div class="pg rm" class:app={host.app}>
-  {#if !host.link && (!host.kids || host.app)}<button class="back noprint" onclick={back}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{info ? t(WINGS[info.wing].title) : t('Back')}</button>{/if}
-  {#if info && Page}
+  {#if !host.link && (!host.kids || host.app)}
+    <div class="frame noprint">
+      <button class="back" onclick={back}><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M15 5l-7 7 7 7" /></svg>{t('Back')}</button>
+      {#if help}<button class="ask" aria-expanded={helping} aria-label={t('What is this page for?')} onclick={() => (helping = !helping)}><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="9" /><path d="M9.4 9.3a2.7 2.7 0 1 1 3.9 2.4c-.9.4-1.3 1-1.3 1.9M12 16.9v.1" /></svg></button>{/if}
+    </div>
+  {/if}
+  {#if info}
     <h1>{t(info.title)}</h1>
-    {#key page}<Page />{/key}
+    {#if helping && help}
+      <dl class="helped"><dt>{t('What it’s for')}</dt><dd>{help[0]}</dd><dt>{t('How it works')}</dt><dd>{help[1]}</dd><dt>{t('For example')}</dt><dd>{help[2]}</dd></dl>
+      <button class="btn soft fixit" onclick={() => ((fixing = true), (helping = false))}>{t('Fix a line on this page')}</button>
+    {/if}
+    {#if joined}
+      <nav class="joined noprint" aria-label={t(joined.title)}>
+        {#each joined.keys as k (k)}
+          <button aria-current={k === here ? 'true' : undefined} onclick={() => turn(k)}>{t(ROOM_PAGES.find((p) => p.key === k)!.title)}</button>
+        {/each}
+      </nav>
+    {/if}
+    {#if shut}<Locked />
+    {:else}{#await got then Page}
+      {#if Page}{#key here}<Page />{/key}{/if}
+    {:catch}
+      <div class="unloaded" role="alert">
+        <p>{t('This page did not load. It tries again by itself when the connection is back.')}</p>
+        <button onclick={() => (tries += 1)}>{t('Try again')}</button>
+      </div>
+    {/await}{/if}
   {:else}<h1>{t('That page is not here.')}</h1>{/if}
+  {#if fixing}<Fixline send={fix} done={() => (fixing = false)} />{/if}
 </div>

@@ -218,5 +218,10 @@
 "onair/whatwas":["The passage that just played on the station.","Open it and save the one you liked.","You heard something good and were driving."],
 "onair/dedicate":["A psalm for someone, on the radio.","Pick the psalm and send them the hour it plays.","Psalm 121 for your sister at nine."],
 "onair/prayerline":["Prayers left by voice.","Record yours, and pray along at ten at night, station time.","Say it out loud for once."],
-"onair/roadstories":["What God brought you through, for the air.","Record it in your own words. A person listens first.","Three minutes about the night it turned."]
+"onair/roadstories":["What God brought you through, for the air.","Record it in your own words. A person listens first.","Three minutes about the night it turned."],
+"easy/gone":["Getting back what you deleted by mistake.","Find it in the list and tap Bring it back. After 30 days it is gone for good.","You deleted a prayer last week. Bring it back today."],
+"easy/lock":["Keeping private rooms shut when someone else holds your phone.","Choose a number and tick the rooms. They open only with it, or with your fingerprint.","Lock the sober road and your letters to God."],
+"easy/safe":["One safe copy of what lives only on this device.","Choose a code and tap Make a locked copy. On a new phone, type the same code to get it all back.","Your phone breaks. The new one has your letters and recordings again."],
+"easy/bells":["Every reminder you set, and the hours when none may sound.","Turn one off, or turn on quiet hours for the night.","No reminders between 10 at night and 7 in the morning."],
+"easy/offline":["Reading and listening where there is no signal.","Tick what you want and tap Take it with me. Do it on Wi-Fi.","Bring the whole Bible along on a ride through the desert."]
 }

@@ -216,3 +216,7 @@ html[data-contrast] :is(input, textarea, select) { border-color: color-mix(in sr
    more in the order they first speak. The app has the same (lib/page/page.dart). */
 :root { --voice-god: #e5b04a; --voice-jesus: #f07f6e; --voice-0: #7fb8e6; --voice-1: #8fce8a; --voice-2: #d59be0; --voice-3: #f0a35e; --voice-4: #6fd0c5; --voice-5: #e68fb4; --voice-6: #b3b0f2; --voice-7: #c9c66a; }
 html[style*='color-scheme: light'] { --voice-god: #8a5a00; --voice-jesus: #b3261e; --voice-0: #1c5f99; --voice-1: #2c6e2f; --voice-2: #82339a; --voice-3: #9a4a08; --voice-4: #0c6a62; --voice-5: #a02a60; --voice-6: #4c47a8; --voice-7: #64600a; }
+
+/* The button Siege points at when it was asked how something is done. */
+.pointed { outline: 3px solid var(--accent); outline-offset: 5px; animation: pointed 1.2s ease-in-out 3; }
+@keyframes pointed { 50% { outline-offset: 11px; } }

@@ -22,3 +22,4 @@ async function run<T>(mode: IDBTransactionMode, ask: (s: IDBObjectStore) => IDBR
 export const keepFile = async (name: string, file: Blob) => void (await run('readwrite', (s) => s.put(file, name)));
 export const keptFile = async (name: string) => ((await run('readonly', (s) => s.get(name))) as Blob | undefined) ?? null;
 export const dropFile = async (name: string) => void (await run('readwrite', (s) => s.delete(name)));
+export const keptFiles = async () => (await run('readonly', (s) => s.getAllKeys())).map(String);

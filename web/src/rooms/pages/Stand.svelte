@@ -2,11 +2,13 @@
   // Choose a place, then scroll through everything that happened there.
   import { host, t, tongue } from '../host';
   import data from '../content/events.json';
+  import { inTongue } from '../words';
   import { around, project, year } from '../map';
   import Map from '../parts/Map.svelte';
   import Ref from '../parts/Ref.svelte';
   type Ev = (typeof data.events)[number];
-  const PLACES = data.places as unknown as Record<string, [number, number, number]>;
+  // A place's name is what finds it here, and in Spanish the events have it in Spanish.
+  const PLACES = Object.fromEntries(Object.entries(data.places as unknown as Record<string, [number, number, number]>).map(([name, at]) => [inTongue(name), at]));
   const by: Record<string, Ev[]> = {};
   for (const e of data.events) (by[e.at] ??= []).push(e);
   const names = Object.keys(by).sort((a, b) => by[b].length - by[a].length || a.localeCompare(b));
