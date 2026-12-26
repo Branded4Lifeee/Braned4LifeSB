@@ -3,7 +3,8 @@
 # it with the other voices. With `lines` it records the lines of
 # tool/sight/lines.json and leaves them on the release named there, for
 # tool/sight to mix. With `station` it records what the radio station has still to
-# say (tool/station/episode.py --lines).
+# say (tool/station/episode.py --lines). With `guide`, the stops of the tour
+# (tool/guide.py spoken); use the release guide-voice.
 name: Cast
 
 on:
@@ -13,7 +14,7 @@ on:
         description: What to record
         type: choice
         default: book
-        options: [book, lines, station]
+        options: [book, lines, station, guide]
       book:
         description: "Its code, such as MRK"
         default: MRK
@@ -119,6 +120,9 @@ jobs:
             pip install -q numpy scipy soundfile
             file="$RUNNER_TEMP/lines.json"
             (cd ../station && python episode.py --lines) > "$file"
+          elif [ "$WHAT" = guide ]; then
+            file="$RUNNER_TEMP/lines.json"
+            python ../guide.py spoken > "$file"
           fi
           python cast.py lines --file "$file" --part "$PART/12" --out "$RUNNER_TEMP/out"
           tar -cf "$RUNNER_TEMP/lines-$PART.tar" -C "$RUNNER_TEMP/out" .

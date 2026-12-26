@@ -1,0 +1,636 @@
+{
+ "doors": [
+  {
+   "key": "study",
+   "title": "Study",
+   "under": "Every book, plans, words, maps and history",
+   "art": "036",
+   "first": [
+    "library",
+    "plans",
+    "guides"
+   ],
+   "sections": [
+    {
+     "key": "plans",
+     "title": "Books and plans",
+     "pages": [
+      "library",
+      "plans",
+      "paths",
+      "packs",
+      "life/first",
+      "guides",
+      "articles",
+      "shelf",
+      "studies",
+      "gallery",
+      "glance"
+     ]
+    },
+    {
+     "key": "heart",
+     "title": "By heart",
+     "pages": [
+      "memory",
+      "heart/tracks",
+      "heart/drills",
+      "heart/twelve",
+      "heart/chapter",
+      "heart/meaning",
+      "heart/slips",
+      "heart/fade",
+      "heart/reciting",
+      "heart/myvoice",
+      "heart/helmet",
+      "daily/house"
+     ]
+    },
+    {
+     "key": "words",
+     "title": "Words",
+     "pages": [
+      "dictionary",
+      "topics",
+      "discover/word",
+      "discover/names",
+      "page/untranslatable",
+      "page/families",
+      "page/puns",
+      "page/travel",
+      "discover/acrostics",
+      "learn",
+      "aramaic"
+     ]
+    },
+    {
+     "key": "dig",
+     "title": "Dig deeper",
+     "pages": [
+      "kinds",
+      "connect",
+      "connections",
+      "quotes",
+      "page/thread",
+      "page/detective",
+      "page/witness",
+      "daily/around",
+      "daily/check",
+      "daily/teach",
+      "make/wall"
+     ]
+    },
+    {
+     "key": "compare",
+     "title": "Compare",
+     "pages": [
+      "compare",
+      "page/gospels",
+      "retold",
+      "page/chats",
+      "page/letters",
+      "page/canon",
+      "variants",
+      "page/claims",
+      "page/josephus",
+      "discover/lost",
+      "world/vault",
+      "world/descent"
+     ]
+    },
+    {
+     "key": "places",
+     "title": "Places",
+     "pages": [
+      "maps",
+      "world/stand",
+      "world/road",
+      "world/ark",
+      "world/temples",
+      "world/battles",
+      "world/walk",
+      "world/found",
+      "sight/then",
+      "discover/city"
+     ]
+    },
+    {
+     "key": "history",
+     "title": "History",
+     "pages": [
+      "timeline",
+      "charts",
+      "world/kings",
+      "world/tide",
+      "world/week",
+      "world/meanwhile",
+      "world/silent",
+      "world/prophecy",
+      "world/knew",
+      "discover/history"
+     ]
+    },
+    {
+     "key": "then",
+     "title": "Life back then",
+     "pages": [
+      "world/day",
+      "world/kitchen",
+      "world/seasons",
+      "world/sky",
+      "discover/cost",
+      "listen/instruments"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "pray",
+   "title": "Pray",
+   "under": "Morning, evening, and your own prayers",
+   "art": "084",
+   "lit": 1.7,
+   "first": [
+    "daily/begin",
+    "prayer",
+    "journal"
+   ],
+   "sections": [
+    {
+     "key": "day",
+     "title": "Every day",
+     "pages": [
+      "daily/begin",
+      "prayer",
+      "light",
+      "prayerbook",
+      "daily/deed",
+      "now/thanks",
+      "feasts"
+     ]
+    },
+    {
+     "key": "mine",
+     "title": "Your prayers",
+     "pages": [
+      "journal",
+      "life/letters",
+      "life/answered",
+      "listen/pray",
+      "life/walkpray",
+      "life/fast"
+     ]
+    },
+    {
+     "key": "slow",
+     "title": "Slow down",
+     "pages": [
+      "now/breathe",
+      "life/sabbath",
+      "life/swap",
+      "life/hand"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "hard",
+   "title": "Hard times",
+   "under": "Staying clean, grief, fear, coming home",
+   "art": "064",
+   "lit": 1.7,
+   "first": [
+    "now/sos",
+    "sober/ride",
+    "guide"
+   ],
+   "sections": [
+    {
+     "key": "now",
+     "title": "Right now",
+     "pages": [
+      "now/sos",
+      "guide",
+      "now/night",
+      "listen/battle",
+      "now/burn",
+      "now/talk",
+      "now/rest"
+     ]
+    },
+    {
+     "key": "clean",
+     "title": "Staying clean",
+     "pages": [
+      "sober/ride",
+      "sober/partner",
+      "sober/slip",
+      "sober/meet",
+      "sober/log",
+      "sober/year",
+      "sober/miles",
+      "sober/strong",
+      "life/freedom",
+      "sober/loved"
+     ]
+    },
+    {
+     "key": "loss",
+     "title": "Grief",
+     "pages": [
+      "life/grief",
+      "riders/remembered"
+     ]
+    },
+    {
+     "key": "home",
+     "title": "Starting over",
+     "pages": [
+      "giveout/homeagain",
+      "life/money"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "family",
+   "title": "Family",
+   "under": "Bedtime, kids, marriage, easier reading",
+   "art": "059",
+   "first": [
+    "stories",
+    "dads/shelf",
+    "home/altar"
+   ],
+   "sections": [
+    {
+     "key": "night",
+     "title": "Bedtime",
+     "pages": [
+      "dads/shelf",
+      "home/tonight",
+      "listen/theater",
+      "dads/blessing",
+      "dads/away",
+      "dads/homes",
+      "home/voice"
+     ]
+    },
+    {
+     "key": "kids",
+     "title": "Kids",
+     "pages": [
+      "stories",
+      "dads/firstbible",
+      "dads/truck",
+      "dads/builds",
+      "dads/jar",
+      "home/draw",
+      "discover/coloring",
+      "dads/growing",
+      "home/school",
+      "home/youth"
+     ]
+    },
+    {
+     "key": "home",
+     "title": "At home",
+     "pages": [
+      "home/altar",
+      "life/marriage",
+      "dads/both",
+      "home/doors"
+     ]
+    },
+    {
+     "key": "easy",
+     "title": "Easier reading",
+     "pages": [
+      "easy/onebutton",
+      "easy/pictures",
+      "easy/plain",
+      "easy/setup",
+      "easy/booklets"
+     ]
+    },
+    {
+     "key": "tongues",
+     "title": "Two languages",
+     "pages": [
+      "tongues/leer",
+      "tongues/english",
+      "tongues/bridge",
+      "tongues/readjohn"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "church",
+   "title": "Church and road",
+   "under": "Your church, your ride, things to give away",
+   "art": "092",
+   "lit": 1.2,
+   "first": [
+    "riders/rideday",
+    "parish/weekstudy",
+    "giveout/prints"
+   ],
+   "sections": [
+    {
+     "key": "road",
+     "title": "On the road",
+     "pages": [
+      "riders/rideday",
+      "riders/gothome",
+      "riders/needhand",
+      "riders/near",
+      "riders/chain",
+      "riders/adopt",
+      "riders/sister",
+      "riders/marks",
+      "giveout/captain",
+      "giveout/bikes"
+     ]
+    },
+    {
+     "key": "church",
+     "title": "Church",
+     "pages": [
+      "parish/weekstudy",
+      "parish/monday",
+      "parish/screens",
+      "church",
+      "sermons",
+      "live/sermon",
+      "parish/visitor",
+      "parish/serving",
+      "parish/prayerdesk",
+      "parish/homebound",
+      "parish/services"
+     ]
+    },
+    {
+     "key": "group",
+     "title": "Your group",
+     "pages": [
+      "giveout/startgroup",
+      "home/kit",
+      "live/voices"
+     ]
+    },
+    {
+     "key": "give",
+     "title": "Hand it out",
+     "pages": [
+      "giveout/prints",
+      "giveout/flyer",
+      "giveout/streetcards",
+      "giveout/shelter",
+      "home/street",
+      "home/card",
+      "discover/stickers",
+      "make/tap",
+      "make/print"
+     ]
+    },
+    {
+     "key": "wear",
+     "title": "Wear it",
+     "pages": [
+      "wear/shirt",
+      "wear/stickers",
+      "wear/coin",
+      "wear/crew",
+      "wear/story"
+     ]
+    },
+    {
+     "key": "back",
+     "title": "Give back",
+     "pages": [
+      "giveback/openbooks",
+      "giveback/sendbible",
+      "giveback/lendvoice",
+      "giveback/inside",
+      "giveback/seen",
+      "giveback/nexttongue"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "listen",
+   "title": "Listen and play",
+   "under": "The radio, quiet, films and games",
+   "art": "063",
+   "first": [
+    "radio",
+    "games",
+    "listen/sleep"
+   ],
+   "sections": [
+    {
+     "key": "radio",
+     "title": "Radio",
+     "pages": [
+      "radio",
+      "onair/missed",
+      "onair/whatwas",
+      "onair/dedicate",
+      "onair/prayerline",
+      "onair/roadstories"
+     ]
+    },
+    {
+     "key": "quiet",
+     "title": "Quiet",
+     "pages": [
+      "listen/sleep",
+      "listen/whisper",
+      "listen/beats",
+      "sight/psalms"
+     ]
+    },
+    {
+     "key": "go",
+     "title": "On the move",
+     "pages": [
+      "listen/drop",
+      "listen/commute",
+      "listen/workout",
+      "listen/minute"
+     ]
+    },
+    {
+     "key": "aloud",
+     "title": "Say and sing",
+     "pages": [
+      "listen/echo",
+      "listen/hymns",
+      "listen/original"
+     ]
+    },
+    {
+     "key": "watch",
+     "title": "To watch",
+     "pages": [
+      "games",
+      "sight/films",
+      "sight/scenes",
+      "sight/paintings",
+      "listen/clip",
+      "page/look",
+      "discover/iphone"
+     ]
+    }
+   ]
+  }
+ ],
+ "joined": [
+  {
+   "title": "Print and hand out",
+   "under": "Posters, flyers, pocket cards and a shelter kit",
+   "keys": [
+    "prints",
+    "flyer",
+    "streetcards",
+    "shelter"
+   ]
+  },
+  {
+   "title": "Your voice for your kids",
+   "under": "Stories, a blessing, thirty nights, two homes",
+   "keys": [
+    "shelf",
+    "blessing",
+    "away",
+    "homes"
+   ]
+  },
+  {
+   "title": "Ride days",
+   "under": "The plan, the captain’s sheet, and everyone home",
+   "keys": [
+    "rideday",
+    "captain",
+    "gothome"
+   ]
+  },
+  {
+   "title": "Your voice on the radio",
+   "under": "A prayer, a story, or a psalm for someone",
+   "keys": [
+    "prayerline",
+    "roadstories",
+    "dedicate"
+   ]
+  },
+  {
+   "title": "Hear it again",
+   "under": "Shows you missed, and what just played",
+   "keys": [
+    "missed",
+    "whatwas"
+   ]
+  },
+  {
+   "title": "Kings and empires",
+   "under": "Every king, the empires, and the years between",
+   "keys": [
+    "kings",
+    "tide",
+    "meanwhile",
+    "silent"
+   ]
+  },
+  {
+   "title": "Until it stays",
+   "under": "The words you miss, and saying it to someone",
+   "keys": [
+    "slips",
+    "fade",
+    "reciting"
+   ]
+  },
+  {
+   "title": "By heart in the car",
+   "under": "Drills, beats and your own voice, hands free",
+   "keys": [
+    "drills",
+    "tracks",
+    "myvoice"
+   ]
+  },
+  {
+   "title": "Shirts, stickers and coins",
+   "under": "Your verse on something you can hold",
+   "keys": [
+    "shirt",
+    "stickers",
+    "coin"
+   ]
+  },
+  {
+   "title": "Lost books",
+   "under": "Every book left out, and a way through Enoch",
+   "keys": [
+    "vault",
+    "descent"
+   ]
+  },
+  {
+   "title": "Read it right",
+   "under": "What stands around a verse, and is that post true",
+   "keys": [
+    "around",
+    "check"
+   ]
+  },
+  {
+   "title": "People to look after",
+   "under": "Prayer requests, visits and new faces",
+   "keys": [
+    "prayerdesk",
+    "homebound",
+    "visitor"
+   ]
+  },
+  {
+   "title": "Give a Bible",
+   "under": "One for someone, and where the money goes",
+   "keys": [
+    "sendbible",
+    "openbooks"
+   ]
+  },
+  {
+   "title": "Your record",
+   "under": "Milestones, and the meetings you went to",
+   "keys": [
+    "miles",
+    "log"
+   ]
+  }
+ ],
+ "outside": [
+  "read",
+  "today",
+  "explore",
+  "study",
+  "search",
+  "together",
+  "mine",
+  "settings",
+  "notebook",
+  "recap",
+  "about",
+  "privacy",
+  "terms",
+  "easy/gone",
+  "easy/lock",
+  "easy/safe",
+  "easy/bells",
+  "easy/offline"
+ ]
+}

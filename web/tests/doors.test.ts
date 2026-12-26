@@ -1,4 +1,6 @@
 import { describe, expect, it } from 'vitest';
+import { readFileSync, writeFileSync } from 'node:fs';
+import { JOINED } from '../src/rooms/list';
 import { DOORS, OUTSIDE, leaf, openDoor } from '../src/lib/doors';
 import { PAGES } from '../src/lib/menu';
 
@@ -25,4 +27,13 @@ describe('the six doors', () => {
     expect(openDoor('hard')?.section.key).toBe('now');
     expect(openDoor('nothing')).toBeNull();
   });
+});
+
+// The app opens the same doors from assets/guide/doors.json. After a change:
+//   UPDATE=1 npx vitest run tests/doors.test.ts
+it('the app has the same doors', () => {
+  const file = '../assets/guide/doors.json';
+  const now = { doors: DOORS, joined: JOINED, outside: OUTSIDE };
+  if (process.env.UPDATE) writeFileSync(file, `${JSON.stringify(now, null, 1)}\n`);
+  expect(JSON.parse(readFileSync(file, 'utf8'))).toEqual(JSON.parse(JSON.stringify(now)));
 });

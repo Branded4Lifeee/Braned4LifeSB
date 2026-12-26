@@ -4,6 +4,7 @@ same files.
 
     python3 tool/guide.py lines            every English line, as a JSON list
     python3 tool/guide.py lines es         the ones that list has not got yet
+    python3 tool/guide.py spoken [es]      what is said at each stop of the tours, and who says it
     python3 tool/guide.py add <dir>        put words-<code>*.json into words/<code>.json
 """
 
@@ -30,7 +31,7 @@ def walk(x):
 
 def lines():
     out = []
-    for name in ("help", "tours", "needs", "news"):
+    for name in ("help", "tours", "needs", "news", "doors"):
         f = HERE / f"{name}.json"
         if f.exists():
             out += walk(json.loads(f.read_text()))
@@ -46,6 +47,14 @@ if __name__ == "__main__":
     if sys.argv[1] == "lines":
         have = words(sys.argv[2]) if len(sys.argv) > 2 else {}
         print(json.dumps([x for x in lines() if x not in have], ensure_ascii=False))
+    elif sys.argv[1] == "spoken":
+        have = words(sys.argv[2]) if len(sys.argv) > 2 else {}
+        out = {}
+        for path in json.loads((HERE / "tours.json").read_text())["paths"]:
+            for i, stop in enumerate(path["stops"], 1):
+                said = " ".join(have.get(stop[k], stop[k]).rstrip(".") + "." for k in ("title", "body"))
+                out[f"{path['key']}-{i}"] = ["gravel" if path["key"] in ("sober", "ride") else "roots", said.replace("“", "").replace("”", "")]
+        print(json.dumps(out, ensure_ascii=False))
     else:
         want = lines()
         (HERE / "words").mkdir(exist_ok=True)
