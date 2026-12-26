@@ -12,7 +12,7 @@ export const CHANNELS: { key: string; title: string; rows: string[] }[] = [
   { key: 'pray', title: msg('Pray'), rows: ['pray', 'moment', 'sober'] },
   { key: 'study', title: msg('Study'), rows: ['siege', 'ideas', 'words', 'plans', 'bible'] },
   { key: 'places', title: msg('Places'), rows: ['map', 'time', 'then', 'lost'] },
-  { key: 'people', title: msg('People'), rows: ['family', 'together', 'church', 'you'] },
+  { key: 'people', title: msg('People'), rows: ['family', 'together', 'church', 'you', 'dads'] },
 ];
 CHANNELS[0].rows = CHANNELS.flatMap((c) => c.rows);
 
@@ -29,6 +29,7 @@ export const ROWS: Record<string, Row> = {
   moment: { title: msg('For this moment'), pages: ['guide', 'now/sos', 'now/breathe', 'now/burn', 'now/talk', 'now/rest', 'listen/battle', 'life/grief', 'life/freedom', 'life/swap', 'life/sabbath'] },
   sober: { title: msg('The sober road'), pages: ['sober/ride', 'sober/partner', 'sober/year', 'sober/miles', 'sober/slip', 'sober/strong', 'sober/meet', 'sober/log', 'sober/loved'] },
   heart: { title: msg('Memorize it'), pages: ['heart/tracks', 'heart/drills', 'heart/twelve', 'heart/chapter', 'heart/meaning', 'heart/slips', 'heart/myvoice', 'heart/reciting', 'heart/fade', 'heart/helmet'] },
+  dads: { title: msg('Kids and dads'), pages: ['dads/shelf', 'dads/blessing', 'dads/away', 'dads/homes', 'dads/truck', 'dads/builds', 'dads/jar', 'dads/both', 'dads/firstbible', 'dads/growing'] },
   siege: { title: msg('Ask Siege'), pages: ['siege', 'page/witness', 'page/detective', 'listen/minute', 'daily/teach'] },
   ideas: { title: msg('What it means'), pages: ['guides', 'topics', 'articles', 'connect', 'connections', 'page/thread', 'page/claims', 'page/josephus', 'daily/around', 'daily/check', 'make/wall', 'world/prophecy', 'discover/lost', 'discover/cost'] },
   words: { title: msg('The first words'), pages: ['dictionary', 'learn', 'aramaic', 'variants', 'quotes', 'discover/word', 'discover/names', 'discover/acrostics', 'page/untranslatable', 'page/puns', 'page/families', 'page/travel'] },
@@ -218,6 +219,16 @@ export const PICTURE: Record<string, string> = {
   'heart/reciting': 'd87',
   'heart/fade': 'd89',
   'heart/helmet': 'p12569',
+  'dads/shelf': 'p435580',
+  'dads/blessing': 'p435619',
+  'dads/away': 'p435898',
+  'dads/homes': 'p436041',
+  'dads/truck': 'p436266',
+  'dads/builds': 'p436504',
+  'dads/jar': 'p436523',
+  'dads/both': 'p436835',
+  'dads/firstbible': 'p436929',
+  'dads/growing': 'p436950',
 };
 
 /** Books as posters, by their English names. The books not here are under "All books". */

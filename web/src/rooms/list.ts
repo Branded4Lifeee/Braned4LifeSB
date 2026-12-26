@@ -2,7 +2,7 @@
 // same list (lib/rooms/rooms.dart; test/rooms_test.dart checks they match).
 import { msg } from '../lib/i18n/msg';
 
-export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober' | 'heart' | 'heart';
+export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober' | 'heart' | 'heart' | 'dads';
 export interface RoomPage {
   wing: Wing;
   key: string;
@@ -22,6 +22,7 @@ const life = at('life');
 const home = at('home');
 const sober = at('sober');
 const heart = at('heart');
+const dads = at('dads');
 
 export const ROOM_PAGES: RoomPage[] = [
   daily('begin', msg('Start my day'), msg('Five, ten or twenty minutes that play by themselves'), 'morning routine session hands free devotion quiet time', 'M8 5l11 7-11 7z M4 5v14'),
@@ -99,6 +100,16 @@ export const ROOM_PAGES: RoomPage[] = [
   heart('reciting', msg('Say it to a person'), msg('On a call, their phone shows them the words'), 'recite call phone friend listen follow', 'M5 5h14v10H11l-5 4v-4H5z M9 10h6'),
   heart('fade', msg('The missing word'), msg('One more word gone each day'), 'blank words disappear widget home screen', 'M4 8h6 M14 8h6 M4 13h9 M17 13h3 M4 18h4 M12 18h8'),
   heart('helmet', msg('Ride mode'), msg('Four buttons big enough for gloves'), 'motorcycle biker helmet headset bluetooth gloves car truck radio', 'M4 14a8 8 0 0 1 16 0v3H4z M12 14h8 M4 17h9'),
+  dads('shelf', msg('Dad’s shelf'), msg('Your stories in your voice, for any night'), 'record bedtime story father dad mom kids voice offline', 'M4 4v16 M20 4v16 M4 9h16 M4 17h16 M7 9V5h3v4 M12 9V6h2v3 M8 17v-5h3v5 M14 17v-4h3v4'),
+  dads('blessing', msg('The goodnight blessing'), msg('Twenty seconds in your voice, with their name'), 'goodnight blessing numbers 6 aaronic bedtime prayer child', 'M20 13a8 8 0 1 1-9-9 6 6 0 0 0 9 9z'),
+  dads('away', msg('Dad’s away'), msg('Record thirty nights in one evening'), 'trucker soldier deployment prison jail travel away thirty nights', 'M3 16V7h11v9 M14 10h4l3 3v3h-7 M7 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z M17 19a2 2 0 1 0 0-4 2 2 0 0 0 0 4z'),
+  dads('homes', msg('Two homes, one story'), msg('The same story every night at both houses'), 'divorce separated coparent mom dad custody bedtime', 'M3 11l5-4 5 4v8H3z M13 11l3-3 5 4v7h-8'),
+  dads('truck', msg('Talk in the truck'), msg('Five minutes of questions for the drive'), 'drive car questions talk kids teen conversation', 'M4 13l2-6h12l2 6v5H4z M4 13h16 M7 16h1 M16 16h1'),
+  dads('builds', msg('Saturday builds'), msg('Twenty things to make from wood and scraps'), 'wood craft build birdhouse project saturday hammer', 'M14 4l6 6-3 3-6-6z M11 7l-8 8 4 4 8-8'),
+  dads('jar', msg('The question jar'), msg('They ask something hard, and you get help'), 'children ask hard questions answers god death heaven', 'M8 3h8v3H8z M7 8c-2 1-3 3-3 5v5c0 2 1 3 3 3h10c2 0 3-1 3-3v-5c0-2-1-4-3-5z'),
+  dads('both', msg('Learn it together'), msg('One verse a week, and you say it to each other'), 'memory verse child parent week learn', 'M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M17 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z M3 19c0-3 2-5 5-5s5 2 5 5 M14 19c0-2 1-4 3-4s4 1 4 4'),
+  dads('firstbible', msg('First Bible day'), msg('A small ceremony, with words to read'), 'first bible gift child dedication ceremony certificate', 'M6 4h12v16H6z M12 8v6 M10 10h4'),
+  dads('growing', msg('The growing-up book'), msg('What they said, prayed and drew, printed'), 'baby book memories child drawings yearbook print', 'M12 21v-9 M12 12c0-4 3-6 7-6 0 4-3 6-7 6z M12 15c0-3-2-5-6-5 0 3 2 5 6 5z'),
 ];
 /** The wings, as Explore names them. */
 export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }> = {
@@ -165,6 +176,14 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
       [msg('On the road'), ['drills', 'tracks', 'helmet', 'myvoice']],
       [msg('Make it yours'), ['twelve', 'chapter', 'meaning']],
       [msg('Until it stays'), ['slips', 'fade', 'reciting']],
+    ],
+  },
+  dads: {
+    title: msg('Kids and dads'),
+    groups: [
+      [msg('At bedtime'), ['shelf', 'blessing', 'away', 'homes']],
+      [msg('In the day'), ['truck', 'builds', 'jar']],
+      [msg('As they grow'), ['both', 'firstbible', 'growing']],
     ],
   },
 };

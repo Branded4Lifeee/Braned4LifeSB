@@ -128,6 +128,22 @@ final roomRows = <RoomRow>[
     ],
   ),
   (
+    key: 'dads',
+    title: msg('Kids and dads'),
+    pages: [
+      _p('dads/shelf', msg('Dad’s shelf'), 'p435580', 'record bedtime story father dad mom kids voice offline'),
+      _p('dads/blessing', msg('The goodnight blessing'), 'p435619', 'goodnight blessing numbers 6 aaronic bedtime prayer child'),
+      _p('dads/away', msg('Dad’s away'), 'p435898', 'trucker soldier deployment prison jail travel away thirty nights'),
+      _p('dads/homes', msg('Two homes, one story'), 'p436041', 'divorce separated coparent mom dad custody bedtime'),
+      _p('dads/truck', msg('Talk in the truck'), 'p436266', 'drive car questions talk kids teen conversation'),
+      _p('dads/builds', msg('Saturday builds'), 'p436504', 'wood craft build birdhouse project saturday hammer'),
+      _p('dads/jar', msg('The question jar'), 'p436523', 'children ask hard questions answers god death heaven'),
+      _p('dads/both', msg('Learn it together'), 'p436835', 'memory verse child parent week learn'),
+      _p('dads/firstbible', msg('First Bible day'), 'p436929', 'first bible gift child dedication ceremony certificate'),
+      _p('dads/growing', msg('The growing-up book'), 'p436950', 'baby book memories child drawings yearbook print'),
+    ],
+  ),
+  (
     key: 'siege',
     title: msg('Ask Siege'),
     pages: [
@@ -325,7 +341,7 @@ final roomChannels = <(String, List<String>)>[
   (msg('Pray'), ['pray', 'moment', 'sober']),
   (msg('Study'), ['siege', 'ideas', 'words', 'plans', 'bible']),
   (msg('Places'), ['map', 'time', 'then', 'lost']),
-  (msg('People'), ['family', 'together', 'church', 'you']),
+  (msg('People'), ['family', 'together', 'church', 'you', 'dads']),
 ];
 
 /// Books as posters, by their English names. The others are under "All books".

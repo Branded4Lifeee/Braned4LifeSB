@@ -13,7 +13,7 @@
   import { canVoice, unlockSound } from './siege/voice/voice.svelte';
   import { canHear } from './siege/voice/ear';
 
-  let { books, go, openStory, openTapes }: { books: Book[]; go: (p: Place) => void; openStory: (key: string | null) => void; openTapes: () => void } = $props();
+  let { books, go, openStory, openTapes }: { books: Book[]; go: (p: Place) => void; openStory: (key: string | null) => void; openTapes: (room: string) => void } = $props();
 
   type Story = { id: string; title: string; from: string; frames: string[] };
   type Data = { books: { number: number; title: string; first: number; last: number }[]; stories: Story[] };
@@ -29,8 +29,12 @@
     .catch(() => {});
 
   // Stories a relative has recorded (src/rooms/pages/Tonight.svelte).
-  let tapes = $state<{ by: string; story: string }[]>([]);
-  getValue<string>('rooms').then((x) => (tapes = JSON.parse(x ?? '{}').tonight?.tapes ?? [])).catch(() => {});
+  let tapes = $state<{ by: string; story: string; room: string }[]>([]);
+  // What the family recorded: Dad's shelf, a relative's story, or a parent's thirty nights.
+  getValue<string>('rooms').then((x) => {
+    const { dad, tonight } = JSON.parse(x ?? '{}') as { dad?: { shelf: { by: string; story: string }[]; nights: { by: string; from: string }[] }; tonight?: { tapes: { by: string; story: string }[] } };
+    tapes = [...(dad?.shelf ?? []).map((y) => ({ by: y.by, story: y.story || '35', room: 'shelf' })), ...(tonight?.tapes ?? []).map((y) => ({ ...y, room: 'tonight' })), ...(dad?.nights ?? []).filter((y) => y.from).map((y) => ({ by: y.by, story: '35', room: 'away' }))];
+  }).catch(() => {});
 
   function askSiege(q: string) {
     newConversation();
@@ -68,7 +72,7 @@
   {/if}
 
   {#if tapes.length}
-    <button class="story pop" style="--d:1" onclick={openTapes}>
+    <button class="story pop" style="--d:1" onclick={() => openTapes(tapes[0].room)}>
       <img src={at(`data/stories/story-${tapes[0].story}.webp`)} alt="" />
       <span class="label">{t('A voice you know')}</span>
       <strong>{t('{name} reads', { name: tapes[0].by })}</strong>

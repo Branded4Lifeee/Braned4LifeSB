@@ -151,6 +151,12 @@ final exploreRooms = [
     15,
   ),
   ExploreRoom(
+    'dads',
+    msg('Kids and dads'),
+    msg('Dad’s shelf, thirty nights, talks for the drive, things to build'),
+    61,
+  ),
+  ExploreRoom(
     'home',
     msg('Family and sharing'),
     msg('Family altar, Grandma reads, street mode, the doors'),

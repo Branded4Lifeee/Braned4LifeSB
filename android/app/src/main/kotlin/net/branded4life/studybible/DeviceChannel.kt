@@ -88,7 +88,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
                 // be an hour long, so it is not read here.
                 val pick = Intent(Intent.ACTION_OPEN_DOCUMENT)
                     .addCategory(Intent.CATEGORY_OPENABLE)
-                    .setType("audio/*")
+                    .setType(if (call.arguments == "any") "*/*" else "audio/*")
                 ask(pick, SOUND, result)
             }
             "tag" -> tags.write(call.arguments as? String, result)

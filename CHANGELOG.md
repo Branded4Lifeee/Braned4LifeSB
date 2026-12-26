@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.9.0 (2026-12-26)
+- Kids and dads: a new room in Explore. Every recording stays on your family's phones.
+- Dad's shelf: record a story once, and your child picks it any night, with no internet. Send the whole shelf to their phone as one file.
+- Dad's away: record thirty nights in one evening. Your child opens one a night. It can also be printed, with lines to write on, for a parent who is locked up.
+- The goodnight blessing, with your child's name in it.
+- Two homes, one story: the same story every night at both houses, with a short code and nothing sent.
+- Talk in the truck: a short story and three questions, read out loud for the drive.
+- Saturday builds: twenty things to make from wood and scraps, each with its story and a plan to print.
+- The question jar: they ask something hard, and you get a first answer to make your own.
+- Learn it together, First Bible day, and the growing-up book, which prints what they said, prayed and drew.
+
 ## 2.8.0 (2026-12-26)
 - Memorize it: a new room in Explore for getting the Bible into you, not only in front of you.
 - Verse tracks: twelve verses spoken in time over a beat, made to go round in the truck or the gym.

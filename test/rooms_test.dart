@@ -55,7 +55,7 @@ void main() {
     final site = File('web/src/rooms/list.ts').readAsStringSync();
     final theirs = {
       for (final m in RegExp(
-        r"^  (world|life|home|daily|sight|make|sober|heart)\('(\w+)', msg\('([^']*)'\), msg\('([^']*)'\)",
+        r"^  (world|life|home|daily|sight|make|sober|heart|dads)\('(\w+)', msg\('([^']*)'\), msg\('([^']*)'\)",
         multiLine: true,
       ).allMatches(site))
         '${m[1]}/${m[2]}': (m[3], m[4]),
@@ -66,7 +66,7 @@ void main() {
           for (final card in cards)
             '$wing/${card.key}': (card.title, card.under),
     };
-    expect(ours.length, 75);
+    expect(ours.length, 85);
     expect(ours, theirs);
   });
 
@@ -124,7 +124,19 @@ void main() {
       lastTape(
         '{"tonight":{"tapes":[{"id":"a","by":"Oma","story":"07"},{"id":"b","by":"Opa","story":"08"}]}}',
       ),
-      ('Oma', '07'),
+      ('Oma', '07', 'tonight'),
+    );
+    expect(
+      lastTape(
+        '{"dad":{"shelf":[{"id":"a","by":"Dad","story":""}]},"tonight":{"tapes":[]}}',
+      ),
+      ('Dad', '35', 'shelf'),
+    );
+    expect(
+      lastTape(
+        '{"dad":{"shelf":[],"nights":[{"by":"Dad","from":""},{"by":"Pop","from":"2026-12-26"}]}}',
+      ),
+      ('Pop', '35', 'away'),
     );
   });
 

@@ -1235,7 +1235,8 @@ class _ShellState extends State<Shell>
                           onTapes: () => Navigator.of(context).push<void>(
                             MaterialPageRoute(
                               builder: (_) => RoomsPage(
-                                'tonight',
+                                lastTape(widget.settings.rooms)?.$3 ??
+                                    'tonight',
                                 repository: widget.repository,
                                 settings: widget.settings,
                                 kids: true,

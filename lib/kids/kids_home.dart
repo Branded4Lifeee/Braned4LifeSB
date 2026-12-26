@@ -42,7 +42,7 @@ class KidsHome extends StatefulWidget {
 
   /// Who recorded a story last, and which (the room "tonight"); null where
   /// nobody has.
-  final (String by, String story)? tape;
+  final (String by, String story, String room)? tape;
   final VoidCallback? onTapes;
   final DateTime? now;
 
@@ -293,7 +293,7 @@ class _KidsHomeState extends State<KidsHome>
                   ),
                 ),
               ),
-            if (widget.tape case (final by, final story)?)
+            if (widget.tape case (final by, final story, _)?)
               _pop(
                 1,
                 _card(

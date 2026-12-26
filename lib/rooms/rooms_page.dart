@@ -64,6 +64,16 @@ class _PhoneWindow implements RoomsWindow {
       ..loadFlutterAsset('assets/rooms/index.html');
     if (controller.platform case final AndroidWebViewController android) {
       unawaited(android.setMediaPlaybackRequiresUserGesture(false));
+      // Recordings another phone in the family sent (notes/DADS.md).
+      unawaited(
+        android.setOnShowFileSelector((_) async {
+          try {
+            return [?await const Device().openAny()];
+          } on PlatformException {
+            return const [];
+          }
+        }),
+      );
     }
   }
 
@@ -467,16 +477,33 @@ class _RoomsPageState extends State<RoomsPage> {
   );
 }
 
-/// Who recorded a story last and which, from what the rooms keep ([state]).
-(String by, String story)? lastTape(String state) {
+/// Who recorded a story last, which, and the room it is heard in, from what the
+/// rooms keep ([state]).
+(String by, String story, String room)? lastTape(String state) {
   if (state.isEmpty) return null;
   try {
-    if (jsonDecode(state) case {
+    final kept = jsonDecode(state);
+    if (kept case {
+      'dad': {
+        'shelf': [{'by': final String by, 'story': final String story}, ...],
+      },
+    }) {
+      return (by, story.isEmpty ? '35' : story, 'shelf');
+    }
+    if (kept case {
       'tonight': {
         'tapes': [{'by': final String by, 'story': final String story}, ...],
       },
     }) {
-      return (by, story);
+      return (by, story, 'tonight');
+    }
+    if (kept case {'dad': {'nights': final List<Object?> nights}}) {
+      for (final set in nights) {
+        if (set case {'by': final String by, 'from': final String from}
+            when from.isNotEmpty) {
+          return (by, '35', 'away');
+        }
+      }
     }
   } on FormatException {
     // Nothing recorded.

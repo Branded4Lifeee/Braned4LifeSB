@@ -148,6 +148,7 @@
     wing('life', msg('New believer, freedom, grief, letters to God'), '075'),
     wing('sober', msg('A daily check-in, ten minutes with a craving, meetings'), '064'),
     wing('heart', msg('Verse tracks, road drills, a whole chapter, ride mode'), '015'),
+    wing('dads', msg('Dad’s shelf, thirty nights, talks for the drive, things to build'), '061'),
     wing('home', msg('Family altar, Grandma reads, street mode, the doors'), '082'),
     {
       key: 'pray',

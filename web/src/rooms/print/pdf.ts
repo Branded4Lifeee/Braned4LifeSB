@@ -9,7 +9,9 @@ export type Op =
   /** Words on one line from [x], its foot at [y]; [gap] is added to each space. */
   | { k: 'words'; x: number; y: number; f: Face; size: number; ink: Ink; text: string; gap?: number }
   | { k: 'box'; x: number; y: number; w: number; h: number; ink: Ink }
-  | { k: 'line'; x: number; y: number; w: number; ink: Ink; thick: number };
+  | { k: 'line'; x: number; y: number; w: number; ink: Ink; thick: number }
+  /** A photo as JPEG, [pw] by [ph] pixels; [look] is what the canvas draws. */
+  | { k: 'pic'; x: number; y: number; w: number; h: number; jpeg: Uint8Array; pw: number; ph: number; look: CanvasImageSource };
 export interface Sheet {
   ops: Op[];
 }
@@ -57,10 +59,19 @@ export async function writePdf(sheets: Sheet[], size: { w: number; h: number }, 
   // 1 the catalog, 2 the pages, 3 about it; five objects for each font; then two for each page.
   const fontAt = (i: number) => 4 + i * 5;
   const pageAt = (i: number) => 4 + faces.length * 5 + i * 2;
+  // The photos come after the pages, each once.
+  const pics: Uint8Array[] = [];
+  const picAt = (jpeg: Uint8Array) => { let n = pics.indexOf(jpeg); if (n < 0) n = pics.push(jpeg) - 1; return n; };
+  const picSize = new Map<Uint8Array, [number, number]>();
 
   for (const [i, sheet] of sheets.entries()) {
     const out: string[] = [];
     for (const o of sheet.ops) {
+      if (o.k === 'pic') {
+        picSize.set(o.jpeg, [o.pw, o.ph]);
+        out.push(`q ${n2(o.w)} 0 0 ${n2(o.h)} ${n2(o.x)} ${n2(size.h - o.y - o.h)} cm /P${picAt(o.jpeg)} Do Q`);
+        continue;
+      }
       const ink = o.ink.map((c) => n2(c)).join(' ');
       if (o.k === 'box') out.push(`${ink} rg ${n2(o.x)} ${n2(size.h - o.y - o.h)} ${n2(o.w)} ${n2(o.h)} re f`);
       else if (o.k === 'line') out.push(`${ink} RG ${n2(o.thick)} w ${n2(o.x)} ${n2(size.h - o.y)} m ${n2(o.x + o.w)} ${n2(size.h - o.y)} l S`);
@@ -83,10 +94,13 @@ export async function writePdf(sheets: Sheet[], size: { w: number; h: number }, 
         out.push(`BT ${ink} rg /${o.f} ${n2(o.size)} Tf ${n2(o.x)} ${n2(size.h - o.y)} Td [${row}] TJ ET`);
       }
     }
-    object(pageAt(i), `<</Type/Page/Parent 2 0 R/MediaBox[0 0 ${n2(size.w)} ${n2(size.h)}]/TrimBox[0 0 ${n2(size.w)} ${n2(size.h)}]/Resources<</Font<<${faces.map((f, j) => `/${f} ${fontAt(j)} 0 R`).join('')}>>>>/Contents ${pageAt(i) + 1} 0 R>>`);
+    const mine = [...new Set(sheet.ops.flatMap((o) => (o.k === 'pic' ? [picAt(o.jpeg)] : [])))];
+    object(pageAt(i), `<</Type/Page/Parent 2 0 R/MediaBox[0 0 ${n2(size.w)} ${n2(size.h)}]/TrimBox[0 0 ${n2(size.w)} ${n2(size.h)}]/Resources<</Font<<${faces.map((f, j) => `/${f} ${fontAt(j)} 0 R`).join('')}>>${mine.length ? `/XObject<<${mine.map((n) => `/P${n} ${pageAt(sheets.length) + n} 0 R`).join('')}>>` : ''}>>/Contents ${pageAt(i) + 1} 0 R>>`);
     object(pageAt(i) + 1, '<</Filter/FlateDecode>>', await squeeze(ascii(out.join('\n'))));
     if (i % 20 === 0) busy(i / sheets.length);
   }
+
+  pics.forEach((jpeg, n) => object(pageAt(sheets.length) + n, `<</Type/XObject/Subtype/Image/Width ${picSize.get(jpeg)![0]}/Height ${picSize.get(jpeg)![1]}/ColorSpace/DeviceRGB/BitsPerComponent 8/Filter/DCTDecode>>`, jpeg));
 
   for (const [j, f] of faces.entries()) {
     const font = fonts[f]!;
@@ -120,6 +134,10 @@ export function paint(c: CanvasRenderingContext2D, sheet: Sheet, size: { w: numb
   c.fillStyle = '#fff';
   c.fillRect(0, 0, size.w, size.h);
   for (const o of sheet.ops) {
+    if (o.k === 'pic') {
+      c.drawImage(o.look, o.x, o.y, o.w, o.h);
+      continue;
+    }
     c.fillStyle = css(o.ink);
     if (o.k === 'box') c.fillRect(o.x, o.y, o.w, o.h);
     else if (o.k === 'line') c.fillRect(o.x, o.y - o.thick / 2, o.w, Math.max(o.thick, 0.6));

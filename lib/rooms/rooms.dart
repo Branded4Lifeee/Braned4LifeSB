@@ -154,4 +154,22 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('reciting', msg('Say it to a person'), msg('On a call, their phone shows them the words'), Icons.call_outlined),
     ]),
   ],
+  'dads': [
+    (msg('At bedtime'), [
+      _room('shelf', msg('Dad’s shelf'), msg('Your stories in your voice, for any night'), Icons.auto_stories_outlined),
+      _room('blessing', msg('The goodnight blessing'), msg('Twenty seconds in your voice, with their name'), Icons.nightlight_outlined),
+      _room('away', msg('Dad’s away'), msg('Record thirty nights in one evening'), Icons.local_shipping_outlined),
+      _room('homes', msg('Two homes, one story'), msg('The same story every night at both houses'), Icons.holiday_village_outlined),
+    ]),
+    (msg('In the day'), [
+      _room('truck', msg('Talk in the truck'), msg('Five minutes of questions for the drive'), Icons.directions_car_outlined),
+      _room('builds', msg('Saturday builds'), msg('Twenty things to make from wood and scraps'), Icons.handyman_outlined),
+      _room('jar', msg('The question jar'), msg('They ask something hard, and you get help'), Icons.help_outline),
+    ]),
+    (msg('As they grow'), [
+      _room('both', msg('Learn it together'), msg('One verse a week, and you say it to each other'), Icons.diversity_1_outlined),
+      _room('firstbible', msg('First Bible day'), msg('A small ceremony, with words to read'), Icons.card_giftcard_outlined),
+      _room('growing', msg('The growing-up book'), msg('What they said, prayed and drew, printed'), Icons.eco_outlined),
+    ]),
+  ],
 };

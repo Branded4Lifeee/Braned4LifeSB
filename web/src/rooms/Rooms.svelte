@@ -79,8 +79,18 @@
   import Reciting from './pages/Reciting.svelte';
   import Fade from './pages/Fade.svelte';
   import Helmet from './pages/Helmet.svelte';
+  import Shelf from './pages/Shelf.svelte';
+  import Blessing from './pages/Blessing.svelte';
+  import Away from './pages/Away.svelte';
+  import Homes from './pages/Homes.svelte';
+  import Truck from './pages/Truck.svelte';
+  import Builds from './pages/Builds.svelte';
+  import Jar from './pages/Jar.svelte';
+  import Both from './pages/Both.svelte';
+  import Firstbible from './pages/Firstbible.svelte';
+  import Growing from './pages/Growing.svelte';
   let { page, back }: { page: string; back: () => void } = $props();
-  const PAGES: Record<string, Component> = { begin: Begin, deed: Deed, house: House, teach: Teach, around: Around, check: Check, films: Films, paintings: Paintings, psalms: Psalms, scenes: Scenes, then: Then, wall: Wall, print: Print, tap: Tap, stand: Stand, kings: Kings, ark: Ark, found: Found, meanwhile: Meanwhile, week: Week, road: Road, temples: Temples, kitchen: Kitchen, seasons: Seasons, day: Day, walk: Walk, sky: Sky, tide: Tide, battles: Battles, knew: Knew, prophecy: Prophecy, silent: Silent, vault: Vault, descent: Descent, first: First, letters: Letters, answered: Answered, swap: Swap, freedom: Freedom, grief: Grief, fast: Fast, marriage: Marriage, money: Money, sabbath: Sabbath, walkpray: WalkPray, hand: Hand, altar: Altar, school: School, youth: Youth, draw: Draw, voice: Voice, tonight: Tonight, street: Street, kit: Kit, card: Card, doors: Doors, partner: Partner, ride: Ride, slip: Slip, strong: Strong, miles: Miles, year: Year, meet: Meet, log: Log, loved: Loved, tracks: Tracks, drills: Drills, twelve: Twelve, chapter: Chapter, meaning: Meaning, slips: Slips, myvoice: Myvoice, reciting: Reciting, fade: Fade, helmet: Helmet };
+  const PAGES: Record<string, Component> = { begin: Begin, deed: Deed, house: House, teach: Teach, around: Around, check: Check, films: Films, paintings: Paintings, psalms: Psalms, scenes: Scenes, then: Then, wall: Wall, print: Print, tap: Tap, stand: Stand, kings: Kings, ark: Ark, found: Found, meanwhile: Meanwhile, week: Week, road: Road, temples: Temples, kitchen: Kitchen, seasons: Seasons, day: Day, walk: Walk, sky: Sky, tide: Tide, battles: Battles, knew: Knew, prophecy: Prophecy, silent: Silent, vault: Vault, descent: Descent, first: First, letters: Letters, answered: Answered, swap: Swap, freedom: Freedom, grief: Grief, fast: Fast, marriage: Marriage, money: Money, sabbath: Sabbath, walkpray: WalkPray, hand: Hand, altar: Altar, school: School, youth: Youth, draw: Draw, voice: Voice, tonight: Tonight, street: Street, kit: Kit, card: Card, doors: Doors, partner: Partner, ride: Ride, slip: Slip, strong: Strong, miles: Miles, year: Year, meet: Meet, log: Log, loved: Loved, tracks: Tracks, drills: Drills, twelve: Twelve, chapter: Chapter, meaning: Meaning, slips: Slips, myvoice: Myvoice, reciting: Reciting, fade: Fade, helmet: Helmet, shelf: Shelf, blessing: Blessing, away: Away, homes: Homes, truck: Truck, builds: Builds, jar: Jar, both: Both, firstbible: Firstbible, growing: Growing };
   const info = $derived(ROOM_PAGES.find((p) => p.key === page));
   const Page = $derived(PAGES[page]);
 </script>

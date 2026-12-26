@@ -17,7 +17,7 @@ HERE = Path(__file__).parent
 ROOT = HERE.parent.parent
 OUT = ROOT / 'web/src/rooms/content'
 sys.path.insert(0, str(HERE))
-import deep, events, family, paths, sober, world  # noqa: E402
+import dads, deep, events, family, paths, sober, world  # noqa: E402
 
 problems = []
 
@@ -251,6 +251,24 @@ files['street'] = street
 for k in deep.KIT:
     for p in k[3]: ref(p[1])
 files['kit'] = T(deep.KIT, 'k', 't', 'x', 'parts')
+
+# Kids and dads
+for q in dads.TOGETHER: ref(q)
+truck = []
+for who, title, r, x, ask in rows(dads.TRUCK, 5):
+    truck.append({'who': who, 't': title, 'ref': ref(r), 'x': x, 'ask': ask.split(';')})
+    if len(truck[-1]['ask']) != 3 or who not in ('small', 'big', 'teen'): problems.append(f'three questions? {title}')
+builds = []
+for title, story, r, time, ages, need, adult, steps, talk in rows(dads.BUILDS, 9):
+    builds.append({'t': title, 'story': story, 'ref': ref(r), 'time': time, 'ages': ages, 'need': need.split(';'), 'adult': adult, 'steps': [s.strip() for s in steps.split(';')], 'talk': talk})
+files['dads'] = {
+    'nights': [{'t': t, 'ref': ref(r), 'read': x, 'say': s} for t, r, x, s in rows(dads.NIGHTS, 4)],
+    'truck': truck,
+    'builds': builds,
+    'jar': [{'q': q, 'ref': ref(r), 'a': a} for q, r, a in rows(dads.JAR, 3)],
+    'verses': dads.TOGETHER,
+}
+if len(files['dads']['nights']) != 30 or len(builds) != 20: problems.append('thirty nights, twenty builds')
 
 if problems:
     print('\n'.join(problems))

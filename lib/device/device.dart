@@ -61,6 +61,9 @@ class Device {
   /// reader backed out.
   Future<String?> openSound() => channel.invokeMethod<String>('openSound');
 
+  /// Any file, chosen by the reader, by its address.
+  Future<String?> openAny() => channel.invokeMethod<String>('openSound', 'any');
+
   /// Writes [url] to the NFC tag held to the phone, once one is: 'done',
   /// 'none' (a phone without NFC), 'off', 'locked', 'small', 'failed' or
   /// 'stopped'.

@@ -21,7 +21,7 @@
       app: false,
       calm: calm(),
       kids: settings.kids,
-      link: page === 'tonight' || page === 'reciting' ? location.hash.slice(1) || null : null,
+      link: page === 'tonight' || page === 'reciting' || page === 'homes' ? location.hash.slice(1) || null : null,
       country,
       books,
       verses: async (b, c) => (await chapter(b, c)).filter((v) => parseInt(v.label, 10) > 0 && v.english.trim()).map((v) => ({ n: parseInt(v.label, 10), text: v.english.replace(/\s+/g, ' ').trim() })),
