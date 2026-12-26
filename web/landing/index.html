@@ -5,6 +5,10 @@
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <meta name="theme-color" content="#0a0604" />
     <meta name="description" content="Branded 4 Life: a free study Bible, in your browser and on Android. Nobody should have to pay to learn about God." />
+    <link rel="canonical" href="https://branded4life.net/" />
+    <link rel="alternate" hreflang="en" href="https://branded4life.net/" />
+    <link rel="alternate" hreflang="es" href="https://branded4life.net/es" />
+    <link rel="alternate" hreflang="x-default" href="https://branded4life.net/" />
     <title>Branded 4 Life</title>
     <meta property="og:title" content="Branded 4 Life Study Bible" />
     <meta property="og:description" content="Nobody should have to pay to learn about God. A free study Bible in your browser and on Android." />
@@ -15,6 +19,14 @@
     <link rel="icon" href="/StudyBible/icons/favicon.png" type="image/png" />
     <link rel="apple-touch-icon" href="/StudyBible/icons/apple-touch-icon.png" />
     <link rel="preload" as="image" href="/StudyBible/data/art/hero/092.webp" />
+    <script>
+      if (location.pathname === '/' && /^es\b/i.test(navigator.language || '')) {
+        try {
+          if (location.search === '?en') sessionStorage.setItem('b4l.front', 'en');
+          if (sessionStorage.getItem('b4l.front') !== 'en' && !['en', 'de', 'fr', 'it', 'vi'].includes(localStorage.getItem('b4l.lang'))) location.replace('/es');
+        } catch {}
+      }
+    </script>
     <style>
       @font-face { font-family: 'Spectral'; src: url('/StudyBible/fonts/Spectral-Regular.ttf') format('truetype'); font-weight: 400; font-display: swap; }
       @font-face { font-family: 'Spectral'; src: url('/StudyBible/fonts/Spectral-SemiBold.ttf') format('truetype'); font-weight: 600; font-display: swap; }
@@ -180,6 +192,7 @@
           <a href="/download/android" data-app>Android app</a>
           <a href="/verse-widget">Verse widget</a>
           <a href="/browser-addon">Browser add-on</a>
+          <a href="/es" lang="es" hreflang="es">Español</a>
           <a class="btn main keep" href="/StudyBible/">Open the Study Bible</a>
           <button class="burger keep" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="sheet"><span></span><span></span></button>
         </nav>
@@ -190,6 +203,7 @@
       <a href="/download/android" data-app style="--i: 1">Android app<small>Reads with no connection</small></a>
       <a href="/verse-widget" style="--i: 2">Verse widget<small>A verse box for your website</small></a>
       <a href="/browser-addon" style="--i: 3">Browser add-on<small>A verse in every new tab</small></a>
+      <a style="--i: 4" href="/es" lang="es" hreflang="es">Español<small>Esta página en español</small></a>
     </nav>
 
     <main>
@@ -270,7 +284,7 @@
     <footer>
       <div class="wrap">
         <span>Branded 4 Life · free, with no ads</span>
-        <div class="links"><a href="/StudyBible/privacy">Privacy</a><a href="/StudyBible/terms">Terms</a><a href="/StudyBible/about">Sources and credits</a></div>
+        <div class="links"><a href="/StudyBible/privacy">Privacy</a><a href="/StudyBible/terms">Terms</a><a href="/StudyBible/about">Sources and credits</a><a href="/es" lang="es" hreflang="es">Español</a></div>
       </div>
     </footer>
 
@@ -329,6 +343,7 @@
         let lighting = false;
         addEventListener('scroll', () => { if (!lighting) { lighting = true; requestAnimationFrame(() => { lighting = false; light(); }); } }, { passive: true });
         light();
+        // Verse of the day from the site.
         fetch('/StudyBible/api/today?day=' + Math.floor((Date.now() - new Date().getTimezoneOffset() * 60000) / 86400000))
           .then((r) => (r.ok ? r.json() : null))
           .then((v) => {

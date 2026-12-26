@@ -17,7 +17,7 @@ HERE = Path(__file__).parent
 ROOT = HERE.parent.parent
 OUT = ROOT / 'web/src/rooms/content'
 sys.path.insert(0, str(HERE))
-import dads, deep, events, family, paths, sober, world  # noqa: E402
+import dads, deep, events, family, giveout, paths, sober, world  # noqa: E402
 
 problems = []
 
@@ -269,6 +269,25 @@ files['dads'] = {
     'verses': dads.TOGETHER,
 }
 if len(files['dads']['nights']) != 30 or len(builds) != 20: problems.append('thirty nights, twenty builds')
+
+# Things to hand out
+short = lambda t: [q.strip() for q in t.split(';')]
+def span(r, t):
+    ref(r.split('-')[0], t)
+    return r
+order = []
+for part, who, x in rows(giveout.BLESSING, 3):
+    order.append({'part': part, 'who': who, 'x': x} if not re.match(r'^[A-Z0-9]{3} \d+:', x) else {'part': part, 'who': who, 'ref': span(x, part)})
+files['giveout'] = {
+    'posters': [{'k': k, 'big': b, 'ref': ref(r), 'art': int(a), 'x': x} for k, b, r, a, x in rows(giveout.POSTERS, 5)],
+    'tracts': [{'k': k, 'big': b, 'ref': ref(r), 'art': int(a), 'left': l, 'right': m, 'pray': p} for k, b, r, a, l, m, p in rows(giveout.TRACTS, 7)],
+    'flyers': [{'k': k, 'big': b, 'ref': ref(r), 'art': int(a), 'x': x} for k, b, r, a, x in rows(giveout.FLYERS, 5)],
+    'meetings': [{'t': t, 'ref': span(r, t), 'open': o, 'x': x, 'ask': short(q), 'do': d, 'pray': p} for t, r, o, x, q, d, p in rows(giveout.MEETINGS, 7)],
+    'leader': [{'t': t, 'x': x} for t, x in rows(giveout.LEADER, 2)],
+    'blessing': order,
+}
+files['homeagain'] = T([(t, ref(r), x, d) for t, r, x, d in rows(giveout.HOME, 4)], 't', 'ref', 'x', 'do')
+if len(files['homeagain']) != 30: problems.append(f"{len(files['homeagain'])} days home, not 30")
 
 if problems:
     print('\n'.join(problems))

@@ -23,6 +23,7 @@ const copies = [
   ['assets/brand/web/apple-touch-icon.png', 'icons/apple-touch-icon.png'],
   ['assets/brand/web/favicon.png', 'icons/favicon.png'],
   ['assets/brand/web/social.jpg', 'icons/social.jpg'],
+  ['assets/brand/web/social-es.jpg', 'icons/social-es.jpg'],
 ];
 for (const n of ['today', 'read', 'study', 'library', 'yours']) {
   for (const f of [`${n}.png`, `${n}-on.png`]) copies.push([`assets/brand/nav/${f}`, `brand/nav/${f}`]);

@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.11.0 (2026-12-26)
+- Things to hand out: a new room in Explore with posters, flyers, cards and kits, all free to print.
+- Free posters and tracts: ten posters and four folded tracts, with your church or group on them if you like.
+- A flyer in a minute: type the event and get a poster, a picture to post and a slide.
+- Pocket cards: ten to a sheet, in Spanish and five more languages, with a code that opens a free Bible.
+- The shelter kit: a wall poster, verse sheets and prayer cards in one file.
+- Bless the bikes: a full service for a blessing day.
+- The road captain’s sheet: stops, fuel, riders and medical notes, kept on your phone.
+- Start a group: four meetings written out, and a leader’s page.
+- First 30 days home: one step a day after prison or jail.
+
 ## 2.10.0 (2026-12-26)
 - Easy for everyone: a new room in Explore for people who cannot see well, cannot read well, or do not like phones.
 - The one-button Bible: the whole screen is one button. Tap and it reads. Hold it and say "read Psalm 23".

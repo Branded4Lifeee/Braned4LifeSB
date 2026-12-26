@@ -72,7 +72,7 @@ export async function chapterPage(request: Request, env: Env): Promise<Response 
 export async function sitemap(request: Request, env: Env): Promise<Response> {
   const origin = secure(new URL(request.url).origin);
   const list = (await books(env, origin)) ?? [];
-  const urls = [`${origin}${APP}`];
+  const urls = [`${origin}/`, `${origin}/es`, `${origin}${APP}`];
   for (const b of list) for (let c = 1; c <= b.chapters; c++) urls.push(`${origin}${APP}read/${b.code.toLowerCase()}/${c}`);
   const xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${urls.map((u) => `<url><loc>${u}</loc></url>`).join('')}</urlset>`;
   return new Response(xml, { headers: { 'content-type': 'application/xml; charset=utf-8', 'cache-control': 'public, max-age=86400' } });

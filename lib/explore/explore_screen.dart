@@ -163,6 +163,12 @@ final exploreRooms = [
     36,
   ),
   ExploreRoom(
+    'giveout',
+    msg('Things to hand out'),
+    msg('Posters, flyers, pocket cards, and kits for a group, a ride or a shelter'),
+    63,
+  ),
+  ExploreRoom(
     'home',
     msg('Family and sharing'),
     msg('Family altar, Grandma reads, street mode, the doors'),

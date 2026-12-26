@@ -24,6 +24,8 @@ Rule from the owner: before starting each step and after finishing it, update th
 
 - 2026-12-25: 2.6.1 (build 76) takes the name of the town off the station everywhere. Two new hosts, gravel and roots, speak on the station and its half hour. The station reads the whole Bible in rotation and the weekly show The Rough Road has 13 episodes (tool/station/weekly), enough to the end of March 2027. 2.6.2 (build 77) has the words.
 
+**Things to hand out, stage 5 of the 100 ideas (2026-12-26):** eight pages, a press for posters and cards, and the front page in Spanish at /es. Read notes/GIVEOUT.md. Version 2.11.0, build 82, released together with stages 2 to 4. Next: stage 6, the store.
+
 **Easy for everyone, stage 4 of the 100 ideas (2026-12-26):** five pages, starting the app in a chosen room, POST /siege/plain, a screen reader pass. Read notes/EASY.md. Version 2.10.0, build 81, released together with stages 2 and 3. Next: stage 5, things to hand out.
 
 **Kids and dads, stage 3 of the 100 ideas (2026-12-26):** ten pages, a file that carries recordings from phone to phone, plain printed pages (print/plain.ts) and POST /siege/child. Read notes/DADS.md. Version 2.9.0, build 80, released together with stage 2. Next: stage 4, easy for everyone.

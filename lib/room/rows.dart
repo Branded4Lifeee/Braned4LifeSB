@@ -155,6 +155,20 @@ final roomRows = <RoomRow>[
     ],
   ),
   (
+    key: 'giveout',
+    title: msg('Things to hand out'),
+    pages: [
+      _p('giveout/prints', msg('Free posters and tracts'), 'p459087', 'poster tract print hang wall gospel free'),
+      _p('giveout/flyer', msg('A flyer in a minute'), 'p471907', 'event poster social post slide church announcement cookout'),
+      _p('giveout/streetcards', msg('Pocket cards'), 'p641448', 'spanish street card evangelism wallet business card tarjetas'),
+      _p('giveout/shelter', msg('The shelter kit'), 't00988', 'homeless shelter recovery house soup kitchen prayer cards'),
+      _p('giveout/bikes', msg('Bless the bikes'), 't00994', 'motorcycle blessing biker rider service prayer'),
+      _p('giveout/captain', msg('The road captain’s sheet'), 't01015', 'ride motorcycle route fuel emergency contact medical'),
+      _p('giveout/startgroup', msg('Start a group'), 't01050', 'small group bible study leader meeting kit'),
+      _p('giveout/homeagain', msg('First 30 days home'), 't01054', 'released parole reentry prison jail out probation papers work'),
+    ],
+  ),
+  (
     key: 'siege',
     title: msg('Ask Siege'),
     pages: [
@@ -352,7 +366,7 @@ final roomChannels = <(String, List<String>)>[
   (msg('Pray'), ['pray', 'moment', 'sober']),
   (msg('Study'), ['siege', 'ideas', 'words', 'plans', 'bible']),
   (msg('Places'), ['map', 'time', 'then', 'lost']),
-  (msg('People'), ['family', 'together', 'church', 'you', 'dads']),
+  (msg('People'), ['family', 'together', 'church', 'you', 'dads', 'giveout']),
 ];
 
 /// Books as posters, by their English names. The others are under "All books".

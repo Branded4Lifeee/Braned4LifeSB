@@ -185,4 +185,20 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('plain', msg('Plain words'), msg('A chapter in a few easy sentences, before you read it'), Icons.short_text),
     ]),
   ],
+  'giveout': [
+    (msg('To print and give'), [
+      _room('prints', msg('Free posters and tracts'), msg('Print one at home and leave it somewhere'), Icons.print_outlined),
+      _room('flyer', msg('A flyer in a minute'), msg('Type the event, get a poster, a post and a slide'), Icons.campaign_outlined),
+      _room('streetcards', msg('Pocket cards'), msg('Ten to a sheet, in Spanish and five more languages'), Icons.badge_outlined),
+      _room('shelter', msg('The shelter kit'), msg('A poster, verse sheets and prayer cards in one file'), Icons.night_shelter_outlined),
+    ]),
+    (msg('For the road'), [
+      _room('bikes', msg('Bless the bikes'), msg('A full service for a blessing day'), Icons.two_wheeler_outlined),
+      _room('captain', msg('The road captain’s sheet'), msg('Stops, fuel, riders and medical notes, with no signal'), Icons.assignment_outlined),
+    ]),
+    (msg('To begin'), [
+      _room('startgroup', msg('Start a group'), msg('Four meetings written out, and a leader’s page'), Icons.groups_outlined),
+      _room('homeagain', msg('First 30 days home'), msg('Out of prison or jail, one step a day'), Icons.door_front_door_outlined),
+    ]),
+  ],
 };

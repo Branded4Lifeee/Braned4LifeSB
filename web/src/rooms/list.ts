@@ -2,7 +2,7 @@
 // same list (lib/rooms/rooms.dart; test/rooms_test.dart checks they match).
 import { msg } from '../lib/i18n/msg';
 
-export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober' | 'heart' | 'heart' | 'dads' | 'easy';
+export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober' | 'heart' | 'heart' | 'dads' | 'easy' | 'giveout';
 export interface RoomPage {
   wing: Wing;
   key: string;
@@ -24,6 +24,7 @@ const sober = at('sober');
 const heart = at('heart');
 const dads = at('dads');
 const easy = at('easy');
+const giveout = at('giveout');
 
 export const ROOM_PAGES: RoomPage[] = [
   daily('begin', msg('Start my day'), msg('Five, ten or twenty minutes that play by themselves'), 'morning routine session hands free devotion quiet time', 'M8 5l11 7-11 7z M4 5v14'),
@@ -116,6 +117,14 @@ export const ROOM_PAGES: RoomPage[] = [
   easy('setup', msg('Set it up for mom'), msg('Choose it on your phone, send it to theirs'), 'mother father grandparent elder large text setup help phone', 'M7 3h10v18H7z M10 18h4 M10 8l2-2 2 2 M12 6v7'),
   easy('booklets', msg('Giant print booklets'), msg('Psalms, John and prayers, ready to print'), 'nursing home hospital large print booklet psalms print', 'M5 4h14v16H5z M9 16l3-8 3 8 M10 13h4'),
   easy('plain', msg('Plain words'), msg('A chapter in a few easy sentences, before you read it'), 'easy simple summary understand plain language', 'M4 6h16v10H9l-5 4z M8 10h8 M8 13h5'),
+  giveout('prints', msg('Free posters and tracts'), msg('Print one at home and leave it somewhere'), 'poster tract print hang wall gospel free', 'M6 3h12v14H6z M9 21h6 M9 7h6 M9 11h6'),
+  giveout('flyer', msg('A flyer in a minute'), msg('Type the event, get a poster, a post and a slide'), 'event poster social post slide church announcement cookout', 'M4 5h16v11H4z M8 20h8 M12 16v4 M8 9h8 M8 12h5'),
+  giveout('streetcards', msg('Pocket cards'), msg('Ten to a sheet, in Spanish and five more languages'), 'spanish street card evangelism wallet business card tarjetas', 'M3 7h18v11H3z M6 11h6 M6 14h4 M15 11h3v3h-3z'),
+  giveout('shelter', msg('The shelter kit'), msg('A poster, verse sheets and prayer cards in one file'), 'homeless shelter recovery house soup kitchen prayer cards', 'M3 11l9-7 9 7 M5 10v10h14V10 M12 12v5 M9.500 14.500h5'),
+  giveout('bikes', msg('Bless the bikes'), msg('A full service for a blessing day'), 'motorcycle blessing biker rider service prayer', 'M6 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M18 18a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M6 15l4-6h5l3 6 M13 9l-1-3h3'),
+  giveout('captain', msg('The road captain’s sheet'), msg('Stops, fuel, riders and medical notes, with no signal'), 'ride motorcycle route fuel emergency contact medical', 'M7 4h10v17H7z M10 4V2h4v2 M10 9h4 M10 13h4 M10 17h2'),
+  giveout('startgroup', msg('Start a group'), msg('Four meetings written out, and a leader’s page'), 'small group bible study leader meeting kit', 'M12 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M5 20c0-4 3-6 7-6s7 2 7 6'),
+  giveout('homeagain', msg('First 30 days home'), msg('Out of prison or jail, one step a day'), 'released parole reentry prison jail out probation papers work', 'M4 20V9l8-5 8 5v11 M10 20v-6h4v6 M15 17h.010'),
 ];
 /** The wings, as Explore names them. */
 export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }> = {
@@ -198,6 +207,14 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
       [msg('No reading needed'), ['onebutton', 'pictures']],
       [msg('For someone you love'), ['setup', 'booklets']],
       [msg('Easier words'), ['plain']],
+    ],
+  },
+  giveout: {
+    title: msg('Things to hand out'),
+    groups: [
+      [msg('To print and give'), ['prints', 'flyer', 'streetcards', 'shelter']],
+      [msg('For the road'), ['bikes', 'captain']],
+      [msg('To begin'), ['startgroup', 'homeagain']],
     ],
   },
 };
