@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.6.2 (2026-12-25)
+- Radio Branded: the weekly half hour is called The Rough Road, with a new one every week for three months, and the station now reads through the whole Bible.
+- The radio has a short address, branded4life.net/radio.
+
 ## 2.6.1 (2026-12-25)
 - Radio Branded: new words on the station card in Radio.
 

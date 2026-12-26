@@ -32,9 +32,7 @@ jobs:
           pip install -q numpy scipy soundfile
       - name: The weekly shows
         run: |
-          for told in weekly/*.txt; do
-            python episode.py "$told" --out "$RUNNER_TEMP/weekly" --kept "$RUNNER_TEMP/kept"
-          done
+          ls weekly/*.txt | xargs -P 3 -I{} sh -c 'python episode.py {} --out "$RUNNER_TEMP/weekly" --kept "$RUNNER_TEMP/kept/$(basename {} .txt)"'
         working-directory: tool/station
       - name: The station
         run: |
