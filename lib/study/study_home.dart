@@ -14,7 +14,6 @@ import '../plans_screen.dart';
 import '../prayer/daily_prayer_screen.dart';
 import '../prayer/prayer_journal_screen.dart';
 import '../settings.dart';
-import '../tour/tour_target.dart';
 import '../ui/cards.dart';
 import '../ui/gallery.dart';
 import 'aramaic_screen.dart';
@@ -301,15 +300,12 @@ class StudyHome extends StatelessWidget {
             child: CardGrid(
               children: [
                 for (final (id, title, under, _, page) in shown)
-                  TourTarget(
-                    id: 'study-$id',
-                    child: CardTile(
+                  CardTile(
                       icon: _icons[id] ?? Icons.auto_stories_outlined,
                       title: title,
                       under: under,
                       onTap: () => _open(context, page),
                     ),
-                  ),
               ],
             ),
           ),

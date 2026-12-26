@@ -9,6 +9,7 @@ import 'package:flutter/services.dart';
 
 import '../data/bible_repository.dart';
 import '../device/device.dart';
+import '../guide/guide.dart';
 import '../i18n/i18n.dart';
 import '../study/sermons_screen.dart';
 import '../ui/cards.dart';
@@ -285,10 +286,20 @@ class _SiegeScreenState extends State<SiegeScreen> {
     widget.onGo(p);
   }
 
+  /// The page that answers a question about the app itself.
+  ({Leaf page, String asked})? _how;
+
   Future<void> _send([String? text, bool deeper = false]) async {
     final question = text ?? _input.text;
     if (question.trim().isEmpty) return;
     _input.clear();
+    final guide = Guide.now.value;
+    final view = _how?.asked == question ? null : guide?.howTo(question);
+    final page = view == null ? null : guide!.leaf(view);
+    setState(
+      () => _how = page == null ? null : (page: page, asked: question),
+    );
+    if (page != null) return _toEnd();
     final going = siege.ask(question, deeper: deeper);
     _toEnd();
     await going;
@@ -913,6 +924,46 @@ class _SiegeScreenState extends State<SiegeScreen> {
                           ),
                         ),
                     ],
+                    if (_how case (:final page, :final asked)?)
+                      Padding(
+                        padding: const EdgeInsets.only(top: 12),
+                        child: SoftCard(
+                          lit: true,
+                          child: Column(
+                            crossAxisAlignment: CrossAxisAlignment.start,
+                            children: [
+                              Text(
+                                page.title,
+                                style: theme.textTheme.titleMedium,
+                              ),
+                              const SizedBox(height: 4),
+                              Text(
+                                switch (Guide.now.value?.helpFor(page.view)) {
+                                  [_, final how, ...] => g(how),
+                                  _ => page.under,
+                                },
+                              ),
+                              const SizedBox(height: 10),
+                              Wrap(
+                                spacing: 8,
+                                children: [
+                                  FilledButton(
+                                    onPressed: () {
+                                      setState(() => _how = null);
+                                      Guide.open?.call(context, page.view);
+                                    },
+                                    child: Text(t('Show me')),
+                                  ),
+                                  TextButton(
+                                    onPressed: () => _send(asked),
+                                    child: Text(t('Ask Siege instead')),
+                                  ),
+                                ],
+                              ),
+                            ],
+                          ),
+                        ),
+                      ),
                     if (siege.error case final e?)
                       Card(
                         margin: const EdgeInsets.only(top: 12),

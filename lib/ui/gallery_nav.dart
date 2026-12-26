@@ -3,7 +3,6 @@ import 'package:flutter/services.dart';
 
 import '../i18n/i18n.dart';
 import '../messages/messages_api.dart' show Unread;
-import '../tour/tour_target.dart';
 
 /// The bar along the foot with the five places of the app.
 class GalleryNav extends StatelessWidget {
@@ -90,9 +89,7 @@ class GalleryNav extends StatelessWidget {
                             if (i > 0) const SizedBox(width: gap),
                             SizedBox(
                               width: each,
-                              child: TourTarget(
-                                id: 'nav-$id',
-                                child: Semantics(
+                              child: Semantics(
                                   selected: i == index,
                                   button: true,
                                   child: InkResponse(
@@ -114,7 +111,6 @@ class GalleryNav extends StatelessWidget {
                                     ),
                                   ),
                                 ),
-                              ),
                             ),
                           ],
                         ],

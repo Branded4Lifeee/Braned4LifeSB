@@ -632,5 +632,151 @@
   "easy/safe",
   "easy/bells",
   "easy/offline"
- ]
+ ],
+ "more": {
+  "library": {
+   "title": "Library",
+   "under": "All 232, by tradition and age"
+  },
+  "plans": {
+   "title": "Reading plans",
+   "under": "A little each day, with no dates to fall behind"
+  },
+  "paths": {
+   "title": "Study paths",
+   "under": "Guided studies, a step at a time"
+  },
+  "packs": {
+   "title": "Study packs",
+   "under": "A plan, a theme and verses to learn, in one tap"
+  },
+  "guides": {
+   "title": "Book guides",
+   "under": "Who wrote each book, and what to look for"
+  },
+  "articles": {
+   "title": "Themes and people",
+   "under": "Study Bible articles to read"
+  },
+  "shelf": {
+   "title": "Your bookshelf",
+   "under": "The books you have opened"
+  },
+  "studies": {
+   "title": "Your studies",
+   "under": "The ones you wrote or saved"
+  },
+  "gallery": {
+   "title": "Public studies",
+   "under": "Studies other people have shared"
+  },
+  "glance": {
+   "title": "Your Bible at a glance",
+   "under": "Every chapter as a square, lit when read"
+  },
+  "memory": {
+   "title": "Learn by heart",
+   "under": "Keep verses in your memory"
+  },
+  "dictionary": {
+   "title": "Dictionary",
+   "under": "People, places and words"
+  },
+  "topics": {
+   "title": "Topics",
+   "under": "Every verse on a subject"
+  },
+  "learn": {
+   "title": "Learn Hebrew and Greek",
+   "under": "The letters, then the words you will meet most"
+  },
+  "aramaic": {
+   "title": "Aramaic",
+   "under": "The words Jesus spoke, and to hear them"
+  },
+  "kinds": {
+   "title": "Browse by kind",
+   "under": "Parables, miracles, prayers and promises"
+  },
+  "connect": {
+   "title": "Connections",
+   "under": "Follow how one verse leads to another"
+  },
+  "connections": {
+   "title": "Every connection",
+   "under": "All the links between verses, at once"
+  },
+  "quotes": {
+   "title": "The Old Testament in the New",
+   "under": "Where the New Testament uses the old words"
+  },
+  "compare": {
+   "title": "Side by side",
+   "under": "One story as different books tell it"
+  },
+  "retold": {
+   "title": "Told again",
+   "under": "Stories told twice, or retold by Josephus"
+  },
+  "variants": {
+   "title": "Where the copies differ",
+   "under": "What the oldest manuscripts leave out"
+  },
+  "maps": {
+   "title": "Maps",
+   "under": "Every place, and the atlas in motion"
+  },
+  "timeline": {
+   "title": "Timeline",
+   "under": "Every book in the order it was written"
+  },
+  "charts": {
+   "title": "Charts and family trees",
+   "under": "Kings, judges, journeys, family lines and more"
+  },
+  "prayer": {
+   "title": "Daily prayer",
+   "under": "Psalms, readings and the prayer book"
+  },
+  "light": {
+   "title": "Daily Light",
+   "under": "A morning and an evening reading made of verses"
+  },
+  "prayerbook": {
+   "title": "Prayer book",
+   "under": "The prayers of the church, for every day"
+  },
+  "feasts": {
+   "title": "Feasts and seasons",
+   "under": "Church and Jewish feasts, with readings"
+  },
+  "journal": {
+   "title": "Prayer journal",
+   "under": "What you asked for, and what came of it"
+  },
+  "guide": {
+   "title": "How are you?",
+   "under": "Verses for what you are going through"
+  },
+  "stories": {
+   "title": "Story books",
+   "under": "Seven picture books"
+  },
+  "church": {
+   "title": "Church mode",
+   "under": "The order of service, on one screen"
+  },
+  "sermons": {
+   "title": "Sermon notes",
+   "under": "Write down what you heard"
+  },
+  "radio": {
+   "title": "Christian radio",
+   "under": "Stations for worship, gospel, hymns and more"
+  },
+  "games": {
+   "title": "Games",
+   "under": "Daily puzzle, sword drill, cards and the scribe’s desk"
+  }
+ }
 }

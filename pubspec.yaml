@@ -62,6 +62,9 @@ flutter:
     - assets/sounds/trumpet.mp3
     - assets/games/
     - assets/rooms/
+    - assets/guide/
+    - assets/guide/words/
+    - assets/guide/voice/
     - assets/room/
     - assets/room/pictures/
     - assets/kjv.db.gz

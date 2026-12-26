@@ -7,6 +7,7 @@ import 'package:flutter/material.dart';
 import 'cards.dart';
 
 import '../art/art_content.dart';
+import '../guide/help.dart';
 import '../theme.dart';
 
 /// The large picture of one of the engravings that ships with the app.
@@ -164,7 +165,7 @@ class _GalleryScaffoldState extends State<GalleryScaffold> {
                     ? Text(widget.title, overflow: TextOverflow.ellipsis)
                     : const SizedBox.shrink(),
               ),
-        actions: widget.actions,
+        actions: [...?widget.actions, const HelpButton()],
       ),
       body: plain
           ? widget.body
@@ -188,7 +189,11 @@ class TabHeader extends StatelessWidget {
     this.art,
     this.artAlignment = const Alignment(0, -0.5),
     this.trailing,
+    this.view,
   });
+
+  /// The page's name in the guide, for its small "?".
+  final String? view;
 
   final String title;
   final ImageProvider? art;
@@ -217,6 +222,7 @@ class TabHeader extends StatelessWidget {
               ),
             ),
           ),
+          if (view != null) HelpButton(view: view),
           ?trailing,
         ],
       ),

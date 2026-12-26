@@ -18,11 +18,16 @@ import 'package:webview_flutter_android/webview_flutter_android.dart';
 import '../data/bible_repository.dart';
 import '../data/user_data.dart';
 import '../device/device.dart';
+import '../device/note_lock.dart';
+import '../guide/guide.dart';
 import '../i18n/i18n.dart';
 import '../keep/keep.dart';
 import '../moments/stage.dart';
+import '../offline/downloads.dart';
+import '../offline/extras.dart';
 import '../prayer/prayer_journal_screen.dart';
 import '../settings.dart';
+import '../stories/picture_store.dart';
 import '../stories/story_data.dart';
 import '../siege/siege_engine.dart';
 import 'daily.dart';
@@ -107,6 +112,9 @@ abstract final class RoomHooks {
 
   /// Ride mode: 'radio', 'read', 'next' or 'stop'; false when it cannot be heard.
   static Future<bool> Function(String what, Passage? at)? ride;
+
+  /// What the phone fetches for later, for "Take it with me".
+  static Downloads? downloads;
 }
 
 class RoomsPage extends StatefulWidget {
@@ -161,7 +169,10 @@ class _RoomsPageState extends State<RoomsPage> {
   @override
   void initState() {
     super.initState();
-    MomentHooks.quiet?.call();
+    // Not while the page is being built: the player tells its listeners.
+    WidgetsBinding.instance.addPostFrameCallback(
+      (_) => MomentHooks.quiet?.call(),
+    );
     _life = AppLifecycleListener(onHide: () => unawaited(_flush()));
   }
 
@@ -220,6 +231,10 @@ class _RoomsPageState extends State<RoomsPage> {
       'link': _room == widget.room ? widget.link : null,
       'resting': settings.sabbath,
       'given': _given?.toJson(),
+      'help': switch ((Guide.now.value, Guide.viewOf(_room))) {
+        (final guide?, final view?) => guide.helpOf(view),
+        _ => null,
+      },
       'theme': settings.appearance == Appearance.system
           ? (dark ? 'dark' : 'light')
           : settings.appearance.name,
@@ -431,6 +446,34 @@ class _RoomsPageState extends State<RoomsPage> {
       case ('drop', final String name):
         await store.drop(name);
         return true;
+      case ('keptNames', _):
+        return store.keptNames();
+      case ('gone', _):
+        return [
+          for (final each in widget.settings.bin)
+            {
+              for (final key in const ['id', 'what', 'text', 'at'])
+                key: each[key],
+            },
+        ];
+      case ('bringBack', final String id):
+        return _bringBack(id);
+      case ('unlock', final String title):
+        if (device == null || !await device.canLock()) return null;
+        return NoteLock.ask(device, title);
+      case ('daily', _):
+        if (device == null) return null;
+        if (value case {'to': final num? to}) {
+          if (to != null && !await device.allowNotifications()) return null;
+          widget.settings.reminderMinutes = to?.toInt();
+          await device.setReminder(to?.toInt());
+        }
+        return widget.settings.reminderMinutes;
+      case ('takes', _):
+        return _takes();
+      case ('take', final String id):
+        _take(id);
+        return true;
       case ('say', {'text': final String text, 'lang': final String lang}):
         final rate = (value as Map)['rate'];
         await MomentHooks.speech?.speak(
@@ -487,6 +530,98 @@ class _RoomsPageState extends State<RoomsPage> {
         return writeRoomFile(await store.fetch(path));
     }
     return null;
+  }
+
+  /// Puts back something that was deleted; an empty [id] deletes all for good.
+  bool _bringBack(String id) {
+    final settings = widget.settings;
+    if (id.isEmpty) {
+      settings.emptyBin();
+      return true;
+    }
+    final one = settings.unbin(id);
+    if (one == null) return false;
+    if (one case {
+      'what': 'note',
+      'text': final String text,
+      'data': {
+        'book': final int book,
+        'chapter': final int chapter,
+        'verse': final int verse,
+      },
+    }) {
+      final data = widget.userData;
+      if (data == null) return false;
+      final at = Passage(book, chapter, verse);
+      final now = data.mark(at);
+      final both = now.note.isEmpty ? text : '${now.note}\n\n$text';
+      data.save(
+        at,
+        Mark(
+          highlight: now.highlight,
+          bookmarked: now.bookmarked,
+          note: both,
+          folder: now.folder,
+        ),
+      );
+    }
+    return true;
+  }
+
+  /// What can be kept for when there is no connection.
+  Future<List<Map<String, Object?>>> _takes() async {
+    final downloads = RoomHooks.downloads;
+    final extras = downloads?.extras;
+    Map<String, Object?> row(String id, String title, int mb, bool have) => {
+      'id': id,
+      'title': title,
+      'mb': mb,
+      'have': have,
+      'share': switch (downloads!.job(id)) {
+        final job? when job.active => job.share ?? 0,
+        _ => null,
+      },
+    };
+    return [
+      if (extras != null) ...[
+        for (final each in StudyExtra.values)
+          row(
+            Downloads.studyId(each),
+            each.title,
+            each.megabytes,
+            extras.here(each.file) != null,
+          ),
+        row(
+          Downloads.soundsId,
+          t('Sounds and hymns'),
+          11,
+          Extras.sounds.every(extras.hasSound),
+        ),
+      ],
+      if (downloads?.pictures case final pictures?)
+        for (final (set, title, mb) in [
+          (PictureSet.stories, t('The picture stories'), 52),
+          (PictureSet.art, t('The engravings'), 21),
+        ])
+          row(
+            Downloads.picturesId(set),
+            title,
+            mb,
+            (await pictures.onPhone(set)).items >= set.items,
+          ),
+    ];
+  }
+
+  void _take(String id) {
+    final downloads = RoomHooks.downloads;
+    if (downloads == null) return;
+    if (id == Downloads.soundsId) return downloads.fetchSounds();
+    for (final each in StudyExtra.values) {
+      if (id == Downloads.studyId(each)) return downloads.fetchStudy(each);
+    }
+    for (final set in PictureSet.values) {
+      if (id == Downloads.picturesId(set)) return downloads.fetchPictures(set);
+    }
   }
 
   /// A step back inside the room, or out of it.

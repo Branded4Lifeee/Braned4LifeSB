@@ -78,7 +78,7 @@ class B4LStudyBibleApp extends StatelessWidget {
     return DeviceScope(
       device: device,
       child: ListenableBuilder(
-        listenable: settings,
+        listenable: Listenable.merge([settings, Power.low]),
         builder: (context, _) {
           final room = roomOf(settings);
           return Pictured(
@@ -127,6 +127,7 @@ class B4LStudyBibleApp extends StatelessWidget {
               headings: room?.headings,
               easy: settings.easyReading,
               contrast: settings.strongContrast,
+              black: Power.low.value && room == null && _own == null,
             ),
             home: Shell(
               repository: repository,

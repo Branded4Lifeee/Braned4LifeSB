@@ -54,6 +54,145 @@ class Settings extends ChangeNotifier {
   bool get roomAsked => _store.getBool('roomAsked') ?? false;
   set roomAsked(bool value) => _save(_store.setBool('roomAsked', value));
 
+  // The guide (lib/guide): what brought the reader here, their shelf, the
+  // rooms they do not need, and what the tour and the tips have shown.
+
+  /// The key of a [TourPath], or empty.
+  String get why => _store.getString('why') ?? '';
+  set why(String value) => _save(_store.setString('why', value));
+
+  /// The pages pinned to the shelf, and the last few that were opened.
+  List<String> get pins => _store.getStringList('shelfPins') ?? const [];
+  List<String> get lastPages => _store.getStringList('shelfLast') ?? const [];
+
+  void pin(String view) => _save(
+    _store.setStringList(
+      'shelfPins',
+      pins.contains(view)
+          ? [...pins.where((v) => v != view)]
+          : [view, ...pins],
+    ),
+  );
+
+  void openedPage(String view) {
+    if (lastPages.firstOrNull == view) return;
+    _save(
+      _store.setStringList(
+        'shelfLast',
+        [view, ...lastPages.where((v) => v != view)].take(6).toList(),
+      ),
+    );
+  }
+
+  /// Sections of Explore turned off, as "study.plans".
+  List<String> get hiddenRooms => _store.getStringList('hideRooms') ?? const [];
+  void hideRoom(String key, bool hide) => _save(
+    _store.setStringList('hideRooms', [
+      ...hiddenRooms.where((k) => k != key),
+      if (hide) key,
+    ]),
+  );
+
+  /// The doors whose first tips were shown.
+  List<String> get tipsSeen => _store.getStringList('tipsSeen') ?? const [];
+  void sawTips(String door) =>
+      _save(_store.setStringList('tipsSeen', [...tipsSeen, door]));
+
+  /// The last version whose news was read; null before the first look.
+  String? get newsRead => _store.getString('newsRead');
+  set newsRead(String? value) => _save(_store.setString('newsRead', value!));
+
+  /// The first of the seven first days, in days since 1970; 0 for someone who
+  /// was here before. Null until Today has decided.
+  int? get firstDay => _store.getInt('firstDay');
+  set firstDay(int? value) => _save(_store.setInt('firstDay', value!));
+  List<String> get weekDone => _store.getStringList('weekDone') ?? const [];
+  void didDay(int day) =>
+      _save(_store.setStringList('weekDone', [...weekDone, '$day']));
+
+  /// Nothing large comes until it is asked for.
+  bool get lowData => _store.getBool('lowData') ?? false;
+  set lowData(bool value) => _save(_store.setBool('lowData', value));
+
+  /// Below 20 percent nothing moves and dark looks turn black.
+  bool get saver => _store.getBool('saver') ?? true;
+  set saver(bool value) => _save(_store.setBool('saver', value));
+
+  // What was deleted waits for 30 days (notes/CARE.md).
+
+  static const _binDays = 30 * 86400000;
+
+  /// Newest first: {id, what, text, at, data}.
+  List<Map<String, Object?>> get bin {
+    final all = _maps(_store.getString('bin') ?? '');
+    final since = DateTime.now().millisecondsSinceEpoch - _binDays;
+    return [
+      for (final each in all)
+        if (each['at'] case final int at when at > since) each,
+    ];
+  }
+
+  void _keepBin(List<Map<String, Object?>> all) =>
+      unawaited(_store.setString('bin', jsonEncode(all.take(200).toList())));
+
+  /// Puts something in the bin.
+  void binned(String what, String text, Map<String, Object?> data) {
+    if (text.trim().isEmpty) return;
+    final at = DateTime.now().millisecondsSinceEpoch;
+    _keepBin([
+      {
+        'id': '${at.toRadixString(36)}-${data.hashCode.toRadixString(36)}',
+        'what': what,
+        'text': text.trim(),
+        'at': at,
+        'data': data,
+      },
+      ...bin,
+    ]);
+  }
+
+  static List<Map<String, Object?>> _maps(String json) {
+    if (json.isEmpty) return const [];
+    try {
+      return (jsonDecode(json) as List)
+          .whereType<Map<String, Object?>>()
+          .toList();
+    } on Object {
+      return const [];
+    }
+  }
+
+  void _binMissing(String what, String before, String after) {
+    if (before.isEmpty) return;
+    final left = {for (final each in _maps(after)) each['id']};
+    for (final each in _maps(before)) {
+      if (each['id'] == null || left.contains(each['id'])) continue;
+      final title = '${each['title'] ?? ''}'.trim();
+      binned(what, title.isEmpty ? '${each['text'] ?? ''}' : title, each);
+    }
+  }
+
+  void emptyBin() => _keepBin(const []);
+
+  /// Takes one thing out of the bin and, but for a note, puts it back where it
+  /// was. Gives what it was; null when it is no longer there.
+  Map<String, Object?>? unbin(String id) {
+    final one = bin.where((each) => each['id'] == id).firstOrNull;
+    if (one == null) return null;
+    final data = one['data']! as Map<String, Object?>;
+    String back(String now) => jsonEncode([data, ..._maps(now)]);
+    switch (one['what']) {
+      case 'prayer':
+        prayers = back(prayers);
+      case 'sermon':
+        sermons = back(sermons);
+      case 'study':
+        studies = back(studies);
+    }
+    _keepBin([...bin.where((each) => each['id'] != id)]);
+    return one;
+  }
+
   // The smarter page (lib/page).
 
   /// Each voice in its own colour.
@@ -214,7 +353,10 @@ class Settings extends ChangeNotifier {
   /// (lib/study/sermons_screen.dart).
   String get sermons => _store.getString('sermons') ?? '';
 
-  set sermons(String value) => _save(_store.setString('sermons', value));
+  set sermons(String value) {
+    _binMissing('sermon', sermons, value);
+    _save(_store.setString('sermons', value));
+  }
 
   /// Siege's conversations on this phone, as written by Siege.save
   /// (lib/siege/siege_service.dart), and its settings.
@@ -365,7 +507,10 @@ class Settings extends ChangeNotifier {
   /// shape (lib/study/my_studies.dart).
   String get studies => _store.getString('studies') ?? '';
 
-  set studies(String value) => _save(_store.setString('studies', value));
+  set studies(String value) {
+    _binMissing('study', studies, value);
+    _save(_store.setString('studies', value));
+  }
 
   ReadingFont get readingFont =>
       ReadingFont.values.asNameMap()[_store.getString('readingFont')] ??
@@ -543,7 +688,10 @@ class Settings extends ChangeNotifier {
   /// The prayer journal, as JSON: a list of {id, text, date, answered, note,
   /// at}, the shape the website keeps.
   String get prayers => _store.getString('prayers') ?? '';
-  set prayers(String value) => _save(_store.setString('prayers', value));
+  set prayers(String value) {
+    _binMissing('prayer', prayers, value);
+    _save(_store.setString('prayers', value));
+  }
 
   /// Makes the plans exactly what a sync joined: the days read of each plan,
   /// the reader's own plans, those followed and the one last worked on, the

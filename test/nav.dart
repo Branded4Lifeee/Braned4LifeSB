@@ -23,7 +23,13 @@ Future<void> reach(WidgetTester tester, Finder target) async {
     await tester.scrollUntilVisible(
       target,
       300,
-      scrollable: find.byType(Scrollable).last,
+      scrollable: find
+          .byWidgetPredicate(
+            (w) =>
+                w is Scrollable &&
+                w.axisDirection == AxisDirection.down,
+          )
+          .last,
     );
   }
   await Scrollable.ensureVisible(tester.element(target), alignment: 0.5);
@@ -32,23 +38,29 @@ Future<void> reach(WidgetTester tester, Finder target) async {
   await tester.pumpAndSettle();
 }
 
-/// The Explore room each way of studying is in, by its title.
-const _rooms = {
-  'Topics': 'Study',
-  'Connections': 'Study',
-  'How are you?': 'Pray',
+/// The door and the section each way of studying is in.
+const _doors = {
+  'Topics': ('Study', 'Words'),
+  'Connections': ('Study', 'Dig deeper'),
+  'How are you?': ('Hard times', 'Right now'),
+  'Library': ('Study', 'Books and plans'),
 };
 
-/// Opens one of the ways of studying from its room in Explore.
+/// Opens one of the ways of studying from its door in Explore.
 Future<void> openStudy(WidgetTester tester, String band) async {
-  await openRoom(tester, _rooms[band] ?? 'Study');
+  final (door, section) = _doors[band]!;
+  await openDoor(tester, door, section);
   await reach(tester, find.text(band));
 }
 
-/// Opens one of the rooms of Explore.
-Future<void> openRoom(WidgetTester tester, String room) async {
+/// Opens one section behind a door of Explore.
+Future<void> openDoor(WidgetTester tester, String door, String section) async {
   await goTo(tester, 'Explore');
-  await reach(tester, find.text(room));
+  await reach(tester, find.text(door));
+  await tester.ensureVisible(find.widgetWithText(ChoiceChip, section));
+  await tester.pumpAndSettle();
+  await tester.tap(find.widgetWithText(ChoiceChip, section));
+  await tester.pumpAndSettle();
 }
 
 /// The pages behind the gear on Yours.

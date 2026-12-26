@@ -16,7 +16,6 @@ import 'messages/messages_api.dart';
 import 'messages/messages_screen.dart';
 import 'i18n/i18n.dart';
 
-import 'dart:math';
 
 import 'package:flutter/material.dart';
 import 'package:path_provider/path_provider.dart';
@@ -32,6 +31,9 @@ import 'device/note_lock.dart';
 import 'home_widgets/home_widgets.dart';
 import 'home_widgets/looks_screen.dart';
 import 'explore/explore_screen.dart';
+import 'guide/guide.dart';
+import 'guide/tour.dart';
+import 'ui/access.dart' show Power;
 import 'mine/mine_screen.dart';
 import 'moments/pages.dart';
 import 'moments/moments.dart' show Moments;
@@ -73,10 +75,7 @@ import 'memory/memory_screen.dart';
 import 'sync/sync_service.dart';
 import 'today/today_screen.dart';
 import 'together/together_hub.dart';
-import 'tour/tour_overlay.dart';
 import 'ui/embers.dart';
-import 'tour/tour_steps.dart';
-import 'tour/tour_target.dart';
 import 'ui/gallery.dart' show GalleryScaffold, heroArt;
 import 'ui/gallery_nav.dart';
 import 'ui/top_bar.dart';
@@ -241,7 +240,7 @@ class _ShellState extends State<Shell>
   /// Siege quotes. Each is tried once each time the app is opened.
   Future<void> _fetchBibles() async {
     final extras = widget.repository.extras;
-    if (extras == null) return;
+    if (extras == null || widget.settings.lowData) return;
     for (final each in [
       ?widget.settings.beside,
       ?menuTranslations[Menus.code],
@@ -365,20 +364,27 @@ class _ShellState extends State<Shell>
     );
   }
 
-  final _targets = TourRegistry();
-  late final _steps = tourSteps(
-    widgets: widget.homeWidgets != null,
-    radio: radio != null && !widget.repository.inUk,
-    downloads: widget.pictureStore != null || widget.voiceStore != null,
-  );
-
-  /// The step of the tour being shown; null when there is no tour.
-  int? _tour;
+  /// The tour while it is on.
+  Tour? _tour;
 
   @override
   void initState() {
     super.initState();
-    if (widget.showTour && !widget.settings.tourSeen) _tour = 0;
+    Guide.has = (view) => _roomPages().has(view);
+    Guide.open = _openPage;
+    Menus.now.addListener(_guideWords);
+    unawaited(
+      Guide.load().then((_) {
+        if (!mounted) return;
+        if (widget.showTour && !widget.settings.tourSeen) _startTour();
+      }, onError: (Object error) => debugPrint('Guide: $error')),
+    );
+    widget.userData.onNoteGone = (at, note) => widget.settings.binned(
+      'note',
+      note,
+      {'book': at.book, 'chapter': at.chapter, 'verse': at.verse},
+    );
+    RoomHooks.downloads = downloads;
     Siege.current = siege;
     SiegeHooks.bible = widget.repository;
     SiegeHooks.go = _read;
@@ -421,6 +427,7 @@ class _ShellState extends State<Shell>
       _takeFromWidgets();
       _keepReminder();
       _takeDeed();
+      unawaited(Power.look(widget.settings, DeviceScope.of(context)));
       unawaited(AroundIt.load());
       _sendCar();
       _lookForUpdate(opening: true);
@@ -430,8 +437,8 @@ class _ShellState extends State<Shell>
       // Explore's pictures, decoded now so the first visit there does not
       // wait on them mid-animation.
       if (!Platform.environment.containsKey('FLUTTER_TEST') && mounted) {
-        for (final room in exploreRooms) {
-          unawaited(precacheImage(heroArt(room.art), context));
+        for (final door in Guide.now.value?.doors ?? const <Door>[]) {
+          unawaited(precacheImage(heroArt(door.art), context));
         }
       }
       account.beforeSignOut = () => Push.stop(widget.settings);
@@ -511,6 +518,11 @@ class _ShellState extends State<Shell>
 
   @override
   void dispose() {
+    _tour?.drop();
+    Menus.now.removeListener(_guideWords);
+    Guide.open = null;
+    RoomHooks.downloads = null;
+    widget.userData.onNoteGone = null;
     _enter.dispose();
     _restEnds?.cancel();
     widget.settings.removeListener(_rested);
@@ -554,6 +566,7 @@ class _ShellState extends State<Shell>
   void didChangeAppLifecycleState(AppLifecycleState state) {
     if (state == AppLifecycleState.resumed) {
       _rested();
+      unawaited(Power.look(widget.settings, DeviceScope.of(context)));
       _lookAround();
       _lookForUpdate();
       _takeFromWidgets();
@@ -616,40 +629,54 @@ class _ShellState extends State<Shell>
     _syncWidgets();
   }
 
-  /// Brings the app to where a step of the tour happens.
-  void _enterStep(int index) {
-    final step = _steps[index];
-    _quiet();
-    if (step.tab != tab) _show(step.tab);
-    if (step.verseOpen case final open?) reader.currentState!.showExample(open);
-    setState(() => _tour = index);
-    WidgetsBinding.instance.addPostFrameCallback((_) => _scrollTo(step.target));
-  }
+  void _guideWords() => unawaited(Guide.speak(Menus.code));
 
-  /// Scrolls the part a step points at to where it can be seen, with room
-  /// beside it for the words.
-  void _scrollTo(String? id) {
-    if (!mounted || id == null) return;
-    final target = _targets[id];
-    final box = target?.findRenderObject();
-    if (target == null || box is! RenderBox || !box.hasSize) return;
-    final top = box.localToGlobal(Offset.zero).dy;
-    final end = top + box.size.height;
-    final screen = MediaQuery.sizeOf(context).height;
-    final seen = top >= 80 && end <= screen - 100;
-    if (seen && max(top, screen - end) >= 340) return;
-    Scrollable.ensureVisible(
-      target,
-      alignment: 0.12,
-      duration: const Duration(milliseconds: 250),
+  /// Opens a page from the guide: a card behind a door, the shelf, the search
+  /// or a stop of the tour.
+  void _openPage(BuildContext context, String view) =>
+      unawaited(_roomPages().open(context, view));
+
+  void _toTabs() => Navigator.of(context).popUntil((route) => route.isFirst);
+
+  void _startTour({bool leader = false}) {
+    if (_tour != null || Guide.now.value == null) return;
+    _toTabs();
+    setState(
+      () => _tour = Tour(
+        overlay: Navigator.of(context).overlay!,
+        settings: widget.settings,
+        userData: widget.userData,
+        audio: widget.audio,
+        leader: leader,
+        onStop: _tourStop,
+        onEnd: _tourOver,
+      ),
     );
   }
 
-  /// [seen] is false when something else took over, so it is offered again.
-  void _endTour({bool seen = true}) {
-    if (_tour == null) return;
-    if (seen) widget.settings.tourSeen = true;
+  void _tourOver() {
+    if (!mounted) return;
+    widget.settings.tourSeen = true;
     setState(() => _tour = null);
+  }
+
+  /// Brings the app to where a stop of the tour happens.
+  void _tourStop(TourStop stop) {
+    if (stop.act != 'mark') _toTabs();
+    if (stop.at case (final code, final chapter)?) {
+      final book = widget.repository.books
+          .where((b) => b.code == code)
+          .firstOrNull;
+      if (book != null) _read(Passage(book.id, chapter));
+    }
+    switch (stop.open) {
+      case null:
+        break;
+      case 'today':
+        _show(_today);
+      case final view:
+        _openPage(context, view);
+    }
   }
 
   void _back() {
@@ -657,10 +684,7 @@ class _ShellState extends State<Shell>
       klove.back();
       return;
     }
-    if (_tour case final index?) {
-      index == 0 ? _endTour() : _enterStep(index - 1);
-      return;
-    }
+    if (_tour case final tour? when tour.asking) return tour.end();
     if (tab == _reader && reader.currentState!.back()) return;
     final from = tab == _reader ? _cameFrom : null;
     _cameFrom = null;
@@ -770,7 +794,7 @@ class _ShellState extends State<Shell>
       }
       return;
     }
-    _endTour(seen: false);
+    _tour?.end();
     klove.hide();
     Navigator.of(context).popUntil((route) => route.isFirst);
     switch (target.open) {
@@ -1111,8 +1135,8 @@ class _ShellState extends State<Shell>
     downloads: _downloads,
     passOn: _passOn,
     homeWidgets: widget.homeWidgets,
-    // The tour walks through the classic look.
-    onTour: roomOf(widget.settings) == null ? () => _enterStep(0) : null,
+    onTour: _startTour,
+    onLeaderTour: () => _startTour(leader: true),
     updates: widget.updates,
     sync: sync,
     account: account,
@@ -1164,21 +1188,32 @@ class _ShellState extends State<Shell>
     onListen: (passage) => _listen(passage, 0),
   );
 
-  /// Every page the screening room's posters open.
+  void _tabOf(int next) {
+    _toTabs();
+    _show(next);
+  }
+
+  /// Every page the doors and the screening room's posters open.
   RoomPages _roomPages() => RoomPages(
     repository: widget.repository,
     settings: widget.settings,
     userData: widget.userData,
     account: account,
     verse: () => reader.currentState!.focus,
-    onGo: _read,
+    onGo: (passage) {
+      _toTabs();
+      _read(passage);
+    },
     storyBook: _storyBook,
     onListen: _listenList,
     places: {
-      'read': () => _show(_reader),
+      'read': () => _tabOf(_reader),
+      'explore': () => _tabOf(_explore),
       'search': _search,
-      'mine': () => _show(_mine),
-      'together': () => _show(_together),
+      'mine': () => _tabOf(_mine),
+      'together': () => _tabOf(_together),
+      'live/sermon': () => openLive('live/sermon'),
+      'live/voices': () => openLive('live/voices'),
       'messages': () => openMessages(null),
       'live': openLive,
       'siege': () => askSiege(context),
@@ -1322,14 +1357,8 @@ class _ShellState extends State<Shell>
                   siege: siege,
                   onSearch: _search,
                 ) : ExploreScreen(
-                  repository: widget.repository,
                   settings: widget.settings,
-                  userData: widget.userData,
-                  onGo: _read,
-                  verse: () => reader.currentState!.focus,
-                  storyBook: _storyBook,
-                  onUrgent: _endTour,
-                  account: widget.account,
+                  onSearch: _search,
                 ),
               ),
               when(
@@ -1391,9 +1420,7 @@ class _ShellState extends State<Shell>
               },
             )
           else
-            TourTarget(
-              id: 'navbar',
-              child: GalleryNav(
+            GalleryNav(
                 index: tab,
                 counts: unread,
                 onChanged: (next) {
@@ -1402,7 +1429,6 @@ class _ShellState extends State<Shell>
                   _show(next);
                 },
               ),
-            ),
         ],
       ),
     );
@@ -1410,13 +1436,13 @@ class _ShellState extends State<Shell>
     // drawn over them.
     final dark = Theme.of(context).brightness == Brightness.dark;
     return PopScope(
-      canPop: !klove.shown && _tour == null && tab == _today,
+      canPop: !klove.shown &&
+          !(_tour?.asking ?? false) &&
+          tab == _today,
       onPopInvokedWithResult: (didPop, _) {
         if (!didPop) _back();
       },
-      child: TourScope(
-        registry: _targets,
-        child: Stack(
+      child: Stack(
           fit: StackFit.expand,
           children: [
             AnnotatedRegion<SystemUiOverlayStyle>(
@@ -1437,21 +1463,9 @@ class _ShellState extends State<Shell>
                   onRead: () => _show(_reader),
                 ),
               ),
-            if (_tour case final index?)
-              TourOverlay(
-                steps: _steps,
-                index: index,
-                registry: _targets,
-                onNext: () => index + 1 < _steps.length
-                    ? _enterStep(index + 1)
-                    : _endTour(),
-                onBack: _back,
-                onEnd: _endTour,
-              ),
             KLoveWindow(klove: klove),
           ],
         ),
-      ),
     );
   }
 }

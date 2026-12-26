@@ -150,6 +150,11 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
                 result.success(null)
             }
             "steps" -> senses.steps(result)
+            "battery" -> {
+                val power = activity.getSystemService(android.os.BatteryManager::class.java)
+                val level = power.getIntProperty(android.os.BatteryManager.BATTERY_PROPERTY_CAPACITY)
+                result.success(level.takeIf { !power.isCharging && it in 0..100 })
+            }
             "here" -> senses.here(result)
             "apps" -> senses.apps(result)
             "launchApp" -> result.success(senses.launch(call.arguments as? String))

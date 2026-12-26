@@ -1,9 +1,26 @@
 import 'package:flutter/material.dart';
 
+import '../device/device.dart';
 import '../settings.dart';
 
 /// How much larger text is set when the bigger text help is on.
 const biggerTextBy = 1.3;
+
+/// Whether the battery is so low that the app should do less
+/// ([Settings.saver]); asked each time the app comes to the front.
+abstract final class Power {
+  static final low = ValueNotifier(false);
+
+  static Future<void> look(Settings settings, Device? device) async {
+    if (device == null) return;
+    try {
+      final level = settings.saver ? await device.battery() : null;
+      low.value = level != null && level < 20;
+    } on Object {
+      low.value = false;
+    }
+  }
+}
 
 /// Applies the accessibility helps the person turned on to everything below:
 /// larger text, still motion and stronger contrast, on top of what the phone
@@ -17,7 +34,7 @@ class Access extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final big = settings.biggerText;
-    final calm = settings.calmMotion;
+    final calm = settings.calmMotion || Power.low.value;
     final contrast = settings.strongContrast;
     if (!big && !calm && !contrast) return child;
     final media = MediaQuery.of(context);

@@ -136,6 +136,10 @@ class Device {
   Future<bool> alarmExact() async =>
       await channel.invokeMethod<bool>('alarmExact') ?? true;
 
+  /// How full the battery is, in percent; null where it cannot be told or it
+  /// is charging.
+  Future<int?> battery() => channel.invokeMethod<int>('battery');
+
   /// Steps counted since the phone was started; null where it cannot count,
   /// or may not. Asks the first time.
   Future<int?> steps() => channel.invokeMethod<int>('steps');

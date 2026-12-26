@@ -204,8 +204,15 @@ class UserData extends ChangeNotifier {
       row['folder'] as String,
   ];
 
+  /// Told of a note as it is deleted, so that it can be brought back.
+  void Function(Passage at, String note)? onNoteGone;
+
   void save(Passage passage, Mark mark, {DateTime? at}) {
     final key = [passage.book, passage.chapter, passage.verse];
+    if (mark.note.isEmpty && onNoteGone != null) {
+      final was = this.mark(passage).note;
+      if (was.isNotEmpty) onNoteGone!(passage, was);
+    }
     if (mark.note.isEmpty) {
       _db.execute(
         'DELETE FROM note_at WHERE book = ? AND chapter = ? AND verse = ?',

@@ -122,7 +122,7 @@ jobs:
             (cd ../station && python episode.py --lines) > "$file"
           elif [ "$WHAT" = guide ]; then
             file="$RUNNER_TEMP/lines.json"
-            python ../guide.py spoken > "$file"
+            (cd ../.. && python tool/guide.py spoken) > "$file"
           fi
           python cast.py lines --file "$file" --part "$PART/12" --out "$RUNNER_TEMP/out"
           tar -cf "$RUNNER_TEMP/lines-$PART.tar" -C "$RUNNER_TEMP/out" .

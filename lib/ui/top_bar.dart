@@ -2,7 +2,6 @@ import 'package:flutter/material.dart';
 
 import '../i18n/i18n.dart';
 import '../siege/siege_service.dart';
-import '../tour/tour_target.dart';
 import 'gallery.dart';
 
 /// The bar at the head of every place but the reader, as on the website:
@@ -94,14 +93,11 @@ class TopBar extends StatelessWidget {
                   ),
                 ),
               ),
-              TourTarget(
-                id: 'search',
-                child: IconButton(
+              IconButton(
                   tooltip: t('Search'),
                   icon: const Icon(Icons.search),
                   onPressed: onSearch,
                 ),
-              ),
               if (siege != null)
                 ListenableBuilder(
                   listenable: siege,

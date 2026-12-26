@@ -27,6 +27,9 @@ const languages = [
 /// The language being shown, and its list.
 abstract final class Menus {
   static var code = 'en';
+
+  /// Told when the language changes, by its code.
+  static final now = ValueNotifier('en');
   static var _list = const <String, String>{};
 
   /// The phone's language if the app has it, else English.
@@ -45,6 +48,7 @@ abstract final class Menus {
     if (next == 'en') {
       code = 'en';
       _list = const {};
+      now.value = code;
       return;
     }
     try {
@@ -53,6 +57,7 @@ abstract final class Menus {
       );
       _list = (jsonDecode(text) as Map).cast<String, String>();
       code = next;
+      now.value = code;
     } on Object {
       // Stays as it was.
     }

@@ -6,6 +6,8 @@ library;
 import 'package:flutter/material.dart';
 
 import '../data/bible_repository.dart';
+import '../guide/guide.dart';
+import '../guide/help.dart';
 import '../i18n/i18n.dart';
 import '../page/pages.dart';
 import '../settings.dart';
@@ -383,6 +385,15 @@ final momentRooms = <String, List<(String?, List<MomentCard>)>>{
 
 /// The page of that [key]. It may close with a [Passage] to read.
 Widget momentPage(
+  String key, {
+  required BibleRepository repository,
+  required Settings settings,
+}) => GuideView(
+  Guide.viewOf(key) ?? key,
+  child: _momentPage(key, repository: repository, settings: settings),
+);
+
+Widget _momentPage(
   String key, {
   required BibleRepository repository,
   required Settings settings,

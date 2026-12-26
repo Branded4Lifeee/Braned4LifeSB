@@ -5,7 +5,11 @@ import '../account/account_service.dart';
 import '../church/church_screen.dart';
 import '../data/bible_repository.dart';
 import '../data/user_data.dart';
-import '../explore/explore_screen.dart';
+import '../games/games_page.dart';
+import '../guide/guide.dart';
+import '../guide/help.dart';
+import '../i18n/i18n.dart';
+import '../library/library_screen.dart';
 import '../library/bookshelf_screen.dart';
 import '../lists/lists_screen.dart';
 import '../marks_screen.dart';
@@ -23,6 +27,8 @@ import '../study/gallery_screen.dart';
 import '../study/studies_screen.dart';
 import '../study/study_home.dart';
 import '../today/daily_light_screen.dart';
+import '../ui/cards.dart';
+import '../ui/gallery.dart';
 
 /// Opens every page the screening room has a poster for. The pages are the
 /// same ones the classic look opens.
@@ -70,10 +76,18 @@ class RoomPages {
       : _known(view);
 
   Future<void> open(BuildContext context, String view) async {
+    if (Guide.now.value?.everyPage.contains(view) ?? false) {
+      settings.openedPage(view);
+    }
     if (places[view] case final go?) return go();
     final picked = await Navigator.of(context).push<Passage>(
       MaterialPageRoute(
-        builder: (page) => screens[view]?.call(page) ?? _page(page, view),
+        builder: (page) => GuideView(
+          view,
+          child: Builder(
+            builder: (page) => screens[view]?.call(page) ?? _page(page, view),
+          ),
+        ),
       ),
     );
     if (picked != null) onGo(picked);
@@ -151,15 +165,6 @@ class RoomPages {
         );
       }
     }
-    Widget room(String key) => ExploreScreen(
-      repository: repository,
-      settings: settings,
-      userData: userData,
-      onGo: go,
-      verse: verse,
-      storyBook: storyBook,
-      account: account,
-    ).roomPage(page, exploreRooms.firstWhere((room) => room.key == key));
     return switch (view) {
       'light' => const DailyLightScreen(),
       'prayerbook' => PrayerBookScreen(
@@ -205,10 +210,66 @@ class RoomPages {
         onListen: onListen,
       ),
       'app/access' => AccessibilityScreen(settings: settings),
-      'stories' => room('stories'),
-      'games' => room('games'),
+      'stories' => _stories(page),
+      'games' => GamesPage(
+        settings: settings,
+        userData: userData,
+        account: account,
+        extras: repository.extras,
+      ),
       'about' => const AboutScreen(),
-      _ => room('books'),
+      _ => Scaffold(
+        body: Stack(
+          children: [
+            LibraryScreen(
+              repository: repository,
+              settings: settings,
+              userData: userData,
+              onGo: go,
+              storyBook: storyBook,
+            ),
+            const SafeArea(
+              child: Padding(
+                padding: EdgeInsets.all(4),
+                child: Row(
+                  crossAxisAlignment: CrossAxisAlignment.start,
+                  children: [BackButton(), Spacer(), HelpButton()],
+                ),
+              ),
+            ),
+          ],
+        ),
+      ),
     };
   }
+
+  /// The story books as picture cards, two to a row.
+  Widget _stories(BuildContext page) => GalleryScaffold(
+    title: t('Stories'),
+    plain: true,
+    body: SingleChildScrollView(
+      padding: const EdgeInsets.only(top: 8, bottom: 24),
+      child: CardGrid(
+        children: [
+          for (final (i, book) in storyBooks.indexed)
+            ArtTile(
+              order: i,
+              art: AssetImage(book.cover),
+              title: book.title,
+              under: fill(t('{n} stories'), {'n': book.length}),
+              onTap: () async {
+                final stories = await Stories.load();
+                if (!page.mounted || storyBook == null) return;
+                final picked = await Navigator.of(page).push<Passage>(
+                  MaterialPageRoute(builder: (_) => storyBook!(book, stories)),
+                );
+                if (picked != null && page.mounted) {
+                  Navigator.of(page).pop(picked);
+                }
+              },
+            ),
+        ],
+      ),
+    ),
+  );
 }

@@ -71,6 +71,7 @@ ThemeData appTheme(
   bool woodsy = false,
   bool easy = false,
   bool contrast = false,
+  bool black = false,
   OwnLook? own,
   RoomFont? headings,
 }) {
@@ -161,6 +162,17 @@ ThemeData appTheme(
       surfaceContainerLowest: paper,
       surfaceContainerLow: const Color(0xFFEDE3CB),
       outlineVariant: const Color(0xFFD6C9A8),
+    );
+  }
+
+  if (black && brightness == Brightness.dark) {
+    // A dark pixel that is truly black costs no battery on most phones.
+    scheme = scheme.copyWith(
+      surface: Colors.black,
+      surfaceContainerLowest: Colors.black,
+      surfaceContainerLow: const Color(0xFF0B0908),
+      surfaceContainer: const Color(0xFF0B0908),
+      surfaceContainerHigh: const Color(0xFF16120F),
     );
   }
 

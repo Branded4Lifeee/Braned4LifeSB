@@ -13,7 +13,6 @@ import '../keep/keep.dart';
 import '../page/xray.dart';
 import '../sound/clip.dart';
 import '../settings_scope.dart';
-import '../tour/tour_target.dart';
 import 'commentary_view.dart';
 import 'extras.dart';
 import 'grammar.dart';
@@ -207,9 +206,7 @@ class _LivingPanelState extends State<LivingPanel> {
     return Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        TourTarget(
-          id: 'layers',
-          child: Wrap(
+        Wrap(
             spacing: 6,
             children: [
               for (final each in _Layer.values)
@@ -228,7 +225,6 @@ class _LivingPanelState extends State<LivingPanel> {
                   ),
             ],
           ),
-        ),
         const SizedBox(height: 10),
         ...switch (layer) {
           _Layer.words => _words(context),
@@ -287,9 +283,7 @@ class _LivingPanelState extends State<LivingPanel> {
           ),
         ),
         const Divider(),
-        TourTarget(
-          id: 'marks',
-          child: MarkBar(
+        MarkBar(
             userData: widget.userData,
             passage: widget.passage,
             quote: _quote(),
@@ -317,7 +311,6 @@ class _LivingPanelState extends State<LivingPanel> {
               if (to != null) widget.onGo(to);
             },
           ),
-        ),
       ],
     );
   }

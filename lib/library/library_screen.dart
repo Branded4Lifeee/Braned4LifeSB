@@ -9,7 +9,6 @@ import '../page/page.dart' show Reading;
 import '../search_screen.dart';
 import '../settings.dart';
 import '../stories/story_data.dart';
-import '../tour/tour_target.dart';
 import '../ui/gallery.dart';
 import 'book_details.dart';
 import 'bookshelf_screen.dart';
@@ -163,9 +162,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
         const SizedBox(height: 10),
         Padding(
           padding: side,
-          child: TourTarget(
-            id: 'canons',
-            child: Wrap(
+          child: Wrap(
               spacing: 8,
               children: [
                 for (final each in <Canon?>[null, ...Canon.values])
@@ -180,7 +177,6 @@ class _LibraryScreenState extends State<LibraryScreen> {
                   ),
               ],
             ),
-          ),
         ),
       ],
     );
@@ -317,9 +313,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
   /// The covers of the story books, side by side.
   Widget _storyBooks() {
     final scheme = Theme.of(context).colorScheme;
-    return TourTarget(
-      id: 'story-books',
-      child: Column(
+    return Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           Padding(
@@ -378,8 +372,7 @@ class _LibraryScreenState extends State<LibraryScreen> {
             ),
           ),
         ],
-      ),
-    );
+      );
   }
 
   Future<void> _openStoryBook(StoryBook book) async {

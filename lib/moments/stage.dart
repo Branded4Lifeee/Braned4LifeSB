@@ -6,6 +6,7 @@ import 'package:flutter/services.dart';
 
 import '../data/bible_repository.dart';
 import '../data/refs.dart';
+import '../guide/help.dart';
 import '../i18n/i18n.dart';
 import '../theme.dart';
 import '../ui/film.dart';
@@ -125,9 +126,11 @@ class Stage extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    Align(
-                      alignment: Alignment.centerRight,
-                      child: Padding(
+                    Row(
+                      mainAxisAlignment: MainAxisAlignment.end,
+                      children: [
+                      const HelpButton(),
+                      Padding(
                         padding: const EdgeInsets.fromLTRB(8, 6, 8, 0),
                         child: IconButton(
                           tooltip: t('Close'),
@@ -141,6 +144,7 @@ class Stage extends StatelessWidget {
                               onClose ?? () => Navigator.of(context).pop(),
                         ),
                       ),
+                      ],
                     ),
                     Expanded(
                       child: Semantics(

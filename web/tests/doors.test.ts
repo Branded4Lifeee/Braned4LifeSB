@@ -33,7 +33,7 @@ describe('the six doors', () => {
 //   UPDATE=1 npx vitest run tests/doors.test.ts
 it('the app has the same doors', () => {
   const file = '../assets/guide/doors.json';
-  const now = { doors: DOORS, joined: JOINED, outside: OUTSIDE };
+  const now = { doors: DOORS, joined: JOINED, outside: OUTSIDE, more: Object.fromEntries(DOORS.flatMap((d) => d.sections.flatMap((x) => x.pages)).filter((v) => !v.includes('/')).map((v) => [v, { title: leaf(v)!.title, under: leaf(v)!.under }])) };
   if (process.env.UPDATE) writeFileSync(file, `${JSON.stringify(now, null, 1)}\n`);
   expect(JSON.parse(readFileSync(file, 'utf8'))).toEqual(JSON.parse(JSON.stringify(now)));
 });

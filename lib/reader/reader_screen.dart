@@ -43,7 +43,6 @@ import '../settings.dart';
 import '../study/chapter_map.dart';
 import '../study/living_panel.dart';
 import '../study/name_screen.dart';
-import '../tour/tour_target.dart';
 import '../ui/gallery.dart';
 import '../voice/player.dart';
 import '../voice/voice_sheet.dart';
@@ -504,13 +503,6 @@ class ReaderScreenState extends State<ReaderScreen> {
     unfolded ?? passage.verse ?? verses.first.number.clamp(1, 999),
   );
 
-  /// The first numbered verse, which the tour uses as its example.
-  int get _example => max(0, verses.indexWhere((v) => v.label != '0'));
-
-  /// Opens or closes the study material of the example verse, for the tour.
-  void showExample(bool open) =>
-      setState(() => unfolded = open ? verses[_example].number : null);
-
   @override
   void initState() {
     super.initState();
@@ -673,9 +665,7 @@ class ReaderScreenState extends State<ReaderScreen> {
     return Scaffold(
       appBar: AppBar(
         titleSpacing: 8,
-        title: TourTarget(
-          id: 'book',
-          child: TextButton(
+        title: TextButton(
             style: TextButton.styleFrom(
               foregroundColor: Theme.of(context).colorScheme.onSurface,
             ),
@@ -694,16 +684,12 @@ class ReaderScreenState extends State<ReaderScreen> {
               ],
             ),
           ),
-        ),
         actions: [
-          TourTarget(
-            id: 'listen',
-            child: IconButton(
+          IconButton(
               tooltip: t('Listen'),
               icon: const Icon(Icons.headphones_outlined),
               onPressed: _sounds,
             ),
-          ),
           IconButton(
             tooltip: t('Search'),
             icon: const Icon(Icons.search),
@@ -714,9 +700,7 @@ class ReaderScreenState extends State<ReaderScreen> {
               ),
             ),
           ),
-          TourTarget(
-            id: 'display',
-            child: IconButton(
+          IconButton(
               tooltip: t('Display settings'),
               icon: const Icon(Icons.text_fields),
               onPressed: () => showModalBottomSheet<void>(
@@ -729,8 +713,7 @@ class ReaderScreenState extends State<ReaderScreen> {
                 ),
               ),
             ),
-          ),
-          TourTarget(id: 'more', child: _menu()),
+          _menu(),
         ],
       ),
       body: together.inRoom
@@ -868,10 +851,8 @@ class ReaderScreenState extends State<ReaderScreen> {
           ),
         Expanded(
           key: pageKey,
-          child: TourTarget(
-            id: 'page',
-            // The first reports the size of a page, the second its scrolling.
-            child: NotificationListener<ScrollMetricsNotification>(
+          child: // The first reports the size of a page, the second its scrolling.
+            NotificationListener<ScrollMetricsNotification>(
               onNotification: (n) => _scrolled(n.metrics, n.depth),
               child: NotificationListener<ScrollNotification>(
                 onNotification: (n) {
@@ -898,7 +879,6 @@ class ReaderScreenState extends State<ReaderScreen> {
                 ),
               ),
             ),
-          ),
         ),
       ],
     );
@@ -1076,9 +1056,7 @@ class ReaderScreenState extends State<ReaderScreen> {
                             // The map takes the room a large picture would.
                             compact: settings.showMap && !_focus,
                           ),
-                        _marked(
-                          index,
-                          VerseTile(
+                        VerseTile(
                             key: verseKeys[index],
                             verse: verse,
                             textSize: settings.textSize,
@@ -1164,7 +1142,6 @@ class ReaderScreenState extends State<ReaderScreen> {
                                   )
                                 : null,
                           ),
-                        ),
                         for (final number
                             in _focus
                                 ? const <int>[]
@@ -1271,10 +1248,6 @@ class ReaderScreenState extends State<ReaderScreen> {
       ),
     );
   }
-
-  /// Names the example verse so that the tour can point at it.
-  Widget _marked(int index, Widget tile) =>
-      index == _example ? TourTarget(id: 'verse', child: tile) : tile;
 
   /// The head of a chapter, as the website opens one like a film's title
   /// card: the book's name spaced out in gold, a huge number surfacing out of

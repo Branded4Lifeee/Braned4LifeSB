@@ -8,11 +8,13 @@ import 'data/bible_repository.dart';
 import 'data/meaning.dart';
 import 'data/study_repository.dart';
 import 'data/user_data.dart';
+import 'guide/guide.dart';
 import 'guide/guide_content.dart';
 import 'i18n/i18n.dart';
 import 'offline/extras.dart';
 import 'page/around.dart';
 import 'page/aside_sheet.dart';
+import 'room/find.dart' show findPages;
 import 'study/dictionary_screen.dart';
 import 'study/name_screen.dart';
 import 'ui/panels.dart';
@@ -76,6 +78,10 @@ class _SearchScreenState extends State<SearchScreen> {
   var entries = <DictionaryEntry>[];
   var notes = <(Passage, Mark)>[];
 
+  /// Pages of the app: for a need such as "can't sleep", then by name.
+  var needs = <Leaf>[];
+  var pages = <Leaf>[];
+
   var _meaning = _Meaning.here;
 
   /// Verses whose meaning is close to what was typed.
@@ -132,6 +138,16 @@ class _SearchScreenState extends State<SearchScreen> {
     nearbyEntries = [];
     goTo = repository.reference(query);
     urgent = needsUrgentHelp(query);
+    final guide = Guide.now.value;
+    needs = guide?.pagesFor(query) ?? const [];
+    pages = guide == null || !long
+        ? const []
+        : [
+            for (final page in guide.leaves([
+              for (final each in findPages(query, Guide.has)) each.view,
+            ]))
+              if (!needs.any((n) => n.view == page.view)) page,
+          ].take(5).toList();
     moods = matchFeelings(query);
     if (urgent && moods.isEmpty) {
       moods = [feelings.firstWhere((f) => f.name == 'Hopeless')];
@@ -353,6 +369,24 @@ class _SearchScreenState extends State<SearchScreen> {
         ],
       ),
     ],
+    for (final (name, found) in [
+      (t('For this'), needs),
+      (t('Pages'), pages),
+    ])
+      if (found.isNotEmpty) ...[
+        SectionLabel(name),
+        Panel(
+          children: [
+            for (final page in found)
+              _row(
+                page.title,
+                page.under,
+                page.icon,
+                () => Guide.open?.call(context, page.view),
+              ),
+          ],
+        ),
+      ],
     if (books.isNotEmpty) ...[
       const SectionLabel('Books'),
       Wrap(

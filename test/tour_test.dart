@@ -3,12 +3,10 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:b4l_study_bible/app.dart';
 import 'package:b4l_study_bible/data/bible_repository.dart';
 import 'package:b4l_study_bible/data/user_data.dart';
-import 'package:b4l_study_bible/home_widgets/home_widgets.dart';
+import 'package:b4l_study_bible/guide/guide.dart';
+import 'package:b4l_study_bible/rooms/rooms_page.dart';
 import 'package:b4l_study_bible/settings.dart';
-import 'package:b4l_study_bible/study/living_panel.dart';
-import 'package:b4l_study_bible/tour/tour_steps.dart';
 import 'package:b4l_study_bible/ui/backdrop.dart';
-import 'package:b4l_study_bible/ui/gallery_nav.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:sqlite3/sqlite3.dart';
 
@@ -16,37 +14,37 @@ import 'test_repository.dart';
 
 void main() {
   late BibleRepository repository;
+  late UserData userData;
   setUpAll(() {
     Backdrop.animate = false;
     repository = openTestRepository();
   });
   tearDownAll(() => repository.close());
 
+  final ask = find.byKey(const ValueKey('tour-ask'));
   final card = find.byKey(const ValueKey('tour-card'));
-
   Finder onCard(String text) =>
       find.descendant(of: card, matching: find.text(text));
 
   Future<Settings> open(
     WidgetTester tester, {
     bool seen = false,
-    bool widgets = false,
-    Size size = const Size(390, 844),
     double textScale = 1,
   }) async {
-    tester.view.physicalSize = size;
+    tester.view.physicalSize = const Size(390, 844);
     tester.view.devicePixelRatio = 1;
     tester.platformDispatcher.textScaleFactorTestValue = textScale;
     addTearDown(tester.view.reset);
     addTearDown(tester.platformDispatcher.clearTextScaleFactorTestValue);
     SharedPreferences.setMockInitialValues({if (seen) 'tourSeen': true});
     final settings = Settings(await SharedPreferences.getInstance());
+    userData = UserData(sqlite3.openInMemory());
+    await tester.runAsync(Guide.load);
     await tester.pumpWidget(
       B4LStudyBibleApp(
         repository: repository,
         settings: settings,
-        userData: UserData(sqlite3.openInMemory()),
-        homeWidgets: widgets ? HomeWidgets(repository, settings) : null,
+        userData: userData,
         showTour: true,
       ),
     );
@@ -54,157 +52,137 @@ void main() {
     return settings;
   }
 
-  /// Presses a button of the tour and waits for the app to catch up.
   Future<void> press(WidgetTester tester, String label) async {
-    await tester.tap(onCard(label));
+    await tester.ensureVisible(find.text(label).last);
+    await tester.tap(find.text(label).last);
     await tester.pumpAndSettle();
   }
 
-  /// Gives the tour time to notice what was done.
-  Future<void> noticed(WidgetTester tester) async {
-    await tester.pump(const Duration(milliseconds: 500));
-    await tester.pumpAndSettle();
-  }
-
-  testWidgets('a newcomer is greeted once, and can skip', (tester) async {
+  testWidgets('a newcomer is asked once, and can look around alone', (
+    tester,
+  ) async {
     final settings = await open(tester);
-    expect(onCard('Welcome to Branded 4 Life'), findsOneWidget);
-    await press(tester, 'Skip');
+    expect(ask, findsOneWidget);
+    await press(tester, 'Just let me look around');
+    expect(ask, findsNothing);
     expect(card, findsNothing);
     expect(settings.tourSeen, isTrue);
   });
 
   testWidgets('it stays away once seen', (tester) async {
     await open(tester, seen: true);
-    expect(card, findsNothing);
+    expect(ask, findsNothing);
   });
 
-  testWidgets('only the lit part answers', (tester) async {
-    await open(tester);
-    await press(tester, 'Start the tour');
-    expect(onCard('Search everything'), findsOneWidget);
-    // Neither the bar at the foot nor the search box, which is only shown.
-    await tester.tap(find.text('Explore'), warnIfMissed: false);
-    await tester.tap(find.byTooltip('Search'), warnIfMissed: false);
-    await noticed(tester);
-    expect(onCard('Search everything'), findsOneWidget);
-    expect(find.byType(TextField), findsNothing);
-
+  testWidgets('a verse that is kept counts as done', (tester) async {
+    final settings = await open(tester);
+    final path = Guide.now.value!.pathOf('new')!;
+    await press(tester, path.title);
+    expect(settings.why, 'new');
+    expect(onCard(path.stops.first.title), findsOneWidget);
+    expect(find.text('Luke 15'), findsWidgets);
     await press(tester, 'Next');
-    await tester.tap(find.text('Read').first);
-    await noticed(tester);
-    expect(onCard('Go anywhere'), findsOneWidget);
-    expect(find.widgetWithText(TextButton, 'Genesis 1'), findsOneWidget);
+    expect(onCard(path.stops[1].title), findsOneWidget);
+    expect(onCard('Done. Next'), findsNothing);
+    userData.save(const Passage(1, 1, 1), const Mark(highlight: 1));
+    await tester.pumpAndSettle();
+    expect(onCard('Done. Next'), findsOneWidget);
   });
 
-  testWidgets('doing as asked walks through the whole app', (tester) async {
-    final settings = await open(tester, widgets: true);
-    // Nothing can be downloaded here, so that step is left out.
-    final steps = tourSteps(widgets: true, downloads: false);
-    final tabs = {
-      'nav-today': 'Today',
-      'nav-read': 'Bible',
-      'nav-explore': 'Explore',
-      'nav-together': 'Together',
-      'nav-yours': 'You',
-    };
-    await press(tester, 'Start the tour');
-    for (var i = 1; i < steps.length - 1; i++) {
-      final step = steps[i];
-      expect(onCard(step.title), findsOneWidget, reason: 'step $i');
-      expect(onCard('$i of ${steps.length - 2}'), findsOneWidget);
-      switch (step.action) {
-        case TourAction.look || TourAction.tryIt:
-          await press(tester, 'Next');
-        case TourAction.swipe:
-          await tester.flingFrom(
-            const Offset(330, 250),
-            const Offset(-220, 0),
-            900,
+  for (final scale in [1.0, 2.0]) {
+    testWidgets('every tour gets to its end at text size $scale', (
+      tester,
+    ) async {
+      final settings = await open(tester, textScale: scale);
+      expect(tester.takeException(), isNull);
+      final path = Guide.now.value!.pathOf('new')!;
+      await press(tester, path.title);
+      for (final (i, stop) in path.stops.indexed) {
+        expect(onCard(stop.title), findsOneWidget);
+        if (find.byType(RoomsPage).evaluate().isEmpty) {
+          expect(tester.takeException(), isNull, reason: stop.title);
+          await press(
+            tester,
+            i + 1 == path.stops.length ? 'Finish' : 'Next',
           );
-          await noticed(tester);
-          expect(find.widgetWithText(TextButton, 'Genesis 2'), findsOneWidget);
-        case TourAction.tap:
-          final target = switch (step.target!) {
-            'continue' => find.widgetWithText(FilledButton, 'Read'),
-            'verse' => find.textContaining('Thus the heavens'),
-            'layers' => find.widgetWithText(ChoiceChip, 'Links'),
-            // The card names the place too, so look only along the bar.
-            final nav => find.descendant(
-              of: find.byType(GalleryNav),
-              matching: find.text(tabs[nav]!),
-            ),
-          };
-          await tester.tap(target.last);
-          await noticed(tester);
+        } else {
+          // There is no web view in a test.
+          expect('${tester.takeException()}', contains('webview_flutter'));
+          await tester.tap(onCard('Next'));
+          await tester.pumpAndSettle();
+        }
       }
-      expect(tester.takeException(), isNull, reason: 'step $i');
+      await press(tester, 'Done');
+      expect(card, findsNothing);
+      expect(settings.tourSeen, isTrue);
+    });
+  }
+
+  testWidgets('every page the guide names is in the app', (tester) async {
+    await open(tester, seen: true);
+    final guide = Guide.now.value!;
+    final gone = [
+      for (final view in guide.everyPage)
+        if (!Guide.has(view) || guide.leaf(view) == null) view,
+    ];
+    // Only the iPhone page is not for this app, and the radio needs a player.
+    expect(gone.toSet().difference({'discover/iphone', 'radio'}), isEmpty);
+    for (final view in guide.everyPage) {
+      expect(guide.helpFor(view), hasLength(3), reason: view);
     }
-    expect(onCard("You're ready"), findsOneWidget);
-    await press(tester, 'Done');
-    expect(card, findsNothing);
-    expect(settings.tourSeen, isTrue);
+    for (final path in [...guide.paths, guide.leader]) {
+      for (final stop in path.stops) {
+        if (stop.open case final view?) {
+          expect(Guide.has(view), isTrue, reason: view);
+        }
+      }
+    }
   });
 
-  testWidgets('Next alone gets through, opening what it describes', (
+  testWidgets('needs and questions find their page', (tester) async {
+    await open(tester, seen: true);
+    final guide = Guide.now.value!;
+    expect(guide.pagesFor('cant sleep').first.view, 'now/night');
+    expect(guide.pagesFor('my dad died').first.view, 'life/grief');
+    expect(guide.pagesFor('xyzzy'), isEmpty);
+    expect(guide.howTo('How do I print a book?'), 'make/print');
+    expect(guide.howTo('How do I forgive my father?'), isNull);
+    expect(guide.howTo('Who was Moses?'), isNull);
+  });
+
+  testWidgets('Explore: six doors, a page behind one, and the shelf', (
     tester,
   ) async {
-    // A small phone with large writing.
-    await open(
-      tester,
-      widgets: true,
-      size: const Size(320, 640),
-      textScale: 1.3,
-    );
-    // Nothing can be downloaded here, so that step is left out.
-    final steps = tourSteps(widgets: true, downloads: false);
-    await press(tester, 'Start the tour');
-    for (var i = 1; i < steps.length - 1; i++) {
-      final step = steps[i];
-      expect(onCard(step.title), findsOneWidget, reason: 'step $i');
-      if (step.target == 'marks') {
-        expect(find.byType(LivingPanel), findsOneWidget);
-        final bookmark = tester.getRect(find.byTooltip('Bookmark'));
-        expect(bookmark.top, greaterThan(0));
-        expect(bookmark.bottom, lessThan(640));
-      }
-      final next = onCard('Next');
-      await tester.ensureVisible(next);
-      await tester.pumpAndSettle();
-      await press(tester, 'Next');
-      expect(tester.takeException(), isNull, reason: 'step $i');
+    final settings = await open(tester, seen: true);
+    await tester.tap(find.text('Explore').last);
+    await tester.pumpAndSettle();
+    final guide = Guide.now.value!;
+    for (final door in guide.doors) {
+      expect(find.text(door.title), findsWidgets);
     }
-    expect(onCard("You're ready"), findsOneWidget);
+    await press(tester, guide.doors.first.title);
+    expect(tester.takeException(), isNull);
+    // The tips of a door are shown once.
+    expect(settings.tipsSeen, [guide.doors.first.key]);
+    final page = guide.cardsOf(guide.doors.first.sections.first).first;
+    await tester.ensureVisible(find.byKey(ValueKey(page.view)));
+    await tester.pumpAndSettle();
+    await tester.tap(find.byTooltip('Keep ${page.title} on my shelf'));
+    await tester.pumpAndSettle();
+    expect(settings.pins, [page.view]);
   });
 
-  testWidgets('the back button steps back, then leaves', (tester) async {
-    final settings = await open(tester);
-    await press(tester, 'Start the tour');
-    await press(tester, 'Next');
-    await tester.binding.handlePopRoute();
-    await tester.pumpAndSettle();
-    expect(onCard('Search everything'), findsOneWidget);
-    await press(tester, 'Back');
-    expect(onCard('Welcome to Branded 4 Life'), findsOneWidget);
-    await tester.binding.handlePopRoute();
-    await tester.pumpAndSettle();
-    expect(card, findsNothing);
-    expect(settings.tourSeen, isTrue);
-  });
-
-  testWidgets('it can be taken again from Settings on You', (tester) async {
-    await open(tester, seen: true);
-    await tester.tap(find.text('You'));
-    await tester.pumpAndSettle();
-    await tester.tap(find.byTooltip('Settings'));
-    await tester.pumpAndSettle();
-    final again = find.text('How to use the app');
-    await tester.ensureVisible(again);
-    await tester.pumpAndSettle();
-    await tester.tap(again);
-    await tester.pumpAndSettle();
-    expect(onCard('Welcome to Branded 4 Life'), findsOneWidget);
-    // No widgets here, so none are spoken of.
-    expect(find.text('Home screen widgets'), findsNothing);
+  testWidgets('what is deleted can be brought back', (tester) async {
+    final settings = await open(tester, seen: true);
+    const at = Passage(1, 1, 1);
+    userData.save(at, const Mark(note: 'Light'));
+    userData.save(at, const Mark());
+    expect(settings.bin.single['text'], 'Light');
+    settings.prayers = '[{"id":"a","text":"Mom"}]';
+    settings.prayers = '[]';
+    expect(settings.bin.first['what'], 'prayer');
+    settings.unbin(settings.bin.first['id']! as String);
+    expect(settings.prayers, contains('Mom'));
+    expect(settings.bin, hasLength(1));
   });
 }

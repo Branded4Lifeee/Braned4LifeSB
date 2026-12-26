@@ -82,11 +82,24 @@ class RoomsStore {
     }
   }
 
-  /// Only the pages that carry a story from one house to another, the parts
-  /// of Siege the rooms use, and making a link.
+  /// The names of all of them.
+  Future<List<String>> keptNames() async {
+    final at = await folder();
+    if (!await at.exists()) return const [];
+    return [
+      await for (final each in at.list())
+        if (each is File)
+          each.uri.pathSegments.last.replaceFirst(RegExp(r'\.[a-z0-9]+$'), ''),
+    ];
+  }
+
+  /// Only the parts of the site that the rooms use.
   static final _path = RegExp(
-    r'^/(tales(/[a-z0-9]{16}(/\w+)?)?|siege/(status|hear|check|teach)|shares)(\?[^#\s]*)?$',
+    r'^/(tales|siege|shares|sheets|give|station|messages|vault|problems|said)(/[\w.~%-]+)*(\?[^#\s]*)?$',
   );
+
+  /// Where it matters who is asking. The rest is asked without a name.
+  static final _mine = RegExp(r'^/(siege|messages|sheets|give|vault|station)/?');
 
   Future<(int, RoomFile?)> _ask(
     String method,
@@ -106,7 +119,7 @@ class RoomsStore {
       request.headers
         ..set('x-b4l', '1')
         ..set('x-b4l-client', 'app');
-      if (token.isNotEmpty && path.startsWith('/siege/')) {
+      if (token.isNotEmpty && _mine.hasMatch(path)) {
         request.headers.set('authorization', 'Bearer $token');
       }
       final body = file?.bytes ?? (json == null ? null : utf8.encode(json));

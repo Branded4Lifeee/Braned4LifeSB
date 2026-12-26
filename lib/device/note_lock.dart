@@ -22,14 +22,14 @@ abstract final class NoteLock {
   }
 
   /// Asks the phone. True once the reader has proved it is them.
-  static Future<bool> ask(Device device) async {
+  static Future<bool> ask(Device device, [String? title]) async {
     _asking = true;
     try {
       final ok = await device.unlock(
-        t('Your notes are locked'),
+        title ?? t('Your notes are locked'),
         t('Use your fingerprint, face or screen lock'),
       );
-      if (ok) open.value = true;
+      if (ok && title == null) open.value = true;
       return ok;
     } catch (_) {
       return false;

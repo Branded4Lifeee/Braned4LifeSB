@@ -11,6 +11,7 @@ import '../rooms/season.dart';
 import '../ui/reveal_words.dart';
 import '../ui/cards.dart';
 import '../ui/film.dart';
+import '../guide/for_you.dart';
 import '../guide/guide_screen.dart';
 import '../art/art_content.dart';
 import '../art/art_image.dart';
@@ -35,7 +36,6 @@ import '../settings.dart';
 import '../stories/picture_store.dart';
 import '../study/paths_content.dart';
 import '../study/paths_screen.dart';
-import '../tour/tour_target.dart';
 import 'daily_light_screen.dart';
 import 'day_start.dart';
 import 'devotional.dart';
@@ -164,6 +164,7 @@ class TodayScreen extends StatelessWidget {
                 child: RiseLetters(_greeting(time)),
               ),
               _verseOfDay(context, time, today),
+              ForYou(settings: settings, now: time),
               if (settings.room.isEmpty && !settings.roomAsked)
                 RoomInvite(settings: settings),
               DayStart(
@@ -547,9 +548,7 @@ class TodayScreen extends StatelessWidget {
                 ),
               ),
               const SizedBox(width: 16),
-              TourTarget(
-                id: 'continue',
-                child: FilledButton(
+              FilledButton(
                   style: FilledButton.styleFrom(
                     minimumSize: const Size(96, 52),
                     padding: const EdgeInsets.symmetric(horizontal: 28),
@@ -566,7 +565,6 @@ class TodayScreen extends StatelessWidget {
                     ),
                   ),
                 ),
-              ),
             ],
           ),
           if (today case (final plan, final day, _)) ...[
@@ -669,9 +667,7 @@ class TodayScreen extends StatelessWidget {
       final prayer = repository.prayer;
       final appointment = prayer.appointment(prayer.churchDay(time));
       cards.add(
-        TourTarget(
-          id: 'prayer',
-          child: CardTile(
+        CardTile(
             minHeight: 118,
             label: evening ? t('Evening prayer') : t('Morning prayer'),
             title: t('Daily prayer'),
@@ -688,7 +684,6 @@ class TodayScreen extends StatelessWidget {
               ),
             ),
           ),
-        ),
       );
     }
 
@@ -896,9 +891,7 @@ class TodayScreen extends StatelessWidget {
     );
     if (settings.followed.isEmpty) {
       rows.add(
-        TourTarget(
-          id: 'plan',
-          child: GalleryRow(
+        GalleryRow(
             title: t('Read a little each day'),
             under: t('Plans have no dates, so you cannot fall behind.'),
             onTap: () => _open(context, plans()),
@@ -907,17 +900,13 @@ class TodayScreen extends StatelessWidget {
               child: Text(t('Start John')),
             ),
           ),
-        ),
       );
     } else {
       rows.add(
-        TourTarget(
-          id: 'plan',
-          child: GalleryRow(
+        GalleryRow(
             title: t('Reading plans'),
             onTap: () => _open(context, plans()),
           ),
-        ),
       );
     }
     return rows;

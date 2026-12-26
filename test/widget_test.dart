@@ -74,12 +74,11 @@ void main() {
       );
     }
     await goTo(tester, 'Explore');
-    for (final room in ['Every book', 'Study', 'Learn', 'Maps and time']) {
-      expect(find.text(room), findsOneWidget);
+    for (final door in ['Study', 'Pray', 'Hard times', 'Family']) {
+      expect(find.text(door), findsOneWidget);
     }
-    await openRoom(tester, 'Learn');
+    await openDoor(tester, 'Study', 'Books and plans');
     expect(find.text('Reading plans'), findsOneWidget);
-    expect(find.text('Learn by heart'), findsOneWidget);
     expect(find.text('Topics'), findsNothing);
 
     await tester.pageBack();
@@ -90,8 +89,10 @@ void main() {
     expect(find.text('Account and sync'), findsNothing);
     await tester.tap(find.byTooltip('Settings'));
     await tester.pumpAndSettle();
-    expect(find.text('Account and sync'), findsOneWidget);
+    await tester.enterText(find.byType(TextField), 'back up');
+    await tester.pumpAndSettle();
     expect(find.text('Back up and restore'), findsOneWidget);
+    expect(find.text('Account and sync'), findsNothing);
   });
 
   testWidgets('You lists what was marked lately', (tester) async {
@@ -407,7 +408,7 @@ void main() {
 
   testWidgets('the library counts a canon and opens a book', (tester) async {
     await pump(tester);
-    await openRoom(tester, 'Every book');
+    await openStudy(tester, 'Library');
     await reach(tester, find.text('Protestant'));
     expect(find.text('66 of 232 in the Protestant canon'), findsOneWidget);
     await reach(tester, find.text('Exodus'));

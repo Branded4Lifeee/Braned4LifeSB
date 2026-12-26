@@ -7,6 +7,7 @@ import '../data/bible_repository.dart';
 import '../data/user_data.dart';
 import '../device/device.dart';
 import '../device/note_lock.dart';
+import '../guide/guide.dart';
 import '../home_widgets/home_widgets.dart';
 import '../home_widgets/looks_screen.dart';
 import '../i18n/i18n.dart';
@@ -22,14 +23,16 @@ import '../study/sermons_screen.dart';
 import '../church/church_screen.dart';
 import '../account/account_screen.dart';
 import 'accessibility_screen.dart';
+import 'settings_list.dart';
 import '../account/account_service.dart';
 import '../sync/sync_service.dart';
+import '../reader/display_sheet.dart';
 import '../report/report_sheet.dart';
 import '../room/looks.dart';
 import '../room/looks_picker.dart';
 import '../settings.dart';
 import '../siege/support_card.dart';
-import '../tour/tour_target.dart';
+import '../ui/access.dart' show Power;
 import '../ui/cards.dart';
 import '../ui/gallery.dart';
 import '../update/updates.dart';
@@ -48,6 +51,7 @@ class MineScreen extends StatelessWidget {
     this.passOn,
     this.homeWidgets,
     this.onTour,
+    this.onLeaderTour,
     this.updates,
     this.sync,
     this.account,
@@ -73,6 +77,9 @@ class MineScreen extends StatelessWidget {
 
   /// Walks through the app again.
   final VoidCallback? onTour;
+
+  /// Walks someone who leads a group through what helps them.
+  final VoidCallback? onLeaderTour;
 
   final Updates? updates;
 
@@ -108,9 +115,8 @@ class MineScreen extends StatelessWidget {
           children: [
             TabHeader(
               title: t('You'),
-              trailing: TourTarget(
-                id: 'settings',
-                child: IconButton(
+              view: 'mine',
+              trailing: IconButton(
                   tooltip: t('Settings'),
                   iconSize: 28,
                   icon: const Icon(Icons.settings_outlined),
@@ -118,13 +124,10 @@ class MineScreen extends StatelessWidget {
                     context,
                   ).push<void>(MaterialPageRoute(builder: settingsPage)),
                 ),
-              ),
             ),
             if (account case final account?) _profile(context, account),
             _stats(context),
-            TourTarget(
-              id: 'mine',
-              child: YouTabs(
+            YouTabs(
                 sections: [
                   (
                     msg('Notes'),
@@ -267,7 +270,6 @@ class MineScreen extends StatelessWidget {
                   ),
                 ],
               ),
-            ),
             if (marks.isNotEmpty) ...[
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 24, 20, 8),
@@ -303,121 +305,281 @@ class MineScreen extends StatelessWidget {
     },
   );
 
-  /// Saving, sync, downloads, widgets, the tour and About, behind the gear.
+  /// Every setting on one page, behind the gear, with a search over it.
   Widget settingsPage(BuildContext context) => GalleryScaffold(
     title: t('Settings'),
     plain: true,
     body: ListenableBuilder(
-      listenable: Listenable.merge([settings, ?sync, ?account]),
-      builder: (context, _) => ListView(
-        padding: const EdgeInsets.only(bottom: 24),
-        children: [
-          SupportCard(page: settings.supportPage),
-          if (downloads case final page?)
-            KeyedSubtree(
-              key: const ValueKey('downloads'),
-              child: GalleryRow(
-                leading: const Icon(Icons.download_for_offline_outlined),
-                title: t('Offline downloads'),
-                under: t('Pictures and voices, kept on your phone'),
-                onTap: () => _open(context, page),
-              ),
-            ),
-          if (passOn case final page?)
-            GalleryRow(
-              leading: const Icon(Icons.phonelink_ring_outlined),
-              title: t('Give this app to someone'),
-              under: t('Phone to phone, with no internet'),
-              onTap: () => _open(context, page),
-            ),
-          KeyedSubtree(
-            key: const ValueKey('extras'),
-            child: Column(
-              crossAxisAlignment: CrossAxisAlignment.stretch,
-              children: [
-                if (homeWidgets case final homeWidgets?)
-                  GalleryRow(
-                    leading: const Icon(Icons.widgets_outlined),
-                    title: t('Home screen widgets'),
-                    under: t('Choose a look and add one'),
-                    onTap: () => _open(
-                      context,
-                      (_) => WidgetLooksScreen(
-                        settings: settings,
-                        homeWidgets: homeWidgets,
-                      ),
-                    ),
-                  ),
-                GalleryRow(
-                  key: const ValueKey('accessibility'),
-                  leading: const Icon(Icons.accessibility_new),
-                  title: t('Accessibility'),
-                  under: settings.allAccess
-                      ? t('All on')
-                      : t('Easier reading, larger text, contrast, calm motion'),
-                  onTap: () => _open(
-                    context,
-                    (_) => AccessibilityScreen(settings: settings),
-                  ),
-                ),
-                GalleryRow(
-                  key: const ValueKey('screening-room'),
-                  leading: const Icon(Icons.movie_filter_outlined),
-                  title: t('The screening room'),
-                  under: switch (roomLook(settings.room)) {
-                    final look? => t(look.label),
-                    null => t('A new look, in 15 themes'),
-                  },
-                  onTap: () => _open(
-                    context,
-                    (_) => RoomSettingsScreen(settings: settings),
-                  ),
-                ),
-                KidsModeTile(settings: settings),
-                _backUp(context),
-                _lock(context),
-                _language(context),
-                if (account case final account?)
-                  GalleryRow(
-                    leading: const Icon(Icons.account_circle_outlined),
-                    title: t('Account and sync'),
-                    under: account.signedIn
-                        ? '${account.info?.name ?? ''} · ${sync?.mode == SyncMode.account ? t('notes saved') : t('notes on this device')}'
-                        : sync?.on == true
-                        ? t('Synced with a code')
-                        : t('Not signed in'),
-                    onTap: () => _openAccount(context, account),
-                  ),
-                if (onTour case final tour?)
-                  GalleryRow(
-                    leading: const Icon(Icons.school_outlined),
-                    title: t('How to use the app'),
-                    under: t('Take the tour again'),
-                    onTap: () {
-                      Navigator.of(context).pop();
-                      tour();
-                    },
-                  ),
-                GalleryRow(
-                  leading: const Icon(Icons.report_problem_outlined),
-                  title: t('Something’s wrong'),
-                  under: t('Tell us what broke'),
-                  onTap: () => openReport(context),
-                ),
-                GalleryRow(
-                  leading: const Icon(Icons.info_outline),
-                  title: t('About'),
-                  under: t('Version, updates and sources'),
-                  onTap: () =>
-                      _open(context, (_) => AppInfoScreen(updates: updates)),
-                ),
-              ],
-            ),
-          ),
-        ],
+      listenable: Listenable.merge([
+        settings,
+        Guide.changes,
+        ?sync,
+        ?account,
+      ]),
+      builder: (context, _) => SettingsList(
+        head: SupportCard(page: settings.supportPage),
+        groups: _groups(context),
       ),
     ),
   );
+
+  List<SettingsGroup> _groups(BuildContext context) {
+    final guide = Guide.now.value;
+    SettingsRow row(
+      IconData icon,
+      String title,
+      String under,
+      VoidCallback onTap, {
+      String also = '',
+      Key? key,
+    }) => (
+      words: '$title $under $also',
+      row: GalleryRow(
+        key: key,
+        leading: Icon(icon),
+        title: title,
+        under: under,
+        onTap: onTap,
+      ),
+    );
+    SettingsRow flip(
+      IconData icon,
+      String title,
+      String under,
+      bool value,
+      ValueChanged<bool> set,
+    ) => (
+      words: '$title $under',
+      row: SwitchListTile(
+        secondary: Icon(icon),
+        title: Text(title),
+        subtitle: Text(under),
+        value: value,
+        onChanged: set,
+      ),
+    );
+    return [
+      (
+        title: t('Look and reading'),
+        rows: [
+          row(
+            Icons.text_fields,
+            t('Text and colors'),
+            t('Size, letters, light or dark'),
+            () => showModalBottomSheet<void>(
+              context: context,
+              showDragHandle: true,
+              isScrollControlled: true,
+              useSafeArea: true,
+              builder: (_) => DisplaySheet(
+                settings: settings,
+                translations: repository.translations,
+                repository: repository,
+              ),
+            ),
+          ),
+          row(
+            Icons.accessibility_new,
+            t('Accessibility'),
+            settings.allAccess
+                ? t('All on')
+                : t('Easier reading, larger text, contrast, calm motion'),
+            () => _open(context, (_) => AccessibilityScreen(settings: settings)),
+            key: const ValueKey('accessibility'),
+          ),
+          row(
+            Icons.movie_filter_outlined,
+            t('The screening room'),
+            switch (roomLook(settings.room)) {
+              final look? => t(look.label),
+              null => t('A new look, in 15 themes'),
+            },
+            () => _open(context, (_) => RoomSettingsScreen(settings: settings)),
+            key: const ValueKey('screening-room'),
+          ),
+          (
+            words: '${t('Language')} ${languages.map((l) => l.$2).join(' ')}',
+            row: _language(context),
+          ),
+          (words: t('Kids mode'), row: KidsModeTile(settings: settings)),
+        ],
+      ),
+      if (guide != null)
+        (
+          title: t('For you'),
+          rows: [
+            row(
+              Icons.favorite_outline,
+              g(guide.ask.title),
+              switch (guide.pathOf(settings.why)) {
+                final path? => g(path.title),
+                null => t('Today puts these pages first.'),
+              },
+              () => _why(context, guide),
+            ),
+            row(
+              Icons.visibility_outlined,
+              t('Rooms you see in Explore'),
+              t(
+                'Turn off what you don’t need. Nothing is deleted, and Search still finds it.',
+              ),
+              () => _open(context, (_) => HideRoomsScreen(settings: settings)),
+            ),
+            if (onTour case final tour?)
+              row(
+                Icons.school_outlined,
+                t('Take the tour again'),
+                t('Five short stops, picked for what you came for.'),
+                tour,
+                also: t('How to use the app'),
+              ),
+            if (onLeaderTour case final tour?)
+              row(
+                Icons.groups_outlined,
+                g(guide.leader.title),
+                g(guide.leader.under),
+                tour,
+              ),
+          ],
+        ),
+      (
+        title: t('Keep it safe'),
+        rows: [
+          if (account case final account?)
+            row(
+              Icons.account_circle_outlined,
+              t('Account and sync'),
+              account.signedIn
+                  ? '${account.info?.name ?? ''} · ${sync?.mode == SyncMode.account ? t('notes saved') : t('notes on this device')}'
+                  : sync?.on == true
+                  ? t('Synced with a code')
+                  : t('Not signed in'),
+              () => _openAccount(context, account),
+            ),
+          (
+            words:
+                '${t('Back up and restore')} ${t('Keep a copy of your notes, lists and plans')}',
+            row: _backUp(context),
+          ),
+          (words: t('Lock my notes'), row: _lock(context)),
+          for (final view in const [
+            'easy/lock',
+            'easy/safe',
+            'easy/gone',
+            'easy/bells',
+          ])
+            if (guide?.leaf(view) case final page?)
+              row(
+                page.icon,
+                page.title,
+                page.under,
+                () => Guide.open?.call(context, view),
+              ),
+        ],
+      ),
+      (
+        title: t('Data and battery'),
+        rows: [
+          if (downloads case final page?)
+            row(
+              Icons.download_for_offline_outlined,
+              t('Offline downloads'),
+              t('Pictures and voices, kept on your phone'),
+              () => _open(context, page),
+              key: const ValueKey('downloads'),
+            ),
+          if (guide?.leaf('easy/offline') case final page?)
+            row(
+              page.icon,
+              page.title,
+              page.under,
+              () => Guide.open?.call(context, page.view),
+            ),
+          flip(
+            Icons.data_saver_on_outlined,
+            t('Low data'),
+            t('No large pictures. Nothing plays or downloads until you tap it.'),
+            settings.lowData,
+            (on) => settings.lowData = on,
+          ),
+          flip(
+            Icons.battery_saver_outlined,
+            t('Easy on the battery'),
+            t('Under 20 percent, nothing moves and dark looks turn true black.'),
+            settings.saver,
+            (on) {
+              settings.saver = on;
+              Power.look(settings, DeviceScope.of(context));
+            },
+          ),
+        ],
+      ),
+      (
+        title: t('The app'),
+        rows: [
+          if (homeWidgets case final homeWidgets?)
+            row(
+              Icons.widgets_outlined,
+              t('Home screen widgets'),
+              t('Choose a look and add one'),
+              () => _open(
+                context,
+                (_) => WidgetLooksScreen(
+                  settings: settings,
+                  homeWidgets: homeWidgets,
+                ),
+              ),
+            ),
+          if (passOn case final page?)
+            row(
+              Icons.phonelink_ring_outlined,
+              t('Give this app to someone'),
+              t('Phone to phone, with no internet'),
+              () => _open(context, page),
+            ),
+          row(
+            Icons.report_problem_outlined,
+            t('Something’s wrong'),
+            t('Tell us what broke'),
+            () => openReport(context),
+          ),
+          row(
+            Icons.info_outline,
+            t('About'),
+            t('Version, updates and sources'),
+            () => _open(context, (_) => AppInfoScreen(updates: updates)),
+          ),
+        ],
+      ),
+    ];
+  }
+
+  /// What brought the reader here, which puts three pages first on Today.
+  Future<void> _why(BuildContext context, Guide guide) async {
+    final picked = await showModalBottomSheet<String>(
+      context: context,
+      showDragHandle: true,
+      useSafeArea: true,
+      isScrollControlled: true,
+      builder: (sheet) => SingleChildScrollView(
+        child: Column(
+          mainAxisSize: MainAxisSize.min,
+          children: [
+            for (final (key, title) in [
+              for (final path in guide.paths) (path.key, g(path.title)),
+              ('', t('None of these')),
+            ])
+              ListTile(
+                title: Text(title),
+                trailing: key == settings.why ? const Icon(Icons.check) : null,
+                onTap: () => Navigator.of(sheet).pop(key),
+              ),
+          ],
+        ),
+      ),
+    );
+    if (picked != null) settings.why = picked;
+  }
 
   /// How far the reader has come, in a line.
   void _openAccount(BuildContext context, Account account) =>

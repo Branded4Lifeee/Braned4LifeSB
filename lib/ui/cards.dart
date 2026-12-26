@@ -279,6 +279,7 @@ class ArtTile extends StatefulWidget {
     this.height = 176,
     this.order = 0,
     this.alignment = const Alignment(0, -0.3),
+    this.lit = 1,
   });
 
   final ImageProvider art;
@@ -290,6 +291,9 @@ class ArtTile extends StatefulWidget {
   /// Its place among the tiles, which staggers the unveiling.
   final int order;
   final Alignment alignment;
+
+  /// How much a dark picture is lifted; 1 leaves it.
+  final double lit;
 
   @override
   State<ArtTile> createState() => _ArtTileState();
@@ -334,10 +338,10 @@ class _ArtTileState extends State<ArtTile> with SingleTickerProviderStateMixin {
 
   /// The grade the website gives these pictures. It is painted with the
   /// picture itself, so no extra layer is needed.
-  static const _grade = ColorFilter.matrix([
-    0.62, 0.38, 0.07, 0, -6, //
-    0.21, 0.73, 0.06, 0, -6, //
-    0.17, 0.33, 0.42, 0, -6, //
+  static ColorFilter _grade(double lit) => ColorFilter.matrix([
+    0.62 * lit, 0.38 * lit, 0.07 * lit, 0, -6, //
+    0.21 * lit, 0.73 * lit, 0.06 * lit, 0, -6, //
+    0.17 * lit, 0.33 * lit, 0.42 * lit, 0, -6, //
     0, 0, 0, 1, 0,
   ]);
 
@@ -345,8 +349,10 @@ class _ArtTileState extends State<ArtTile> with SingleTickerProviderStateMixin {
   Widget build(BuildContext context) {
     final scheme = Theme.of(context).colorScheme;
     final radius = BorderRadius.circular(20);
+    // Taller where the words are larger, so that none are cut off.
+    final larger = MediaQuery.textScalerOf(context).scale(16) / 16;
     final tile = SizedBox(
-      height: widget.height,
+      height: widget.height * (larger > 1.15 ? 1 + (larger - 1.15) * 0.75 : 1),
       child: DecoratedBox(
         decoration: BoxDecoration(
           borderRadius: radius,
@@ -370,7 +376,7 @@ class _ArtTileState extends State<ArtTile> with SingleTickerProviderStateMixin {
               image: widget.art,
               fit: BoxFit.cover,
               alignment: widget.alignment,
-              colorFilter: _grade,
+              colorFilter: _grade(widget.lit),
               filterQuality: FilterQuality.medium,
             ),
           ),
