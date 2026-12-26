@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.8.0 (2026-12-26)
+- Memorize it: a new room in Explore for getting the Bible into you, not only in front of you.
+- Verse tracks: twelve verses spoken in time over a beat, made to go round in the truck or the gym.
+- Road drills: the voice says half a verse and you say the rest. It tells you if you had it.
+- Twelve verses for the fight: one a week, for anger, fear, lust, pride, despair and more.
+- A whole chapter, a few lines at a time. Meaning first, where Siege asks what each line means. Where you slip, for only the words you miss.
+- Your own voice on loop, and Say it to a person: call them, and their phone shows them the words.
+- The missing word: a verse on your home screen that loses one more word every day.
+- Ride mode: four buttons big enough for gloves.
+- Fixed: some buttons in The sober road that open another page did nothing in the app.
+
 ## 2.7.0 (2026-12-26)
 - The sober road: a new room in Explore for anyone getting free, and for the people who love them. Everything in it stays on your phone.
 - Ride it out: ten minutes with a craving, on a night road that turns to morning, with a voice beside you and your person one tap away.

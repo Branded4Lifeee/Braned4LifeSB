@@ -57,6 +57,7 @@ import 'radio/klove.dart';
 import 'radio/radio_bar.dart';
 import 'radio/radio_player.dart';
 import 'radio/radio_screen.dart';
+import 'radio/station.dart';
 import 'reader/reader_screen.dart';
 import 'search_screen.dart';
 import 'report/problems.dart';
@@ -292,6 +293,27 @@ class _ShellState extends State<Shell>
     ).push<void>(MaterialPageRoute(builder: (_) => _radioScreen(radio)));
   }
 
+  /// Ride mode's buttons. The station and the reading go on by themselves, with
+  /// the screen off and from the buttons of a headset.
+  Future<bool> _ride(String what) async {
+    switch (what) {
+      case 'radio':
+        final radio = this.radio;
+        if (radio == null || widget.repository.inUk) return false;
+        _quiet();
+        await radio.play(Station.branded);
+        return radio.state != RadioState.idle;
+      case 'read':
+        await radio?.stop();
+        await player.start(widget.settings.lastPassage);
+      case 'next':
+        await player.skipChapter(1);
+      default:
+        _quiet();
+    }
+    return true;
+  }
+
   /// Ends whatever is playing, so that something else can be heard.
   void _quiet() {
     player
@@ -356,6 +378,7 @@ class _ShellState extends State<Shell>
     MomentHooks.quiet = _quiet;
     MomentHooks.player = player;
     RoomHooks.story = _openStory;
+    RoomHooks.ride = _ride;
     widget.settings.addListener(_rested);
     _rested();
     // Word of the day and the like join Today as soon as they are read.
@@ -506,6 +529,7 @@ class _ShellState extends State<Shell>
       MomentHooks.quiet = null;
       MomentHooks.player = null;
       RoomHooks.story = null;
+      RoomHooks.ride = null;
     }
     if (widget.siege == null) siege.dispose();
     if (widget.sync == null) sync.dispose();
@@ -751,6 +775,8 @@ class _ShellState extends State<Shell>
             ),
           ),
         );
+      case WidgetOpen.fade:
+        unawaited(_openRoom('fade'));
       case WidgetOpen.sos:
         _openSos(target.text!);
       case WidgetOpen.search:
@@ -868,11 +894,13 @@ class _ShellState extends State<Shell>
     }
   }
 
-  Future<void> _checkTeaching(RoomGiven given) async {
+  Future<void> _checkTeaching(RoomGiven given) => _openRoom('check', given);
+
+  Future<void> _openRoom(String room, [RoomGiven? given]) async {
     final to = await Navigator.of(context).push<Passage>(
       MaterialPageRoute(
         builder: (_) => RoomsPage(
-          'check',
+          room,
           repository: widget.repository,
           settings: widget.settings,
           userData: widget.userData,

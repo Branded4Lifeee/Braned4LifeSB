@@ -112,6 +112,22 @@ final roomRows = <RoomRow>[
     ],
   ),
   (
+    key: 'heart',
+    title: msg('Memorize it'),
+    pages: [
+      _p('heart/tracks', msg('Verse tracks'), 'd16', 'music song beat rap spoken word loop memorize memory verse'),
+      _p('heart/drills', msg('Road drills'), 'd23', 'hands free car driving recite test voice memorize'),
+      _p('heart/twelve', msg('Twelve verses for the fight'), 'd24', 'anger fear lust pride despair shame worry lonely twelve weeks'),
+      _p('heart/chapter', msg('A whole chapter'), 'd27', 'psalm 23 romans 8 john 15 memorize chapter long'),
+      _p('heart/meaning', msg('Meaning first'), 'd34', 'understand explain question verse siege'),
+      _p('heart/slips', msg('Where you slip'), 'd43', 'mistakes missed words practice weak'),
+      _p('heart/myvoice', msg('Your voice, on loop'), 'd76', 'record myself loop repeat car'),
+      _p('heart/reciting', msg('Say it to a person'), 'd87', 'recite call phone friend listen follow'),
+      _p('heart/fade', msg('The missing word'), 'd89', 'blank words disappear widget home screen'),
+      _p('heart/helmet', msg('Ride mode'), 'p12569', 'motorcycle biker helmet headset bluetooth gloves car truck radio'),
+    ],
+  ),
+  (
     key: 'siege',
     title: msg('Ask Siege'),
     pages: [
@@ -305,7 +321,7 @@ final roomRows = <RoomRow>[
 final roomChannels = <(String, List<String>)>[
   (msg('row|Everything'), []),
   (msg('Watch'), ['watch', 'daily']),
-  (msg('Listen'), ['listen', 'night']),
+  (msg('Listen'), ['listen', 'night', 'heart']),
   (msg('Pray'), ['pray', 'moment', 'sober']),
   (msg('Study'), ['siege', 'ideas', 'words', 'plans', 'bible']),
   (msg('Places'), ['map', 'time', 'then', 'lost']),

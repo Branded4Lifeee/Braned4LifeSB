@@ -146,6 +146,8 @@ Future<Object?> dailyFound(
         for (final each in userData.memories())
           if (each.due <= today) _json(each.passage),
       ];
+    case 'learning':
+      return [for (final each in userData.memories()) _json(each.passage)];
     case 'practised':
       final at = _place(value);
       for (final each in userData.memories()) {
@@ -211,6 +213,7 @@ const dailyAsks = {
   'reading',
   'read',
   'due',
+  'learning',
   'practised',
   'learn',
   'praying',

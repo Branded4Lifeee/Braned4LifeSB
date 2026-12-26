@@ -145,10 +145,11 @@ KINDS = {
     "continue": ("Continue reading", "Return to where you left off", "ContinueWidget"),
     "plan": ("Today's reading", "The next day of your reading plan", "PlanWidget"),
     "memory": ("Verse to learn", "A verse you are learning by heart", "MemoryWidget"),
+    "fade": ("The missing word", "A verse that loses one more word each day", "FadeWidget"),
 }
 
 # A widget laid out like another: the verse to learn is drawn as a verse.
-SHAPE = {"memory": "verse"}
+SHAPE = {"memory": "verse", "fade": "verse"}
 
 OPEN_FIRST = "Open Branded 4 Life to fill this in"
 
@@ -853,6 +854,7 @@ EMPTY = {
     "plan": {"gw_title": "Branded 4 Life", "gw_detail": "@string/gw_open_first",
              "gw_readings": ""},
     "memory": {"gw_text": "@string/gw_open_first"},
+    "fade": {"gw_text": "@string/gw_open_first"},
 }
 
 
@@ -871,6 +873,7 @@ SAMPLE = {
               "gw_original": "@string/gw_sample_original"},
     "memory": {"gw_text": "@string/gw_sample_verse", "gw_ref": "Psalm 119:105  \u00b7  due today",
                "gw_original": "@string/gw_sample_original"},
+    "fade": {"gw_text": "@string/gw_sample_fade", "gw_ref": "Psalm 119:105  \u00b7  4 of 13 gone"},
     "continue": {"gw_title": "John", "gw_detail": "Chapter 3 of 21",
                  "gw_number": "3", "percent": 14},
     "plan": {"gw_title": "John in 21 days", "gw_detail": "Day 3 of 21",
@@ -925,6 +928,7 @@ def resources():
         "gw_more": "Open the app to go on",
         "gw_sample_verse": verse,
         "gw_sample_original": original,
+        "gw_sample_fade": "Your ____ is a lamp to my ____ and a _____ to my ____.",
     }
     for kind, (name, description, _) in KINDS.items():
         strings[f"gw_{kind}_name"] = name
@@ -971,7 +975,7 @@ def resources():
 
 def receiver(kind, name):
     actions = ["android.appwidget.action.APPWIDGET_UPDATE"]
-    if kind in ("verse", "memory"):
+    if kind in ("verse", "memory", "fade"):
         # A changed clock can change which day's verse is due.
         actions += ["android.intent.action.TIME_SET",
                     "android.intent.action.TIMEZONE_CHANGED"]

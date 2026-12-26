@@ -61,6 +61,7 @@ class _WidgetLooksScreenState extends State<WidgetLooksScreen> {
                   (WidgetKind.resume, 'Continue'),
                   (WidgetKind.plan, 'Plan'),
                   (WidgetKind.memory, 'Learn'),
+                  (WidgetKind.fade, 'Fade'),
                 ])
                   ButtonSegment(value: each, label: Text(label)),
               ],

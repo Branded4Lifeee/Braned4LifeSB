@@ -84,6 +84,26 @@ internal fun widgetLayout(kind: String, look: String, theme: String): Int =
         "memory_engraving_sepia" -> R.layout.gw_memory_engraving_sepia
         "memory_engraving_system" -> R.layout.gw_memory_engraving_system
         "memory_engraving_woodsy" -> R.layout.gw_memory_engraving_woodsy
+        "fade_art_dark" -> R.layout.gw_fade_art_dark
+        "fade_art_light" -> R.layout.gw_fade_art_light
+        "fade_art_sepia" -> R.layout.gw_fade_art_sepia
+        "fade_art_system" -> R.layout.gw_fade_art_system
+        "fade_art_woodsy" -> R.layout.gw_fade_art_woodsy
+        "fade_page_dark" -> R.layout.gw_fade_page_dark
+        "fade_page_light" -> R.layout.gw_fade_page_light
+        "fade_page_sepia" -> R.layout.gw_fade_page_sepia
+        "fade_page_system" -> R.layout.gw_fade_page_system
+        "fade_page_woodsy" -> R.layout.gw_fade_page_woodsy
+        "fade_words_dark" -> R.layout.gw_fade_words_dark
+        "fade_words_light" -> R.layout.gw_fade_words_light
+        "fade_words_sepia" -> R.layout.gw_fade_words_sepia
+        "fade_words_system" -> R.layout.gw_fade_words_system
+        "fade_words_woodsy" -> R.layout.gw_fade_words_woodsy
+        "fade_engraving_dark" -> R.layout.gw_fade_engraving_dark
+        "fade_engraving_light" -> R.layout.gw_fade_engraving_light
+        "fade_engraving_sepia" -> R.layout.gw_fade_engraving_sepia
+        "fade_engraving_system" -> R.layout.gw_fade_engraving_system
+        "fade_engraving_woodsy" -> R.layout.gw_fade_engraving_woodsy
         else -> when (kind) {
             "continue" -> R.layout.gw_continue_art_dark
             "plan" -> R.layout.gw_plan_art_dark

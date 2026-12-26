@@ -3,7 +3,8 @@ enum WidgetKind {
   verse('verse', 'Verse of the day'),
   resume('continue', 'Continue reading'),
   plan('plan', "Today's reading"),
-  memory('memory', 'Verse to learn');
+  memory('memory', 'Verse to learn'),
+  fade('fade', 'The missing word');
 
   const WidgetKind(this.id, this.title);
 

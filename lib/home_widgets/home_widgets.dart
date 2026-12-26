@@ -18,6 +18,7 @@ enum WidgetOpen {
   resume,
   today,
   memory,
+  fade,
   search,
   shared,
   picture,
@@ -211,6 +212,68 @@ List<Map<String, Object>> memoryCards(
   return cards;
 }
 
+/// Which word of a verse goes first, second and so on; the same order as
+/// `leaving` in web/src/rooms/heart.ts.
+List<int> leaving(String ref, int count) {
+  var x = 2166136261;
+  for (final c in ref.codeUnits) {
+    x = ((x ^ c) * 16777619) & 0xffffffff;
+  }
+  final order = List.generate(count, (i) => i);
+  for (var i = count - 1; i > 0; i--) {
+    x = (x * 1103515245 + 12345) & 0x7fffffff;
+    final j = (x ~/ 65536) % (i + 1);
+    final was = order[i];
+    order[i] = order[j];
+    order[j] = was;
+  }
+  return order;
+}
+
+/// The verse that loses a word a day, as the page "The missing word" keeps it
+/// in [rooms]: its words, the order they go in, and the day it began.
+Map<String, Object>? fadeCard(BibleRepository repository, String rooms) {
+  if (rooms.isEmpty) return null;
+  try {
+    if (jsonDecode(rooms) case {
+      'heart': {'fade': {'ref': final String ref, 'from': final String from}},
+    }) {
+      final at = RegExp(r'^(\w{3}) (\d+):(\d+)$').firstMatch(ref);
+      final book = repository.books.where((b) => b.code == at?[1]).firstOrNull;
+      final began = DateTime.tryParse(from);
+      if (at == null || book == null || began == null) return null;
+      final (chapter, verse) = (int.parse(at[2]!), int.parse(at[3]!));
+      final text = repository
+          .verseText(Passage(book.id, chapter, verse))
+          .replaceAll(RegExp(r'\s+'), ' ')
+          .trim();
+      final words = RegExp(
+        r"\p{L}+(?:['’]\p{L}+)*",
+        unicode: true,
+      ).allMatches(text).toList();
+      if (words.isEmpty) return null;
+      return {
+        'ref': '${book.name} $chapter:$verse',
+        // The text around the words: one more of these than there are words.
+        'between': [
+          text.substring(0, words.first.start),
+          for (final (i, word) in words.indexed)
+            text.substring(
+              word.end,
+              i + 1 < words.length ? words[i + 1].start : text.length,
+            ),
+        ],
+        'words': [for (final word in words) word[0]!],
+        'order': leaving(ref, words.length),
+        'from': dayNumber(began),
+      };
+    }
+  } on FormatException {
+    // Nothing chosen.
+  }
+  return null;
+}
+
 Map<String, Object> _resumeCard(BibleRepository repository, Settings settings) {
   final passage = settings.lastPassage;
   final book = repository.book(passage.book);
@@ -342,6 +405,7 @@ class HomeWidgets {
     'resume': _resumeCard(repository, settings),
     'plan': _planCard(repository, settings),
     'memory': userData == null ? const [] : memoryCards(repository, userData!),
+    'fade': fadeCard(repository, settings.rooms),
   };
 
   /// Cheap to call often: nothing is sent unless something changed.

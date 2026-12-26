@@ -24,6 +24,8 @@ Rule from the owner: before starting each step and after finishing it, update th
 
 - 2026-12-25: 2.6.1 (build 76) takes the name of the town off the station everywhere. Two new hosts, gravel and roots, speak on the station and its half hour. The station reads the whole Bible in rotation and the weekly show The Rough Road has 13 episodes (tool/station/weekly), enough to the end of March 2027. 2.6.2 (build 77) has the words.
 
+**Memorize it, stage 2 of the 100 ideas (2026-12-26):** ten pages in a new room, a sixth home screen widget (The missing word), and a daily count of recited verses (migration 0020). Read notes/HEART.md. Version 2.8.0, build 79. Next: stage 3, kids and dads.
+
 **The sober road, stage 1 of the 100 ideas (2026-12-26; owner: "Start and push all stages one after the other"):** nine pages in a new room, and a nameless listener count for the station. How it works and its rules are in notes/SOBER.md. Version 2.7.0, build 78. The next stages follow in order: memorize and ride mode, kids and dads, easy for everyone, things to hand out, the store, church kit, Spanish, road groups, give back, radio and phone line.
 
 **Everywhere, phase 15 of the ideas list (being built since 2026-12-25; owner: "Start phase 15"):** the sermon in my language, Radio Branded, the big screen edition, pass it phone to phone, the prison and recovery edition. Tracker in notes/EVERYWHERE.md, the station in notes/RADIO.md, the prison and recovery edition in notes/INSIDE.md; read them first. All five are written, version 2.6.0+75 is set, tests pass. Owner 2026-12-25: "Publish it". Live on the website, the radio playing, and released as 2.6.0 (build 75) the same day. The prison edition is not published. After a change to tool/station run the workflow "Station".

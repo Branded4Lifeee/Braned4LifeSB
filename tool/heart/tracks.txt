@@ -1,0 +1,15 @@
+# The twelve verses for the fight, as verse tracks (tool/heart/tracks.py).
+# id | verse | beats a minute | key | drums | the verse, a / where a phrase ends
+# and // at the half: the second half is the one left for the listener to say.
+anger | JAS 1:19 | 84 | Am | road | My beloved brothers, understand this: / Everyone should be quick to listen, // slow to speak, / and slow to anger,
+fear | ISA 41:10 | 80 | Dm | road | Do not fear, for I am with you; / do not be afraid, for I am your God. // I will strengthen you; / I will surely help you; / I will uphold you with My right hand of righteousness.
+lust | GAL 5:16 | 88 | Em | march | So I say, / walk by the Spirit, // and you will not gratify / the desires of the flesh.
+pride | JAS 4:6 | 82 | Am | clap | But He gives us more grace. / This is why it says: // “God opposes the proud, / but gives grace to the humble.”
+despair | PSA 34:18 | 72 | C | slow | The LORD is near / to the brokenhearted; // He saves / the contrite in spirit.
+temptation | 1CO 10:13 | 86 | Dm | march | No temptation has seized you / except what is common to man. / And God is faithful; / He will not let you be tempted beyond what you can bear. // But when you are tempted, / He will also provide an escape, / so that you can stand up under it.
+shame | ROM 8:1 | 78 | G | clap | Therefore, / there is now no condemnation // for those who are / in Christ Jesus.
+worry | PHP 4:6 | 80 | F | road | Be anxious for nothing, / but in everything, / by prayer and petition, // with thanksgiving, / present your requests to God.
+lonely | DEU 31:8 | 76 | C | slow | The LORD Himself goes before you; / He will be with you. // He will never leave you / nor forsake you. / Do not be afraid or discouraged.”
+bitter | EPH 4:32 | 82 | G | clap | Be kind and tenderhearted / to one another, // forgiving each other / just as in Christ God forgave you.
+weak | 2CO 12:9 | 78 | Em | road | But He said to me, / “My grace is sufficient for you, / for My power is perfected in weakness.” // Therefore I will boast all the more gladly in my weaknesses, / so that the power of Christ may rest on me.
+fall | 1JN 1:9 | 80 | Am | slow | If we confess our sins, / He is faithful and just // to forgive us our sins / and to cleanse us / from all unrighteousness.

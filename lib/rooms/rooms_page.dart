@@ -26,6 +26,7 @@ import '../settings.dart';
 import '../stories/story_data.dart';
 import '../siege/siege_engine.dart';
 import 'daily.dart';
+import 'rooms.dart';
 import 'rooms_store.dart';
 
 /// The page the rooms run in.
@@ -93,6 +94,9 @@ class _PhoneWindow implements RoomsWindow {
 abstract final class RoomHooks {
   /// Opens a picture story by its place in the list, from 0.
   static void Function(BuildContext context, Stories stories, int index)? story;
+
+  /// Ride mode: 'radio', 'read', 'next' or 'stop'; false when it cannot be heard.
+  static Future<bool> Function(String what)? ride;
 }
 
 class RoomsPage extends StatefulWidget {
@@ -129,6 +133,10 @@ class RoomsPage extends StatefulWidget {
 
 class _RoomsPageState extends State<RoomsPage> {
   RoomsWindow? _made;
+
+  /// The room shown, which one room's button can change to another.
+  late String _room = widget.room;
+  late RoomGiven? _given = widget.given;
   late final RoomsStore _store =
       widget.store ?? RoomsStore(token: widget.settings.accountToken);
   late final AppLifecycleListener _life;
@@ -147,7 +155,7 @@ class _RoomsPageState extends State<RoomsPage> {
   void dispose() {
     _life.dispose();
     unawaited(_end());
-    if (widget.room == 'begin') unawaited(SiegeEngine.stayOn(false));
+    if (_room == 'begin') unawaited(SiegeEngine.stayOn(false));
     unawaited(MomentHooks.speech?.stop());
     super.dispose();
   }
@@ -180,7 +188,7 @@ class _RoomsPageState extends State<RoomsPage> {
     final own = settings.own;
     final dark = Theme.of(context).brightness == Brightness.dark;
     final from = {
-      'page': widget.room,
+      'page': _room,
       'lang': Menus.code,
       'state': settings.rooms.isEmpty ? null : settings.rooms,
       'books': [
@@ -196,7 +204,7 @@ class _RoomsPageState extends State<RoomsPage> {
       'country': View.of(context).platformDispatcher.locale.countryCode,
       'kids': widget.kids,
       'resting': settings.sabbath,
-      'given': widget.given?.toJson(),
+      'given': _given?.toJson(),
       'theme': settings.appearance == Appearance.system
           ? (dark ? 'dark' : 'light')
           : settings.appearance.name,
@@ -272,6 +280,16 @@ class _RoomsPageState extends State<RoomsPage> {
   Future<void> _visit(String view) async {
     if (view == 'today') return _leave();
     if (view == 'read') return _leave(widget.settings.lastPassage);
+    final at = view.indexOf('/');
+    if (at > 0 && roomWings.containsKey(view.substring(0, at))) {
+      // The page starts again as the other room, so that the two never keep
+      // a state of their own, and going back leads out of both.
+      await _flush();
+      _room = view.substring(at + 1);
+      _given = null;
+      await _run('location.reload();1');
+      return;
+    }
     if (view == 'journal') {
       final picked = await Navigator.of(context).push<Passage>(
         MaterialPageRoute(
@@ -393,6 +411,8 @@ class _RoomsPageState extends State<RoomsPage> {
         return true;
       case ('here', _):
         return device?.here();
+      case ('ride', final String asked):
+        return await RoomHooks.ride?.call(asked) ?? false;
       case ('steps', _):
         return device?.steps();
       case ('apps', _):

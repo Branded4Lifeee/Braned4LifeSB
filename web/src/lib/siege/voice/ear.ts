@@ -44,7 +44,8 @@ export interface Ear {
   cancel: () => void;
 }
 
-export async function openEar(ctx: AudioContext, level: (n: number) => void): Promise<Ear> {
+/** [still]: how many milliseconds of quiet mean that the person has finished. */
+export async function openEar(ctx: AudioContext, level: (n: number) => void, still = 1300): Promise<Ear> {
   const mic = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } });
   const type = ['audio/webm;codecs=opus', 'audio/mp4', 'audio/ogg'].find((x) => MediaRecorder.isTypeSupported(x));
   const recorder = new MediaRecorder(mic, { ...(type ? { mimeType: type } : {}), audioBitsPerSecond: 32_000 });
@@ -53,7 +54,7 @@ export async function openEar(ctx: AudioContext, level: (n: number) => void): Pr
   meter.fftSize = 1024;
   source.connect(meter);
   const wave = new Float32Array(meter.fftSize);
-  const turn = new Turn(performance.now());
+  const turn = new Turn(performance.now(), { still, wait: 9000, most: 45000 });
   const parts: Blob[] = [];
   let keep = false;
   let timer: ReturnType<typeof setInterval>;

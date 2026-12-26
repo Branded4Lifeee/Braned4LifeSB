@@ -2,7 +2,7 @@
 // shown by lib/rooms/rooms_page.dart, which answers through `B4L`.
 import { mount } from 'svelte';
 import Rooms from './Rooms.svelte';
-import { artPath, flush, setHost, type BookName, type Given, type Host, type Story } from './host';
+import { artPath, flush, setHost, type BookName, type Given, type Host, type Place, type Story } from './host';
 import { setWords } from 'virtual:room-words';
 import { themeOf, type ThemeName } from '../lib/themes';
 import type { Recipe } from '../lib/page/look';
@@ -103,6 +103,8 @@ window.b4lRooms = (from) => {
     reading: () => ask('reading'),
     read: (place) => ask('read', place),
     due: () => ask('due'),
+    learning: async () => (await ask<Place[] | null>('learning')) ?? [],
+    ride: async (what) => (await ask<boolean | null>('ride', what)) === true,
     practised: (place, knew) => ask('practised', { ...place, knew }),
     learn: (places) => ask('learn', places),
     praying: () => ask('praying'),

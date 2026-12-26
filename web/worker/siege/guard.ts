@@ -10,6 +10,8 @@ export const LIMITS = {
 
 /** Spoken questions turned into words, a day. */
 export const HEARS = { signedOut: 8, signedIn: 40 };
+/** Verses said from memory and checked, a day (src/rooms/ear.ts): a few seconds each, so they do not count as questions. */
+export const RECITES = { signedOut: 20, signedIn: 80 };
 /** Turns against Siege playing the skeptic, a day. They are small, so they do not count as questions. */
 export const SPARS = { signedOut: 8, signedIn: 40 };
 
@@ -53,7 +55,7 @@ export async function allowance(db: D1Database, who: string, signedIn: boolean, 
   return { asks: Math.max(0, limit.asks - (row?.asks ?? 0)), sermons: Math.max(0, limit.sermons - (row?.sermons ?? 0)), resets: resetsAt(now) };
 }
 
-export async function count(db: D1Database, who: string, kind: 'asks' | 'sermons' | 'hears' | 'spars' | 'extras', now: number) {
+export async function count(db: D1Database, who: string, kind: 'asks' | 'sermons' | 'hears' | 'spars' | 'extras' | 'recites', now: number) {
   await db
     .prepare(`INSERT INTO siege_use (who, day, ${kind}) VALUES (?, ?, 1) ON CONFLICT (who, day) DO UPDATE SET ${kind} = ${kind} + 1`)
     .bind(who, today(now))
@@ -63,6 +65,11 @@ export async function count(db: D1Database, who: string, kind: 'asks' | 'sermons
 export async function hearsToday(db: D1Database, who: string, now: number): Promise<number> {
   const row = await db.prepare('SELECT hears FROM siege_use WHERE who = ? AND day = ?').bind(who, today(now)).first<{ hears: number }>();
   return row?.hears ?? 0;
+}
+
+export async function recitesToday(db: D1Database, who: string, now: number): Promise<number> {
+  const row = await db.prepare('SELECT recites FROM siege_use WHERE who = ? AND day = ?').bind(who, today(now)).first<{ recites: number }>();
+  return row?.recites ?? 0;
 }
 
 export async function sparsToday(db: D1Database, who: string, now: number): Promise<number> {

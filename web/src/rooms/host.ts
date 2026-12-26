@@ -98,6 +98,8 @@ export interface Host {
   read(place: Place): Promise<void>;
   /** Verses learned by heart that wait for practice, the longest waiting first. */
   due(): Promise<Place[]>;
+  /** Every verse being learned by heart, the soonest due first. */
+  learning(): Promise<Place[]>;
   practised(place: Place, knew: boolean): Promise<void>;
   learn(places: Place[]): Promise<void>;
   /** Prayers still waiting for an answer. */
@@ -107,6 +109,8 @@ export interface Host {
   /** Leaves questions for Siege's "Things to remember", from tomorrow on. */
   remember(title: string, cards: { q: string; a: string; ref: string }[]): Promise<void>;
   photo(from: 'camera' | 'album'): Promise<Blob | null>;
+  /** Ride mode: the station, the reading aloud, its next chapter, or silence. False when it cannot be heard. */
+  ride(what: 'radio' | 'read' | 'next' | 'stop'): Promise<boolean>;
   /** Keeps the screen from sleeping. */
   awake(on: boolean): void;
   // What "Make it and keep it" asks for (notes/KEEP.md).
@@ -131,9 +135,9 @@ export interface Host {
   site: string;
 }
 
-/** The engravings there is a large copy of. */
+/** The engravings there is a large copy of. The website has no small one of these. */
 const LARGE = new Set([6, 15, 31, 36, 38, 44, 46, 52, 57, 58, 59, 61, 63, 64, 68, 69, 75, 78, 82, 84, 88, 91, 92, 93]);
-export const artPath = (n: number, large = false) => `art/${large && LARGE.has(n) ? 'hero' : 'thumb'}/${String(n).padStart(3, '0')}.webp`;
+export const artPath = (n: number, large = false) => `art/${LARGE.has(n) && (large || !host?.app) ? 'hero' : 'thumb'}/${String(n).padStart(3, '0')}.webp`;
 
 export let host: Host;
 let state: Record<string, unknown> = {};

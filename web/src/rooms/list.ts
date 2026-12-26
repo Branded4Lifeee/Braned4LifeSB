@@ -2,7 +2,7 @@
 // same list (lib/rooms/rooms.dart; test/rooms_test.dart checks they match).
 import { msg } from '../lib/i18n/msg';
 
-export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober';
+export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober' | 'heart' | 'heart';
 export interface RoomPage {
   wing: Wing;
   key: string;
@@ -21,6 +21,7 @@ const world = at('world');
 const life = at('life');
 const home = at('home');
 const sober = at('sober');
+const heart = at('heart');
 
 export const ROOM_PAGES: RoomPage[] = [
   daily('begin', msg('Start my day'), msg('Five, ten or twenty minutes that play by themselves'), 'morning routine session hands free devotion quiet time', 'M8 5l11 7-11 7z M4 5v14'),
@@ -88,6 +89,16 @@ export const ROOM_PAGES: RoomPage[] = [
   sober('meet', msg('Find a meeting'), msg('Celebrate Recovery, AA, NA and others, near you'), 'celebrate recovery aa na smart al-anon nar-anon meetings treatment rehab helpline', 'M12 21c5-5 7-8 7-11a7 7 0 1 0-14 0c0 3 2 6 7 11z M12 12a2 2 0 1 0 0-4 2 2 0 0 0 0 4z'),
   sober('log', msg('The meeting log'), msg('Dates and places, with a sheet to print and sign'), 'court sponsor attendance sheet signature meetings print', 'M5 5h14v15H5z M5 9h14 M9 3v4 M15 3v4 M8 13h8 M8 16h5'),
   sober('loved', msg('For the family'), msg('When someone you love is still using'), 'family addict alcoholic husband wife son daughter enabling boundaries al-anon', 'M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.5 4 4 0 0 1 7 2.5c0 5.5-7 10-7 10z'),
+  heart('tracks', msg('Verse tracks'), msg('Verses in time over a beat, made to loop'), 'music song beat rap spoken word loop memorize memory verse', 'M9 18V6l10-2v12 M9 18a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z M19 16a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0z M9 10l10-2'),
+  heart('drills', msg('Road drills'), msg('The voice says half, you say the rest'), 'hands free car driving recite test voice memorize', 'M12 3v3 M12 10v4 M12 18v3 M5 21L8 3 M19 21L16 3'),
+  heart('twelve', msg('Twelve verses for the fight'), msg('Anger, fear, lust, pride: one verse a week'), 'anger fear lust pride despair shame worry lonely twelve weeks', 'M12 3l8 3v6c0 5-3 8-8 9-5-1-8-4-8-9V6z M9 12l2 2 4-4'),
+  heart('chapter', msg('A whole chapter'), msg('A few lines at a time until it is all yours'), 'psalm 23 romans 8 john 15 memorize chapter long', 'M5 4h14v16H5z M8 8h8 M8 12h8 M8 16h4'),
+  heart('meaning', msg('Meaning first'), msg('Siege asks what each line means'), 'understand explain question verse siege', 'M12 4a8 8 0 1 0 0 16 8 8 0 0 0 0-16z M9.5 9.500a2.5 2.5 0 1 1 3.5 2.300c-.7.3-1 .8-1 1.7 M12 16.500h.1'),
+  heart('slips', msg('Where you slip'), msg('Only the words you miss'), 'mistakes missed words practice weak', 'M4 7h10 M4 12h6 M4 17h9 M16 10l5 5 M21 10l-5 5'),
+  heart('myvoice', msg('Your voice, on loop'), msg('Record a verse and play it in the car'), 'record myself loop repeat car', 'M12 3a3 3 0 0 1 3 3v5a3 3 0 0 1-6 0V6a3 3 0 0 1 3-3z M6 11a6 6 0 0 0 12 0 M12 17v4'),
+  heart('reciting', msg('Say it to a person'), msg('On a call, their phone shows them the words'), 'recite call phone friend listen follow', 'M5 5h14v10H11l-5 4v-4H5z M9 10h6'),
+  heart('fade', msg('The missing word'), msg('One more word gone each day'), 'blank words disappear widget home screen', 'M4 8h6 M14 8h6 M4 13h9 M17 13h3 M4 18h4 M12 18h8'),
+  heart('helmet', msg('Ride mode'), msg('Four buttons big enough for gloves'), 'motorcycle biker helmet headset bluetooth gloves car truck radio', 'M4 14a8 8 0 0 1 16 0v3H4z M12 14h8 M4 17h9'),
 ];
 /** The wings, as Explore names them. */
 export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }> = {
@@ -146,6 +157,14 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
       [msg('Every day'), ['partner', 'year', 'miles']],
       [msg('When it is hard'), ['ride', 'slip', 'strong']],
       [msg('With other people'), ['meet', 'log', 'loved']],
+    ],
+  },
+  heart: {
+    title: msg('Memorize it'),
+    groups: [
+      [msg('On the road'), ['drills', 'tracks', 'helmet', 'myvoice']],
+      [msg('Make it yours'), ['twelve', 'chapter', 'meaning']],
+      [msg('Until it stays'), ['slips', 'fade', 'reciting']],
     ],
   },
 };

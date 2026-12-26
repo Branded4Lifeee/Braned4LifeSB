@@ -58,6 +58,29 @@ void main() {
     expect(standAlone('Peace be yours.’'), 'Peace be yours.');
   });
 
+  test('the missing word loses the words the page loses', () {
+    // The same order as in web/tests/heart.test.ts.
+    expect(leaving('PSA 56:3', 10), [6, 0, 8, 3, 9, 4, 1, 7, 5, 2]);
+    expect(fadeCard(repository, ''), isNull);
+    expect(fadeCard(repository, '{"heart":{"fade":null}}'), isNull);
+    final card = fadeCard(
+      repository,
+      '{"heart":{"fade":{"ref":"PSA 56:3","from":"2026-12-26"}}}',
+    )!;
+    expect(card['ref'], endsWith('56:3'));
+    final words = card['words']! as List<String>;
+    final between = card['between']! as List<String>;
+    expect(between.length, words.length + 1);
+    expect(card['order'], hasLength(words.length));
+    expect(
+      [
+        for (final (i, word) in words.indexed) '${between[i]}$word',
+        between.last,
+      ].join(),
+      'When I am afraid, I put my trust in You.',
+    );
+  });
+
   test('the content follows the theme, the place and the plan', () async {
     final settings = await newSettings();
     final widgets = HomeWidgets(repository, settings);
@@ -158,6 +181,7 @@ void main() {
       'continue': 'art',
       'plan': 'art',
       'memory': 'art',
+      'fade': 'art',
     });
     settings.setWidgetLook(WidgetKind.resume, WidgetLook.words);
     settings.rememberPassage(const Passage(1, 1));
@@ -532,9 +556,9 @@ void main() {
 
     test('layouts use only what a widget may hold', () {
       final layouts = files.keys.where((path) => path.startsWith('layout/'));
-      // Four widgets in four looks and five themes, the four previews, and the
+      // Five widgets in four looks and five themes, the five previews, and the
       // emergency verses widget, which has one look.
-      expect(layouts, hasLength(85));
+      expect(layouts, hasLength(106));
       for (final path in layouts) {
         final tags = RegExp(r'<([A-Za-z][\w.]*)').allMatches(xml(path));
         expect(
@@ -587,11 +611,12 @@ void main() {
         'ContinueWidget',
         'PlanWidget',
         'MemoryWidget',
+        'FadeWidget',
       ]) {
         expect(kotlin, contains('class $name : B4LWidget()'));
         expect(script, contains('"$name"'));
       }
-      for (final kind in ['verse', 'continue', 'plan', 'memory']) {
+      for (final kind in ['verse', 'continue', 'plan', 'memory', 'fade']) {
         expect(files, contains('xml/gw_${kind}_info.xml'));
       }
     });

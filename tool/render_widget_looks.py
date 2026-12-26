@@ -18,7 +18,7 @@ from xml.dom import minidom
 ROOT = Path(__file__).resolve().parent.parent
 RES = ROOT / "android/app/src/main/res"
 OUT = ROOT / "assets/widget_looks"
-KINDS = ("verse", "continue", "plan")
+KINDS = ("verse", "continue", "plan", "fade")
 LOOKS = ("art", "page", "words", "engraving")
 
 SAMPLE = {
@@ -330,6 +330,11 @@ def beside_engraving(out, width, height, bottom=12):
 def fills(look, kind, theme, width, height, sample=SAMPLE):
     """What Widgets.kt would put in each element at this size."""
     out = {}
+    if kind == "fade":
+        out = fills(look, "verse", theme, width, height, sample | {
+            "text": "Your word is a ____ to my ____ and a light to my ____.", "original": ""})
+        out["gw_share"] = out["gw_another"] = {"gone": True}
+        return out
     if kind == "verse":
         text, original = sample["text"], sample["original"]
         long = len(text) > 140

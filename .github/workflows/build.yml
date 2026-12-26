@@ -61,7 +61,7 @@ jobs:
               TvActivity LEANBACK_LAUNCHER; do
             grep -q "$want" "$manifest" || { echo "::error::$manifest lacks $want"; exit 1; }
           done
-          grep -c 'android.appwidget.provider' "$manifest" | grep -qx 5
+          grep -c 'android.appwidget.provider' "$manifest" | grep -qx 6
       - run: flutter pub get
       - uses: actions/upload-artifact@v7
         with:

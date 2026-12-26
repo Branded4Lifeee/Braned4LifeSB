@@ -6,6 +6,9 @@
 //                         Bible, or debated among Christians
 //   POST /teach           { ref, words, lang }: a passage explained aloud, set
 //                         beside the passage itself
+//   POST /meaning         { ref, lang }: a question for each line of a verse, and
+//                         what the line means. The same for everyone, so it is
+//                         kept once made, and only the first asking counts
 //
 // /check is closed to everyone but the owner until the owner opens it
 // (settings/check.json in R2, from the admin page's Samples).
@@ -36,7 +39,7 @@ interface Waits {
 }
 type Say = (messages: Message[], maxTokens: number) => Promise<string>;
 
-export const DAILY = new Set(['/check', '/teach']);
+export const DAILY = new Set(['/check', '/teach', '/meaning']);
 const LANGUAGES: Record<string, string> = { en: 'English', es: 'Spanish', de: 'German', fr: 'French', it: 'Italian', vi: 'Vietnamese' };
 const MOST_PICTURE = 1_500_000;
 const MOST_POST = 5000;
@@ -66,6 +69,14 @@ export async function checkAdmin(request: Request, env: { DB: D1Database; FILES?
   return Response.json({ open: await checkOpen(env.FILES), samples }, { headers: { 'cache-control': 'no-store' } });
 }
 
+const sayer = (env: DailyEnv, list: Book[], now: number, ctx?: Waits): Say => async (messages, maxTokens) => {
+  const r = await runLoop({ ai: env.AI, model: env.SIEGE_MODEL ?? '@cf/google/gemma-4-26b-a4b-it', messages, tools: { db: env.BIBLE }, books: list, rounds: 0, maxTokens, events: quiet });
+  const used = addSiteUse(env.DB, r.neurons, now);
+  if (ctx) ctx.waitUntil(used);
+  else await used;
+  return r.text;
+};
+
 export async function daily(request: Request, path: string, env: DailyEnv, user: string | null, now: number, ctx?: Waits): Promise<Response> {
   const db = env.DB;
   const checking = path === '/check';
@@ -77,16 +88,11 @@ export async function daily(request: Request, path: string, env: DailyEnv, user:
   const who = await whoIs(request, user);
   const full = (await tierOf(db, env, user)) === 'full';
   const left = await allowance(db, who, !!user, now, full);
+  if (path === '/meaning') return meaning(request, env, { who, user, full, left: left.asks }, now, ctx);
   if (left.asks <= 0 && !full) return Response.json({ error: 'limit', signedIn: !!user, left }, { status: 429 });
   if (!siteOpen(await siteUsed(db, now), !!user, full)) return Response.json({ error: 'resting', left }, { status: 429 });
   const list = await books(env.BIBLE);
-  const say: Say = async (messages, maxTokens) => {
-    const r = await runLoop({ ai: env.AI, model: env.SIEGE_MODEL ?? '@cf/google/gemma-4-26b-a4b-it', messages, tools: { db: env.BIBLE }, books: list, rounds: 0, maxTokens, events: quiet });
-    const used = addSiteUse(db, r.neurons, now);
-    if (ctx) ctx.waitUntil(used);
-    else await used;
-    return r.text;
-  };
+  const say = sayer(env, list, now, ctx);
   const answer = async (made: object | null) => (made ? Response.json({ ...made, left: await allowance(db, who, !!user, now, full) }, { headers: { 'cache-control': 'no-store' } }) : Response.json({ error: 'empty' }, { status: 503 }));
   try {
     if (picture) {
@@ -289,4 +295,68 @@ export async function teachBack(ref: string, words: string, lang: string, list: 
     return /^NONE\b/i.test(s) ? '' : s;
   };
   return { points: points.map((p, i) => ({ ...p, caught: marks.get(i + 1) ?? false })), added: line('ADDED'), word: line('WORD') };
+}
+
+// Meaning first ----------------------------------------------------------------
+
+export interface LineMeans {
+  line: string;
+  ask: string;
+  means: string;
+}
+const plainWords = (s: string) => s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
+
+/** The lines as they were written, only where they are the verse's own words, in order and none left out. */
+export function readMeaning(got: string, verse: string, list: Book[]): LineMeans[] | null {
+  const lines = linesOf(got)
+    .filter(([k, p]) => k === 'LINE' && p.length >= 3)
+    .map(([, p]) => ({ line: p[0].replace(/^["“]|["”]$/g, '').trim(), ask: bareWords(p[1], list), means: bareWords(p.slice(2).join(' '), list) }))
+    .filter((l) => l.line && l.ask && l.means);
+  return lines.length && plainWords(lines.map((l) => l.line).join(' ')) === plainWords(verse) ? lines : null;
+}
+
+async function meaning(request: Request, env: DailyEnv, by: { who: string; user: string | null; full: boolean; left: number }, now: number, ctx?: Waits): Promise<Response> {
+  const body = (await request.json().catch(() => null)) as Record<string, unknown> | null;
+  const list = await books(env.BIBLE);
+  const lang = typeof body?.lang === 'string' && Object.hasOwn(LANGUAGES, body.lang) ? body.lang : 'en';
+  const ref = typeof body?.ref === 'string' ? parseRef(body.ref, list) : null;
+  if (!ref || ref.v1 === null || (ref.v2 ?? ref.v1) !== ref.v1) return Response.json({ error: 'bad request' }, { status: 400 });
+  const name = token(ref);
+  const kept = `meaning/1/${lang}/${name}.json`;
+  const files = env.FILES as Settings | undefined;
+  const headers = { 'cache-control': 'no-store' };
+  const had = await files?.get(kept).catch(() => null);
+  if (had) return Response.json({ lines: JSON.parse(await had.text()) }, { headers });
+  if (by.left <= 0 && !by.full) return Response.json({ error: 'limit', signedIn: !!by.user }, { status: 429 });
+  if (!siteOpen(await siteUsed(env.DB, now), !!by.user, by.full)) return Response.json({ error: 'resting' }, { status: 429 });
+  const context = ((await runTool({ db: env.BIBLE }, 'get_passage', { ref: around(name, list) ?? name })).result as { verses?: { ref: string; text: string }[] }).verses ?? [];
+  const verse = context.find((v) => v.ref === name)?.text;
+  if (!verse) return Response.json({ error: 'bad request' }, { status: 400 });
+  const notes = ((await runTool({ db: env.BIBLE }, 'study_notes', { ref: name, sources: ['tyndale', 'henry'] })).result as { notes?: { source: string; text: string }[] }).notes ?? [];
+  const ask = [
+    'Someone is about to learn this verse by heart, and should know what it means before they learn its words. Divide the verse into two to six lines where it pauses, in order, leaving no word out and changing none.',
+    'For each line write nothing but this, keeping the capital word in English:',
+    `LINE: the words of the line exactly as they stand | one short question in ${LANGUAGES[lang]} that makes them think about what the line means, never a question of yes or no | what it means here, in one or two plain sentences in ${LANGUAGES[lang]}`,
+    'Take the meaning from the verse and the lines around it. Use everyday words, as to a friend who has never been in a church. Where Christians read a line differently, say so in a few words.',
+    `<verse>\n${verse}\n</verse>`,
+    `<around>\n${context.map((v) => v.text).join('\n').slice(0, 3000)}\n</around>`,
+    `<notes>\n${notes.map((n) => `${n.source}: ${n.text}`).join('\n').slice(0, 2500)}\n</notes>`,
+  ].join('\n');
+  try {
+    await count(env.DB, by.who, 'asks', now);
+    const say = sayer(env, list, now, ctx);
+    for (let i = 0; i < 2; i++) {
+      const lines = readMeaning(await say([{ role: 'user', content: ask }], 900), verse, list);
+      if (!lines) continue;
+      const keep = files?.put(kept, JSON.stringify(lines)).catch((e) => console.error('siege meaning keep', String(e).slice(0, 200)));
+      if (ctx && keep) ctx.waitUntil(keep);
+      else await keep;
+      return Response.json({ lines }, { headers });
+    }
+    return Response.json({ error: 'empty' }, { status: 503 });
+  } catch (e) {
+    if (e instanceof Resting) return Response.json({ error: 'resting' }, { status: 429 });
+    console.error('siege meaning', String((e as Error)?.message ?? e).slice(0, 300));
+    return Response.json({ error: 'server' }, { status: 502 });
+  }
 }

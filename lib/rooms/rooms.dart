@@ -136,4 +136,22 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('loved', msg('For the family'), msg('When someone you love is still using'), Icons.volunteer_activism_outlined),
     ]),
   ],
+  'heart': [
+    (msg('On the road'), [
+      _room('drills', msg('Road drills'), msg('The voice says half, you say the rest'), Icons.record_voice_over_outlined),
+      _room('tracks', msg('Verse tracks'), msg('Verses in time over a beat, made to loop'), Icons.music_note_outlined),
+      _room('helmet', msg('Ride mode'), msg('Four buttons big enough for gloves'), Icons.two_wheeler_outlined),
+      _room('myvoice', msg('Your voice, on loop'), msg('Record a verse and play it in the car'), Icons.loop_outlined),
+    ]),
+    (msg('Make it yours'), [
+      _room('twelve', msg('Twelve verses for the fight'), msg('Anger, fear, lust, pride: one verse a week'), Icons.shield_outlined),
+      _room('chapter', msg('A whole chapter'), msg('A few lines at a time until it is all yours'), Icons.menu_book_outlined),
+      _room('meaning', msg('Meaning first'), msg('Siege asks what each line means'), Icons.help_outline),
+    ]),
+    (msg('Until it stays'), [
+      _room('slips', msg('Where you slip'), msg('Only the words you miss'), Icons.spellcheck_outlined),
+      _room('fade', msg('The missing word'), msg('One more word gone each day'), Icons.visibility_off_outlined),
+      _room('reciting', msg('Say it to a person'), msg('On a call, their phone shows them the words'), Icons.call_outlined),
+    ]),
+  ],
 };

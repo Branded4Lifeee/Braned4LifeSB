@@ -2,11 +2,12 @@
 //
 //   GET  /voice/<file>   the files Siege's voice is made from on the person's
 //                        own device: kept in R2 after the first time
-//   POST /hear?lang=en   a spoken question; answers { text }
+//   POST /hear?lang=en   a spoken question; answers { text }. With for=verse it
+//                        is a verse said from memory, counted by itself
 //
 // A recording is turned into words and dropped: it is never kept.
 import { tierOf, type AccessEnv } from './access';
-import { addSiteUse, allowance, HEARS, hearsToday, count, siteOpen, siteUsed, whoIs } from './guard';
+import { addSiteUse, allowance, HEARS, hearsToday, RECITES, recitesToday, count, siteOpen, siteUsed, whoIs } from './guard';
 import type { AiBinding } from './model';
 import type { D1Database } from '../account';
 
@@ -76,6 +77,8 @@ export async function voiceFile(name: string, files: VoiceFiles | undefined, ctx
 
 /** About 45 seconds of speech, the most the page records (voice/ear.ts). */
 export const MOST_SOUND = 1_500_000;
+/** About 31 seconds: a long verse, said slowly. */
+export const MOST_VERSE = 1_000_000;
 const HEAR_MODEL = '@cf/openai/whisper-large-v3-turbo';
 const NEURONS_A_MINUTE = 47;
 
@@ -88,26 +91,29 @@ function base64(bytes: Uint8Array): string {
 /** What is heard in silence and noise: not a question. */
 const NOTHING = /^(thank you|thanks for watching|you|bye|\W*)[.!]*$/i;
 
-export async function hear(request: Request, env: AccessEnv & { AI: AiBinding; DB: D1Database }, user: string | null, lang: string, now: number, ctx?: Waits): Promise<Response> {
+export async function hear(request: Request, env: AccessEnv & { AI: AiBinding; DB: D1Database }, user: string | null, lang: string, now: number, ctx?: Waits, verse = false): Promise<Response> {
+  const most = verse ? MOST_VERSE : MOST_SOUND;
   if (!/^audio\/wav/.test(request.headers.get('content-type') ?? '')) return Response.json({ error: 'bad request' }, { status: 415 });
-  if (Number(request.headers.get('content-length') ?? 0) > MOST_SOUND) return Response.json({ error: 'too long' }, { status: 413 });
+  if (Number(request.headers.get('content-length') ?? 0) > most) return Response.json({ error: 'too long' }, { status: 413 });
   const who = await whoIs(request, user);
   const full = (await tierOf(env.DB, env, user)) === 'full';
   const left = await allowance(env.DB, who, !!user, now, full);
-  const heard = await hearsToday(env.DB, who, now);
-  if (!full && (left.asks <= 0 || heard >= (user ? HEARS.signedIn : HEARS.signedOut))) return Response.json({ error: 'limit', signedIn: !!user, left }, { status: 429 });
+  const heard = await (verse ? recitesToday : hearsToday)(env.DB, who, now);
+  const limit = verse ? RECITES : HEARS;
+  if (!full && ((!verse && left.asks <= 0) || heard >= (user ? limit.signedIn : limit.signedOut))) return Response.json({ error: 'limit', signedIn: !!user, left }, { status: 429 });
   if (!siteOpen(await siteUsed(env.DB, now), !!user, full)) return Response.json({ error: 'resting', left }, { status: 429 });
   const sound = new Uint8Array(await request.arrayBuffer());
   if (!sound.length) return Response.json({ error: 'bad request' }, { status: 400 });
-  if (sound.length > MOST_SOUND) return Response.json({ error: 'too long' }, { status: 413 });
-  await count(env.DB, who, 'hears', now);
+  if (sound.length > most) return Response.json({ error: 'too long' }, { status: 413 });
+  await count(env.DB, who, verse ? 'recites' : 'hears', now);
   try {
     const out = (await env.AI.run(HEAR_MODEL, {
       audio: base64(sound),
       task: 'transcribe',
       language: lang,
       vad_filter: true,
-      initial_prompt: 'A question about the Bible, for Siege.',
+      // Never the verse itself: the machine would write down what it expects to hear.
+      initial_prompt: verse ? 'A Bible verse, said from memory.' : 'A question about the Bible, for Siege.',
     })) as { text?: unknown; transcription_info?: { duration?: number } };
     const minutes = Math.max(0.1, Math.min(2, Number(out?.transcription_info?.duration ?? 60) / 60));
     const used = addSiteUse(env.DB, minutes * NEURONS_A_MINUTE, now);

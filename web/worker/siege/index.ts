@@ -11,7 +11,7 @@
 //   POST /translate, /see, /outline   an answer in another language, a picture
 //                     looked at, the notes of a sermon heard (extras.ts)
 //   POST /check, /teach   a post weighed claim by claim, and a passage taught
-//                     back (daily.ts)
+//                     back; /meaning asks what each line of a verse means (daily.ts)
 //   GET  /job/<id>    the rest of that stream, after a lost connection (job.ts)
 //   /admin/...        the owner's list of unlocked accounts (access.ts)
 //
@@ -103,8 +103,9 @@ export async function siege(request: Request, path: string, env: SiegeEnv, ctx?:
   if (path.startsWith('/voice/') && request.method === 'GET') return voiceFile(path.slice(7), env.FILES as never, ctx);
   if (path === '/hear' && request.method === 'POST') {
     if (!ready(env)) return Response.json({ error: 'off' }, { status: 503 });
-    const lang = new URL(request.url).searchParams.get('lang') ?? 'en';
-    return hear(request, { AI: env.AI!, DB: env.DB!, SIEGE_ADMINS: env.SIEGE_ADMINS }, await user(env, request, now), LANGS.has(lang) ? lang : 'en', now, ctx);
+    const asked = new URL(request.url).searchParams;
+    const lang = asked.get('lang') ?? 'en';
+    return hear(request, { AI: env.AI!, DB: env.DB!, SIEGE_ADMINS: env.SIEGE_ADMINS }, await user(env, request, now), LANGS.has(lang) ? lang : 'en', now, ctx, asked.get('for') === 'verse');
   }
   if (STUDIO.has(path) && request.method === 'POST') return makeInStudio(request, path, env, ctx, now);
   if (EXTRAS.has(path) && request.method === 'POST') {

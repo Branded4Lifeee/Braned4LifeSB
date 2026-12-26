@@ -27,7 +27,7 @@ function pick(camera: boolean) {
   });
 }
 
-export function daily(books: Book[]): Pick<Host, 'given' | 'verse' | 'reading' | 'read' | 'due' | 'practised' | 'learn' | 'praying' | 'streak' | 'remember' | 'photo' | 'awake'> {
+export function daily(books: Book[]): Pick<Host, 'given' | 'verse' | 'reading' | 'read' | 'due' | 'learning' | 'ride' | 'practised' | 'learn' | 'praying' | 'streak' | 'remember' | 'photo' | 'awake'> {
   const handed = given;
   given = null;
   return {
@@ -58,6 +58,23 @@ export function daily(books: Book[]): Pick<Host, 'given' | 'verse' | 'reading' |
       await chapterRead(book, chapter, books);
     },
     due: async () => (await memories()).filter((m) => m.due <= today()).map(({ book, chapter, verse }) => ({ book, chapter, verse })),
+    learning: async () => (await memories()).map(({ book, chapter, verse }) => ({ book, chapter, verse })),
+    async ride(what) {
+      const [station, reading] = await Promise.all([import('./station/station.svelte'), import('./listen.svelte')]);
+      if (what === 'radio') {
+        station.play();
+        return navigator.onLine;
+      }
+      station.stop();
+      if (what === 'read') await reading.play(settings.place);
+      else if (what === 'next') {
+        const at = reading.listen.place ?? settings.place;
+        const n = books.findIndex((b) => b.id === at.book);
+        const next = at.chapter < books[n].chapters ? { book: at.book, chapter: at.chapter + 1 } : books[n + 1] && { book: books[n + 1].id, chapter: 1 };
+        if (next) await reading.play(next);
+      } else reading.close();
+      return true;
+    },
     async practised(p, knew) {
       const m = (await memories()).find((x) => x.book === p.book && x.chapter === p.chapter && x.verse === p.verse);
       if (m) await practised(m, knew);

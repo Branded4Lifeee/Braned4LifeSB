@@ -53,6 +53,8 @@ class PlanWidget : B4LWidget()
 
 class MemoryWidget : B4LWidget()
 
+class FadeWidget : B4LWidget()
+
 /** The next unread day of the plan, counting days ticked on the widget. */
 class PlanNow(
     val key: String,
@@ -95,6 +97,7 @@ object Widgets {
         RESUME("continue", ContinueWidget::class.java),
         PLAN("plan", PlanWidget::class.java),
         MEMORY("memory", MemoryWidget::class.java),
+        FADE("fade", FadeWidget::class.java),
     }
 
     /** A widget's size in portrait, in dp. */
@@ -127,7 +130,7 @@ object Widgets {
                 manager.updateAppWidget(id, draw(context, kind, content, size))
             }
             // A new day brings a new verse, and verses to practise.
-            if ((kind == Kind.VERSE || kind == Kind.MEMORY) && ids.isNotEmpty()) {
+            if ((kind == Kind.VERSE || kind == Kind.MEMORY || kind == Kind.FADE) && ids.isNotEmpty()) {
                 refreshAtMidnight(context)
             }
         }
@@ -223,6 +226,41 @@ object Widgets {
         }
     }
 
+    // The verse that loses a word a day
+
+    private fun drawFade(
+        context: Context,
+        views: RemoteViews,
+        look: String,
+        content: JSONObject?,
+        size: Size,
+    ) {
+        val card = content?.optJSONObject("fade")
+        val shown = JSONObject()
+        if (card == null) {
+            shown.put("text", "Choose a verse in Memorize it, and it will lose one word here each day.")
+                .put("ref", "The missing word")
+            drawVerse(context, views, look, shown, size)
+        } else {
+            val words = card.getJSONArray("words")
+            val between = card.getJSONArray("between")
+            val order = card.getJSONArray("order")
+            val gone = (today() - card.optLong("from") + 1).coerceIn(0, words.length().toLong()).toInt()
+            val hidden = (0 until gone).map { order.getInt(it) }.toSet()
+            val text = StringBuilder(between.getString(0))
+            for (i in 0 until words.length()) {
+                val word = words.getString(i)
+                text.append(if (i in hidden) "_".repeat(word.length.coerceIn(2, 9)) else word)
+                text.append(between.getString(i + 1))
+            }
+            // The page look begins with a large letter, which could give a word away.
+            shown.put("text", text.toString()).put("rest", text.toString()).put("ref", card.optString("ref"))
+            drawVerse(context, views, look, shown, size, "$gone of ${words.length()} gone")
+        }
+        views.setViewVisibility(R.id.gw_share, View.GONE)
+        views.setViewVisibility(R.id.gw_another, View.GONE)
+    }
+
     // The plan
 
     private fun ticks(context: Context): JSONArray {
@@ -291,6 +329,10 @@ object Widgets {
                 // A tap goes to practising, not to the verse.
                 open = "memory"
                 drawMemory(context, views, look, content, size)
+            }
+            Kind.FADE -> {
+                open = "fade"
+                drawFade(context, views, look, content, size)
             }
             Kind.VERSE -> {
                 val verse = verse(content, shift(context))

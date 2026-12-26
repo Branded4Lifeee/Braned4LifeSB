@@ -145,6 +145,12 @@ final exploreRooms = [
     64,
   ),
   ExploreRoom(
+    'heart',
+    msg('Memorize it'),
+    msg('Verse tracks, road drills, a whole chapter, ride mode'),
+    15,
+  ),
+  ExploreRoom(
     'home',
     msg('Family and sharing'),
     msg('Family altar, Grandma reads, street mode, the doors'),
