@@ -24,10 +24,10 @@ async function kept(key: string, make: () => Promise<Response>, ctx: ExecutionCo
 }
 
 export async function station(ctx: ExecutionContext, files = FILES, get: Fetch = fetch): Promise<Station | null> {
-  const r = await kept('station.json', async () => {
+  const r = await kept('list.json', async () => {
     const got = await get(`${files}/station.json`);
-    // An hour: a new weekly show is on the air soon after it is published.
-    return new Response(got.body, { status: got.status, headers: { 'cache-control': 'public, max-age=3600' } });
+    // Ten minutes: files that neither this list nor the one before it names are deleted.
+    return new Response(got.body, { status: got.status, headers: { 'cache-control': 'public, max-age=600' } });
   }, ctx);
   if (!r) return null;
   const list = (await r.json()) as Station;
