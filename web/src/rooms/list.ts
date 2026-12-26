@@ -2,7 +2,7 @@
 // same list (lib/rooms/rooms.dart; test/rooms_test.dart checks they match).
 import { msg } from '../lib/i18n/msg';
 
-export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober' | 'heart' | 'heart' | 'dads' | 'easy' | 'giveout';
+export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober' | 'heart' | 'heart' | 'dads' | 'easy' | 'giveout' | 'wear';
 export interface RoomPage {
   wing: Wing;
   key: string;
@@ -25,6 +25,7 @@ const heart = at('heart');
 const dads = at('dads');
 const easy = at('easy');
 const giveout = at('giveout');
+const wear = at('wear');
 
 export const ROOM_PAGES: RoomPage[] = [
   daily('begin', msg('Start my day'), msg('Five, ten or twenty minutes that play by themselves'), 'morning routine session hands free devotion quiet time', 'M8 5l11 7-11 7z M4 5v14'),
@@ -125,6 +126,11 @@ export const ROOM_PAGES: RoomPage[] = [
   giveout('captain', msg('The road captain’s sheet'), msg('Stops, fuel, riders and medical notes, with no signal'), 'ride motorcycle route fuel emergency contact medical', 'M7 4h10v17H7z M10 4V2h4v2 M10 9h4 M10 13h4 M10 17h2'),
   giveout('startgroup', msg('Start a group'), msg('Four meetings written out, and a leader’s page'), 'small group bible study leader meeting kit', 'M12 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6z M5 20c0-4 3-6 7-6s7 2 7 6'),
   giveout('homeagain', msg('First 30 days home'), msg('Out of prison or jail, one step a day'), 'released parole reentry prison jail out probation papers work', 'M4 20V9l8-5 8 5v11 M10 20v-6h4v6 M15 17h.010'),
+  wear('shirt', msg('Your verse on a shirt'), msg('Pick any verse and see it on cloth'), 'tee t-shirt hoodie merch design print clothes store shop', 'M8 4l4 2 4-2 5 4-3 4-2-1v9H8v-9l-2 1-3-4z'),
+  wear('stickers', msg('Stickers and patches'), msg('For a helmet, a toolbox or a jacket'), 'decal bumper helmet patch sew sticker paper', 'M12 3a9 9 0 1 0 9 9h-6a3 3 0 0 1-3-3z M14 3l7 7'),
+  wear('coin', msg('A coin you can hold'), msg('For a mark on the road, in paper or metal'), 'sobriety chip medallion milestone token anniversary', 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z'),
+  wear('crew', msg('Sizes for a group'), msg('One link, everyone picks, one order'), 'group order shirt size list sign up crew team', 'M4 6h16 M4 12h16 M4 18h10 M18 16v4 M16 18h4'),
+  wear('story', msg('The story in the collar'), msg('A small code that tells what a shirt means'), 'tag label qr code story behind the shirt', 'M4 12l8-8h7v7l-8 8z M16 8h.010'),
 ];
 /** The wings, as Explore names them. */
 export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }> = {
@@ -215,6 +221,13 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
       [msg('To print and give'), ['prints', 'flyer', 'streetcards', 'shelter']],
       [msg('For the road'), ['bikes', 'captain']],
       [msg('To begin'), ['startgroup', 'homeagain']],
+    ],
+  },
+  wear: {
+    title: msg('Wear it'),
+    groups: [
+      [msg('Make it yours'), ['shirt', 'stickers', 'coin']],
+      [msg('With others'), ['crew', 'story']],
     ],
   },
 };

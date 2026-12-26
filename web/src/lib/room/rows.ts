@@ -12,7 +12,7 @@ export const CHANNELS: { key: string; title: string; rows: string[] }[] = [
   { key: 'pray', title: msg('Pray'), rows: ['pray', 'moment', 'sober'] },
   { key: 'study', title: msg('Study'), rows: ['siege', 'ideas', 'words', 'plans', 'bible'] },
   { key: 'places', title: msg('Places'), rows: ['map', 'time', 'then', 'lost'] },
-  { key: 'people', title: msg('People'), rows: ['family', 'together', 'church', 'you', 'dads', 'giveout'] },
+  { key: 'people', title: msg('People'), rows: ['family', 'together', 'church', 'you', 'dads', 'giveout', 'wear'] },
 ];
 CHANNELS[0].rows = CHANNELS.flatMap((c) => c.rows);
 
@@ -32,6 +32,7 @@ export const ROWS: Record<string, Row> = {
   dads: { title: msg('Kids and dads'), pages: ['dads/shelf', 'dads/blessing', 'dads/away', 'dads/homes', 'dads/truck', 'dads/builds', 'dads/jar', 'dads/both', 'dads/firstbible', 'dads/growing'] },
   easy: { title: msg('Easy for everyone'), pages: ['easy/onebutton', 'easy/pictures', 'easy/setup', 'easy/booklets', 'easy/plain'] },
   giveout: { title: msg('Things to hand out'), pages: ['giveout/prints', 'giveout/flyer', 'giveout/streetcards', 'giveout/shelter', 'giveout/bikes', 'giveout/captain', 'giveout/startgroup', 'giveout/homeagain'] },
+  wear: { title: msg('Wear it'), pages: ['wear/shirt', 'wear/stickers', 'wear/coin', 'wear/crew', 'wear/story'] },
   siege: { title: msg('Ask Siege'), pages: ['siege', 'page/witness', 'page/detective', 'listen/minute', 'daily/teach'] },
   ideas: { title: msg('What it means'), pages: ['guides', 'topics', 'articles', 'connect', 'connections', 'page/thread', 'page/claims', 'page/josephus', 'daily/around', 'daily/check', 'make/wall', 'world/prophecy', 'discover/lost', 'discover/cost'] },
   words: { title: msg('The first words'), pages: ['dictionary', 'learn', 'aramaic', 'variants', 'quotes', 'discover/word', 'discover/names', 'discover/acrostics', 'page/untranslatable', 'page/puns', 'page/families', 'page/travel'] },
@@ -244,6 +245,11 @@ export const PICTURE: Record<string, string> = {
   'giveout/captain': 't01015',
   'giveout/startgroup': 't01050',
   'giveout/homeagain': 't01054',
+  'wear/shirt': 't01055',
+  'wear/stickers': 't01236',
+  'wear/coin': 't01391',
+  'wear/crew': 't01783',
+  'wear/story': 't02009',
 };
 
 /** Books as posters, by their English names. The books not here are under "All books". */

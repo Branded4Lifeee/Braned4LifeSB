@@ -521,10 +521,10 @@ Map<String, Object?> easeOf(Settings settings, Map<String, Object?> change) {
 /// one person to another; null for any other link.
 (String room, String? carried)? roomLinkIn(String text) {
   final match = RegExp(
-    r'branded4life\.net/StudyBible/(?:easy/(setup)|dads/(homes)|heart/(reciting))(?:#([\w.=-]{1,4000}))?',
+    r'branded4life\.net/StudyBible/(?:easy/(setup)|dads/(homes)|heart/(reciting)|wear/(crew|story))(?:#([\w.=-]{1,4000}))?',
   ).firstMatch(text);
-  final room = match?[1] ?? match?[2] ?? match?[3];
-  return room == null ? null : (room, match![4]);
+  final room = match?[1] ?? match?[2] ?? match?[3] ?? match?[4];
+  return room == null ? null : (room, match![5]);
 }
 
 /// Who recorded a story last, which, and the room it is heard in, from what the

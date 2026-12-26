@@ -201,4 +201,15 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('homeagain', msg('First 30 days home'), msg('Out of prison or jail, one step a day'), Icons.door_front_door_outlined),
     ]),
   ],
+  'wear': [
+    (msg('Make it yours'), [
+      _room('shirt', msg('Your verse on a shirt'), msg('Pick any verse and see it on cloth'), Icons.checkroom_outlined),
+      _room('stickers', msg('Stickers and patches'), msg('For a helmet, a toolbox or a jacket'), Icons.sell_outlined),
+      _room('coin', msg('A coin you can hold'), msg('For a mark on the road, in paper or metal'), Icons.paid_outlined),
+    ]),
+    (msg('With others'), [
+      _room('crew', msg('Sizes for a group'), msg('One link, everyone picks, one order'), Icons.playlist_add_outlined),
+      _room('story', msg('The story in the collar'), msg('A small code that tells what a shirt means'), Icons.loyalty_outlined),
+    ]),
+  ],
 };

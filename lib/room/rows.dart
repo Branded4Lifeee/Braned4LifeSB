@@ -169,6 +169,17 @@ final roomRows = <RoomRow>[
     ],
   ),
   (
+    key: 'wear',
+    title: msg('Wear it'),
+    pages: [
+      _p('wear/shirt', msg('Your verse on a shirt'), 't01055', 'tee t-shirt hoodie merch design print clothes store shop'),
+      _p('wear/stickers', msg('Stickers and patches'), 't01236', 'decal bumper helmet patch sew sticker paper'),
+      _p('wear/coin', msg('A coin you can hold'), 't01391', 'sobriety chip medallion milestone token anniversary'),
+      _p('wear/crew', msg('Sizes for a group'), 't01783', 'group order shirt size list sign up crew team'),
+      _p('wear/story', msg('The story in the collar'), 't02009', 'tag label qr code story behind the shirt'),
+    ],
+  ),
+  (
     key: 'siege',
     title: msg('Ask Siege'),
     pages: [
@@ -366,7 +377,7 @@ final roomChannels = <(String, List<String>)>[
   (msg('Pray'), ['pray', 'moment', 'sober']),
   (msg('Study'), ['siege', 'ideas', 'words', 'plans', 'bible']),
   (msg('Places'), ['map', 'time', 'then', 'lost']),
-  (msg('People'), ['family', 'together', 'church', 'you', 'dads', 'giveout']),
+  (msg('People'), ['family', 'together', 'church', 'you', 'dads', 'giveout', 'wear']),
 ];
 
 /// Books as posters, by their English names. The others are under "All books".

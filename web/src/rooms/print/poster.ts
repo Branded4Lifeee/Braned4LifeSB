@@ -393,3 +393,189 @@ export async function folded(w: number, h: number, p: Tract): Promise<HTMLCanvas
   c.beginPath(); c.moveTo(0, ph); c.lineTo(w, ph); c.moveTo(pw, 0); c.lineTo(pw, h); c.stroke();
   return out;
 }
+
+// What goes on cloth: ink only, with nothing behind it (notes/WEAR.md).
+export interface Wear { layout: 'words' | 'picture' | 'both'; big: string; verse: string; ref: string; art: number; /** Light ink, for a dark shirt. */ light: boolean; spot: string }
+/** The lit parts of an engraving as light ink, or its dark lines as dark ink, [w] by [h]. */
+async function plate(n: number, w: number, h: number, light: boolean, round = false): Promise<HTMLCanvasElement | null> {
+  const p = await pictureOf(n);
+  if (!p) return null;
+  const out = inked(n, p, w, h);
+  const c = out.getContext('2d')!;
+  if (light) {
+    const d = c.getImageData(0, 0, out.width, out.height);
+    for (let i = 0; i < d.data.length; i += 4) { d.data[i] = 246; d.data[i + 1] = 235; d.data[i + 2] = 214; d.data[i + 3] = 255 - d.data[i + 3]; }
+    c.putImageData(d, 0, 0);
+  }
+  c.globalCompositeOperation = 'destination-in';
+  c.beginPath();
+  if (round) c.arc(w / 2, h / 2, Math.min(w, h) / 2, 0, Math.PI * 2);
+  else { const r = w / 2; c.moveTo(0, h); c.lineTo(0, r); c.arc(r, r, r, Math.PI, 0); c.lineTo(w, h); c.closePath(); }
+  c.fill();
+  return out;
+}
+
+/** A verse without the quotation marks left over from a longer saying. */
+const whole = (v: string) => quoted(v).slice(1, -1);
+export async function wearable(w: number, h: number, p: Wear): Promise<HTMLCanvasElement> {
+  await letters();
+  const out = sheetOf(w, h);
+  const c = out.getContext('2d')!;
+  const main = p.light ? '#f6ebd6' : DARK;
+  const u = w / 100;
+  c.textAlign = 'center';
+  c.fillStyle = main;
+  let y = 0;
+  let low = h;
+  const line = (t: string, f: string, size: number, ink: string) => { c.font = f; c.fillStyle = ink; low -= size * 1.3; c.fillText(t, w / 2, low + size, w); };
+  line(p.ref, bold(u * 4), u * 4, p.spot);
+  if (p.layout !== 'picture') {
+    c.font = text(u * 3.6);
+    const words = rows(c, whole(p.verse), w * 0.86);
+    if (words.length <= 4) for (const t of words.reverse()) line(t, text(u * 3.6), u * 3.6, main);
+    low -= u * 2;
+    c.font = slab(100);
+    const set = setLarge((s) => c.measureText(s).width, p.big.toUpperCase(), w, p.layout === 'both' ? h * 0.26 : low);
+    const tall = set.reduce((n, l) => n + l.size * 0.84, 0);
+    let ty = p.layout === 'both' ? low - tall : (low - tall) / 2;
+    if (p.layout === 'both') low -= tall + u * 3;
+    set.forEach((l, i) => { c.font = slab(l.size); c.fillStyle = i === set.length - 1 ? p.spot : main; ty += l.size * 0.74; c.fillText(l.t, w / 2, ty); ty += l.size * 0.1; });
+  } else low -= u * 3;
+  if (p.layout !== 'words') {
+    const pw = Math.min(w * (p.layout === 'both' ? 0.84 : 0.94), low - y);
+    const got = await plate(p.art, pw, low - y, p.light);
+    if (got) c.drawImage(got, (w - pw) / 2, y);
+  }
+  return out;
+}
+
+/** The art as it sits on cloth of a color, for the eye only. */
+export function onCloth(art: HTMLCanvasElement, cloth: string, w = 720, h = 860): HTMLCanvasElement {
+  const out = sheetOf(w, h);
+  const c = out.getContext('2d')!;
+  c.fillStyle = cloth;
+  c.fillRect(0, 0, w, h);
+  // A knit: fine up and down rows, and a soft fold of light.
+  for (let x = 0; x < w; x += 3) { c.fillStyle = `rgba(${x % 2 ? '255,255,255' : '0,0,0'},${0.03 + Math.random() * 0.035})`; c.fillRect(x, 0, 1.4, h); }
+  for (let y = 0; y < h; y += 4) { c.fillStyle = `rgba(0,0,0,${0.02 + Math.random() * 0.03})`; c.fillRect(0, y, w, 1); }
+  const k = Math.min((w * 0.76) / art.width, (h * 0.84) / art.height);
+  c.globalAlpha = 0.96;
+  c.drawImage(art, (w - art.width * k) / 2, (h - art.height * k) / 2, art.width * k, art.height * k);
+  c.globalAlpha = 1;
+  const fold = c.createLinearGradient(0, 0, w, h);
+  fold.addColorStop(0, 'rgba(255,255,255,0.09)'); fold.addColorStop(0.35, 'rgba(255,255,255,0)'); fold.addColorStop(0.6, 'rgba(0,0,0,0.12)'); fold.addColorStop(0.8, 'rgba(255,255,255,0.04)'); fold.addColorStop(1, 'rgba(0,0,0,0.22)');
+  c.fillStyle = fold;
+  c.fillRect(0, 0, w, h);
+  return out;
+}
+
+/** Words set around a ring: from the top going right, or along the foot. */
+function around(c: C, words: string, x: number, y: number, r: number, size: number, foot = false) {
+  c.save();
+  c.textAlign = 'center';
+  const gap = size * 0.06;
+  const all = [...words].reduce((n, ch) => n + c.measureText(ch).width + gap, 0);
+  let at = -all / 2;
+  for (const ch of words) {
+    const wide = c.measureText(ch).width + gap;
+    const a = ((at + wide / 2) / r) * (foot ? -1 : 1);
+    c.save();
+    c.translate(x, y);
+    c.rotate(a);
+    c.fillText(ch, 0, foot ? r + size * 0.72 : -r);
+    c.restore();
+    at += wide;
+  }
+  c.restore();
+}
+/** Words as large as they fit on a ring, [part] of the way around it. */
+function ringSize(c: C, words: string, r: number, most: number, part = 0.42) {
+  let size = most;
+  for (;;) { c.font = slab(size); if (c.measureText(words).width * 1.08 < 2 * Math.PI * r * part || size < most * 0.4) return size; size *= 0.95; }
+}
+
+/** A round sticker or patch. */
+export async function roundel(size: number, p: { top: string; foot: string; art: number; field: string; ink: string }): Promise<HTMLCanvasElement> {
+  await letters();
+  const out = sheetOf(size, size);
+  const c = out.getContext('2d')!;
+  const m = size / 2;
+  const disc = (r: number, ink: string) => { c.beginPath(); c.arc(m, m, r, 0, Math.PI * 2); c.fillStyle = ink; c.fill(); };
+  disc(m, p.field);
+  disc(m * 0.965, p.ink);
+  disc(m * 0.94, p.field);
+  disc(m * 0.665, p.ink);
+  disc(m * 0.645, p.field);
+  const light = p.ink !== DARK;
+  const pic = await plate(p.art, m * 1.27, m * 1.27, light, true);
+  if (pic) c.drawImage(pic, m - pic.width / 2, m - pic.height / 2);
+  c.fillStyle = p.ink;
+  const r = m * 0.72;
+  let s = ringSize(c, p.top.toUpperCase(), r, m * 0.19);
+  around(c, p.top.toUpperCase(), m, m, r + (m * 0.19 - s) * 0.3, s);
+  s = ringSize(c, p.foot, r, m * 0.13, 0.3);
+  around(c, p.foot, m, m, r + m * 0.035, s, true);
+  return out;
+}
+
+/** A long sticker for a bumper, a tank or a toolbox. */
+export async function strip(w: number, h: number, p: { big: string; ref: string; field: string; ink: string; spot: string }): Promise<HTMLCanvasElement> {
+  await letters();
+  const out = sheetOf(w, h);
+  const c = out.getContext('2d')!;
+  const round = h * 0.12;
+  c.fillStyle = p.field;
+  c.beginPath(); c.roundRect(0, 0, w, h, round); c.fill();
+  c.strokeStyle = p.ink; c.lineWidth = h * 0.02;
+  c.beginPath(); c.roundRect(h * 0.05, h * 0.05, w - h * 0.1, h - h * 0.1, round * 0.7); c.stroke();
+  c.textAlign = 'center';
+  c.font = slab(100);
+  const set = setLarge((s) => c.measureText(s).width, p.big.toUpperCase(), w * 0.88, h * 0.6);
+  let y = h * 0.12 + (h * 0.6 - set.reduce((n, l) => n + l.size * 0.84, 0)) / 2;
+  c.fillStyle = p.ink;
+  for (const l of set) { c.font = slab(l.size); y += l.size * 0.74; c.fillText(l.t, w / 2, y); y += l.size * 0.1; }
+  c.font = bold(h * 0.12);
+  c.fillStyle = p.spot;
+  c.fillText(p.ref, w / 2, h * 0.87);
+  return out;
+}
+
+/** The two sides of a coin as line art: black metal, white raised. */
+export async function coin(size: number, side: 'front' | 'back', p: { mark: string; under: string; top: string; foot: string; verse: string; ref: string }): Promise<HTMLCanvasElement> {
+  await letters();
+  const out = sheetOf(size, size);
+  const c = out.getContext('2d')!;
+  const m = size / 2;
+  const [low, high] = ['#1a1511', '#e8dcc2'];
+  const disc = (r: number, ink: string) => { c.beginPath(); c.arc(m, m, r, 0, Math.PI * 2); c.fillStyle = ink; c.fill(); };
+  disc(m, high);
+  disc(m * 0.945, low);
+  // A rope of short cuts inside the rim.
+  c.strokeStyle = high; c.lineWidth = m * 0.016;
+  for (let i = 0; i < 120; i++) { const a = (i / 120) * Math.PI * 2; c.beginPath(); c.moveTo(m + Math.cos(a) * m * 0.915, m + Math.sin(a) * m * 0.915); c.lineTo(m + Math.cos(a + 0.035) * m * 0.875, m + Math.sin(a + 0.035) * m * 0.875); c.stroke(); }
+  c.fillStyle = high;
+  c.textAlign = 'center';
+  if (side === 'front') {
+    const r = m * 0.7;
+    let s = ringSize(c, p.top.toUpperCase(), r, m * 0.13, 0.42);
+    around(c, p.top.toUpperCase(), m, m, r, s);
+    s = ringSize(c, p.foot.toUpperCase(), r, m * 0.11, 0.34);
+    around(c, p.foot.toUpperCase(), m, m, r, s, true);
+    let big = m * 0.95;
+    do c.font = slab(big); while ((c.measureText(p.mark).width > m * 1.12 || big > m * 0.8) && (big *= 0.95) > 10);
+    c.fillText(p.mark, m, m + big * 0.24);
+    c.font = slab(m * 0.15);
+    c.fillText(p.under.toUpperCase(), m, m + big * 0.24 + m * 0.2, m * 1.1);
+  } else {
+    let s = m * 0.17;
+    let r: string[];
+    do { c.font = text(s); r = rows(c, p.verse, m * 1.28); s *= 0.95; } while (r.length * s * 1.25 > m * 0.95 && s > m * 0.06);
+    s /= 0.95;
+    let y = m - (r.length * s * 1.25) / 2 - m * 0.04;
+    for (const t of r) { y += s * 1.25; c.fillText(t, m, y - s * 0.2); }
+    c.font = bold(m * 0.11);
+    c.fillText(p.ref, m, y + m * 0.16);
+  }
+  return out;
+}
+export const printFile = (c: HTMLCanvasElement) => new Promise<Blob>((give, no) => c.toBlob((b) => (b ? give(b) : no(new Error('picture'))), 'image/png'));

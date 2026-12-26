@@ -17,7 +17,7 @@ HERE = Path(__file__).parent
 ROOT = HERE.parent.parent
 OUT = ROOT / 'web/src/rooms/content'
 sys.path.insert(0, str(HERE))
-import dads, deep, events, family, giveout, paths, sober, world  # noqa: E402
+import dads, deep, events, family, giveout, paths, sober, wear, world  # noqa: E402
 
 problems = []
 
@@ -288,6 +288,9 @@ files['giveout'] = {
 }
 files['homeagain'] = T([(t, ref(r), x, d) for t, r, x, d in rows(giveout.HOME, 4)], 't', 'ref', 'x', 'do')
 if len(files['homeagain']) != 30: problems.append(f"{len(files['homeagain'])} days home, not 30")
+
+# Wear it
+files['wear'] = [{'k': k, 't': t, 'ref': ref(r), 'art': int(a), 'big': b, 'x': x} for k, t, r, a, b, x in rows(wear.STORIES, 6)]
 
 if problems:
     print('\n'.join(problems))

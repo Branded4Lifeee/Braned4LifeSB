@@ -1,5 +1,13 @@
 # Changelog
 
+## 2.12.0 (2026-12-26)
+- Wear it: a new room in Explore.
+- Your verse on a shirt: pick any verse, choose the words, picture and color, and save a file any print shop can use.
+- Stickers and patches to print at home or send to a shop.
+- A coin you can hold: art for a metal coin, or paper ones today.
+- Sizes for a group: one link, everyone picks a size, and you order once.
+- The story in the collar: small tags with a code that tells what a shirt means.
+
 ## 2.11.0 (2026-12-26)
 - Things to hand out: a new room in Explore with posters, flyers, cards and kits, all free to print.
 - Free posters and tracts: ten posters and four folded tracts, with your church or group on them if you like.

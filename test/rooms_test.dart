@@ -55,7 +55,7 @@ void main() {
     final site = File('web/src/rooms/list.ts').readAsStringSync();
     final theirs = {
       for (final m in RegExp(
-        r"^  (world|life|home|daily|sight|make|sober|heart|dads|easy|giveout)\('(\w+)', msg\('([^']*)'\), msg\('([^']*)'\)",
+        r"^  (world|life|home|daily|sight|make|sober|heart|dads|easy|giveout|wear)\('(\w+)', msg\('([^']*)'\), msg\('([^']*)'\)",
         multiLine: true,
       ).allMatches(site))
         '${m[1]}/${m[2]}': (m[3], m[4]),
@@ -66,7 +66,7 @@ void main() {
           for (final card in cards)
             '$wing/${card.key}': (card.title, card.under),
     };
-    expect(ours.length, 98);
+    expect(ours.length, 103);
     expect(ours, theirs);
   });
 
@@ -215,7 +215,7 @@ void main() {
 
     window.tell('save', '{"letters":{}}');
     expect(settings.rooms, '{"letters":{}}');
-    window.tell('sabbath', 1980000000000);
+    window.tell('sabbath', 11030000000000);
     expect(resting(settings), isTrue);
     window.tell('sabbath');
     expect(resting(settings), isFalse);

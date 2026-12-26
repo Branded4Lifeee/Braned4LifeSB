@@ -169,6 +169,12 @@ final exploreRooms = [
     63,
   ),
   ExploreRoom(
+    'wear',
+    msg('Wear it'),
+    msg('Your verse on a shirt, stickers, a story in the collar, a coin'),
+    59,
+  ),
+  ExploreRoom(
     'home',
     msg('Family and sharing'),
     msg('Family altar, Grandma reads, street mode, the doors'),
