@@ -17,7 +17,7 @@ HERE = Path(__file__).parent
 ROOT = HERE.parent.parent
 OUT = ROOT / 'web/src/rooms/content'
 sys.path.insert(0, str(HERE))
-import dads, deep, events, family, giveout, paths, sober, wear, world  # noqa: E402
+import dads, deep, events, family, giveout, parish, paths, sober, wear, world  # noqa: E402
 
 problems = []
 
@@ -291,6 +291,16 @@ if len(files['homeagain']) != 30: problems.append(f"{len(files['homeagain'])} da
 
 # Wear it
 files['wear'] = [{'k': k, 't': t, 'ref': ref(r), 'art': int(a), 'big': b, 'x': x} for k, t, r, a, b, x in rows(wear.STORIES, 6)]
+
+# The church kit
+def service(text):
+    out = []
+    for part, who, x in rows(text, 3):
+        refs = re.findall(r'[1-3]?[A-Z]{2,3} \d+:\d+(?:-\d+)?', x)
+        if refs and ' '.join(refs) == x: out.append({'part': part, 'who': who, 'refs': [span(r, part) for r in refs]})
+        else: out.append({'part': part, 'who': who, 'x': x})
+    return out
+files['parish'] = {'wedding': service(parish.WEDDING), 'funeral': service(parish.FUNERAL), 'baptism': service(parish.BAPTISM)}
 
 if problems:
     print('\n'.join(problems))

@@ -39,6 +39,8 @@ export interface Talk {
   points: { title: string; says: string; ref: string | null; at: number }[];
   verses: { ref: string; why: string }[];
   clips: { title: string; from: number; to: number; says: string }[];
+  /** The week's study made from it. */
+  week?: { sum: string[]; ask: string[]; pray: string };
   secs: number;
   church: string | null;
   open: boolean;
@@ -65,7 +67,14 @@ export function talkOf(b: Raw): Omit<Talk, 'church' | 'open' | 'sound'> | null {
     verses: rows(b.verses, 30).flatMap((v) => (ref(v.ref) ? [{ ref: ref(v.ref)!, why: words(v.why, 240) }] : [])),
     clips: rows(b.clips, 3).map((c) => ({ title: words(c.title, 140), from: time(c.from, secs), to: time(c.to, secs), says: words(c.says, 1400) })).filter((c) => c.to > c.from && c.to - c.from <= 90),
     secs,
+    ...weekOf(b.week),
   };
+}
+function weekOf(v: unknown): Pick<Talk, 'week'> {
+  const w = (v && typeof v === 'object' ? v : {}) as Raw;
+  const list = (x: unknown) => (Array.isArray(x) ? x : []).slice(0, 8).map((q) => words(q, 600)).filter(Boolean);
+  const ask = list(w.ask);
+  return ask.length ? { week: { sum: list(w.sum), ask, pray: words(w.pray, 900) } } : {};
 }
 
 interface Row {

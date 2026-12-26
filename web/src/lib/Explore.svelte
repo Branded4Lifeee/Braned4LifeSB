@@ -152,6 +152,7 @@
     wing('easy', msg('One big button, pictures that talk, plain words, giant print'), '036'),
     wing('giveout', msg('Posters, flyers, pocket cards, and kits for a group, a ride or a shelter'), '063'),
     wing('wear', msg('Your verse on a shirt, stickers, a story in the collar, a coin'), '059'),
+    wing('parish', msg('The week’s study, screens for Sunday, who serves, prayer, visits, weddings'), '082'),
     wing('home', msg('Family altar, Grandma reads, street mode, the doors'), '082'),
     {
       key: 'pray',

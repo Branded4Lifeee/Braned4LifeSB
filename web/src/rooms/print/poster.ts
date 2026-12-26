@@ -18,8 +18,12 @@ export interface Words {
   foot?: string;
   /** An address drawn as a square code. */
   code?: string;
+  /** The code is what the poster is for: twice the size, with the words beside it. */
+  scan?: boolean;
   art: number;
   ink?: string;
+  /** On a screen: the verse is what matters, so it is large and [big] small. */
+  plain?: boolean;
 }
 export const INKS = ['#a3201a', '#14110e', '#1c4a6e', '#2c5a34'];
 const DARK = '#14110e';
@@ -178,7 +182,7 @@ export async function press(w: number, h: number, p: Words): Promise<HTMLCanvasE
   y += u * 1.6;
   // What stands under the picture is set first, from the foot up.
   let foot = h - edge - u * 4;
-  const code = p.code ? u * 15 : 0;
+  const code = p.code ? u * (p.scan ? 34 : 15) : 0;
   const beside = wide - (code ? code + u * 4 : 0);
   type Line = { t: string; f: string; s: number; ink: string };
   const low: Line[] = [];
@@ -191,7 +195,8 @@ export async function press(w: number, h: number, p: Words): Promise<HTMLCanvasE
   };
   if (p.verse) put(quoted(p.verse), text, u * 3.1, DARK, beside, 0.72);
   if (p.ref) put(p.ref, bold, u * 2.6, ink, beside);
-  if (p.foot) put(p.foot, text, u * 2.3, DARK, beside);
+  if (p.scan && p.line) { put(p.line, bold, u * 5, DARK, beside); low.push({ t: '', f: text(u), s: u * 1.6, ink: DARK }); }
+  if (p.foot) put(p.foot, text, u * (p.scan ? 3.2 : 2.3), DARK, beside);
   const tall = low.reduce((n, l) => n + l.s * 1.3, 0);
   const block = Math.max(tall, code);
   if (code) drawCode(c, w - x - code, foot - code, code, p.code!);
@@ -202,7 +207,7 @@ export async function press(w: number, h: number, p: Words): Promise<HTMLCanvasE
   // The day and the place.
   c.textAlign = 'center';
   const facts: { t: string; s: number; f: string; col: string }[] = [];
-  if (p.line) { c.font = bold(u * 4); const r = rows(c, p.line, wide); for (const t of r) facts.push({ t, s: u * 4, f: bold(u * 4), col: DARK }); }
+  if (p.line && !p.scan) { c.font = bold(u * 4); const r = rows(c, p.line, wide); for (const t of r) facts.push({ t, s: u * 4, f: bold(u * 4), col: DARK }); }
   for (const f of p.facts ?? []) {
     let size = u * 6.4;
     c.font = slab(size);
@@ -257,10 +262,11 @@ export async function screen(w: number, h: number, p: Words): Promise<HTMLCanvas
     r.forEach((line, i) => set.push({ t: line, f: f(n), s: n, ink, step: n * 1.24, before: i ? 0 : before }));
   };
   if (p.top) add(p.top, bold, u * 3.8, GOLD, 0);
-  large.forEach((l, i) => set.push({ t: l.t, f: slab(l.size), s: l.size, ink: CREAM, step: l.size * 0.84, before: i ? 0 : u * 1.2 }));
+  if (p.plain) add(p.big, bold, u * 5, GOLD);
+  else large.forEach((l, i) => set.push({ t: l.t, f: slab(l.size), s: l.size, ink: CREAM, step: l.size * 0.84, before: i ? 0 : u * 1.2 }));
   if (p.line) add(p.line, bold, u * 4.6, CREAM, u * 2.6);
   (p.facts ?? []).forEach((f, i) => add(f, slab, u * 6, GOLD, i ? 0 : u * 2.6));
-  if (p.verse) add(quoted(p.verse), text, u * 3.9, CREAM, u * 3, 4);
+  if (p.verse) add(p.plain ? p.verse : quoted(p.verse), text, u * (p.plain ? 8.4 : 3.9), CREAM, u * 3, p.plain ? 8 : 4);
   if (p.ref) add([p.ref, p.foot].filter(Boolean).join('   '), bold, u * 3.2, GOLD, u * 1.2);
   else if (p.foot) add(p.foot, bold, u * 3.2, GOLD, u * 2);
   const tall = set.reduce((n, l) => n + l.step + l.before, 0);
@@ -272,6 +278,24 @@ export async function screen(w: number, h: number, p: Words): Promise<HTMLCanvas
     c.fillStyle = l.ink;
     c.fillText(l.t, x, y - l.step * (l.step < l.s ? 0.1 : 0.26));
   }
+  return out;
+}
+
+/** A dark picture with nothing on it, for words from another program to stand on. */
+export async function backdrop(w: number, h: number, art: number): Promise<HTMLCanvasElement> {
+  const out = sheetOf(w, h);
+  const c = out.getContext('2d')!;
+  c.fillStyle = NIGHT;
+  c.fillRect(0, 0, w, h);
+  const pic = await pictureOf(art);
+  c.imageSmoothingQuality = 'high';
+  if (pic) cover(c, art, pic, 0, 0, w, h);
+  const s = c.createRadialGradient(w / 2, h / 2, h * 0.1, w / 2, h / 2, w * 0.62);
+  s.addColorStop(0, 'rgba(11,9,8,0.78)');
+  s.addColorStop(0.55, 'rgba(11,9,8,0.66)');
+  s.addColorStop(1, 'rgba(11,9,8,0.9)');
+  c.fillStyle = s;
+  c.fillRect(0, 0, w, h);
   return out;
 }
 

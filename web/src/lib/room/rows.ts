@@ -10,7 +10,7 @@ export const CHANNELS: { key: string; title: string; rows: string[] }[] = [
   { key: 'watch', title: msg('Watch'), rows: ['watch', 'daily'] },
   { key: 'listen', title: msg('Listen'), rows: ['listen', 'night', 'heart', 'easy'] },
   { key: 'pray', title: msg('Pray'), rows: ['pray', 'moment', 'sober'] },
-  { key: 'study', title: msg('Study'), rows: ['siege', 'ideas', 'words', 'plans', 'bible'] },
+  { key: 'study', title: msg('Study'), rows: ['siege', 'ideas', 'words', 'plans', 'bible', 'parish'] },
   { key: 'places', title: msg('Places'), rows: ['map', 'time', 'then', 'lost'] },
   { key: 'people', title: msg('People'), rows: ['family', 'together', 'church', 'you', 'dads', 'giveout', 'wear'] },
 ];
@@ -33,6 +33,7 @@ export const ROWS: Record<string, Row> = {
   easy: { title: msg('Easy for everyone'), pages: ['easy/onebutton', 'easy/pictures', 'easy/setup', 'easy/booklets', 'easy/plain'] },
   giveout: { title: msg('Things to hand out'), pages: ['giveout/prints', 'giveout/flyer', 'giveout/streetcards', 'giveout/shelter', 'giveout/bikes', 'giveout/captain', 'giveout/startgroup', 'giveout/homeagain'] },
   wear: { title: msg('Wear it'), pages: ['wear/shirt', 'wear/stickers', 'wear/coin', 'wear/crew', 'wear/story'] },
+  parish: { title: msg('The church kit'), pages: ['parish/weekstudy', 'parish/monday', 'parish/screens', 'parish/visitor', 'parish/serving', 'parish/prayerdesk', 'parish/homebound', 'parish/services'] },
   siege: { title: msg('Ask Siege'), pages: ['siege', 'page/witness', 'page/detective', 'listen/minute', 'daily/teach'] },
   ideas: { title: msg('What it means'), pages: ['guides', 'topics', 'articles', 'connect', 'connections', 'page/thread', 'page/claims', 'page/josephus', 'daily/around', 'daily/check', 'make/wall', 'world/prophecy', 'discover/lost', 'discover/cost'] },
   words: { title: msg('The first words'), pages: ['dictionary', 'learn', 'aramaic', 'variants', 'quotes', 'discover/word', 'discover/names', 'discover/acrostics', 'page/untranslatable', 'page/puns', 'page/families', 'page/travel'] },
@@ -250,6 +251,14 @@ export const PICTURE: Record<string, string> = {
   'wear/coin': 't01391',
   'wear/crew': 't01783',
   'wear/story': 't02009',
+  'parish/weekstudy': 't02615',
+  'parish/monday': 't03410',
+  'parish/screens': 't03987',
+  'parish/visitor': 't04983',
+  'parish/serving': 't05159',
+  'parish/prayerdesk': 't05171',
+  'parish/homebound': 't05487',
+  'parish/services': 't05571',
 };
 
 /** Books as posters, by their English names. The books not here are under "All books". */

@@ -57,3 +57,10 @@ it('takes plain words only as short lines', () => {
   expect(readPlain('SAY: David says God takes care of him.\nSAY: He is like a sheep with a good shepherd.\nSAY: He is not afraid.')).toHaveLength(3);
   expect(readPlain('Here is a summary of the chapter.')).toBeNull();
 });
+
+it('takes a week’s study only when every part is there', async () => {
+  const { readWeek } = await import('../worker/siege/daily');
+  const good = 'SUM: God met him on the road.\nSUM: He was not looking for God.\nASK: What did he see on the road?\nASK 2: What does it show about God?\n**ASK**: Where does it touch your week?\nASK: What is hard about it?\nPRAY: Lord, meet us too. Amen.';
+  expect(readWeek(good)).toMatchObject({ pray: 'Lord, meet us too. Amen.', ask: { length: 4 } });
+  expect(readWeek(good.replace(/PRAY.*/, ''))).toBeNull();
+});

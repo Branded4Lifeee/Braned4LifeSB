@@ -1,7 +1,7 @@
 <script lang="ts">
   // A sermon's own page: the player, the outline that follows it, the verses,
   // and three moments to share.
-  import { locale, t } from '../i18n/index.svelte';
+  import { lang, locale, t } from '../i18n/index.svelte';
   import type { Book } from '../data';
   import { resolveRef, spoken } from '../refs';
   import type { Place } from '../settings.svelte';
@@ -75,7 +75,7 @@
   async function edit() {
     churches = (await talks().catch(() => ({ churches: [] }))).churches;
     const p = $state.snapshot(page)!;
-    form = { title: p.title, by: p.by, date: p.date, idea: p.idea, passage: p.passage, points: p.points, verses: p.verses, clips: p.clips, secs: p.secs, church: p.church?.id ?? null };
+    form = { title: p.title, by: p.by, date: p.date, idea: p.idea, passage: p.passage, points: p.points, verses: p.verses, clips: p.clips, week: p.week, secs: p.secs, church: p.church?.id ?? null };
   }
   async function save(up: boolean) {
     problem = '';
@@ -89,6 +89,20 @@
       problem = t((e as Error).message);
     }
   }
+  // The week's study: questions for groups, made from the page itself.
+  let studying = $state(false);
+  async function makeWeek() {
+    if (!page) return;
+    studying = true;
+    problem = '';
+    const notes = [page.idea, ...page.points.map((p) => `${p.title}. ${p.says}`)].filter(Boolean).join('\n');
+    const r = await fetch('/StudyBible/api/siege/week', { method: 'POST', headers: { 'content-type': 'application/json', 'x-b4l': '1' }, body: JSON.stringify({ ref: page.passage ?? page.verses[0]?.ref ?? '', title: page.title, notes, lang: lang.code }) }).catch(() => null);
+    const made = r?.ok ? await r.json().catch(() => null) : null;
+    if (made?.ask) { await edit(); form!.week = { sum: made.sum, ask: made.ask, pray: made.pray }; await save(page.open); }
+    else problem = t('The study could not be made just now. It needs a main passage and an outline. Try again in a while.');
+    studying = false;
+  }
+  const weekText = () => { const w = page!.week!; return [page!.title, ...w.sum, '', ...w.ask.map((q, i) => `${i + 1}. ${q}`), '', w.pray, '', linkTo(`sermon-${id}`)].join('\n'); };
   async function away() {
     if (!sure) return void (sure = true);
     try { await dropTalk(id); open('sermon'); } catch (e) { problem = t((e as Error).message); }
@@ -132,6 +146,14 @@
           {#if filming === i}<button class="ghost small" onclick={() => quit?.abort()}>{t('Making it… {n}%', { n: Math.round(part * 100) })} ✕</button>{:else if canFilm() && appHears}<button class="ghost small" disabled={filming >= 0} onclick={() => video(c, i)}>{t('As a video')}</button>{/if}</div></div>
     {/each}
   {/if}
+  {#if page.week}
+    <h2>{t('The week’s study')}</h2>
+    <div class="card week">{#each page.week.sum as s (s)}<p>{s}</p>{/each}<ol>{#each page.week.ask as q (q)}<li>{q}</li>{/each}</ol><p class="quote whole">{page.week.pray}</p>
+      <div class="line"><button class="ghost small" onclick={() => void send(weekText(), page!.title).catch(() => {})}>{t('Send it to a group')}</button>{#if page.mine}<button class="link" disabled={studying} onclick={makeWeek}>{studying ? t('Siege is writing it…') : t('Make it again')}</button>{/if}</div></div>
+  {:else if page.mine && (page.points.length || page.idea)}
+    <h2>{t('The week’s study')}</h2>
+    <div class="card"><p>{t('Five questions and a prayer for groups that meet this week, made from this page. Everyone who opens the sermon sees them.')}</p><button class="ghost" disabled={studying} onclick={makeWeek}>{studying ? t('Siege is writing it…') : t('Make the week’s study')}</button></div>
+  {/if}
   {#if page.verses.length}
     <h2>{t('Verses')}</h2>
     {#each page.verses as v (v)}<div class="card v">{#if v.why}<p class="quiet">{v.why}</p>{/if}<Verse ref={plainRef(v.ref)} {books} {go} /></div>{/each}
@@ -156,5 +178,6 @@
   .points { border-inline-start: 2px solid var(--line); } .points li { position: relative; padding: 0 0 20px 20px; transition: opacity 300ms; } .points li::before { content: ''; position: absolute; left: -8px; top: 5px; width: 14px; height: 14px; border-radius: 50%; background: var(--base); border: 2px solid var(--line); transition: background 300ms, box-shadow 300ms; } .points .past::before { background: var(--accent); border-color: var(--accent); } .points .on::before { background: var(--accent); border-color: var(--accent); box-shadow: 0 0 0 7px color-mix(in srgb, var(--accent) 28%, transparent); }
   .jump { display: grid; gap: 3px; width: 100%; padding: 0; border: 0; background: none; color: var(--text); font: inherit; text-align: start; cursor: pointer; } .jump strong { font: 600 1.26rem/1.25 var(--reading-font); } .on .jump strong { color: var(--accent); } .when { font-size: 0.86rem; color: var(--muted); font-variant-numeric: tabular-nums; } .says { line-height: 1.55; color: color-mix(in srgb, var(--text) 82%, var(--muted)); } .points .ref { min-height: 40px; padding: 0; border: 0; background: none; font: 700 0.95rem var(--ui-font); cursor: pointer; }
   .quote { font-family: var(--reading-font); font-size: 1.08rem; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 5; line-clamp: 5; overflow: hidden; } .v :global(blockquote) { margin: 0; }
+  .week ol { padding-left: 1.2em; } .week li { margin: 12px 0; font-size: 1.1rem; line-height: 1.45; } .whole { display: block; -webkit-line-clamp: none; line-clamp: none; }
   .foot { margin: 26px 0; } .qr { max-width: 220px; margin: 0 auto; text-align: center; }
 </style>

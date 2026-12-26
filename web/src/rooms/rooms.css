@@ -30,6 +30,8 @@
 .rm .line.even > * { flex: 1; }
 .rm input:not([type]), .rm input[type='text'], .rm input[type='date'], .rm input[type='datetime-local'], .rm input[type='tel'], .rm input[type='url'], .rm input[type='email'], .rm input[type='number'], .rm input[type='time'], .rm input[type='search'], .rm textarea, .rm select { width: 100%; min-height: 48px; padding: 10px 14px; border-radius: 14px; border: 1px solid var(--line); background: var(--raised); color: var(--text); font: inherit; font-size: 1rem; }
 .rm textarea { font-family: var(--reading-font); font-size: 1.1rem; line-height: 1.55; min-height: 140px; resize: vertical; }
+.rm textarea[rows='2'] { min-height: 84px; }
+.rm textarea[rows='3'] { min-height: 110px; }
 .rm label { display: grid; gap: 6px; margin: var(--space-3) 0; font-size: 0.92rem; color: var(--muted); }
 .rm label.tick { display: flex; align-items: flex-start; gap: 12px; min-height: 44px; color: var(--text); font-size: 1rem; margin: var(--space-2) 0; }
 .rm input[type='checkbox'] { width: 22px; height: 22px; flex: none; accent-color: var(--accent); margin: 1px 0; }

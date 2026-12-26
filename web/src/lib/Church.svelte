@@ -140,6 +140,7 @@
       <p class="lede">{t('Plan the songs, readings, prayers and sermon. Put each part on the projector a screen at a time, and send the church a link to follow along.')}</p>
       <button class="cta" onclick={() => onopen('new')}>{t('Plan a service')}</button>
       <button class="cta second" onclick={goLive}>{t('Go live on every phone')}</button>
+      <p><a href="/StudyBible/parish">{t('The church kit')}</a></p>
       {#if liveProblem}<p role="alert">{liveProblem}</p>{/if}
     </header>
     {#if list.length}

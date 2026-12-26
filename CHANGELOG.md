@@ -1,5 +1,16 @@
 # Changelog
 
+## 2.13.0 (2026-12-26)
+- The church kit: a new room in Explore for anyone who leads a church or a small group.
+- The week's study: Sunday's sermon becomes a short summary, five questions and a prayer. Sermon pages you recorded can have one too.
+- The Monday letter: a short note for whoever was not there.
+- Sunday screens: title, reading and song slides, ready to show.
+- The visitor card: a new person scans a code and says hello, with nothing to install.
+- Who's serving: people put their own names down and can swap turns.
+- The prayer desk: each request goes to one person who follows up.
+- The homebound list: whoever has waited longest for a visit comes first.
+- Weddings, funerals and baptisms: whole orders of service, ready to print.
+
 ## 2.12.0 (2026-12-26)
 - Wear it: a new room in Explore.
 - Your verse on a shirt: pick any verse, choose the words, picture and color, and save a file any print shop can use.

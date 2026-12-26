@@ -175,6 +175,12 @@ final exploreRooms = [
     59,
   ),
   ExploreRoom(
+    'parish',
+    msg('The church kit'),
+    msg('The week’s study, screens for Sunday, who serves, prayer, visits, weddings'),
+    82,
+  ),
+  ExploreRoom(
     'home',
     msg('Family and sharing'),
     msg('Family altar, Grandma reads, street mode, the doors'),

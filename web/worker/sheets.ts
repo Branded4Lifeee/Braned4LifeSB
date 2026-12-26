@@ -8,6 +8,8 @@
 //   POST /<id>            { key?, me? }                     the sheet, as that person may see it
 //   POST /<id>/line       { me?, data }                     write or change my line → { me, n }
 //   POST /<id>/unline     { me } or { key, n }              take a line off
+//   POST /<id>/take       { n, data: { name } }             take a line its writer offered
+//   POST /<id>/note       { key, n, data }                  what the maker writes on a line
 //   POST /<id>/change     { key, title, about, ends? }
 //   POST /<id>/end        { key }                           erase it for everyone
 import { fail, json, overLimit, random, readBody, sha256, type D1Database } from './account';
@@ -22,9 +24,21 @@ interface Kind {
   hidden: string[];
   /** Where only so many lines may name the same thing: [the line's field, the sheet's list of "thing|how many"]. */
   room?: [string, string];
+  /** One device may write more than one line. */
+  many?: boolean;
+  /** What only the maker writes on a line. */
+  desk?: string[];
+  /** A line may be offered to someone else: the field that says so. */
+  swap?: string;
 }
 export const SHEETS: Record<string, Kind> = {
   crew: { about: ['item', 'sizes', 'price', 'note'], line: ['name', 'size', 'count', 'note'], must: ['name', 'size', 'count'], hidden: ['*'] },
+  // A new person says hello to a church (24.4).
+  visitor: { about: ['words', 'church'], line: ['name', 'reach', 'from', 'pray'], must: ['name'], hidden: ['*'], desk: ['who', 'done'] },
+  // Who serves when (24.5). A job is "2027-01-03 Greeter", with "|2" where two are wanted.
+  serve: { about: ['jobs', 'note'], line: ['name', 'job', 'swap'], must: ['name', 'job'], hidden: [], room: ['job', 'jobs'], many: true, swap: 'swap' },
+  // Prayer requests, each given to one person to follow up (24.6).
+  desk: { about: ['words'], line: ['name', 'text', 'reach', 'quiet'], must: ['text'], hidden: ['*'], many: true, desk: ['who', 'done', 'told'] },
 };
 const ID = /^[A-Za-z0-9_-]{12}$/;
 const DAY = 86_400_000;
@@ -75,16 +89,19 @@ export async function sheetsApi(request: Request, rest: string, env: { DB?: D1Da
   const mine = typeof body.key === 'string' && (await sha256(body.key)) === row.owner;
   const about = JSON.parse(row.about) as Data;
   const lines = async () => (await db.prepare('SELECT n, data, key, at FROM sheet_lines WHERE sheet = ? ORDER BY n').bind(id).all<Line>()).results;
-  const me = typeof body.me === 'string' && body.me ? await sha256(body.me) : '';
+  const keys = (Array.isArray(body.me) ? body.me : [body.me]).filter((k): k is string => typeof k === 'string' && !!k).slice(0, 60);
+  const mes = await Promise.all(keys.map(sha256));
+  const me = mes[0] ?? '';
 
   if (!act) {
     const all = await lines();
     return json({
-      kind: row.kind, title: row.title, about, ends: row.ends, mine, count: all.length,
-      lines: all.filter((l) => mine || l.key === me || !kind.hidden.includes('*')).map((l) => {
+      kind: row.kind, title: row.title, about, ends: row.ends, mine, many: !!kind.many, count: all.length,
+      lines: all.filter((l) => mine || mes.includes(l.key) || !kind.hidden.includes('*')).map((l) => {
         const data = JSON.parse(l.data) as Data;
-        if (!mine && l.key !== me) for (const f of kind.hidden) delete data[f];
-        return { n: l.n, me: l.key === me, ...data };
+        if (!mine) for (const f of kind.desk ?? []) delete data[f];
+        if (!mine && !mes.includes(l.key)) for (const f of kind.hidden) delete data[f];
+        return { n: l.n, me: mes.includes(l.key), at: l.at, ...data };
       }),
     });
   }
@@ -95,7 +112,9 @@ export async function sheetsApi(request: Request, rest: string, env: { DB?: D1Da
     const data = clean(body.data, kind.line, 400);
     if (kind.must.some((f) => !data[f]?.length)) return fail('Something is missing. Fill in every line.', 400);
     const all = await lines();
-    const old = me ? all.find((l) => l.key === me) : undefined;
+    // With many lines to a device, only a line named by its number is changed.
+    const old = me ? all.find((l) => l.key === me && (!kind.many || l.n === body.n)) : undefined;
+    if (old) for (const f of kind.desk ?? []) { const was = JSON.parse(old.data)[f]; if (was) data[f] = was; }
     if (kind.room) {
       const [field, list] = kind.room;
       const thing = String(data[field]);
@@ -119,7 +138,27 @@ export async function sheetsApi(request: Request, rest: string, env: { DB?: D1Da
     else return fail('Not allowed.', 403);
     return json({ ok: true });
   }
+  if (act === 'take' && kind.swap) {
+    // A line its owner offered goes to whoever takes it first.
+    const l = (await lines()).find((x) => x.n === body.n);
+    const was = l && (JSON.parse(l.data) as Data);
+    const name = clean(body.data, ['name'], 60).name;
+    if (!was?.[kind.swap] || !name) return fail('Someone just took that one. Pick another.', 409);
+    delete was[kind.swap];
+    const key = random(18);
+    const done = await db.prepare('UPDATE sheet_lines SET data = ?, key = ?, at = ? WHERE sheet = ? AND n = ? AND data = ?').bind(JSON.stringify({ ...was, name }), await sha256(key), now, id, l!.n, l!.data).run();
+    if (!(done as { meta?: { changes?: number } }).meta?.changes) return fail('Someone just took that one. Pick another.', 409);
+    return json({ me: key, n: l!.n });
+  }
   if (!mine) return fail('Only the person who made this list can change it.', 403);
+  if (act === 'note' && kind.desk) {
+    const l = (await lines()).find((x) => x.n === body.n);
+    if (!l) return fail('Not found.', 404);
+    const data = JSON.parse(l.data) as Data;
+    for (const f of kind.desk) { const v = clean(body.data, [f], 60)[f]; if (v) data[f] = v; else delete data[f]; }
+    await db.prepare('UPDATE sheet_lines SET data = ? WHERE sheet = ? AND n = ?').bind(JSON.stringify(data), id, l.n).run();
+    return json({ ok: true });
+  }
   if (act === 'change') {
     const title = words(body.title, 80) || row.title;
     await db.prepare('UPDATE sheets SET title = ?, about = ?, ends = ? WHERE id = ?').bind(title, JSON.stringify(clean(body.about, kind.about, 1500)), body.ends ? ends() : row.ends, id).run();

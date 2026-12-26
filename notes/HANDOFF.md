@@ -24,6 +24,8 @@ Rule from the owner: before starting each step and after finishing it, update th
 
 - 2026-12-25: 2.6.1 (build 76) takes the name of the town off the station everywhere. Two new hosts, gravel and roots, speak on the station and its half hour. The station reads the whole Bible in rotation and the weekly show The Rough Road has 13 episodes (tool/station/weekly), enough to the end of March 2027. 2.6.2 (build 77) has the words.
 
+**The church kit, stage 7 of the 100 ideas (2026-12-26):** eight pages, three new kinds of sign-up sheet and Siege's week's study. Read notes/CHURCHKIT.md. Version 2.13.0, build 84. Next: stage 8, Spanish.
+
 **Wear it, stage 6 of the 100 ideas (2026-12-26):** five pages and sign-up sheets by link. The shop itself waits for the owner (which art, and a print company account). Read notes/WEAR.md and notes/SHEETS.md. Version 2.12.0, build 83. Next: stage 7, the church kit.
 
 **Things to hand out, stage 5 of the 100 ideas (2026-12-26):** eight pages, a press for posters and cards, and the front page in Spanish at /es. Read notes/GIVEOUT.md. Version 2.11.0, build 82, released together with stages 2 to 4. Next: stage 6, the store.

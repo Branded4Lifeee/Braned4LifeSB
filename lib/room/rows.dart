@@ -180,6 +180,20 @@ final roomRows = <RoomRow>[
     ],
   ),
   (
+    key: 'parish',
+    title: msg('The church kit'),
+    pages: [
+      _p('parish/weekstudy', msg('The week’s study'), 't02615', 'sermon small group questions guide church discussion'),
+      _p('parish/monday', msg('The Monday letter'), 't03410', 'missed church summary email letter absent member'),
+      _p('parish/screens', msg('Sunday screens'), 't03987', 'projector slides background powerpoint worship lyrics'),
+      _p('parish/visitor', msg('The visitor card'), 't04983', 'new guest welcome card church qr connect card'),
+      _p('parish/serving', msg('Who’s serving'), 't05159', 'volunteer rota schedule sunday helpers greeter kids'),
+      _p('parish/prayerdesk', msg('The prayer desk'), 't05171', 'prayer request church team follow up intercession'),
+      _p('parish/homebound', msg('The homebound list'), 't05487', 'shut in sick elderly nursing home visit pastoral care'),
+      _p('parish/services', msg('Weddings, funerals, baptisms'), 't05571', 'wedding vows funeral memorial baptism order of service pastor officiant'),
+    ],
+  ),
+  (
     key: 'siege',
     title: msg('Ask Siege'),
     pages: [
@@ -375,7 +389,7 @@ final roomChannels = <(String, List<String>)>[
   (msg('Watch'), ['watch', 'daily']),
   (msg('Listen'), ['listen', 'night', 'heart', 'easy']),
   (msg('Pray'), ['pray', 'moment', 'sober']),
-  (msg('Study'), ['siege', 'ideas', 'words', 'plans', 'bible']),
+  (msg('Study'), ['siege', 'ideas', 'words', 'plans', 'bible', 'parish']),
   (msg('Places'), ['map', 'time', 'then', 'lost']),
   (msg('People'), ['family', 'together', 'church', 'you', 'dads', 'giveout', 'wear']),
 ];

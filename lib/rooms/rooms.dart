@@ -212,4 +212,20 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('story', msg('The story in the collar'), msg('A small code that tells what a shirt means'), Icons.loyalty_outlined),
     ]),
   ],
+  'parish': [
+    (msg('This week'), [
+      _room('weekstudy', msg('The week’s study'), msg('Sunday’s sermon, turned into an evening for a group'), Icons.quiz_outlined),
+      _room('monday', msg('The Monday letter'), msg('For whoever was not there on Sunday'), Icons.mail_outline),
+      _room('screens', msg('Sunday screens'), msg('Title, reading and song slides, ready to show'), Icons.slideshow_outlined),
+    ]),
+    (msg('People'), [
+      _room('visitor', msg('The visitor card'), msg('A new person scans a code and says hello'), Icons.waving_hand_outlined),
+      _room('serving', msg('Who’s serving'), msg('People put themselves down, and can swap'), Icons.event_available_outlined),
+      _room('prayerdesk', msg('The prayer desk'), msg('Each request goes to one person who follows up'), Icons.volunteer_activism_outlined),
+      _room('homebound', msg('The homebound list'), msg('Visits and calls, so nobody is forgotten'), Icons.elderly_outlined),
+    ]),
+    (msg('The big days'), [
+      _room('services', msg('Weddings, funerals, baptisms'), msg('Whole orders of service, with readings to choose'), Icons.church_outlined),
+    ]),
+  ],
 };

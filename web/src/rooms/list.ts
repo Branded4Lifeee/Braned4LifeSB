@@ -2,7 +2,7 @@
 // same list (lib/rooms/rooms.dart; test/rooms_test.dart checks they match).
 import { msg } from '../lib/i18n/msg';
 
-export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober' | 'heart' | 'heart' | 'dads' | 'easy' | 'giveout' | 'wear';
+export type Wing = 'daily' | 'sight' | 'make' | 'world' | 'life' | 'home' | 'sober' | 'heart' | 'heart' | 'dads' | 'easy' | 'giveout' | 'wear' | 'parish';
 export interface RoomPage {
   wing: Wing;
   key: string;
@@ -26,6 +26,7 @@ const dads = at('dads');
 const easy = at('easy');
 const giveout = at('giveout');
 const wear = at('wear');
+const parish = at('parish');
 
 export const ROOM_PAGES: RoomPage[] = [
   daily('begin', msg('Start my day'), msg('Five, ten or twenty minutes that play by themselves'), 'morning routine session hands free devotion quiet time', 'M8 5l11 7-11 7z M4 5v14'),
@@ -131,6 +132,14 @@ export const ROOM_PAGES: RoomPage[] = [
   wear('coin', msg('A coin you can hold'), msg('For a mark on the road, in paper or metal'), 'sobriety chip medallion milestone token anniversary', 'M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18z M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10z'),
   wear('crew', msg('Sizes for a group'), msg('One link, everyone picks, one order'), 'group order shirt size list sign up crew team', 'M4 6h16 M4 12h16 M4 18h10 M18 16v4 M16 18h4'),
   wear('story', msg('The story in the collar'), msg('A small code that tells what a shirt means'), 'tag label qr code story behind the shirt', 'M4 12l8-8h7v7l-8 8z M16 8h.010'),
+  parish('weekstudy', msg('The week’s study'), msg('Sunday’s sermon, turned into an evening for a group'), 'sermon small group questions guide church discussion', 'M4 5h16v14H4z M8 9h8 M8 13h5 M15 15l2 2 3-4'),
+  parish('monday', msg('The Monday letter'), msg('For whoever was not there on Sunday'), 'missed church summary email letter absent member', 'M3 6h18v12H3z M3 7l9 7 9-7'),
+  parish('screens', msg('Sunday screens'), msg('Title, reading and song slides, ready to show'), 'projector slides background powerpoint worship lyrics', 'M3 5h18v11H3z M9 20h6 M12 16v4'),
+  parish('visitor', msg('The visitor card'), msg('A new person scans a code and says hello'), 'new guest welcome card church qr connect card', 'M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8z M4 21c0-4 4-6 8-6s8 2 8 6'),
+  parish('serving', msg('Who’s serving'), msg('People put themselves down, and can swap'), 'volunteer rota schedule sunday helpers greeter kids', 'M4 5h16v16H4z M4 9h16 M8 3v4 M16 3v4 M9 15l2 2 4-4'),
+  parish('prayerdesk', msg('The prayer desk'), msg('Each request goes to one person who follows up'), 'prayer request church team follow up intercession', 'M12 21c-5-4-8-7-8-11a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 4-3 7-8 11z'),
+  parish('homebound', msg('The homebound list'), msg('Visits and calls, so nobody is forgotten'), 'shut in sick elderly nursing home visit pastoral care', 'M4 11l8-7 8 7v9H4z M12 11v5 M9.500 13.500h5'),
+  parish('services', msg('Weddings, funerals, baptisms'), msg('Whole orders of service, with readings to choose'), 'wedding vows funeral memorial baptism order of service pastor officiant', 'M12 3v18 M7 8h10 M6 21h12'),
 ];
 /** The wings, as Explore names them. */
 export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }> = {
@@ -228,6 +237,14 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
     groups: [
       [msg('Make it yours'), ['shirt', 'stickers', 'coin']],
       [msg('With others'), ['crew', 'story']],
+    ],
+  },
+  parish: {
+    title: msg('The church kit'),
+    groups: [
+      [msg('This week'), ['weekstudy', 'monday', 'screens']],
+      [msg('People'), ['visitor', 'serving', 'prayerdesk', 'homebound']],
+      [msg('The big days'), ['services']],
     ],
   },
 };

@@ -23,6 +23,8 @@ export interface TalkForm {
   points: Point[];
   verses: { ref: string; why: string }[];
   clips: Moment[];
+  /** The week's study, once made. */
+  week?: { sum: string[]; ask: string[]; pray: string };
   secs: number;
   church: string | null;
 }
