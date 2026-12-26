@@ -22,7 +22,7 @@ def walk(x):
             if isinstance(v, str):
                 if k in KEYS:
                     yield v
-            elif k not in {"pages", "at", "open"}:
+            elif k not in {"pages", "at", "open", "first", "joined", "outside", "more"}:
                 yield from walk(v)
     elif isinstance(x, list):
         for v in x:

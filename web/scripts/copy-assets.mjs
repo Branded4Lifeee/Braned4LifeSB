@@ -28,6 +28,8 @@ const copies = [
 for (const n of ['today', 'read', 'study', 'library', 'yours']) {
   for (const f of [`${n}.png`, `${n}-on.png`]) copies.push([`assets/brand/nav/${f}`, `brand/nav/${f}`]);
 }
+// The stops of the tour, read aloud (tool/guide.py).
+for (const f of readdirSync(join(root, 'assets/guide/voice'))) if (f.endsWith('.mp3')) copies.push([`assets/guide/voice/${f}`, `data/guide/${f}`]);
 for (const f of readdirSync(join(root, 'assets/sounds'))) if (f.endsWith('.mp3')) copies.push([`assets/sounds/${f}`, `sounds/${f}`]);
 
 for (const [from, to] of copies) {

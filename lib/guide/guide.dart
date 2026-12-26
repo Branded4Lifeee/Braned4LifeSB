@@ -108,9 +108,13 @@ class Guide {
   final List<WeekDay> week;
   final ({String version, String title, String body, String open}) news;
 
-  static Future<Object?> _read(String name) async => jsonDecode(
-    await rootBundle.loadString('assets/guide/$name.json', cache: false),
-  );
+  /// Where the files are read from. The tests read them from the disk.
+  @visibleForTesting
+  static Future<String> Function(String path) source = (path) =>
+      rootBundle.loadString(path, cache: false);
+
+  static Future<Object?> _read(String name) async =>
+      jsonDecode(await source('assets/guide/$name.json'));
 
   static Future<void> load() async {
     if (now.value == null) {

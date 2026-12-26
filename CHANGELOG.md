@@ -1,5 +1,26 @@
 # Changelog
 
+## 2.18.0 (2026-12-26)
+- Explore is six picture doors now: Study, Pray, Hard times, Family, Church and road, Listen and play. Every page is behind one of them.
+- What brings you here? Pick once, and Today puts the right pages first.
+- My shelf: tap the ribbon beside a page to keep it at hand. Rooms you do not need can be hidden.
+- Search finds pages by what you need, such as "can't sleep" or "my dad died".
+- One settings page, with its own search.
+- A small ? on every page says what it is for, how it works, and gives an example.
+- A new tour, five short ones by what you came for, where you do the thing instead of reading about it. Roots and Gravel read it aloud, Alex in Spanish. A longer one is there for leaders.
+- Ask Siege how to do something in the app and it takes you there.
+- Your first seven days: one small thing a day.
+- Bring it back: what you delete waits for 30 days.
+- Lock a room with a number or your fingerprint.
+- Locked backup: one copy of your private things, locked with a code only you know.
+- Take it with me: pick what works where there is no signal.
+- Every reminder in one place, with quiet hours.
+- Low data, and easy on the battery.
+- Fix a line: tap words that are wrong and send the right ones.
+- The app opens faster, because each room loads when you open it.
+- Large text fits on every page, and every page has names for screen readers.
+- Fixed: in the app, sign-up sheets, give back, the station's pages, letters between two languages and some of Siege's pages could not reach the server. They do now.
+
 ## 2.17.0 (2026-12-26)
 - On the radio: a new room in Explore.
 - Missed it: every Rough Road that has been on, to hear again, and an address for your podcast app.
