@@ -1,0 +1,59 @@
+{
+"ask":{"title":"What brings you here?","body":"Pick one. It puts the right pages first, and you can change it any time in Settings."},
+"paths":[
+{"key":"new","title":"I’m new to the Bible","under":"Where to begin","pages":["life/first","easy/plain","plans"],"stops":[
+{"do":"read","at":[42,15],"title":"Read one chapter","body":"This is a story Jesus told about a son who left and came home. It takes four minutes. Read it, or press Listen."},
+{"do":"mark","title":"Keep a verse","body":"Tap a verse that stays with you, then pick a color. That is all it takes to save it."},
+{"do":"open","open":"mine","title":"There it is","body":"Everything you keep lives here, under You."},
+{"do":"open","open":"life/first","title":"One small step a day","body":"Thirty days that start at the beginning. Miss a day and it waits for you."},
+{"do":"open","open":"explore","title":"Six doors","body":"Everything else is behind one of these. Or type what you need at the top, like “can’t sleep”."}]},
+{"key":"sober","title":"I’m staying clean","under":"One day at a time","pages":["sober/ride","sober/partner","sober/slip"],"stops":[
+{"do":"read","at":[19,40],"title":"Read one chapter","body":"Somebody pulled out of the mud wrote this. It takes two minutes. Read it, or press Listen."},
+{"do":"mark","title":"Keep a verse","body":"Tap the line you need on a bad night, then pick a color. It will be waiting under You."},
+{"do":"open","open":"sober/ride","title":"When it’s pulling at you","body":"Press start and a voice stays with you for ten minutes. Remember where this is."},
+{"do":"open","open":"sober/partner","title":"One person","body":"Choose someone you trust. One tap a day tells them how you are."},
+{"do":"open","open":"sober/slip","title":"Write the plan today","body":"Three lines for a bad day, written on a good one."}]},
+{"key":"ride","title":"I ride","under":"For the road","pages":["riders/rideday","heart/helmet","riders/gothome"],"stops":[
+{"do":"read","at":[19,121],"title":"Read one chapter","body":"Travelers sang this one on the road. It takes a minute. Read it, or press Listen."},
+{"do":"mark","title":"Keep a verse","body":"Tap a verse for the road, then pick a color. It will be waiting under You."},
+{"do":"open","open":"heart/helmet","title":"Ride mode","body":"Four buttons big enough for gloves. Set it up before you roll, never while moving."},
+{"do":"open","open":"riders/rideday","title":"Plan a ride","body":"One link with the place, the time and the stops."},
+{"do":"open","open":"riders/gothome","title":"Everybody home","body":"Each of you taps when you’re in. Whoever hasn’t is asked."}]},
+{"key":"parent","title":"I have kids","under":"For your house","pages":["dads/shelf","home/altar","stories"],"stops":[
+{"do":"read","at":[41,10],"title":"Read one chapter","body":"Halfway down, Jesus tells grown men to let the kids through. Read it, or press Listen."},
+{"do":"mark","title":"Keep a verse","body":"Tap one you’d like them to know, then pick a color. It will be waiting under You."},
+{"do":"open","open":"stories","title":"Picture books","body":"Read one together tonight, or have it read to you both."},
+{"do":"open","open":"dads/shelf","title":"Your voice, any night","body":"Record a story once. They can hear it when you’re at work."},
+{"do":"open","open":"home/altar","title":"Ten minutes together","body":"A short evening at home, with a part for each age."}]},
+{"key":"lead","title":"I lead a church or a group","under":"For the people you look after","pages":["parish/weekstudy","giveout/startgroup","parish/prayerdesk"],"stops":[
+{"do":"read","at":[60,5],"title":"Read one chapter","body":"Peter, to people who look after people. It takes two minutes. Read it, or press Listen."},
+{"do":"mark","title":"Keep a verse","body":"Tap one for your people, then pick a color. It will be waiting under You."},
+{"do":"open","open":"giveout/startgroup","title":"Four meetings, written","body":"If you’re starting from nothing, start here."},
+{"do":"open","open":"parish/weekstudy","title":"Sunday, on a weeknight","body":"Your sermon becomes five questions and a prayer. You change what you like."},
+{"do":"open","open":"together","title":"Your group, in one place","body":"Make a group and send the link. When you want the longer walk, the leader’s tour is in Settings."}]}
+],
+"leader":{"title":"The leader’s tour","under":"About ten minutes. Set up a group as you go.","stops":[
+{"do":"open","open":"together","title":"Make the group","body":"Give it a name, then send the link to two people you trust before you send it to everyone."},
+{"do":"open","open":"giveout/startgroup","title":"Your first meeting","body":"Read the leader’s page, then the first meeting. Print it if you like paper."},
+{"do":"open","open":"parish/weekstudy","title":"Every week after that","body":"Put in Sunday’s sermon and you get an evening for the group."},
+{"do":"open","open":"parish/serving","title":"Who does what","body":"Make one list, for coffee or for sound, and send the link."},
+{"do":"open","open":"parish/prayerdesk","title":"Prayer that gets followed up","body":"Each request goes to one person. Decide who watches the desk."},
+{"do":"open","open":"parish/visitor","title":"Someone new","body":"Print the card and put it by the door."},
+{"do":"open","open":"riders/rideday","title":"If you ride together","body":"One link for the day. Church vans count too."},
+{"do":"open","open":"riders/gothome","title":"Everybody home","body":"Make this list before you leave, not after."}]},
+"week":[
+{"title":"Read one chapter","body":"Just one. The place is kept for you.","open":"read"},
+{"title":"Hear one instead","body":"Open a chapter and press Listen while you do something else.","open":"read"},
+{"title":"Keep a verse","body":"Tap it, pick a color, and look for it later under You.","open":"read"},
+{"title":"Write down one prayer","body":"One line and today’s date.","open":"journal"},
+{"title":"Ask a question","body":"Something you always wondered. You’ll hear an answer in about a minute.","open":"listen/minute"},
+{"title":"Send a verse to someone","body":"Make it a short video and send it to one person.","open":"listen/clip"},
+{"title":"Start a plan","body":"You’ve done a week. A plan picks tomorrow’s reading for you.","open":"plans"}],
+"tips":{
+"study":["The names across the top are the rooms in here. Swipe them sideways.","Tap the ribbon beside a page to keep it on your shelf."],
+"pray":["Your own prayers are kept on this phone.","Start my day puts a reading and a prayer together, and plays by itself."],
+"hard":["In a bad minute, tap Right now.","What you write in here is yours. You can lock this door in Settings."],
+"family":["Everything you record stays on this phone until you send it.","Kids mode in Settings leaves only what a child should see."],
+"church":["Most pages here make a link. Send it, and people need nothing installed.","If you don’t lead or ride, you can hide these rooms in Settings."],
+"listen":["What you start in here keeps playing while you read.","Using data? Turn on Low data in Settings and nothing plays unless you ask."]}
+}

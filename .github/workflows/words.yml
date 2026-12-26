@@ -7,7 +7,7 @@ on:
   workflow_dispatch:
     inputs:
       lines:
-        description: A JSON list of English lines
+        description: A JSON list of English lines, or "guide" for what tool/guide.py lists
         required: true
 
 permissions:
@@ -20,7 +20,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1]
+        part: [0, 1, 2]
         code: [de, es, fr, it, vi]
     steps:
       - uses: actions/checkout@v7
@@ -41,7 +41,8 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
       - run: |
-          jq -c '[to_entries[] | select(.key % 2 == ${{ matrix.part }}) | .value]' <<< "$LINES" > lines.json
+          [ "$LINES" = guide ] && LINES=$(python3 tool/guide.py lines ${{ matrix.code }})
+          jq -c '[to_entries[] | select(.key % 3 == ${{ matrix.part }}) | .value]' <<< "$LINES" > lines.json
           python3 tool/rooms/translate_ui.py ${{ matrix.code }} lines.json words-${{ matrix.code }}-${{ matrix.part }}.json
         env:
           LINES: ${{ inputs.lines }}
