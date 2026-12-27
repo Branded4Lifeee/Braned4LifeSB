@@ -99,7 +99,9 @@ window.b4lRooms = (from) => {
     steps: () => ask('steps'),
     apps: () => ask('apps'),
     launch: (id) => tell('launch', id),
-    remind: (key, at, title, words) => ask('remind', { key, at, title, words }),
+    remind: (key, at, title, words, every) => ask('remind', { key, at, title, words, every: every ?? 0 }),
+    callButton: async (name, phone, add) => (await ask<boolean | null>('callButton', { name, phone, add })) === true,
+    nearby: async (places, say) => (await ask<boolean | null>('nearby', { places, ...say })) === true,
     async api(method, path, body) {
       const file = body instanceof Blob ? await packed(body) : null;
       return ask('api', { method, path, body: file || body === undefined ? null : JSON.stringify(body), file });
@@ -130,6 +132,7 @@ window.b4lRooms = (from) => {
     asset: async (name) => unpacked(await ask('asset', name)),
     engravings: () => ask('engravings'),
     links: (place) => ask('links', place),
+    original: async (place) => (await ask<Awaited<ReturnType<Host['original']>> | null>('original', place)) ?? [],
     names: (like) => ask('names', like),
     walls: () => ask('walls'),
     saveWall: (wall) => ask('saveWall', wall),

@@ -324,6 +324,7 @@ files['live'] = {
     'ink': ink,
     'mirror': [{'x': l[0], 'ref': ref(l[1])} if len(l) > 1 else {'x': l[0]} for l in said],
     'walls': [{'t': t, 'ref': ref(r)} for t, r in rows(live.WALLS, 2)],
+    'sit': live.SIT,
     'lies': [{'x': x, 'ref': ref(r)} for x, r in live.LIES],
     'calls': [ref(r) for r in live.CALLS],
     'laps': [{'x': x, 'ref': ref(r)} for x, r in rows(live.LAPS, 2)],

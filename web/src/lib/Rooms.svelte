@@ -82,6 +82,8 @@
         notes.set(key, setTimeout(() => void navigator.serviceWorker?.ready.then((r) => r.showNotification(title, { body, icon: at('brand/mark.webp') })).catch(() => {}), wait));
         return true;
       },
+      callButton: async () => false,
+      nearby: async () => false,
       async api(method, path, body) {
         const r = await fetch(at(`api${path}`), { method, credentials: 'same-origin', headers: { 'x-b4l': '1', ...(body instanceof Blob ? { 'content-type': body.type } : body === undefined ? {} : { 'content-type': 'application/json' }) }, body: body === undefined ? undefined : body instanceof Blob ? body : JSON.stringify(body) });
         return { status: r.status, data: await r.json().catch(() => null) };

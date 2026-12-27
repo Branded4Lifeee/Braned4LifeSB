@@ -2,7 +2,7 @@
 import type { Host } from '../rooms/host';
 import type { KeptWall } from '../rooms/wall';
 import { at } from './base';
-import { allEngravings, crossRefs, type Book } from './data';
+import { allEngravings, crossRefs, words, type Book } from './data';
 import { namesLike } from './search';
 import { allMarks, getValue, setValue } from './user/store';
 
@@ -11,12 +11,12 @@ interface Tags {
 }
 let stop: AbortController | null = null;
 
-export function making(books: Book[]): Pick<Host, 'marks' | 'asset' | 'engravings' | 'links' | 'names' | 'walls' | 'saveWall' | 'dropWall' | 'tag' | 'tagStop'> {
+export function making(books: Book[]): Pick<Host, 'marks' | 'asset' | 'engravings' | 'links' | 'original' | 'names' | 'walls' | 'saveWall' | 'dropWall' | 'tag' | 'tagStop'> {
   const walls = async () => (await getValue<KeptWall[]>('walls')) ?? [];
   return {
     marks: async (book) => (await allMarks()).filter((m) => m.book === book).map(({ chapter, verse, highlight, note }) => ({ chapter, verse, highlight, note })),
     async asset(name) {
-      const r = await fetch(at(name.startsWith('fonts/') ? name : `data/${name}`)).catch(() => null);
+      const r = await fetch(at(/^(fonts|sounds)\//.test(name) ? name : `data/${name}`)).catch(() => null);
       return r?.ok ? r.blob() : null;
     },
     engravings: async () => (await allEngravings()).map(({ n, title }) => ({ n, title })),
@@ -28,6 +28,7 @@ export function making(books: Book[]): Pick<Host, 'marks' | 'asset' | 'engraving
         return Array.from({ length: last - r.verse + 1 }, (_, i) => `${code.get(r.book)} ${r.chapter}:${r.verse + i}`);
       });
     },
+    original: async (p) => (await words(p.book, p.chapter, p.verse ?? 1)).map((w) => ({ t: w.text, say: w.translit, gloss: w.gloss })),
     names: async (like) => (await namesLike(like, 8)).map((n) => ({ name: n.name, about: n.summary })),
     walls,
     async saveWall(wall) {

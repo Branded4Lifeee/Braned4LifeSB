@@ -15,6 +15,8 @@
 {/if}
 
 <style>
+  /* Over a page that fills the screen it keeps clear of the buttons at the bottom. */
+  :global(body:has(.rm .full)) aside { top: calc(72px + env(safe-area-inset-top, 0px)); bottom: auto; }
   aside { position: fixed; inset-inline: 12px; bottom: calc(92px + env(safe-area-inset-bottom, 0px)); z-index: 70; max-width: 460px; margin-inline: auto; padding: 16px; display: grid; gap: 12px; border: 1px solid var(--line); border-radius: 20px; background: var(--raised); color: var(--text); box-shadow: 0 12px 40px rgb(0 0 0 / 0.35); }
   p { margin: 0; display: grid; gap: 4px; }
   strong { font: 600 1.15rem/1.25 var(--reading-font); }

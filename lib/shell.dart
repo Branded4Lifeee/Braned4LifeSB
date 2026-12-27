@@ -861,6 +861,8 @@ class _ShellState extends State<Shell>
         );
       case WidgetOpen.fade:
         unawaited(_openRoom('fade'));
+      case WidgetOpen.room:
+        unawaited(_openRoom(target.text!));
       case WidgetOpen.sos:
         _openSos(target.text!);
       case WidgetOpen.search:

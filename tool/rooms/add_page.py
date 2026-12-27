@@ -91,6 +91,6 @@ if __name__ == '__main__':
         change('lib/room/rows.dart', lambda s: rows_dart(s, p))
         said = json.loads(HELP.read_text())
         said[f"{p['wing']}/{p['key']}"] = p['help']
-        raw = HELP.read_text()
-        HELP.write_text(json.dumps(said, ensure_ascii=False, indent=0 if raw[1:3] == '\n"' else (1 if raw[1:3] == '\n ' else None)) + ('\n' if raw.endswith('\n') else ''))
+        lines = [f'{json.dumps(k)}:{json.dumps(v, ensure_ascii=False, separators=(",", ":"))}' for k, v in said.items()]
+        HELP.write_text('{\n' + ',\n'.join(lines) + '\n}\n')
         print(p['wing'], p['key'])

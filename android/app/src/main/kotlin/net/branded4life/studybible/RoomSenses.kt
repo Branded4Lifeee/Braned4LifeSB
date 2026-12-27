@@ -57,6 +57,17 @@ class RoomSenses(private val activity: Activity) {
         }
     }
 
+    /** Whether the phone may say where it is while the app is closed; asks for it step by step. */
+    fun always(then: (Boolean) -> Unit) {
+        val app = activity.applicationContext
+        if (StayAway.allowed(app)) return then(true)
+        if (!may(Manifest.permission.ACCESS_FINE_LOCATION)) {
+            return ask(arrayOf(Manifest.permission.ACCESS_FINE_LOCATION), PLACE) { yes -> if (yes) always(then) else then(false) }
+        }
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.Q) return then(true)
+        ask(arrayOf(Manifest.permission.ACCESS_BACKGROUND_LOCATION), PLACE) { then(StayAway.allowed(app)) }
+    }
+
     /** Latitude and longitude, or null. */
     fun here(result: MethodChannel.Result) = ask(
         arrayOf(Manifest.permission.ACCESS_FINE_LOCATION, Manifest.permission.ACCESS_COARSE_LOCATION),

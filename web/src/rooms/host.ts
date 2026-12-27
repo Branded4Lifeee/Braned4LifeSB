@@ -110,8 +110,12 @@ export interface Host {
   /** The apps on this phone; empty on the website. */
   apps(): Promise<{ id: string; name: string }[]>;
   launch(id: string): void;
-  /** One note on this device at a time to come; false if it may not. */
-  remind(key: string, at: number, title: string, words: string): Promise<boolean>;
+  /** One note on this device at a time to come, and again [every] so many days; false if it may not. */
+  remind(key: string, at: number, title: string, words: string, every?: number): Promise<boolean>;
+  /** Whom the call button on the home screen rings; with [add], asks the phone to put it there. */
+  callButton(name: string, phone: string, add: boolean): Promise<boolean>;
+  /** Places the phone watches for, in place of the ones before; false if it may not. The website cannot. */
+  nearby(places: { id: string; name: string; lat: number; lon: number; far: number }[], say: { title: string; words: string; call: string; phone: string }): Promise<boolean>;
   /** Asks the site's server. */
   api(method: 'GET' | 'POST' | 'DELETE', path: string, body?: unknown): Promise<{ status: number; data: any }>;
   /** The address of a picture or a sound of "Sight and sound" (web/public/pictures); null without a connection. */
@@ -153,12 +157,14 @@ export interface Host {
   // What "Make it and keep it" asks for (notes/KEEP.md).
   /** What the reader marked in a book; null when their notes stayed locked. */
   marks(book: number): Promise<{ chapter: number; verse: number; highlight: number | null; note: string }[] | null>;
-  /** One of the app's own files: "fonts/Spectral-Regular.ttf" or "art/thumb/015.webp". */
+  /** One of the app's own files: "fonts/Spectral-Regular.ttf", "sounds/fire.mp3" or "art/thumb/015.webp". */
   asset(name: string): Promise<Blob | null>;
   /** Every engraving, by its number. */
   engravings(): Promise<{ n: number; title: string }[]>;
   /** The verses a verse is linked with, as "ROM 5:8". */
   links(place: Place): Promise<string[]>;
+  /** A verse's own Hebrew or Greek words, in their order, with how each sounds and what it means. */
+  original(place: Place): Promise<{ t: string; say: string; gloss: string }[]>;
   /** People and places whose name is like this. */
   names(like: string): Promise<{ name: string; about: string }[]>;
   /** The study walls, which follow the account. */

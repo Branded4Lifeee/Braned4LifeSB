@@ -157,13 +157,39 @@ class Device {
 
   /// One notification at [at], in milliseconds since 1970. An empty [title]
   /// or a time gone by calls off the note of that [key].
-  Future<void> setNote(String key, int at, String title, String words) =>
+  Future<void> setNote(
+    String key,
+    int at,
+    String title,
+    String words, {
+    int every = 0,
+  }) =>
       channel.invokeMethod<void>('note', {
         'key': key,
         'at': at,
         'title': title,
         'words': words,
+        'every': every,
       });
+
+  /// Whom the call button on the home screen rings (PersonWidget.kt); with
+  /// [add], asks the home screen to take it. False when it did not ask.
+  Future<bool> callButton(String name, String phone, {bool add = false}) async =>
+      await channel.invokeMethod<bool>('callButton', {
+        'name': name,
+        'phone': phone,
+        'add': add,
+      }) ??
+      false;
+
+  /// Places the phone itself watches for (StayAway.kt), as JSON with what to
+  /// say near one. False when it may not know where it is at all times.
+  Future<bool> nearby(String plan) async =>
+      await channel.invokeMethod<bool>('nearby', plan) ?? false;
+
+  /// Whether the camera may be used, without the microphone.
+  Future<bool> allowCamera() async =>
+      await channel.invokeMethod<bool>('allowCamera') ?? false;
 
   /// What was tapped on the evening's question of Do one thing, and when; read
   /// only once.

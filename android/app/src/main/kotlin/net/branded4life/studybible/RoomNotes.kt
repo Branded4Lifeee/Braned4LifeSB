@@ -27,15 +27,15 @@ object RoomNotes {
     private const val ANSWERS = "b4l_deed_answer"
     private const val CHANNEL = "reading"
 
-    /** Without a [title], or in the past, the note of that [key] is called off. */
-    fun set(context: Context, key: String, at: Long, title: String, words: String) {
+    /** Without a [title], or in the past, the note of that [key] is called off. It comes again [every] so many days. */
+    fun set(context: Context, key: String, at: Long, title: String, words: String, every: Int = 0) {
         val store = context.getSharedPreferences(STORE, Context.MODE_PRIVATE).edit()
         if (title.isBlank() || at <= System.currentTimeMillis()) {
             store.remove(key).apply()
             alarms(context)?.cancel(operation(context, key))
             return
         }
-        store.putString(key, JSONObject().put("at", at).put("title", title).put("words", words).toString()).apply()
+        store.putString(key, JSONObject().put("at", at).put("title", title).put("words", words).put("every", every).toString()).apply()
         schedule(context, key, at)
     }
 
@@ -50,6 +50,13 @@ object RoomNotes {
         val key = intent.data?.schemeSpecificPart ?: return
         val note = read(context, key) ?: return
         context.getSharedPreferences(STORE, Context.MODE_PRIVATE).edit().remove(key).apply()
+        val every = note.optInt("every")
+        if (every > 0) {
+            // By the calendar, so that it keeps its hour when the clocks change.
+            val next = Calendar.getInstance().apply { timeInMillis = note.optLong("at") }
+            do next.add(Calendar.DAY_OF_YEAR, every) while (next.timeInMillis <= System.currentTimeMillis())
+            set(context, key, next.timeInMillis, note.optString("title"), note.optString("words"), every)
+        }
         val manager = context.getSystemService(Context.NOTIFICATION_SERVICE) as? NotificationManager ?: return
         val builder = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             manager.createNotificationChannel(

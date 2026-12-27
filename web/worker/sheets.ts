@@ -78,6 +78,10 @@ export const SHEETS: Record<string, Kind> = {
   sister: { about: ['note'], line: ['name', 'what', 'text'], must: ['name', 'what', 'text'], hidden: [], many: true, lasts: true },
   // A chapter, one verse each (20.10).
   chain: { about: ['ref', 'parts'], line: ['name', 'part'], must: ['name', 'part'], hidden: [], room: ['part', 'parts'], many: true, sound: true, gone: 7 },
+  // Who in the group can be reached tonight. A night is "2027-01-03".
+  watch: { about: ['note'], line: ['name', 'tel', 'night'], must: ['name', 'tel', 'night'], hidden: [], many: true, gone: 7 },
+  // A few recorded words from each, for someone's milestone. Only the maker hears them.
+  chip: { about: ['days', 'day'], line: ['name'], must: ['name'], hidden: ['*'], many: true, sound: true },
   // A group (18.2) or a church (18.9) anyone can find, once looked at.
   near: { about: ['what', 'area', 'spot', 'when', 'words', 'place', 'meet'], line: ['name', 'reach', 'note'], must: ['name', 'reach'], hidden: ['*'], desk: ['yes'], secret: 'meet', listed: true, lasts: true, page: 'riders/near' },
 };

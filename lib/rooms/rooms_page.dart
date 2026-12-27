@@ -84,13 +84,20 @@ class _PhoneWindow implements RoomsWindow {
 
   static const _empty = 'about:blank';
 
-  // Only this page asks, for the microphone, and the phone asks first.
+  // Only this page asks, for the microphone or the camera, and the phone asks
+  // first.
   final controller = WebViewController(
     onPermissionRequest: (request) => unawaited(_allow(request)),
   );
 
   static Future<void> _allow(WebViewPermissionRequest request) async =>
-      await const Device().allowCall(video: false)
+      await (request.types.contains(WebViewPermissionResourceType.microphone)
+              ? const Device().allowCall(
+                  video: request.types.contains(
+                    WebViewPermissionResourceType.camera,
+                  ),
+                )
+              : const Device().allowCamera())
       ? request.grant()
       : request.deny();
 
@@ -513,9 +520,31 @@ class _RoomsPageState extends State<RoomsPage> {
         final allowed = title.isEmpty || await device.allowNotifications();
         if (allowed) {
           final words = (value as Map)['words'];
-          await device.setNote(key, at.toInt(), title, '${words ?? ''}');
+          final every = value['every'];
+          await device.setNote(
+            key,
+            at.toInt(),
+            title,
+            '${words ?? ''}',
+            every: every is num ? every.toInt() : 0,
+          );
         }
         return allowed;
+      case (
+        'callButton',
+        {'name': final String name, 'phone': final String phone},
+      ):
+        return device?.callButton(
+          name,
+          phone,
+          add: (value as Map)['add'] == true,
+        );
+      case ('nearby', {'places': final List<Object?> places}):
+        if (device == null) return false;
+        if (places.isNotEmpty && !await device.allowNotifications()) {
+          return false;
+        }
+        return device.nearby(jsonEncode(value));
       case ('api', {'method': final String method, 'path': final String path}):
         final asked = value as Map;
         return store.api(
@@ -671,7 +700,7 @@ Map<String, Object?> easeOf(Settings settings, Map<String, Object?> change) {
 /// one person to another; null for any other link.
 (String room, String? carried)? roomLinkIn(String text) {
   final match = RegExp(
-    r'branded4life\.net/StudyBible/(?:easy/(setup)|dads/(homes)|heart/(reciting)|(?:wear|parish|tongues|riders|onair)/(crew|story|visitor|serving|prayerdesk|bridge|rideday|gothome|needhand|near|chain|adopt|sister|remembered|missed|dedicate))(?:#([\w.=-]{1,4000}))?',
+    r'branded4life\.net/StudyBible/(?:easy/(setup)|dads/(homes)|heart/(reciting)|(?:wear|parish|tongues|riders|onair|sober)/(crew|calls|chip|story|visitor|serving|prayerdesk|bridge|rideday|gothome|needhand|near|chain|adopt|sister|remembered|missed|dedicate))(?:#([\w.=-]{1,4000}))?',
   ).firstMatch(text);
   final room = match?[1] ?? match?[2] ?? match?[3] ?? match?[4];
   return room == null ? null : (room, match![5]);

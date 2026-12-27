@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The call button (PersonWidget.kt) and the places to stay away from (StayAway.kt) -->
+<resources>
+    <string name="person_name">Chiama la mia persona</string>
+    <string name="person_description">Un pulsante che chiama chi ti è fidato</string>
+    <string name="person_call">Chiama</string>
+    <string name="stay_away_name">Luoghi da evitare</string>
+</resources>

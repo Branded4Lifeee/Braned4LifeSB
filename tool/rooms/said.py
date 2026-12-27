@@ -46,6 +46,13 @@ for i, (_, voice, words, *_) in enumerate(live.BARTIMAEUS, 1):
     say(f'bar-{i}', voice, words)
 for i, (_, voice, words) in enumerate(live.CAMPFIRE, 1):
     say(f'fire-{i}', voice, words)
+for i, words in enumerate(live.SIT, 1):
+    say(f'sit-{i}', 'gravel', words)
+for k, voice, _, words, _ in live.CLIPS:
+    for i, x in enumerate(words, 1):
+        say(f'clip-{k}-{i}', voice, x)
 
 if __name__ == '__main__':
-    print(json.dumps({k: v for k, v in LINES.items() if not (MADE / f'{k}.mp3').exists()}, ensure_ascii=False, indent=1))
+    # Recorded, and not for the pages.
+    have = set((Path(__file__).with_name('said-done.txt')).read_text().split())
+    print(json.dumps({k: v for k, v in LINES.items() if not (MADE / f'{k}.mp3').exists() and k not in have}, ensure_ascii=False, indent=1))

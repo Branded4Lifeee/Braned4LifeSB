@@ -320,7 +320,7 @@
     <SyncPanel {joinCode} />
   {:else}
     <div class="welcome">
-      <img src={at('brand/mark.webp')} alt="" width="72" height="72" />
+      <img src={at('brand/badge.webp')} alt="" width="132" height="132" />
       <p class="headline">{t('Your notes on every device')}</p>
       <p class="lead">{t('Keep your notes on every device, write to friends and join groups. Reading and study need no account.')}</p>
     </div>

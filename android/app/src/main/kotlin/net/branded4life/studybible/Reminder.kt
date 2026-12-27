@@ -67,6 +67,10 @@ object Reminder {
             RoomNotes.onDue(context, intent)
             return
         }
+        if (intent.action == StayAway.NEAR) {
+            StayAway.onNear(context, intent)
+            return
+        }
         if (intent.action == RoomNotes.ANSWER) {
             RoomNotes.onAnswer(context, intent)
             return
@@ -75,6 +79,7 @@ object Reminder {
         if (intent.action != DUE) {
             VerseAlarm.schedule(context)
             RoomNotes.scheduleAll(context)
+            StayAway.watch(context)
         }
         if (intent.action == DUE && saved(context) >= 0) show(context)
         // Restarts, app updates and clock changes drop or misplace the alarm.

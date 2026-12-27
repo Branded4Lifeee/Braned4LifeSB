@@ -27,6 +27,7 @@
     <button role="tab" aria-selected={page === 'terms'} class:on={page === 'terms'} onclick={() => open('terms')}>Terms</button>
   </div>
 
+  <img class="badge" src="{import.meta.env.BASE_URL}brand/badge.webp" alt="Branded 4 Life" width="190" height="190" />
   {#if page === 'privacy'}
     <article>
       <h1>Privacy</h1>
@@ -207,6 +208,7 @@
   .tabs { display: flex; margin: var(--space-3) 0 var(--space-5); border: 1px solid var(--line); border-radius: 999px; overflow: hidden; }
   .tabs button { flex: 1; min-height: 44px; border: none; background: none; color: var(--text); font: inherit; cursor: pointer; }
   .tabs button.on { background: var(--accent); color: var(--base); font-weight: 600; }
+  .badge { display: block; margin: var(--space-5) auto; }
   h1 { font-family: var(--heading-font), serif; font-size: clamp(2.2rem, 9vw, 3.2rem); margin: 0 0 var(--space-3); line-height: 1.1; }
   h2 { font-size: 1.1rem; margin: var(--space-5) 0 var(--space-2); }
   .lead { font-size: 1.1rem; }

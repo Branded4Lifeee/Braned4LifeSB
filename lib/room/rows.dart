@@ -77,6 +77,7 @@ final roomRows = <RoomRow>[
       _p('life/walkpray', msg('Prayer walk'), 't02601', 'walk neighborhood street outside'),
       _p('life/fast', msg('Fasting guide'), 'p437157', 'fasting food daniel fast hunger'),
       _p('now/thanks', msg('Thank you jar'), 'p437821', 'gratitude thankful'),
+      _p('life/jericho', msg('Jericho'), 'd39', 'prayer walk wall joshua trumpet shout march stronghold'),
     ],
   ),
   (
@@ -94,6 +95,7 @@ final roomRows = <RoomRow>[
       _p('life/freedom', msg('Freedom path'), 'p437777', 'addiction recovery porn alcohol relapse sober private'),
       _p('life/swap', msg('Habit swap'), 'd74', 'phone addiction scrolling social media habit screen time'),
       _p('life/sabbath', msg('Sabbath switch'), 't00063', 'rest quiet screen time sunday'),
+      _p('life/mirror', msg('The mirror'), 'd40', 'identity shame selfie camera face worth image of god'),
     ],
   ),
   (
@@ -109,6 +111,18 @@ final roomRows = <RoomRow>[
       _p('sober/meet', msg('Find a meeting'), 'd77', 'celebrate recovery aa na smart al-anon nar-anon meetings treatment rehab helpline'),
       _p('sober/log', msg('The meeting log'), 'd50', 'court sponsor attendance sheet signature meetings print'),
       _p('sober/loved', msg('For the family'), 'd75', 'family addict alcoholic husband wife son daughter enabling boundaries al-anon'),
+      _p('sober/hour', msg('The hard hour'), 'd31', 'craving time trigger diary pattern urge plan schedule'),
+      _p('sober/calls', msg('Who to call'), 'd60', 'call list phone sponsor friend emergency night watch widget button'),
+      _p('sober/sit', msg('Just sit with me'), 'd52', 'lonely alone company quiet fire night comfort'),
+      _p('sober/pulse', msg('Heartbeat psalm'), 'd57', 'pulse heart calm anxiety panic breathe camera psalm'),
+      _p('sober/payday', msg('Payday'), 'd82', 'money cash limit budget spend guard paycheck'),
+      _p('sober/places', msg('Places to stay away from'), 'd6', 'location trigger avoid bar dealer corner map alert'),
+      _p('sober/clear', msg('Clean out day'), 'd38', 'throw away dispose stash drugs bottles numbers delete'),
+      _p('sober/ninety', msg('Ninety in ninety'), 'd46', 'meetings count streak aa na celebrate recovery psalms'),
+      _p('sober/lie', msg('Answer the lie'), 'd68', 'shame accuser devil thoughts voice condemnation temptation'),
+      _p('sober/chip', msg('Chip night'), 'd63', 'milestone celebration recording friends anniversary coin surprise'),
+      _p('sober/scar', msg('Every scar has a story'), 'd73', 'testimony wound healing story body record'),
+      _p('sober/stone', msg('A new name'), 'd92', 'identity white stone revelation labels shame print'),
     ],
   ),
   (
@@ -177,6 +191,7 @@ final roomRows = <RoomRow>[
       _p('wear/coin', msg('A coin you can hold'), 't01391', 'sobriety chip medallion milestone token anniversary'),
       _p('wear/crew', msg('Sizes for a group'), 't01783', 'group order shirt size list sign up crew team'),
       _p('wear/story', msg('The story in the collar'), 't02009', 'tag label qr code story behind the shirt'),
+      _p('wear/ink', msg('Before the ink'), 'd8', 'tattoo hebrew greek stencil verse leviticus skin arm'),
     ],
   ),
   (

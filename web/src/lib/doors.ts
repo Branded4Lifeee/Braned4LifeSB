@@ -54,8 +54,8 @@ export const DOORS: Door[] = [
     first: ['daily/begin', 'prayer', 'journal'],
     sections: [
       { key: 'day', title: msg('Every day'), pages: ['daily/begin', 'prayer', 'light', 'prayerbook', 'daily/deed', 'now/thanks', 'feasts'] },
-      { key: 'mine', title: msg('Your prayers'), pages: ['journal', 'life/letters', 'life/answered', 'listen/pray', 'life/walkpray', 'life/fast'] },
-      { key: 'slow', title: msg('Slow down'), pages: ['now/breathe', 'life/sabbath', 'life/swap', 'life/hand'] },
+      { key: 'mine', title: msg('Your prayers'), pages: ['journal', 'life/letters', 'life/answered', 'listen/pray', 'life/walkpray', 'life/fast', 'life/jericho'] },
+      { key: 'slow', title: msg('Slow down'), pages: ['now/breathe', 'life/sabbath', 'life/swap', 'life/hand', 'life/mirror'] },
     ],
   },
   {
@@ -66,10 +66,11 @@ export const DOORS: Door[] = [
     lit: 1.7,
     first: ['now/sos', 'sober/ride', 'guide'],
     sections: [
-      { key: 'now', title: msg('Right now'), pages: ['now/sos', 'guide', 'now/night', 'listen/battle', 'now/burn', 'now/talk', 'now/rest'] },
-      { key: 'clean', title: msg('Staying clean'), pages: ['sober/ride', 'sober/partner', 'sober/slip', 'sober/meet', 'sober/log', 'sober/year', 'sober/miles', 'sober/strong', 'life/freedom', 'sober/loved'] },
+      { key: 'now', title: msg('Right now'), pages: ['now/sos', 'guide', 'now/night', 'listen/battle', 'now/burn', 'now/talk', 'now/rest', 'sober/calls', 'sober/sit', 'sober/pulse'] },
+      { key: 'clean', title: msg('Staying clean'), pages: ['sober/ride', 'sober/partner', 'sober/slip', 'sober/meet', 'sober/log', 'sober/year', 'sober/miles', 'sober/strong', 'life/freedom', 'sober/loved', 'sober/chip'] },
+      { key: 'ahead', title: msg('Before it comes'), pages: ['sober/hour', 'sober/payday', 'sober/places', 'sober/clear', 'sober/ninety', 'sober/lie'] },
       { key: 'loss', title: msg('Grief'), pages: ['life/grief', 'riders/remembered'] },
-      { key: 'home', title: msg('Starting over'), pages: ['giveout/homeagain', 'life/money'] },
+      { key: 'home', title: msg('Starting over'), pages: ['giveout/homeagain', 'life/money', 'sober/scar', 'sober/stone'] },
     ],
   },
   {
@@ -98,7 +99,7 @@ export const DOORS: Door[] = [
       { key: 'church', title: msg('Church'), pages: ['parish/weekstudy', 'parish/monday', 'parish/screens', 'church', 'sermons', 'live/sermon', 'parish/visitor', 'parish/serving', 'parish/prayerdesk', 'parish/homebound', 'parish/services'] },
       { key: 'group', title: msg('Your group'), pages: ['giveout/startgroup', 'home/kit', 'live/voices'] },
       { key: 'give', title: msg('Hand it out'), pages: ['giveout/prints', 'giveout/flyer', 'giveout/streetcards', 'giveout/shelter', 'home/street', 'home/card', 'discover/stickers', 'make/tap', 'make/print'] },
-      { key: 'wear', title: msg('Wear it'), pages: ['wear/shirt', 'wear/stickers', 'wear/coin', 'wear/crew', 'wear/story'] },
+      { key: 'wear', title: msg('Wear it'), pages: ['wear/shirt', 'wear/stickers', 'wear/coin', 'wear/crew', 'wear/story', 'wear/ink'] },
       { key: 'back', title: msg('Give back'), pages: ['giveback/openbooks', 'giveback/sendbible', 'giveback/lendvoice', 'giveback/inside', 'giveback/seen', 'giveback/nexttongue'] },
     ],
   },

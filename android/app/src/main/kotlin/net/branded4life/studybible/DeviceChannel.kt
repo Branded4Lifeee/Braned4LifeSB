@@ -166,9 +166,28 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
                     call.argument<Number>("at")?.toLong() ?: 0L,
                     call.argument<String>("title") ?: "",
                     call.argument<String>("words") ?: "",
+                    call.argument<Number>("every")?.toInt() ?: 0,
                 )
                 result.success(null)
             }
+            "callButton" -> {
+                PersonWidget.set(
+                    activity.applicationContext,
+                    call.argument<String>("name") ?: "",
+                    call.argument<String>("phone") ?: "",
+                )
+                result.success(call.argument<Boolean>("add") == true && Widgets.pin(activity, "person"))
+            }
+            "nearby" -> {
+                val plan = call.arguments as? String ?: "{}"
+                val app = activity.applicationContext
+                if (org.json.JSONObject(plan).optJSONArray("places")?.length() ?: 0 == 0) {
+                    result.success(StayAway.set(app, plan))
+                } else {
+                    senses.always { yes -> result.success(yes && StayAway.set(app, plan)) }
+                }
+            }
+            "allowCamera" -> allowCall(true, result, false)
             else -> result.notImplemented()
         }
     }
@@ -405,12 +424,14 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
     /**
      * Asks for what a call needs: the microphone, the camera for video, and on
      * Android 12 and later the Bluetooth headset (calls crash without it when
-     * one is paired). True when the microphone may be used.
+     * one is paired). True when the microphone may be used. Without [sound] it
+     * is the camera alone, and true when that may be used.
      */
-    private fun allowCall(video: Boolean, result: MethodChannel.Result) {
-        val want = mutableListOf(Manifest.permission.RECORD_AUDIO)
+    private fun allowCall(video: Boolean, result: MethodChannel.Result, sound: Boolean = true) {
+        val want = mutableListOf<String>()
+        if (sound) want += Manifest.permission.RECORD_AUDIO
         if (video) want += Manifest.permission.CAMERA
-        if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) want += Manifest.permission.BLUETOOTH_CONNECT
+        if (sound && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) want += Manifest.permission.BLUETOOTH_CONNECT
         val missing = want.filter { activity.checkSelfPermission(it) != PackageManager.PERMISSION_GRANTED }
         if (missing.isEmpty()) {
             result.success(true)
@@ -421,10 +442,12 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
             return
         }
         callWaiting = result
+        callNeeds = if (sound) Manifest.permission.RECORD_AUDIO else Manifest.permission.CAMERA
         activity.requestPermissions(missing.toTypedArray(), CALL)
     }
 
     private var callWaiting: MethodChannel.Result? = null
+    private var callNeeds = Manifest.permission.RECORD_AUDIO
 
     /** Returns false if the answer is someone else's. */
     fun onPermission(code: Int, grants: IntArray): Boolean {
@@ -432,7 +455,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
         if (code == CALL) {
             val result = callWaiting ?: return true
             callWaiting = null
-            result.success(activity.checkSelfPermission(Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED)
+            result.success(activity.checkSelfPermission(callNeeds) == PackageManager.PERMISSION_GRANTED)
             return true
         }
         if (code != NOTIFY) return false

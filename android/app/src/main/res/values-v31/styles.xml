@@ -2,5 +2,6 @@
 <resources>
     <style name="LaunchTheme" parent="@android:style/Theme.Light.NoTitleBar">
         <item name="android:windowSplashScreenBackground">@color/brand_deep</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@drawable/opening_badge</item>
     </style>
 </resources>

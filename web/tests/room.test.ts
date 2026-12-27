@@ -16,15 +16,15 @@ const file = (id: string) => {
 };
 
 describe('the screening room', () => {
-  it('has every page of the jump menu in one row, with a picture of its own', () => {
+  it('has every page of the jump menu in one row, with a picture no other page of the row has', () => {
     // Explore and Study are menus; the rows take their place.
     const pages = PAGES.map((p) => p.view).filter((v) => v !== 'explore' && v !== 'study');
     expect(pages.filter((v) => !inRows.includes(v))).toEqual([]);
     expect(inRows.filter((v) => v !== 'siege' && !pageOf(v))).toEqual([]);
     expect(new Set(inRows).size).toBe(inRows.length);
     expect(inRows.filter((v) => !PICTURE[v])).toEqual([]);
-    // The free pictures ran out at "On the radio": four of its pages share one with a page in another row.
-    expect(new Set(Object.values(PICTURE)).size).toBeGreaterThanOrEqual(Object.keys(PICTURE).length - 4);
+    // There are more pages than free pictures now: two may share one, but never in the same row.
+    for (const [key, r] of Object.entries(ROWS)) expect(new Set(r.pages.map((v) => PICTURE[v])).size, key).toBe(r.pages.length);
   });
   it('shows every row under Everything, and nothing twice', () => {
     expect([...CHANNELS[0].rows].sort()).toEqual(Object.keys(ROWS).sort());

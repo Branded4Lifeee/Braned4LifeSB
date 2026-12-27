@@ -92,11 +92,13 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('answered', msg('Answered prayer sky'), msg('A star for every prayer that was answered'), Icons.star_border),
       _room('walkpray', msg('Prayer walk'), msg('What to pray for as you pass each place'), Icons.route_outlined),
       _room('fast', msg('Fasting guide'), msg('A plan, prayer times and when not to'), Icons.schedule),
+      _room('jericho', msg('Jericho'), msg('Name what should fall, then walk around it for seven days'), Icons.fort_outlined),
     ]),
     (msg('Slow down'), [
       _room('swap', msg('Habit swap'), msg('A verse first, when you reach for that app'), Icons.swap_horiz),
       _room('sabbath', msg('Sabbath switch'), msg('The app goes quiet for a day'), Icons.bedtime_outlined),
       _room('hand', msg('Handwriting mode'), msg('Copy Scripture by hand, into a book of your own'), Icons.draw_outlined),
+      _room('mirror', msg('The mirror'), msg('Your own face, and who God says you are'), Icons.face_outlined),
     ]),
   ],
   'home': [
@@ -129,11 +131,27 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('ride', msg('Ride it out'), msg('Ten minutes with a craving, with a voice beside you'), Icons.waves),
       _room('slip', msg('The slip plan'), msg('What to do in the next 24 hours, written beforehand'), Icons.assignment_outlined),
       _room('strong', msg('A letter from you, sober'), msg('Record it on a strong day, hear it on a weak one'), Icons.mic_none),
+      _room('calls', msg('Who to call'), msg('Three people in order, and who is up tonight'), Icons.phone_in_talk),
+      _room('sit', msg('Just sit with me'), msg('A low fire, some company, no advice'), Icons.local_fire_department),
+      _room('pulse', msg('Heartbeat psalm'), msg('A psalm that slows down with your heart'), Icons.favorite_border),
     ]),
     (msg('With other people'), [
       _room('meet', msg('Find a meeting'), msg('Celebrate Recovery, AA, NA and others, near you'), Icons.place_outlined),
       _room('log', msg('The meeting log'), msg('Dates and places, with a sheet to print and sign'), Icons.edit_calendar_outlined),
       _room('loved', msg('For the family'), msg('When someone you love is still using'), Icons.volunteer_activism_outlined),
+      _room('chip', msg('Chip night'), msg('The voices of your people, on your milestone'), Icons.stars),
+    ]),
+    (msg('Before it comes'), [
+      _room('hour', msg('The hard hour'), msg('A plan for the time it always comes'), Icons.hourglass_bottom),
+      _room('payday', msg('Payday'), msg('What happens to the money, decided before it comes'), Icons.payments),
+      _room('places', msg('Places to stay away from'), msg('The phone speaks up before you get there'), Icons.wrong_location_outlined),
+      _room('clear', msg('Clean out day'), msg('The house, the truck and the phone, with a friend'), Icons.delete_sweep_outlined),
+      _room('ninety', msg('Ninety in ninety'), msg('Ninety meetings in ninety days, a psalm for each'), Icons.event_available),
+      _room('lie', msg('Answer the lie'), msg('Say Scripture back until the voice goes quiet'), Icons.record_voice_over),
+    ]),
+    (msg('A new story'), [
+      _room('scar', msg('Every scar has a story'), msg('Touch where it is, and tell what God did'), Icons.healing),
+      _room('stone', msg('A new name'), msg('Cross out what they called you, print what God calls you'), Icons.edit_note),
     ]),
   ],
   'heart': [
@@ -213,6 +231,7 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('shirt', msg('Your verse on a shirt'), msg('Pick any verse and see it on cloth'), Icons.checkroom_outlined),
       _room('stickers', msg('Stickers and patches'), msg('For a helmet, a toolbox or a jacket'), Icons.sell_outlined),
       _room('coin', msg('A coin you can hold'), msg('For a mark on the road, in paper or metal'), Icons.paid_outlined),
+      _room('ink', msg('Before the ink'), msg('A verse tattoo in Hebrew or Greek, checked, with a stencil'), Icons.draw_outlined),
     ]),
     (msg('With others'), [
       _room('crew', msg('Sizes for a group'), msg('One link, everyone picks, one order'), Icons.playlist_add_outlined),

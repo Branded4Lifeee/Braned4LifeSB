@@ -24,6 +24,7 @@ enum WidgetOpen {
   picture,
   signin,
   sos,
+  room,
 }
 
 class WidgetTarget {
@@ -36,7 +37,8 @@ class WidgetTarget {
 
   /// The shared words, when [open] is [WidgetOpen.shared], or the link back
   /// when it is [WidgetOpen.signin], or which of the four emergency buttons
-  /// was tapped when it is [WidgetOpen.sos].
+  /// was tapped when it is [WidgetOpen.sos], or the page of the rooms when it
+  /// is [WidgetOpen.room].
   final String? text;
 
   /// The shared picture, when [open] is [WidgetOpen.picture].
@@ -49,8 +51,12 @@ class WidgetTarget {
     if (from['open'] case final String open when open.startsWith('sos:')) {
       return WidgetTarget(WidgetOpen.sos, null, open.substring(4));
     }
+    // "room:calls", from the call button and a place to stay away from.
+    if (from['open'] case final String open when open.startsWith('room:')) {
+      return WidgetTarget(WidgetOpen.room, null, open.substring(5));
+    }
     final open = WidgetOpen.values.asNameMap()[from['open']];
-    if (open == null) return null;
+    if (open == null || open == WidgetOpen.room) return null;
     if (open == WidgetOpen.shared || open == WidgetOpen.signin) {
       final text = from['text'];
       return text is String && text.trim().isNotEmpty

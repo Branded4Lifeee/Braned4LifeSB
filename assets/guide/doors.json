@@ -178,7 +178,8 @@
       "life/answered",
       "listen/pray",
       "life/walkpray",
-      "life/fast"
+      "life/fast",
+      "life/jericho"
      ]
     },
     {
@@ -188,7 +189,8 @@
       "now/breathe",
       "life/sabbath",
       "life/swap",
-      "life/hand"
+      "life/hand",
+      "life/mirror"
      ]
     }
    ]
@@ -215,7 +217,10 @@
       "listen/battle",
       "now/burn",
       "now/talk",
-      "now/rest"
+      "now/rest",
+      "sober/calls",
+      "sober/sit",
+      "sober/pulse"
      ]
     },
     {
@@ -231,7 +236,20 @@
       "sober/miles",
       "sober/strong",
       "life/freedom",
-      "sober/loved"
+      "sober/loved",
+      "sober/chip"
+     ]
+    },
+    {
+     "key": "ahead",
+     "title": "Before it comes",
+     "pages": [
+      "sober/hour",
+      "sober/payday",
+      "sober/places",
+      "sober/clear",
+      "sober/ninety",
+      "sober/lie"
      ]
     },
     {
@@ -247,7 +265,9 @@
      "title": "Starting over",
      "pages": [
       "giveout/homeagain",
-      "life/money"
+      "life/money",
+      "sober/scar",
+      "sober/stone"
      ]
     }
    ]
@@ -402,7 +422,8 @@
       "wear/stickers",
       "wear/coin",
       "wear/crew",
-      "wear/story"
+      "wear/story",
+      "wear/ink"
      ]
     },
     {

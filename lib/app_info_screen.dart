@@ -32,7 +32,7 @@ class AppInfoScreen extends StatelessWidget {
         children: [
           Center(
             child: ExcludeSemantics(
-              child: Image.asset('assets/brand/mark.webp', height: 132),
+              child: Image.asset('assets/brand/badge.webp', height: 190),
             ),
           ),
           const SizedBox(height: 8),

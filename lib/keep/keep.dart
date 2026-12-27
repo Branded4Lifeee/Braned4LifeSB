@@ -26,6 +26,7 @@ const keepAsks = {
   'asset',
   'engravings',
   'links',
+  'original',
   'names',
   'walls',
   'saveWall',
@@ -33,7 +34,7 @@ const keepAsks = {
   'tag',
 };
 
-final _asset = RegExp(r'^(fonts/[\w-]+\.ttf|art/thumb/\d{3}\.webp)$');
+final _asset = RegExp(r'^(fonts/[\w-]+\.ttf|sounds/[a-z-]+\.mp3|art/thumb/\d{3}\.webp)$');
 
 /// The room's question [what], answered; null when there is no answer.
 Future<Object?> keepFound(
@@ -63,7 +64,11 @@ Future<Object?> keepFound(
       if (!_asset.hasMatch(name)) return null;
       final data = await rootBundle.load('assets/$name');
       return writeRoomFile((
-        type: name.endsWith('.ttf') ? 'font/ttf' : 'image/webp',
+        type: switch (name.split('.').last) {
+          'ttf' => 'font/ttf',
+          'mp3' => 'audio/mpeg',
+          _ => 'image/webp',
+        },
         bytes: data.buffer.asUint8List(data.offsetInBytes, data.lengthInBytes),
       ));
     case ('engravings', _):
@@ -79,6 +84,14 @@ Future<Object?> keepFound(
           for (final each in _verses(link))
             '${repository.book(link.target.book).code} '
                 '${link.target.chapter}:$each',
+      ];
+    case ('original', {'book': final int book, 'chapter': final int chapter}):
+      final verse = (value as Map)['verse'];
+      return [
+        for (final word in repository.wordsAt(
+          Passage(book, chapter, verse is int ? verse : 1),
+        ))
+          {'t': word.text, 'say': word.translit, 'gloss': word.gloss},
       ];
     case ('names', final String like):
       return [

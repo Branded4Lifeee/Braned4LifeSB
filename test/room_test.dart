@@ -70,11 +70,14 @@ void main() {
     await tester.pumpAndSettle();
   }
 
-  test('every page has one poster, a picture of its own and a way in', () async {
+  test('every page has one poster, a picture and a way in', () async {
     final all = [for (final row in roomRows) ...row.pages];
     final views = {for (final page in all) page.view};
     expect(views.length, all.length);
-    expect({for (final page in all) page.picture}.length, all.length);
+    // There are more pages than free pictures: two may share one, not in a row.
+    for (final row in roomRows) {
+      expect({for (final page in row.pages) page.picture}.length, row.pages.length, reason: row.key);
+    }
     final known = pages(await settings());
     for (final page in all) {
       expect(

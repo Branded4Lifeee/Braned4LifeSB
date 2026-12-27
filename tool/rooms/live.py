@@ -38,7 +38,7 @@ You are not what they called you. If you are in Christ, you are new. The old has
 He is not ashamed of you. He is glad over you, and He sings.|ZEP 3:17
 You are His child. That is not a figure of speech.|1JN 3:1
 He is not finished with you. What He started, He will complete.|PHP 1:6
-Nothing can take you out of His hand. Not last night, and not tomorrow.|ROM 8:38
+Nothing can take you out of His hand. Not last night, and not tomorrow.|ROM 8:39
 Now say it back, out loud, to that face. I am loved. I am forgiven. I am His.
 '''
 
@@ -167,4 +167,35 @@ CAMPFIRE = [
     ('Narrator', 'gravel', 'It was quiet. And then a voice came up out of the dark.'),
     ('Daniel', 'm2', 'O king, may you live forever! My God sent His angel and shut the mouths of the lions. They have not hurt me.'),
     ('Narrator', 'gravel', 'They lifted him out. There was not a scratch on him, because he had trusted in his God.'),
+]
+
+# Ten short clips to post (tool/clips): key, who says it, picture, then what is
+# said and shown, one line at a time, and where it leads
+CLIPS = [
+    ('ink', 'gravel', 52, ['You want a verse on your arm, in Hebrew.', 'Copied wrong, it comes out backwards. And it stays that way.', 'Type the verse. See what it says. Print the stencil.', 'It is free.'], 'wear/ink'),
+    ('jericho', 'gravel', 20, ['Name the thing you want to see fall.', 'Then walk around it. Once a day, for six days.', 'On the seventh day, seven times.', 'And then you shout.'], 'life/jericho'),
+    ('mirror', 'roots', 75, ['Look up. Look at your own eyes.', 'This is the face God sees right now.', 'You are not what they called you.', 'Go hold up the mirror.'], 'life/mirror'),
+    ('ride', 'gravel', 64, ['It is pulling at you right now.', 'Give me ten minutes. That is all.', 'It climbs, it breaks, and it goes out.', 'I will stay the whole way.'], 'sober/ride'),
+    ('finished', 'gravel', 88, ['The last thing Jesus said was one word.', 'Tetelestai.', 'It means finished. Paid. Nothing left to do.', 'So quit trying to pay it again.'], 'read'),
+    ('plans', 'roots', 46, ['You know this one. Plans to prosper you.', 'It was written to people who had lost everything.', 'And the verse before it says, wait seventy years.', 'Read what stands around it.'], 'daily/around'),
+    ('home', 'gravel', 59, ['First day out. Everybody has an opinion.', 'You need a bed, a phone, and one safe person.', 'One small step a day, for thirty days.', 'You are not doing this alone.'], 'giveout/homeagain'),
+    ('radio', 'gravel', 63, ['No ads. No yelling. No one selling you anything.', 'The whole Bible, read aloud, day and night.', 'And rough road gospel for the ones who came the hard way.', 'Turn it on and ride.'], 'radio'),
+    ('sleep', 'roots', 91, ['It is two in the morning, and you are still up.', 'Put the phone face down.', 'I will read to you until you are asleep.', 'He gives His beloved sleep.'], 'listen/sleep'),
+    ('books', 'gravel', 36, ['Two hundred and thirty two books.', 'The Bible, and the books most people never get to read.', 'No account. No ads. No price.', 'Come and see.'], 'library'),
+]
+
+# Just sit with me: no advice, and no promises. The first three once, the rest round and round.
+SIT = [
+    'Pull up a seat. You do not have to say a thing.',
+    'I am not going to tell you what to do tonight.',
+    'I am here. That is all this is.',
+    'Listen to that wood pop.',
+    'You can put it down for a minute. Whatever it is you are carrying.',
+    'Still here.',
+    'It is all right if it hurts. It is all right if you feel nothing.',
+    'There is no hurry. The fire has plenty left.',
+    'You are not too much for this fire.',
+    'If you want a real voice, there is a button right there. I will not mind.',
+    'Long night. You are still in it. So am I.',
+    'He sat by a fire too, on a beach, and cooked breakfast for a man who had let Him down.',
 ]

@@ -11,6 +11,7 @@
     <uses-permission android:name="android.permission.USE_EXACT_ALARM"/>
     <uses-permission android:name="android.permission.USE_FULL_SCREEN_INTENT"/>
     <uses-permission android:name="android.permission.CAMERA"/>
+    <uses-permission android:name="android.permission.VIBRATE"/>
     <uses-permission android:name="android.permission.RECORD_AUDIO"/>
     <uses-permission android:name="android.permission.MODIFY_AUDIO_SETTINGS"/>
     <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
@@ -21,6 +22,8 @@
     <uses-permission android:name="android.permission.ACTIVITY_RECOGNITION"/>
     <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION"/>
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION"/>
+    <!-- Only for "Places to stay away from", and only once someone turns it on. -->
+    <uses-permission android:name="android.permission.ACCESS_BACKGROUND_LOCATION"/>
     <!-- Tap cards (lib/keep/). -->
     <uses-permission android:name="android.permission.NFC"/>
     <uses-feature android:name="android.hardware.nfc" android:required="false"/>
@@ -58,7 +61,7 @@
                 <category android:name="android.intent.category.LAUNCHER"/>
             </intent-filter>
             <intent-filter><action android:name="android.intent.action.SEND"/><category android:name="android.intent.category.DEFAULT"/><data android:mimeType="text/plain"/><data android:mimeType="image/*"/></intent-filter>
-            <intent-filter android:autoVerify="true"><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="https"/><data android:host="branded4life.net"/><data android:host="www.branded4life.net"/><data android:pathPrefix="/s/"/><data android:pathPrefix="/t/"/><data android:pathPrefix="/StudyBible/group/"/><data android:pathPrefix="/StudyBible/messages/"/><data android:pathPrefix="/StudyBible/live"/><data android:pathPrefix="/StudyBible/easy/setup"/><data android:pathPrefix="/StudyBible/dads/homes"/><data android:pathPrefix="/StudyBible/heart/reciting"/><data android:pathPrefix="/StudyBible/wear/crew"/><data android:pathPrefix="/StudyBible/wear/story"/><data android:pathPrefix="/StudyBible/parish/serving"/><data android:pathPrefix="/StudyBible/parish/prayerdesk"/><data android:pathPrefix="/StudyBible/tongues/bridge"/><data android:pathPrefix="/StudyBible/riders/"/><data android:pathPrefix="/StudyBible/onair/"/></intent-filter>
+            <intent-filter android:autoVerify="true"><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="https"/><data android:host="branded4life.net"/><data android:host="www.branded4life.net"/><data android:pathPrefix="/s/"/><data android:pathPrefix="/t/"/><data android:pathPrefix="/StudyBible/group/"/><data android:pathPrefix="/StudyBible/messages/"/><data android:pathPrefix="/StudyBible/live"/><data android:pathPrefix="/StudyBible/easy/setup"/><data android:pathPrefix="/StudyBible/dads/homes"/><data android:pathPrefix="/StudyBible/heart/reciting"/><data android:pathPrefix="/StudyBible/wear/crew"/><data android:pathPrefix="/StudyBible/wear/story"/><data android:pathPrefix="/StudyBible/parish/serving"/><data android:pathPrefix="/StudyBible/parish/prayerdesk"/><data android:pathPrefix="/StudyBible/tongues/bridge"/><data android:pathPrefix="/StudyBible/riders/"/><data android:pathPrefix="/StudyBible/onair/"/><data android:pathPrefix="/StudyBible/sober/calls"/><data android:pathPrefix="/StudyBible/sober/chip"/></intent-filter>
             <intent-filter><action android:name="android.intent.action.VIEW"/><category android:name="android.intent.category.DEFAULT"/><category android:name="android.intent.category.BROWSABLE"/><data android:scheme="b4l" android:host="signin"/></intent-filter>
             <meta-data android:name="flutter_deeplinking_enabled" android:value="false"/>
             <meta-data android:name="android.app.shortcuts" android:resource="@xml/shortcuts"/>
@@ -93,6 +96,12 @@
         <service android:name=".VerseTileService" android:exported="true" android:label="@string/tile_label" android:icon="@drawable/ic_reminder" android:permission="android.permission.BIND_QUICK_SETTINGS_TILE"><intent-filter><action android:name="android.service.quicksettings.action.QS_TILE"/></intent-filter></service>
         <service android:name=".CarService" android:exported="true"><intent-filter><action android:name="android.media.browse.MediaBrowserService"/></intent-filter></service>
         <meta-data android:name="com.google.android.gms.car.application" android:resource="@xml/automotive_app_desc"/>
+        <receiver android:name=".PersonWidget" android:exported="false" android:label="@string/person_name">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/person_info"/>
+        </receiver>
         <receiver android:name=".SosWidget" android:exported="false" android:label="@string/sos_name">
             <intent-filter>
                 <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
