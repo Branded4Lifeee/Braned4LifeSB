@@ -3,10 +3,14 @@ package net.branded4life.studybible
 import android.content.Context
 import android.media.AudioAttributes
 import android.media.AudioFormat
+import android.media.AudioFocusRequest
+import android.media.AudioManager
 import android.media.AudioTrack
 import android.media.MediaCodec
 import android.media.MediaExtractor
 import android.media.MediaFormat
+import android.media.MediaPlayer
+import android.os.Build
 import android.os.Handler
 import android.os.Looper
 import android.os.Process
@@ -39,12 +43,98 @@ class SoundsChannel(private val context: Context) : MethodChannel.MethodCallHand
             }
             "ready" -> Sounds.ready(context, call.argument<List<String>>("names")!!)
             "stop" -> Sounds.stop()
+            "speak" -> {
+                // Answers when it has been heard through, or stopped.
+                Speech.play(context, call.argument<String>("path")!!) { result.success(null) }
+                return
+            }
+            "hush" -> Speech.stop(context)
             else -> {
                 result.notImplemented()
                 return
             }
         }
         result.success(null)
+    }
+}
+
+/**
+ * Siege speaking (lib/siege/voice/gravel.dart): one file for each sentence, one
+ * after another. Whatever else is playing on the phone waits meanwhile. Called
+ * only on the main thread.
+ */
+object Speech {
+    private var player: MediaPlayer? = null
+    private var ended: (() -> Unit)? = null
+    private var focus: AudioFocusRequest? = null
+    private val main = Handler(Looper.getMainLooper())
+
+    private val speech = AudioAttributes.Builder()
+        .setUsage(AudioAttributes.USAGE_MEDIA)
+        .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH)
+        .build()
+
+    fun play(context: Context, path: String, done: () -> Unit) {
+        end()
+        main.removeCallbacksAndMessages(null)
+        takeFocus(context)
+        ended = done
+        val next = MediaPlayer()
+        player = next
+        next.setOnCompletionListener { over(context, it) }
+        next.setOnErrorListener { it, _, _ ->
+            over(context, it)
+            true
+        }
+        try {
+            next.setAudioAttributes(speech)
+            next.setDataSource(path)
+            next.prepare()
+            next.start()
+        } catch (error: Exception) {
+            android.util.Log.w("Speech", "A sentence was not played", error)
+            over(context, next)
+        }
+    }
+
+    fun stop(context: Context) {
+        end()
+        giveBackFocus(context)
+    }
+
+    private fun over(context: Context, which: MediaPlayer) {
+        if (which !== player) return
+        end()
+        // The next sentence is a moment away; music comes back if there is none.
+        main.postDelayed({ if (player == null) giveBackFocus(context) }, 1500)
+    }
+
+    private fun end() {
+        player?.release()
+        player = null
+        val done = ended
+        ended = null
+        done?.invoke()
+    }
+
+    private fun takeFocus(context: Context) {
+        if (focus != null || Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return
+        val request = AudioFocusRequest.Builder(AudioManager.AUDIOFOCUS_GAIN_TRANSIENT)
+            .setAudioAttributes(speech)
+            .setOnAudioFocusChangeListener { change ->
+                // A call, or something else that took over for good.
+                if (change == AudioManager.AUDIOFOCUS_LOSS || change == AudioManager.AUDIOFOCUS_LOSS_TRANSIENT) stop(context)
+            }
+            .build()
+        val manager = context.getSystemService(Context.AUDIO_SERVICE) as AudioManager
+        if (manager.requestAudioFocus(request) == AudioManager.AUDIOFOCUS_REQUEST_GRANTED) focus = request
+    }
+
+    private fun giveBackFocus(context: Context) {
+        val request = focus ?: return
+        focus = null
+        if (Build.VERSION.SDK_INT < Build.VERSION_CODES.O) return
+        (context.getSystemService(Context.AUDIO_SERVICE) as AudioManager).abandonAudioFocusRequest(request)
     }
 }
 

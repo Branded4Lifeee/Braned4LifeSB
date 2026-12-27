@@ -15,7 +15,7 @@ import { openEar, type Ear } from './lib/siege/voice/ear';
 import { toWav } from './lib/siege/voice/sound';
 import { lookups } from './lib/siege/voice/lookups';
 import { pieces } from './lib/siege/voice/spoken';
-import { hushSiege, lookForVoice, removeVoice, sayPieces, SoundOff, unlockSound, voice, wakeVoice } from './lib/siege/voice/voice.svelte';
+import { hushSiege, lookForVoice, removeVoice, sayPieces, SoundOff, speakAsBefore, unlockSound, voice, wakeVoice } from './lib/siege/voice/voice.svelte';
 import { forgetSermon, loadSermon, removeEars, sermon, startListening, stopListening } from './lib/siege/sermon/sermon.svelte';
 
 const tell = (what: object) => (window as { App?: { postMessage(s: string): void } }).App?.postMessage(JSON.stringify(what));
@@ -32,6 +32,7 @@ let turn = 0;
 
 const engine = {
   async begin(code: string) {
+    speakAsBefore();
     await setLang(code as Lang);
     await Promise.all([lookForVoice(), loadSermon()]);
     $effect.root(() => {
@@ -57,6 +58,8 @@ const engine = {
     }
   },
   hush: hushSiege,
+  /** Newer apps speak English by themselves and want the room back. */
+  dropVoice: removeVoice,
   /** Listens for one question. */
   async ask() {
     ear?.cancel();

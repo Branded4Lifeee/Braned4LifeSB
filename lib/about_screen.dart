@@ -99,6 +99,10 @@ class AboutScreen extends StatelessWidget {
       'Hannah, Bella, Emma and Michael are made with Kokoro-82M, Apache License 2.0. github.com/hexgrad/kokoro',
     ),
     (
+      'Siege’s voice',
+      'Gravel is a made voice, not a real person’s.',
+    ),
+    (
       'Voices of the word films, paintings, psalms, scenes and full cast',
       "Computer voices made with Qwen3-TTS, Apache License 2.0. Some are built on the Arabic Speech Corpus by Nawar Halabi, CC BY 4.0, en.arabicspeechcorpus.com, and on the Swahili recordings of Google's WAXAL corpus, CC BY-SA 4.0. None of them is the voice of the person recorded.",
     ),

@@ -18,10 +18,23 @@ const EARS = 'https://huggingface.co/onnx-community/whisper-base/resolve/27a07b4
 const QUICK = 'https://huggingface.co/onnx-community/moonshine-base-ONNX/resolve/b1e9b6aae3c3c7298f10c3798393fdf38e8fbbad';
 // Mozilla's translation models (MPL 2.0), packed with gzip.
 const TONGUES = 'https://storage.googleapis.com/moz-fx-translations-data--303e-prod-translations-data/models';
+// Gravel, Siege's English voice: made by the workflow "Gravel" (tool/voices/live/build.py).
+const GRAVEL = 'https://github.com/Branded4Lifeee/Braned4LifeSB/releases/download/siege-gravel-1';
 const VOICE_FILES: Record<string, { from: string; bytes: number }> = {
   'model-1': { from: `${FROM}/onnx/model_quantized.onnx`, bytes: 92_361_116 },
   'fenrir-1': { from: `${FROM}/voices/am_fenrir.bin`, bytes: 522_240 },
-  // Spanish, from the same maker.
+  'gravel-info-1': { from: `${GRAVEL}/info.json`, bytes: 89_680 },
+  'gravel-main-1': { from: `${GRAVEL}/main-web.onnx`, bytes: 76_341_205 },
+  'gravel-words-1': { from: `${GRAVEL}/words.onnx`, bytes: 16_388_343 },
+  'gravel-flow-1': { from: `${GRAVEL}/flow.onnx`, bytes: 9_962_530 },
+  'gravel-voice-1': { from: `${GRAVEL}/gravel.f32`, bytes: 53_248 },
+  'gravel-mouth-1': { from: `${GRAVEL}/mouth.onnx`, bytes: 22_693_618 },
+  // The same for the app, whose engine wants a few of them in another form (lib/siege/voice/gravel_store.dart).
+  'gravel-app-main-1': { from: `${GRAVEL}/main-app.onnx`, bytes: 76_341_079 },
+  'gravel-app-voice-1': { from: `${GRAVEL}/gravel.onnx`, bytes: 53_389 },
+  'gravel-app-vocab-1': { from: `${GRAVEL}/vocab.json`, bytes: 69_478 },
+  'gravel-app-scores-1': { from: `${GRAVEL}/scores.json`, bytes: 123_616 },
+  // Spanish, from the same maker as the voice before Gravel.
   'alex-1': { from: `${FROM}/voices/em_alex.bin`, bytes: 522_240 },
   // The ears that write a sermon down on the person's own device (src/lib/siege/sermon).
   'ears-read-1': { from: `${EARS}/onnx/encoder_model_quantized.onnx`, bytes: 23_201_314 },

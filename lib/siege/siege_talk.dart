@@ -15,12 +15,20 @@ import 'siege_engine.dart';
 import 'siege_service.dart';
 import 'studio_parts.dart';
 
-/// Opens the engine, and asks before the voice is fetched the first time.
+/// Opens the engine, with its ears to [talk], and asks before the voice is
+/// fetched the first time.
 /// False when it did not come to it; [context] is told why.
-Future<bool> readyToSpeak(BuildContext context, SiegeEngine engine) async {
+Future<bool> readyToSpeak(
+  BuildContext context,
+  SiegeEngine engine, {
+  bool talk = false,
+}) async {
   final tell = ScaffoldMessenger.of(context);
   try {
-    await engine.start(context);
+    // Hearing the person is the page's work.
+    if (talk) await engine.start(context);
+    if (!context.mounted) return false;
+    await engine.prepare(context);
   } on EngineLost {
     tell.showSnackBar(
       SnackBar(
@@ -40,7 +48,7 @@ Future<bool> readyToSpeak(BuildContext context, SiegeEngine engine) async {
               t(
                 'A one-time download of {mb} MB. After that Siege speaks on this device.',
               ),
-              {'mb': voiceMb},
+              {'mb': engine.voiceMb},
             ),
           ),
           actions: [
@@ -65,7 +73,7 @@ Future<void> talkWithSiege(
   SiegeEngine? engine,
 }) async {
   final e = engine ?? SiegeEngine.shared;
-  if (!await readyToSpeak(context, e) || !context.mounted) return;
+  if (!await readyToSpeak(context, e, talk: true) || !context.mounted) return;
   await Navigator.of(context).push(
     MaterialPageRoute<void>(builder: (_) => TalkScreen(siege: siege, engine: e)),
   );

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.19.0 (2026-12-26)
+- Siege speaks as Gravel now, in English, here and on the website. He says each sentence whole and stops at the end of it.
+- The voice runs inside the app. The first time, it gets its files once (126 MB); after that Siege can speak with no signal.
+- In Spanish Siege still speaks as Alex.
+
 ## 2.18.0 (2026-12-26)
 - Explore is six picture doors now: Study, Pray, Hard times, Family, Church and road, Listen and play. Every page is behind one of them.
 - What brings you here? Pick once, and Today puts the right pages first.

@@ -1998,7 +1998,7 @@ class _SiegeSettingsScreenState extends State<SiegeSettingsScreen> {
                 if (!engine.voiceKept && !engine.earsKept)
                   return const SizedBox.shrink();
                 final mb =
-                    (engine.voiceKept ? voiceMb : 0) +
+                    (engine.voiceKept ? engine.voiceMb : 0) +
                     (engine.earsKept ? earsMb : 0);
                 return ListTile(
                   contentPadding: EdgeInsets.zero,

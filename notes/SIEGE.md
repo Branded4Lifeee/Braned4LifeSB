@@ -123,6 +123,17 @@ The owner's rule (2026-12-22): never the phone's or browser's own voice. The own
 - Measured on one processor thread: 1.2 seconds of work for each second of speech, which is why sentences are made side by side.
 - Tests: `web/tests/siege-voice.test.ts`.
 
+### Gravel (2.19.0)
+
+The owner's choice (2026-12-26): in English Siege is Gravel, the radio's host. Spanish stays Alex. The owner's rules: the files come once and are kept, nothing has to stay running anywhere, no paid credits, and nothing in the app or on the website names what the voice is made with, the About page included. The licence (CC BY 4.0) asks for the maker to be named, so the notes of the release siege-gravel-1 do that, beside the files. Keep them.
+
+- `tool/voices/live/build.py` makes the files, from fixed versions and the first ten seconds of `tool/voices/cast/gravel.flac`, and `check.py` holds them against the sizes and sums in the code. The workflow "Gravel" does both and puts them on the release siege-gravel-1. **Run it before a website or an app that wants them goes out.** The site fetches from there into R2 the first time, and gives them at `/api/siege/voice/gravel-*`. A changed file needs a new number in its name.
+- Each sentence is made whole and alone, with 0.6 s after it. The engine puts breaths into pauses, so `clean` silences what is quiet and gives commas their time. Numbers are written out in words first. `spoken`, `clean` and the numbers exist twice, in `web/src/lib/siege/voice/` and `lib/siege/voice/`: change both, the same cases are in both tests.
+- Website: `gravel.worker.ts` runs as two workers, one that decides the sound and one that turns it into a wave, so it keeps ahead of itself on two slow cores.
+- App: `gravel_store.dart` fetches and checks the files, `gravel_maker.dart` runs the engine (package `sherpa_onnx`) off the main thread, `gravel.dart` plays the sentences in order, and Kotlin's `Speech` (Sounds.kt) makes them heard. The engine wants a 73 MB part that listens to a voice to copy; `gravel.onnx` stands in for it and always answers "Gravel".
+- The page `/StudyBible/siege-engine` still does the listening, sermons and Spanish. Apps up to 2.18 speak through it, so it keeps the older English voice for them (`speakAsBefore`). Never remove it.
+- Measured on two server threads: about twice as fast as speech in the app's engine, about 1.4 times in a browser. Not measured on a phone.
+
 ## Courses, Weigh it in Scripture and argue with me (phase 9: B13, B2, B9)
 
 Server: `web/worker/siege/studio.ts` (what is asked for, and how the answer is read back) and `makeInStudio` in `index.ts`. Siege writes lines of a fixed shape ("SIDE A:", "DAY:", "QUIZ:"); lines that do not fit and passages this Bible lacks are dropped, every verse goes through `check.ts`, and a trial with only one side is refused. Page: `web/src/lib/siege/studio/`. Tests: `web/tests/siege-studio.test.ts`.
@@ -159,5 +170,6 @@ Every page of phase 9 is a Flutter page in `lib/siege/`, asking the same server:
 - The voice's 93 MB and the ears' 78 MB are kept in the web view. `web/public/siege-sw.js` minds only that page and keeps its parts, so a sermon can be written down with no signal once the files are there.
 - The phone is asked for the microphone by the app, then the page may use it. Kotlin's `stayOn` (DeviceChannel.kt) keeps the screen on while talking or listening to a sermon.
 - Leaving Siege closes the engine and frees its memory, unless a sermon is being heard. If the voice cannot start, Siege stays silent: the phone's own voice is never used.
+- Since 2.19.0 English is said by the app itself (see Gravel above).
 - Talking shows only with English menus, as on the website.
 - Not tried on a real phone yet: speed of the voice and of sermon listening, and the microphone inside the web view.

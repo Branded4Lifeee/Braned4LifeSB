@@ -36,6 +36,8 @@ android {
             // smaller; Android unpacks it as it installs.
             useLegacyPackaging = true
             excludes += "lib/x86_64/**"
+            // Part of the engine of Siege's voice that the app never calls.
+            excludes += "lib/*/libsherpa-onnx-cxx-api.so"
         }
     }
 

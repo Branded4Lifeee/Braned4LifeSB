@@ -2,18 +2,28 @@
 // the phone or browser comes with: if it cannot speak here, Siege stays silent
 // and the answer is read instead. The files are fetched once, when asked for,
 // and kept on the device.
-import { hasFiles, keepFiles, openFiles } from './files';
+import { dropFiles, hasFiles, keepFiles, openFiles } from './files';
 import { lang } from '../../i18n/index.svelte';
 import { listen, pause as pauseListen } from '../../listen.svelte';
 import type { Piece } from './spoken';
 
-const CACHE = 'siege-voice-1';
-/** Each language Siege speaks has a voice of its own; the rest of the files are shared. */
-const SPEAKS: Record<string, string> = { en: 'fenrir-1', es: 'alex-1' };
-const files = () => ['model-1', SPEAKS[lang.code] ?? SPEAKS.en];
-const BYTES = 92_883_356;
+/**
+ * Siege is Gravel in English (owner, 2026-12-26) and Alex in Spanish. Apps
+ * up to 2.18 open siege-engine.html, which says "93 MB" and keeps the English
+ * voice they came with; newer ones make Gravel themselves.
+ */
+type Voice = 'gravel' | 'fenrir' | 'alex';
+const VOICES: Record<Voice, { cache: string; files: string[]; bytes: number }> = {
+  gravel: { cache: 'siege-gravel-1', files: ['gravel-info-1', 'gravel-main-1', 'gravel-words-1', 'gravel-flow-1', 'gravel-voice-1', 'gravel-mouth-1'], bytes: 125_528_624 },
+  fenrir: { cache: 'siege-voice-1', files: ['model-1', 'fenrir-1'], bytes: 92_883_356 },
+  alex: { cache: 'siege-voice-1', files: ['model-1', 'alex-1'], bytes: 92_883_356 },
+};
+let older = false;
+/** For siege-engine.html. */
+export const speakAsBefore = () => void (older = true);
+export const voiceNow = (): Voice => (lang.code === 'es' ? 'alex' : older ? 'fenrir' : 'gravel');
 /** How many megabytes the voice weighs, for the page to say. */
-export const VOICE_MB = Math.round(BYTES / 1e6);
+export const voiceMB = () => Math.round(VOICES[voiceNow()].bytes / 1e6);
 const SPEED = 0.93;
 const RATE = 24_000;
 
@@ -34,18 +44,23 @@ export const voice = $state({
 });
 
 /** Siege speaks English and Spanish, in browsers that can make sound this way. */
-export const canVoice = () => lang.code in SPEAKS && typeof Worker !== 'undefined' && typeof AudioContext !== 'undefined' && typeof WebAssembly !== 'undefined' && typeof caches !== 'undefined';
+export const canVoice = () => (lang.code === 'en' || lang.code === 'es') && typeof Worker !== 'undefined' && typeof AudioContext !== 'undefined' && typeof WebAssembly !== 'undefined' && typeof caches !== 'undefined';
 
 export async function lookForVoice() {
   if (!canVoice() || voice.kept) return;
   try {
-    voice.kept = await hasFiles(CACHE, files());
+    const { cache, files } = VOICES[voiceNow()];
+    voice.kept = await hasFiles(cache, files);
   } catch {}
 }
 
 async function fetchFiles() {
-  await keepFiles(CACHE, files(), BYTES, (n) => (voice.got = n));
+  const now = voiceNow();
+  const { cache, files, bytes } = VOICES[now];
+  await keepFiles(cache, files, bytes, (n) => (voice.got = n));
   voice.kept = true;
+  // The English voice he had before Gravel makes room.
+  if (now === 'gravel') await dropFiles(VOICES.fenrir.cache, (await hasFiles(VOICES.alex.cache, VOICES.alex.files)) ? ['fenrir-1'] : VOICES.fenrir.files).catch(() => {});
 }
 
 /** Two sentences are made side by side where the device has room, so the voice keeps ahead. */
@@ -55,29 +70,84 @@ function poolSize(): number {
   return room < 4 || cores < 4 ? 1 : cores >= 8 && room >= 8 ? 3 : 2;
 }
 
+/** Something that turns one sentence at a time into sound. */
 interface Maker {
-  worker: Worker;
   busy: boolean;
+  /** `free` is called when it can take the next sentence, `said` with the sound; `lost` when it broke. */
+  say(id: number, text: string, free: () => void, said: (sound: Float32Array) => void, lost: () => void): void;
+  stop(): void;
 }
 let makers: Maker[] = [];
 let waking: Promise<void> | null = null;
-/** The language the makers have their voice for. */
-let madeFor = 'en';
+/** Whose voice the makers have. */
+let madeFor: Voice = 'gravel';
 let ctx: AudioContext | null = null;
 let out: GainNode | null = null;
 
-function start(model: Blob, sound: Blob): Promise<Maker> {
+/** A worker that has loaded what it was given. */
+function wake(worker: Worker, load: object): Promise<Worker> {
   return new Promise((resolve, reject) => {
-    const worker = new Worker(new URL('./speaker.worker.ts', import.meta.url), { type: 'module' });
-    const maker: Maker = { worker, busy: false };
     const fail = (why: string) => {
       worker.terminate();
       reject(new Error(why));
     };
     worker.onerror = (e) => fail(e.message);
-    worker.onmessage = (e) => (e.data.type === 'ready' ? resolve(maker) : fail(e.data.why));
-    worker.postMessage({ type: 'load', model, voice: sound });
+    worker.onmessage = (e) => (e.data.type === 'ready' ? resolve(worker) : fail(e.data.why));
+    worker.postMessage(load);
   });
+}
+
+async function startBefore([model, sound]: Blob[]): Promise<Maker> {
+  const worker = await wake(new Worker(new URL('./speaker.worker.ts', import.meta.url), { type: 'module' }), { type: 'load', model, voice: sound });
+  const speaks = madeFor === 'alex' ? 'es' : 'en';
+  return {
+    busy: false,
+    say(id, text, free, said, lost) {
+      worker.onmessage = (e) => {
+        free();
+        // A sentence that failed is skipped, not left to block the rest.
+        said(e.data.type === 'said' ? e.data.sound : new Float32Array(0));
+      };
+      worker.onerror = lost;
+      worker.postMessage({ type: 'say', id, text, speed: SPEED, lang: speaks });
+    },
+    stop: () => worker.terminate(),
+  };
+}
+
+/** Gravel is two workers: while one makes the sound of a sentence, the other thinks out the next. */
+async function startGravel([info, main, words, flow, sound, mouth]: Blob[]): Promise<Maker> {
+  const make = () => new Worker(new URL('./gravel.worker.ts', import.meta.url), { type: 'module' });
+  const pair = [make(), make()];
+  const stop = () => pair.forEach((w) => w.terminate());
+  try {
+    await Promise.all([wake(pair[0], { type: 'mind', info, main, words, flow, voice: sound }), wake(pair[1], { type: 'mouth', info, mouth })]);
+  } catch (e) {
+    stop();
+    throw e;
+  }
+  const waits = new Map<number, (sound: Float32Array) => void>();
+  let turn = 0;
+  return {
+    busy: false,
+    say(_, text, free, said, lost) {
+      const id = ++turn;
+      waits.set(id, said);
+      const answer = (which: number, sound: Float32Array) => {
+        waits.get(which)?.(sound);
+        waits.delete(which);
+      };
+      pair[0].onmessage = (e) => {
+        if (e.data.type === 'thought') pair[1].postMessage({ type: 'sound', id: e.data.id, text: e.data.text, made: e.data.made }, [e.data.made.buffer]);
+        else answer(e.data.id, new Float32Array(0));
+        free();
+      };
+      pair[1].onmessage = (e) => answer(e.data.id, e.data.type === 'said' ? e.data.sound : new Float32Array(0));
+      pair[0].onerror = pair[1].onerror = lost;
+      pair[0].postMessage({ type: 'think', id, text });
+    },
+    stop,
+  };
 }
 
 /** Must be called from a tap: phones only let a page make sound after one. */
@@ -95,10 +165,10 @@ export function unlockSound(): AudioContext {
 
 /** Gets the voice ready to speak, fetching it the first time. */
 export function wakeVoice(): Promise<void> {
-  if (voice.state === 'ready' && madeFor === lang.code) return Promise.resolve();
+  if (voice.state === 'ready' && madeFor === voiceNow()) return Promise.resolve();
   if (voice.state === 'ready') {
     // The menus changed language: the other voice is fetched and woken.
-    for (const m of makers) m.worker.terminate();
+    for (const m of makers) m.stop();
     makers = [];
     voice.kept = false;
     voice.state = 'off';
@@ -107,15 +177,16 @@ export function wakeVoice(): Promise<void> {
     try {
       voice.state = voice.kept ? 'waking' : 'fetching';
       voice.got = 0;
-      madeFor = lang.code;
+      madeFor = voiceNow();
       await fetchFiles();
       voice.state = 'waking';
-      const [model, sound] = await openFiles(CACHE, files());
-      makers = [await start(model, sound)];
+      const blobs = await openFiles(VOICES[madeFor].cache, VOICES[madeFor].files);
+      const start = madeFor === 'gravel' ? startGravel : startBefore;
+      makers = [await start(blobs)];
       voice.state = 'ready';
       // The others join when they are ready; the voice does not wait for them.
-      for (let i = 1; i < poolSize(); i++)
-        void start(model, sound).then(
+      for (let i = 1; i < (madeFor === 'gravel' ? 1 : poolSize()); i++)
+        void start(blobs).then(
           (m) => {
             makers.push(m);
             pump();
@@ -136,9 +207,9 @@ export function wakeVoice(): Promise<void> {
 
 export async function removeVoice() {
   hushSiege();
-  for (const m of makers) m.worker.terminate();
+  for (const m of makers) m.stop();
   makers = [];
-  await caches.delete(CACHE).catch(() => false);
+  for (const { cache } of Object.values(VOICES)) await caches.delete(cache).catch(() => false);
   voice.kept = false;
   voice.state = 'off';
 }
@@ -149,6 +220,8 @@ interface Run {
   next: number;
   playing: number;
   at: number;
+  /** When it was asked for. */
+  from: number;
   sources: AudioBufferSourceNode[];
   done: () => void;
 }
@@ -163,33 +236,53 @@ function pump() {
     if (m.busy || r.next >= r.list.length || r.next > r.playing + AHEAD) continue;
     const id = r.next++;
     m.busy = true;
-    m.worker.onmessage = (e) => {
+    const free = () => {
       m.busy = false;
-      if (run === r) {
-        // A sentence that failed is skipped, not left to block the rest.
-        r.made[id] = e.data.type === 'said' ? e.data.sound : new Float32Array(0);
-        play(r);
-      }
       pump();
     };
-    m.worker.onerror = () => {
-      makers = makers.filter((x) => x !== m);
-      m.worker.terminate();
-      if (run === r) {
-        r.made[id] = new Float32Array(0);
-        if (!makers.length) {
-          voice.state = 'failed';
-          hushSiege();
-        } else play(r);
-      }
+    const said = (sound: Float32Array) => {
+      if (run !== r) return;
+      r.made[id] = sound;
+      play(r);
+      pump();
     };
-    m.worker.postMessage({ type: 'say', id, text: r.list[id].text, speed: SPEED, lang: madeFor });
+    const lost = () => {
+      makers = makers.filter((x) => x !== m);
+      m.stop();
+      if (run !== r) return;
+      if (makers.length) return said(new Float32Array(0));
+      voice.state = 'failed';
+      hushSiege();
+    };
+    m.say(id, r.list[id].text, free, said, lost);
   }
+}
+
+/** Letters said in a second, to tell how long what is left will take. */
+const LETTERS = 14;
+/** The longest anyone waits for the first word, for the sake of no gaps after it. */
+const PATIENCE = 8;
+
+/**
+ * Whether there is enough to begin. A device slower than speech would leave
+ * gaps between sentences, so it gets a head start, as long as it needs.
+ */
+function enough(r: Run): boolean {
+  if (madeFor !== 'gravel' || r.playing) return true;
+  const ready = r.made.filter(Boolean).length;
+  if (ready === r.list.length) return true;
+  const spent = (performance.now() - r.from) / 1000;
+  const have = r.made.reduce((n, s, i) => n + (s ? s.length / RATE + r.list[i].rest : 0), 0);
+  if (!r.made[0] || !have) return false;
+  const left = r.list.slice(ready).reduce((n, p) => n + p.text.length / LETTERS + p.rest, 0);
+  const made = spent / have;
+  return spent >= PATIENCE || (have >= 1.8 && have >= left * (made - 1));
 }
 
 /** Lines up every sentence that is ready, in order, each after the one before. */
 function play(r: Run) {
   const c = ctx!;
+  if (!enough(r)) return;
   while (r.playing < r.list.length && r.made[r.playing]) {
     const i = r.playing++;
     const sound = r.made[i]!;
@@ -265,7 +358,7 @@ export async function sayPieces(id: number, make: Promise<Piece[]>): Promise<voi
     for (let i = 0; i < 10 && c.state !== 'running'; i++) await new Promise((r) => setTimeout(r, 100));
     if (c.state !== 'running') throw new SoundOff();
     await new Promise<void>((done) => {
-      run = { list, made: [], next: 0, playing: 0, at: 0, sources: [], done };
+      run = { list, made: [], next: 0, playing: 0, at: 0, from: performance.now(), sources: [], done };
       pump();
     });
   } catch (e) {

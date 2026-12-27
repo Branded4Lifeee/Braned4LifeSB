@@ -1,5 +1,5 @@
+import 'dart:async';
 import 'dart:convert';
-import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
 import 'package:flutter/services.dart';
@@ -18,6 +18,8 @@ import 'package:b4l_study_bible/siege/siege_spar.dart';
 import 'package:b4l_study_bible/siege/siege_study.dart';
 import 'package:b4l_study_bible/siege/siege_talk.dart';
 import 'package:b4l_study_bible/siege/siege_weigh.dart';
+import 'package:b4l_study_bible/siege/voice/gravel.dart';
+import 'package:b4l_study_bible/siege/voice/spoken.dart';
 import 'package:b4l_study_bible/study/sermons_screen.dart';
 
 import 'siege_test.dart' show FakeServer, freshSettings, still;
@@ -342,6 +344,37 @@ void main() {
       expect(window.page!.scheme, 'about');
     });
 
+    testWidgets('in English the app says the answer itself, with no page', (tester) async {
+      final gravel = _Said();
+      final engine = SiegeEngine(window: (_, _) => throw StateError('no page is wanted'), gravel: gravel);
+      SiegeHooks.bible = bible.repository;
+      addTearDown(() => SiegeHooks.bible = null);
+      late BuildContext context;
+      late bool ready;
+      await tester.pumpWidget(MaterialApp(home: Scaffold(body: Builder(builder: (c) {
+        context = c;
+        return TextButton(onPressed: () async => ready = await readyToSpeak(context, engine), child: const Text('go'));
+      }))));
+      await tester.tap(find.text('go'));
+      await tester.pumpAndSettle();
+      expect(find.textContaining('126 MB'), findsOneWidget);
+      await tester.tap(find.text('Get the voice'));
+      await tester.pumpAndSettle();
+      expect(ready, isTrue);
+      var over = false;
+      final said = engine.say(7, 'He says it in [[JHN.3.16]].').then((_) => over = true);
+      await tester.pump();
+      expect(engine.saying, 7);
+      expect(gravel.said.single.text, 'He says it in John three, verse sixteen.');
+      expect(over, isFalse);
+      engine.hush();
+      await said;
+      expect(engine.saying, isNull);
+      gravel.broken = true;
+      await expectLater(engine.say(8, 'Yes.'), throwsA(isA<EngineLost>()));
+      expect(engine.saying, isNull);
+    });
+
     testWidgets('a sermon is heard, noted and saved', (tester) async {
       tester.binding.defaultBinaryMessenger.setMockMethodCallHandler(const MethodChannel('b4l/device'), (_) async => null);
       late FakeWindow window;
@@ -390,6 +423,23 @@ void main() {
       expect(find.text('Siege’s voice needs a connection the first time.'), findsOneWidget);
     });
   });
+}
+
+class _Said extends Gravel {
+  List<Piece> said = const [];
+  bool broken = false;
+  Completer<void>? _going;
+  @override
+  Future<void> look() async {}
+  @override
+  Future<void> say(List<Piece> pieces) async {
+    if (broken) throw StateError('no');
+    said = pieces;
+    await (_going = Completer<void>()).future;
+  }
+
+  @override
+  void hush() => _going?.complete();
 }
 
 class _Broken implements EngineWindow {

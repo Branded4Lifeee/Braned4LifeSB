@@ -29,7 +29,7 @@
   import { fromOutside } from './more/library';
   import { settings as appSettings } from '../settings.svelte';
   import Talk from './voice/Talk.svelte';
-  import { canVoice, hushSiege, lookForVoice, removeVoice, sayPieces, unlockSound, voice, VOICE_MB } from './voice/voice.svelte';
+  import { canVoice, hushSiege, lookForVoice, removeVoice, sayPieces, unlockSound, voice, voiceMB } from './voice/voice.svelte';
   import { canHear } from './voice/ear';
   import { lookups } from './voice/lookups';
   import { howTo } from '../guide/howto';
@@ -303,7 +303,7 @@
           </section>
         {/if}
         {#if voice.kept}
-          <p class="quiet small">{t('Siege’s voice is kept on this device ({mb} MB).', { mb: VOICE_MB })} <button class="link" onclick={removeVoice}>{t('Remove it')}</button></p>
+          <p class="quiet small">{t('Siege’s voice is kept on this device ({mb} MB).', { mb: voiceMB() })} <button class="link" onclick={removeVoice}>{t('Remove it')}</button></p>
         {/if}
         <p class="quiet small">{t('Siege is an AI trained on the Bible, made only for this app. It can still make mistakes, so check the verses and talk with your pastor.')}</p>
         <p class="quiet small">{siege.signedIn ? t('Your conversations and the facts you keep are stored in your account until you delete them. Deleting your account removes them.') : t('What you ask is sent to answer it and is not stored on the server. Only a count of questions is kept, for fair use.')}</p>
@@ -422,7 +422,7 @@
       </div>
       {#if wanted}
         <div class="getvoice" role="group" aria-label={t('Siege’s voice')}>
-          <p><strong>{t('Get Siege’s voice?')}</strong> {t('A one-time download of {mb} MB. After that Siege speaks on this device.', { mb: VOICE_MB })}</p>
+          <p><strong>{t('Get Siege’s voice?')}</strong> {t('A one-time download of {mb} MB. After that Siege speaks on this device.', { mb: voiceMB() })}</p>
           <div><button class="yes" onclick={() => useVoice(wanted!)}>{t('Get the voice')}</button><button onclick={() => (wanted = null)}>{t('Not now')}</button></div>
         </div>
       {/if}

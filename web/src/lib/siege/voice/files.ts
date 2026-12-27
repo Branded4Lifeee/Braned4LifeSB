@@ -35,3 +35,8 @@ export async function openFiles(cache: string, files: readonly string[]): Promis
   const c = await caches.open(cache);
   return Promise.all(files.map(async (f) => (await c.match(url(f)))!.blob()));
 }
+
+export async function dropFiles(cache: string, files: readonly string[]) {
+  const c = await caches.open(cache);
+  await Promise.all(files.map((f) => c.delete(url(f))));
+}

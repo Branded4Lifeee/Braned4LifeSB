@@ -1,7 +1,7 @@
 name: b4l_study_bible
 description: English study Bible with original-language subtext.
 publish_to: none
-version: 2.18.0+89
+version: 2.19.0+90
 
 environment:
   sdk: ^3.8.0
@@ -24,6 +24,7 @@ dependencies:
   video_player: ^2.14.1
   flutter_webrtc: ^1.8.0
   record: ^7.2.0
+  sherpa_onnx: ^2.0.4
 
 dev_dependencies:
   flutter_lints: ^6.0.0

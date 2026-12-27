@@ -1,8 +1,9 @@
-/// Siege's own voice and its ears, the same ones as on the website: a small
-/// page of the site (web/src/engine.svelte.ts) runs out of sight and does the
-/// speaking, the listening and the writing down, all on this phone. If it
-/// cannot speak here, Siege stays silent and the answer is read instead: the
-/// phone's own voice is never used.
+/// Siege's own voice and its ears, all on this phone. In English the app
+/// speaks by itself, as Gravel (voice/gravel.dart). The listening, the writing
+/// down and Siege's voice in other languages are the website's: a small page
+/// of the site (web/src/engine.svelte.ts) runs out of sight and does them. If
+/// it cannot speak here, Siege stays silent and the answer is read instead:
+/// the phone's own voice is never used.
 library;
 
 import 'dart:async';
@@ -17,10 +18,12 @@ import 'package:webview_flutter_android/webview_flutter_android.dart';
 import '../device/device.dart';
 import '../i18n/i18n.dart';
 import 'siege_screen.dart';
+import 'voice/gravel.dart';
+import 'voice/gravel_store.dart';
+import 'voice/spoken.dart';
 
-/// How many megabytes each weighs, fetched once (voice.svelte.ts VOICE_MB and
-/// sermon.svelte.ts EARS_MB).
-const voiceMb = 93;
+/// How many megabytes the page's ears weigh, fetched once (sermon.svelte.ts
+/// EARS_MB).
 const earsMb = 78;
 
 /// The page out of sight, or a stand-in in tests.
@@ -91,16 +94,37 @@ class EngineLost implements Exception {
   final String why;
 }
 
+/// "agapē" as "agape": letters without their marks.
+String _plain(String s) => s
+    .replaceAll('ē', 'e')
+    .replaceAll('ō', 'o')
+    .replaceAll('Ē', 'E')
+    .replaceAll('Ō', 'O')
+    .replaceAll(RegExp(r'[^\p{L}\s-]', unicode: true), '');
+
 class SiegeEngine extends ChangeNotifier {
   SiegeEngine({
     this.window = _PhoneEngine.new,
     Future<bool> Function()? microphone,
-  }) : microphone = microphone ?? _askMicrophone;
+    this.gravel,
+  }) : microphone = microphone ?? _askMicrophone {
+    gravel?.addListener(_fromGravel);
+  }
 
   /// The app's one engine.
-  static final shared = SiegeEngine();
+  static final shared = SiegeEngine(gravel: Gravel());
 
   final OpenEngine window;
+
+  /// The English voice, or null in tests of the page's.
+  final Gravel? gravel;
+
+  /// Whether Siege speaks from the app itself now.
+  bool get _inApp => gravel != null && Menus.code == 'en';
+
+  /// How many megabytes the voice weighs, fetched once (voice.svelte.ts for
+  /// the page's).
+  int get voiceMb => _inApp ? gravelMb : 93;
 
   /// Asks the person for the microphone.
   final Future<bool> Function() microphone;
@@ -159,6 +183,23 @@ class SiegeEngine extends ChangeNotifier {
 
   bool get open => _ready?.isCompleted ?? false;
 
+  void _fromGravel() {
+    if (!_inApp) return;
+    final g = gravel!;
+    voiceKept = g.kept;
+    voice = g.state;
+    voiceGot = g.got;
+    heard = g.heard;
+    line = g.line;
+    why = g.why;
+    notifyListeners();
+  }
+
+  /// Gets what speaking needs, and finds out whether the voice is here. The
+  /// page is opened only where it does the speaking. Throws [EngineLost].
+  Future<void> prepare(BuildContext context) =>
+      _inApp ? gravel!.look() : start(context);
+
   /// Opens the page out of sight. Throws [EngineLost].
   Future<void> start(BuildContext context) {
     if (_ready case final ready?) return ready.future;
@@ -205,6 +246,7 @@ class SiegeEngine extends ChangeNotifier {
     _entry?.remove();
     _entry = null;
     _window = null;
+    gravel?.close();
     if (_ready?.isCompleted == false) _ready!.completeError(EngineLost(why));
     _ready = null;
     for (final said in _saying.values) {
@@ -238,9 +280,11 @@ class SiegeEngine extends ChangeNotifier {
     if (json['ready'] == true) {
       _patience?.cancel();
       if (_ready?.isCompleted == false) _ready!.complete();
+      // The voice an older app fetched for the page makes room.
+      if (_inApp) _run('dropVoice?.()');
     }
     double number(Object? x) => x is num ? x.toDouble() : 0;
-    if (json['voice'] case final Map v) {
+    if (json['voice'] case final Map v when !_inApp) {
       voiceKept = v['kept'] == true;
       voice = '${v['state']}';
       voiceGot = number(v['got']);
@@ -295,6 +339,7 @@ class SiegeEngine extends ChangeNotifier {
 
   /// Gets the voice ready to speak, fetching it the first time.
   void wake() {
+    if (_inApp) return gravel!.wake().ignore();
     if (voice != 'ready' && voice != 'fetching') voice = 'waking';
     _run('wake()');
   }
@@ -307,15 +352,50 @@ class SiegeEngine extends ChangeNotifier {
       if (!other.isCompleted) other.complete();
     }
     _saying.clear();
-    final said = _saying[id] = Completer<void>();
     saying = id;
     heard = false;
     notifyListeners();
+    if (_inApp) return _sayHere(id, text);
+    final said = _saying[id] = Completer<void>();
     _run('say($id, ${jsonEncode(text)})');
     return said.future;
   }
 
-  void hush() => _run('hush()');
+  Future<void> _sayHere(int id, String text) async {
+    try {
+      final bible = switch (SiegeHooks.bible) {
+        final repository? => SiegeBible(repository),
+        null => null,
+      };
+      await gravel!.say(
+        piecesOf(
+          text,
+          Lookups(
+            name: (ref) => bible?.name(ref) ?? ref,
+            verse: (ref) => [
+              for (final (_, words) in bible?.verses(ref, most: 6) ?? const [])
+                words,
+            ].join(' '),
+            word: (strong) => _plain(bible?.word(strong)?.translit ?? ''),
+          ),
+        ),
+      );
+    } on Object catch (error) {
+      // Another answer, or a page that closed, is not a voice that failed.
+      if (saying == id) throw EngineLost(gravel!.why.isEmpty ? '$error' : gravel!.why);
+    } finally {
+      if (saying == id) {
+        saying = null;
+        notifyListeners();
+      }
+    }
+  }
+
+  void hush() {
+    if (!_inApp) return _run('hush()');
+    saying = null;
+    gravel!.hush();
+  }
 
   /// Listens until the person stops speaking: the question as a WAV file, or
   /// null when nothing was heard. Throws [EngineLost] without a microphone.
@@ -355,6 +435,7 @@ class SiegeEngine extends ChangeNotifier {
 
   /// Takes the voice and the ears off this phone.
   void remove() {
+    if (gravel case final g?) unawaited(g.remove());
     _run('remove()');
     voiceKept = earsKept = false;
     notifyListeners();

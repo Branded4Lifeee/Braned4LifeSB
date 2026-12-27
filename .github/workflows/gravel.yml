@@ -1,0 +1,35 @@
+# The files Gravel, Siege's English voice, speaks from on a person's own device
+# (tool/voices/live/build.py): kept on the release siege-gravel-1, where the
+# website fetches them once and passes them on. Run it before the website or the
+# app that wants them goes out. If a file changes, raise the number here, in
+# web/worker/siege/hear.ts and in lib/siege/voice/gravel_store.dart.
+name: Gravel
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.13"
+      - run: pip install -q onnx==1.24.0 onnxruntime==1.32.0 soundfile==0.14.0 numpy==2.5.5
+      - run: python3 tool/voices/live/build.py out
+      - name: Check them against what the site and the app expect
+        run: python3 tool/voices/live/check.py out
+      - run: |
+          # A release left half made by an earlier run is replaced.
+          gh release delete siege-gravel-1 --yes --cleanup-tag 2>/dev/null || true
+          gh release create siege-gravel-1 out/* --target "$GITHUB_SHA" --prerelease --latest=false \
+            --title "Siege's voice" \
+            --notes "What Siege speaks from in English, fetched once by the website and the app. Pocket TTS by Kyutai, CC BY 4.0, in the form made by sherpa-onnx, with the voice Gravel."

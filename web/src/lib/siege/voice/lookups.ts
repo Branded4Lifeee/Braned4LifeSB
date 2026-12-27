@@ -5,6 +5,7 @@ import { lang } from '../../i18n/index.svelte';
 import { LIBROS } from '../../i18n/libros';
 import { parseToken } from '../answer';
 import type { Lookups } from './spoken';
+import { voiceNow } from './voice.svelte';
 
 /** The most verses read out for one quotation. */
 const MOST = 6;
@@ -13,6 +14,7 @@ export function lookups(byCode: Map<string, Book>, name: (ref: string) => string
   const es = lang.code === 'es';
   return {
     es,
+    gravel: voiceNow() === 'gravel',
     name(ref) {
       const b = es && byCode.get(parseToken(ref)?.code ?? '');
       return b && LIBROS[b.code] ? name(ref).replace(b.name.replace(/^Psalms$/, 'Psalm'), LIBROS[b.code].replace(/^Salmos$/, 'Salmo')).replace(b.name, LIBROS[b.code]) : name(ref);
