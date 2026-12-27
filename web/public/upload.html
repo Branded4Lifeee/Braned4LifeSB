@@ -65,6 +65,27 @@
   }
   const post = (path, body) => call(path, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
 
+  // As call(), for a piece, telling how much of it has gone.
+  const put = (path, body, moved) => new Promise((ok, no) => {
+    const x = new XMLHttpRequest();
+    const lost = () => no(Object.assign(new Error('No connection.'), { again: true }));
+    x.open('PUT', API + path);
+    x.setRequestHeader('x-b4l', '1');
+    x.setRequestHeader('content-type', 'application/octet-stream');
+    // A connection that hangs is given up and tried again.
+    let watch = setTimeout(() => x.abort(), 60000);
+    x.upload.onprogress = (e) => { clearTimeout(watch); watch = setTimeout(() => x.abort(), 60000); moved(e.loaded); };
+    x.onloadend = () => clearTimeout(watch);
+    x.onerror = x.onabort = lost;
+    x.onload = () => {
+      if (x.status === 200) return ok();
+      let error;
+      try { error = JSON.parse(x.responseText).error; } catch { /* not ours */ }
+      no(Object.assign(new Error(error || 'Something went wrong.'), { status: x.status, again: x.status >= 500 || x.status === 429 }));
+    };
+    x.send(body);
+  });
+
   async function send(slot, file, say) {
     const { tag, part, have } = await post(`/${slot}/start`, { size: file.size, name: file.name });
     const count = Math.ceil(file.size / part);
@@ -73,10 +94,15 @@
     for (let n = 1; n <= count; n++) if (!got.has(n)) left.push(n);
     const sizeOf = (n) => (n === count ? file.size - (count - 1) * part : part);
     let done = have.reduce((sum, n) => sum + sizeOf(n), 0);
-    let sent = 0;
+    const going = new Map(); // piece → bytes of it on their way
     const began = Date.now();
+    const before = done;
     let stop = null;
-    const tell = (note) => say(done, file.size, note || (sent ? long(((file.size - done) * (Date.now() - began)) / 1000 / sent) + ' left' : 'Starting…'));
+    const tell = (note) => {
+      const now = done + [...going.values()].reduce((x, y) => x + y, 0);
+      const speed = (now - before) / ((Date.now() - began) / 1000);
+      say(now, file.size, note || (now > before && Date.now() - began > 3000 ? `${(speed * 8 / 1e6).toFixed(1)} Mbps, ${long((file.size - now) / speed)} left` : 'Starting…'));
+    };
     tell();
     const worker = async () => {
       while (left.length && !stop) {
@@ -86,12 +112,13 @@
           try {
             // Read first, so a file the phone cannot open is told apart from a lost connection.
             const piece = await file.slice((n - 1) * part, (n - 1) * part + sizeOf(n)).arrayBuffer().catch(() => { throw new Error('The phone could not read the film. If it is in the cloud, download it to the phone first, then choose it again.'); });
-            await call(`/${slot}/${tag}/${n}`, { method: 'PUT', headers: { 'content-type': 'application/octet-stream' }, body: piece });
+            await put(`/${slot}/${tag}/${n}`, piece, (bytes) => { going.set(n, Math.min(bytes, sizeOf(n))); tell(); });
+            going.delete(n);
             done += sizeOf(n);
-            sent += sizeOf(n);
             tell();
             break;
           } catch (e) {
+            going.delete(n);
             if (!e.again) { stop = e; return; }
             tell('Waiting for the connection…');
             await wait(Math.min(30000, 1000 * 2 ** tries));

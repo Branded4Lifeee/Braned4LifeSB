@@ -1,6 +1,6 @@
 import { expect, it } from 'vitest';
 import { sha256 } from '../worker/account';
-import { filmsApi, PART } from '../worker/films';
+import { filmsApi, partFor } from '../worker/films';
 import { fakeD1 } from './d1';
 
 function files() {
@@ -48,6 +48,7 @@ it('takes a film in pieces, goes on after a stop, and only for the owner', async
   const ask = (path: string, init: RequestInit = {}, who = 'owner') =>
     filmsApi(new Request('https://x/', { ...init, headers: { authorization: `Bearer ${who.repeat(8)}`, 'x-b4l': '1', ...(init.headers as object) } }), path, env as never);
   const post = async (path: string, body: object) => (await ask(path, { method: 'POST', body: JSON.stringify(body) })).json() as Promise<any>;
+  const PART = partFor(1);
   const film = new Uint8Array(PART + 5).fill(7);
   const piece = (tag: string, n: number) => {
     const body = film.slice((n - 1) * PART, n * PART);
@@ -68,6 +69,13 @@ it('takes a film in pieces, goes on after a stop, and only for the owner', async
   const part = await ask('/jesus-ja', { headers: { range: 'bytes=-5' } });
   expect([part.status, part.headers.get('content-range')]).toEqual([206, `bytes ${PART}-${PART + 4}/${film.length}`]);
   expect((await ask('/jesus-ja', {}, 'other')).status).toBe(403);
+
+  // One begun when every piece was 16 MB keeps that size.
+  await post('/jesus-en/start', { size: 40_000_000 });
+  const old = JSON.parse(new TextDecoder().decode(env.FILES.kept.get('films/up/jesus-en.json')));
+  delete old.part;
+  env.FILES.kept.set('films/up/jesus-en.json', new TextEncoder().encode(JSON.stringify(old)));
+  expect((await post('/jesus-en/start', { size: 40_000_000 })).part).toBe(16 * 1024 * 1024);
 
   // An upload the storage has let go starts over.
   const second = await post('/jesus-en/start', { size: 10 });

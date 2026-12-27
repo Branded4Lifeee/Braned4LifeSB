@@ -1,5 +1,5 @@
 // The owner's long films (notes/FILMS.md), under /StudyBible/api/films. A film
-// is hours long, so it comes in pieces of PART bytes that R2 puts together,
+// is hours long, so it comes in pieces that R2 puts together,
 // and an upload that stops goes on where it was. For now only an admin sees
 // any of it; the page is public/upload.html.
 //
@@ -17,7 +17,9 @@ import { currentSession, fail, json, random, type D1Database } from './account';
 import { serveMedia, type MediaFiles } from './media';
 import { isAdmin, type AccessEnv } from './siege/access';
 
-export const PART = 16 * 1024 * 1024;
+const MB = 1024 * 1024;
+/** Small pieces get through a slow connection; R2 takes none under 5 MB, and a long film would need too many. */
+export const partFor = (size: number) => (size <= 1_000_000_000 ? 5 : 16) * MB;
 const MOST = 20_000_000_000;
 export const SLOTS = ['jesus-ja', 'jesus-en'];
 
@@ -29,11 +31,13 @@ interface FilmFiles extends MediaFiles {
 }
 export interface FilmsEnv extends AccessEnv { DB?: D1Database; FILES?: FilmFiles }
 interface Film { key: string; size: number; name: string; at: number }
-interface Coming { tag: string; id: string; size: number; name: string; at: number }
+/** `part` is missing on uploads begun when every piece was 16 MB. */
+interface Coming { tag: string; id: string; size: number; part?: number; name: string; at: number }
 
 const keyOf = (slot: string, tag: string) => `films/${slot}-${tag}.mp4`;
 const upOf = (slot: string) => `films/up/${slot}.json`;
-const pieces = (size: number) => Math.ceil(size / PART);
+const partOf = (up: Coming) => up.part ?? 16 * MB;
+const pieces = (up: Coming) => Math.ceil(up.size / partOf(up));
 
 async function read<T>(files: FilmFiles, key: string): Promise<T | null> {
   const got = await files.get(key);
@@ -84,7 +88,7 @@ export async function filmsApi(request: Request, rest: string, env: FilmsEnv, no
       SLOTS.map(async (s) => {
         const [film, up] = await Promise.all([read<Film>(files, `films/${s}.json`), read<Coming>(files, upOf(s))]);
         const have = up ? (await marks(files, s, up.tag)).have.size : 0;
-        return [s, { film: film && { size: film.size, name: film.name, at: film.at }, upload: up && { size: up.size, name: up.name, have, of: pieces(up.size) } }];
+        return [s, { film: film && { size: film.size, name: film.name, at: film.at }, upload: up && { size: up.size, name: up.name, have, of: pieces(up) } }];
       }),
     );
     return json({ films: Object.fromEntries(all) });
@@ -100,9 +104,9 @@ export async function filmsApi(request: Request, rest: string, env: FilmsEnv, no
   if (request.method === 'PUT') {
     const n = Number(b);
     if (!up || up.tag !== a) return fail('This upload is over. Start it again.', 409);
-    const last = pieces(up.size);
+    const last = pieces(up);
     if (!Number.isInteger(n) || n < 1 || n > last || !request.body) return fail('Not found.', 400);
-    const size = n === last ? up.size - (last - 1) * PART : PART;
+    const size = n === last ? up.size - (last - 1) * partOf(up) : partOf(up);
     if (Number(request.headers.get('content-length')) !== size) return fail('That piece is not whole.', 400);
     let piece: Piece;
     try {
@@ -128,17 +132,18 @@ export async function filmsApi(request: Request, rest: string, env: FilmsEnv, no
   if (a === 'start') {
     const size = Number(body.size);
     if (!Number.isInteger(size) || size < 1 || size > MOST) return fail('That film is too big. Send one under 20 GB.', 400);
-    if (up && up.size === size) return json({ tag: up.tag, part: PART, have: [...(await marks(files, slot, up.tag)).have.keys()] });
+    if (up && up.size === size) return json({ tag: up.tag, part: partOf(up), have: [...(await marks(files, slot, up.tag)).have.keys()] });
     await giveUp(files, slot, up);
     const tag = random(9);
+    const part = partFor(size);
     const made = await files.createMultipartUpload(keyOf(slot, tag), { httpMetadata: { contentType: 'video/mp4' } });
-    await write(files, upOf(slot), { tag, id: made.uploadId, size, name: String(body.name ?? '').slice(0, 200), at: now } satisfies Coming);
-    return json({ tag, part: PART, have: [] });
+    await write(files, upOf(slot), { tag, id: made.uploadId, size, part, name: String(body.name ?? '').slice(0, 200), at: now } satisfies Coming);
+    return json({ tag, part, have: [] });
   }
   if (a === 'finish') {
     if (!up || up.tag !== body.tag) return fail('This upload is over. Start it again.', 409);
     const { have } = await marks(files, slot, up.tag);
-    if (have.size !== pieces(up.size)) return fail('Some pieces are still missing.', 409);
+    if (have.size !== pieces(up)) return fail('Some pieces are still missing.', 409);
     const key = keyOf(slot, up.tag);
     // Put together already, when the answer to the first asking was lost.
     if (!(await files.head(key))) await files.resumeMultipartUpload(key, up.id).complete([...have].sort((x, y) => x[0] - y[0]).map(([partNumber, etag]) => ({ partNumber, etag })));
