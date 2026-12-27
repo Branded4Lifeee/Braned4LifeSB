@@ -170,6 +170,8 @@ void main() {
     final check = find.text('Check for updates');
     final page = find.byType(Scrollable).first;
     await tester.scrollUntilVisible(check, 200, scrollable: page);
+    await tester.ensureVisible(check);
+    await tester.pumpAndSettle();
     await tester.tap(check);
     await tester.pumpAndSettle();
     expect(find.textContaining('Could not check'), findsOneWidget);
