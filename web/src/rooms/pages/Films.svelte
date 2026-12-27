@@ -66,21 +66,23 @@
   }
   /** The sound could not be had: the film goes on without it. */
   let silent = $state(false);
+  let turn = 0;
   async function play(data: FilmData) {
     stop();
+    const mine = ++turn;
     open = data;
     ended = false;
     share = '';
     clock = at = 0;
     const src = await host.sight(`film-${data.id}.mp3`);
     await letters;
-    if (open !== data) return;
+    if (open !== data || mine !== turn) return;
     silent = !src;
     sound = src ? new Audio(src) : null;
     if (sound) sound.onerror = () => ((sound = null), (silent = true));
     // The canvas is there once the page has been drawn again.
     await new Promise((go) => requestAnimationFrame(go));
-    if (!canvas || open !== data) return;
+    if (!canvas || open !== data || mine !== turn) return;
     const wide = Math.min(1080, Math.round(canvas.clientWidth * Math.min(2.5, devicePixelRatio || 1)));
     canvas.width = wide;
     canvas.height = Math.round((wide * 16) / 9);

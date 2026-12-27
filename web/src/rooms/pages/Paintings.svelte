@@ -77,7 +77,9 @@
     look(0);
     if (!seen.includes(open!.id)) put('paintings', (seen = [...seen, open!.id]));
   }
+  let turn = 0;
   async function start(p: Painting) {
+    const mine = ++turn;
     open = p;
     stop = 0;
     free = loaded = false;
@@ -86,7 +88,8 @@
     host.awake(true);
     if (p.long) {
       const src = await host.sight(`painting-${p.id}.mp3`);
-      if (open !== p || !src) return read();
+      if (open !== p || mine !== turn) return;
+      if (!src) return read();
       const a = (sound = new Audio(src));
       a.muted = quiet;
       a.ontimeupdate = () => {

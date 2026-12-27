@@ -12,17 +12,20 @@
   let time = $state(0);
   let sound: HTMLAudioElement | null = null;
   let frame = 0;
+  let turn = 0;
   const now = $derived(open?.lines.filter((l) => l.at - 0.12 <= time).at(-1) ?? null);
   const next = $derived(open && now ? open.lines[open.lines.indexOf(now) + 1] : null);
   const beat = $derived(open ? ((time * open.bpm) / 60) % 1 : 0);
   async function play(track: Track) {
+    const mine = ++turn;
     sound?.pause();
+    sound = null;
     open = track;
     s.at = track.ref;
     time = 0;
     missing = false;
     const src = await host.sight(`track-${track.id}.mp3`);
-    if (open !== track) return;
+    if (mine !== turn) return;
     if (!src) return void (missing = true);
     const a = (sound = new Audio(src));
     a.onerror = () => sound === a && ((missing = true), (going = false));
@@ -37,7 +40,7 @@
     void a.play().catch(() => (going = false));
   }
   const toggle = () => (going ? sound?.pause() : sound ? void sound.play() : open && void play(open));
-  function shut() { sound?.pause(); sound = null; open = null; host.awake(false); }
+  function shut() { turn++; sound?.pause(); sound = null; open = null; host.awake(false); }
   function tick() { frame = requestAnimationFrame(tick); if (sound && going) time = sound.currentTime; }
   tick();
   onDestroy(() => { cancelAnimationFrame(frame); shut(); if ('mediaSession' in navigator) navigator.mediaSession.setActionHandler('nexttrack', null); });

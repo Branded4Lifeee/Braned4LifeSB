@@ -25,18 +25,21 @@
   let time = $state(0);
   let sound: HTMLAudioElement | null = null;
   let frame = 0;
+  // Each start counts up, so a sound that comes late never plays over a newer one.
+  let turn = 0;
   let rows = $state<HTMLElement[]>([]);
   const words = $derived(it.lines.map((l) => l.x.split(/\s+/)));
   const now = $derived(it.lines.filter((l) => l.at - 0.25 <= time).length - 1);
 
-  async function start(at: number) {
-    const mine = `${it.id}${file}`;
+  async function start() {
+    const mine = ++turn;
     sound?.pause();
     sound = null;
     missing = ended = false;
+    going = true;
     const src = await host.sight(files[file].name);
-    if (mine !== `${it.id}${file}`) return;
-    if (!src) return void (missing = true);
+    if (mine !== turn) return;
+    if (!src) return void ((missing = true), (going = false));
     const a = (sound = new Audio(src));
     a.onerror = () => sound === a && ((missing = true), (going = false));
     a.onended = () => {
@@ -45,8 +48,8 @@
       going = false;
       host.awake(false);
     };
-    if (at) a.currentTime = at;
-    play();
+    if (time) a.currentTime = time;
+    if (going) play();
   }
   function play() {
     going = true;
@@ -59,7 +62,7 @@
     host.awake(false);
     sound?.pause();
   }
-  const toggle = () => (going ? pause() : sound ? play() : void start(time));
+  const toggle = () => (going ? pause() : sound ? play() : void start());
   function seek(to: number) {
     time = to;
     if (sound) sound.currentTime = to;
@@ -72,7 +75,7 @@
     void it.id;
     untrack(() => {
       time = 0;
-      void start(0);
+      void start();
     });
   });
   $effect(() => {
@@ -81,6 +84,7 @@
   });
   frame = requestAnimationFrame(tick);
   onDestroy(() => {
+    turn++;
     cancelAnimationFrame(frame);
     pause();
     sound = null;
@@ -109,7 +113,7 @@
     {#if ended}<div class="line even"><button class="btn soft" onclick={() => { seek(0); play(); }}>{t('Again')}</button><button class="btn" onclick={next}>{t('Next')}</button></div>{/if}
     {#if files.length > 1}
       <div class="pick" role="group" aria-label={t('How you are listening')}>
-        {#each files as f, n}<button aria-pressed={file === n} onclick={() => { file = n; void start(time); }}>{f.label}</button>{/each}
+        {#each files as f, n}<button aria-pressed={file === n} onclick={() => { file = n; void start(); }}>{f.label}</button>{/each}
       </div>
     {/if}
     <div class="run">

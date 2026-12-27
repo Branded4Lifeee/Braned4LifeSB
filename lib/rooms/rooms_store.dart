@@ -171,7 +171,14 @@ class RoomsStore {
     final end = _sight.firstMatch(name)?[1];
     if (end == null) return null;
     final type = end == 'mp3' ? 'audio/mpeg' : 'image/webp';
-    final file = File('${(await folder()).path}/sight/$name');
+    final kept = '${(await folder()).path}/sight/';
+    // The scenes were mixed again: what a phone kept of the first ones goes.
+    final again = name.startsWith('scene-');
+    final file = File('$kept${again ? '2-' : ''}$name');
+    if (again) {
+      final old = File('$kept$name');
+      if (await old.exists()) await old.delete();
+    }
     if (await file.exists()) return (type: type, bytes: await file.readAsBytes());
     final client = HttpClient()
       ..userAgent = 'Branded4Life'

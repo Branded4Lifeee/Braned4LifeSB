@@ -19,18 +19,18 @@ from mix import R, Mix, band, boom, choir, curve, horn, noise, save, sway, unit
 from words import times
 
 OUT = Path(__file__).parents[2] / "web/src/rooms/content/scenes3d.json"
-# Where people stand, and how much of the room is heard with them. More than 0.25 drowns the words.
+# Where people stand. Voices get no room of their own: heard with one, they echo.
 PLACE = {
-    "sea": {"Egyptians": (150, 0.12), "God": (0, 0.14)},
-    "jericho": {"Joshua": (35, 0.12)},
-    "carmel": {"Elijah": (0, 0.1), "People": (170, 0.14)},
-    "furnace": {"Nebuchadnezzar": (-40, 0.08), "Advisers to king": (110, 0.08)},
-    "lions": {"Darius": (0, 0.16), "Daniel": (15, 0.24)},
-    "shepherds": {"Angel": (0, 0.1), "Great company of heavenly host": (0, 0.18), "Shepherds outside Bethlehem": (-70, 0.08)},
-    "storm": {"Jesus": (0, 0.2), "Disciples": (100, 0.12)},
-    "garden": {"Angels in white": (30, 0.1), "Mary Magdalene": (-25, 0.08), "Jesus": (150, 0.1)},
+    "sea": {"Egyptians": 150, "God": 0},
+    "jericho": {"Joshua": 35},
+    "carmel": {"Elijah": 0, "People": 170},
+    "furnace": {"Nebuchadnezzar": -40, "Advisers to king": 110},
+    "lions": {"Darius": 0, "Daniel": 15},
+    "shepherds": {"Angel": 0, "Great company of heavenly host": 0, "Shepherds outside Bethlehem": -70},
+    "storm": {"Jesus": 0, "Disciples": 100},
+    "garden": {"Angels in white": 30, "Mary Magdalene": -25, "Jesus": 150},
     "pentecost": {},
-    "prison": {"Paul": (60, 0.3), "Jailer in Philippi": (-50, 0.22)},
+    "prison": {"Paul": 60, "Jailer in Philippi": -50},
 }
 UP = {"God": 50, "Angel": 40, "Great company of heavenly host": 45, "Darius": 55}
 # Longer silences before a line, for what happens there.
@@ -40,7 +40,7 @@ WAIT = {("sea", 2): 3.4, ("sea", 11): 1.6, ("jericho", 2): 3.0, ("jericho", 4): 
         ("garden", 9): 1.4, ("garden", 15): 1.8, ("garden", 16): 1.6, ("pentecost", 2): 1.6, ("pentecost", 3): 4.2, ("pentecost", 4): 2.4,
         ("pentecost", 5): 1.4, ("prison", 2): 2.4, ("prison", 3): 5.0, ("prison", 6): 1.4}
 FIRST = {"shepherds": 3.4, "storm": 2.6, "garden": 3.6, "prison": 4.4, "sea": 3.0, "lions": 2.2, "jericho": 3.0}
-RINGS = {"furnace": 0.16, "lions": 0.2, "prison": 0.25, "pentecost": 0.18}  # rooms of stone
+STONE = {"furnace", "lions", "prison", "pentecost"}  # rooms of stone, where the sounds ring longer
 
 
 def wind(b, points, loud, high=20):
@@ -337,18 +337,17 @@ def main():
             before = who
         end = at + 7
         voice, bed = Mix(end), Mix(end)
-        stone = RINGS.get(name, 0.05)
         for start, sound, who, _ in made:
             if who:
-                az, room = PLACE[name][who]
-                voice.put(sound, start, 0.13, az=az, el=UP.get(who, 0) if name != "lions" or who == "Darius" else 0, room=room, voice=True)
+                voice.put(sound, start, 0.13, az=PLACE[name][who], el=UP.get(who, 0) if name != "lions" or who == "Darius" else 0, voice=True)
             else:
-                voice.put(sound, start, 0.105, close=True, room=stone / 2, voice=True)
+                voice.put(sound, start, 0.105, close=True, voice=True)
         on = {k: x[0] for k, x in enumerate(made, 1)}
         off = {k: x[0] + len(x[1]) / R for k, x in enumerate(made, 1)}
         around(name, bed, on, off, end)
+        bed.room *= 0.4
         m.under(voice, bed, 0.4, 0.2)
-        plain, head_mix = voice.out(2.0 if stone > 0.1 else 1.4)
+        plain, head_mix = voice.out(2.0 if name in STONE else 1.4)
         save(plain, out / f"scene-{name}.mp3", rate="112k")
         save(head_mix, out / f"scene-{name}-h.mp3", rate="160k")
         done[name] = {"id": name, "ref": ref.split("-")[0].split(",")[0], "t": title, "end": round(end, 2), "lines": [x[3] for x in made]}

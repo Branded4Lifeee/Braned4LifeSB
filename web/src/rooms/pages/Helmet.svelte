@@ -22,9 +22,11 @@
     if (what === 'track') return void track();
     if (!(await host.ride(what as 'radio' | 'read'))) { on = ''; problem = t('That needs a connection. Try again in a moment.'); }
   }
+  let turn = 0;
   async function track() {
+    const mine = ++turn;
     const src = await host.sight(`track-${TRACKS[n % TRACKS.length].id}.mp3`);
-    if (on !== 'track') return;
+    if (on !== 'track' || mine !== turn) return;
     if (!src) { on = ''; problem = t('That needs a connection. Try again in a moment.'); return; }
     sound = new Audio(src);
     let round = 0;

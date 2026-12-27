@@ -97,6 +97,12 @@ void main() {
     expect((await store.sight('then-1-s.webp'))!.type, 'image/webp');
     expect(await store.sight('then-2-s.webp'), isNull);
     expect(await store.sight('../settings.json'), isNull);
+    // A scene kept before they were mixed again is fetched anew.
+    final old = File('${folder.path}/sight/scene-sea.mp3')..writeAsBytesSync([1]);
+    expect(await store.sight('scene-sea.mp3'), isNull);
+    expect(old.existsSync(), isFalse);
+    File('${folder.path}/sight/2-scene-sea.mp3').writeAsBytesSync([1, 2]);
+    expect((await store.sight('scene-sea.mp3'))!.type, 'audio/mpeg');
   });
 
   test('a recording is kept with its kind, and dropped', () async {
