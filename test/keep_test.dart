@@ -50,6 +50,12 @@ void main() {
     expect(await ask('asset', '../secrets.json'), isNull);
     final font = (await ask('asset', 'fonts/Spectral-Regular.ttf'))! as Map;
     expect(font['type'], 'font/ttf');
+    // Posters, shirts and stickers draw with the large engravings.
+    for (final size in ['thumb', 'hero']) {
+      final picture = (await ask('asset', 'art/$size/063.webp'))! as Map;
+      expect(picture['type'], 'image/webp');
+      expect(picture['data'], isNotEmpty);
+    }
     expect(await ask('links', {'book': john, 'chapter': 3, 'verse': 16}), isA<List>());
 
     Map<String, Object?> wall(String id, int at) => {

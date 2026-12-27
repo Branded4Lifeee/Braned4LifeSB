@@ -18,6 +18,7 @@
 
 
 ## Working log (keep this current)
+- 2026-12-27: in the app, posters, shirts, stickers and every other page that draws an engraving came out with no picture: the app only handed the pages the small engravings (art/thumb), and they ask for the large ones (art/hero). Fixed in lib/keep/keep.dart, with a test. On main, not released yet; goes out with the next version (2.22.1). The website was not affected.
 - 2026-12-27: stages 4 to 11 of the plan, all but what needs money or an account, are 2.22.0 (build 93): notes/PLAN100.md. 64 pages, songs from artists, the live hour, the watch, and the iPhone project (notes/IPHONE.md). Not tried on a real phone, a real watch or the real station. Waits for the owner: Apple account, shop, gifts, a phone number; the first host code; chaplains, work and songs people send in, on admin.html.
 - 2026-12-27: stages 2 and 3 of the plan are 2.21.0 (build 92): notes/PLAN100.md. Fifteen pages, the call button, places to stay away from. Not tried on a real phone. Next: stage 4, Coming home.
 - 2026-12-26: owner said to build all 11 stages of the "Complete build plan" one after the other and publish the website and the app after each. Stage 1 is 2.20.0 (build 91): a recorded voice reads the Bible by default, Rest and Night use recordings, and Gravel says what the phone said before (lib/voice/house_speech.dart, web/src/lib/speech.ts and OwnVoice.svelte). Open in stage 1: the fire badge as the logo, waiting for the owner's yes on a sample.

@@ -34,7 +34,11 @@ const keepAsks = {
   'tag',
 };
 
-final _asset = RegExp(r'^(fonts/[\w-]+\.ttf|sounds/[a-z-]+\.mp3|art/thumb/\d{3}\.webp)$');
+/// What a page may ask for. Posters, shirts, stickers and the like draw with the
+/// large engravings (art/hero), lists with the small ones.
+final _asset = RegExp(
+  r'^(fonts/[\w-]+\.ttf|sounds/[a-z-]+\.mp3|art/(thumb|hero)/\d{3}\.webp)$',
+);
 
 /// The room's question [what], answered; null when there is no answer.
 Future<Object?> keepFound(
