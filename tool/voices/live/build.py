@@ -11,8 +11,9 @@ raise the number in the release's name and in both places.
 The engine is Pocket TTS by Kyutai (weights CC BY 4.0, to be named in the
 credits), in the small form made for phones by the sherpa-onnx project. It
 copies a voice from a clip: here the station's Gravel, which is not a real
-person's. That part of the work is done once, now, so nobody has to fetch the
-73 MB that listens to the clip.
+person's. What it heard in the clip is kept in gravel.f32 beside this script, so
+nobody has to fetch the 73 MB that listens, and every run gives the same files:
+two computers hear the clip a hair apart. With --listen it is heard again.
 """
 import hashlib
 import json
@@ -34,6 +35,7 @@ SOURCE = f"https://github.com/k2-fsa/sherpa-onnx/releases/download/tts-models/{N
 SHA256 = "f4da7c7bd465f7b91e89191487fe90504396a51d6f0bcf94d0787633e2657293"
 # As the owner heard and chose him: the first ten seconds of the clip.
 SECONDS = 10
+HEARD = Path(__file__).with_name("gravel.f32")
 
 
 def fetch(folder):
@@ -73,11 +75,16 @@ def always(voice):
     return model.SerializeToString()
 
 
-def build(out, model):
+def listen(model):
     clip, rate = soundfile.read(root / "tool/voices/cast/gravel.flac", dtype="float32")
     assert rate == 24000
-    listen = onnxruntime.InferenceSession(str(model / "encoder.onnx"))
-    voice = listen.run(None, {"audio": clip[: SECONDS * rate].reshape(1, 1, -1)})[0].astype("<f4")
+    ear = onnxruntime.InferenceSession(str(model / "encoder.onnx"))
+    heard = ear.run(None, {"audio": clip[: SECONDS * rate].reshape(1, 1, -1)})[0]
+    heard.astype("<f4").tofile(HEARD)
+
+
+def build(out, model):
+    voice = np.fromfile(HEARD, "<f4").reshape(1, -1, 1024)
 
     vocab = json.loads((model / "vocab.json").read_text(encoding="utf-8"))
     scores = json.loads((model / "token_scores.json").read_text(encoding="utf-8"))
@@ -112,5 +119,8 @@ def build(out, model):
 
 if __name__ == "__main__":
     with tempfile.TemporaryDirectory() as folder:
-        given = sys.argv[2:]
-        build(Path(sys.argv[1]), Path(given[0]) if given else fetch(Path(folder)))
+        given = [each for each in sys.argv[1:] if each != "--listen"]
+        model = Path(given[1]) if given[1:] else fetch(Path(folder))
+        if "--listen" in sys.argv:
+            listen(model)
+        build(Path(given[0]), model)
