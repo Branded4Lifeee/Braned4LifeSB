@@ -17,7 +17,7 @@ HERE = Path(__file__).parent
 ROOT = HERE.parent.parent
 OUT = ROOT / 'web/src/rooms/content'
 sys.path.insert(0, str(HERE))
-import dads, deep, events, family, giveout, parish, paths, sober, tongues, wear, world  # noqa: E402
+import dads, deep, events, family, giveout, live, parish, paths, sober, tongues, wear, world  # noqa: E402
 
 problems = []
 
@@ -310,6 +310,24 @@ files['tongues'] = {
 }
 for u in files['tongues']['read']:
     if len(u['key']) != len(u['new']): problems.append(f"read {u['new']}: a word for each letter")
+
+# Live the story
+ink = []
+for r, span_, name, x in rows(live.INK, 4):
+    a, b = map(int, span_.split('-'))
+    book, c, v = re.fullmatch(r'(\w+) (\d+):(\d+)', ref(r, name)).groups()
+    there = bible.execute('SELECT count(*) FROM word WHERE book=? AND chapter=? AND verse=?', (BOOKS[book][0], int(c), int(v))).fetchone()[0]
+    if not a <= b < there: problems.append(f'{r}: {there} words, not {span_}')
+    ink.append({'ref': r, 'a': a, 'b': b, 't': name, 'x': x})
+said = [l.split('|') for l in live.MIRROR.strip().split('\n')]
+files['live'] = {
+    'ink': ink,
+    'mirror': [{'x': l[0], 'ref': ref(l[1])} if len(l) > 1 else {'x': l[0]} for l in said],
+    'walls': [{'t': t, 'ref': ref(r)} for t, r in rows(live.WALLS, 2)],
+    'lies': [{'x': x, 'ref': ref(r)} for x, r in live.LIES],
+    'calls': [ref(r) for r in live.CALLS],
+    'laps': [{'x': x, 'ref': ref(r)} for x, r in rows(live.LAPS, 2)],
+}
 
 if problems:
     print('\n'.join(problems))
