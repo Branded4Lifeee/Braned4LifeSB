@@ -8,9 +8,11 @@ import 'package:b4l_study_bible/sound/listening.dart';
 import 'package:b4l_study_bible/sound/scenes.dart';
 import 'package:b4l_study_bible/sound/sounds.dart';
 import 'package:b4l_study_bible/sound/telling.dart';
+import 'package:b4l_study_bible/sound/told_pages.dart';
 import 'package:b4l_study_bible/voice/player.dart';
 import 'package:b4l_study_bible/voice/timings.dart';
 import 'package:b4l_study_bible/voice/voice_store.dart';
+import 'package:flutter/material.dart' hide Step;
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
@@ -38,6 +40,23 @@ class FakeSounds implements SoundOut {
 
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
+
+  testWidgets('a page told line by line opens before anything is said', (
+    tester,
+  ) async {
+    await tester.pumpWidget(
+      const MaterialApp(
+        home: ToldPage(
+          label: 'Bedtime theater',
+          title: 'The flood',
+          steps: [Step('It rained.'), Step('The ark floated.')],
+        ),
+      ),
+    );
+    expect(tester.takeException(), isNull);
+    expect(find.text('It rained.'), findsOneWidget);
+    expect(find.text('The ark floated.'), findsOneWidget);
+  });
   final scenes = Scenes.parse(File('assets/scenes.json').readAsStringSync());
 
   Future<Settings> settings(String mode) async {

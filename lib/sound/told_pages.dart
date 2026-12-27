@@ -143,7 +143,10 @@ class _ToldPageState extends State<ToldPage> {
 
   @override
   Widget build(BuildContext context) {
-    final step = widget.steps.elementAtOrNull(_teller.at);
+    // Before Begin is tapped there is no line yet: the place is -1.
+    final step = _teller.at < 0
+        ? null
+        : widget.steps.elementAtOrNull(_teller.at);
     return Stage(
       label: widget.label,
       night: widget.night,
