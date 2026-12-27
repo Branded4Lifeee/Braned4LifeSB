@@ -3,11 +3,11 @@
   // crisis line comes first.
   import { t } from '../i18n/index.svelte';
   import { onDestroy } from 'svelte';
-  import type { Book, Verse } from '../data';
+  import { chapter, type Book, type Verse } from '../data';
   import { dayNumber } from '../kids';
   import { resolveRef } from '../refs';
   import { placed } from './say';
-  import { say, hush, canSpeak } from '../speech';
+  import { Teller, type Step } from '../sound/told.svelte';
   import { MOMENTS, versesOf } from './moments';
   import HelpFirst from './HelpFirst.svelte';
   import Stage from './Stage.svelte';
@@ -17,36 +17,36 @@
   const psalm = $derived(MOMENTS.night.psalms[turn % MOMENTS.night.psalms.length]);
   const prayer = $derived(MOMENTS.night.prayers[turn % MOMENTS.night.prayers.length]);
   let verses: Verse[] = $state([]);
-  let lit = $state(-1);
-  let reading = $state(false);
+  // Made before it is asked for: browsers allow sound only in the tap itself.
+  let teller = $state.raw<Teller>();
+  const reading = $derived(!!teller?.on);
+  const lit = $derived(teller?.on ? teller.at : -1);
   let box: HTMLElement | undefined = $state();
 
   $effect(() => {
     const p = resolveRef(psalm, books);
     let gone = false;
-    if (p) versesOf(p).then((v) => !gone && (verses = v), () => {});
-    return () => (gone = true);
+    const book = p && books.find((b) => b.id === p.book);
+    if (p && book)
+      Promise.all([versesOf(p), chapter(p.book, p.chapter)]).then(
+        ([v, all]) => {
+          if (gone) return;
+          verses = v;
+          const steps: Step[] = v.map((x) => ({ say: x.english, verse: { book, chapter: p.chapter, ord: all.indexOf(x), from: 0, to: x.english.length } }));
+          teller = new Teller([...steps, { say: prayer }], { rate: 0.85 });
+        },
+        () => {},
+      );
+    return () => {
+      gone = true;
+      teller?.pause();
+    };
   });
 
-  let run = 0;
-  async function read() {
-    const mine = ++run;
-    reading = true;
-    const lines = [...verses.map((v) => v.english), prayer];
-    for (let i = 0; i < lines.length; i++) {
-      if (mine !== run) return;
-      lit = i;
-      box?.querySelectorAll('.line')[i]?.scrollIntoView({ block: 'center', behavior: 'smooth' });
-      await say(lines[i], 'en', 0.78);
-    }
-    if (mine === run) stop();
-  }
-  function stop() {
-    run++;
-    hush();
-    reading = false;
-    lit = -1;
-  }
+  $effect(() => {
+    if (lit >= 0) box?.querySelectorAll('.line')[lit]?.scrollIntoView({ block: 'center', behavior: 'smooth' });
+  });
+  const stop = () => teller?.pause();
   onDestroy(stop);
 </script>
 
@@ -61,7 +61,7 @@
     </div>
   </div>
   <div class="foot">
-    {#if canSpeak}<button class="pill main" onclick={() => (reading ? stop() : void read())}>{reading ? t('Stop') : t('Read it to me')}</button>{/if}
+    {#if teller}<button class="pill main" onclick={() => (reading ? stop() : void teller?.play(0))}>{reading ? t('Stop') : t('Read it to me')}</button>{/if}
     <button class="pill" onclick={() => { stop(); turn++; box?.scrollTo({ top: 0 }); }}>{t('Another psalm')}</button>
   </div>
 </Stage>

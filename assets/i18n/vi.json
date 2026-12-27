@@ -1643,7 +1643,7 @@
  "Siege’s voice needs a connection the first time.": "Giọng nói của Siege cần kết nối mạng trong lần đầu.",
  "Get Siege’s voice?": "Tải giọng nói của Siege?",
  "A one-time download of {mb} MB. After that Siege speaks on this device.": "Chỉ tải một lần {mb} MB. Sau đó Siege nói ngay trên thiết bị này.",
- "Get the voice": "Tải giọng nói",
+ "Get the voice": "Tải giọng đọc",
  "Siege’s voice could not start on this device. The answer is in the conversation.": "Giọng nói của Siege không khởi động được trên thiết bị này. Câu trả lời nằm trong cuộc trò chuyện.",
  "I did not hear anything. Tap and speak a little closer to the phone.": "Tôi không nghe thấy gì. Hãy chạm và nói gần điện thoại hơn một chút.",
  "That is all the talking for today. You can still type to Siege if you have questions left.": "Hôm nay đã hết lượt nói chuyện. Bạn vẫn có thể nhắn cho Siege nếu còn câu hỏi.",
@@ -2253,5 +2253,9 @@
  "What do you need? Try “can’t sleep”": "Bạn cần gì? Thử “không ngủ được”",
  "What is this page for?": "Trang này để làm gì?",
  "What it’s for": "Để làm gì",
- "What’s new": "Có gì mới"
+ "What’s new": "Có gì mới",
+ "Gravel can say this instead of this phone’s voice. {n} MB, once.": "Gravel có thể đọc thay cho giọng của điện thoại. {n} MB, chỉ một lần.",
+ "Getting the voice. You can go on.": "Đang tải giọng đọc. Bạn cứ tiếp tục.",
+ "Gravel is here. He reads from now on.": "Gravel đã có mặt. Từ giờ anh ấy sẽ đọc.",
+ "That did not arrive. Check the connection and try again.": "Chưa tải được. Hãy kiểm tra kết nối rồi thử lại."
 }

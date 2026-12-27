@@ -205,6 +205,14 @@ class _VoiceSheetState extends State<VoiceSheet> {
             padding: const EdgeInsets.symmetric(horizontal: 24),
             child: Text('Who reads', style: theme.textTheme.titleLarge),
           ),
+          if (downloadable) ...[
+            heading('Recordings of people'),
+            for (final voice in Voice.choices)
+              if (voice.kind == VoiceKind.person) _tile(voice, chosen),
+            heading('Computer voices'),
+            for (final voice in Voice.choices)
+              if (voice.kind == VoiceKind.computer) _tile(voice, chosen),
+          ],
           _tile(Voice.phone, chosen),
           if (chosen == Voice.phone)
             Padding(
@@ -220,14 +228,6 @@ class _VoiceSheetState extends State<VoiceSheet> {
                 ),
               ),
             ),
-          if (downloadable) ...[
-            heading('Recordings of people'),
-            for (final voice in Voice.choices)
-              if (voice.kind == VoiceKind.person) _tile(voice, chosen),
-            heading('Computer voices'),
-            for (final voice in Voice.choices)
-              if (voice.kind == VoiceKind.computer) _tile(voice, chosen),
-          ],
           const Divider(height: 24),
           SwitchListTile(
             contentPadding: const EdgeInsets.symmetric(horizontal: 24),

@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.20.0 (2026-12-26)
+- A recorded voice reads the Bible to you from the start now, in place of the phone's own. You can still pick the phone's voice.
+- Rest and Night read from recordings too.
+- Once you have Siege's voice, Gravel says what the phone used to say: prayers, stories and pages read aloud in English. The app offers it once.
+- Slow words for learning, and Hebrew and Greek words, still use the phone.
+
 ## 2.19.0 (2026-12-26)
 - Siege speaks as Gravel now, in English, here and on the website. He says each sentence whole and stops at the end of it.
 - The voice runs inside the app. The first time, it gets its files once (126 MB); after that Siege can speak with no signal.

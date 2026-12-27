@@ -68,9 +68,7 @@ class Settings extends ChangeNotifier {
   void pin(String view) => _save(
     _store.setStringList(
       'shelfPins',
-      pins.contains(view)
-          ? [...pins.where((v) => v != view)]
-          : [view, ...pins],
+      pins.contains(view) ? [...pins.where((v) => v != view)] : [view, ...pins],
     ),
   );
 
@@ -307,8 +305,12 @@ class Settings extends ChangeNotifier {
 
   set shelfLook(bool value) => _save(_store.setBool('shelfLook', value));
 
+  /// Gravel was offered for what the phone's voice would say.
+  bool get voiceOffered => _store.getBool('voiceOffered') ?? false;
+  set voiceOffered(bool value) => _store.setBool('voiceOffered', value);
+
   /// Who reads aloud: a Voice's id.
-  String get voice => _store.getString('voice') ?? 'phone';
+  String get voice => _store.getString('voice') ?? 'hays';
 
   set voice(String id) => _save(_store.setString('voice', id));
 
@@ -817,14 +819,12 @@ class Settings extends ChangeNotifier {
 
   static ReadingPlan? _ownPlan(String text) {
     try {
-      if (jsonDecode(text)
-          case {
-            'key': String key,
-            'title': String title,
-            'days': int days,
-            'chapters': List<Object?> chapters,
-          }
-          when key.startsWith('own.') && days > 0) {
+      if (jsonDecode(text) case {
+        'key': String key,
+        'title': String title,
+        'days': int days,
+        'chapters': List<Object?> chapters,
+      } when key.startsWith('own.') && days > 0) {
         return ReadingPlan.own(key, title, [
           for (final each in chapters)
             if (each case [int book, int chapter]) Passage(book, chapter),

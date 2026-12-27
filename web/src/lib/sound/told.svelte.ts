@@ -5,6 +5,7 @@
 import { chapter as loadChapter, type Book, type Verse } from '../data';
 import { at } from '../base';
 import { settings } from '../settings.svelte';
+import { resolveRef } from '../refs';
 import { hush, say } from '../speech';
 import { close as closeListen, decodeTimes, readerFor, voiceById, type Timing } from '../listen.svelte';
 import { blocks, parseToken } from '../siege/answer';
@@ -86,6 +87,17 @@ export async function partSteps(part: Part, books: Book[], echo?: string): Promi
     }
   }
   return out;
+}
+
+/** One verse named "PSA 23:1", whole; nothing if it is not there. */
+export async function refSteps(ref: string, books: Book[], group: number): Promise<Step[]> {
+  const p = resolveRef(ref, books);
+  const book = p && books.find((b) => b.id === p.book);
+  if (!book || !p.verse) return [];
+  const all = await loadChapter(p.book, p.chapter);
+  const ord = all.findIndex((v) => parseInt(v.label, 10) === p.verse);
+  const text = all[ord]?.english ?? '';
+  return text.trim() ? [{ say: text.replace(/\s+/g, ' ').trim(), verse: { book, chapter: p.chapter, ord, from: 0, to: text.length }, group }] : [];
 }
 
 /** What Siege wrote, as it is best heard: its quotes read from the Bible. */

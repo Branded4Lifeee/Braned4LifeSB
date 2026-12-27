@@ -263,6 +263,9 @@ void main() {
     expect(Voice.cast.forBook('JHN'), Voice.barry);
     expect(Voice.cast.forBook('1EN'), Voice.michael);
     expect(Voice.emma.forBook('1EN'), Voice.emma);
+    // Where one has not recorded a book, another that has reads it.
+    expect(Voice.barry.forBook('GTHOM'), Voice.emma);
+    expect(Voice.hannah.forBook('PISTI'), Voice.michael);
     expect(Voice.phone.forBook('1EN'), Voice.phone);
     expect(Voice.byId('nobody'), Voice.phone);
     expect(recordedBooks.length, 66);

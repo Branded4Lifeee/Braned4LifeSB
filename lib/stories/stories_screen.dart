@@ -4,6 +4,7 @@ import 'package:flutter/material.dart';
 
 import '../data/bible_repository.dart';
 import '../ui/gallery.dart';
+import '../voice/house_speech.dart';
 import '../voice/speech.dart';
 import 'picture_store.dart';
 import 'story_data.dart';
@@ -197,18 +198,22 @@ class _StoryScreenState extends State<StoryScreen> {
     if (_page >= _story.frames.length) await _turnTo(0);
     final turn = ++_turn;
     setState(() => _reading = true);
+    // Gravel does not tell which word he is on, so none is lit.
+    final gravel = speech is HouseSpeech && await speech.ready;
     try {
       while (mounted && turn == _turn && _page < _story.frames.length) {
         final page = _page;
         await speech.speak(
           _story.frames[page],
           speed: 0.9,
-          voice: widget.voice,
-          onWord: (start, end) {
-            if (mounted && turn == _turn && page == _page) {
-              setState(() => _word = (start, end));
-            }
-          },
+          voice: gravel ? null : widget.voice,
+          onWord: gravel
+              ? null
+              : (start, end) {
+                  if (mounted && turn == _turn && page == _page) {
+                    setState(() => _word = (start, end));
+                  }
+                },
         );
         if (!mounted || turn != _turn) return;
         // Turned by hand while it spoke: read the new page.

@@ -52,6 +52,8 @@ interface Stored {
   prayerTraditional: boolean;
   /** Who reads aloud (lib/voice/voices.dart ids), and how fast. */
   voice: string;
+  /** False in what was kept before the recordings read by default: the device's voice was not a choice then. */
+  voiceAsked: boolean;
   speed: number;
   /** Cinema audio: the sounds of the place under the reading. */
   cinema: 'off' | 'subtle' | 'dramatic';
@@ -113,7 +115,8 @@ const defaults: Stored = {
   own: null,
   place: { book: 1, chapter: 1 },
   prayerTraditional: false,
-  voice: 'phone',
+  voice: 'hays',
+  voiceAsked: true,
   speed: 1,
   cinema: 'off',
   easy: false,
@@ -141,6 +144,8 @@ function read(): Stored {
   try {
     const raw = JSON.parse(localStorage.getItem(KEY) ?? '{}');
     const s = { ...defaults, ...raw };
+    if (raw.voice === 'phone' && !raw.voiceAsked) s.voice = defaults.voice;
+    s.voiceAsked = true;
     if (!isThemeName(s.theme) || (s.theme === 'mine' && !s.own)) s.theme = defaults.theme;
     s.textSize = Math.min(MAX_TEXT, Math.max(MIN_TEXT, Number(s.textSize) || defaults.textSize));
     if (!Array.isArray(s.hide)) s.hide = [];

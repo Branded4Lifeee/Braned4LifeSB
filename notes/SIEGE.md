@@ -132,6 +132,7 @@ The owner's choice (2026-12-26): in English Siege is Gravel, the radio's host. S
 - Website: `gravel.worker.ts` runs as two workers, one that decides the sound and one that turns it into a wave, so it keeps ahead of itself on two slow cores.
 - App: `gravel_store.dart` fetches and checks the files, `gravel_maker.dart` runs the engine (package `sherpa_onnx`) off the main thread, `gravel.dart` plays the sentences in order, and Kotlin's `Speech` (Sounds.kt) makes them heard. The engine wants a 73 MB part that listens to a voice to copy; `gravel.onnx` stands in for it and always answers "Gravel".
 - The page `/StudyBible/siege-engine` still does the listening, sermons and Spanish. Apps up to 2.18 speak through it, so it keeps the older English voice for them (`speakAsBefore`). Never remove it.
+- Since 2.20.0 Gravel also says what the device's voice said, once his files are there: `web/src/lib/speech.ts` (`say`) and `lib/voice/house_speech.dart`. Words said slowly for learning, languages other than English (and Spanish on the website), Hebrew and Greek, and a phone voice someone picked keep the device's voice. The files are offered once.
 - Measured on two server threads: about twice as fast as speech in the app's engine, about 1.4 times in a browser. Not measured on a phone.
 
 ## Courses, Weigh it in Scripture and argue with me (phase 9: B13, B2, B9)

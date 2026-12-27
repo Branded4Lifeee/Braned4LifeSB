@@ -5762,5 +5762,8 @@
  "Your voice on the radio": "Tu voz en la radio",
  "less than 1 MB": "menos de 1 MB",
  "{n} MB": "{n} MB",
- "{n} days left": "Quedan {n} días"
+ "{n} days left": "Quedan {n} días",
+ "Hear this from {name}": "Escúchalo de {name}",
+ "That did not arrive. Check the connection and try again.": "No ha llegado. Revisa la conexión e inténtalo de nuevo.",
+ "A real voice instead of this device’s. {n} MB, once.": "Una voz de verdad en lugar de la de este aparato. {n} MB, una sola vez."
 }

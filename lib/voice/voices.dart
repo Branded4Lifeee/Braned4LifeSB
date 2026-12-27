@@ -87,17 +87,9 @@ class Voice {
     '',
   );
 
-  /// The voices to choose from.
-  static const choices = [
-    phone,
-    barry,
-    bob,
-    jordan,
-    cast,
-    hannah,
-    bella,
-    emma,
-  ];
+  /// The voices to choose from. The phone's own is last: it sounds like a
+  /// machine.
+  static const choices = [barry, bob, jordan, cast, hannah, bella, emma, phone];
 
   static Voice byId(String? id) =>
       choices.firstWhere((voice) => voice.id == id, orElse: () => phone);
@@ -107,11 +99,57 @@ class Voice {
     if (id == cast.id) {
       return castBooks.contains(code) ? this : barry.forBook(code);
     }
-    return kind == VoiceKind.person && !recordedBooks.containsKey(code)
-        ? michael
-        : this;
+    if (kind == VoiceKind.phone) return this;
+    if (kind == VoiceKind.person && recordedBooks.containsKey(code))
+      return this;
+    final first = kind == VoiceKind.person ? michael : this;
+    return [first, michael, emma, bella, hannah].firstWhere(
+      (voice) =>
+          !(unmade[voice.id]?.contains(code) ?? false) &&
+          (voice.id != michael.id || !recordedBooks.containsKey(code)),
+      orElse: () => first,
+    );
   }
 }
+
+/// Books each computer voice has not recorded yet (UNMADE in
+/// web/src/lib/listen.svelte.ts).
+final unmade = {
+  for (final (id, codes) in [
+    (
+      'am_michael',
+      'HERM DIOGN GTHOM GMARY GJUD SJAS STRAN GPET EGER2 P5575 SMARK '
+          'PROTJ PSMAT NATMA JOSEP INFTA INFTB ATHOM CTHOM MBART ATHAD AJOHN '
+          'AXANT VPAUL TAB1 TAB2 ZOSIM APMOS APETE AJ01 AJ02 AJ03 AJ04 AJ05 '
+          'AJ07 AJ08 AJ09 AJ10 AJ11 AJ12 AJ13 AJ14 AJ15 AJ16 AJ19 AJ20 BJ00 '
+          'BJ01 BJ02 BJ05 BJ06 BJ07 AP01 AP02 VITA ',
+    ),
+    (
+      'bf_emma',
+      'NATMA JOSEP INFTA INFTB APEPA ATHEC ABARN APHIL AANDR ATHOM CTHOM '
+          'MBART ATHAD AJOHN AXANT TAB1 TAB2 ZOSIM APMOS AJNPK GHEB GEBI '
+          'PISTI AJ02 AJ03 AJ04 AJ05 AJ07 AJ08 AJ09 AJ12 AJ13 AJ14 AJ15 AJ16 '
+          'BJ02 BJ03 BJ04 BJ05 BJ06 VITA ',
+    ),
+    (
+      'af_bella',
+      'PSMAT NATMA JOSEP INFTA INFTB NJOSA AVENG APEPA ATHEC ABARN APHIL '
+          'AANDR ATHOM CTHOM MBART ATHAD AJOHN AXANT EPAPO 3COR AJNPK GHEB '
+          'GEBI PISTI AJ01 AJ02 AJ03 AJ04 AJ05 AJ06 AJ07 AJ08 AJ09 AJ10 AJ11 '
+          'AJ12 AJ13 AJ14 AJ15 AJ16 AJ17 AJ18 BJ03 BJ04 BJ05 BJ06 BJ07 AP01 '
+          'AP02 VITA ',
+    ),
+    (
+      'af_heart',
+      'PSMAT NATMA JOSEP INFTA INFTB DORMJ PASSM APILA APILB DESCG APILL '
+          'AVENG APEPA ATHEC ABARN APHIL AANDR ATHOM CTHOM MBART ATHAD AJOHN '
+          'AXANT VPAUL TAB1 TAB2 ZOSIM APMOS APETE PISTI AJ02 AJ03 AJ04 AJ05 '
+          'AJ06 AJ07 AJ08 AJ09 AJ10 AJ11 AJ12 AJ13 AJ14 AJ15 AJ16 AJ17 AJ18 '
+          'AJ19 AJ20 BJ00 BJ01 BJ02 BJ03 BJ07 AP01 AP02 VITA ',
+    ),
+  ])
+    id: codes.trim().split(' ').toSet(),
+};
 
 /// The books the cast reads, as published by the workflow "Cast".
 const castBooks = {'MRK'};

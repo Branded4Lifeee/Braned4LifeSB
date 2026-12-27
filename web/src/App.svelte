@@ -42,6 +42,7 @@
   import Report from './lib/Report.svelte';
   import { openReport, watchErrors } from './lib/report.svelte';
   import RingBanner from './lib/RingBanner.svelte';
+  import OwnVoice from './lib/OwnVoice.svelte';
   import { t as tr, msg } from './lib/i18n/index.svelte';
 
   persistSettings();
@@ -645,6 +646,7 @@
 
 {#if !inApp}
 <div class="dock-fade" aria-hidden="true"></div>
+<OwnVoice />
 {#if accountState.status === 'in'}<RingBanner open={() => { view = 'messages'; subKey = null; }} />{/if}
 <nav class="dock" aria-label={tr('Sections')} bind:this={dockEl}>
   <span class="ember" class:on={newLook && ember.on} class:ready={ember.ready} style:translate={`${ember.x}px ${ember.y}px`} style:width={`${ember.w}px`} style:height={`${ember.h}px`} aria-hidden="true"></span>

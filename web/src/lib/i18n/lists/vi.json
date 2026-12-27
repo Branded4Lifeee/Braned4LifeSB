@@ -5762,5 +5762,8 @@
  "Your voice on the radio": "Giọng của bạn trên đài",
  "less than 1 MB": "dưới 1 MB",
  "{n} MB": "{n} MB",
- "{n} days left": "Còn {n} ngày"
+ "{n} days left": "Còn {n} ngày",
+ "Hear this from {name}": "Nghe {name} đọc",
+ "That did not arrive. Check the connection and try again.": "Chưa tải được. Hãy kiểm tra kết nối rồi thử lại.",
+ "A real voice instead of this device’s. {n} MB, once.": "Một giọng thật thay cho giọng của thiết bị này. {n} MB, chỉ một lần."
 }

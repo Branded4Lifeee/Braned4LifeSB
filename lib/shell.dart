@@ -16,7 +16,6 @@ import 'messages/messages_api.dart';
 import 'messages/messages_screen.dart';
 import 'i18n/i18n.dart';
 
-
 import 'package:flutter/material.dart';
 import 'package:path_provider/path_provider.dart';
 import 'package:flutter/services.dart';
@@ -67,6 +66,7 @@ import 'settings.dart';
 import 'stories/picture_store.dart';
 import 'kids/kids_home.dart';
 import 'siege/offline_siege.dart';
+import 'siege/siege_engine.dart';
 import 'siege/siege_lite.dart';
 import 'study/sermons_screen.dart' show findRefs;
 import 'stories/stories_screen.dart';
@@ -86,11 +86,13 @@ import 'voice/audio.dart';
 import 'voice/car.dart';
 import 'siege/siege_screen.dart';
 import 'siege/siege_service.dart';
+import 'siege/voice/gravel_store.dart';
 import 'sound/listening.dart';
 import 'sound/sounds.dart';
 import 'voice/listen_screen.dart';
 import 'voice/mini_player.dart';
 import 'voice/player.dart';
+import 'voice/house_speech.dart';
 import 'voice/speech.dart';
 import 'voice/voice_store.dart';
 
@@ -175,7 +177,51 @@ class _ShellState extends State<Shell>
     value: 1,
   );
 
-  late final speech = widget.speech ?? PhoneSpeech();
+  late final speech =
+      widget.speech ??
+      HouseSpeech(
+        gravel: SiegeEngine.shared.gravel!,
+        busy: () => SiegeEngine.shared.saying != null,
+        offer: _offerVoice,
+      );
+
+  /// Offered once, the first time the phone's voice has to say something.
+  void _offerVoice(HouseSpeech house) {
+    if (!mounted || widget.settings.lowData || widget.settings.voiceOffered) {
+      return;
+    }
+    widget.settings.voiceOffered = true;
+    final messenger = ScaffoldMessenger.of(context);
+    void tell(String words, {SnackBarAction? action}) => messenger
+      ..hideCurrentSnackBar()
+      ..showSnackBar(
+        SnackBar(
+          content: Text(words),
+          action: action,
+          duration: const Duration(seconds: 12),
+        ),
+      );
+    tell(
+      fill(
+        t('Gravel can say this instead of this phone’s voice. {n} MB, once.'),
+        {'n': gravelMb},
+      ),
+      action: SnackBarAction(
+        label: t('Get the voice'),
+        onPressed: () async {
+          tell(t('Getting the voice. You can go on.'));
+          final came = await house.fetch();
+          if (!mounted) return;
+          if (!came) widget.settings.voiceOffered = false;
+          tell(
+            came
+                ? t('Gravel is here. He reads from now on.')
+                : t('That did not arrive. Check the connection and try again.'),
+          );
+        },
+      ),
+    );
+  }
 
   /// Sync between devices; it does nothing until it is turned on.
   late final sync =
@@ -825,8 +871,7 @@ class _ShellState extends State<Shell>
         _checkTeaching(RoomGiven(picture: target.picture));
       case WidgetOpen.shared:
         // A tap card.
-        if (tapPlaceIn(target.text!, widget.repository.books)
-            case final at?) {
+        if (tapPlaceIn(target.text!, widget.repository.books) case final at?) {
           _read(at);
           return;
         }
@@ -1146,10 +1191,8 @@ class _ShellState extends State<Shell>
   WidgetBuilder? get _downloads =>
       widget.pictureStore == null && widget.voiceStore == null
       ? null
-      : (_) => OfflineScreen(
-          repository: widget.repository,
-          downloads: downloads,
-        );
+      : (_) =>
+            OfflineScreen(repository: widget.repository, downloads: downloads);
 
   /// Null where the app has nowhere of its own to keep what it is given.
   WidgetBuilder? get _passOn => widget.repository.extras == null
@@ -1278,64 +1321,67 @@ class _ShellState extends State<Shell>
             children: [
               when(
                 _today,
-                () => room != null ? _roomHome(room) : ListenableBuilder(
-                  listenable: widget.settings,
-                  builder: (context, _) => widget.settings.kidsMode
-                      ? KidsHome(
-                          repository: widget.repository,
-                          onGo: _read,
-                          onStory: (stories, index) =>
-                              _openStory(context, stories, index),
-                          tape: lastTape(widget.settings.rooms),
-                          onTapes: () => Navigator.of(context).push<void>(
-                            MaterialPageRoute(
-                              builder: (_) => RoomsPage(
-                                lastTape(widget.settings.rooms)?.$3 ??
-                                    'tonight',
+                () => room != null
+                    ? _roomHome(room)
+                    : ListenableBuilder(
+                        listenable: widget.settings,
+                        builder: (context, _) => widget.settings.kidsMode
+                            ? KidsHome(
                                 repository: widget.repository,
-                                settings: widget.settings,
-                                kids: true,
-                              ),
-                            ),
-                          ),
-                          onBook: (stories, book) =>
-                              Navigator.of(context).push<void>(
-                                MaterialPageRoute(
-                                  builder: (_) => _storyBook(book, stories),
+                                onGo: _read,
+                                onStory: (stories, index) =>
+                                    _openStory(context, stories, index),
+                                tape: lastTape(widget.settings.rooms),
+                                onTapes: () => Navigator.of(context).push<void>(
+                                  MaterialPageRoute(
+                                    builder: (_) => RoomsPage(
+                                      lastTape(widget.settings.rooms)?.$3 ??
+                                          'tonight',
+                                      repository: widget.repository,
+                                      settings: widget.settings,
+                                      kids: true,
+                                    ),
+                                  ),
                                 ),
-                              ),
-                          onAsk: siege.on
-                              ? (question) {
-                                  siege.newConversation();
-                                  unawaited(
-                                    openSiege(
-                                      context,
-                                      siege: siege,
-                                      repository: widget.repository,
-                                      onGo: _read,
+                                onBook: (stories, book) =>
+                                    Navigator.of(context).push<void>(
+                                      MaterialPageRoute(
+                                        builder: (_) =>
+                                            _storyBook(book, stories),
+                                      ),
                                     ),
-                                  );
-                                  unawaited(siege.ask(question));
-                                }
-                              : null,
-                          // Siege's voice speaks English for now.
-                          onTalk: siege.on && Menus.code == 'en'
-                              ? () {
-                                  siege.newConversation();
-                                  unawaited(
-                                    openSiege(
-                                      context,
-                                      siege: siege,
-                                      repository: widget.repository,
-                                      onGo: _read,
-                                      talk: true,
-                                    ),
-                                  );
-                                }
-                              : null,
-                        )
-                      : _todayPage(),
-                ),
+                                onAsk: siege.on
+                                    ? (question) {
+                                        siege.newConversation();
+                                        unawaited(
+                                          openSiege(
+                                            context,
+                                            siege: siege,
+                                            repository: widget.repository,
+                                            onGo: _read,
+                                          ),
+                                        );
+                                        unawaited(siege.ask(question));
+                                      }
+                                    : null,
+                                // Siege's voice speaks English for now.
+                                onTalk: siege.on && Menus.code == 'en'
+                                    ? () {
+                                        siege.newConversation();
+                                        unawaited(
+                                          openSiege(
+                                            context,
+                                            siege: siege,
+                                            repository: widget.repository,
+                                            onGo: _read,
+                                            talk: true,
+                                          ),
+                                        );
+                                      }
+                                    : null,
+                              )
+                            : _todayPage(),
+                      ),
               ),
               ReaderScreen(
                 key: reader,
@@ -1351,15 +1397,17 @@ class _ShellState extends State<Shell>
               ),
               when(
                 _explore,
-                () => room != null ? RoomFind(
-                  look: room,
-                  pages: _roomPages(),
-                  siege: siege,
-                  onSearch: _search,
-                ) : ExploreScreen(
-                  settings: widget.settings,
-                  onSearch: _search,
-                ),
+                () => room != null
+                    ? RoomFind(
+                        look: room,
+                        pages: _roomPages(),
+                        siege: siege,
+                        onSearch: _search,
+                      )
+                    : ExploreScreen(
+                        settings: widget.settings,
+                        onSearch: _search,
+                      ),
               ),
               when(
                 _together,
@@ -1379,10 +1427,7 @@ class _ShellState extends State<Shell>
                   },
                 ),
               ),
-              when(
-                _mine,
-                _minePage,
-              ),
+              when(_mine, _minePage),
             ],
           ),
         ),
@@ -1421,14 +1466,14 @@ class _ShellState extends State<Shell>
             )
           else
             GalleryNav(
-                index: tab,
-                counts: unread,
-                onChanged: (next) {
-                  // Choosing a tab starts afresh from there.
-                  _cameFrom = null;
-                  _show(next);
-                },
-              ),
+              index: tab,
+              counts: unread,
+              onChanged: (next) {
+                // Choosing a tab starts afresh from there.
+                _cameFrom = null;
+                _show(next);
+              },
+            ),
         ],
       ),
     );
@@ -1436,36 +1481,34 @@ class _ShellState extends State<Shell>
     // drawn over them.
     final dark = Theme.of(context).brightness == Brightness.dark;
     return PopScope(
-      canPop: !klove.shown &&
-          !(_tour?.asking ?? false) &&
-          tab == _today,
+      canPop: !klove.shown && !(_tour?.asking ?? false) && tab == _today,
       onPopInvokedWithResult: (didPop, _) {
         if (!didPop) _back();
       },
       child: Stack(
-          fit: StackFit.expand,
-          children: [
-            AnnotatedRegion<SystemUiOverlayStyle>(
-              value: dark
-                  ? SystemUiOverlayStyle.light
-                  : SystemUiOverlayStyle.dark,
-              child: scaffold,
-            ),
-            // Sparks rise over the dark look, except while reading.
-            if (dark && tab != _reader && room == null)
-              Embers(colour: Theme.of(context).colorScheme.primary),
-            // The Sabbath switch: only reading and prayer.
-            if (_resting && tab != _reader)
-              Material(
-                child: RestScreen(
-                  repository: widget.repository,
-                  settings: widget.settings,
-                  onRead: () => _show(_reader),
-                ),
+        fit: StackFit.expand,
+        children: [
+          AnnotatedRegion<SystemUiOverlayStyle>(
+            value: dark
+                ? SystemUiOverlayStyle.light
+                : SystemUiOverlayStyle.dark,
+            child: scaffold,
+          ),
+          // Sparks rise over the dark look, except while reading.
+          if (dark && tab != _reader && room == null)
+            Embers(colour: Theme.of(context).colorScheme.primary),
+          // The Sabbath switch: only reading and prayer.
+          if (_resting && tab != _reader)
+            Material(
+              child: RestScreen(
+                repository: widget.repository,
+                settings: widget.settings,
+                onRead: () => _show(_reader),
               ),
-            KLoveWindow(klove: klove),
-          ],
-        ),
+            ),
+          KLoveWindow(klove: klove),
+        ],
+      ),
     );
   }
 }

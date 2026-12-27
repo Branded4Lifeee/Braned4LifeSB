@@ -1,4 +1,7 @@
-// The browser's own voices (the app's "phone's voice"): speechSynthesis.
+// What is read aloud and was not recorded: Siege's own voice says it where its
+// files are on this device (Gravel in English, Alex in Spanish), and the
+// browser's own (the app's "phone's voice") where they are not.
+import { spoken, unspoken } from './spokenby.svelte';
 
 export const canSpeak = typeof window !== 'undefined' && 'speechSynthesis' in window;
 
@@ -19,8 +22,21 @@ export function voiceFor(lang: string): SpeechSynthesisVoice | null {
   return mine.find((v) => v.localService) ?? mine[0] ?? null;
 }
 
+/** Slower than this is for learning words, which the device's voice does and Gravel does not. */
+const SLOW = 0.8;
+let turn = 0;
+
 /** Says [text] once, stopping anything already speaking. Resolves when it ends. */
-export function say(text: string, lang = 'en', rate = 1, pitch = 1): Promise<void> {
+export async function say(text: string, lang = 'en', rate = 1, pitch = 1): Promise<void> {
+  const mine = ++turn;
+  if (rate >= SLOW && pitch === 1 && text.trim()) {
+    const said = await spoken(text, lang.slice(0, 2));
+    if (said || mine !== turn) return;
+  }
+  return deviceSays(text, lang, rate, pitch);
+}
+
+function deviceSays(text: string, lang: string, rate: number, pitch: number): Promise<void> {
   if (!canSpeak) return Promise.resolve();
   speechSynthesis.cancel();
   return new Promise((resolve) => {
@@ -36,5 +52,7 @@ export function say(text: string, lang = 'en', rate = 1, pitch = 1): Promise<voi
 }
 
 export function hush() {
+  turn++;
+  unspoken();
   if (canSpeak) speechSynthesis.cancel();
 }

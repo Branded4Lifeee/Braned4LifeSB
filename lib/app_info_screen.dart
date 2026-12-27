@@ -7,7 +7,7 @@ import 'update/update_views.dart';
 import 'update/updates.dart';
 
 /// Keep both in step with the version in pubspec.yaml.
-const appVersion = '2.19.0';
+const appVersion = '2.20.0';
 const appBuild = 90;
 
 /// The app's name, version and updates.

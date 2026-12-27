@@ -1643,7 +1643,7 @@
  "Siege’s voice needs a connection the first time.": "La voz de Siege necesita conexión la primera vez.",
  "Get Siege’s voice?": "¿Descargar la voz de Siege?",
  "A one-time download of {mb} MB. After that Siege speaks on this device.": "Una sola descarga de {mb} MB. Después, Siege habla en este dispositivo.",
- "Get the voice": "Descargar la voz",
+ "Get the voice": "Traer la voz",
  "Siege’s voice could not start on this device. The answer is in the conversation.": "La voz de Siege no pudo iniciarse en este dispositivo. La respuesta está en la conversación.",
  "I did not hear anything. Tap and speak a little closer to the phone.": "No oí nada. Toca y habla un poco más cerca del teléfono.",
  "That is all the talking for today. You can still type to Siege if you have questions left.": "Eso es todo por hoy hablando. Aún puedes escribirle a Siege si te quedan preguntas.",
@@ -2253,5 +2253,9 @@
  "What do you need? Try “can’t sleep”": "¿Qué necesitas? Prueba con “no puedo dormir”",
  "What is this page for?": "¿Para qué es esta página?",
  "What it’s for": "Para qué es",
- "What’s new": "Novedades"
+ "What’s new": "Novedades",
+ "Gravel can say this instead of this phone’s voice. {n} MB, once.": "Gravel puede decir esto en lugar de la voz del teléfono. {n} MB, una sola vez.",
+ "Getting the voice. You can go on.": "Trayendo la voz. Puedes seguir.",
+ "Gravel is here. He reads from now on.": "Gravel ya está aquí. Lee él a partir de ahora.",
+ "That did not arrive. Check the connection and try again.": "No ha llegado. Revisa la conexión e inténtalo de nuevo."
 }

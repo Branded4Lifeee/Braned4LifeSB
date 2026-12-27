@@ -20,7 +20,6 @@ export interface Voice {
 }
 
 export const VOICES: Voice[] = [
-  { id: 'phone', name: msg('This device'), kind: 'phone', about: msg('Your device reads every book, with nothing to download.') },
   { id: 'hays', name: 'Barry Hays', kind: 'person', about: msg("A person's recording of the 66 books.") },
   { id: 'souer', name: 'Bob Souer', kind: 'person', about: msg("A person's recording of the 66 books.") },
   { id: 'gilbert', name: 'Jordan Gilbert', kind: 'person', about: msg("A person's recording of the 66 books.") },
@@ -28,6 +27,8 @@ export const VOICES: Voice[] = [
   { id: 'af_heart', name: 'Hannah', kind: 'computer', about: msg('A computer voice, American. Reads every book.') },
   { id: 'af_bella', name: 'Bella', kind: 'computer', about: msg('A computer voice, American. Reads every book.') },
   { id: 'bf_emma', name: 'Emma', kind: 'computer', about: msg('A computer voice, British. Reads every book.') },
+  // Last, and only for who asks for it: it sounds like a machine.
+  { id: 'phone', name: msg('This device'), kind: 'phone', about: msg('Your device reads every book, with nothing to download.') },
 ];
 // Only for whisper mode, so it is not in the list.
 const WHISPER: Voice = { id: 'af_nicole', name: msg('A whisper'), kind: 'computer', about: '' };
@@ -41,10 +42,26 @@ export const voiceById = (id: string) => VOICES.find((v) => v.id === id) ?? VOIC
 // The 66 books people recorded (recordedBooks in the app).
 const RECORDED = new Set('GEN EXO LEV NUM DEU JOS JDG RUT 1SA 2SA 1KI 2KI 1CH 2CH EZR NEH EST JOB PSA PRO ECC SNG ISA JER LAM EZK DAN HOS JOL AMO OBA JON MIC NAM HAB ZEP HAG ZEC MAL MAT MRK LUK JHN ACT ROM 1CO 2CO GAL EPH PHP COL 1TH 2TH 1TI 2TI TIT PHM HEB JAS 1PE 2PE 1JN 2JN 3JN JUD REV'.split(' '));
 
-/** Who actually reads a book: where the cast has none, Barry Hays; a person's recording covers the 66 books; Michael stands in elsewhere. */
-export function readerFor(voice: Voice, book: Book): Voice {
-  if (voice.id === 'cast' && !CAST.has(book.code)) voice = voiceById('hays');
-  return voice.kind === 'person' && !RECORDED.has(book.code) ? MICHAEL : voice;
+/** Books each computer voice has not recorded yet (unmade in lib/voice/voices.dart). */
+const UNMADE: Record<string, Set<string>> = Object.fromEntries(Object.entries({
+  am_michael: 'HERM DIOGN GTHOM GMARY GJUD SJAS STRAN GPET EGER2 P5575 SMARK PROTJ PSMAT NATMA JOSEP INFTA INFTB ATHOM CTHOM MBART ATHAD AJOHN AXANT VPAUL TAB1 TAB2 ZOSIM APMOS APETE AJ01 AJ02 AJ03 AJ04 AJ05 AJ07 AJ08 AJ09 AJ10 AJ11 AJ12 AJ13 AJ14 AJ15 AJ16 AJ19 AJ20 BJ00 BJ01 BJ02 BJ05 BJ06 BJ07 AP01 AP02 VITA',
+  bf_emma: 'NATMA JOSEP INFTA INFTB APEPA ATHEC ABARN APHIL AANDR ATHOM CTHOM MBART ATHAD AJOHN AXANT TAB1 TAB2 ZOSIM APMOS AJNPK GHEB GEBI PISTI AJ02 AJ03 AJ04 AJ05 AJ07 AJ08 AJ09 AJ12 AJ13 AJ14 AJ15 AJ16 BJ02 BJ03 BJ04 BJ05 BJ06 VITA',
+  af_bella: 'PSMAT NATMA JOSEP INFTA INFTB NJOSA AVENG APEPA ATHEC ABARN APHIL AANDR ATHOM CTHOM MBART ATHAD AJOHN AXANT EPAPO 3COR AJNPK GHEB GEBI PISTI AJ01 AJ02 AJ03 AJ04 AJ05 AJ06 AJ07 AJ08 AJ09 AJ10 AJ11 AJ12 AJ13 AJ14 AJ15 AJ16 AJ17 AJ18 BJ03 BJ04 BJ05 BJ06 BJ07 AP01 AP02 VITA',
+  af_heart: 'PSMAT NATMA JOSEP INFTA INFTB DORMJ PASSM APILA APILB DESCG APILL AVENG APEPA ATHEC ABARN APHIL AANDR ATHOM CTHOM MBART ATHAD AJOHN AXANT VPAUL TAB1 TAB2 ZOSIM APMOS APETE PISTI AJ02 AJ03 AJ04 AJ05 AJ06 AJ07 AJ08 AJ09 AJ10 AJ11 AJ12 AJ13 AJ14 AJ15 AJ16 AJ17 AJ18 AJ19 AJ20 BJ00 BJ01 BJ02 BJ03 BJ07 AP01 AP02 VITA',
+}).map(([id, codes]) => [id, new Set(codes.split(' '))]));
+
+/** Who actually reads a book: where the cast has none, Barry Hays; a person's recording covers the 66 books; elsewhere the first computer voice that has it. */
+export function readerFor(voice: Voice, book: Pick<Book, 'code'>): Voice {
+  if (voice.kind === 'phone') return voice;
+  if (voice.id === 'cast') {
+    if (CAST.has(book.code)) return voice;
+    voice = voiceById('hays');
+  }
+  if (voice.kind === 'person') {
+    if (RECORDED.has(book.code)) return voice;
+    voice = MICHAEL;
+  }
+  return [voice, MICHAEL, voiceById('bf_emma'), voiceById('af_bella'), voiceById('af_heart')].find((v) => !UNMADE[v.id]?.has(book.code) && (v !== MICHAEL || !RECORDED.has(book.code))) ?? voice;
 }
 
 export interface Timing {
