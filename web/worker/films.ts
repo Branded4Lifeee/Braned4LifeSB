@@ -12,7 +12,8 @@
 //
 // In the bucket: films/<slot>.json says which film is kept, films/<slot>-<tag>.mp4
 // is it, films/up/<slot>.json is an upload under way, and an empty file
-// films/up/<slot>/<tag>/<n>.<etag> stands for each piece that has come.
+// films/up/<slot>/<tag>/<n> stands for each piece that has come, with the name
+// R2 gave the piece (its etag, which can be long) in its metadata.
 import { currentSession, fail, json, random, type D1Database } from './account';
 import { serveMedia, type MediaFiles } from './media';
 import { isAdmin, type AccessEnv } from './siege/access';
@@ -25,19 +26,19 @@ export const SLOTS = ['jesus-ja', 'jesus-en'];
 
 interface Piece { partNumber: number; etag: string }
 interface Upload { uploadPart(n: number, body: ReadableStream | ArrayBuffer): Promise<Piece>; complete(parts: Piece[]): Promise<{ size: number }>; abort(): Promise<void> }
-interface FilmFiles extends MediaFiles {
+interface FilmFiles extends Omit<MediaFiles, 'put' | 'list'> {
+  put(key: string, value: ArrayBuffer, options?: { httpMetadata?: { contentType?: string }; customMetadata?: Record<string, string> }): Promise<unknown>;
+  list(options: { prefix: string; cursor?: string; include?: 'customMetadata'[] }): Promise<{ objects: { key: string; customMetadata?: Record<string, string> }[]; truncated: boolean; cursor?: string }>;
   createMultipartUpload(key: string, options?: { httpMetadata?: { contentType?: string } }): Promise<Upload & { uploadId: string }>;
   resumeMultipartUpload(key: string, id: string): Upload;
 }
 export interface FilmsEnv extends AccessEnv { DB?: D1Database; FILES?: FilmFiles }
 interface Film { key: string; size: number; name: string; at: number }
-/** `part` is missing on uploads begun when every piece was 16 MB. */
-interface Coming { tag: string; id: string; size: number; part?: number; name: string; at: number }
+interface Coming { tag: string; id: string; size: number; part: number; name: string; at: number }
 
 const keyOf = (slot: string, tag: string) => `films/${slot}-${tag}.mp4`;
 const upOf = (slot: string) => `films/up/${slot}.json`;
-const partOf = (up: Coming) => up.part ?? 16 * MB;
-const pieces = (up: Coming) => Math.ceil(up.size / partOf(up));
+const pieces = (up: Coming) => Math.ceil(up.size / up.part);
 
 async function read<T>(files: FilmFiles, key: string): Promise<T | null> {
   const got = await files.get(key);
@@ -48,17 +49,17 @@ const write = (files: FilmFiles, key: string, value: unknown) => files.put(key, 
 async function marks(files: FilmFiles, slot: string, tag?: string): Promise<{ keys: string[]; have: Map<number, string> }> {
   const prefix = `films/up/${slot}/${tag ? `${tag}/` : ''}`;
   const keys: string[] = [];
+  const have = new Map<number, string>();
   let cursor: string | undefined;
   do {
-    const page = await files.list({ prefix, cursor });
-    keys.push(...page.objects.map((o) => o.key));
+    const page = await files.list({ prefix, cursor, include: ['customMetadata'] });
+    for (const { key, customMetadata } of page.objects) {
+      keys.push(key);
+      const n = Number(key.slice(key.lastIndexOf('/') + 1));
+      if (n && customMetadata?.etag) have.set(n, customMetadata.etag);
+    }
     cursor = page.truncated ? page.cursor : undefined;
   } while (cursor);
-  const have = new Map<number, string>();
-  for (const k of keys) {
-    const m = /\/(\d+)\.([^/]+)$/.exec(k);
-    if (m) have.set(Number(m[1]), decodeURIComponent(m[2]));
-  }
   return { keys, have };
 }
 
@@ -74,7 +75,16 @@ async function giveUp(files: FilmFiles, slot: string, up: Coming | null) {
   await forget(files, slot);
 }
 
+/** Only the owner gets this far, so what went wrong is said as it is. */
 export async function filmsApi(request: Request, rest: string, env: FilmsEnv, now = Date.now()): Promise<Response> {
+  try {
+    return await films(request, rest, env, now);
+  } catch (e) {
+    return fail(`The website could not do that. ${String(e).slice(0, 200)}`, 500);
+  }
+}
+
+async function films(request: Request, rest: string, env: FilmsEnv, now: number): Promise<Response> {
   const { DB: db, FILES: files } = env;
   if (!db || !files) return fail('This is not on yet.', 503);
   const session = await currentSession(db, request, now);
@@ -96,7 +106,7 @@ export async function filmsApi(request: Request, rest: string, env: FilmsEnv, no
   if (!SLOTS.includes(slot)) return fail('Not found.', 404);
   if (read_ && !a) {
     const film = await read<Film>(files, `films/${slot}.json`);
-    return film ? serveMedia(request, files, film.key) : fail('Not found.', 404);
+    return film ? serveMedia(request, files as unknown as MediaFiles, film.key) : fail('Not found.', 404);
   }
   if (request.headers.get('x-b4l') !== '1') return fail('Not allowed.', 403);
   const up = await read<Coming>(files, upOf(slot));
@@ -106,7 +116,7 @@ export async function filmsApi(request: Request, rest: string, env: FilmsEnv, no
     if (!up || up.tag !== a) return fail('This upload is over. Start it again.', 409);
     const last = pieces(up);
     if (!Number.isInteger(n) || n < 1 || n > last || !request.body) return fail('Not found.', 400);
-    const size = n === last ? up.size - (last - 1) * partOf(up) : partOf(up);
+    const size = n === last ? up.size - (last - 1) * up.part : up.part;
     if (Number(request.headers.get('content-length')) !== size) return fail('That piece is not whole.', 400);
     let piece: Piece;
     try {
@@ -117,13 +127,9 @@ export async function filmsApi(request: Request, rest: string, env: FilmsEnv, no
         await forget(files, slot);
         return fail('This upload is over. Start it again.', 409);
       }
-      return fail('That piece did not arrive.', 503);
+      return fail(`The storage did not take that piece. ${String(e).slice(0, 200)}`, 503);
     }
-    const before = (await files.list({ prefix: `films/up/${slot}/${up.tag}/${n}.` })).objects.map((o) => o.key);
-    const mark = `films/up/${slot}/${up.tag}/${n}.${encodeURIComponent(piece.etag)}`;
-    await files.put(mark, new ArrayBuffer(0));
-    const old = before.filter((k) => k !== mark);
-    if (old.length) await files.delete(old);
+    await files.put(`films/up/${slot}/${up.tag}/${n}`, new ArrayBuffer(0), { customMetadata: { etag: piece.etag } });
     return json({ ok: true });
   }
   if (request.method !== 'POST') return fail('Not found.', 404);
@@ -132,7 +138,8 @@ export async function filmsApi(request: Request, rest: string, env: FilmsEnv, no
   if (a === 'start') {
     const size = Number(body.size);
     if (!Number.isInteger(size) || size < 1 || size > MOST) return fail('That film is too big. Send one under 20 GB.', 400);
-    if (up && up.size === size) return json({ tag: up.tag, part: partOf(up), have: [...(await marks(files, slot, up.tag)).have.keys()] });
+    // The first uploads did not say their piece size; those start over.
+    if (up?.part && up.size === size) return json({ tag: up.tag, part: up.part, have: [...(await marks(files, slot, up.tag)).have.keys()] });
     await giveUp(files, slot, up);
     const tag = random(9);
     const part = partFor(size);

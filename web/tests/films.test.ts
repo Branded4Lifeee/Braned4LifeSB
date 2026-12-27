@@ -5,13 +5,14 @@ import { fakeD1 } from './d1';
 
 function files() {
   const kept = new Map<string, Uint8Array>();
+  const meta = new Map<string, Record<string, string> | undefined>();
   const ups = new Map<string, Map<number, Uint8Array>>();
   const up = (key: string, id: string) => ({
     uploadId: id,
     uploadPart: async (n: number, body: ReadableStream) => {
       if (!ups.has(id)) throw new Error('uploadPart: The specified multipart upload does not exist. (10024)');
       ups.get(id)!.set(n, new Uint8Array(await new Response(body).arrayBuffer()));
-      return { partNumber: n, etag: `e${n}` };
+      return { partNumber: n, etag: `e/${n}`.padEnd(900, '=') };
     },
     complete: async (parts: { partNumber: number }[]) => {
       const all = new Uint8Array(await new Blob(parts.map((p) => ups.get(id)!.get(p.partNumber)! as Uint8Array<ArrayBuffer>)).arrayBuffer());
@@ -30,9 +31,9 @@ function files() {
       const b = kept.get(k);
       return b ? { body: new Response((o?.range ? b.slice(o.range.offset, o.range.offset + o.range.length) : b) as Uint8Array<ArrayBuffer>).body, size: b.length } : null;
     },
-    put: async (k: string, v: ArrayBuffer) => void kept.set(k, new Uint8Array(v)),
+    put: async (k: string, v: ArrayBuffer, o?: { customMetadata?: Record<string, string> }) => { kept.set(k, new Uint8Array(v)); meta.set(k, o?.customMetadata); },
     delete: async (k: string | string[]) => void [k].flat().forEach((x) => kept.delete(x)),
-    list: async ({ prefix }: { prefix: string }) => ({ objects: [...kept.keys()].filter((k) => k.startsWith(prefix)).map((key) => ({ key, uploaded: new Date() })), truncated: false }),
+    list: async ({ prefix }: { prefix: string }) => ({ objects: [...kept.keys()].filter((k) => k.startsWith(prefix)).map((key) => ({ key, customMetadata: meta.get(key) })), truncated: false }),
     createMultipartUpload: async (key: string) => { ups.set(`u${++n}`, new Map()); return up(key, `u${n}`); },
     resumeMultipartUpload: up,
   };
@@ -69,13 +70,6 @@ it('takes a film in pieces, goes on after a stop, and only for the owner', async
   const part = await ask('/jesus-ja', { headers: { range: 'bytes=-5' } });
   expect([part.status, part.headers.get('content-range')]).toEqual([206, `bytes ${PART}-${PART + 4}/${film.length}`]);
   expect((await ask('/jesus-ja', {}, 'other')).status).toBe(403);
-
-  // One begun when every piece was 16 MB keeps that size.
-  await post('/jesus-en/start', { size: 40_000_000 });
-  const old = JSON.parse(new TextDecoder().decode(env.FILES.kept.get('films/up/jesus-en.json')));
-  delete old.part;
-  env.FILES.kept.set('films/up/jesus-en.json', new TextEncoder().encode(JSON.stringify(old)));
-  expect((await post('/jesus-en/start', { size: 40_000_000 })).part).toBe(16 * 1024 * 1024);
 
   // An upload the storage has let go starts over.
   const second = await post('/jesus-en/start', { size: 10 });

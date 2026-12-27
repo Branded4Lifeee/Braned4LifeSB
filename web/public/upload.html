@@ -98,14 +98,17 @@
     const began = Date.now();
     const before = done;
     let stop = null;
+    let missed = 0;
+    let why = '';
     const tell = (note) => {
       const now = done + [...going.values()].reduce((x, y) => x + y, 0);
       const speed = (now - before) / ((Date.now() - began) / 1000);
       say(now, file.size, note || (now > before && Date.now() - began > 3000 ? `${(speed * 8 / 1e6).toFixed(1)} Mbps, ${long((file.size - now) / speed)} left` : 'Starting…'));
     };
     tell();
-    const worker = async () => {
-      while (left.length && !stop) {
+    const worker = async (_, i) => {
+      // One at a time once the connection has shown itself weak.
+      while (left.length && !stop && (!i || missed < 3)) {
         const n = left.shift();
         for (let tries = 0; ; tries++) {
           if (stop) return;
@@ -119,8 +122,10 @@
             break;
           } catch (e) {
             going.delete(n);
-            if (!e.again) { stop = e; return; }
-            tell('Waiting for the connection…');
+            if (!e.again || (e.status && tries > 7)) { stop = e; return; }
+            missed++;
+            why = e.status ? `${e.message} (${e.status})` : 'The connection was lost.';
+            tell(`${why} Trying again…`);
             await wait(Math.min(30000, 1000 * 2 ** tries));
           }
         }
