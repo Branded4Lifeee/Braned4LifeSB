@@ -18,11 +18,12 @@
 
 
 ## Working log (keep this current)
+- 2026-12-27: stages 2 and 3 of the plan are 2.21.0 (build 92): notes/PLAN100.md. Fifteen pages, the call button, places to stay away from. Not tried on a real phone. Next: stage 4, Coming home.
 - 2026-12-26: owner said to build all 11 stages of the "Complete build plan" one after the other and publish the website and the app after each. Stage 1 is 2.20.0 (build 91): a recorded voice reads the Bible by default, Rest and Night use recordings, and Gravel says what the phone said before (lib/voice/house_speech.dart, web/src/lib/speech.ts and OwnVoice.svelte). Open in stage 1: the fire badge as the logo, waiting for the owner's yes on a sample.
 - 2026-12-26: Siege speaks as Gravel in English, on the website and, from 2.19.0 (build 90), inside the app itself. Read "Gravel" in notes/SIEGE.md. All of it is out: the voice files (release siege-gravel-1), the website and the app. Not tried on a real phone yet. Next: Gravel and Roots where the phone's own voice still speaks.
 - 2026-12-26: 2.18.0 (build 89) is out, app and website: steps 1 to 3 of the doc "100 features in 10 build steps" (clean up, the tour, speed and care). Read notes/TOUR.md and notes/CARE.md. Steps 4 to 10 wait for the owner's word.
 - 2026-12-26: comparing Chatterbox (free, open) with ElevenLabs for short lines only; the full Bible keeps a voice we make ourselves (owner). The workflow "Compare voices" records the ElevenLabs lines with the secret ELEVENLABS_API_KEY; nothing live uses it. Waiting for the owner to listen.
-- 2026-12-26: Send a Bible (Give back) is now a gifting page: store picks to have sent, the app as a card, free Bibles by mail. Live since the same day, in the app too. Notes in notes/GIVEBACK.md. After it: requests from prisons and shelters.
+- 2026-12-26: Send a Bible (Give back) is now a gifting page: store picks to have sent, the app as a card, free Bibles by mail. Live since the same day, in the app too. Notes in notes/GIVEBACK.md. The owner put requests from prisons and shelters off for now (don't ask again).
 - 2026-12-23 messaging thread: released 2.0.1 (build 69), the call ringing fix.
 - 2026-12-26: the 2.17.0 release stopped at the tests: Missed it, Dedicate a psalm, The prayer line and Road stories used pictures other pages already had. They now have their own, in the app and on the website. Released as 2.17.0 (build 88) the same day.
 - 2026-12-26: owner asked for the next 100 ideas in 10 phases. The list is in notes/NEXT_100.md. Nothing of it is built; wait for the owner to pick a phase.

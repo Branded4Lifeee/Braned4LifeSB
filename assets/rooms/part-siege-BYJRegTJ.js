@@ -1,0 +1,2 @@
+b4lGive("part-siege-BYJRegTJ.js",function(require,module,exports){const e=require("./part-host-ROF986nZ.js");function t(t){if(!t.status)return e.M(`Siege needs a connection. Try again when you are online.`);let n=t.data?.error;return n===`limit`?e.M(`That is all of today’s questions. Siege is back tomorrow.`):n===`resting`?e.M(`Siege is resting. Try again tomorrow.`):n===`soon`?e.M(`This opens soon. It is still being tried out.`):e.M(`Siege could not answer just now. Try again in a moment.`)}Object.defineProperty(exports,"t",{enumerable:!0,get:function(){return t}});
+});

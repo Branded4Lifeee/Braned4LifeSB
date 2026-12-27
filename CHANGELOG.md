@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.21.0 (2026-12-27)
+- Before the ink: see your tattoo's words drawn, and read the whole passage first.
+- Jericho: walk around it for seven days, and shout on the last one.
+- The mirror: look yourself in the eye and hear what God says about you.
+- Staying clean has twelve new pages: the hard hour, who to call, a low fire to sit by, a psalm that slows with your heartbeat, payday, places to stay away from, clean out day, ninety in ninety, answer the lie, chip night, every scar has a story, and a new name on a white stone.
+- A button for your home screen that calls your person.
+- Gravel and Roots recorded what these pages say.
+- The fire badge is on the opening screen and in About.
+
 ## 2.20.0 (2026-12-26)
 - A recorded voice reads the Bible to you from the start now, in place of the phone's own. You can still pick the phone's voice.
 - Rest and Night read from recordings too.
