@@ -20,6 +20,13 @@ describe('Siege’s smaller helps', () => {
     ]);
     expect(readParts('SAY: only this', HELPS.mail, books)).toBeNull();
   });
+  it('reads passages written the way people write them', () => {
+    const raw = 'ASKED: In John 3:16 Jesus speaks to one man.\nSAY: He came for you. John 3:17\nREAD: Start here | [[John 3:16-17]]\nPRAY: Lord, help.';
+    expect(readParts(raw, HELPS.mail, books)!.slice(0, 3)).toEqual([
+      { k: 'ASKED', t: 'In John 3:16 Jesus speaks to one man.', refs: ['JHN.3.16'] }, { k: 'SAY', t: 'He came for you.', refs: ['JHN.3.17'] },
+      { k: 'READ', t: 'Start here', refs: ['JHN.3.16-17'] },
+    ]);
+  });
 });
 
 it('secret good: a draw nobody can look into, the maker neither', async () => {

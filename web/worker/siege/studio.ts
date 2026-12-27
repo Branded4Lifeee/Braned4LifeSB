@@ -48,7 +48,7 @@ export function linesOf(text: string): [string, string[]][] {
 export const bareWords = (s: string, books: Book[]) =>
   s
     .replace(/\s*\(\s*(?:\[\[[^\]]*\]\][\s,;]*)+\)/g, '')
-    .replace(/(\S*)(\s*)\[\[(?:q:)?([^\]]*)\]\](?=(\s*[.!?]?\s*$)?)/g, (_all, before: string, gap: string, tok: string, end: string | undefined) => (end !== undefined && !/^\p{L}{1,3}$/u.test(before) ? before : `${before}${gap}${nameOf(tok, books)}`))
+    .replace(/(\S*)(\s*)\[\[(?:q:)?([^\]]*)\]\](?=(\s*[.!?]?\s*$)|)/g, (_all, before: string, gap: string, tok: string, end: string | undefined) => (end !== undefined && !/^\p{L}{1,3}$/u.test(before) ? before : `${before}${gap}${nameOf(tok, books)}`))
     .replace(/\s+([.,;:!?])/g, '$1')
     .replace(/\s+/g, ' ')
     .trim();
