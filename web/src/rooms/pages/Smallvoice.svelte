@@ -4,30 +4,33 @@
   import { onDestroy } from 'svelte';
   import { host, named, t, tongue } from '../host';
   import { passage } from '../passage';
+  import { NOISE, quietMeter } from '../quiet';
   import Ref from '../parts/Ref.svelte';
   const ALL = ['PSA 46:10', '1KI 19:12', 'ISA 30:15', 'PSA 62:1', 'EXO 14:14', 'LAM 3:26', 'ZEP 3:17', 'PSA 131:2', 'MRK 6:31', 'PSA 4:8', 'ISA 26:3', 'JHN 14:27'];
-  let on = $state(false), loud = $state(0), calm = $state(0), words = $state(''), at = $state(Math.floor(Date.now() / 864e5) % ALL.length), deaf = $state(false), done = $state(false);
-  let stream: MediaStream | null = null, audio: AudioContext | null = null, timer: ReturnType<typeof setInterval> | undefined, floor = 0;
+  let on = $state(false), loud = $state(0), calm = $state(0), words = $state(''), at = $state(Math.floor(Date.now() / 864e5) % ALL.length), deaf = $state(false), noisy = $state(0), done = $state(false);
+  let stream: MediaStream | null = null, audio: AudioContext | null = null, timer: ReturnType<typeof setInterval> | undefined;
   const NEED = 24;
   const shown = $derived(Math.floor(words.length * Math.min(1, Math.max(0, calm - 6) / (NEED - 6))));
   const stage = $derived(calm < 2 ? t('A great wind') : calm < 4 ? t('An earthquake') : calm < 6 ? t('A fire') : '');
   async function begin() {
-    words = await passage(ALL[at]); calm = 0; done = false; deaf = false; on = true; host.awake(true);
+    words = await passage(ALL[at]); calm = 0; done = false; deaf = false; loud = 0; noisy = 0; on = true; host.awake(true);
     try {
       stream = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: false, noiseSuppression: false, autoGainControl: false } });
-      audio = new AudioContext(); const ear = audio.createAnalyser(); ear.fftSize = 2048; audio.createMediaStreamSource(stream).connect(ear);
-      const wave = new Float32Array(ear.fftSize); const first: number[] = [];
+      audio = new AudioContext(); const ear = audio.createAnalyser(); ear.fftSize = 8192;
+      // Rumble below a voice (a hand on the phone, traffic, a bike idling) is left out.
+      const low = audio.createBiquadFilter(); low.type = 'highpass'; low.frequency.value = 150;
+      audio.createMediaStreamSource(stream).connect(low).connect(ear); void audio.resume();
+      const wave = new Float32Array(ear.fftSize); const meter = quietMeter();
       timer = setInterval(() => {
         ear.getFloatTimeDomainData(wave);
         const level = Math.sqrt(wave.reduce((n, v) => n + v * v, 0) / wave.length);
-        // Every room hums. The quietest second it has heard so far is what quiet means here.
-        if (first.length < 10) { first.push(level); floor = Math.min(...first); } else floor = Math.min(floor * 1.002, Math.max(level, 0.0004));
-        loud = Math.min(1, Math.max(0, Math.log2((level + 1e-5) / (Math.max(floor, 0.0008) * 2)) / 5));
-        step(loud < 0.22);
+        loud = meter(level);
+        step(loud < NOISE);
       }, 200);
     } catch { deaf = true; timer = setInterval(() => step(true), 200); }
   }
-  function step(quiet: boolean) { if (done) return; calm = quiet ? Math.min(NEED, calm + 0.2) : Math.max(0, calm - 0.9 - loud * 2); if (calm >= NEED) { done = true; navigator.vibrate?.(40); } }
+  // One click or cough is forgiven; noise that goes on takes the verse back.
+  function step(quiet: boolean) { if (done) return; noisy = quiet ? 0 : noisy + 1; if (quiet) calm = Math.min(NEED, calm + 0.2); else if (noisy > 1) calm = Math.max(0, calm - 0.5 - loud); if (calm >= NEED) { done = true; navigator.vibrate?.(40); } }
   function shut() { clearInterval(timer); stream?.getTracks().forEach((x) => x.stop()); void audio?.close().catch(() => {}); stream = null; audio = null; on = false; host.awake(false); }
   onDestroy(shut);
 </script>
@@ -42,7 +45,7 @@
     <button class="shut" aria-label={t('Close')} onclick={shut}>✕</button>
     {#if !host.calm}<div class="storm" aria-hidden="true">{#each { length: 9 } as _, i (i)}<i style="--i:{i}"></i>{/each}</div>{/if}
     <div class="mid" lang={tongue()}>{#if stage && !done}<p class="stage" lang={undefined}>{stage}</p>{:else}<p class="words" aria-live={done ? 'polite' : 'off'}><span>{words.slice(0, done ? words.length : shown)}</span><span class="rest" aria-hidden="true">{done ? '' : words.slice(shown)}</span></p>{#if done}<cite>{named(ALL[at])}</cite>{/if}{/if}</div>
-    <div class="foot">{#if done}<button class="btn" onclick={() => { shut(); at = (at + 1) % ALL.length; }}>{t('Amen')}</button>{:else if loud > 0.5}<span>{t('Too loud.')}</span>{:else}<span>{deaf ? t('The microphone is off, so I trust you. Be still.') : calm > 6 ? t('Stay like this.') : t('Quieter.')}</span>{/if}</div>
+    <div class="foot">{#if done}<button class="btn" onclick={() => { shut(); at = (at + 1) % ALL.length; }}>{t('Amen')}</button>{:else if loud > 0.5 && noisy > 1}<span>{t('Too loud.')}</span>{:else}<span>{deaf ? t('The microphone is off, so I trust you. Be still.') : calm > 6 ? t('Stay like this.') : t('Quieter.')}</span>{/if}</div>
   </div>
 {/if}
 
