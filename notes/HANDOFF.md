@@ -18,6 +18,7 @@
 
 
 ## Working log (keep this current)
+- 2026-12-27: Mark is recorded again without echo or chorus and published (audio-cast). For the Cast workflow, ask for short pieces, about four verses each (`chapters` 1:1/12,1:2/12 ...): GitHub's machines often go away after 20 minutes. Lost parts are made up with `earlier`.
 - 2026-12-27: 2.23.1 (build 96), a fix: in the app the film page said the film could not be fetched, because lib/rooms/rooms_store.dart only lets the rooms ask for the parts of the site it lists, and films was not one. test/rooms_test.dart now checks every address the rooms ask for.
 - 2026-12-27: owner: the ethereal, echoing voices sound cheap, everywhere. The made-up choir is gone from the scenes, word films and Psalm 150; strings, crowds, weeping, sheep and the lion are now recordings (tool/sight/real, CC0); heaven, drone, murmur and shout in assets/sounds too; no voice has an echo and nobody reads in chorus. All scenes, films, psalms and paintings mixed again. Next: record Mark 1, 5, 9, 15 and 16 and the other chapters with changed voices in tool/voices/cast/MRK.json (workflow Cast, book MRK), and put the app part in the next version.
 - 2026-12-27: the owner's two long films (Life of Jesus, Japanese and English): both are uploaded and out as Who then is this? (sight/whothen), website and 2.23.0 (build 95), notes/FILMS.md. Full screen in the app is new (rooms_page.dart, _fill) and not tried on a real phone.
