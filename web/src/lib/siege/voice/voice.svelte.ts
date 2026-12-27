@@ -214,6 +214,28 @@ export async function removeVoice() {
   voice.state = 'off';
 }
 
+/** The same voice as one long recording, a little under full so that it stays clean. */
+export async function recordPieces(list: Piece[]): Promise<Float32Array> {
+  hushSiege();
+  await wakeVoice();
+  const maker = makers[0];
+  const parts: Float32Array[] = [];
+  for (let i = 0; i < list.length; i++) {
+    while (maker.busy) await new Promise((r) => setTimeout(r, 50));
+    maker.busy = true;
+    const sound = await new Promise<Float32Array>((said, no) => maker.say(i, list[i].text, () => (maker.busy = false), said, () => no(new Error('lost'))));
+    if (sound.length) parts.push(sound.map((x) => x * 0.8), new Float32Array(Math.round(list[i].rest * RATE)));
+  }
+  const all = new Float32Array(parts.reduce((n, p) => n + p.length, 0));
+  if (!all.length) throw new Error('silent');
+  let at = 0;
+  for (const p of parts) {
+    all.set(p, at);
+    at += p.length;
+  }
+  return all;
+}
+
 interface Run {
   list: Piece[];
   made: (Float32Array | null)[];

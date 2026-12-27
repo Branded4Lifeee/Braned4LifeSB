@@ -5,7 +5,7 @@
 // language a page brings only the words it uses itself.
 const FILES = import.meta.glob<{ default: unknown }>(['./content/*.json', '!./content/es.json']);
 /** Said aloud in English recordings, or holding every language already. */
-const LEFT = new Set(['es', 'world', 'films', 'tracks', 'psalms', 'scenes3d', 'street', 'land', 'store', 'tongues']);
+const LEFT = new Set(['es', 'world', 'films', 'tracks', 'psalms', 'scenes3d', 'street', 'land', 'store', 'tongues', 'chords']);
 
 /** The number a text is kept by (FNV-1a), the same as in tool/rooms/spanish.py. */
 export function mark(text: string): string {

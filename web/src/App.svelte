@@ -628,6 +628,8 @@
       <Plans {books} go={(p) => go(p, 'pick')} opened={planKey} onopen={openPlan} />
     {:else if view === 'search'}
       {#key searchFor}<Search {books} go={(p) => go(p, 'pick')} {country} initial={searchFor} />{/key}
+    {:else if !inApp && settings.taken > minute}
+      {@render room('nobible')}
     {:else}
       <Reader {books} {place} {go} {held} clip={() => openSub('listen', 'clip')} openPage={(k) => openSub('page', k)} openDaily={settings.kids ? undefined : (k) => openSub('daily', k)} openMake={settings.kids ? undefined : openMake} />
     {/if}
@@ -710,7 +712,7 @@
   {#await import('./lib/station/Bar.svelte') then { default: Bar }}<Bar onopen={() => show('radio')} />{/await}
 {/if}
 {#if books.length && siege.on && !resting}
-  <Siege showPage={point} {books} {country} go={(p) => go(p, 'pick')} openAccount={() => openSub('settings', 'account')} openSermon={(id) => openSub('sermons', id)} pinIt={(pin) => { give({ pin }); openMake('make/wall'); }} />
+  <Siege showPage={point} {books} {country} go={(p) => go(p, 'pick')} openAccount={() => openSub('settings', 'account')} openSermon={(id) => openSub('sermons', id)} pinIt={(pin) => { give({ pin }); openMake('make/wall'); }} handOn={(text) => { give({ text }); openMake('daily/voicemsg'); }} />
 {/if}
 
 <style>

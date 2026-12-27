@@ -143,6 +143,7 @@ object Widgets {
         val provider = when (kind) {
             "sos" -> SosWidget::class.java
             "person" -> PersonWidget::class.java
+            "porch" -> PorchWidget::class.java
             else -> Kind.values().firstOrNull { it.id == kind }?.provider ?: return false
         }
         if (!manager.isRequestPinAppWidgetSupported) return false

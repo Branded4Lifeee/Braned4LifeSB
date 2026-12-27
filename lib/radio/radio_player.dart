@@ -32,6 +32,9 @@ class RadioPlayer extends ChangeNotifier {
   /// Ends any reading aloud, so that only one thing is heard.
   final Future<void> Function()? beforePlay;
 
+  /// While riding, the next button may mean something else; true when it did.
+  bool Function()? onNext;
+
   /// How long to wait before the first new try at a lost station.
   final Duration patience;
 
@@ -132,7 +135,7 @@ class RadioPlayer extends ChangeNotifier {
       case 'pause':
         pause();
       case 'next':
-        skip(1);
+        if (!(onNext?.call() ?? false)) skip(1);
       case 'previous':
         skip(-1);
       case 'stop':

@@ -9,6 +9,8 @@ import { settings } from './settings.svelte';
 import { chaptersRead, getValue, learn, markRead, memories, practised, type Prayer } from './user/store';
 
 let given: Given | null = null;
+// The station while someone in the group speaks, and the next button of a headset.
+let waits = false, tapped = false;
 /** What the next room opened is handed. */
 export const give = (what: Given | null) => (given = what);
 
@@ -61,6 +63,20 @@ export function daily(books: Book[]): Pick<Host, 'given' | 'verse' | 'reading' |
     learning: async () => (await memories()).map(({ book, chapter, verse }) => ({ book, chapter, verse })),
     async ride(what, place) {
       const [station, reading] = await Promise.all([import('./station/station.svelte'), import('./listen.svelte')]);
+      if (what === 'soft') {
+        const on = ['on', 'joining'].includes(station.radio.state);
+        if (on) { station.stop(); waits = true; }
+        return on;
+      }
+      if (what === 'loud') { if (waits) station.play(); waits = false; return true; }
+      if (what === 'taps') {
+        // The next button of a headset, pressed since this was last asked.
+        if ('mediaSession' in navigator) navigator.mediaSession.setActionHandler('nexttrack', () => (tapped = true));
+        const was = tapped;
+        tapped = false;
+        return was;
+      }
+      waits = false;
       if (what === 'radio') {
         station.play();
         return navigator.onLine;

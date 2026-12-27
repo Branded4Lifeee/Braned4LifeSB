@@ -26,3 +26,13 @@ The wing `onair`: missed, whatwas, dedicate, prayerline, roadstories.
 - The Spanish hours start by themselves when the release `audio-es_alex` has chapters. Rough Road in Spanish waits for the owner's choice of voice.
 - The lines `prayers`, `prayed` and `stories` in spots.json have to be recorded with "Cast" (`station`); without them a block starts with the first recording.
 - Waiting for the owner: music on the station (16.10); a phone number to call in (23.10), which costs money each minute; sending the page for FM stations to anyone (16.9).
+
+## Songs and the live hour (stage 11 of the complete plan, 2026-12-27)
+
+- **onair/sendsong**: artists send their own song (`api/give/sent/song`, MP3 or M4A, 16 MB). It waits on admin.html, tab Giving; "Play it on the station" puts it on the page at once and in The song hour, Fridays and Saturdays at 9 PM, from the next evening ("On the air" builds the block `songs`). Without a picked song there is no such hour and no music. No covers of songs under copyright.
+- The line `songs` in spots.json has to be recorded with "Cast" (`station`); until then the hour starts with the first song.
+- **onair/golive**: the owner makes a host code on admin.html, tab Radio. It works for a day, one at a time; "Take the microphone back" ends it within seconds.
+- The host's phone makes frames like the station's own (96 kbit/s, 48 kHz, mono, no reservoir, 288 bytes) and posts them every two seconds to `api/station/golive/part/<code>`. worker/onair.ts, one Durable Object, hands them to every open live.mp3. After twelve silent seconds, or End, each listener goes back to the program where the clock is. Players hear it 10 to 20 seconds late.
+- `live.mp3` always cuts at whole frames (`TAKE`), so that a host can come in anywhere.
+- While someone is live, `api/station` names them alone in `on`, with 45 seconds to go, so that players ask again.
+- Tried on a computer with a made-up station and tone, and the page with a test microphone. Not yet from a real phone on the real station.

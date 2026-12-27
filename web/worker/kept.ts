@@ -26,7 +26,7 @@ export async function tidyKept(db: D1Database, files: MediaFiles, folder: 'said'
 const kindOf = (b: Uint8Array) => soundOf(b) ?? (String.fromCharCode(b[0], b[1], b[2]) === 'ID3' || (b[0] === 0xff && (b[1] & 0xe6) === 0xe2) ? 'audio/mpeg' : null);
 
 /** The recording sent, kept under [key]; an error text when it is not one. Streamed, as an hour of speech is large. */
-export async function takeSound(request: Request, files: MediaFiles, key: string, most: number): Promise<string | null> {
+export async function takeSound(request: Request, files: MediaFiles, key: string, most: number, picture = false): Promise<string | null> {
   const length = Number(request.headers.get('content-length') ?? 0);
   if (length > most) return 'That recording is too long. Try a shorter one.';
   if (!request.body) return 'That recording did not arrive whole. Try again.';
@@ -34,10 +34,11 @@ export async function takeSound(request: Request, files: MediaFiles, key: string
   const body = length ? request.body : await request.arrayBuffer();
   if (body instanceof ArrayBuffer && body.byteLength > most) return 'That recording is too long. Try a shorter one.';
   const asked = (request.headers.get('content-type') ?? '').split(';')[0].trim();
-  const type = asked === 'audio/mp4' || asked === 'audio/mpeg' ? asked : 'audio/webm';
+  const type = picture ? 'image/jpeg' : asked === 'audio/mp4' || asked === 'audio/mpeg' ? asked : 'audio/webm';
   await files.put(key, body, { httpMetadata: { contentType: type } });
   const start = await files.get(key, { range: { offset: 0, length: 16 } });
-  const is = start?.body ? kindOf(new Uint8Array(await new Response(start.body).arrayBuffer())) : null;
+  const head = start?.body ? new Uint8Array(await new Response(start.body).arrayBuffer()) : null;
+  const is = !head ? null : picture ? (head[0] === 0xff && head[1] === 0xd8 && head[2] === 0xff ? 'image/jpeg' : null) : kindOf(head);
   if (is === type) return null;
   await files.delete(key);
   return 'That recording did not arrive whole. Try again.';

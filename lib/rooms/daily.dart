@@ -11,11 +11,15 @@ import '../data/bible_repository.dart';
 import '../data/progress.dart';
 import '../data/streak.dart';
 import '../data/user_data.dart';
+import '../i18n/i18n.dart';
 import '../device/device.dart';
 import '../home_widgets/home_widgets.dart';
 import '../prayer/prayer_journal_screen.dart' show prayersIn;
 import '../settings.dart';
+import '../siege/siege_engine.dart';
 import '../siege/siege_service.dart';
+import '../siege/voice/spoken.dart';
+import '../study/sermons_screen.dart' show sermonsOf;
 import 'rooms_store.dart';
 
 /// What a room is opened with.
@@ -170,6 +174,26 @@ Future<Object?> dailyFound(
         for (final prayer in prayersIn(settings))
           if (prayer.answered.isEmpty) prayer.text,
       ];
+    case 'sermons':
+      final heard = SiegeEngine.shared.words;
+      return [
+        if (heard.isNotEmpty) {'title': '', 'date': '', 'text': heard},
+        for (final s in sermonsOf(settings))
+          {'title': s.title, 'date': s.date, 'text': s.text},
+      ];
+    case 'recorded':
+      final words = value is String ? value : '';
+      final gravel = SiegeEngine.shared.gravel;
+      if (words.isEmpty || gravel == null || Menus.code != 'en') return null;
+      final sound = await gravel.record(
+        piecesOf(
+          words,
+          Lookups(name: (ref) => ref, verse: (_) => '', word: (_) => ''),
+        ),
+      );
+      return writeRoomFile((type: 'audio/wav', bytes: sound));
+    case 'chapters':
+      return userData.chaptersRead().length;
     case 'streak':
       noteReadingDay(settings, now: time);
       return streakOf(readingDays(settings, userData), time).current;
@@ -217,6 +241,9 @@ const dailyAsks = {
   'practised',
   'learn',
   'praying',
+  'chapters',
+  'sermons',
+  'recorded',
   'streak',
   'remember',
   'photo',

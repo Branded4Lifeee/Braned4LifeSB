@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.22.0 (2026-12-27)
+- Coming home: a countdown for you and your family, court dates, papers, a resume, rides, the first week, and a porch light you leave on for someone.
+- While you ride: see each other on the road, the weather along the way, a ride log, Rider down, and a Bible that travels from rider to rider.
+- Your group: twelve weeks with a mentor, your story in five parts, a baptism class, breakfast talks, carrying someone, and doing good in secret.
+- At a gathering: a page for your rally with a map that needs no signal, bike blessings, chords for old hymns, cards at the altar, camp nights, photos on the big screen, wrist cards, quizzes, and chaplains on call.
+- Live the story: manna that is gone by noon, a call from Gravel, a voice you only hear in quiet, the ark at its real size, a night of prayer, a week with no Bible, and a campfire of phones.
+- Let Siege help: a study for your group, what to say in a hospital, questions about a sermon, a picture explained, a letter begun, a handout ready to print. Siege's answers can be recorded or printed.
+- On your watch: the verse, a call to prayer and the Rider down button.
+- Radio Branded: artists can send in their songs, and someone with a host code can go live from a phone.
+
 ## 2.21.0 (2026-12-27)
 - Before the ink: see your tattoo's words drawn, and read the whole passage first.
 - Jericho: walk around it for seven days, and shout on the last one.

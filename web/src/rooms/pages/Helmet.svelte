@@ -4,6 +4,9 @@
   import { onDestroy, onMount } from 'svelte';
   import { host, t } from '../host';
   import { TRACKS } from '../heart';
+  import { spoken } from '../aloud';
+  import { named, wordsOf } from '../host';
+  import live from '../content/live.json';
   type What = 'radio' | 'read' | 'track' | '';
   let riding = $state(false);
   let on = $state<What>('');
@@ -29,12 +32,25 @@
     sound.onended = () => { if (++round < 2) void sound?.play(); else { n++; void track(); } };
     void sound.play();
   }
-  function next() { if (on === 'read') void host.ride('next'); else if (on === 'track') { n++; sound?.pause(); void track(); } }
+  function next() { if (on === 'read') void host.ride('next'); else if (on === 'radio') void say(); else if (on === 'track') { n++; sound?.pause(); void track(); } }
   async function quiet() { sound?.pause(); sound = null; on = ''; await host.ride('stop'); }
-  function begin() { riding = true; host.awake(true); }
-  function end() { void quiet(); riding = false; host.awake(false); }
+  // On the station, the next button of the headset says a verse. Then the station comes back.
+  let verse = $state(''), ask: ReturnType<typeof setInterval> | undefined, k = Math.floor(Math.random() * live.calls.length);
+  async function say() {
+    if (verse) return;
+    k = (k + 1) % live.calls.length;
+    const ref = live.calls[k];
+    verse = named(ref);
+    const soft = on === 'radio' && (await host.ride('soft'));
+    await spoken(`call-${k + 1}`, `${await wordsOf(ref)} ${named(ref)}`);
+    verse = '';
+    if (soft && riding) await host.ride('loud');
+  }
+  const ear = async () => { if (await host.ride('taps')) void say(); };
+  function begin() { riding = true; host.awake(true); void host.ride('taps'); clearInterval(ask); ask = setInterval(() => { if (on === 'radio' || verse) void ear(); }, 1500); }
+  function end() { void quiet(); riding = false; host.awake(false); clearInterval(ask); }
   onMount(() => { if (host.given?.minutes === 1) begin(); });
-  onDestroy(() => { sound?.pause(); host.awake(false); });
+  onDestroy(() => { sound?.pause(); clearInterval(ask); host.awake(false); });
 </script>
 
 <div class="hero"><img src={host.art(6, true)} alt="" /><h2>{t('Hands on the bars, ears on something good')}</h2><p>{t('Four buttons, big enough for gloves. It plays through your helmet or your truck.')}</p></div>
@@ -42,6 +58,7 @@
 <ul>
   <li>{t('Connect the headset before you set off, and choose what to play while you are parked.')}</li>
   <li>{t('The play and pause button on most headsets works for the radio and the reading.')}</li>
+  <li>{t('The next button moves the reading on a chapter. While the station plays, it reads you a verse and the station comes back.')}</li>
   <li>{t('Keep one ear for the road. Some places do not allow both ears covered.')}</li>
 </ul>
 
@@ -51,9 +68,10 @@
     <button class:on={on === 'read'} aria-pressed={on === 'read'} onclick={() => play('read')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-8-1.6V18c3-.4 6 0 8 1.6 2-1.6 5-2 8-1.6V4.400C17 4 14 4.4 12 6z M12 6v13.6" /></svg>{t('Read to me')}</button>
     <button class:on={on === 'track'} aria-pressed={on === 'track'} onclick={() => play('track')}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h2.500l2-6 3 13 3-10 2 3H20" /></svg>{t('Verse tracks')}</button>
     <div class="two">
-      <button class="skip" disabled={on !== 'read' && on !== 'track'} onclick={next}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5l9 7-9 7z M18 5v14" /></svg>{t('Next')}</button>
+      <button class="skip" disabled={!on || !!verse} onclick={next}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 5l9 7-9 7z M18 5v14" /></svg>{on === 'radio' ? t('A verse') : t('Next')}</button>
       <button class="end" onclick={end}><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6h12v12H6z" /></svg>{t('End ride')}</button>
     </div>
+    {#if verse}<p role="status">{verse}</p>{/if}
     {#if problem}<p role="alert">{problem}</p>{/if}
   </div>
 {/if}

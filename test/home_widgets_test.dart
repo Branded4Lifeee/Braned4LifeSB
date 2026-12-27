@@ -557,8 +557,8 @@ void main() {
     test('layouts use only what a widget may hold', () {
       final layouts = files.keys.where((path) => path.startsWith('layout/'));
       // Five widgets in four looks and five themes, the five previews, and the
-      // emergency verses widget and the call button, which have one look.
-      expect(layouts, hasLength(107));
+      // emergency verses widget and the call button and the porch light, which have one look.
+      expect(layouts, hasLength(108));
       for (final path in layouts) {
         final tags = RegExp(r'<([A-Za-z][\w.]*)').allMatches(xml(path));
         expect(

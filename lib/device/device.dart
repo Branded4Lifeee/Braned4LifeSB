@@ -182,6 +182,15 @@ class Device {
       }) ??
       false;
 
+  /// The lamp on the home screen (PorchWidget.kt): on or off, and for whom.
+  Future<bool> porch(bool on, String name, {bool add = false}) async =>
+      await channel.invokeMethod<bool>('porch', {
+        'on': on,
+        'name': name,
+        'add': add,
+      }) ??
+      false;
+
   /// Places the phone itself watches for (StayAway.kt), as JSON with what to
   /// say near one. False when it may not know where it is at all times.
   Future<bool> nearby(String plan) async =>

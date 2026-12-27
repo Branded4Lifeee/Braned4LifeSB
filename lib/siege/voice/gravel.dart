@@ -6,6 +6,7 @@ library;
 
 import 'dart:async';
 import 'dart:io';
+import 'dart:typed_data';
 
 import 'package:flutter/foundation.dart';
 import 'package:flutter/services.dart';
@@ -214,6 +215,27 @@ class Gravel extends ChangeNotifier {
         unawaited(_sweep(made));
       }
     }
+  }
+
+  /// All of it as one recording, a WAV file. Throws where Gravel cannot speak.
+  Future<Uint8List> record(List<Piece> pieces) async {
+    hush();
+    await wake();
+    final maker = _maker!;
+    final all = BytesBuilder(copy: false);
+    for (final piece in pieces) {
+      final sound = await maker.make(piece.text);
+      if (sound.isNotEmpty) {
+        // Without the 44 bytes every sound file begins with.
+        all.add(Uint8List.sublistView(wavOf(sound, piece.rest), 44));
+      }
+    }
+    if (all.isEmpty) throw StateError('No sound was made');
+    final said = all.takeBytes();
+    final head = wavOf(Float32List(0), said.length / 2 / gravelRate);
+    return Uint8List(44 + said.length)
+      ..setRange(0, 44, head)
+      ..setRange(44, 44 + said.length, said);
   }
 
   void Function()? _stopped;

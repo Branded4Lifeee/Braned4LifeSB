@@ -11,3 +11,9 @@ One small service for every "send a link, everyone writes one line": web/worker/
 - `visitor`: every line is hidden from all but the maker (`hidden: ['*']`).
 - `serve`: `many` lines to a device, each with its own key (`mes` in the client). A job in `about.jobs` is `2027-01-03 Doors|2`. `swap` marks a turn on offer; POST /<id>/take gives it to the first who asks and changes its key.
 - `desk`: prayer requests, `many`, hidden. `desk` fields (who follows up, done) are written by the maker with POST /<id>/note and never shown to the writer.
+
+## Kinds added in stages 6 to 8 of the complete plan
+
+- `carry`, `secret`, `rally`, `bless`, `altar`, `photos`, `quiz`, `goal`, `roar`, `chap`, `recall`, `campfire`: what each keeps is in `SHEETS`.
+- `gone` is after how many days a closed sheet is erased, instead of 30. `pass: 'ok'` keeps a line hidden until the maker says yes. `secret` is a field of the sheet nobody but the owner of the site sees.
+- POST /sheets/fire adds one to this hour of the fire that everyone shares. Answers carry `now`, the server's clock, for things that have to happen together.

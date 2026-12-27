@@ -121,3 +121,14 @@ it('asks once who is not home, after the time they gave', async () => {
   await homeTick(db as never, {}, due + 1);
   expect(await waits()).toBeNull();
 });
+
+it('the fire counts chapters by the hour, and keeps only the last two days of them', async () => {
+  const DB = fakeD1(), t0 = 1_800_000_000_000;
+  const go = async (add: number, now: number) => (await sheetsApi(new Request('https://x/', { method: 'POST', headers: { 'x-b4l': '1', 'cf-connecting-ip': '1' }, body: JSON.stringify({ add }) }), '/fire', { DB } as never, now)).json() as Promise<{ hours: number[]; all: number; since: number }>;
+  expect((await go(0, t0)).all).toBe(0);
+  await go(9, t0);
+  const next = await go(500, t0 + 3_600_000);
+  expect(next.hours.slice(-2)).toEqual([9, 20]);
+  const late = await go(0, t0 + 60 * 3_600_000);
+  expect([late.all, late.since, Math.max(...late.hours)]).toEqual([29, t0, 0]);
+});

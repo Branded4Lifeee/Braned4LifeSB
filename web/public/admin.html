@@ -268,10 +268,10 @@
         const li = document.createElement('li');
         const src = `/StudyBible/api/give/sent/${esc(w.id)}/file`;
         li.innerHTML = `
-          <div class="top"><span class="name">${esc(w.data.name || 'No name')}</span><span class="badge">${({ photo: 'photo', prayer: 'prayer for the radio', story: 'story for the radio', hello: 'welcome for the radio' })[w.kind] || esc(w.data.ref)}</span></div>
-          <p class="words">${esc(w.data.words || '')}</p>
+          <div class="top"><span class="name">${esc(w.data.name || 'No name')}</span><span class="badge">${({ photo: 'photo', prayer: 'prayer for the radio', story: 'story for the radio', hello: 'welcome for the radio', song: 'song for the radio' })[w.kind] || esc(w.data.ref)}</span></div>
+          <p class="words">${w.kind === 'song' ? `<strong>${esc(w.data.title)}</strong> ` : ''}${esc(w.data.words || '')}</p>
           ${w.kind === 'photo' ? `<img loading="lazy" alt="Photo" src="${src}">` : `<audio controls preload="none" src="${src}" style="width:100%"></audio>`}
-          <div class="row"><button>Show it</button><button>No, erase it</button></div><p class="error" hidden></p>`;
+          <div class="row"><button>${w.kind === 'song' ? 'Play it on the station' : 'Show it'}</button><button>No, erase it</button></div><p class="error" hidden></p>`;
         const [yes, no] = li.querySelectorAll('.row button');
         act(li, yes, () => giving(`/sent/${w.id}/show`, {}));
         act(li, no, () => giving(`/sent/${w.id}/drop`, {}));
@@ -335,6 +335,25 @@
     }
   }
 
+  /** The live hour (worker/golive.ts). */
+  function showHost() {
+    const [form, out, err, back] = ['host', 'hostcode', 'hosterr', 'takeback'].map((id) => document.getElementById(id));
+    const ask = async (path, body) => {
+      err.hidden = true;
+      try {
+        const r = await fetch('/StudyBible/api/station/golive' + path, { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json', 'x-b4l': '1' }, body: JSON.stringify(body) });
+        const data = await r.json().catch(() => ({}));
+        if (!r.ok) throw new Error(data.error || 'Something went wrong.');
+        return data;
+      } catch (e) { err.textContent = e.message; err.hidden = false; return null; }
+    };
+    form.onsubmit = async (e) => {
+      e.preventDefault();
+      const got = await ask('/invite', { name: form.elements.name.value });
+      if (got) { out.innerHTML = `Code for ${esc(form.elements.name.value)}: <strong style="font-size:1.6rem;letter-spacing:.1em">${esc(got.code)}</strong>`; out.hidden = false; }
+    };
+    back.onclick = async () => { if (await ask('/take', {})) { out.textContent = 'The microphone is yours again. The old code no longer works.'; out.hidden = false; } };
+  }
   async function showRadio(el) {
     el.innerHTML = '<p class="quiet">Loading…</p>';
     try {
@@ -383,6 +402,12 @@
       <h2>Radio Branded</h2>
       <p class="quiet">Counted without names: how often someone tuned in and stayed half a minute, and how long was heard. One person who comes back is counted again. Days are by station time.</p>
       <div id="radio"></div>
+      <h2>Live hour</h2>
+      <p class="quiet">Give one person a code, and for a day they can speak on the station from their phone: Explore, Listen, Radio, Live hour. A new code ends the old one. If someone says what should not be on the air, take the microphone back: it stops within seconds.</p>
+      <form id="host"><input name="name" placeholder="Name of the host, heard by everyone" maxlength="40" required><button class="primary">Make a code</button></form>
+      <p id="hostcode" class="words" hidden></p>
+      <p class="error" id="hosterr" hidden></p>
+      <div class="row"><button id="takeback">Take the microphone back</button></div>
       </section>
       <section data-for="siege">
       <form id="search"><input name="q" type="search" placeholder="Name, email or account id" autocomplete="off"><button class="primary">Search</button></form>
@@ -417,7 +442,7 @@
         showProblems(document.getElementById('problems'));
         showWaiting(document.getElementById('waiting'));
         showReported(document.getElementById('reported'));
-      } else if (tab === 'radio') showRadio(document.getElementById('radio'));
+      } else if (tab === 'radio') { showRadio(document.getElementById('radio')); showHost(); }
       else if (tab === 'studies') showStudies(document.getElementById('studies'));
       else if (tab === 'give') showGive(document.getElementById('give'));
       else if (tab === 'check') showCheck(document.getElementById('check'));

@@ -1,0 +1,829 @@
+{
+ "manna": [
+  "EXO 16:15",
+  "DEU 8:3",
+  "JHN 6:35",
+  "PSA 78:24",
+  "MAT 6:11",
+  "LAM 3:23",
+  "PSA 5:3",
+  "PSA 90:14",
+  "ISA 55:2",
+  "MAT 4:4",
+  "JHN 6:27",
+  "PSA 34:8",
+  "PRO 30:8",
+  "PSA 143:8",
+  "ISA 50:4",
+  "JER 15:16",
+  "PSA 81:10",
+  "PSA 107:9",
+  "MAT 6:33",
+  "PHP 4:19",
+  "1TI 6:8",
+  "HEB 13:5",
+  "PSA 37:25",
+  "JHN 6:51",
+  "PSA 23:5",
+  "ISA 58:11",
+  "2CO 9:10",
+  "PSA 145:15",
+  "PSA 119:103",
+  "JOB 23:12",
+  "PSA 146:7",
+  "LUK 12:24",
+  "1PE 2:2",
+  "PSA 104:27",
+  "ISA 33:16",
+  "PSA 111:5",
+  "JHN 4:34",
+  "REV 2:17",
+  "NEH 9:20",
+  "PSA 132:15",
+  "ISA 49:10",
+  "PSA 22:26",
+  "JOL 2:26",
+  "LUK 1:53",
+  "PSA 65:9",
+  "MAT 5:6",
+  "PRO 27:7",
+  "ISA 25:6",
+  "JHN 21:12"
+ ],
+ "storm": [
+  {
+   "ref": "ACT 27:13",
+   "x": "The south wind blows softly, and everybody is sure. Paul had warned them. The ones with money and the ones with skill voted, and they sailed.",
+   "ask": "Who told you not to go, before you went?"
+  },
+  {
+   "ref": "ACT 27:14-15",
+   "x": "The wind has a name. It comes down off the island, and the ship cannot face it. They stop steering and let it drive them.",
+   "ask": "What has you by the wheel right now?"
+  },
+  {
+   "ref": "ACT 27:16-17",
+   "x": "They pull ropes under the hull to hold the boards together. That is all a man can do some nights. Hold the boards together.",
+   "ask": "What are your ropes? Name two."
+  },
+  {
+   "ref": "ACT 27:18",
+   "x": "The second morning they throw the cargo over. That was the whole reason for the trip.",
+   "ask": "What did you think this was about, that you may have to let go of?"
+  },
+  {
+   "ref": "ACT 27:19",
+   "x": "The third day they throw the gear over with their own hands. Things they need. Things they will miss.",
+   "ask": "What are you carrying that keeps you low in the water?"
+  },
+  {
+   "ref": "ACT 27:20",
+   "x": "No sun. No stars. In those days that meant nobody knew where they were. Luke, who was on board, writes that they gave up all hope.",
+   "ask": "Write down the day you gave up. God was on board that day too."
+  },
+  {
+   "ref": "ACT 27:21",
+   "x": "Nobody has eaten. Paul stands up in the middle of them. He does say he told them so. Then he says something better.",
+   "ask": "Who has earned the right to say it, and is still in the boat with you?"
+  },
+  {
+   "ref": "ACT 27:22",
+   "x": "Not one life will be lost. Only the ship. He says it while the ship is still under their feet.",
+   "ask": "What if you lose the ship, and not your life?"
+  },
+  {
+   "ref": "ACT 27:23-24",
+   "x": "An angel stood by him in the night. Do not be afraid, Paul. God has given you everyone who sails with you. Somebody is alive because somebody on board was praying.",
+   "ask": "Who is sailing with you? Say their names out loud."
+  },
+  {
+   "ref": "ACT 27:25-26",
+   "x": "Take courage. I believe God that it will be just as He told me. And then, in the same breath, we must run aground. Both were true.",
+   "ask": "What has God said that you still believe tonight?"
+  },
+  {
+   "ref": "ACT 27:27-28",
+   "x": "Midnight on the last night. The sailors smell land. They drop a line and measure: a hundred and twenty feet, then ninety.",
+   "ask": "What tells you that land is near, even in the dark?"
+  },
+  {
+   "ref": "ACT 27:29",
+   "x": "They are afraid of the rocks, so they throw four anchors off the back, and pray for daylight. That may be the most honest prayer in the Bible.",
+   "ask": "Name four anchors. Then pray for daylight."
+  },
+  {
+   "ref": "ACT 27:33-36",
+   "x": "Just before dawn Paul says, eat. You have gone fourteen days. He takes bread, gives thanks in front of all of them, breaks it and eats. And they all feel better, and eat.",
+   "ask": "Eat something with someone today. Say thanks out loud."
+  },
+  {
+   "ref": "ACT 27:41-44",
+   "x": "The ship hits the sand and comes apart. The ones who can swim, swim. The rest come in on boards and pieces of the ship. And so everyone was brought safely to land.",
+   "ask": "You may come in on a broken piece. You still come in. What was your piece?"
+  }
+ ],
+ "wall": [
+  {
+   "t": "Look at it",
+   "ref": "NEH 1:4",
+   "x": "He hears that the wall is down, and he sits and cries for days. He does not start with a plan. Look at what is broken, and call it by its name."
+  },
+  {
+   "t": "Ask",
+   "ref": "NEH 2:4",
+   "x": "The king says, what do you want? Nehemiah prays, right there, between the question and the answer. Then he asks for time, letters and lumber. Ask for what it takes."
+  },
+  {
+   "t": "Ride around it at night",
+   "ref": "NEH 2:12",
+   "x": "Three days in the city and he has told nobody. He goes around the ruins in the dark and looks at every gate. Know how bad it is before you talk about it."
+  },
+  {
+   "t": "Next to him",
+   "ref": "NEH 3:10",
+   "x": "Name after name, and after nearly every one the words next to him. One man repairs in front of his own house. Start with what is in front of your own door."
+  },
+  {
+   "t": "They laugh",
+   "ref": "NEH 4:3",
+   "x": "A fox would break it down, they say. He does not answer them. He prays, and the wall goes to half its height, because the people had a mind to work."
+  },
+  {
+   "t": "A trowel and a sword",
+   "ref": "NEH 4:17",
+   "x": "They carry with one hand and hold a weapon in the other. You build and you watch. Know what time of day it comes for you."
+  },
+  {
+   "t": "I cannot come down",
+   "ref": "NEH 6:3",
+   "x": "Four times they call him to a meeting. Four times he sends the same answer. I am doing a great work and cannot come down. Learn that sentence."
+  },
+  {
+   "t": "Fifty-two days",
+   "ref": "NEH 6:15",
+   "x": "It is finished on the twenty-fifth of Elul. Even the ones who laughed knew that God had done it. What was rubble in the summer stands."
+  }
+ ],
+ "stones": [
+  "NEH 1:3",
+  "NEH 1:4",
+  "NEH 1:5",
+  "NEH 1:6",
+  "NEH 1:8",
+  "NEH 1:9",
+  "NEH 1:11",
+  "NEH 2:2",
+  "NEH 2:3",
+  "NEH 2:4",
+  "NEH 2:5",
+  "NEH 2:6",
+  "NEH 2:8",
+  "NEH 2:10",
+  "NEH 2:12",
+  "NEH 2:13",
+  "NEH 2:15",
+  "NEH 2:17",
+  "NEH 2:18",
+  "NEH 2:19",
+  "NEH 2:20",
+  "NEH 3:1",
+  "NEH 3:5",
+  "NEH 3:8",
+  "NEH 3:10",
+  "NEH 3:12",
+  "NEH 3:20",
+  "NEH 3:23",
+  "NEH 3:28",
+  "NEH 4:1",
+  "NEH 4:2",
+  "NEH 4:4",
+  "NEH 4:6",
+  "NEH 4:8",
+  "NEH 4:9",
+  "NEH 4:10",
+  "NEH 4:11",
+  "NEH 4:13",
+  "NEH 4:14",
+  "NEH 4:15",
+  "NEH 4:17",
+  "NEH 4:18",
+  "NEH 4:20",
+  "NEH 4:21",
+  "NEH 4:23",
+  "NEH 5:9",
+  "NEH 5:16",
+  "NEH 5:19",
+  "NEH 6:3",
+  "NEH 6:9",
+  "NEH 6:11",
+  "NEH 6:15"
+ ],
+ "night": [
+  {
+   "t": "Light one light",
+   "ref": "PSA 63:6",
+   "x": "Put out every light but one. Say what you came for, in one sentence, out loud. Jacob was alone when it got dark too."
+  },
+  {
+   "t": "Say what you are afraid of",
+   "ref": "GEN 32:9-11",
+   "x": "Jacob names it. My brother is coming, and I am afraid. Write yours on paper, one to a line. Leave the paper where you can see it."
+  },
+  {
+   "t": "Walk",
+   "ref": "GEN 32:24",
+   "x": "A man wrestled with him until daybreak. Walk the room or the street, and pray with your feet. Every ten steps, one word."
+  },
+  {
+   "t": "Say you are sorry",
+   "ref": "PSA 51:1-4",
+   "x": "The third hour is for this. Be exact. Then stop. He heard it the first time."
+  },
+  {
+   "t": "The names",
+   "ref": "JOB 42:10",
+   "x": "Pray for other people for the whole hour. Go through your phone from A, and stop at every name you know."
+  },
+  {
+   "t": "The bottom of the night",
+   "ref": "PSA 130:5-6",
+   "x": "More than watchmen wait for the morning. It is the hardest hour. Stand up, wash your face in cold water, and read this psalm five times, slower each time."
+  },
+  {
+   "t": "The one who hurt you",
+   "ref": "MAT 5:44",
+   "x": "Say their name. You do not have to feel anything. Ask God to do them good. Say it again until it is true, or until it costs you something."
+  },
+  {
+   "t": "Be quiet",
+   "ref": "PSA 46:10",
+   "x": "Nothing to say this hour. Sit. When your mind runs off, bring it back with His name."
+  },
+  {
+   "t": "What is your name?",
+   "ref": "GEN 32:27-28",
+   "x": "He asks Jacob his name, and Jacob has to say it: the one who grabs. Say who you have been. Then hear the new one."
+  },
+  {
+   "t": "Hold on",
+   "ref": "GEN 32:26",
+   "x": "I will not let You go unless You bless me. Ask for one thing. Keep asking for it for the whole hour. He is not annoyed."
+  },
+  {
+   "t": "Thank Him before you can see",
+   "ref": "PSA 57:7-8",
+   "x": "I will awaken the dawn. Thank Him for a hundred things. Count them on your fingers, ten times through."
+  },
+  {
+   "t": "Daybreak",
+   "ref": "GEN 32:30-31",
+   "x": "Go outside. The sun came up on Jacob, and he limped, and he was blessed. Watch it come up. Eat something."
+  }
+ ],
+ "sizes": [
+  {
+   "k": "ark",
+   "t": "Noah’s ark",
+   "ref": "GEN 6:15",
+   "long": 135,
+   "wide": 22.5,
+   "high": 13.5,
+   "x": "Three hundred cubits long, fifty wide, thirty high. As long as a football field and a half, and as high as a four-story house."
+  },
+  {
+   "k": "court",
+   "t": "The tabernacle’s yard",
+   "ref": "EXO 27:18",
+   "long": 45,
+   "wide": 22.5,
+   "high": 2.25,
+   "x": "A hundred cubits by fifty, with curtains a little higher than you can reach. Everything Israel did about sin happened in here."
+  },
+  {
+   "k": "temple",
+   "t": "Solomon’s temple",
+   "ref": "1KI 6:2",
+   "long": 27,
+   "wide": 9,
+   "high": 13.5,
+   "x": "Sixty cubits long and twenty wide. Smaller than most people think. It was never the size."
+  },
+  {
+   "k": "gallows",
+   "t": "Haman’s gallows",
+   "ref": "EST 7:9",
+   "long": 0,
+   "wide": 0,
+   "high": 22.5,
+   "x": "Fifty cubits high, built overnight for a man who would not bow. As high as a seven-story building."
+  },
+  {
+   "k": "goliath",
+   "t": "Goliath",
+   "ref": "1SA 17:4",
+   "long": 0,
+   "wide": 0,
+   "high": 2.93,
+   "x": "Six cubits and a span. The oldest copies we have say four cubits and a span, about six feet nine. Either way, he looked down on everyone."
+  },
+  {
+   "k": "bed",
+   "t": "King Og’s bed",
+   "ref": "DEU 3:11",
+   "long": 4.05,
+   "wide": 1.8,
+   "high": 0,
+   "x": "Nine cubits by four, and made of iron. People still went to look at it."
+  },
+  {
+   "k": "ark2",
+   "t": "The ark of the covenant",
+   "ref": "EXO 25:10",
+   "long": 1.13,
+   "wide": 0.68,
+   "high": 0.68,
+   "x": "Two and a half cubits by one and a half. About the size of a tool chest. The whole camp followed it."
+  },
+  {
+   "k": "stone",
+   "t": "A stone’s throw",
+   "ref": "LUK 22:41",
+   "long": 35,
+   "wide": 0,
+   "high": 0,
+   "x": "That is how far Jesus went from His friends to pray, close enough for them to hear Him. Walk it, turn around, and look back at the others."
+  },
+  {
+   "k": "statue",
+   "t": "Nebuchadnezzar’s statue",
+   "ref": "DAN 3:1",
+   "long": 0,
+   "wide": 2.7,
+   "high": 27,
+   "x": "Sixty cubits high and six wide, covered in gold. Three men stayed on their feet in front of it."
+  }
+ ],
+ "hand": [
+  {
+   "k": "horses",
+   "t": "Chariots behind you",
+   "ref": "EXO 14:9",
+   "steps": [
+    {
+     "x": "Close your eyes. You are standing at the sea, and it is night. Put your hand flat on the ground.",
+     "feel": [
+      30,
+      900,
+      30,
+      900,
+      30
+     ]
+    },
+    {
+     "x": "Something is coming. It is far off. Horses.",
+     "feel": [
+      40,
+      260,
+      40,
+      700,
+      40,
+      260,
+      40,
+      700,
+      40,
+      260,
+      40
+     ]
+    },
+    {
+     "x": "They are closer. Six hundred chariots, and nowhere to run.",
+     "feel": [
+      70,
+      150,
+      70,
+      300,
+      70,
+      150,
+      70,
+      300,
+      70,
+      150,
+      70,
+      300,
+      70,
+      150,
+      70
+     ]
+    },
+    {
+     "x": "Do not be afraid, Moses says. Stand firm.",
+     "feel": [
+      120,
+      80,
+      120,
+      80,
+      120,
+      80,
+      120,
+      80,
+      120,
+      80,
+      120,
+      80,
+      120
+     ]
+    },
+    {
+     "x": "And the wind comes up. It blows all night. Behind you the horses stop. In front of you there is a road.",
+     "feel": [
+      1200,
+      600,
+      1400,
+      600,
+      1600
+     ]
+    }
+   ]
+  },
+  {
+   "k": "rowing",
+   "t": "Rowing against the wind",
+   "ref": "MRK 6:48",
+   "steps": [
+    {
+     "x": "Close your eyes. You are in a boat, in the dark, and the oar is in your hands. Pull.",
+     "feel": [
+      350,
+      900,
+      350,
+      900,
+      350,
+      900
+     ]
+    },
+    {
+     "x": "The wind is against you. You have been at this for hours, and the shore is no closer.",
+     "feel": [
+      500,
+      600,
+      500,
+      600,
+      500,
+      600,
+      500
+     ]
+    },
+    {
+     "x": "Pull. Your arms are shaking.",
+     "feel": [
+      90,
+      40,
+      90,
+      40,
+      300,
+      500,
+      90,
+      40,
+      90,
+      40,
+      300
+     ]
+    },
+    {
+     "x": "Somebody is out there, walking on the water. Take courage, He says. It is I. Do not be afraid.",
+     "feel": [
+      60,
+      1200,
+      60,
+      1200
+     ]
+    },
+    {
+     "x": "He climbs into the boat. And the wind stops.",
+     "feel": [
+      40
+     ]
+    }
+   ]
+  },
+  {
+   "k": "hammer",
+   "t": "The nails",
+   "ref": "LUK 23:34",
+   "steps": [
+    {
+     "x": "Close your eyes. You are standing on a hill outside the city. You do not want to be here.",
+     "feel": [
+      30,
+      1200,
+      30
+     ]
+    },
+    {
+     "x": "A hammer.",
+     "feel": [
+      220,
+      1100,
+      220,
+      1100,
+      220
+     ]
+    },
+    {
+     "x": "And again. Nobody around you is talking.",
+     "feel": [
+      220,
+      1100,
+      220,
+      1100,
+      220
+     ]
+    },
+    {
+     "x": "Then you hear Him. Father, forgive them, for they do not know what they are doing.",
+     "feel": []
+    },
+    {
+     "x": "The ground shakes. It is over.",
+     "feel": [
+      900,
+      200,
+      900,
+      200,
+      900
+     ]
+    }
+   ]
+  },
+  {
+   "k": "heart",
+   "t": "A heart that starts again",
+   "ref": "MAT 28:6",
+   "steps": [
+    {
+     "x": "Close your eyes. Hold the phone against your chest. This is a heartbeat.",
+     "feel": [
+      70,
+      180,
+      50,
+      800,
+      70,
+      180,
+      50,
+      800,
+      70,
+      180,
+      50,
+      800
+     ]
+    },
+    {
+     "x": "It is Friday afternoon. It slows.",
+     "feel": [
+      70,
+      200,
+      50,
+      1300,
+      60,
+      220,
+      40,
+      1900,
+      50,
+      240,
+      30
+     ]
+    },
+    {
+     "x": "It stops.",
+     "feel": []
+    },
+    {
+     "x": "All of Friday night. All of Saturday. Nothing.",
+     "feel": []
+    },
+    {
+     "x": "Sunday, before the light.",
+     "feel": [
+      70,
+      180,
+      50,
+      900,
+      80,
+      180,
+      60,
+      800,
+      100,
+      180,
+      80,
+      700,
+      130,
+      170,
+      110,
+      700,
+      160,
+      160,
+      140
+     ]
+    }
+   ]
+  },
+  {
+   "k": "storm",
+   "t": "Asleep in the storm",
+   "ref": "MRK 4:39",
+   "steps": [
+    {
+     "x": "Close your eyes. You are lying in the bottom of a small boat. The water is rough.",
+     "feel": [
+      200,
+      300,
+      260,
+      300,
+      200,
+      300
+     ]
+    },
+    {
+     "x": "It gets worse. Waves are coming over the side.",
+     "feel": [
+      500,
+      120,
+      700,
+      150,
+      400,
+      100,
+      900
+     ]
+    },
+    {
+     "x": "Everyone is shouting. He is asleep on a cushion. Somebody shakes Him. Teacher, do You not care that we are perishing?",
+     "feel": [
+      120,
+      60,
+      120,
+      60,
+      120,
+      60,
+      600,
+      100,
+      800
+     ]
+    },
+    {
+     "x": "He gets up. He says, Silence. Be still.",
+     "feel": []
+    },
+    {
+     "x": "Feel that. Nothing. It is perfectly calm.",
+     "feel": []
+    }
+   ]
+  }
+ ],
+ "voice": [
+  {
+   "who": "Narrator",
+   "x": "You are Bartimaeus. You are blind, and you beg beside the road out of Jericho. Close your eyes. All you have is what you hear.",
+   "way": 0,
+   "turn": false
+  },
+  {
+   "who": "Someone",
+   "x": "Jesus of Nazareth is passing by.",
+   "way": -90,
+   "turn": true
+  },
+  {
+   "who": "Narrator",
+   "x": "You have heard about Him. You start to shout. Jesus, Son of David, have mercy on me!",
+   "way": 0,
+   "turn": false
+  },
+  {
+   "who": "Someone",
+   "x": "Quiet, you. Be quiet.",
+   "way": 100,
+   "turn": false
+  },
+  {
+   "who": "Narrator",
+   "x": "You shout louder. And the whole crowd stops.",
+   "way": 0,
+   "turn": false
+  },
+  {
+   "who": "Jesus",
+   "x": "Call him.",
+   "way": 140,
+   "turn": true
+  },
+  {
+   "who": "Someone",
+   "x": "Take courage! Get up! He is calling for you.",
+   "way": 60,
+   "turn": false
+  },
+  {
+   "who": "Narrator",
+   "x": "You throw off your cloak and jump up. Turn until His voice is right in front of you.",
+   "way": 0,
+   "turn": false
+  },
+  {
+   "who": "Jesus",
+   "x": "What do you want Me to do for you?",
+   "way": -130,
+   "turn": true
+  },
+  {
+   "who": "Narrator",
+   "x": "Tell Him. Rabboni, let me see again.",
+   "way": 0,
+   "turn": false
+  },
+  {
+   "who": "Jesus",
+   "x": "Go. Your faith has healed you.",
+   "way": 0,
+   "turn": false
+  },
+  {
+   "who": "Narrator",
+   "x": "Open your eyes.",
+   "way": 0,
+   "turn": false
+  }
+ ],
+ "camp": [
+  {
+   "who": "Narrator",
+   "x": "Daniel was an old man in a far country, and he was good at his work. The king meant to set him over the whole kingdom.",
+   "s": 6.77
+  },
+  {
+   "who": "Officials",
+   "x": "We will find nothing against this Daniel. Unless it has to do with the law of his God.",
+   "s": 4.58
+  },
+  {
+   "who": "Narrator",
+   "x": "So they went to the king together.",
+   "s": 1.75
+  },
+  {
+   "who": "Officials",
+   "x": "O King Darius, may you live forever! Sign a law. For thirty days nobody may pray to any god or man but you. Whoever does goes to the lions.",
+   "s": 8.59
+  },
+  {
+   "who": "King",
+   "x": "Let it be written.",
+   "s": 1.3
+  },
+  {
+   "who": "Narrator",
+   "x": "Daniel heard about it. He went home, where the windows opened toward Jerusalem. Three times a day he got down on his knees and gave thanks, as he had always done.",
+   "s": 9.29
+  },
+  {
+   "who": "Officials",
+   "x": "Daniel ignores you, O king. He still prays three times a day.",
+   "s": 4.42
+  },
+  {
+   "who": "Narrator",
+   "x": "The king worked until sundown to save him, and could not. So they brought Daniel, and threw him in.",
+   "s": 5.35
+  },
+  {
+   "who": "King",
+   "x": "May your God, whom you serve continually, deliver you!",
+   "s": 3.62
+  },
+  {
+   "who": "Narrator",
+   "x": "They rolled a stone over it. The king went home. He did not eat, and he did not sleep. At the first light he ran to the den.",
+   "s": 7.92
+  },
+  {
+   "who": "King",
+   "x": "Daniel, servant of the living God! Has your God been able to deliver you from the lions?",
+   "s": 5.02
+  },
+  {
+   "who": "Narrator",
+   "x": "It was quiet. And then a voice came up out of the dark.",
+   "s": 3.48
+  },
+  {
+   "who": "Daniel",
+   "x": "O king, may you live forever! My God sent His angel and shut the mouths of the lions. They have not hurt me.",
+   "s": 6.86
+  },
+  {
+   "who": "Narrator",
+   "x": "They lifted him out. There was not a scratch on him, because he had trusted in his God.",
+   "s": 4.92
+  }
+ ]
+}

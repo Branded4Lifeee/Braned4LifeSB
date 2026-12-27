@@ -11,11 +11,11 @@ export const books = async (): Promise<Books | null> => { const r = await host.a
 export const dollars = (cents: number) => (cents / 100).toLocaleString(undefined, { style: 'currency', currency: 'USD' });
 
 /** What this device sent of one kind, and what everyone may see. */
-export function sentIn(kind: 'photo' | 'voice' | 'prayer' | 'story' | 'hello') {
+export function sentIn(kind: 'photo' | 'voice' | 'prayer' | 'story' | 'hello' | 'song') {
   const mine = keep<{ all: { id: string; key: string; kind: string }[] }>('sent.in', { all: [] });
   return {
     has: (id: string) => mine.all.some((x) => x.id === id),
-    all: async (): Promise<Sent[] | null> => { const r = await host.api('GET', `/give/sent/${kind}`).catch(() => null); return r?.status === 200 ? r.data.all : null; },
+    all: async (): Promise<Sent[] | null> => { const r = await host.api('GET', `/give/sent/${kind}`).catch(() => null); return r?.status === 200 ? (r.data?.all ?? null) : null; },
     async send(words: Record<string, unknown>, file: Blob) {
       const ask = async (path: string, body: unknown) => {
         const r = await host.api('POST', path, body).catch(() => null);

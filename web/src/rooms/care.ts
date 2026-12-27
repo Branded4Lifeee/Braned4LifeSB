@@ -43,7 +43,7 @@ export const NO_BIN: Bin = { things: [], files: [] };
 export const NO_BELLS: Bells = { coming: {}, off: [], quiet: { on: false, from: 22, to: 7 } };
 export const NO_LOCK: Lock = { salt: '', hash: '', rooms: [], phone: true, off: 0 };
 /** What says nothing worth keeping, or keeps its own past. */
-const LEFT = new Set(['bin', 'bells', 'lock', 'safe', 'wall', 'card', 'print', 'sky', 'myname', 'english', 'readjohn', 'walk', 'missed', 'bridge', 'tap', 'fast', 'swap']);
+const LEFT = new Set(['bin', 'bells', 'lock', 'safe', 'wall', 'card', 'print', 'sky', 'myname', 'english', 'readjohn', 'walk', 'missed', 'bridge', 'tap', 'fast', 'swap', 'jubilee']);
 /** Fields that hold a number or a look, not someone's words. */
 const FIELD = /^(id|k|n|at|ids?|photo|pic|own|key|ticket|colour|color|ink|kind|lang|ref)$/;
 
@@ -103,7 +103,7 @@ export function afterQuiet(at: number, quiet: Bells['quiet']): number {
   return +d;
 }
 /** Someone may be waiting for these, or they were asked for just now. */
-const pressing = (key: string, at: number) => key.startsWith('home.') || key === 'swap' || at - Date.now() < 30 * 60_000;
+const pressing = (key: string, at: number) => key.startsWith('home.') || key === 'swap' || key.startsWith('ring.') || at - Date.now() < 30 * 60_000;
 
 export interface Kept {
   get<T>(key: string, first: T): T;
@@ -135,19 +135,19 @@ export function watched(h: Host, state: Kept): void {
     for (const f of bin().files) await drop(f.name).catch(() => {});
     state.put('bin', NO_BIN);
   };
-  h.remind = async (key, at, title, words) => {
+  h.remind = async (key, at, title, words, every) => {
     const b = state.get<Bells>('bells', NO_BELLS);
     const coming = Object.fromEntries(Object.entries(b.coming).filter(([k, x]) => k !== key && x.at > Date.now() - DAY));
     if (!title || at <= Date.now()) {
       state.put('bells', { ...b, coming });
-      return remind(key, at, title, words);
+      return remind(key, at, title, words, every);
     }
     const rung = { ...b, coming: { ...coming, [key]: { at, title, words } } };
     if (b.off.includes(key)) {
       state.put('bells', rung);
       return true;
     }
-    const allowed = await remind(key, pressing(key, at) ? at : afterQuiet(at, b.quiet), title, words);
+    const allowed = await remind(key, pressing(key, at) ? at : afterQuiet(at, b.quiet), title, words, every);
     if (allowed) state.put('bells', rung);
     return allowed;
   };

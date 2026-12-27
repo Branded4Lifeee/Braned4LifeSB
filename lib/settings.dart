@@ -472,6 +472,10 @@ class Settings extends ChangeNotifier {
   int get sabbath => _store.getInt('sabbath') ?? 0;
   set sabbath(int value) => _save(_store.setInt('sabbath', value));
 
+  /// Until when the Bible page is "taken away" (web/src/rooms/pages/Nobible.svelte).
+  int get taken => _store.getInt('taken') ?? 0;
+  set taken(int value) => _save(_store.setInt('taken', value));
+
   /// The owner's Ko-fi page, as the server last gave it; empty until set.
   String get supportPage => _store.getString('supportPage') ?? '';
   set supportPage(String value) =>

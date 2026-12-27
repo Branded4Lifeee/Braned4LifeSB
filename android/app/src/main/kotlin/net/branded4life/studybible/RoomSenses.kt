@@ -84,8 +84,10 @@ class RoomSenses(private val activity: Activity) {
         }
         val last = ways.mapNotNull { runCatching { places.getLastKnownLocation(it) }.getOrNull() }.maxByOrNull { it.time }
         if (ways.isEmpty()) return result.success(last?.let(::pair))
-        if (last != null && System.currentTimeMillis() - last.time < 10_000) return result.success(pair(last))
+        if (last != null && System.currentTimeMillis() - last.time < 3_000 && last.accuracy <= 40f) return result.success(pair(last))
         var told = false
+        // The network answers first and is a block off; the satellites get four seconds to do better.
+        var rough: Location? = null
         lateinit var listener: LocationListener
         fun tell(found: Location?) {
             if (told) return
@@ -94,14 +96,15 @@ class RoomSenses(private val activity: Activity) {
             result.success(found?.let(::pair))
         }
         listener = object : LocationListener {
-            override fun onLocationChanged(location: Location) = tell(location)
+            override fun onLocationChanged(location: Location) { if (location.accuracy <= 40f || ways.size == 1) tell(location) else rough = location }
             override fun onProviderDisabled(provider: String) {}
             override fun onProviderEnabled(provider: String) {}
             @Deprecated("Only older phones call it, and they need it to be here.")
             override fun onStatusChanged(provider: String?, status: Int, extras: Bundle?) {}
         }
         for (way in ways) places.requestLocationUpdates(way, 0L, 0f, listener, Looper.getMainLooper())
-        main.postDelayed({ tell(last) }, 12_000)
+        main.postDelayed({ rough?.let(::tell) }, 4_000)
+        main.postDelayed({ tell(rough ?: last) }, 12_000)
     }
 
     private fun pair(at: Location) = mapOf("lat" to at.latitude, "lon" to at.longitude)

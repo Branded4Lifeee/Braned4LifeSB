@@ -13,7 +13,7 @@ export async function toWav(sound: Blob): Promise<Blob> {
   return wav((await mix.startRendering()).getChannelData(0), rate);
 }
 
-export function wav(samples: Float32Array, rate: number): Blob {
+export function wav(samples: Float32Array, rate: number, sides = 1): Blob {
   const v = new DataView(new ArrayBuffer(44 + samples.length * 2));
   const text = (at: number, s: string) => [...s].forEach((c, i) => v.setUint8(at + i, c.charCodeAt(0)));
   text(0, 'RIFF');
@@ -21,10 +21,10 @@ export function wav(samples: Float32Array, rate: number): Blob {
   text(8, 'WAVEfmt ');
   v.setUint32(16, 16, true);
   v.setUint16(20, 1, true);
-  v.setUint16(22, 1, true);
+  v.setUint16(22, sides, true);
   v.setUint32(24, rate, true);
-  v.setUint32(28, rate * 2, true);
-  v.setUint16(32, 2, true);
+  v.setUint32(28, rate * 2 * sides, true);
+  v.setUint16(32, 2 * sides, true);
   v.setUint16(34, 16, true);
   text(36, 'data');
   v.setUint32(40, samples.length * 2, true);

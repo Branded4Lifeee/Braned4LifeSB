@@ -114,8 +114,10 @@ export interface Host {
   remind(key: string, at: number, title: string, words: string, every?: number): Promise<boolean>;
   /** Whom the call button on the home screen rings; with [add], asks the phone to put it there. */
   callButton(name: string, phone: string, add: boolean): Promise<boolean>;
+  /** The lamp on the home screen (Porch light): on or off, and for whom; with [add], asks the phone to put it there. */
+  porch(on: boolean, name: string, add: boolean): Promise<boolean>;
   /** Places the phone watches for, in place of the ones before; false if it may not. The website cannot. */
-  nearby(places: { id: string; name: string; lat: number; lon: number; far: number }[], say: { title: string; words: string; call: string; phone: string }): Promise<boolean>;
+  nearby(places: { id: string; name: string; lat: number; lon: number; far: number }[], say: { title: string; words: string; call: string; phone: string }, kind?: 'stones'): Promise<boolean>;
   /** Asks the site's server. */
   api(method: 'GET' | 'POST' | 'DELETE', path: string, body?: unknown): Promise<{ status: number; data: any }>;
   /** The address of a picture or a sound of "Sight and sound" (web/public/pictures); null without a connection. */
@@ -123,6 +125,10 @@ export interface Host {
   /** A recording someone sent, by its address on the server. */
   fetchFile(path: string): Promise<Blob | null>;
   sabbath(until: number | null): void;
+  /** Until when the Bible page is "taken away" (No Bible for a week), after setting it to [until]; 0 when it is not. */
+  taken(until?: number): Promise<number>;
+  /** How many chapters have been read in all. */
+  chapters(): Promise<number>;
   /** Until when it rests; 0 when it does not. */
   resting: number;
   given: Given | null;
@@ -148,8 +154,8 @@ export interface Host {
   /** Leaves questions for Siege's "Things to remember", from tomorrow on. */
   remember(title: string, cards: { q: string; a: string; ref: string }[]): Promise<void>;
   photo(from: 'camera' | 'album'): Promise<Blob | null>;
-  /** Ride mode: the station, the reading aloud, its next chapter, or silence. False when it cannot be heard. */
-  ride(what: 'radio' | 'read' | 'next' | 'stop', place?: Place): Promise<boolean>;
+  /** Ride mode: the station, the reading aloud, its next chapter, or silence; 'soft' while someone speaks and 'loud' after; 'taps' says whether the next button of a headset was pressed. False when it cannot be heard. */
+  ride(what: 'radio' | 'read' | 'next' | 'stop' | 'soft' | 'loud' | 'taps', place?: Place): Promise<boolean>;
   /** How this device is set for easier use, after making [change] to it. */
   ease(change?: Partial<Ease>): Promise<Ease>;
   /** Keeps the screen from sleeping. */
@@ -159,6 +165,10 @@ export interface Host {
   marks(book: number): Promise<{ chapter: number; verse: number; highlight: number | null; note: string }[] | null>;
   /** One of the app's own files: "fonts/Spectral-Regular.ttf", "sounds/fire.mp3" or "art/thumb/015.webp". */
   asset(name: string): Promise<Blob | null>;
+  /** The sermons kept on this device, newest first: notes, and what Siege heard last. */
+  sermons(): Promise<{ title: string; date: string; text: string }[]>;
+  /** Words in Siege's own voice, as a sound file made on the device; null where it cannot. */
+  recorded(words: string): Promise<Blob | null>;
   /** Every engraving, by its number. */
   engravings(): Promise<{ n: number; title: string }[]>;
   /** The verses a verse is linked with, as "ROM 5:8". */

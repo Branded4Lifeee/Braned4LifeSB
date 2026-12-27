@@ -10,4 +10,5 @@
     <string name="deed_done">Hecho</string>
     <string name="deed_tomorrow">Mañana</string>
     <string name="deed_drop">Dejarlo ir</string>
+    <string name="rider_down">Motero caído</string>
 </resources>

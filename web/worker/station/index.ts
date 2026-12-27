@@ -12,9 +12,20 @@ const BLOCK = FRAME * 3600;
 const LEAD = 12;
 
 type Fetch = typeof fetch;
+
+/** The live hour (worker/onair.ts), when there is one. */
+export interface Air { now(): Promise<{ name: string; since: number } | null>; fetch(url: string): Promise<Response> }
+let known: { at: number; live: Promise<{ name: string; since: number } | null> } | null = null;
+/** Asked at most every eight seconds, for all who listen here. */
+const liveNow = (air: Air) => {
+  if (!known || Date.now() - known.at > 8000) known = { at: Date.now(), live: air.now().catch(() => null) };
+  return known.live;
+};
 /** Players knock a few times before they settle: only one that stays this long is a listener. */
 const STAYED = 30;
 const EVERY = 300;
+/** Four seconds, in whole frames, so that a host can come in after any of them. */
+const TAKE = FRAME * 166;
 
 async function kept(key: string, make: () => Promise<Response>, ctx: ExecutionContext): Promise<Response | null> {
   const cache = caches.default;
@@ -79,28 +90,43 @@ export async function* sound(list: Station, now: number, ctx: ExecutionContext, 
   }
 }
 
-function live(list: Station, ctx: ExecutionContext, files: string, tally?: Tally): Response {
+function live(list: Station, ctx: ExecutionContext, files: string, tally?: Tally, air?: Air): Response {
   const { readable, writable } = new TransformStream<Uint8Array, Uint8Array>();
   const writer = writable.getWriter();
-  const began = Date.now() / 1000;
-  const send = async () => {
+  const joined = Date.now() / 1000;
+  let told = 0;
+  const count = () => {
+    const heard = Date.now() / 1000 - joined;
+    if (tally && heard >= (told ? told + EVERY : STAYED)) {
+      ctx.waitUntil(tally(told ? 0 : 1, Math.round((heard - told) / 60 * 10) / 10).catch(() => {}));
+      told = heard;
+    }
+  };
+  /** The programme from now on, until it ends or a host goes live. */
+  const programme = async (): Promise<boolean> => {
+    const began = Date.now() / 1000;
     let sent = 0;
-    let told = 0;
+    for await (const part of sound(list, began, ctx, files)) {
+      // Four seconds at a time, no faster than it is heard.
+      for (let at = 0; at < part.length; at += TAKE) {
+        const early = sent / RATE - LEAD - (Date.now() / 1000 - began);
+        if (early > 0) await new Promise((done) => setTimeout(done, early * 1000));
+        if (air && (await liveNow(air))) return true;
+        const bytes = part.subarray(at, at + TAKE);
+        await writer.write(bytes);
+        sent += bytes.length;
+        count();
+      }
+    }
+    return false;
+  };
+  const send = async () => {
     try {
-      for await (const part of sound(list, began, ctx, files)) {
-        // Four seconds at a time, no faster than it is heard.
-        for (let at = 0; at < part.length; at += RATE * 4) {
-          const early = sent / RATE - LEAD - (Date.now() / 1000 - began);
-          if (early > 0) await new Promise((done) => setTimeout(done, early * 1000));
-          const bytes = part.subarray(at, at + RATE * 4);
-          await writer.write(bytes);
-          sent += bytes.length;
-          const heard = Date.now() / 1000 - began;
-          if (tally && heard >= (told ? told + EVERY : STAYED)) {
-            ctx.waitUntil(tally(told ? 0 : 1, Math.round((heard - told) / 60 * 10) / 10).catch(() => {}));
-            told = heard;
-          }
-        }
+      while (await programme()) {
+        const r = await air!.fetch('https://onair/listen');
+        if (r.status === 200 && r.body) for await (const bytes of r.body as unknown as AsyncIterable<Uint8Array>) { await writer.write(bytes); count(); }
+        // The host is gone: back to the programme, and nobody is asked again too soon.
+        known = { at: Date.now(), live: Promise.resolve(null) };
       }
       await writer.close();
     } catch {
@@ -155,7 +181,7 @@ async function episode(request: Request, list: Station, slug: string, files: str
 }
 
 /** /StudyBible/api/station and what is under it: live.mp3, shows, show/<name>.mp3, podcast.xml, next?ref=PSA 23 */
-export async function stationApi(request: Request, rest: string, ctx: ExecutionContext, files = FILES, tally?: Tally): Promise<Response> {
+export async function stationApi(request: Request, rest: string, ctx: ExecutionContext, files = FILES, tally?: Tally, air?: Air): Promise<Response> {
   if (request.method !== 'GET' && request.method !== 'HEAD') return new Response(null, { status: 405 });
   const show = /^\/show\/([a-z0-9-]{4,60})\.mp3$/.exec(rest)?.[1];
   if (!show && !['', '/live.mp3', '/shows', '/podcast.xml', '/next'].includes(rest)) return new Response('Not found', { status: 404 });
@@ -163,7 +189,7 @@ export async function stationApi(request: Request, rest: string, ctx: ExecutionC
   if (!list) return Response.json({ error: 'Radio Branded is not on the air right now.' }, { status: 503, headers: { 'retry-after': '60' } });
   if (rest === '/live.mp3') {
     if (request.method === 'HEAD') return new Response(null, { headers: { 'content-type': 'audio/mpeg', 'cache-control': 'no-store' } });
-    return live(list, ctx, files, tally);
+    return live(list, ctx, files, tally, air);
   }
   const now = Date.now() / 1000;
   if (show) return episode(request, list, show, files, fetch);
@@ -176,6 +202,7 @@ export async function stationApi(request: Request, rest: string, ctx: ExecutionC
     if (!/^[A-Z0-9]{3} \d{1,3}$/.test(ref)) return new Response('Not found', { status: 404 });
     return Response.json({ time: now, next: nextOf(list, ref, now).map(told) }, { headers: { ...open, 'cache-control': 'public, max-age=60' } });
   }
+  const host = air ? await liveNow(air) : null;
   const back = Math.min(6, Math.max(0, Number(url.searchParams.get('back')) || 0)) * 3600;
   const was = back ? [...(now - back < dayStart(now) ? dayOf(list, dayStart(now) - DAY) : []), ...dayOf(list, dayStart(now))].filter((p) => p.start + p.secs > now - back && p.start <= now && p.what !== 'name' && p.what !== 'hush').map(told) : undefined;
   return Response.json(
@@ -183,7 +210,8 @@ export async function stationApi(request: Request, rest: string, ctx: ExecutionC
       time: now,
       ...(was ? { was } : {}),
       ...(list.blocks?.length ? { blocks: list.blocks.map(({ id, name, under, hour, days }) => ({ id, name, under, hour, days })) } : {}),
-      on: onAir(list, now, 3 * 3600).filter((p) => p.what !== 'name' && p.what !== 'hush').map(told),
+      // Known for as long as nobody has heard otherwise: players ask again in a minute.
+      on: host ? [{ start: Math.round(host.since), secs: Math.round(now - host.since) + 45, show: 'Live hour', what: 'live', title: host.name, ref: '' }] : onAir(list, now, 3 * 3600).filter((p) => p.what !== 'name' && p.what !== 'hush').map(told),
       shows: list.shows.map(({ id, from, name, under }) => ({ id, from, name, under })),
       weekly: { name: list.weekly.name, under: list.weekly.under, on: list.weekly.on, latest: list.weekly.episodes.at(-1)?.[0] ?? null },
     },

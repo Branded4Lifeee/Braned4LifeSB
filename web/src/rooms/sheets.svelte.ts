@@ -5,10 +5,10 @@ import { keep } from './keep.svelte';
 
 export interface Known { title: string; kind: string; key?: string; /** The keys to my lines, by their numbers where a sheet takes many. */ me?: string; mes?: Record<number, string> }
 export interface SheetLine { n: number; me: boolean; name: string; [field: string]: unknown }
-export interface Sheet { kind: string; title: string; about: Record<string, string | string[]>; ends: number; /** 1 waits to be looked at, 2 can be found. */ listed: number; /** It has no last day. */ stays: boolean; /** Days from its last day until it is erased. */ gone: number; mine: boolean; many: boolean; count: number; lines: SheetLine[] }
+export interface Sheet { kind: string; title: string; about: Record<string, string | string[]>; ends: number; /** 1 waits to be looked at, 2 can be found. */ listed: number; /** What time it is on the server. */ now?: number; /** It has no last day. */ stays: boolean; /** Days from its last day until it is erased. */ gone: number; mine: boolean; many: boolean; count: number; lines: SheetLine[] }
 
 // What the server may say, so that it is in the lists of words.
-msg('This list is gone. Ask for a new link.'); msg('This list is closed.'); msg('Someone just took that one. Pick another.'); msg('Something is missing. Fill in every line.'); msg('Too many changes. Wait an hour and try again.');
+msg('This list is gone. Ask for a new link.'); msg('This list is closed.'); msg('It takes at least three.'); msg('Someone just took that one. Pick another.'); msg('Something is missing. Fill in every line.'); msg('Too many changes. Wait an hour and try again.');
 
 /** The id in what came after # in a link. */
 export const sheetIn = (link: string | null) => (link && /^[A-Za-z0-9_-]{12}$/.test(link) ? link : '');
@@ -52,12 +52,25 @@ export function sheets(kind: string) {
       const sent = await host.api('POST', `/sheets/${id}/sound/${r.ticket}`, file).catch(() => null);
       if (sent?.status !== 200) throw new Error(sent?.data?.error ? t(sent.data.error) : '');
     },
+    /** My one line with a recording, or the one before replaced. */
+    async voice(id: string, title: string, data: Record<string, unknown>, file: Blob) {
+      const r = await call(`/${id}/line`, { me: known(id).me, data });
+      s.all = { ...s.all, [id]: { ...known(id), title, kind, me: r.me } };
+      const sent = await host.api('POST', `/sheets/${id}/sound/${r.ticket}`, file).catch(() => null);
+      if (sent?.status !== 200) throw new Error(sent?.data?.error ? t(sent.data.error) : '');
+    },
+    /** While riding together: my line, and everyone's back at once. Null without signal; false when the ride is gone. */
+    async at(id: string, n: number, data: Record<string, unknown>): Promise<{ lines: SheetLine[]; about: Sheet['about']; ticket: string } | null | false> {
+      const r = await host.api('POST', `/sheets/${id}/at`, { me: known(id).mes?.[n], key: known(id).key, n, data }).catch(() => null);
+      return r?.status === 200 ? r.data : r?.status === 404 ? false : null;
+    },
     hear: (id: string, name: string) => host.fetchFile(`/sheets/${id}/sound/${name}`),
     async take(id: string, title: string, n: number, name: string) {
       const r = await call(`/${id}/take`, { n, data: { name } });
       s.all = { ...s.all, [id]: { ...known(id), title, kind, mes: { ...known(id).mes, [n]: r.me } } };
     },
     async wipe(id: string, n: number) { await call(`/${id}/unline`, known(id).mes?.[n] ? { me: known(id).mes![n] } : { key: known(id).key, n }); },
+    draw: (id: string) => call(`/${id}/draw`, { key: known(id).key }),
     note: (id: string, n: number, data: Record<string, unknown>) => call(`/${id}/note`, { key: known(id).key, n, data }),
     async unsign(id: string, n?: number) {
       await call(`/${id}/unline`, n === undefined ? { me: known(id).me } : { key: known(id).key, n });

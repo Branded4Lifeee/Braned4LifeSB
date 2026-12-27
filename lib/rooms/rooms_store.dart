@@ -95,7 +95,7 @@ class RoomsStore {
 
   /// Only the parts of the site that the rooms use.
   static final _path = RegExp(
-    r'^/(tales|siege|shares|sheets|give|station|messages|vault|problems|said)(/[\w.~%-]+)*(\?[^#\s]*)?$',
+    r'^/(tales|siege|shares|sheets|give|station|messages|vault|problems|said|way)(/[\w.~%-]+)*(\?[^#\s]*)?$',
   );
 
   /// Where it matters who is asking. The rest is asked without a name.

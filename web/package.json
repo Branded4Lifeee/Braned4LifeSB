@@ -28,6 +28,7 @@
     "wrangler": "^4.173.0"
   },
   "dependencies": {
+    "@breezystack/lamejs": "^1.2.7",
     "@simplewebauthn/browser": "^14.2.0",
     "@simplewebauthn/server": "^14.2.0",
     "idb": "^8.0.4",

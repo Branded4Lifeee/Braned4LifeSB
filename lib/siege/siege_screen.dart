@@ -67,6 +67,9 @@ abstract final class SiegeHooks {
 
   /// Pins a question and its answer on the study wall.
   static void Function(String question, String answer)? pin;
+
+  /// Takes an answer's words along, to record or to print them.
+  static ValueChanged<String>? handOn;
 }
 
 /// Opens the app's one Siege, if the shell made it; false when it can't.
@@ -855,6 +858,18 @@ class _SiegeScreenState extends State<SiegeScreen> {
                                           i > 0
                                               ? c.said[i - 1].content
                                               : c.title,
+                                          plainTextOf(s.content, bible.name),
+                                        ),
+                                      ),
+                                    if (SiegeHooks.handOn case final handOn?
+                                        when !kids)
+                                      TextButton.icon(
+                                        icon: const Icon(
+                                          Icons.mic_none,
+                                          size: 18,
+                                        ),
+                                        label: Text(t('Record or print it')),
+                                        onPressed: () => handOn(
                                           plainTextOf(s.content, bible.name),
                                         ),
                                       ),

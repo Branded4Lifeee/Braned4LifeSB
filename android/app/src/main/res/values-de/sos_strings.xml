@@ -10,4 +10,5 @@
     <string name="deed_done">Erledigt</string>
     <string name="deed_tomorrow">Morgen</string>
     <string name="deed_drop">Loslassen</string>
+    <string name="rider_down">Fahrer gestürzt</string>
 </resources>

@@ -27,6 +27,9 @@ object RoomNotes {
     private const val ANSWERS = "b4l_deed_answer"
     private const val CHANNEL = "reading"
 
+    /** Between the texts of a note that says something else each time it comes. */
+    private const val NEXT = '\u001e'
+
     /** Without a [title], or in the past, the note of that [key] is called off. It comes again [every] so many days. */
     fun set(context: Context, key: String, at: Long, title: String, words: String, every: Int = 0) {
         val store = context.getSharedPreferences(STORE, Context.MODE_PRIVATE).edit()
@@ -46,6 +49,10 @@ object RoomNotes {
         }
     }
 
+    /** The first text goes to the end of the line. */
+    private fun turned(words: String) =
+        if (NEXT in words) words.substringAfter(NEXT) + NEXT + words.substringBefore(NEXT) else words
+
     fun onDue(context: Context, intent: Intent) {
         val key = intent.data?.schemeSpecificPart ?: return
         val note = read(context, key) ?: return
@@ -55,7 +62,19 @@ object RoomNotes {
             // By the calendar, so that it keeps its hour when the clocks change.
             val next = Calendar.getInstance().apply { timeInMillis = note.optLong("at") }
             do next.add(Calendar.DAY_OF_YEAR, every) while (next.timeInMillis <= System.currentTimeMillis())
-            set(context, key, next.timeInMillis, note.optString("title"), note.optString("words"), every)
+            set(context, key, next.timeInMillis, note.optString("title"), turned(note.optString("words")), every)
+        }
+        // The call: it rings as a real one does, and opens on its page.
+        if (key.startsWith("ring.")) {
+            return Push.show(
+                context,
+                mapOf(
+                    "title" to note.optString("title"),
+                    "body" to note.optString("words"),
+                    "tag" to "call-verse",
+                    "open" to "world/thecall?call=verse#ring",
+                ),
+            )
         }
         val manager = context.getSystemService(Context.NOTIFICATION_SERVICE) as? NotificationManager ?: return
         val builder = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
@@ -71,7 +90,7 @@ object RoomNotes {
             @Suppress("DEPRECATION")
             Notification.Builder(context)
         }
-        val words = note.optString("words")
+        val words = note.optString("words").substringBefore(NEXT)
         builder
             .setSmallIcon(R.drawable.ic_reminder)
             .setColor(0xFF2B4A9B.toInt())
@@ -80,6 +99,21 @@ object RoomNotes {
             .setStyle(Notification.BigTextStyle().bigText(words))
             .setContentIntent(Widgets.appIntent(context, 11, "today", null))
             .setAutoCancel(true)
+        // What a paired watch shows (daily/onwatch): with the rider's button, which rings on the phone.
+        if (key.startsWith("watch.")) {
+            val down = Intent(context, MainActivity::class.java)
+                .setAction(Intent.ACTION_VIEW)
+                .setData(Uri.parse("https://branded4life.net/StudyBible/riders/riderdown?call=down#down"))
+                .setFlags(Intent.FLAG_ACTIVITY_NEW_TASK or Intent.FLAG_ACTIVITY_CLEAR_TOP or Intent.FLAG_ACTIVITY_SINGLE_TOP)
+            val tapped = PendingIntent.getActivity(
+                context,
+                24,
+                down,
+                PendingIntent.FLAG_UPDATE_CURRENT or PendingIntent.FLAG_IMMUTABLE,
+            )
+            @Suppress("DEPRECATION")
+            builder.addAction(Notification.Action.Builder(0, context.getString(R.string.rider_down), tapped).build())
+        }
         if (key == DEED) {
             answer(context, builder, "done", R.string.deed_done, 21, note)
             answer(context, builder, "tomorrow", R.string.deed_tomorrow, 22, note)

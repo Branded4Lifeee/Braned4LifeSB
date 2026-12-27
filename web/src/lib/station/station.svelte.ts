@@ -4,7 +4,7 @@ import { at } from '../base';
 import { t } from '../i18n/index.svelte';
 import { listen, pause as pauseReading } from '../listen.svelte';
 
-export interface Told { start: number; secs: number; show: string; what: 'opening' | 'reading' | 'own' | 'weekly'; title: string; ref: string }
+export interface Told { start: number; secs: number; show: string; what: 'opening' | 'reading' | 'own' | 'weekly' | 'live'; title: string; ref: string }
 export interface OnAir {
   time: number;
   on: Told[];

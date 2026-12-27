@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The lamp on the home screen (PorchWidget.kt) -->
+<resources>
+    <string name="porch_name">Licht vor der Tür</string>
+    <string name="porch_description">Eine Lampe, die für jemanden brennt</string>
+</resources>

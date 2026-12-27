@@ -6,6 +6,8 @@ import { sync, type Env as SyncEnv } from './sync';
 import { radio } from './radio';
 import { stationApi } from './station';
 import { heardApi, tallyIn } from './station/heard';
+import { goLiveApi, theHost } from './golive';
+import type { OnAir } from './onair';
 import { chapterPage, sitemap, robots } from './seo';
 import { embed, passage, today } from './verses';
 import { account, assetLinks, overLimit, type D1Database as AccountDb } from './account';
@@ -30,6 +32,7 @@ import { vaultApi } from './vault';
 import { problemsApi, tidyProblems } from './problems';
 import { giveApi, tidyGive } from './giveback';
 import { homeTick, sheetsApi, tidySheets } from './sheets';
+import { wayApi } from './way';
 import { circleApi } from './circle';
 import { pairsApi, pairsTick, tidyPairs } from './pairs';
 
@@ -37,6 +40,7 @@ export { Room } from './room';
 export { LiveRoom } from './liveroom';
 export { CallRoom } from './callroom';
 export { SiegeJob } from './siege/job';
+export { OnAir } from './onair';
 
 interface Env {
   ASSETS: Fetcher;
@@ -49,6 +53,8 @@ interface Env {
   LIVE?: DurableObjectNamespace;
   /** Calls in messages (worker/callroom.ts). */
   CALLS?: DurableObjectNamespace;
+  /** The live hour of the radio (worker/onair.ts). */
+  ONAIR?: DurableObjectNamespace<OnAir>;
   /** Sends notifications to the Android app (worker/push.ts). */
   FIREBASE_SERVICE_ACCOUNT?: string;
   /** Siege's Bible database (worker/siege). Missing until the Website workflow has loaded it. */
@@ -160,7 +166,8 @@ export default {
     if (path === `${APP}api/station` || path.startsWith(`${APP}api/station/`)) {
       if (country && UK_COUNTRIES.has(country.toUpperCase())) return Response.json({ error: 'Radio is not offered in the United Kingdom.' }, { status: 451 });
       if (path === `${APP}api/station/heard`) return heardApi(request, env as never);
-      return stationApi(request, path.slice(`${APP}api/station`.length), ctx, env.STATION_FILES, env.DB ? tallyIn(env.DB as never) : undefined);
+      if (path.startsWith(`${APP}api/station/golive`)) return goLiveApi(request, path.slice(`${APP}api/station/golive`.length), env as never);
+      return stationApi(request, path.slice(`${APP}api/station`.length), ctx, env.STATION_FILES, env.DB ? tallyIn(env.DB as never) : undefined, theHost(env as never) as never);
     }
     if (path === `${APP}api/radio`) {
       if (country && UK_COUNTRIES.has(country.toUpperCase())) return Response.json({ error: 'Christian radio is not offered in the United Kingdom.' }, { status: 451 });
@@ -184,6 +191,7 @@ export default {
     if (path === `${APP}api/problems` || path.startsWith(`${APP}api/problems/`)) return problemsApi(request, path.slice(`${APP}api/problems`.length), env as never);
     if (path === `${APP}api/vault` || path.startsWith(`${APP}api/vault/`)) return vaultApi(request, path.slice(`${APP}api/vault`.length), env as never);
     if (path === `${APP}api/sheets` || path.startsWith(`${APP}api/sheets/`)) return sheetsApi(request, path.slice(`${APP}api/sheets`.length), env as never, Date.now(), (p) => ctx.waitUntil(p));
+    if (path.startsWith(`${APP}api/way/`)) return (await tooMany(env, 'way', request)) ? TOO_MANY() : wayApi(request, path.slice(`${APP}api/way`.length), env.ASSETS, ctx);
     if (path === `${APP}api/give` || path.startsWith(`${APP}api/give/`)) return giveApi(request, path.slice(`${APP}api/give`.length), env as never);
     if (path === `${APP}api/circle` || path.startsWith(`${APP}api/circle/`)) return circleApi(request, path.slice(`${APP}api/circle`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/pairs` || path.startsWith(`${APP}api/pairs/`)) return pairsApi(request, path.slice(`${APP}api/pairs`.length), env as never, (p) => ctx.waitUntil(p));

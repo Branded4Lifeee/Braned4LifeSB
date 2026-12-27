@@ -8,4 +8,5 @@
     <string name="deed_done">Done</string>
     <string name="deed_tomorrow">Tomorrow</string>
     <string name="deed_drop">Let it go</string>
+    <string name="rider_down">Rider down</string>
 </resources>

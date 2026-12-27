@@ -57,8 +57,8 @@ class _PhoneWindow implements RoomsWindow {
             if (to == null || to.scheme == 'file' || request.url == _empty) {
               return NavigationDecision.navigate;
             }
-            // A number to call or to text, or a page elsewhere.
-            if (const {'tel', 'sms', 'https'}.contains(to.scheme)) {
+            // A number to call or to text, a place on the map, or a page elsewhere.
+            if (const {'tel', 'sms', 'geo', 'https'}.contains(to.scheme)) {
               unawaited(launchUrl(to, mode: LaunchMode.externalApplication));
             }
             return NavigationDecision.prevent;
@@ -188,6 +188,8 @@ class _RoomsPageState extends State<RoomsPage> {
     _life.dispose();
     unawaited(_end());
     if (_room == 'begin') unawaited(SiegeEngine.stayOn(false));
+    // A weekly call may have opened this page over the lock.
+    if (_room == 'thecall' || _room == 'riderdown') unawaited(const Device().overLock(false));
     unawaited(MomentHooks.speech?.stop());
     super.dispose();
   }
@@ -504,6 +506,10 @@ class _RoomsPageState extends State<RoomsPage> {
         return await RoomHooks.ride?.call(asked, null) ?? false;
       case ('ease', final Map<String, Object?> change):
         return easeOf(widget.settings, change);
+      case ('taken', {'until': final num? until}):
+        if (until != null) widget.settings.taken = until.toInt();
+        final now = widget.settings.taken;
+        return now > DateTime.now().millisecondsSinceEpoch ? now : 0;
       case ('steps', _):
         return device?.steps();
       case ('apps', _):
@@ -539,6 +545,8 @@ class _RoomsPageState extends State<RoomsPage> {
           phone,
           add: (value as Map)['add'] == true,
         );
+      case ('porch', {'on': final bool on, 'name': final String name}):
+        return device?.porch(on, name, add: (value as Map)['add'] == true);
       case ('nearby', {'places': final List<Object?> places}):
         if (device == null) return false;
         if (places.isNotEmpty && !await device.allowNotifications()) {
@@ -700,10 +708,10 @@ Map<String, Object?> easeOf(Settings settings, Map<String, Object?> change) {
 /// one person to another; null for any other link.
 (String room, String? carried)? roomLinkIn(String text) {
   final match = RegExp(
-    r'branded4life\.net/StudyBible/(?:easy/(setup)|dads/(homes)|heart/(reciting)|(?:wear|parish|tongues|riders|onair|sober)/(crew|calls|chip|story|visitor|serving|prayerdesk|bridge|rideday|gothome|needhand|near|chain|adopt|sister|remembered|missed|dedicate))(?:#([\w.=-]{1,4000}))?',
+    r'branded4life\.net/StudyBible/(?:easy/(setup)|dads/(homes)|heart/(reciting)|(?:wear|parish|tongues|riders|onair|sober|giveout)/(crew|calls|chip|story|visitor|serving|prayerdesk|bridge|rideday|gothome|needhand|near|chain|adopt|sister|remembered|missed|dedicate|opendoors|lift|firstweek|porch|pack|riderdown|leftcard|roadbible|carry|secretgood|rally|bikeday|altarcard|bigscreen|quizmaker|goal|roar)|world/(thecall|nobible|campfire))(?:\?call=\w+)?(?:#([\w.=-]{1,4000}))?',
   ).firstMatch(text);
-  final room = match?[1] ?? match?[2] ?? match?[3] ?? match?[4];
-  return room == null ? null : (room, match![5]);
+  final room = match?[1] ?? match?[2] ?? match?[3] ?? match?[4] ?? match?[5];
+  return room == null ? null : (room, match![6]);
 }
 
 /// Who recorded a story last, which, and the room it is heard in, from what the

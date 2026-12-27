@@ -20,5 +20,6 @@
  {"id": "close", "voice": "roots", "say": "You can hear us any hour, at branded, the number four, life, dot net, slash radio. This is Radio Branded. There is room for you here. We will see you next week."},
  {"id": "prayers", "voice": "roots", "say": "It's ten o'clock, and this is the prayer hour. These are real people, and they asked. Wherever you are, pray for them with us."},
  {"id": "prayed", "voice": "roots", "say": "Father, you heard every one of them. Hold them tonight. In Jesus' name, amen. If you want prayer, leave yours at branded, the number four, life, dot net, slash radio."},
- {"id": "stories", "voice": "gravel", "say": "No script, no host. Just people telling you what God brought them through. These are Road Stories, on Radio Branded."}
+ {"id": "stories", "voice": "gravel", "say": "No script, no host. Just people telling you what God brought them through. These are Road Stories, on Radio Branded."},
+ {"id": "songs", "voice": "gravel", "say": "Nobody famous. People who wrote a song about Him and sent it in. This is the song hour, on Radio Branded."}
 ]

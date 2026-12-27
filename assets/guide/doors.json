@@ -81,6 +81,22 @@
      ]
     },
     {
+     "key": "siege",
+     "title": "Let Siege help",
+     "pages": [
+      "daily/leadit",
+      "daily/visitprep",
+      "daily/mynotes",
+      "daily/asksermon",
+      "daily/hardnight",
+      "daily/seepicture",
+      "daily/seething",
+      "daily/writefor",
+      "daily/voicemsg",
+      "daily/handout"
+     ]
+    },
+    {
      "key": "compare",
      "title": "Compare",
      "pages": [
@@ -166,7 +182,8 @@
       "prayerbook",
       "daily/deed",
       "now/thanks",
-      "feasts"
+      "feasts",
+      "daily/onwatch"
      ]
     },
     {
@@ -258,6 +275,24 @@
      "pages": [
       "life/grief",
       "riders/remembered"
+     ]
+    },
+    {
+     "key": "back",
+     "title": "Coming home",
+     "pages": [
+      "giveout/countdown",
+      "giveout/court",
+      "giveout/papers",
+      "giveout/job",
+      "giveout/opendoors",
+      "giveout/lift",
+      "giveout/firstpay",
+      "giveout/mailkept",
+      "giveout/firstweek",
+      "giveout/bymail",
+      "giveout/porch",
+      "giveout/jubilee"
      ]
     },
     {
@@ -374,6 +409,20 @@
      ]
     },
     {
+     "key": "ride",
+     "title": "While you ride",
+     "pages": [
+      "riders/pack",
+      "riders/wayweather",
+      "riders/ridelog",
+      "riders/riderdown",
+      "riders/enginepsalm",
+      "riders/leftcard",
+      "riders/stones",
+      "riders/roadbible"
+     ]
+    },
+    {
      "key": "church",
      "title": "Church",
      "pages": [
@@ -396,7 +445,33 @@
      "pages": [
       "giveout/startgroup",
       "home/kit",
-      "live/voices"
+      "live/voices",
+      "parish/mentor",
+      "parish/beforementor",
+      "parish/fiveparts",
+      "parish/baptism",
+      "parish/breakfast",
+      "parish/womenstable",
+      "parish/carry",
+      "parish/secretgood"
+     ]
+    },
+    {
+     "key": "gather",
+     "title": "At a gathering",
+     "pages": [
+      "parish/rally",
+      "parish/bikeday",
+      "parish/chords",
+      "parish/altarcard",
+      "parish/campnight",
+      "parish/bigscreen",
+      "parish/wristcards",
+      "parish/quizmaker",
+      "parish/ownrally",
+      "parish/chaplains",
+      "parish/goal",
+      "parish/roar"
      ]
     },
     {
@@ -460,7 +535,9 @@
       "onair/whatwas",
       "onair/dedicate",
       "onair/prayerline",
-      "onair/roadstories"
+      "onair/roadstories",
+      "onair/sendsong",
+      "onair/golive"
      ]
     },
     {
@@ -490,6 +567,23 @@
       "listen/echo",
       "listen/hymns",
       "listen/original"
+     ]
+    },
+    {
+     "key": "live",
+     "title": "Live the story",
+     "pages": [
+      "world/manna",
+      "world/thecall",
+      "world/smallvoice",
+      "world/lifesize",
+      "world/realspeed",
+      "world/daybreak",
+      "world/nobible",
+      "world/inhand",
+      "world/livingfire",
+      "world/followvoice",
+      "world/campfire"
      ]
     },
     {

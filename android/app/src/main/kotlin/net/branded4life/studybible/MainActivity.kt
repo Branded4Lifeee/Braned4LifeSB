@@ -52,6 +52,7 @@ class MainActivity : FlutterActivity() {
     private fun forCall(intent: Intent?) {
         if (intent?.dataString?.contains("?call=") != true) return
         Ringer.stop(this)
+        if (intent.dataString?.contains("?call=verse") == true) Push.clear(this, "call-verse")
         overLock(true)
     }
 

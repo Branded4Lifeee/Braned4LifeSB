@@ -3,7 +3,9 @@ import type { Host } from '../rooms/host';
 import type { KeptWall } from '../rooms/wall';
 import { at } from './base';
 import { allEngravings, crossRefs, words, type Book } from './data';
+import { lang } from './i18n/index.svelte';
 import { namesLike } from './search';
+import { sermons } from './sermons';
 import { allMarks, getValue, setValue } from './user/store';
 
 interface Tags {
@@ -11,13 +13,23 @@ interface Tags {
 }
 let stop: AbortController | null = null;
 
-export function making(books: Book[]): Pick<Host, 'marks' | 'asset' | 'engravings' | 'links' | 'original' | 'names' | 'walls' | 'saveWall' | 'dropWall' | 'tag' | 'tagStop'> {
+export function making(books: Book[]): Pick<Host, 'marks' | 'asset' | 'sermons' | 'recorded' | 'engravings' | 'links' | 'original' | 'names' | 'walls' | 'saveWall' | 'dropWall' | 'tag' | 'tagStop'> {
   const walls = async () => (await getValue<KeptWall[]>('walls')) ?? [];
   return {
     marks: async (book) => (await allMarks()).filter((m) => m.book === book).map(({ chapter, verse, highlight, note }) => ({ chapter, verse, highlight, note })),
     async asset(name) {
       const r = await fetch(at(/^(fonts|sounds)\//.test(name) ? name : `data/${name}`)).catch(() => null);
       return r?.ok ? r.blob() : null;
+    },
+    async sermons() {
+      const heard = await getValue<{ words?: string; at?: number }>('siegeSermon').catch(() => undefined);
+      return [...(heard?.words ? [{ title: '', date: heard.at ? new Date(heard.at).toISOString() : '', text: heard.words }] : []), ...(await sermons())].map(({ title, date, text }) => ({ title, date, text }));
+    },
+    async recorded(words) {
+      const [{ canVoice, recordPieces }, { pieces }, { wav }] = await Promise.all([import('./siege/voice/voice.svelte'), import('./siege/voice/spoken'), import('./siege/voice/sound')]);
+      if (!canVoice()) return null;
+      const list = await pieces(words, { es: lang.code === 'es', gravel: lang.code !== 'es', name: (r) => r, verse: async () => '', word: async () => '' });
+      return wav(await recordPieces(list), 24_000);
     },
     engravings: async () => (await allEngravings()).map(({ n, title }) => ({ n, title })),
     async links(p) {

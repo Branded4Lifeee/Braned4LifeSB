@@ -81,6 +81,8 @@ interface Stored {
   saver: boolean;
   /** Until when the site rests (rooms/pages/Sabbath.svelte); 0 when it does not. */
   sabbath: number;
+  /** Until when the Bible page is "taken away" (rooms/pages/Nobible.svelte). */
+  taken: number;
 }
 
 const KEY = 'b4l.settings';
@@ -129,6 +131,7 @@ const defaults: Stored = {
   lowData: false,
   saver: true,
   sabbath: 0,
+  taken: 0,
 };
 
 /** Puts the accessibility choices on <html>, where app.css reads them. */

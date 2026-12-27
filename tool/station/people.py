@@ -23,7 +23,10 @@ from build import pack
 
 GIVE = "https://branded4life.net/StudyBible/api/give"
 # How many seconds of each are let on the air.
-LONGEST = {"prayer": 75, "story": 330, "hello": 25}
+LONGEST = {"prayer": 75, "story": 330, "hello": 25, "song": 420}
+# Speech is cleaned of hum and hiss; music is only brought to one loudness, or it would sound thin.
+SPEECH = "highpass=f=75,afftdn=nf=-28,silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,adelay=300,apad=pad_dur=0.7"
+MUSIC = "loudnorm=I=-16:TP=-1.5:LRA=11,apad=pad_dur=1.5"
 SPANISH = "es_alex"
 
 
@@ -35,11 +38,11 @@ def sent(kind, kept):
     for each in reversed(json.loads(listed.read_text())["all"]):
         path = s.fetch(f"{GIVE}/sent/{each['id']}/file", kept / each["id"])
         short = path.with_suffix(".wav")
-        # Hum and hiss down, silence at both ends off, and no longer than it may be.
-        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(path), "-af",
-                        "highpass=f=75,afftdn=nf=-28,silenceremove=start_periods=1:start_threshold=-45dB,areverse,silenceremove=start_periods=1:start_threshold=-45dB,areverse,adelay=300,apad=pad_dur=0.7",
+        # No longer than it may be.
+        subprocess.run(["ffmpeg", "-y", "-v", "error", "-i", str(path), "-vn", "-af", MUSIC if kind == "song" else SPEECH,
                         "-t", str(LONGEST[kind]), "-ac", "1", "-ar", "48000", str(short)], check=True)
-        out.append((each["id"], each["data"].get("name", ""), short))
+        name = each["data"].get("name", "")
+        out.append((each["id"], f"{each['data']['title']}, {name}" if kind == "song" else name, short))
     return out
 
 
@@ -55,7 +58,7 @@ def main():
     before = json.dumps([station.get("blocks"), station.get("heard")])
     stamp = time.strftime("%Y%m%d%H%M", time.gmtime())
     said = lambda key: s.SAID / f"station-{key}.ogg"
-    have = {key: said(key).exists() for key in ("prayers", "prayed", "stories", "spanish")}
+    have = {key: said(key).exists() for key in ("prayers", "prayed", "stories", "songs", "spanish")}
     old = {b["id"]: b for b in station.get("blocks", [])}
     blocks = []
 
@@ -64,9 +67,9 @@ def main():
         # What the people's file was made of, so that an evening without news changes nothing.
         heard = hashlib.sha256(json.dumps([[x[:2] for x in came[k]] for k in LONGEST] + [have]).encode()).hexdigest()[:16]
         if heard == station.get("heard"):
-            blocks += [old[k] for k in ("prayers", "stories") if k in old]
+            blocks += [old[k] for k in ("prayers", "stories", "songs") if k in old]
         else:
-            lines = [(key, "", lambda key=key: said(key)) for key in ("prayers", "prayed", "stories") if have[key]]
+            lines = [(key, "", lambda key=key: said(key)) for key in ("prayers", "prayed", "stories", "songs") if have[key]]
             jobs = lines + [(f"{name}", "", lambda path=path: path) for kind in LONGEST for _, name, path in came[kind]]
             made = pack(args.out / f"people-{stamp}.mp3", jobs, pool) if any(came.values()) else []
             line = {row[0]: row for row in made[:len(lines)]}
@@ -81,6 +84,10 @@ def main():
                 stories = [*of.get("hello", []), *of.get("story", [])]
                 blocks.append({"id": "stories", "name": "Road stories", "under": "What God brought them through, in their own voices", "hour": 17, "days": [0, 6],
                                "opens": spoken("stories", "Road stories"), "items": stories, "closes": None, "most": 6})
+            if of.get("song"):
+                # Songs the owner picked (onair/sendsong). Nothing is there until one is.
+                blocks.append({"id": "songs", "name": "The song hour", "under": "Songs their writers sent in", "hour": 21, "days": [5, 6],
+                               "opens": spoken("songs", "The song hour"), "items": of["song"], "closes": None, "most": 14})
             station["heard"] = heard
 
         # The Spanish hours, made again when more chapters have been recorded.

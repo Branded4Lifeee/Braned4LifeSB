@@ -17,6 +17,7 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
     (msg('Today'), [
       _room('begin', msg('Start my day'), msg('Five, ten or twenty minutes that play by themselves'), Icons.play_circle_outline),
       _room('deed', msg('Do one thing'), msg('One small thing from today’s chapter'), Icons.task_alt),
+      _room('onwatch', msg('On your watch'), msg('A verse, a call to prayer and the Rider down button'), Icons.watch),
     ]),
     (msg('Make it stay'), [
       _room('house', msg('Memory house'), msg('Leave verses in the rooms of your own home'), Icons.home_outlined),
@@ -25,6 +26,18 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
     (msg('Read it right'), [
       _room('around', msg('Read around it'), msg('A hundred famous verses, with what stands around them'), Icons.wrap_text),
       _room('check', msg('Check this teaching'), msg('Is that post really in the Bible?'), Icons.fact_check_outlined),
+    ]),
+    (msg('Let Siege help'), [
+      _room('leadit', msg('Siege for leaders'), msg('A study for your group, ready in minutes'), Icons.groups),
+      _room('visitprep', msg('Before you visit'), msg('What to say in a hospital, a jail, a home in grief'), Icons.volunteer_activism),
+      _room('mynotes', msg('Siege reads your notes'), msg('What you keep coming back to, if you say so'), Icons.edit_note),
+      _room('asksermon', msg('Ask about a sermon'), msg('Answers from a sermon you recorded'), Icons.record_voice_over),
+      _room('hardnight', msg('Hard questions night'), msg('One tough question, each side heard'), Icons.forum),
+      _room('seepicture', msg('Point at a picture'), msg('The story in a church window or a painting'), Icons.photo_camera),
+      _room('seething', msg('Point at anything'), msg('A hammer, bread, a tire iron: where is it in the Bible?'), Icons.center_focus_strong),
+      _room('writefor', msg('Help me write it'), msg('A letter when you do not know how to begin'), Icons.edit),
+      _room('voicemsg', msg('Say it in a voice message'), msg('Siege reads your words into a recording'), Icons.mic),
+      _room('handout', msg('Siege makes the handout'), msg('Any passage or answer as one printed page'), Icons.print),
     ]),
   ],
   'sight': [
@@ -77,6 +90,19 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
     (msg('Lost books'), [
       _room('vault', msg('The vault of lost books'), msg('Each book as an artifact'), Icons.lock_outline),
       _room('descent', msg('Enoch, a guided descent'), msg('Down through the book that Jude quotes'), Icons.south),
+    ]),
+    (msg('Live the story'), [
+      _room('manna', msg('Manna'), msg('A verse each morning, gone by noon'), Icons.grain),
+      _room('thecall', msg('The call'), msg('Your phone rings, and Gravel reads you a verse'), Icons.ring_volume),
+      _room('smallvoice', msg('The still small voice'), msg('A verse that shows only when the room is quiet'), Icons.hearing),
+      _room('lifesize', msg('Life size'), msg('Walk the ark, and measure Goliath on a wall'), Icons.straighten),
+      _room('realspeed', msg('At its real speed'), msg('A storm of 14 nights, a wall of 52 days'), Icons.sailing),
+      _room('daybreak', msg('Until daybreak'), msg('Pray from sundown to sunrise, hour by hour'), Icons.wb_twilight),
+      _room('nobible', msg('No Bible for a week'), msg('Write a chapter down from memory, together'), Icons.no_sim),
+      _room('inhand', msg('In your hand'), msg('Feel the story with your eyes shut'), Icons.vibration),
+      _room('livingfire', msg('The fire that never goes out'), msg('One flame for everyone; each chapter is a log'), Icons.local_fire_department),
+      _room('followvoice', msg('Follow the voice'), msg('Black screen, headphones, and Jesus calling'), Icons.surround_sound),
+      _room('campfire', msg('Campfire'), msg('Phones in a circle, each one a voice'), Icons.fireplace),
     ]),
   ],
   'life': [
@@ -225,6 +251,20 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('startgroup', msg('Start a group'), msg('Four meetings written out, and a leader’s page'), Icons.groups_outlined),
       _room('homeagain', msg('First 30 days home'), msg('Out of prison or jail, one step a day'), Icons.door_front_door_outlined),
     ]),
+    (msg('Coming home'), [
+      _room('countdown', msg('Weeks to go'), msg('Before the day someone comes home'), Icons.event),
+      _room('court', msg('Never miss a date'), msg('Court, check-ins and tests, with a word the day before'), Icons.event_available),
+      _room('papers', msg('Papers'), msg('Birth certificate, ID and help, in plain words'), Icons.description),
+      _room('job', msg('Ready for work'), msg('A resume, and an interview to practice'), Icons.work),
+      _room('opendoors', msg('They say yes'), msg('Who hires people with a record, and where to stay'), Icons.door_front_door),
+      _room('lift', msg('A ride there'), msg('Who needs a lift, and who has a seat'), Icons.directions_car),
+      _room('firstpay', msg('First paycheck'), msg('Split it before it is gone'), Icons.payments),
+      _room('mailkept', msg('Letters, kept'), msg('Photograph them before they are lost'), Icons.mark_email_read),
+      _room('firstweek', msg('The first week home'), msg('What a church can have ready'), Icons.inventory_2),
+      _room('bymail', msg('Siege by mail'), msg('A question on paper, an answer on paper'), Icons.forward_to_inbox),
+      _room('porch', msg('The porch light'), msg('Left on for someone who is not home'), Icons.light),
+      _room('jubilee', msg('Jubilee'), msg('Write what they owe you, and tear it up'), Icons.receipt_long),
+    ]),
   ],
   'wear': [
     (msg('Make it yours'), [
@@ -252,6 +292,32 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
     ]),
     (msg('The big days'), [
       _room('services', msg('Weddings, funerals, baptisms'), msg('Whole orders of service, with readings to choose'), Icons.church_outlined),
+    ]),
+    (msg('Walk with someone'), [
+      _room('mentor', msg('Twelve weeks'), msg('One hour a week with someone who walks beside you'), Icons.diversity_1),
+      _room('beforementor', msg('Before you mentor'), msg('Four short lessons that protect you both'), Icons.verified_user),
+      _room('fiveparts', msg('Your story in five parts'), msg('Write your testimony, then say it out loud'), Icons.history_edu),
+      _room('baptism', msg('Baptism class'), msg('Six short lessons and a certificate'), Icons.water_drop),
+    ]),
+    (msg('Round a table'), [
+      _room('breakfast', msg('Men’s breakfast'), msg('A talk, questions and a prayer for one morning'), Icons.free_breakfast),
+      _room('womenstable', msg('Women’s table'), msg('A talk, questions and a prayer for one evening'), Icons.table_restaurant),
+      _room('carry', msg('Carry someone'), msg('Four people, one corner each, thirty days'), Icons.volunteer_activism),
+      _room('secretgood', msg('Secret good'), msg('Draw a name, do good all week, find out over breakfast'), Icons.redeem),
+    ]),
+    (msg('At a gathering'), [
+      _room('rally', msg('Rally page'), msg('Hours, a map with no signal, and the talks'), Icons.flag),
+      _room('bikeday', msg('Bike blessing'), msg('Riders pick a time, you get the list'), Icons.two_wheeler),
+      _room('chords', msg('Chords for old hymns'), msg('Any key, a capo, and it scrolls by itself'), Icons.music_note),
+      _room('altarcard', msg('Card at the altar'), msg('A name, seen only by the leaders'), Icons.volunteer_activism),
+      _room('campnight', msg('Camp night'), msg('Seven fires in the Bible, told in red light'), Icons.local_fire_department),
+      _room('bigscreen', msg('Photos on the big screen'), msg('Nothing shows before a leader says yes'), Icons.photo_library),
+      _room('wristcards', msg('Wrist cards for kids'), msg('Your number on a band, ready to print'), Icons.badge),
+      _room('quizmaker', msg('Make your own quiz'), msg('Your questions, for one screen or a link'), Icons.quiz),
+      _room('ownrally', msg('Plan your own rally'), msg('From six months before to the week after'), Icons.checklist),
+      _room('chaplains', msg('Chaplains on call'), msg('Riders who come to a crash, a hospital, a jail'), Icons.emergency_share),
+      _room('goal', msg('Group goal'), msg('Bibles given, meals served, and it fills'), Icons.stacked_line_chart),
+      _room('roar', msg('The roar'), msg('One verse, one minute, every voice'), Icons.graphic_eq),
     ]),
   ],
   'tongues': [
@@ -284,6 +350,18 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
       _room('remembered', msg('The memorial wall'), msg('Riders and friends who have died'), Icons.local_florist_outlined),
       _room('marks', msg('Marks for serving'), msg('For meals, rides and visits, never for miles'), Icons.volunteer_activism_outlined),
     ]),
+    (msg('On the bike'), [
+      _room('pack', msg('Ride together'), msg('See each other on the road, until the ride is over'), Icons.groups),
+      _room('wayweather', msg('Weather on your way'), msg('Rain, wind and cold along the road, hour by hour'), Icons.thunderstorm),
+      _room('ridelog', msg('Ride log'), msg('Where you went, how far, and who was with you'), Icons.route),
+      _room('riderdown', msg('Rider down'), msg('One button that gets your place to your people'), Icons.sos),
+    ]),
+    (msg('Left along the road'), [
+      _room('enginepsalm', msg('Engine psalm'), msg('Your engine holds the low note under Psalm 93'), Icons.graphic_eq),
+      _room('leftcard', msg('Left on the road'), msg('A hidden card that gathers stories'), Icons.style),
+      _room('stones', msg('Standing stones'), msg('Mark the spot where God did something'), Icons.place),
+      _room('roadbible', msg('The road Bible'), msg('One real Bible, passed on, and a map that follows it'), Icons.menu_book),
+    ]),
   ],
   'giveback': [
     (msg('Bibles'), [
@@ -306,6 +384,8 @@ final roomWings = <String, List<(String?, List<RoomCard>)>>{
     (msg('Your voice'), [
       _room('prayerline', msg('The prayer line'), msg('Leave a prayer by voice, and pray along at night'), Icons.settings_phone_outlined),
       _room('roadstories', msg('Road stories'), msg('Tell what God brought you through, for the air'), Icons.mic_none_outlined),
+      _room('sendsong', msg('Send a song'), msg('Christian artists, get heard on Radio Branded'), Icons.queue_music),
+      _room('golive', msg('Live hour'), msg('Host the station from your phone'), Icons.podcasts),
     ]),
   ],
 };

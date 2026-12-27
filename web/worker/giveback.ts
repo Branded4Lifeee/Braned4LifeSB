@@ -40,6 +40,8 @@ const KINDS: Record<string, { fields: string[]; must: string[] }> = {
   prayer: { fields: ['name', 'words'], must: ['name'] },
   story: { fields: ['name', 'words'], must: ['name'] },
   hello: { fields: ['name', 'words'], must: ['name'] },
+  // An artist's own song (onair/sendsong), played only once the owner has said yes.
+  song: { fields: ['name', 'title', 'words'], must: ['name', 'title'] },
 };
 /** The station's day, which runs from five to five by its own clock. */
 const evening = (now: number) => new Date(now - 12 * 3_600_000).toISOString().slice(0, 10);

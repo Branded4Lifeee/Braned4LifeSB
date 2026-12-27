@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- A lamp left on for someone (PorchWidget.kt) -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@android:id/background"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/porch_night"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="6dp">
+
+    <ImageView
+        android:id="@+id/porch_lamp"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:contentDescription="@string/porch_name"
+        android:scaleType="fitCenter"
+        android:src="@drawable/porch_on" />
+
+    <TextView
+        android:id="@+id/porch_for"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:ellipsize="end"
+        android:fontFamily="@font/spectral_regular"
+        android:maxLines="1"
+        android:textColor="#FFE9C4"
+        android:textSize="15sp"
+        android:visibility="gone" />
+</LinearLayout>

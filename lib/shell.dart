@@ -340,6 +340,9 @@ class _ShellState extends State<Shell>
 
   /// Ride mode's buttons. The station and the reading go on by themselves, with
   /// the screen off and from the buttons of a headset.
+  var _tapped = false;
+  DateTime? _askedAt;
+
   Future<bool> _ride(String what, [Passage? at]) async {
     switch (what) {
       case 'radio':
@@ -353,6 +356,27 @@ class _ShellState extends State<Shell>
         await player.start(at ?? widget.settings.lastPassage);
       case 'next':
         await player.skipChapter(1);
+      case 'soft':
+        // Someone in the group speaks: the station waits.
+        if (!(radio?.playing ?? false)) return false;
+        await radio!.pause();
+      case 'loud':
+        await radio?.resume();
+      case 'taps':
+        // The next button of a headset, pressed since this was last asked.
+        final radio = this.radio;
+        if (radio == null) return false;
+        final tapped = _tapped;
+        final asked = _askedAt = DateTime.now();
+        _tapped = false;
+        radio.onNext = () {
+          if (_askedAt != asked) return false;
+          if (DateTime.now().difference(asked) > const Duration(seconds: 5)) {
+            return false;
+          }
+          return _tapped = true;
+        };
+        return tapped;
       default:
         _quiet();
     }
@@ -438,6 +462,7 @@ class _ShellState extends State<Shell>
     LiveHooks.messages = openMessages;
     SiegeHooks.quiet = _quiet;
     SiegeHooks.pin = _pinAnswer;
+    SiegeHooks.handOn = _handOn;
     VoiceHooks.open = openLive;
     MomentHooks.speech = speech;
     MomentHooks.quiet = _quiet;
@@ -594,6 +619,7 @@ class _ShellState extends State<Shell>
       LiveHooks.messages = null;
       SiegeHooks.quiet = null;
       SiegeHooks.pin = null;
+      SiegeHooks.handOn = null;
       VoiceHooks.open = null;
     }
     if (MomentHooks.speech == speech) {
@@ -1002,6 +1028,10 @@ class _ShellState extends State<Shell>
     if (to != null && mounted) _read(to);
   }
 
+  /// An answer of Siege's, to record or to print.
+  void _handOn(String words) =>
+      unawaited(_openRoom('voicemsg', RoomGiven(text: words)));
+
   /// An answer of Siege's, on the study wall.
   void _pinAnswer(String question, String answer) => unawaited(
     openKeep(
@@ -1385,7 +1415,22 @@ class _ShellState extends State<Shell>
                             : _todayPage(),
                       ),
               ),
-              ReaderScreen(
+              // "No Bible for a week" lies over the page; what was open under it stays.
+              ListenableBuilder(
+                listenable: widget.settings,
+                builder: (context, page) => Stack(
+                  fit: StackFit.expand,
+                  children: [
+                    page!,
+                    if (widget.settings.taken >
+                        DateTime.now().millisecondsSinceEpoch)
+                      TakenScreen(
+                        settings: widget.settings,
+                        onGroup: () => _openRoom('world/nobible'),
+                      ),
+                  ],
+                ),
+                child: ReaderScreen(
                 key: reader,
                 repository: widget.repository,
                 settings: widget.settings,
@@ -1396,6 +1441,7 @@ class _ShellState extends State<Shell>
                     ? null
                     : _openRadio,
                 visible: tab == _reader,
+              ),
               ),
               when(
                 _explore,

@@ -100,8 +100,9 @@ window.b4lRooms = (from) => {
     apps: () => ask('apps'),
     launch: (id) => tell('launch', id),
     remind: (key, at, title, words, every) => ask('remind', { key, at, title, words, every: every ?? 0 }),
+    porch: async (on, name, add) => (await ask<boolean | null>('porch', { on, name, add })) === true,
     callButton: async (name, phone, add) => (await ask<boolean | null>('callButton', { name, phone, add })) === true,
-    nearby: async (places, say) => (await ask<boolean | null>('nearby', { places, ...say })) === true,
+    nearby: async (places, say, kind) => (await ask<boolean | null>('nearby', { places, ...say, kind })) === true,
     async api(method, path, body) {
       const file = body instanceof Blob ? await packed(body) : null;
       return ask('api', { method, path, body: file || body === undefined ? null : JSON.stringify(body), file });
@@ -113,6 +114,8 @@ window.b4lRooms = (from) => {
     fetchFile: async (path) => unpacked(await ask('file', path)),
     sabbath: (until) => tell('sabbath', until),
     resting: from.resting,
+    taken: async (until) => (await ask<number | null>('taken', { until: until ?? null })) ?? 0,
+    chapters: async () => (await ask<number | null>('chapters')) ?? 0,
     help: from.help,
     given: from.given && { ...from.given, picture: unpacked(from.given.picture ?? null) ?? undefined },
     verse: () => ask('verse'),
@@ -130,6 +133,8 @@ window.b4lRooms = (from) => {
     awake: (on) => tell('awake', on),
     marks: (book) => ask('marks', book),
     asset: async (name) => unpacked(await ask('asset', name)),
+    sermons: async () => (await ask<Awaited<ReturnType<Host['sermons']>> | null>('sermons')) ?? [],
+    recorded: async (words) => unpacked(await ask('recorded', words)),
     engravings: () => ask('engravings'),
     links: (place) => ask('links', place),
     original: async (place) => (await ask<Awaited<ReturnType<Host['original']>> | null>('original', place)) ?? [],

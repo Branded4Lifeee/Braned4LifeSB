@@ -178,6 +178,14 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
                 )
                 result.success(call.argument<Boolean>("add") == true && Widgets.pin(activity, "person"))
             }
+            "porch" -> {
+                PorchWidget.set(
+                    activity.applicationContext,
+                    call.argument<Boolean>("on") == true,
+                    call.argument<String>("name") ?: "",
+                )
+                result.success(call.argument<Boolean>("add") == true && Widgets.pin(activity, "porch"))
+            }
             "nearby" -> {
                 val plan = call.arguments as? String ?: "{}"
                 val app = activity.applicationContext
