@@ -31,6 +31,7 @@ import { coinsApi } from './coins';
 import { vaultApi } from './vault';
 import { problemsApi, tidyProblems } from './problems';
 import { giveApi, tidyGive } from './giveback';
+import { filmsApi } from './films';
 import { homeTick, sheetsApi, tidySheets } from './sheets';
 import { wayApi } from './way';
 import { circleApi } from './circle';
@@ -193,6 +194,7 @@ export default {
     if (path === `${APP}api/sheets` || path.startsWith(`${APP}api/sheets/`)) return sheetsApi(request, path.slice(`${APP}api/sheets`.length), env as never, Date.now(), (p) => ctx.waitUntil(p));
     if (path.startsWith(`${APP}api/way/`)) return (await tooMany(env, 'way', request)) ? TOO_MANY() : wayApi(request, path.slice(`${APP}api/way`.length), env.ASSETS, ctx);
     if (path === `${APP}api/give` || path.startsWith(`${APP}api/give/`)) return giveApi(request, path.slice(`${APP}api/give`.length), env as never);
+    if (path === `${APP}api/films` || path.startsWith(`${APP}api/films/`)) return filmsApi(request, path.slice(`${APP}api/films`.length), env as never);
     if (path === `${APP}api/circle` || path.startsWith(`${APP}api/circle/`)) return circleApi(request, path.slice(`${APP}api/circle`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/pairs` || path.startsWith(`${APP}api/pairs/`)) return pairsApi(request, path.slice(`${APP}api/pairs`.length), env as never, (p) => ctx.waitUntil(p));
     if (path === `${APP}api/coins` || path.startsWith(`${APP}api/coins/`)) return coinsApi(request, path.slice(`${APP}api/coins`.length), env as never);

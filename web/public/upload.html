@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Upload films · Branded 4 Life</title>
+<!-- The owner's page for sending long films from a phone (worker/films.ts, notes/FILMS.md). -->
+<style>
+  :root { color-scheme: light dark; --bg: #faf7f2; --surface: #fff; --text: #1d1b18; --quiet: #6b655c; --line: #e2dcd2; --accent: #8a5a2b; --on: #fff; --ok: #2f7a45; --bad: #b3261e; }
+  @media (prefers-color-scheme: dark) { :root { --bg: #151311; --surface: #1f1c19; --text: #f1ece4; --quiet: #a39c91; --line: #37322c; --accent: #e0a96d; --on: #1d1b18; --ok: #6cc98a; --bad: #ff9a8f; } }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font: 17px/1.45 system-ui, -apple-system, Segoe UI, Roboto, sans-serif; }
+  main { max-width: 640px; margin: 0 auto; padding: 20px 16px 60px; }
+  h1 { font-size: 1.6rem; margin: 0 0 8px; }
+  h2 { font-size: 1.2rem; margin: 0 0 8px; }
+  p { margin: 0 0 12px; }
+  .quiet { color: var(--quiet); font-size: .95rem; }
+  section { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin-top: 16px; }
+  button { width: 100%; min-height: 52px; padding: 0 16px; border-radius: 12px; border: 1px solid var(--accent); background: var(--accent); color: var(--on); font: inherit; font-weight: 700; cursor: pointer; }
+  button.second { background: transparent; color: var(--text); border-color: var(--line); margin-top: 10px; }
+  button:disabled { opacity: .5; }
+  progress { width: 100%; height: 14px; accent-color: var(--accent); margin-bottom: 6px; }
+  video { width: 100%; border-radius: 10px; background: #000; margin-bottom: 10px; }
+  .ok { color: var(--ok); font-weight: 700; }
+  .bad { color: var(--bad); }
+  a { color: var(--accent); }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Upload films</h1>
+  <p class="quiet">Only you can see this page and what you send. Use Wi-Fi, plug the phone in, and keep this page open on the screen. If it stops, come back here and choose the same film: it goes on where it was.</p>
+  <div id="app"><p class="quiet">Loading…</p></div>
+</main>
+<script>
+  const API = '/StudyBible/api/films';
+  const NAMES = { 'jesus-ja': 'Life of Jesus, Japanese', 'jesus-en': 'Life of Jesus, English' };
+  const AT_ONCE = 3;
+  const app = document.getElementById('app');
+  const wait = (ms) => new Promise((r) => setTimeout(r, ms));
+  const big = (n) => (n >= 1e9 ? (n / 1e9).toFixed(2) + ' GB' : Math.max(1, Math.round(n / 1e6)) + ' MB');
+  const long = (s) => (s < 90 ? 'about a minute' : s < 5400 ? `about ${Math.round(s / 60)} minutes` : `about ${(s / 3600).toFixed(1)} hours`);
+  let busy = false;
+  let lock = null;
+
+  async function awake() {
+    try { if (busy && document.visibilityState === 'visible') lock = await navigator.wakeLock.request('screen'); } catch { /* the phone may say no */ }
+  }
+  document.addEventListener('visibilitychange', awake);
+  addEventListener('beforeunload', (e) => { if (busy) e.preventDefault(); });
+
+  // `again` says whether trying the same thing once more can help.
+  async function call(path, options = {}) {
+    let r;
+    try {
+      r = await fetch(API + path, { credentials: 'same-origin', ...options, headers: { 'x-b4l': '1', ...options.headers } });
+    } catch {
+      throw Object.assign(new Error('No connection.'), { again: true });
+    }
+    const data = await r.json().catch(() => ({}));
+    if (!r.ok) throw Object.assign(new Error(data.error || 'Something went wrong.'), { status: r.status, again: r.status >= 500 || r.status === 429 });
+    return data;
+  }
+  const post = (path, body) => call(path, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) });
+
+  async function send(slot, file, say) {
+    const { tag, part, have } = await post(`/${slot}/start`, { size: file.size, name: file.name });
+    const count = Math.ceil(file.size / part);
+    const got = new Set(have);
+    const left = [];
+    for (let n = 1; n <= count; n++) if (!got.has(n)) left.push(n);
+    const sizeOf = (n) => (n === count ? file.size - (count - 1) * part : part);
+    let done = have.reduce((sum, n) => sum + sizeOf(n), 0);
+    let sent = 0;
+    const began = Date.now();
+    let stop = null;
+    const tell = (note) => say(done, file.size, note || (sent ? long(((file.size - done) * (Date.now() - began)) / 1000 / sent) + ' left' : 'Starting…'));
+    tell();
+    const worker = async () => {
+      while (left.length && !stop) {
+        const n = left.shift();
+        for (let tries = 0; ; tries++) {
+          if (stop) return;
+          try {
+            // Read first, so a file the phone cannot open is told apart from a lost connection.
+            const piece = await file.slice((n - 1) * part, (n - 1) * part + sizeOf(n)).arrayBuffer().catch(() => { throw new Error('The phone could not read the film. If it is in the cloud, download it to the phone first, then choose it again.'); });
+            await call(`/${slot}/${tag}/${n}`, { method: 'PUT', headers: { 'content-type': 'application/octet-stream' }, body: piece });
+            done += sizeOf(n);
+            sent += sizeOf(n);
+            tell();
+            break;
+          } catch (e) {
+            if (!e.again) { stop = e; return; }
+            tell('Waiting for the connection…');
+            await wait(Math.min(30000, 1000 * 2 ** tries));
+          }
+        }
+      }
+    };
+    await Promise.all(Array.from({ length: AT_ONCE }, worker));
+    if (stop) throw stop;
+    say(file.size, file.size, 'Putting it together…');
+    for (let tries = 0; ; tries++) {
+      try { return await post(`/${slot}/finish`, { tag }); } catch (e) {
+        if (!e.again || tries > 5) throw e;
+        await wait(2000 * 2 ** tries);
+      }
+    }
+  }
+
+  function card(slot, { film, upload }) {
+    const el = document.createElement('section');
+    el.innerHTML = `<h2></h2><p class="state"></p><video controls playsinline preload="metadata" hidden></video><progress max="1" value="0" hidden></progress><p class="quiet note" role="status" hidden></p><p class="bad" role="alert" hidden></p><input type="file" accept="video/mp4,video/*" hidden><button class="pick"></button><button class="second drop" hidden>Delete this film</button>`;
+    const $ = (q) => el.querySelector(q);
+    $('h2').textContent = NAMES[slot];
+    const state = $('.state');
+    state.textContent = film ? `Uploaded. ${big(film.size)}` : upload ? `Stopped at ${Math.floor((upload.have / upload.of) * 100)}%. Choose the same film to go on: ${upload.name} (${big(upload.size)}).` : 'Not uploaded yet.';
+    state.classList.toggle('ok', !!film);
+    const pick = $('.pick');
+    pick.textContent = film ? 'Replace it' : upload ? 'Go on' : 'Choose the film';
+    if (film) {
+      pick.className = 'second pick';
+      $('video').src = `${API}/${slot}?at=${film.at}`;
+      $('video').hidden = false;
+      $('.drop').hidden = false;
+    }
+    const input = $('input');
+    pick.onclick = () => input.click();
+    $('.drop').onclick = async () => {
+      if (!confirm(`Delete ${NAMES[slot]} from the website's storage?`)) return;
+      try { await post(`/${slot}/drop`, {}); await start(); } catch (e) { $('.bad').textContent = e.message; $('.bad').hidden = false; }
+    };
+    input.onchange = async () => {
+      const file = input.files[0];
+      input.value = '';
+      if (!file) return;
+      const other = upload && upload.size !== file.size;
+      if (other && !confirm('This is not the film that was under way. Start over with this one?')) return;
+      if (film && !confirm('Replace the film that is there now?')) return;
+      busy = true;
+      awake();
+      for (const b of app.querySelectorAll('button')) b.disabled = true;
+      state.classList.remove('ok');
+      state.textContent = `Sending ${file.name}`;
+      $('.bad').hidden = true;
+      $('progress').hidden = $('.note').hidden = false;
+      try {
+        await send(slot, file, (done, all, note) => {
+          $('progress').value = done / all;
+          $('.note').textContent = `${Math.floor((done / all) * 100)}%, ${big(done)} of ${big(all)}. ${note}`;
+        });
+        busy = false;
+        await start();
+      } catch (e) {
+        busy = false;
+        await start(slot, e.status === 401 ? 'You are signed out. Sign in, come back here and go on.' : e.message);
+      }
+      lock?.release().catch(() => {});
+    };
+    return el;
+  }
+
+  async function start(slot, error) {
+    try {
+      const { films } = await call('');
+      app.replaceChildren(...Object.keys(NAMES).map((s) => {
+        const el = card(s, films[s]);
+        if (s === slot) { const p = el.querySelector('.bad'); p.textContent = error; p.hidden = false; }
+        return el;
+      }));
+    } catch (e) {
+      app.innerHTML = e.status === 401 ? '<p>Sign in first, then come back to this page.</p><p><a href="/StudyBible/settings">Open settings to sign in</a></p>' : '<p></p><button>Try again</button>';
+      if (e.status !== 401) {
+        app.querySelector('p').textContent = e.status === 403 ? 'This account is not an admin.' : error || e.message;
+        app.querySelector('button').onclick = () => start();
+      }
+    }
+  }
+  start();
+</script>
+</body>
+</html>
