@@ -1,8 +1,9 @@
 // The owner's long films (notes/FILMS.md), under /StudyBible/api/films. A film
 // is hours long, so it comes in pieces that R2 puts together,
-// and an upload that stops goes on where it was. For now only an admin sees
-// any of it; the page is public/upload.html.
+// and an upload that stops goes on where it was. Only an admin can
+// send or delete one (public/upload.html); everyone can watch.
 //
+//   GET    /shown        { films: { <slot>: { size, at } } }, what there is to watch
 //   GET    /             { films: { <slot>: { film, upload } } }
 //   GET    /<slot>       the film, with ranges
 //   POST   /<slot>/start { size, name } → { tag, part, have }: the same size goes on, another starts over
@@ -87,11 +88,19 @@ export async function filmsApi(request: Request, rest: string, env: FilmsEnv, no
 async function films(request: Request, rest: string, env: FilmsEnv, now: number): Promise<Response> {
   const { DB: db, FILES: files } = env;
   if (!db || !files) return fail('This is not on yet.', 503);
+  const [slot = '', a = '', b = ''] = rest.split('/').filter(Boolean);
+  const read_ = request.method === 'GET' || request.method === 'HEAD';
+  if (read_ && slot === 'shown') {
+    const all = await Promise.all(SLOTS.map(async (s) => [s, await read<Film>(files, `films/${s}.json`)] as const));
+    return json({ films: Object.fromEntries(all.filter(([, f]) => f).map(([s, f]) => [s, { size: f!.size, at: f!.at }])) }, 200, { 'cache-control': 'public, max-age=60' });
+  }
+  if (read_ && !a && SLOTS.includes(slot)) {
+    const film = await read<Film>(files, `films/${slot}.json`);
+    return film ? serveMedia(request, files as unknown as MediaFiles, film.key) : fail('Not found.', 404);
+  }
   const session = await currentSession(db, request, now);
   if (!session) return fail('Sign in first.', 401);
   if (!(await isAdmin(db, env, session.user))) return fail('Not allowed.', 403);
-  const [slot = '', a = '', b = ''] = rest.split('/').filter(Boolean);
-  const read_ = request.method === 'GET' || request.method === 'HEAD';
 
   if (read_ && !slot) {
     const all = await Promise.all(
@@ -104,10 +113,6 @@ async function films(request: Request, rest: string, env: FilmsEnv, now: number)
     return json({ films: Object.fromEntries(all) });
   }
   if (!SLOTS.includes(slot)) return fail('Not found.', 404);
-  if (read_ && !a) {
-    const film = await read<Film>(files, `films/${slot}.json`);
-    return film ? serveMedia(request, files as unknown as MediaFiles, film.key) : fail('Not found.', 404);
-  }
   if (request.headers.get('x-b4l') !== '1') return fail('Not allowed.', 403);
   const up = await read<Coming>(files, upOf(slot));
 

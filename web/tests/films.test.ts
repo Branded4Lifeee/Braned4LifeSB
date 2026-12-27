@@ -69,7 +69,10 @@ it('takes a film in pieces, goes on after a stop, and only for the owner', async
   expect([...env.FILES.kept.keys()].sort()).toEqual([`films/jesus-ja-${tag}.mp4`, 'films/jesus-ja.json']);
   const part = await ask('/jesus-ja', { headers: { range: 'bytes=-5' } });
   expect([part.status, part.headers.get('content-range')]).toEqual([206, `bytes ${PART}-${PART + 4}/${film.length}`]);
-  expect((await ask('/jesus-ja', {}, 'other')).status).toBe(403);
+  // Everyone can watch; only the owner can change anything.
+  expect((await ask('/jesus-ja', { headers: { authorization: '' } })).status).toBe(200);
+  expect(((await (await ask('/shown', { headers: { authorization: '' } })).json()) as any).films).toEqual({ 'jesus-ja': { size: film.length, at: expect.any(Number) } });
+  expect((await ask('/jesus-ja/drop', { method: 'POST', body: '{}' }, 'other')).status).toBe(403);
 
   // An upload the storage has let go starts over.
   const second = await post('/jesus-en/start', { size: 10 });
