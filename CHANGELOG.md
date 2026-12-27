@@ -1,5 +1,8 @@
 # Changelog
 
+## 2.23.1 (2026-12-27)
+- Who then is this? plays in the app. It said the film could not be fetched.
+
 ## 2.23.0 (2026-12-27)
 - Who then is this? The life of Jesus as an anime film, just over three hours, with Japanese or English voices. It is under Explore, Listen and play, To watch. It plays over your connection, fills the screen on its side, and goes on where you stopped.
 - Stand inside it, word films and Psalm 150: real strings, crowds and animals in place of the made-up choir, and no echo on any voice.

@@ -258,4 +258,19 @@ void main() {
     await tester.tap(find.text('End the rest early'));
     expect(resting(settings), isFalse);
   });
+
+  test('a room may ask for every part of the site it asks for', () {
+    final asks = RegExp(
+      '''host\\.(?:api|fetchFile)\\((?:'(?:GET|POST|DELETE)', *)?[`'"](/[a-z]+)''',
+    );
+    final parts = {
+      for (final file in Directory('web/src/rooms').listSync(recursive: true))
+        if (file is File && RegExp(r'\.(svelte|ts)$').hasMatch(file.path))
+          for (final m in asks.allMatches(file.readAsStringSync())) m[1]!,
+    };
+    expect(parts, containsAll(['/films', '/tales', '/way']));
+    expect(parts.where((part) => !RoomsStore.mayAsk(part)), isEmpty);
+    expect(RoomsStore.mayAsk('/films/shown'), isTrue);
+    expect(RoomsStore.mayAsk('/account'), isFalse);
+  });
 }

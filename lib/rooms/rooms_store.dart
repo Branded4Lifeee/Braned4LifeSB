@@ -95,8 +95,11 @@ class RoomsStore {
 
   /// Only the parts of the site that the rooms use.
   static final _path = RegExp(
-    r'^/(tales|siege|shares|sheets|give|station|messages|vault|problems|said|way)(/[\w.~%-]+)*(\?[^#\s]*)?$',
+    r'^/(tales|siege|shares|sheets|give|station|messages|vault|problems|said|way|films)(/[\w.~%-]+)*(\?[^#\s]*)?$',
   );
+
+  /// Whether a room may ask the site for [path].
+  static bool mayAsk(String path) => _path.hasMatch(path);
 
   /// Where it matters who is asking. The rest is asked without a name.
   static final _mine = RegExp(r'^/(siege|messages|sheets|give|vault|station)/?');

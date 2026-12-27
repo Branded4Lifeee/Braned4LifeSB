@@ -186,9 +186,9 @@
     "semantic_hash": ""
   },
   "lib/app_info_screen.dart": {
-    "mtime": 1798383853.8993452,
-    "seen": 1798383899.262151,
-    "ast_hash": "9e611930df7c606b87cd4e5cc853f019",
+    "mtime": 1798385142.350492,
+    "seen": 1798385215.3505027,
+    "ast_hash": "8edd55c94abb120001a5db8a0c751912",
     "semantic_hash": ""
   },
   "lib/art/art_block.dart": {
@@ -1290,9 +1290,9 @@
     "semantic_hash": ""
   },
   "pubspec.yaml": {
-    "mtime": 1798383853.896632,
-    "seen": 1798383899.2731044,
-    "ast_hash": "d8d0890e965db3fd714774e55c2fd329",
+    "mtime": 1798385142.3500202,
+    "seen": 1798385215.3573008,
+    "ast_hash": "88673bc939624e16ee8d09c75cdd26c6",
     "semantic_hash": ""
   },
   "test/account_test.dart": {
@@ -3426,9 +3426,9 @@
     "semantic_hash": ""
   },
   "CHANGELOG.md": {
-    "mtime": 1798383853.9006205,
-    "seen": 1798383899.3114417,
-    "ast_hash": "2ca2b4f851339c33172d75c94c9d5971",
+    "mtime": 1798385142.3524222,
+    "seen": 1798385215.3851993,
+    "ast_hash": "aa0c92867000236a20495fc6239ddd4e",
     "semantic_hash": ""
   },
   "README.md": {
@@ -3630,9 +3630,9 @@
     "semantic_hash": ""
   },
   "notes/HANDOFF.md": {
-    "mtime": 1798383853.901267,
-    "seen": 1798383899.3125348,
-    "ast_hash": "fdf96f8de185cf0d02475ec14167e59c",
+    "mtime": 1798385142.3545923,
+    "seen": 1798385215.3863218,
+    "ast_hash": "6782ee9b5d1c09da57da22cfb5fbc185",
     "semantic_hash": ""
   },
   "notes/HELPLINES.md": {
@@ -8568,9 +8568,9 @@
     "semantic_hash": ""
   },
   "lib/rooms/rooms_store.dart": {
-    "mtime": 1798381200.1679254,
-    "seen": 1798381231.7488744,
-    "ast_hash": "42bafc7730d61810bf8f29c9ee7446bd",
+    "mtime": 1798385142.3497174,
+    "seen": 1798385215.3544266,
+    "ast_hash": "a63ec890411c98f8db4332ec340ad838",
     "semantic_hash": ""
   },
   "lib/rooms/season.dart": {
@@ -8646,9 +8646,9 @@
     "semantic_hash": ""
   },
   "test/rooms_test.dart": {
-    "mtime": 1798383803.9252713,
-    "seen": 1798383899.2745519,
-    "ast_hash": "9a22d000e498b08fcac80b6493746880",
+    "mtime": 1798385151.2691958,
+    "seen": 1798385215.3587906,
+    "ast_hash": "0dc2ff55651fbef66f8766edc35d054a",
     "semantic_hash": ""
   },
   "test/siege_more_test.dart": {
