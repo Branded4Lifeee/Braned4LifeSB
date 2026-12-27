@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.22.1 (2026-12-27)
+- Posters, folded tracts, shirts, stickers and the other things you make show their pictures again.
+- Bedtime theater, Echo reading, Pray it with me and the other pages told line by line open again.
+- A voice you only hear in quiet no longer says "Too loud" in a quiet room.
+- Stand inside it: scenes no longer play over themselves, and the voices are clear, without the echo. The same fix is in the psalms, word films, paintings and verse tracks.
+
 ## 2.22.0 (2026-12-27)
 - Coming home: a countdown for you and your family, court dates, papers, a resume, rides, the first week, and a porch light you leave on for someone.
 - While you ride: see each other on the road, the weather along the way, a ride log, Rider down, and a Bible that travels from rider to rider.
