@@ -1,0 +1,47 @@
+name: iPhone
+
+# Builds the iPhone and iPad app without Apple's signature and opens it on two
+# simulated devices, to see that it runs (notes/IPHONE.md). Started by hand.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  iphone:
+    runs-on: macos-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: '3.50.1'
+          cache: true
+      - run: flutter pub get
+      - run: flutter build ios --simulator --debug
+      - name: Open it on an iPhone and an iPad
+        run: |
+          mkdir seen
+          for kind in 'iPhone [0-9]+ Pro \(' 'iPad Pro'; do
+            id=$(xcrun simctl list devices available | grep -E "$kind" | head -1 | grep -oE '[0-9A-F-]{36}')
+            name=$(echo "$kind" | cut -d' ' -f1)
+            xcrun simctl boot "$id"
+            xcrun simctl bootstatus "$id" -b
+            xcrun simctl install "$id" build/ios/iphonesimulator/Runner.app
+            xcrun simctl launch --console-pty "$id" net.branded4life.studybible > "seen/$name.log" 2>&1 &
+            for at in 20 60 120; do
+              sleep 40
+              xcrun simctl io "$id" screenshot "seen/$name-$at.png"
+            done
+            xcrun simctl shutdown "$id"
+          done
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: iphone-seen
+          path: seen
+      # What a real phone needs, all but the signature.
+      - run: flutter build ios --release --no-codesign
+      - run: du -sh build/ios/iphoneos/Runner.app
