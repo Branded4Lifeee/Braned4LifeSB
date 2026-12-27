@@ -119,7 +119,7 @@ export const DOORS: Door[] = [
       { key: 'go', title: msg('On the move'), pages: ['listen/drop', 'listen/commute', 'listen/workout', 'listen/minute'] },
       { key: 'aloud', title: msg('Say and sing'), pages: ['listen/echo', 'listen/hymns', 'listen/original'] },
       { key: 'live', title: msg('Live the story'), pages: ['world/manna', 'world/thecall', 'world/smallvoice', 'world/lifesize', 'world/realspeed', 'world/daybreak', 'world/nobible', 'world/inhand', 'world/livingfire', 'world/followvoice', 'world/campfire'] },
-      { key: 'watch', title: msg('To watch'), pages: ['games', 'sight/films', 'sight/scenes', 'sight/paintings', 'listen/clip', 'page/look', 'discover/iphone'] },
+      { key: 'watch', title: msg('To watch'), pages: ['sight/whothen', 'games', 'sight/films', 'sight/scenes', 'sight/paintings', 'listen/clip', 'page/look', 'discover/iphone'] },
     ],
   },
 ];

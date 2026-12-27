@@ -68,6 +68,12 @@ class _PhoneWindow implements RoomsWindow {
       ..addJavaScriptChannel('B4L', onMessageReceived: (m) => heard(m.message))
       ..loadFlutterAsset('assets/rooms/index.html');
     if (controller.platform case final AndroidWebViewController android) {
+      unawaited(
+        android.setCustomWidgetCallbacks(
+          onShowCustomWidget: (film, leave) => _fill(film, leave),
+          onHideCustomWidget: () => _fill(null, null),
+        ),
+      );
       unawaited(android.setMediaPlaybackRequiresUserGesture(false));
       // Recordings another phone in the family sent (notes/DADS.md).
       unawaited(
@@ -101,15 +107,62 @@ class _PhoneWindow implements RoomsWindow {
       ? request.grant()
       : request.deny();
 
+  /// A film that fills the screen, on its side, and what makes it small again.
+  final _film = ValueNotifier<Widget?>(null);
+  VoidCallback? _leave;
+
+  void _fill(Widget? film, VoidCallback? leave) {
+    if (film == null && _film.value == null) return;
+    _film.value = film;
+    _leave = leave;
+    unawaited(
+      SystemChrome.setEnabledSystemUIMode(
+        film == null ? SystemUiMode.edgeToEdge : SystemUiMode.immersiveSticky,
+      ),
+    );
+    unawaited(
+      SystemChrome.setPreferredOrientations(
+        film == null
+            ? const []
+            : const [
+                DeviceOrientation.landscapeLeft,
+                DeviceOrientation.landscapeRight,
+              ],
+      ),
+    );
+  }
+
+  /// Makes a film that fills the screen small again; false when none does.
+  bool shrink() {
+    if (_film.value == null) return false;
+    final leave = _leave;
+    _fill(null, null);
+    leave?.call();
+    return true;
+  }
+
   @override
-  Widget view() => WebViewWidget(controller: controller);
+  Widget view() => ValueListenableBuilder(
+    valueListenable: _film,
+    builder: (_, film, page) => Stack(
+      fit: StackFit.expand,
+      children: [
+        page!,
+        if (film != null) ColoredBox(color: Colors.black, child: film),
+      ],
+    ),
+    child: WebViewWidget(controller: controller),
+  );
 
   @override
   Future<Object?> run(String script) =>
       controller.runJavaScriptReturningResult(script);
 
   @override
-  Future<void> close() => controller.loadRequest(Uri.parse(_empty));
+  Future<void> close() {
+    shrink();
+    return controller.loadRequest(Uri.parse(_empty));
+  }
 }
 
 /// What the app's shell does for the rooms.
@@ -671,7 +724,9 @@ class _RoomsPageState extends State<RoomsPage> {
   Widget build(BuildContext context) => PopScope<Passage>(
     canPop: false,
     onPopInvokedWithResult: (popped, _) {
-      if (!popped) unawaited(_back());
+      if (popped) return;
+      if (_made case final _PhoneWindow window when window.shrink()) return;
+      unawaited(_back());
     },
     child: Scaffold(
       backgroundColor: Theme.of(context).colorScheme.surface,

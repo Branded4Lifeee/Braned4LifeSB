@@ -21,7 +21,7 @@ export interface Row {
   pages: string[];
 }
 export const ROWS: Record<string, Row> = {
-  watch: { title: msg('Pictures and films'), pages: ['sight/films', 'sight/paintings', 'listen/clip', 'sight/then'] },
+  watch: { title: msg('Pictures and films'), pages: ['sight/whothen', 'sight/films', 'sight/paintings', 'listen/clip', 'sight/then'] },
   daily: { title: msg('Today'), pages: ['today', 'light', 'feasts', 'daily/begin', 'daily/deed', 'listen/drop', 'daily/leadit', 'daily/visitprep', 'daily/mynotes', 'daily/asksermon', 'daily/hardnight', 'daily/seepicture', 'daily/seething', 'daily/writefor', 'daily/voicemsg', 'daily/handout', 'daily/onwatch'] },
   listen: { title: msg('Listen'), pages: ['radio', 'sight/scenes', 'sight/psalms', 'listen/commute', 'listen/workout', 'listen/beats', 'listen/echo', 'listen/original', 'listen/hymns'] },
   night: { title: msg('For the night'), pages: ['now/night', 'listen/sleep', 'listen/whisper', 'listen/theater'] },
@@ -138,6 +138,7 @@ export const PICTURE: Record<string, string> = {
   'listen/instruments': 'd31',
   'world/vault': 't05079',
   'world/descent': 'd100',
+  'sight/whothen': 'p436176',
   'sight/films': 'p436205',
   'sight/paintings': 'p436572',
   'listen/clip': 'p13200',

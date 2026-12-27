@@ -20,6 +20,7 @@ final roomRows = <RoomRow>[
     key: 'watch',
     title: msg('Pictures and films'),
     pages: [
+      _p('sight/whothen', msg('Who then is this?'), 'p436176', 'anime film movie video gospel life of jesus christ japanese cross'),
       _p('sight/films', msg('Word films'), 'p436205', 'video movie watch genesis flood red sea jericho resurrection'),
       _p('sight/paintings', msg('Walk the painting'), 'p436572', 'art museum gallery caravaggio rembrandt el greco masterpiece'),
       _p('listen/clip', msg('Clip that'), 'p13200', 'share video reel shorts story tiktok instagram audio'),

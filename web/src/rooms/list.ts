@@ -50,6 +50,7 @@ export const ROOM_PAGES: RoomPage[] = [
   daily('voicemsg', msg('Say it in a voice message'), msg('Siege reads your words into a recording'), 'voice message audio record friend read send', 'M4 10v4 M8 7v10 M12 4v16 M16 7v10 M20 10v4'),
   daily('handout', msg('Siege makes the handout'), msg('Any passage or answer as one printed page'), 'print handout worksheet paper group sheet page', 'M6 3h9l3 3v15H6z M9 9h6 M9 13h6 M9 17h3'),
   daily('onwatch', msg('On your watch'), msg('A verse, a call to prayer and the Rider down button'), 'watch wrist wear smartwatch reminder prayer rider', 'M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10 M9 7l1-5h4l1 5 M9 17l1 5h4l1-5'),
+  sight('whothen', msg('Who then is this?'), msg('The life of Jesus as an anime film, in Japanese and English'), 'anime film movie video gospel life of jesus christ japanese cross', 'M3 5h18v14H3z M10 9l5 3-5 3z'),
   sight('films', msg('Word films'), msg('Ten passages as moving words, with sound'), 'video movie watch genesis flood red sea jericho resurrection', 'M4 5h16v14H4z M4 9h16 M4 15h16 M8 5v4 M16 5v4 M8 15v4 M16 15v4'),
   sight('paintings', msg('Walk the painting'), msg('66 paintings, one detail at a time'), 'art museum gallery caravaggio rembrandt el greco masterpiece', 'M4 4h16v13H4z M4 14l5-5 4 4 2-2 5 5 M9 21h6'),
   sight('then', msg('Then and now'), msg('86 old photographs of the places, and the map beneath them'), 'photographs photos old holy land jerusalem galilee matson history', 'M4 7h4l2-2h4l2 2h4v12H4z M12 10a3 3 0 1 0 0 6 3 3 0 0 0 0-6z'),
@@ -267,7 +268,7 @@ export const WINGS: Record<Wing, { title: string; groups: [string, string[]][] }
   sight: {
     title: msg('Sight and sound'),
     groups: [
-      [msg('To watch'), ['films']],
+      [msg('To watch'), ['whothen', 'films']],
       [msg('To hear'), ['scenes', 'psalms']],
       [msg('To look at'), ['paintings', 'then']],
     ],
