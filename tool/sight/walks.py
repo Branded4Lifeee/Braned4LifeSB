@@ -36,7 +36,7 @@ def main():
         end = at + 1.6
         voice, bed = Mix(end, plain=True), Mix(end, plain=True)
         for start, sound in made:
-            voice.put(sound, start, 0.11, close=True, voice=True, room=0.07)
+            voice.put(sound, start, 0.11, close=True, voice=True)
         # Barely there: an empty room, and long low strings.
         step, k = 7.0, 0
         while k * step < end - 3:

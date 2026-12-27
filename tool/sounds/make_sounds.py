@@ -1,20 +1,16 @@
 #!/usr/bin/env python3
 """Makes assets/sounds/*.mp3: the sounds under the reading, the ancient
-instruments, the workout beats and the study music. Everything is worked out
-here from noise and simple waves, so there are no recordings to credit.
+instruments, the workout beats and the study music. Most is worked out here
+from noise and simple waves. The held strings (heaven, drone) and the crowds
+(murmur, shout) are recordings given to the public: tool/sight/real/README.md.
 
     pip install numpy scipy soundfile        (and ffmpeg)
-    python3 tool/sounds/make_sounds.py [--voices FOLDER] [name ...]
-
-The two crowds are many computer voices laid over each other; without a folder
-of short spoken clips (m*.wav murmuring, s*.wav shouting, 24 kHz) they are left
-as they are.
+    python3 tool/sounds/make_sounds.py [name ...]
 
 A loop is written with a little of its end before it and of its start after it.
 Players repeat the middle, LEAD seconds in and as long as sounds.json says, so
 the padding an MP3 adds never leaves a gap.
 """
-import glob
 import json
 import os
 import subprocess
@@ -30,7 +26,6 @@ import hymns
 R = 44100
 LEAD = 0.25
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'assets', 'sounds')
-VOICES = None
 rng = np.random.default_rng(7)
 
 
@@ -237,51 +232,49 @@ def march():
     return unit(y) + unit(drops(n, 9, 2500, 8000, .02, .06)) * .18
 
 
-def drone():
-    n = 20 * R
-    t = np.arange(n) / R
+def held(notes):
+    """String players on a chord that goes round without a seam (recordings, tool/sight/real)."""
+    sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sight'))
+    import mix
+    n = 23 * R
     y = np.zeros((n, 2))
-    # Whole turns in the loop, so it meets itself.
-    for f, g in ((73.4, 1), (73.9, .8), (110, .7), (146.8, .5), (147.6, .4), (220.3, .25), (293.7, .12)):
-        f = round(f * 20) / 20
-        y += np.stack([np.sin(2 * np.pi * f * t + f), np.sin(2 * np.pi * f * t + 2.1 * f)], 1) * g
-    return y
+    for k, m in enumerate(notes):
+        x = resample_poly(mix.players((m,), 28 + 1.7 * k), 147, 160)
+        # The middle, where they neither begin nor stop.
+        x = unit(x[int((1.2 + 1.7 * k) * R):][:n])
+        y += pan(x * drift(n, 4.5, .55, 1)[:, 0], .3 + .4 * (k % 2)) * (1 if k < 3 else .7)
+    return seamless(y, 20)
+
+
+def drone():
+    return held((38, 45, 50))
 
 
 def heaven():
-    n = 20 * R
-    t = np.arange(n) / R
-    y = np.zeros((n, 2))
-    for f in (146.8, 220, 293.7, 370, 440, 587.3, 740, 880):
-        for k in range(5):
-            g = round(f * (1 + rng.uniform(-.004, .004)) * 20) / 20
-            slow = .6 + .4 * np.sin(2 * np.pi * rng.integers(1, 4) * t / 20 + rng.uniform(0, 7))
-            y += pan(np.sin(2 * np.pi * g * t + rng.uniform(0, 7)) * slow, rng.uniform(.1, .9)) * (200 / f) ** .7
-    return y
+    return held((38, 45, 50, 57, 62, 66))
 
 
-def crowd(kind, n, spread, rates):
+def crowd(name, seconds, start=0.0):
+    """Many people at once: a recording (tool/sight/real), laid over itself from either side."""
     import soundfile as sf
-    y = np.zeros((n, 2))
-    for path in sorted(glob.glob(os.path.join(VOICES, kind + '*.wav'))):
-        a, _ = sf.read(path)
-        a = resample_poly(a, 147, 80)
-        for r in rates:
-            r = r * rng.uniform(.95, 1.05)
-            b = unit(np.interp(np.arange(0, len(a) - 1, r), np.arange(len(a)), a))
-            # Half are turned round, so that no words can be made out.
-            if rng.random() < .5:
-                b = b[::-1]
-            add(y, pan(b, rng.uniform(.05, .95)), rng.uniform(0, spread), rng.uniform(.35, 1), wrap=True)
-    return unit(around(room(band(y, 160, 4200), 1.6, 3500, .8), n))
+    x, rate = sf.read(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'sight', 'real', name + '.ogg'))
+    x = resample_poly(x[int(start * rate):], 147, 160)
+    n = int((seconds + 3) * R)
+    whole = x
+    over = 2 * R
+    f = np.sqrt(np.linspace(0, 1, over))
+    while len(whole) < n + 6 * R:
+        whole = np.concatenate([whole[:-over], whole[-over:] * f[::-1] + x[:over] * f, x[over:]])
+    y = pan(whole[:n], .25) + pan(whole[5 * R:5 * R + n], .75)
+    return seamless(y, seconds)
 
 
 def murmur():
-    return crowd('m', 20 * R, 20, (.86, .93, 1, 1.07, 1.14, .9, 1.1))
+    return crowd('many-talk', 20)
 
 
 def shout():
-    return crowd('s', 16 * R, 16, (.8, .84, .88, .92, .96, 1, 1.04, 1.08, 1.12, 1.16, .9, 1.02, .86, 1.1))
+    return crowd('many-shout', 16)
 
 
 # ---- once, at a word ------------------------------------------------------
@@ -618,8 +611,6 @@ SOUNDS = {
 def make(name):
     global rng
     make_it, loop, level, rate = SOUNDS[name]
-    if name in ('murmur', 'shout') and not VOICES:
-        return name, None
     rng = np.random.default_rng(zlib.crc32(name.encode()))
     y = unit(make_it()) * level
     # Round off the few loudest moments rather than turn everything down.
@@ -635,12 +626,7 @@ def make(name):
 
 
 def main():
-    global VOICES
     args = sys.argv[1:]
-    if '--voices' in args:
-        i = args.index('--voices')
-        VOICES = args[i + 1]
-        del args[i:i + 2]
     os.makedirs(OUT, exist_ok=True)
     listing = os.path.join(OUT, 'sounds.json')
     known = json.load(open(listing)) if os.path.exists(listing) else {'lead': LEAD, 'sounds': {}}

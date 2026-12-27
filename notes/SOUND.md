@@ -10,7 +10,7 @@ Started 2026-12-22. 18 ideas, on the website and in the app. Status: pushed to m
 | F19 clip that, J1 verse to reel | live | 1.9.0, not tried on a phone |
 
 ## The sound layer
-- `tool/sounds/make_sounds.py` makes every sound in `assets/sounds/` from noise and simple waves: 15 loops (storm, waves, fire, crowds...), 12 single sounds (thunder, shofar, lyre...), 3 workout beats and 6 pieces of music named after places. No recordings, so nothing to credit. The two crowds are computer voices laid over each other and half of them backwards, so no words can be made out.
+- `tool/sounds/make_sounds.py` makes every sound in `assets/sounds/` mostly from noise and simple waves (heaven and drone are recorded strings, murmur and shout recorded crowds: tool/sight/real): 15 loops (storm, waves, fire, crowds...), 12 single sounds (thunder, shofar, lyre...), 3 workout beats and 6 pieces of music named after places. No recordings, so nothing to credit. The two crowds are computer voices laid over each other and half of them backwards, so no words can be made out.
 - `tool/sounds/build_scenes.py` holds the scenes: 196 chapters, one line each, saying which sounds lie under which verses. It looks every verse and word up in the Bible and stops on a mistake. It writes `assets/scenes.json` and the website's copy (a test checks they match). Change the scenes there, not in the JSON.
 - A chapter without a scene has a very quiet background by the kind of book (wind for stories, a soft chord for psalms and letters).
 - Levels: `BED` and `ONCE` in `web/src/lib/sound/scenes.ts` and `lib/sound/scenes.dart` set how loud each mode is beside the voice. Keep the two the same. Subtle leaves out the low drone.

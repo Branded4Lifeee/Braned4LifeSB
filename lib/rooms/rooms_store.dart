@@ -172,12 +172,15 @@ class RoomsStore {
     if (end == null) return null;
     final type = end == 'mp3' ? 'audio/mpeg' : 'image/webp';
     final kept = '${(await folder()).path}/sight/';
-    // The scenes were mixed again: what a phone kept of the first ones goes.
-    final again = name.startsWith('scene-');
-    final file = File('$kept${again ? '2-' : ''}$name');
+    // These were mixed again: what a phone kept of the earlier ones goes.
+    final again =
+        end == 'mp3' && name.startsWith(RegExp('(scene|film|psalm|painting)-'));
+    final file = File('$kept${again ? '3-' : ''}$name');
     if (again) {
-      final old = File('$kept$name');
-      if (await old.exists()) await old.delete();
+      for (final before in ['', '2-']) {
+        final old = File('$kept$before$name');
+        if (await old.exists()) await old.delete();
+      }
     }
     if (await file.exists()) return (type: type, bytes: await file.readAsBytes());
     final client = HttpClient()

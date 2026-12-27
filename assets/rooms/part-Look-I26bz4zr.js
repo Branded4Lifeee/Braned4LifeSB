@@ -1,0 +1,2 @@
+b4lGive("part-Look-I26bz4zr.js",function(require,module,exports){const e=require("./part-host-CLlXJ-30.js");var t=e.lt(`<div role="img"></div>`);function n(n,r){e.It(r,!0);let i=e.F(r,`wide`,3,!1),a=e.At(void 0);e.bt(()=>{let t=r.draw(),n=!1;return t.then(t=>{!n&&e.gt(a)&&e.gt(a).replaceChildren(t)}).catch(()=>{}),()=>{n=!0}});var o=t();let s;e.L(o,t=>e.kt(a,t),()=>e.gt(a)),e.yt(()=>{s=e.Y(o,1,`sheet svelte-b9ly4q`,null,s,{wide:i()}),e.H(o,`aria-label`,r.label)}),e.st(n,o),e.Ft()}Object.defineProperty(exports,"t",{enumerable:!0,get:function(){return n}});
+});

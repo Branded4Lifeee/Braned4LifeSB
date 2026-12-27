@@ -181,7 +181,7 @@
     <button onclick={() => play(f)}><canvas use:still={f} width="360" height="640" aria-hidden="true"></canvas><span><strong lang="en">{f.t}</strong>{named(f.ref)}</span></button>
   {/each}
 </div>
-<p class="note">{t('King James Version. The voice is a computer voice, and the sounds are made by the app.')}</p>
+<p class="note">{t('King James Version. The voice is a computer voice.')}</p>
 
 {#if open}
   <div class="full" role="dialog" aria-modal="true" aria-label={open.t}>

@@ -15,7 +15,7 @@ import numpy as np
 
 import mix as m
 from lines import book_text, groups, scene_pieces
-from mix import R, Mix, band, boom, choir, curve, horn, noise, save, sway, unit
+from mix import R, Mix, band, boom, curve, cut, horn, noise, players, save, sway, unit
 from words import times
 
 OUT = Path(__file__).parents[2] / "web/src/rooms/content/scenes3d.json"
@@ -75,12 +75,12 @@ def thunder(b, at, loud, a=60.0, z=-60.0):
     b.put(y * np.minimum(t / 0.04, 1), at, loud, az=(a, z), el=(60, 45), room=0.2)
 
 
-def crowd(b, at, seconds, loud, places=(-120, -40, 40, 120), high=2400):
-    """Many people calling at once, too many to make out."""
+def crowd(b, at, seconds, loud, places=(-120, -40, 40, 120), kind="many-shout"):
+    """Many people at once: many-shout, many-cheer, many-talk or room-talk."""
     n = int(seconds * R)
-    for az in places:
-        y = sum(band(noise(n, f * 0.8, f * 1.25), 150, high) * sway(n, 0.17, 0.0, 1.3) / k for k, f in enumerate((330, 620, 1150, 1900), 1))
-        b.put(unit(y) * curve(n, [(0, 0), (min(0.7, seconds / 4), 1), (seconds * 0.6, 0.8), (seconds, 0)]), at, loud, az=az, room=0.4)
+    for k, az in enumerate(places):
+        x = cut(kind, 1.3 * k + float(m.rng.uniform(0, 0.8)), seconds)
+        b.put(x * curve(n, [(0, 0), (min(0.7, seconds / 4), 1), (seconds * 0.6, 0.8), (seconds, 0)]), at, loud, az=az)
 
 
 def feet(b, a, z, loud, step=0.6, heavy=False):
@@ -103,13 +103,10 @@ def crackle(b, points, loud, az=0.0, el=0.0, many=30):
     b.put(noise(n, 60, 800) * sway(n, 0.25, 0.5, 1.2) * curve(n, points) * loud * 0.9, 0, az=az, el=el)
 
 
-def growl(b, at, seconds, loud, az, root=52.0):
-    n = int(seconds * R)
-    t = np.arange(n) / R
-    turn = 2 * np.pi * np.cumsum(root * (1 + 0.12 * np.sin(np.pi * t / seconds)) * (1 + 0.03 * band(m.rng.standard_normal(n), None, 9) * 40)) / R
-    y = sum(np.sin(h * turn + h * h) / h ** 0.7 for h in range(1, 26)) + 0.8 * noise(n, 120, 900)
-    y = band(y * (0.55 + 0.45 * np.sin(turn / 2)), 70, 1400)
-    b.put(unit(y) * np.sin(np.pi * t / seconds) ** 0.7, at, loud, az=az, el=-10, room=0.45)
+def growl(b, at, seconds, loud, az, k=0):
+    """A lion. [k] says which of its growls."""
+    start, longest = ((0.0, 2.0), (4.0, 1.6), (7.7, 1.7), (10.9, 1.4), (14.0, 1.5))[k % 5]
+    b.put(cut("lion", start, min(seconds, longest), 0.1), at, loud, az=az, el=-10, room=0.2)
 
 
 def bird(b, at, loud, az, base=3200.0):
@@ -128,11 +125,8 @@ def cricket(b, points, loud, az, f=4300.0):
 
 
 def sheep(b, at, loud, az):
-    n = int(R * 0.8)
-    t = np.arange(n) / R
-    turn = 2 * np.pi * np.cumsum(330 * (1 + 0.05 * np.sin(2 * np.pi * 8 * t)) * np.linspace(1.05, 0.9, n)) / R
-    y = band(sum(np.sin(h * turn) / h ** 0.6 for h in range(1, 14)), 500, 2600) * (0.6 + 0.4 * np.sin(2 * np.pi * 8 * t))
-    b.put(unit(y) * np.sin(np.pi * t / 0.8) ** 0.6, at, loud, az=az, el=-8, room=0.2)
+    start, seconds = ((0.7, 1.9), (3.8, 1.3), (6.9, 1.3), (10.4, 1.3))[int(m.rng.integers(0, 4))]
+    b.put(cut("sheep", start, seconds, 0.05), at, loud, az=az, el=-8)
 
 
 def chain(b, at, loud, az):
@@ -202,7 +196,7 @@ def around(name, b, on, off, end):
         feet(b, off[4] - 0.6, end - 1.5, 0.04, 0.17)
     elif name == "carmel":
         wind(b, [(0, 0.5), (on[4] - 1.4, 0.4), (on[4] - 0.4, 0), (on[6], 0.1), (end, 0.2)], 0.024)
-        crowd(b, 0.2, on[1] + 2.5, 0.010)
+        crowd(b, 0.2, on[1] + 2.5, 0.014, kind="many-talk")
         b.put(boom(7, 25, 220, 2), on[4] - 1.5, 0.4, el=80)
         crash = int(2.4 * R)
         b.put(noise(crash, 300, 9000) * np.exp(-np.arange(crash) / R / 0.5), on[4] - 1.5, 0.16, el=(85, 0), room=0.4)
@@ -213,7 +207,7 @@ def around(name, b, on, off, end):
         crowd(b, off[6] - 0.8, 4.5, 0.035, (90, 130, 180, 230, 270))
         thunder(b, on[4] + 0.6, 0.18)
     elif name == "furnace":
-        crackle(b, [(0, 0.35), (off[1], 0.5), (on[2], 0.9), (off[4], 1.1), (off[5], 1.3), (on[6] - 1, 0.55), (end, 0.4)], 0.045, az=0, many=36)
+        crackle(b, [(0, 0.35), (off[1], 0.5), (on[2], 0.9), (off[4], 1.1), (off[5], 1.3), (on[6] - 1, 0.55), (end, 0.4)], 0.026, az=0, many=36)
         bed_of(b, 30, 240, [(0, 0.4), (off[5], 1.1), (on[6], 0.6), (end, 0.3)], 0.05, period=0.5)
         for k in (on[2] + 1, on[3] + 1.5, off[3] - 0.4):
             chain(b, k, 0.010, -70)
@@ -223,21 +217,21 @@ def around(name, b, on, off, end):
         b.put(boom(4, 30, 260, 0.9), off[5] - 0.2, 0.26)
         whoosh = int(2.2 * R)
         b.put(noise(whoosh, 150, 3500) * np.exp(-np.arange(whoosh) / R / 0.6), off[5] - 0.2, 0.10, room=0.3)
-        b.put(choir((57, 64, 69), max(3, end - on[10] - 1)), on[10] + 0.6, 0.011, room=0.8)
+        b.put(players((57, 64, 69), max(3, end - on[10] - 1)), on[10] + 0.6, 0.011, room=0.8)
         feet(b, on[12] + 0.4, end - 1, 0.010, 0.75)
     elif name == "lions":
         drops(b, 0.4, end - 1, 0.011)
         bed_of(b, 40, 160, [(0, 0.4), (end, 0.4)], 0.012)
         grind(b, on[3] - 0.6, min(5.0, off[3] - on[3]), 0.09, 60, 0)
-        for k, az, s in ((off[1] - 2.0, 120, 2.6), (on[4] - 3.2, -140, 3.0), (on[4] + 1.2, 90, 2.4), (off[4] - 1.8, 170, 2.8), (off[4] + 0.2, -80, 2.2), (off[7] + 0.4, 130, 1.6)):
-            growl(b, k, s, 0.055, az, rand(46, 58))
+        for g, (k, az, s) in enumerate(((off[1] - 2.0, 120, 2.6), (on[4] - 3.2, -140, 3.0), (on[4] + 1.2, 90, 2.4), (off[4] - 1.8, 170, 2.8), (off[4] + 0.2, -80, 2.2), (off[7] + 0.4, 130, 1.6))):
+            growl(b, k, s, 0.055, az, g)
         for k in np.arange(on[4], on[5], 1.6):  # breathing in the dark
             p = int(1.2 * R)
             b.put(noise(p, 150, 900) * np.sin(np.pi * np.linspace(0, 1, p)) ** 2, k, 0.018, az=-150 + 60 * np.sin(k), el=-15)
         feet(b, on[5] + 0.4, on[6], 0.025, 0.3)
         for k in np.arange(on[5] - 1.4, on[6] + 1, 0.8):
             bird(b, k + rand(0, 0.5), 0.006, rand(-90, 90))
-        b.put(choir((50, 57, 62, 66), end - on[9] + 0.5), on[9] - 0.5, 0.010, room=0.9)
+        b.put(players((50, 57, 62, 66), end - on[9] + 0.5), on[9] - 0.5, 0.010, room=0.9)
     elif name == "shepherds":
         for az, f in ((120, 4300), (-100, 4650), (40, 3900)):
             cricket(b, [(0, 1), (on[2] - 0.6, 1), (on[2], 0), (off[8] + 5, 0), (on[9] + 1, 0.7), (end, 0.8)], 0.0045, az, f)
@@ -246,9 +240,9 @@ def around(name, b, on, off, end):
             sheep(b, k, 0.012, rand(-150, 150))
         glow = int(4 * R)
         b.put(noise(glow, 700, 9000) * np.linspace(0, 1, glow) ** 3 * np.minimum(1, np.arange(glow)[::-1] / R / 0.8), on[2] - 2.2, 0.04, el=80, room=0.6)
-        b.put(choir((50, 57, 62, 66), off[7] - on[2] + 1), on[2] - 0.4, 0.016, el=60, room=0.9)
+        b.put(players((50, 57, 62, 66), off[7] - on[2] + 1), on[2] - 0.4, 0.016, el=60, room=0.9)
         for k, (notes, az) in enumerate((((50, 57, 62), 90), ((66, 69, 74), 30), ((62, 69, 78), -30), ((57, 66, 74), -90), ((74, 78, 81), 180))):
-            b.put(choir(notes, off[8] - on[7] + 6), on[7] + 0.5 + k * 0.3, 0.026, az=az, el=50, room=0.8)
+            b.put(players(notes, off[8] - on[7] + 6), on[7] + 0.5 + k * 0.3, 0.026, az=az, el=50, room=0.8)
         b.put(boom(5, 30, 160, 1.5), on[2] - 0.3, 0.12)
     elif name == "storm":
         still, calm = on[8] + 0.2, off[10] + 0.5
@@ -271,32 +265,29 @@ def around(name, b, on, off, end):
             if rand(0, 1) < 0.75:
                 bird(b, k + rand(0, 1), 0.0065, rand(-160, 160), rand(2600, 4200))
         bed_of(b, 300, 2600, [(0, 0.6), (end, 0.6)], 0.004, az=80, el=20, period=2.4, least=0.0)
-        for k in (0.6, 2.4, off[1] - 1.4):  # weeping, close and a little to the right
-            for j in range(3):
-                p = int(0.3 * R)
-                b.put(noise(p, 500, 2600) * np.sin(np.pi * np.linspace(0, 1, p)) ** 2, k + j * 0.36, 0.010, az=-25)
-        b.put(choir((62, 69), 4), on[2] + 1.2, 0.007, room=0.9)
+        for k, start, seconds in ((0.4, 3.0, 2.8), (off[1] - 1.8, 10.6, 3.2)):  # weeping, close and a little to the right
+            b.put(cut("weeping", start, seconds, 0.3), k, 0.022, az=-25)
+        b.put(players((62, 69), 4), on[2] + 1.2, 0.007, room=0.9)
         for k in np.arange(on[8] + 0.5, off[8] - 0.6, 0.62):  # steps on the path, behind
             b.put(boom(0.3, 300, 2600, 0.05), k, 0.022, az=165, el=-25)
-        b.put(choir((50, 57, 62, 66, 69), end - off[15]), off[15] + 0.2, 0.024, room=0.8)
+        b.put(players((50, 57, 62, 66, 69), end - off[15]), off[15] + 0.2, 0.024, room=0.8)
     elif name == "pentecost":
-        crowd(b, 0.1, on[2] - 0.8, 0.007, high=1500)
+        crowd(b, 0.1, on[2] - 0.8, 0.012, kind="room-talk")
         points = [(0, 0), (on[2] - 1.4, 0), (on[2] + 0.4, 0.5), (off[2], 1.3), (on[3] - 1.6, 1.4), (on[3] + 0.4, 0.4), (on[4] + 1, 0.15), (end, 0.05)]
         wind(b, points, 0.05, 45)
         bed_of(b, 30, 200, points, 0.04, el=60)
         for k in range(12):  # a flame over each of them, all the way round
             a = on[3] + 0.4 + k * 0.42
             crackle(b, [(0, 0), (a, 0), (a + 0.15, 1.6), (a + 0.8, 0.6), (off[4], 0.5), (on[5] + 1, 0), (end, 0)], 0.010, az=k * 30 - 165, el=30, many=14)
-        crowd(b, on[4] + 1.6, off[4] - on[4] + 2.2, 0.016, (-150, -100, -50, 0, 50, 100, 150))
-        crowd(b, on[5] + 0.8, end - on[5] - 2, 0.020, (-160, -120, -80, 80, 120, 160))
-        b.put(choir((48, 55, 60, 64, 67), off[4] - on[4] + 3), on[4] - 0.4, 0.028, room=0.8)
+        crowd(b, on[4] + 1.6, off[4] - on[4] + 2.2, 0.016, (-150, -100, -50, 50, 100, 150), "room-talk")
+        crowd(b, on[5] + 0.8, end - on[5] - 2, 0.020, (-160, -120, -80, 80, 120, 160), "many-talk")
+        b.put(players((48, 55, 60, 64, 67), off[4] - on[4] + 3), on[4] - 0.4, 0.028, room=0.8)
     elif name == "prison":
         drops(b, 0.3, on[2] - 2.6, 0.012)
-        # Two men singing low, on the other side of the wall.
+        # A slow hymn on one cello, for the two who sing.
         for k, (note, long) in enumerate(((50, 1.6), (53, 0.8), (55, 0.8), (57, 1.6), (55, 0.8), (53, 0.8), (52, 1.6), (50, 2.4))):
             at = 0.4 + sum((1.6, 0.8, 0.8, 1.6, 0.8, 0.8, 1.6, 2.4)[:k])
-            for d, az in ((0, 60), (-5, 45)):
-                b.put(band(choir((note + d,), long + 0.3), 90, 900), at, 0.022, az=az, room=0.7)
+            b.put(players((note,), long + 0.5, solo=True), at, 0.024, az=50, room=0.3)
         shake = on[2] - 2.2
         quake = [(0, 0), (shake, 0), (shake + 0.5, 1.2), (off[2], 0.9), (off[2] + 2, 0), (end, 0)]
         for az in (0, 120, -120):
@@ -309,7 +300,7 @@ def around(name, b, on, off, end):
             chain(b, off[2] - 0.7 + k * 0.25, 0.014, az + 20)
         feet(b, on[6] + 0.5, on[6] + 3.2, 0.035, 0.24)
         crackle(b, [(0, 0), (on[6], 0), (on[6] + 1, 1), (end, 0.7)], 0.010, az=-50, many=10)
-        b.put(choir((50, 57, 62, 66), end - on[10]), on[10] - 0.3, 0.013, room=0.8)
+        b.put(players((50, 57, 62, 66), end - on[10]), on[10] - 0.3, 0.013, room=0.8)
 
 
 def main():

@@ -14,7 +14,7 @@ import numpy as np
 
 import mix as m
 from lines import groups
-from mix import R, Mix, band, boom, choir, curve, horn, noise, save, strings, sway, unit
+from mix import R, Mix, band, boom, curve, cut, horn, noise, players, save, strings, sway, unit
 from words import times
 
 HERE = Path(__file__).parent
@@ -81,7 +81,7 @@ def swell(bed, at, seconds=1.6, loud=0.11):
 
 
 def ring(bed, at, notes, seconds, loud=0.05):
-    bed.put(choir(notes, seconds), at, loud, room=0.6)
+    bed.put(players(notes, seconds), at, loud, room=0.25)
 
 
 def score(name, bed, n, end, on, c, off):
@@ -125,7 +125,7 @@ def score(name, bed, n, end, on, c, off):
         for k, (p, az) in enumerate(((50, -60), (50, 60), (57, 0))):
             bed.put(horn(p, 3.4), c[0] - 0.1 + k * 0.12, 0.035, az=az, room=0.5)
             bed.put(horn(p, 4.2), c[1] - 0.1 + k * 0.1, 0.045, az=az, room=0.5)
-        crowd = noise(int(5 * R), 250, 2600) * sway(int(5 * R), 0.13, 0.5, 1.4)
+        crowd = cut("many-shout", 0, 5)
         bed.put(crowd * curve(int(5 * R), [(0, 0), (0.8, 1), (3, 0.8), (5, 0)]), c[1] - 0.2, 0.05, room=0.5)
         hit(bed, c[2], 0.4)
         for _ in range(60):  # stones
@@ -223,7 +223,7 @@ def main():
         sound = Mix(end, plain=True)
         for i, line in enumerate(made):
             hush = line["fx"] == "hush"
-            sound.put(line["sound"], line["at"], 0.055 if hush else 0.11, close=True, voice=True, room=0.3 if line["fx"] in ("burn", "hush") else 0.14)
+            sound.put(line["sound"], line["at"], 0.055 if hush else 0.11, close=True, voice=True)
         bed = Mix(end, plain=True)
         score(name, bed, bed.n, end, [x["at"] for x in made], cues, [x["to"] for x in made])
         m.under(sound, bed)

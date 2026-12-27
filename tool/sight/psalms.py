@@ -16,7 +16,7 @@ import numpy as np
 
 import mix as m
 from lines import book_text, groups, kjv
-from mix import R, Mix, boom, choir, curve, noise, pluck, save, strings, sway
+from mix import R, Mix, boom, curve, noise, players, pluck, save, strings, sway
 from words import times
 
 OUT = Path(__file__).parents[2] / "web/src/rooms/content/psalms.json"
@@ -148,13 +148,13 @@ def main():
             quiet.append((before, end - 3))
             voice, bed = Mix(end, plain=True), Mix(end, plain=True)
             for start, sound, _ in made:
-                voice.put(sound, start, 0.11, close=True, voice=True, room=0.1)
+                voice.put(sound, start, 0.11, close=True, voice=True)
             if kind == "hymn":
                 hymn(bed, beat, end - 3)
             else:
                 band(bed, key, kind, beat, end - 1, quiet)
                 if kind == "dance" and number == "150":
-                    bed.put(choir((50, 57, 62, 66, 69, 74), 7), before - 0.6, 0.03, room=0.6)
+                    bed.put(players((50, 57, 62, 66, 69, 74), 7), before - 0.6, 0.03, room=0.25)
             m.under(voice, bed, 0.35)
             save(voice.out(2.2, 5000)[0], out / f"psalm-{number}.mp3", 4, 1.1)
             done[number] = {"id": number, "ref": f"PSA {number}:1", "t": title, "end": round(float(end), 2), "lines": [line for *_, line in made]}

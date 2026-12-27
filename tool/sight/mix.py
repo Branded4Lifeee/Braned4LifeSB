@@ -2,13 +2,16 @@
 place around the listener, and comes out as a plain stereo mix and one for
 headphones.
 
-Nothing here is a recording but the voices: wind, water, thunder, strings and
-choirs are made from noise and waves. The headphone mix is third-order
+Wind, water, thunder and harps are made from noise and waves. Violins, violas,
+cellos and basses, crowds, weeping, sheep and lions are recordings (real/, see
+real/README.md). Nothing here imitates people singing: the owner found the
+made-up choir cheap. The headphone mix is third-order
 ambisonics through measured ears (hrir.npz, from the omnitone package,
 Apache License 2.0, and the SADIE measurements of the University of York).
 """
 
 import fcntl
+import functools
 import json
 import subprocess
 import tempfile
@@ -89,19 +92,64 @@ def pluck(m, seconds=2.6, bright=0.5):
 
 
 def strings(notes, seconds, soft=1.8, edge=0.7):
-    n = int(seconds * R)
-    t = np.arange(n) / R
-    y = sum(np.sin(2 * np.pi * note(m + d) * h * t + h * d * 9) / h ** soft
-            for m in notes for d in (-0.06, 0.05) for h in range(1, 7))
+    """A chord of string players that comes and goes softly; [edge] seconds each way."""
+    t = np.arange(int(seconds * R)) / R
+    # As loud as the made-up strings that the pages were first balanced with.
+    y = _chord(tuple(notes), len(t)) * np.sqrt(1.2 * len(notes)) * (1.8 / soft)
     return y * np.minimum(1, t / edge) * np.minimum(1, (seconds - t) / edge)
 
 
-def choir(notes, seconds):
+@functools.cache
+def real(name):
+    return soundfile.read(HERE / "real" / f"{name}.ogg")[0]
+
+
+def cut(name, start, seconds, edge=0.15):
+    """A piece of a recording, brought to one loudness, with soft edges; it goes round if it is too short."""
+    whole, n = real(name), int(seconds * R)
+    i = int(start * R) % len(whole)
+    x = _held(whole[i:] if len(whole) - i > R else whole, n, 0.0)
+    ramp = np.minimum(1, np.arange(n) / R / edge)
+    return unit(x) * ramp * ramp[::-1]
+
+
+def _held(x, n, bow=1.0):
+    """A sound held for [n] samples: past its end it goes back to [bow] seconds in, one laid over the other."""
+    over = min(int(0.7 * R), len(x) // 3)
+    fade = np.sqrt(np.linspace(0, 1, over))
+    out = x
+    while len(out) < n:
+        again = x[int(bow * R):]
+        out = np.concatenate([out[:-over], out[-over:] * fade[::-1] + again[:over] * fade, again[over:]])
+    return out[:n]
+
+
+@functools.cache
+def _bowed():
+    return {(p.stem.split("-")[0], int(p.stem.split("-")[1])) for p in (HERE / "real").glob("*-[0-9]*.ogg")}
+
+
+def players(notes, seconds, solo=False):
+    """String players who strike a chord and let it die away."""
     n = int(seconds * R)
+    y = _chord(tuple(notes), n, solo)
     t = np.arange(n) / R
-    y = sum(np.sin(2 * np.pi * note(m + d) * h * t + h * m + d * 40) / h ** 1.35 * (1.6 if 500 < note(m) * h < 1100 else 1)
-            for m in notes for d in (-0.08, -0.02, 0.06) for h in range(1, 12))
-    return unit(y) * np.minimum(1, t / 0.25) * np.minimum(1, (seconds - t) / min(2.5, seconds / 2)) * np.interp(t, [0, 1, seconds], [1, 0.75, 0.45])
+    return y * np.minimum(1, t / 0.12) * np.minimum(1, (seconds - t) / min(2.5, seconds / 2)) * np.interp(t, [0, 1, seconds], [1, 0.85, 0.55])
+
+
+def _chord(notes, n, solo=False):
+    """Very high notes are played an octave lower, where strings are warm."""
+    y = np.zeros(n)
+    for m in notes:
+        while m > 74:
+            m -= 12
+        for k, group in enumerate(("cello",) if solo else ("bass", "cello") if m < 46 else ("cello", "viola") if m < 60 else ("viola", "violin")):
+            at = min((p for g, p in _bowed() if g == group), key=lambda p: abs(p - m))
+            x = real(f"{group}-{at}")
+            step = 2 ** ((m - at) / 12)
+            x = np.interp(np.arange(0, len(x) - 1, step), np.arange(len(x)), x)
+            y += unit(_held(x, n)) * (0.7 if k else 1) * (1 if m < 60 else 0.75)
+    return unit(y)
 
 
 def boom(seconds=6, low=25, high=160, fall=1.3):

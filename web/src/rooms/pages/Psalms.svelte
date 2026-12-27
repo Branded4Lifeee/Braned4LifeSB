@@ -19,7 +19,7 @@
     </button>
   {/each}
 </div>
-<p class="note">{t('King James Version. A computer voice, over music made by the app.')}</p>
+<p class="note">{t('King James Version. A computer voice, over music.')}</p>
 
 {#if open}
   {@const it = open}

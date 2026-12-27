@@ -18,6 +18,7 @@
 
 
 ## Working log (keep this current)
+- 2026-12-27: owner: the ethereal, echoing voices sound cheap, everywhere. The made-up choir is gone from the scenes, word films and Psalm 150; strings, crowds, weeping, sheep and the lion are now recordings (tool/sight/real, CC0); heaven, drone, murmur and shout in assets/sounds too; no voice has an echo and nobody reads in chorus. All scenes, films, psalms and paintings mixed again. Next: record Mark 1, 5, 9, 15 and 16 and the other chapters with changed voices in tool/voices/cast/MRK.json (workflow Cast, book MRK), and put the app part in the next version.
 - 2026-12-27: 2.22.1 (build 94), fixes only: the pictures on posters, shirts and stickers, Bedtime theater, "Too loud", and the echo in Stand inside it. Owner said to publish. Not tried on a real phone.
 - 2026-12-27: Bedtime theater, Echo reading, The original first, Pray it with me, the daily drop and one-minute answers opened to "Part of this page did not load" in the app: before Begin is tapped the place is line -1, and the page looked that line up. Fixed in lib/sound/told_pages.dart, with a test. On main, not released yet; goes out with 2.22.1. The website was not affected.
 - 2026-12-27: the echo in Stand inside it is fixed, website and app: a second tap while a scene loaded played it twice at once (same in psalms, films, paintings, verse tracks), and the ten scenes are mixed again with dry voices. The app part goes out with the next version. Not heard on a real phone yet.

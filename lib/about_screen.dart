@@ -108,7 +108,11 @@ class AboutScreen extends StatelessWidget {
     ),
     (
       '3D sound',
-      'Placed around the listener with the head measurements of the SADIE project, University of York, as packaged in Omnitone by Google, Apache License 2.0. The music, wind, water and crowds are made by the app.',
+      'Placed around the listener with the head measurements of the SADIE project, University of York, as packaged in Omnitone by Google, Apache License 2.0. The wind, water and thunder are made by the app.',
+    ),
+    (
+      'String players, crowds and animals',
+      'Recordings given to the public (CC0). Strings: VS Chamber Orchestra, Community Edition, by Sam Gossner and Simon Dalzell, Versilian Studios. From freesound.org: benjaminharveydesign, Adam_N, eguobyte, SpliceSound, AlucardsBride, roman_cgr and Garuda1982.',
     ),
     (
       'Christian radio',
