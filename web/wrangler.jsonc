@@ -108,7 +108,10 @@
       "/robots.txt",
       "/embed/verse",
       "/download/*",
-      "/StudyBible/packs*"
+      "/StudyBible/packs*",
+      "/StudyBible/church*",
+      "/StudyBible/gallery",
+      "/StudyBible/devotional"
     ]
   },
   // Large files kept out of the static assets: the Android app, copied from

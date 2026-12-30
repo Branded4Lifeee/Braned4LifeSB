@@ -8,7 +8,7 @@ import { stationApi } from './station';
 import { heardApi, tallyIn } from './station/heard';
 import { goLiveApi, theHost } from './golive';
 import type { OnAir } from './onair';
-import { chapterPage, sitemap, robots } from './seo';
+import { appPage, chapterPage, sitemap, robots } from './seo';
 import { embed, passage, today } from './verses';
 import { account, assetLinks, overLimit, type D1Database as AccountDb } from './account';
 import { ROOM_ID } from './together';
@@ -222,7 +222,7 @@ export default {
     if (path.startsWith(`${APP}api/`)) return new Response('Not found', { status: 404 });
 
     if (path === `${APP}sitemap.xml`) return sitemap(request, env);
-    if (path === '/robots.txt') return robots(request);
+    if (path === '/robots.txt') return robots();
     if (path.startsWith(`${APP}read/`)) {
       const page = await chapterPage(request, env);
       if (page) return page;
@@ -230,7 +230,7 @@ export default {
 
     // The app's own addresses (a chapter, Yours) all open the app's page.
     if (isAppPage(path)) {
-      return env.ASSETS.fetch(new Request(new URL(APP, url), request));
+      return appPage(request, env);
     }
 
     const response = await env.ASSETS.fetch(request);

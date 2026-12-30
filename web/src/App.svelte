@@ -15,7 +15,7 @@
   import Doors from './lib/Doors.svelte';
   import Help from './lib/guide/Help.svelte';
   import Tour from './lib/guide/Tour.svelte';
-  import { whereIs } from './lib/doors';
+  import { leaf, openDoor, whereIs } from './lib/doors';
   import { opened as noteOpened } from './lib/shelf.svelte';
   import Search from './lib/Search.svelte';
   import Command from './lib/Command.svelte';
@@ -275,7 +275,8 @@
   $effect(() => {
     if (!books.length || !book) return;
     if (view !== 'read') {
-      document.title = `${tr(TITLES[view])} · Branded 4 Life`;
+      const own = view === 'explore' ? openDoor(subKey)?.door : subKey ? leaf(`${view}/${subKey}`) : null;
+      document.title = `${tr(own?.title ?? TITLES[view])} · Branded 4 Life`;
       heard = tr(TITLES[view]);
       return;
     }
