@@ -131,7 +131,7 @@ export const SHEETS: Record<string, Kind> = {
   // Riders who go to a crash, a hospital or a jail. Found only once looked at; who can vouch for them is never shown.
   chap: { about: ['area', 'spot', 'goes', 'words', 'tel', 'vouch'], line: ['name'], must: ['name'], hidden: ['*'], secret: 'vouch', listed: true, lasts: true, page: 'parish/chaplains' },
   // A group (18.2) or a church (18.9) anyone can find, once looked at.
-  near: { about: ['what', 'area', 'spot', 'when', 'words', 'place', 'meet'], line: ['name', 'reach', 'note'], must: ['name', 'reach'], hidden: ['*'], desk: ['yes'], secret: 'meet', listed: true, lasts: true, page: 'riders/near' },
+  near: { about: ['what', 'area', 'spot', 'when', 'words', 'place', 'meet', 'osm', 'proof', 'site', 'denom'], line: ['name', 'reach', 'note'], must: ['name', 'reach'], hidden: ['*'], desk: ['yes'], secret: 'meet', listed: true, lasts: true, page: 'riders/near' },
 };
 const ID = /^[A-Za-z0-9_-]{12}$/;
 const DAY = 86_400_000;
@@ -168,7 +168,9 @@ function told(raw: unknown, kind: Kind): Data {
     else delete out.spot;
   }
   // A group meets where its leader says, and only to those the leader says it to.
-  if (kind.secret && out.what !== 'church') delete out.place;
+  if (kind.secret && out.what !== 'church') for (const f of ['place', 'osm', 'proof', 'site', 'denom']) delete out[f];
+  if (out.osm && !/^[nwr]\d{1,15}$/.test(String(out.osm))) delete out.osm;
+  if (out.site && !/^https?:\/\/[^\s"'<>]+$/.test(String(out.site))) delete out.site;
   return out;
 }
 const dueOf = (about: Data, now: number) => { const at = Number(about.due); return at > now - DAY && at < now + 30 * DAY ? at : null; };
@@ -205,7 +207,7 @@ export async function sheetsApi(request: Request, rest: string, env: SheetsEnv, 
   if (id === 'near') {
     const which = Object.hasOwn(SHEETS, String(body.kind)) && SHEETS[String(body.kind)].listed ? String(body.kind) : 'near';
     const all = (await db.prepare('SELECT id, title, about FROM sheets WHERE kind = ? AND listed = 2 AND ends > ? ORDER BY title LIMIT 2000').bind(which, now).all<Row>()).results;
-    return json({ all: all.map((r) => { const about = JSON.parse(r.about) as Data; delete about[SHEETS[which].secret!]; return { id: r.id, title: r.title, ...about }; }) });
+    return json({ all: all.map((r) => { const about = JSON.parse(r.about) as Data; delete about[SHEETS[which].secret!]; delete about.proof; return { id: r.id, title: r.title, ...about }; }) });
   }
 
   if (id === 'fire') return fire(db, request, body, now);
@@ -226,6 +228,9 @@ export async function sheetsApi(request: Request, rest: string, env: SheetsEnv, 
   if (act === 'show' && kind.listed) {
     if (!(await admin(db, env, request, now))) return fail('Not allowed.', 403);
     await db.prepare('UPDATE sheets SET listed = ? WHERE id = ?').bind(body.yes === true ? 2 : 0, id).run();
+    const osm = (JSON.parse(row.about) as Data).osm;
+    if (body.yes === true && osm) await db.prepare('INSERT OR REPLACE INTO church_heads (sheet, osm) VALUES (?, ?)').bind(id, String(osm)).run();
+    else await db.prepare('DELETE FROM church_heads WHERE sheet = ?').bind(id).run();
     if (body.yes === true) tell(kind, [row.user], row.title, row.kind === 'near' ? 'You are on the map now. People nearby can find you.' : 'It is on the list now. People can find it.');
     return json({ ok: true });
   }
@@ -240,6 +245,8 @@ export async function sheetsApi(request: Request, rest: string, env: SheetsEnv, 
     const all = await lines();
     if (mine && kind.lasts && row.ends < now + 300 * DAY) await db.prepare('UPDATE sheets SET ends = ?, gone = ? WHERE id = ?').bind(now + 366 * DAY, now + 396 * DAY, id).run();
     if (kind.secret && !mine && !all.some((l) => mes.includes(l.key) && JSON.parse(l.data).yes)) delete about[kind.secret];
+    // How a church can be asked whether it was its own people who wrote is for the admin.
+    if (!mine) delete about.proof;
     return json({
       now, kind: row.kind, title: row.title, about, ends: row.ends, listed: row.listed, stays: !!kind.lasts, gone: kind.gone ?? 30, mine, many: !!kind.many, count: all.length,
       lines: all.filter((l) => mine || mes.includes(l.key) || !kind.hidden.includes('*')).flatMap((l) => {
@@ -333,6 +340,11 @@ export async function sheetsApi(request: Request, rest: string, env: SheetsEnv, 
     return json({ ok: true });
   }
   if (act === 'end') {
+    // A church whose own people were verified comes off the public list with its page (churches.ts).
+    await db.batch([
+      db.prepare("INSERT OR IGNORE INTO churches_off (id, tile, name, lat, lon, at) SELECT osm, '', ?, 0, 0, ? FROM church_heads WHERE sheet = ?").bind(row.title, now, id),
+      db.prepare('DELETE FROM church_heads WHERE sheet = ?').bind(id),
+    ]);
     await db.batch([db.prepare('DELETE FROM sheet_lines WHERE sheet = ?').bind(id), db.prepare('DELETE FROM sheets WHERE id = ?').bind(id)]);
     return json({ ok: true });
   }

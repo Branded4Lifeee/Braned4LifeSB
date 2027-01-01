@@ -240,12 +240,35 @@
           <div class="top"><span class="name">${esc(w.title)}</span><span class="badge">${a.what === 'church' ? 'church' : 'group'}</span></div>
           <p class="words">${esc(a.words || '')}</p>
           <div class="quiet">${esc([a.area, a.when, a.place].filter(Boolean).join(' · '))}</div>
-          <div class="quiet">Where they meet (only for people they say yes to): ${esc(a.meet || 'not said')}</div>
+          ${a.what === 'church' ? `<div class="quiet">${a.osm ? 'Says “this is my church” about one from the public map. ' : ''}How to check it: ${esc(a.proof || 'not said')}</div>${a.site ? `<div class="quiet">Website: ${esc(a.site)}</div>` : ''}${a.osm ? `<a href="https://www.openstreetmap.org/${{ n: 'node', w: 'way', r: 'relation' }[a.osm[0]]}/${esc(a.osm.slice(1))}" target="_blank" rel="noopener">See it on the public map</a>` : ''}` : `<div class="quiet">Where they meet (only for people they say yes to): ${esc(a.meet || 'not said')}</div>`}
           <div class="row"><button>Put it on the map</button><button>No</button></div>
           <p class="error" hidden></p>`;
         const [yes, no] = li.querySelectorAll('.row button');
         act(li, yes, () => send(w.id, true));
         act(li, no, () => send(w.id, false));
+        listEl.append(li);
+      }
+    } catch (e) {
+      listEl.innerHTML = `<p class="error">${esc(e.message)}</p>`;
+    }
+  }
+
+  async function showRemoved(listEl) {
+    listEl.innerHTML = '<p class="quiet">Loading…</p>';
+    try {
+      const r = await fetch('/StudyBible/api/way/churches/off', { credentials: 'same-origin' });
+      const { off } = await r.json();
+      if (!r.ok) throw new Error('Something went wrong.');
+      listEl.innerHTML = off.length ? '' : '<p class="quiet">Nothing was removed.</p>';
+      const send = (id) => fetch('/StudyBible/api/way/churches/back', { method: 'POST', credentials: 'same-origin', headers: { 'content-type': 'application/json', 'x-b4l': '1' }, body: JSON.stringify({ id }) }).then((x) => { if (!x.ok) throw new Error('Something went wrong.'); });
+      for (const o of off) {
+        const li = document.createElement('li');
+        li.innerHTML = `
+          <div class="top"><span class="name">${esc(o.name)}</span><span class="badge">${o.tile ? 'by an admin' : 'by the church'}</span></div>
+          <a href="https://www.openstreetmap.org/${{ n: 'node', w: 'way', r: 'relation' }[o.id[0]]}/${esc(o.id.slice(1))}" target="_blank" rel="noopener">See it on the public map</a>
+          <div class="row"><button>Put it back</button></div>
+          <p class="error" hidden></p>`;
+        act(li, li.querySelector('.row button'), () => send(o.id));
         listEl.append(li);
       }
     } catch (e) {
@@ -396,6 +419,9 @@
       <h2>Groups and churches for the map</h2>
       <p class="quiet">People find these on the map only after you say yes.</p>
       <ul id="waiting"></ul>
+      <h2>Churches taken off</h2>
+      <p class="quiet">Churches from the public map that are off the list. To take one off, open it in Groups and churches near you while you are signed in, and tap Remove it. A church you said yes to can also take itself off.</p>
+      <ul id="removed"></ul>
       <h2>Reported messages</h2>
       <ul id="reported"></ul>
       </section>
@@ -442,6 +468,7 @@
       if (tab === 'reports') {
         showProblems(document.getElementById('problems'));
         showWaiting(document.getElementById('waiting'));
+        showRemoved(document.getElementById('removed'));
         showReported(document.getElementById('reported'));
       } else if (tab === 'radio') { showRadio(document.getElementById('radio')); showHost(); }
       else if (tab === 'studies') showStudies(document.getElementById('studies'));

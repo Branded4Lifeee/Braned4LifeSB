@@ -102,7 +102,7 @@ class RoomsStore {
   static bool mayAsk(String path) => _path.hasMatch(path);
 
   /// Where it matters who is asking. The rest is asked without a name.
-  static final _mine = RegExp(r'^/(siege|messages|sheets|give|vault|station)/?');
+  static final _mine = RegExp(r'^/((siege|messages|sheets|give|vault|station)/?|way/churches/(may|off)$)');
 
   Future<(int, RoomFile?)> _ask(
     String method,

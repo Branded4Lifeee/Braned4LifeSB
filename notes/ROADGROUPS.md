@@ -20,5 +20,5 @@ Stage 9 of the 100 ideas: the wing `riders`, nine pages. All but one are sign-up
 
 ## Open
 - Nobody has ridden with it. One real group should plan a ride, go, and tap home.
-- The map is empty until people send in groups and the owner says yes.
+- The map of groups is empty until people send them in and the owner says yes. Churches from the public map: notes/CHURCHES.md.
 - Notes to phones were tested in code only.
