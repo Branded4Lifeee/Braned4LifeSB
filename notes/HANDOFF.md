@@ -18,6 +18,7 @@
 
 
 ## Working log (keep this current)
+- 2027-01-01: the map became a full one (owner: "The maps should be full like google maps not simple"): day, night, satellite and 3D, shops, buildings, road numbers, a search for places and addresses, pins. Read "The full map" in notes/CHURCHES.md. Goes live and out as 2.26.0 (build 99), owner: "Publish and release app update when ready". Not tried: the place search against the real service (it cannot be reached from the build container), a real phone.
 - 2027-01-01: 2.25.0 (build 98) goes out, owner asked ("Build the app 2"): the church directory, map and spoken directions. Not tried on a real phone or a real road.
 - 2027-01-01: the church directory and map (`riders/findchurch`) is built: about 445,000 churches from two public lists, search by name anywhere, A to Z and by denomination, a real map, spoken directions inside the app, tied to Ride days, Weather on your way, Made it home and the Ride log, and "Add a missing church" for the owner's yes. Read notes/CHURCHES.md. The website's publish adds a table (0027). Owner said "Website only" first: the app release waits for a real ride.
 - 2027-01-01: 2.24.0 (build 97) goes out, owner asked: Churches nearby, the address on verse pictures, and the theme button in the screening room. Not tried on a real phone.

@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.26.0 (2027-01-01)
+- The map in the church directory is a full map: streets, road numbers, buildings, shops, parks, hills and house numbers. Switch between day, night and satellite, and turn on 3D for hills and buildings. It fills the screen at a tap.
+- Search on the map for a place, an address, a town or a church, and go there.
+- Show all gas, food, coffee, shops, places to sleep, repair, hospitals, parking or toilets around you.
+- Tap a shop or a park, or hold your finger down anywhere, for the way there, or put it on your road with your churches.
+- While you drive, the map shows more of what is around you, and your own place stands out better.
+
 ## 2.25.0 (2027-01-01)
 - Church directory and map, under Church and road and under Together: about 445,000 churches of the United States on a real map. It needs a connection.
 - Search for a church by its name anywhere in the country, or go through the list nearest first, from A to Z, or by denomination, around a place or for a whole state.

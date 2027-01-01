@@ -1,5 +1,8 @@
 import { expect, it, vi } from 'vitest';
+import { placesApi, placesIn } from '../worker/places';
 import { partsIn, routeApi } from '../worker/route';
+import { mapStyle, WANTS } from '../src/rooms/mapstyle';
+import { SIGNS } from '../src/rooms/mapicons';
 import { setHost } from '../src/rooms/host';
 import { aloud, beside, boxed, Guide, measured, nearest, sampled, tilesOn, unpack, type Part } from '../src/rooms/nav';
 
@@ -68,5 +71,30 @@ it('asks for the road without saying who asks', async () => {
   expect((await ask('p=40.1,-105.2')).status).toBe(404);
   expect((await ask('p=40.1,-105.2;99,1')).status).toBe(404);
   expect((await ask('p=40.1,-105.2;89,1')).status).toBe(422);
+  vi.unstubAllGlobals();
+});
+
+it('draws each look of the map with layers of their own names, and a sign for all one can look for', () => {
+  for (const look of ['day', 'night', 'above'] as const) for (const deep of [false, true]) {
+    const s = mapStyle(look, deep), ids = s.layers.map((l) => l.id);
+    expect(new Set(ids).size).toBe(ids.length);
+    for (const l of s.layers) if ('source' in l) expect(Object.keys(s.sources)).toContain(l.source);
+  }
+  for (const k of Object.values(WANTS).flat()) expect(SIGNS).toHaveProperty(k);
+});
+
+it('finds places and addresses without saying who asks, and leaves houses of worship to our own list', async () => {
+  const f = (p: object) => ({ geometry: { coordinates: [-105.27, 40.01] }, properties: p });
+  const answer = { features: [f({ name: 'Joe’s', street: 'Pearl Street', housenumber: '10', city: 'Boulder', state: 'Colorado', postcode: '80302', countrycode: 'US', country: 'United States', osm_value: 'cafe' }), f({ name: 'A hall', osm_value: 'place_of_worship' }), f({ street: 'Hauptstraße', housenumber: '5', city: 'Ulm', countrycode: 'DE', country: 'Deutschland', osm_value: 'house' }), f({}), {}] };
+  expect(placesIn(answer)).toEqual([{ name: 'Joe’s', area: '10 Pearl Street, Boulder, Colorado 80302', what: 'cafe', lat: 40.01, lon: -105.27 }, { name: 'Hauptstraße 5', area: 'Ulm, Deutschland', what: 'house', lat: 40.01, lon: -105.27 }]);
+  const asked: { url: string; headers: Record<string, string> }[] = [];
+  vi.stubGlobal('fetch', async (url: string, o: { headers: Record<string, string> }) => { asked.push({ url, headers: o.headers }); return Response.json(answer); });
+  const ask = (q: string) => placesApi(new Request(`https://x/places?${q}`, { headers: { 'cf-connecting-ip': '9.9.9.9', cookie: 's=1' } }));
+  expect((await ask('q=joe&n=40.01234,-105.27654&l=de')).status).toBe(200);
+  expect(asked[0].url).toMatch(/q=joe&lat=40\.01&lon=-105\.28$/);
+  expect(Object.keys(asked[0].headers)).toEqual(['user-agent']);
+  expect((await ask('at=40.01234,-105.27654')).status).toBe(200);
+  expect(asked[1].url).toContain('/reverse?');
+  expect((await ask('q=j')).status).toBe(404);
   vi.unstubAllGlobals();
 });

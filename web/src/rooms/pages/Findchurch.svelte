@@ -4,9 +4,9 @@
   // planned here goes on to Ride days, Weather on your way, Made it home and
   // the Ride log.
   import { onDestroy, onMount, tick, untrack } from 'svelte';
-  import { host, isoDay, put, recall, t, tongue } from '../host';
+  import { host, isoDay, msg, put, recall, t, tongue } from '../host';
   import { keep } from '../keep.svelte';
-  import { ANY, KINDS, square, townOf, type Church, type Wish } from '../churches';
+  import { ANY, KINDS, named, square, townOf, type Church, type Wish } from '../churches';
   import { far, follow, inMiles, long, longer, mapAt, type Ridden, type Spot, type Stop } from '../road';
   import { arrow, beside, boxed, findRoad, Guide, lasting, MOST, NO_PLAN, sampled, tilesOn, type Now, type Part, type Plan } from '../nav';
   import Atlas from '../parts/Atlas.svelte';
@@ -40,12 +40,57 @@
     if (p) me = { spot: p, to: null };
     return p;
   }
-  async function toMe() { const p = await here(); if (p) atlas?.go(p, 12); }
+  async function toMe() { const p = await here(); if (p) atlas?.go(p, 15); }
+  // The map as a whole map: a search for anything, all of one thing, and a card for what was tapped.
+  interface Thing extends Stop { what: string }
+  let thing = $state.raw<Thing | null>(null), tall = $state(false), want = $state('');
+  let words = $state(''), got = $state.raw<{ church?: Church; stop: Thing }[]>([]), none = $state(false), seeking = $state(false), wait: ReturnType<typeof setTimeout> | undefined, turn = 0;
+  const WANTED: [string, string][] = [['gas', msg('Gas')], ['food', msg('Food')], ['coffee', msg('Coffee')], ['groceries', msg('Shops')], ['bed', msg('Places to sleep')], ['repair', msg('Repair')], ['care', msg('Hospitals')], ['parking', msg('Parking')], ['toilets', msg('Toilets')]];
+  const WHAT: Record<string, string> = { fuel: msg('Gas station'), charging_station: msg('Charging station'), restaurant: msg('Restaurant'), fast_food: msg('Fast food'), cafe: msg('Coffee'), bar: msg('Bar'), bakery: msg('Bakery'), grocery: msg('Groceries'), supermarket: msg('Groceries'), shop: msg('Shop'), lodging: msg('Hotel'), hotel: msg('Hotel'), motel: msg('Motel'), campsite: msg('Campground'), camp_site: msg('Campground'), car: msg('Repair'), car_repair: msg('Repair'), hospital: msg('Hospital'), pharmacy: msg('Pharmacy'), doctors: msg('Doctor'), park: msg('Park'), school: msg('School'), college: msg('College'), library: msg('Library'), museum: msg('Museum'), police: msg('Police'), fire_station: msg('Fire station'), post: msg('Post office'), bank: msg('Bank'), parking: msg('Parking'), toilets: msg('Toilets'), airport: msg('Airport'), cemetery: msg('Cemetery'), city: msg('Town'), town: msg('Town'), village: msg('Town') };
+  const whatOf = (k: string) => (WHAT[k] ? t(WHAT[k]) : '');
+  const two = () => document.documentElement.lang.slice(0, 2);
+  function seek() {
+    clearTimeout(wait); none = false;
+    const q = words.trim();
+    if (q.length < 2) { got = []; seeking = false; return; }
+    seeking = true;
+    wait = setTimeout(async () => {
+      const mine = ++turn, mid = atlas?.middle() ?? null, close = (atlas?.zoom() ?? 0) >= 6;
+      const [churches, towns, places] = await Promise.all([
+        q.length < 3 ? [] : named(q, '', close ? mid : null).then((x) => x.list, () => [] as Church[]),
+        host.api('GET', `/way/towns?q=${encodeURIComponent(q)}&c=${host.country ?? 'US'}`).then((r) => (r?.data?.towns ?? []) as Stop[], () => []),
+        host.api('GET', `/way/places?q=${encodeURIComponent(q)}&l=${two()}${close && mid ? `&n=${mid.lat.toFixed(2)},${mid.lon.toFixed(2)}` : ''}`).then((r) => (r?.data?.places ?? []) as Thing[], () => []),
+      ]);
+      if (mine !== turn || q !== words.trim()) return;
+      const cities = towns.slice(0, 2).map((x) => ({ stop: { ...x, what: 'city' } }));
+      const rest = places.filter((p) => !cities.some((c) => c.stop.name === p.name && far(c.stop, p) < 15)).map((p) => ({ stop: p }));
+      got = [...cities, ...churches.slice(0, rest.length ? 3 : 6).map((c) => ({ church: c, stop: { ...stopOf(c), what: '' } })), ...rest].slice(0, 9);
+      none = !got.length; seeking = false;
+    }, 350);
+  }
+  function choose(x: { church?: Church; stop: Thing }) {
+    words = x.stop.name; got = []; want = '';
+    (document.activeElement as HTMLElement | null)?.blur();
+    if (x.church) { picked = x.church; thing = null; } else { thing = x.stop; picked = null; }
+    atlas?.go(x.stop, x.stop.what === 'city' ? 12 : 16);
+  }
+  function clear() { words = ''; got = []; none = false; seeking = false; turn++; }
+  /** Tapped on the map, or a pin set down: what stands there. */
+  async function seen(p: Spot & { name: string; what: string }) {
+    picked = null;
+    const it: Thing = { lat: p.lat, lon: p.lon, name: p.name || t('This place'), area: '', what: p.what };
+    thing = it;
+    const r = await host.api('GET', `/way/places?at=${p.lat.toFixed(5)},${p.lon.toFixed(5)}&l=${two()}`).catch(() => null);
+    const a = r?.data?.places?.[0] as Thing | undefined;
+    if (thing !== it || !a || far(a, p) > 1) return;
+    const line = a.area && a.name !== p.name && /\d/.test(a.name) ? `${a.name}, ${a.area}` : a.area;
+    thing = { ...it, name: p.name || a.name, area: p.name ? line : a.area };
+  }
   const stopOf = (c: Church | Stop): Stop => ({ name: c.name, area: 'town' in c ? [c.street, townOf(c)].filter(Boolean).join(', ') : c.area, lat: c.lat, lon: c.lon });
-  function add(c: Church) { if (plan.stops.length < MOST && !plan.stops.some((s) => s.lat === c.lat && s.lon === c.lon)) plan.stops = [...plan.stops, stopOf(c)]; parts = null; }
-  async function show(c: Church) { tab = 'map'; picked = c; await tick(); atlas?.go(c, 15); scrollTo({ top: 0 }); }
+  function add(c: Church | Stop) { if (plan.stops.length < MOST && !plan.stops.some((s) => s.lat === c.lat && s.lon === c.lon)) plan.stops = [...plan.stops, stopOf(c)]; parts = null; }
+  async function show(c: Church) { tab = 'map'; picked = c; thing = null; await tick(); atlas?.go(c, 15); scrollTo({ top: 0 }); }
   /** One church, from where I am. */
-  function takeMe(c: Church | Stop) { plan.from = null; plan.stops = [stopOf(c)]; tab = 'road'; scrollTo({ top: 0 }); void showRoad(); }
+  function takeMe(c: Church | Stop) { plan.from = null; plan.stops = [stopOf(c)]; tab = 'road'; tall = false; scrollTo({ top: 0 }); void showRoad(); }
 
   let asked = 0;
   async function showRoad() {
@@ -109,7 +154,7 @@
       busy = false;
     }
     parts = way; guide = new Guide(way); left = [...plan.stops]; arrived = ''; kept = false; quiet = false; road = []; ridden = 0; dark = 0;
-    began = last = Date.now(); driving = true; picked = null; near = null;
+    began = last = Date.now(); driving = true; tall = false; picked = null; thing = null; near = null;
     host.awake(true);
     stopIt = follow(1, moved);
   }
@@ -156,8 +201,23 @@
 {:else}
   {#if !driving}<div class="seg" role="group" aria-label={t('What do you want to see?')}><button aria-pressed={tab === 'map'} onclick={() => (tab = 'map')}>{t('Map')}</button><button aria-pressed={tab === 'list'} onclick={() => (tab = 'list')}>{t('Search and lists')}</button><button aria-pressed={tab === 'road'} onclick={() => (tab = 'road')}>{t('My road')}{plan.stops.length ? ` (${plan.stops.length})` : ''}</button></div>{/if}
 
-  <div class="chart" class:full={driving} class:away={tab === 'list' && !driving}>
-    <Atlas bind:this={atlas} at={open} kind={wish.kind} {picked} {parts} stops={tab === 'road' || driving ? plan.stops : []} {me} {driving} pick={(c) => (picked = c)} />
+  <div class="chart" class:full={driving || tall} class:away={tab === 'list' && !driving}>
+    <Atlas bind:this={atlas} at={open} kind={wish.kind} picked={picked ?? thing} {want} {tall} {seen} whereAmI={toMe} grow={() => (tall = !tall)} {parts} stops={tab === 'road' || driving ? plan.stops : []} {me} {driving} pick={(c) => { picked = c; thing = null; got = []; }} />
+    {#if !driving && tab === 'map'}
+      <div class="find">
+        <div class="box"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10.5 4a6.5 6.5 0 1 0 0 13 6.5 6.5 0 0 0 0-13z M15.5 15.5 21 21" /></svg><input type="search" bind:value={words} oninput={seek} onkeydown={(e) => { if (e.key === 'Enter' && got[0]) choose(got[0]); }} aria-label={t('Search the map')} placeholder={t('A place, an address or a church')} autocomplete="off" enterkeyhint="search" />{#if words}<button aria-label={t('Clear')} onclick={clear}>×</button>{/if}</div>
+        {#if got.length || none || seeking}<ul class="hits">{#each got as x, i (i)}<li><button onclick={() => choose(x)}><strong>{x.stop.name}</strong><span>{[x.church ? t('Church') : whatOf(x.stop.what), x.stop.area].filter(Boolean).join(' · ')}</span></button></li>{/each}{#if none}<li class="no" role="status">{t('Nothing found.')}</li>{:else if seeking && !got.length}<li class="no" role="status">{t('One moment…')}</li>{/if}</ul>
+        {:else}<div class="quick" role="group" aria-label={t('Show all of')}>{#each WANTED as [k, n] (k)}<button aria-pressed={want === k} onclick={() => (want = want === k ? '' : k)}>{t(n)}</button>{/each}</div>{/if}
+      </div>
+      {#if picked || thing}
+        <article class="sheet" aria-live="polite">
+          <button class="shut2" aria-label={t('Close')} onclick={() => { picked = null; thing = null; }}>×</button>
+          {#if picked}<strong class="big">{picked.name}</strong><p>{[picked.kind ? t(KINDS[picked.kind]) : t('Church'), picked.street, townOf(picked)].filter(Boolean).join(' · ')}</p>{#if picked.times}<p>{t('Times, as the map has them: {times}', { times: picked.times })}</p>{/if}
+          {:else if thing}<strong class="big">{thing.name}</strong><p>{[whatOf(thing.what), thing.area].filter(Boolean).join(' · ')}</p>{/if}
+          <div class="acts"><button class="go" onclick={() => takeMe((picked ?? thing)!)}>{t('Take me there')}</button><button onclick={() => { add((picked ?? thing)!); tab = 'road'; tall = false; }}>{t('Put it on my road')}</button>{#if picked?.phone}<a href="tel:{picked.phone.replace(/[^+\d]/g, '')}">{t('Call')}</a>{/if}{#if picked?.site}<a href={picked.site} target="_blank" rel="noopener nofollow">{t('Website')}</a>{/if}</div>
+        </article>
+      {/if}
+    {/if}
     {#if driving}
       <div class="turn" role="status">
         {#if now?.step}<svg viewBox="0 0 24 24" aria-hidden="true"><path d={arrow(now.step.k)} /></svg><div><strong>{long(now.left)}</strong><p>{again ? t('Finding a new road…') : now.step.say}</p>{#if now.after && now.step.km < 0.5}<span>{t('Then: {what}', { what: now.after.say })}</span>{/if}</div>
@@ -173,12 +233,7 @@
 
   {#if !driving}
     {#if tab === 'map'}
-      {#if picked}
-        <article class="card" aria-live="polite"><strong class="big">{picked.name}</strong><p>{[picked.kind ? t(KINDS[picked.kind]) : '', picked.street, townOf(picked)].filter(Boolean).join(' · ')}</p>{#if picked.times}<p>{t('Times, as the map has them: {times}', { times: picked.times })}</p>{/if}
-          <div class="line even"><button class="btn" onclick={() => takeMe(picked!)}>{t('Take me there')}</button><button class="btn soft" onclick={() => { add(picked!); tab = 'road'; }}>{t('Put it on my road')}</button></div>
-          {#if picked.phone || picked.site}<div class="line even">{#if picked.phone}<a class="btn soft" href="tel:{picked.phone.replace(/[^+\d]/g, '')}">{t('Call')}</a>{/if}{#if picked.site}<a class="btn soft" href={picked.site} target="_blank" rel="noopener nofollow">{t('Website')}</a>{/if}</div>{/if}</article>
-      {:else}<p class="lead tip">{t('Every ring is a church, or a town full of them. Tap one to come closer.')}</p>{/if}
-      <div class="line even"><button class="btn soft" disabled={finding} onclick={toMe}>{finding ? t('One moment…') : t('Where I am')}</button><button class="btn soft" onclick={() => (tab = 'list')}>{t('Search by name')}</button></div>
+      <p class="lead tip">{t('Gold is for churches. Tap anything for the way there, or hold your finger down to set a pin.')}</p>
       {#if lost}<p class="note" role="alert">{t('The phone could not say where it is.')}</p>{/if}
       <label>{t('Denomination')}<select bind:value={wish.kind}><option value="*">{t('Any')}</option>{#each Object.entries(KINDS) as [k, n] (k)}<option value={k}>{t(n)}</option>{/each}</select></label>
     {:else if tab === 'list'}
@@ -210,10 +265,14 @@
 {/if}
 
 <style>
-  .chart { height: min(62vh, 560px); margin: 0 calc(-1 * var(--space-5)) var(--space-4); overflow: hidden; } .chart.full { height: auto; margin: 0; } .chart.away { display: none; } @media (min-width: 720px) { .chart:not(.full) { margin-inline: 0; border-radius: 22px; } }
+  .chart { position: relative; height: clamp(430px, calc(100svh - 385px), 720px); margin: 0 calc(-1 * var(--space-5)) var(--space-4); overflow: hidden; } .chart.full { position: fixed; height: auto; margin: 0; } .chart.away { display: none; } @media (min-width: 720px) { .chart:not(.full) { margin-inline: 0; border-radius: 22px; } }
   .chart.full > :global(.atlas) { position: absolute; inset: 0; }
   .turn { position: absolute; z-index: 2; top: 0; inset-inline: 0; display: flex; gap: 16px; align-items: center; min-height: 112px; padding: max(16px, env(safe-area-inset-top)) 18px 16px; background: #0f2f1d; color: #fff; } .turn svg { flex: none; width: 76px; height: 76px; } .turn svg path, .steps svg path { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; } .turn strong { font: 700 2.4rem/1 var(--ui-font); } .turn p { margin: 4px 0 0; font: 600 1.2rem/1.25 var(--ui-font); } .turn span { color: #bfe0cb; font-size: 0.95rem; }
   .foot { position: absolute; z-index: 2; bottom: 0; inset-inline: 0; padding: 12px 16px max(12px, env(safe-area-inset-bottom)); background: rgb(13 11 8 / 0.94); color: #f6ecd8; } .foot .line { margin: 10px 0 0; } .foot .btn { min-height: 58px; font-size: 1.1rem; } .foot .btn.soft { color: #f2cf86; border-color: #6d5a38; } .sums { display: grid; grid-template-columns: repeat(4, auto); justify-content: space-between; gap: 8px; } .sums span { display: grid; font-size: 0.8rem; color: #b3a68c; } .sums b { font: 700 1.25rem var(--ui-font); color: #f6ecd8; font-variant-numeric: tabular-nums; } .blind { margin: 0 0 8px; color: #ff9d7a; }
+  .find { position: absolute; z-index: 3; top: max(10px, env(safe-area-inset-top)); inset-inline: 10px; max-width: 460px; } .find .box { display: flex; align-items: center; height: 50px; padding: 0 6px 0 14px; border-radius: 25px; background: #fff; color: #202124; box-shadow: 0 2px 8px rgb(0 0 0 / 0.35); } .find .box svg { flex: none; width: 22px; height: 22px; fill: none; stroke: #5f6368; stroke-width: 2; stroke-linecap: round; } .find input { flex: 1; min-width: 0; height: 100%; margin: 0; padding: 0 10px; border: 0; outline: 0; background: none; color: inherit; font: 400 1.05rem var(--ui-font); box-shadow: none; } .find input::-webkit-search-cancel-button { display: none; } .find input::placeholder { color: #6b7075; } .find .box:focus-within { outline: 3px solid #1a73e8; } .find .box button { flex: none; width: 44px; height: 44px; border: 0; background: none; color: #5f6368; font-size: 1.5rem; cursor: pointer; }
+  .find .quick { display: flex; flex-wrap: nowrap; gap: 8px; margin: 8px -10px 0; padding: 2px 10px 8px; overflow-x: auto; scrollbar-width: none; } .find .quick button { flex: none; min-height: 40px; padding: 0 15px; border: 0; border-radius: 20px; background: #fff; color: #202124; box-shadow: 0 1px 4px rgb(0 0 0 / 0.35); font: 500 0.95rem var(--ui-font); cursor: pointer; } .find .quick button[aria-pressed='true'] { background: #1a73e8; color: #fff; }
+  .hits { max-height: 46vh; margin: 8px 0 0; overflow-y: auto; border-radius: 18px; background: #fff; color: #202124; box-shadow: 0 4px 16px rgb(0 0 0 / 0.35); } .hits button { display: block; width: 100%; min-height: 56px; padding: 8px 18px; border: 0; border-bottom: 1px solid #e8eaed; background: none; color: inherit; text-align: start; font: 400 1rem var(--ui-font); cursor: pointer; } .hits strong { display: block; font-weight: 600; overflow-wrap: anywhere; } .hits span { color: #5f6368; font-size: 0.88rem; } .no { padding: 16px 18px; }
+  .sheet { position: absolute; z-index: 3; bottom: max(10px, env(safe-area-inset-bottom)); inset-inline: 10px; max-width: 460px; padding: 16px 18px; border-radius: 22px; background: #fff; color: #202124; box-shadow: 0 4px 20px rgb(0 0 0 / 0.45); } .sheet .big { display: block; padding-inline-end: 40px; } .sheet p { margin: 4px 0 0; color: #5f6368; line-height: 1.4; } .shut2 { position: absolute; top: 8px; inset-inline-end: 8px; width: 44px; height: 44px; border: 0; border-radius: 50%; background: none; color: #5f6368; font-size: 1.6rem; cursor: pointer; } .acts { display: flex; gap: 8px; margin: 14px -18px 0; padding: 0 18px; overflow-x: auto; scrollbar-width: none; } .acts > * { flex: none; display: inline-flex; align-items: center; min-height: 46px; padding: 0 18px; border: 1px solid #c4d7f5; border-radius: 23px; background: none; color: #1558b0; font: 600 0.98rem var(--ui-font); text-decoration: none; cursor: pointer; } .acts .go { border-color: #1a73e8; background: #1a73e8; color: #fff; }
   .big { font: 600 1.45rem/1.2 var(--reading-font); overflow-wrap: anywhere; } .tip { margin-bottom: 0; } .there { border-color: var(--accent); margin-bottom: 16px; }
   ol, ul { list-style: none; margin: 0 0 14px; padding: 0; } ol li { display: grid; grid-template-columns: 34px 1fr auto; gap: 10px; align-items: center; min-height: 60px; border-bottom: 1px solid var(--line); } ol div { min-width: 0; } ol strong, .pass strong { display: block; font: 600 1.12rem/1.25 var(--reading-font); overflow-wrap: anywhere; } ol div span, .pass span { color: var(--muted); font-size: 0.9rem; } .n { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; border: 2px solid #ff6a33; font-weight: 700; } .act { display: flex; gap: 2px; } .act button { width: 44px; height: 44px; border: 0; background: none; color: var(--text); font-size: 1.3rem; cursor: pointer; }
   .sum { margin: 16px 0 12px; } .sum strong { display: block; font: 600 clamp(2.4rem, 12vw, 3.4rem)/1.05 var(--reading-font); } .sum span { color: var(--muted); } .roll { min-height: 66px; font-size: 1.25rem; } .gap { margin-top: 10px; }
