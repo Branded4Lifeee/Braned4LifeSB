@@ -1,5 +1,12 @@
 # Changelog
 
+## 2.25.0 (2027-01-01)
+- Church directory and map, under Church and road and under Together: about 445,000 churches of the United States on a real map. It needs a connection.
+- Search for a church by its name anywhere in the country, or go through the list nearest first, from A to Z, or by denomination, around a place or for a whole state.
+- Take me there: directions inside the app, spoken turn by turn, for a motorcycle or a car, with back roads if you like. If you leave the road it finds a new one. Keep the page open while you drive.
+- My road: put churches and towns on one road, see the churches along it, and take it on to Weather on your way, Ride days, Made it home and the Ride log.
+- Add a missing church: send in one that is not on the list. A person looks at it first.
+
 ## 2.24.0 (2027-01-01)
 - Churches nearby: find a church in the United States by city or where you are, how far, denomination, town, language, name, and whether service times or a phone number are known. It is under Groups and churches near you, Churches on the way, and needs a connection.
 - This is my church: if you speak for a church on the list, say so, and it is looked at before it changes.
