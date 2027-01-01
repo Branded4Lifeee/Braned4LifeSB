@@ -7,7 +7,7 @@
   import { sharePicture } from '../picture';
   import { BACKDROPS, FACES, paint, render, wordsOf, type Backdrop, type Design, type Face, type Frame, type Layout } from './studio';
 
-  let { verse, reference, onclose }: { verse: string; reference: string; onclose: () => void } = $props();
+  let { verse, reference, caption, onclose }: { verse: string; reference: string; caption?: string; onclose: () => void } = $props();
 
   let frame: Frame = $state('post');
   let layout: Layout = $state('centre');
@@ -96,7 +96,7 @@
     busy = true;
     failed = false;
     try {
-      await sharePicture(await render(design), reference.replace(/\W+/g, '-').toLowerCase());
+      await sharePicture(await render(design), reference.replace(/\W+/g, '-').toLowerCase(), caption);
     } catch (e) {
       console.error('studio', e);
       failed = true;

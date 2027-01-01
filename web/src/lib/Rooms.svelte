@@ -1,5 +1,6 @@
 <script lang="ts">
   // The rooms (src/rooms) on the website. The app shows the same ones.
+  import { shareText } from './share/share';
   import { onDestroy } from 'svelte';
   import Rooms from '../rooms/Rooms.svelte';
   import { artPath, flush, setHost } from '../rooms/host';
@@ -49,15 +50,7 @@
       storyArt: (id) => at(`data/stories/story-${id}.webp`),
       stories: async () => (await load<{ stories: { id: string; title: string; from: string; frames: string[] }[] }>('stories.json')).stories,
       answered: async () => ((await getValue<Prayer[]>('prayers')) ?? []).filter((p) => p.answered).map((p) => ({ text: p.text, day: p.answered })),
-      async share(text) {
-        try {
-          if (navigator.share) return await navigator.share({ text }), false;
-          await navigator.clipboard.writeText(text);
-          return true;
-        } catch {
-          return false;
-        }
-      },
+      share: shareText,
       async shareFile(file, name) {
         const f = new File([file], name, { type: file.type });
         if (navigator.canShare?.({ files: [f] })) return void (await navigator.share({ files: [f] }).catch(() => {}));

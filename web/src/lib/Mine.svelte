@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { shareLink } from './share/share';
   import GuideRooms from './guide/Rooms.svelte';
   import Care from './guide/Care.svelte';
   import Support from './Support.svelte';
@@ -159,19 +160,7 @@
       shareMessage = e instanceof Error ? e.message : t('Could not make the link. Check the connection and try again.');
       return;
     }
-    try {
-      const text = `${study.title}\n${t('Open it in the Branded 4 Life Study Bible:')} ${url}`;
-      if (navigator.share) await navigator.share({ title: study.title, text });
-      else {
-        await navigator.clipboard.writeText(text);
-        shareMessage = t('Copied “{name}”. Paste it in a message.', { name: study.title });
-      }
-    } catch (e) {
-      // Cancelled, or the browser would not share after waiting for the link.
-      if ((e as Error)?.name === 'AbortError') return;
-      await navigator.clipboard?.writeText(url).catch(() => {});
-      shareMessage = t('Copied “{name}”. Paste it in a message.', { name: study.title });
-    }
+    await shareLink(study.title, url, `${study.title}\n${t('Open it in the Branded 4 Life Study Bible:')} ${url}`);
   }
 
   function shareNotes(folder: string | null) {

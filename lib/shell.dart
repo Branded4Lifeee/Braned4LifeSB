@@ -95,6 +95,9 @@ import 'voice/player.dart';
 import 'voice/house_speech.dart';
 import 'voice/speech.dart';
 import 'voice/voice_store.dart';
+import 'share/creation.dart';
+import 'sound/clip.dart';
+import 'share/share_sheet.dart';
 
 /// The places of the app, keeping the reader as it was left.
 class Shell extends StatefulWidget {
@@ -872,6 +875,8 @@ class _ShellState extends State<Shell>
     switch (target.open) {
       case WidgetOpen.passage:
         _read(target.passage!);
+      case WidgetOpen.share:
+        _shareFromWidget(target.passage!);
       case WidgetOpen.resume:
         _show(_reader);
       case WidgetOpen.today:
@@ -967,6 +972,35 @@ class _ShellState extends State<Shell>
           _search(target.text);
         }
     }
+  }
+
+  /// The share button of the verse widget: the verse as a picture, a video or
+  /// plain words.
+  void _shareFromWidget(Passage at) {
+    final repository = widget.repository;
+    final device = DeviceScope.of(context);
+    // The card as the widget shows it, which may run over several verses.
+    final card = verseCards(repository)
+        .where(
+          (card) =>
+              card['book'] == at.book &&
+              card['chapter'] == at.chapter &&
+              card['verse'] == at.verse,
+        )
+        .firstOrNull;
+    if (device == null || card == null) return _read(at);
+    final words = card['text'] as String;
+    final ref = card['ref'] as String;
+    unawaited(
+      showShareSheet(
+        context,
+        device: device,
+        creation: Creation(words, reference: ref, text: '$words\n— $ref'),
+        repository: repository,
+        at: at,
+        onClip: () => openClip(context, repository, at),
+      ),
+    );
   }
 
   /// What to do with a post another app shared: check it, or open the verse

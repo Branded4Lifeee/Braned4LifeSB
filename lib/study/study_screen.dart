@@ -177,6 +177,7 @@ class _StudyScreenState extends State<StudyScreen> {
               ),
             const SizedBox(height: 8),
             MarkBar(
+              repository: repository,
               userData: userData,
               passage: passage,
               quote: '${verse.english}\n— $reference',

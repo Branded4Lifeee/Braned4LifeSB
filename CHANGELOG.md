@@ -1,5 +1,9 @@
 # Changelog
 
+## 2.27.0 (2027-01-01)
+- Share now sends a picture. Tap Share on a verse, the verse of the day or the verse widget on your home screen and swipe through seven finished pictures, one of them over an engraving. Send the one you like, make a video of the verse, make it your own in the studio, or send just the words.
+- Studies, sermons, orders of service, live rooms and game results go out as a picture too, with the link beside it.
+
 ## 2.26.1 (2027-01-01)
 - The search on the map finds addresses while you type, and shops and places by name, the nearest first. Before, it found only towns and churches.
 

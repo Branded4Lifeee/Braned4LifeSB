@@ -18,6 +18,7 @@
 
 
 ## Working log (keep this current)
+- 2027-01-01: every Share button opens one sheet (owner: "When i click share on a widget or anything it jyst is a copyavle text not one of our many sharable creations"): seven finished pictures, Make a video, the studio, just the words or link. App: lib/share/share_sheet.dart, lib/share/creation.dart. Website: web/src/lib/share/. The looks are listed in both and a test compares them. The verse widget's share button now opens the app on the sheet ("share" in lib/home_widgets/home_widgets.dart). Texts that suit no picture (lists, codes, puzzle squares, long letters) still go as they are; creationOf decides. Goes live and out as 2.27.0 (build 101), owner: "Put it live and publish app when ready". Not tried on a real phone.
 - 2027-01-01: 2.26.1 (build 100): the place search of 2.26.0 was refused by its service, so it moved to the Census Bureau (addresses) and Nominatim (everything else, only when asked for). Terms in notes/CHURCHES.md, "Places and addresses".
 - 2027-01-01: the map became a full one (owner: "The maps should be full like google maps not simple"): day, night, satellite and 3D, shops, buildings, road numbers, a search for places and addresses, pins. Read "The full map" in notes/CHURCHES.md. Goes live and out as 2.26.0 (build 99), owner: "Publish and release app update when ready". Not tried on a real phone.
 - 2027-01-01: 2.25.0 (build 98) goes out, owner asked ("Build the app 2"): the church directory, map and spoken directions. Not tried on a real phone or a real road.

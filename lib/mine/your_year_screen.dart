@@ -11,6 +11,8 @@ import '../settings.dart';
 import '../study/sermons_screen.dart';
 import '../ui/gallery.dart';
 import 'year_story.dart';
+import '../share/creation.dart';
+import '../share/share_sheet.dart';
 
 const _months = [
   'January',
@@ -351,7 +353,11 @@ class _YourYearScreenState extends State<YourYearScreen> {
               child: FilledButton.icon(
                 icon: const Icon(Icons.share),
                 label: const Text('Share my year'),
-                onPressed: () => device.share(y.summary()),
+                onPressed: () => showShareSheet(
+                  context,
+                  device: device!,
+                  creation: Creation(y.summary(), text: y.summary()),
+                ),
               ),
             ),
           ],

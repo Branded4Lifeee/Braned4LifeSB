@@ -204,6 +204,12 @@ void main() {
     );
     await show(tester, bar);
     await tester.tap(find.byTooltip('Share verse'));
+    await tester.pumpAndSettle();
+    // Pictures first; the plain words are one of the ways.
+    expect(calls, isEmpty);
+    expect(find.text('Send this picture'), findsOneWidget);
+    await tester.tap(find.text('Just the words'));
+    await tester.pumpAndSettle();
     expect(calls.single.method, 'share');
     expect(
       (calls.single.arguments as Map)['text'],

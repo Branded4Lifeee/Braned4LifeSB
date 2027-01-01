@@ -348,10 +348,13 @@ void paintArt(Canvas canvas, ArtDesign design, {ui.Image? photo}) {
   laid.paint(canvas, Offset(margin, top));
   laid.dispose();
 
+  // Words with no reference, such as a title, stand without the rule.
   final after = top + block + 34;
   final rule = Paint()..color = accent;
   final ruleLeft = editorial ? margin : w / 2 - 35;
-  canvas.drawRect(Rect.fromLTWH(ruleLeft, after, 70, 3), rule);
+  if (design.reference.isNotEmpty) {
+    canvas.drawRect(Rect.fromLTWH(ruleLeft, after, 70, 3), rule);
+  }
   final reference = TextPainter(
     textDirection: TextDirection.ltr,
     textAlign: editorial ? TextAlign.left : TextAlign.center,
@@ -433,6 +436,22 @@ Future<Uint8List> artPicture(ArtDesign design, {ui.Image? photo}) async {
   return data!.buffer.asUint8List();
 }
 
+/// A design at whatever size there is room for.
+class ArtPreview extends StatelessWidget {
+  const ArtPreview(this.design, {super.key, this.photo});
+
+  final ArtDesign design;
+  final ui.Image? photo;
+
+  @override
+  Widget build(BuildContext context) => RepaintBoundary(
+    child: CustomPaint(
+      painter: _ArtPainter(design, photo),
+      size: Size.infinite,
+    ),
+  );
+}
+
 class _ArtPainter extends CustomPainter {
   _ArtPainter(this.design, this.photo);
 
@@ -465,11 +484,15 @@ class ArtStudioScreen extends StatefulWidget {
     required this.device,
     this.folder = getTemporaryDirectory,
     this.onCard,
+    this.caption,
   });
 
   final String verse;
   final String reference;
   final Device device;
+
+  /// Goes along beside the picture, such as a link.
+  final String? caption;
 
   /// Opens the plain card in the home screen widget's look, which can carry
   /// the Hebrew or Greek; null where there is none to offer.
@@ -528,7 +551,7 @@ class _ArtStudioScreenState extends State<ArtStudioScreen> {
       await folder.create(recursive: true);
       const name = 'verse.png';
       await File('${folder.path}/$name').writeAsBytes(bytes);
-      await widget.device.sharePicture(name);
+      await widget.device.sharePicture(name, widget.caption);
     } on PlatformException {
       messenger.showSnackBar(
         SnackBar(content: Text(t('The phone could not send the picture.'))),
@@ -629,12 +652,7 @@ class _ArtStudioScreenState extends State<ArtStudioScreen> {
                           child: Semantics(
                             image: true,
                             label: '${design.verse} ${design.reference}',
-                            child: RepaintBoundary(
-                              child: CustomPaint(
-                                painter: _ArtPainter(design, photo),
-                                size: Size.infinite,
-                              ),
-                            ),
+                            child: ArtPreview(design, photo: photo),
                           ),
                         ),
                       ),

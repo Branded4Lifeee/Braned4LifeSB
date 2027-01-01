@@ -262,6 +262,11 @@ void main() {
     WidgetTarget? read(Object? from) => WidgetTarget.read(from, repository);
     expect(read({'open': 'search'})!.open, WidgetOpen.search);
     expect(read({'open': 'today'})!.open, WidgetOpen.today);
+    // The widget's share button: the verse, to send as a picture.
+    final sent = {'open': 'share', 'book': 1, 'chapter': 1, 'verse': 1};
+    expect(read(sent)!.open, WidgetOpen.share);
+    expect(read(sent)!.passage!.verse, 1);
+    expect(read({...sent, 'verse': 0}), isNull);
     final shared = read({'open': 'shared', 'text': 'Read Rom 8:28 tonight'})!;
     expect(shared.open, WidgetOpen.shared);
     expect(shared.text, 'Read Rom 8:28 tonight');

@@ -450,7 +450,8 @@ object Widgets {
 
         views.setViewVisibility(R.id.gw_share, View.VISIBLE)
         views.setViewVisibility(R.id.gw_another, View.VISIBLE)
-        views.setOnClickPendingIntent(R.id.gw_share, shareIntent(context, "$text\n— $ref"))
+        // The app offers the verse as a picture, a video or plain words.
+        views.setOnClickPendingIntent(R.id.gw_share, appIntent(context, 20, "share", verse))
         views.setOnClickPendingIntent(R.id.gw_another, broadcast(context, 21, VerseWidget::class.java, ANOTHER))
     }
 
@@ -634,14 +635,6 @@ object Widgets {
             intent.putExtra(EXTRA_VERSE, target.optInt("verse"))
         }
         return PendingIntent.getActivity(context, code, intent, FLAGS)
-    }
-
-    private fun shareIntent(context: Context, text: String): PendingIntent {
-        val send = Intent(Intent.ACTION_SEND)
-            .setType("text/plain")
-            .putExtra(Intent.EXTRA_TEXT, text)
-        val chooser = Intent.createChooser(send, null).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)
-        return PendingIntent.getActivity(context, 20, chooser, FLAGS)
     }
 
     private fun markIntent(context: Context, plan: String, day: Int): PendingIntent {

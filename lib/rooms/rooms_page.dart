@@ -33,6 +33,7 @@ import '../siege/siege_engine.dart';
 import 'daily.dart';
 import 'rooms.dart';
 import 'rooms_store.dart';
+import '../share/share_sheet.dart';
 
 /// The page the rooms run in.
 abstract class RoomsWindow {
@@ -355,9 +356,7 @@ class _RoomsPageState extends State<RoomsPage> {
       case ('hush', _):
         unawaited(MomentHooks.speech?.stop());
       case ('share', final String text):
-        unawaited(
-          device?.share(text) ?? Clipboard.setData(ClipboardData(text: text)),
-        );
+        unawaited(shareText(context, text));
       case ('shareFile', final Map<String, Object?> file):
         unawaited(_shareFile(file));
       case ('launch', final String app):

@@ -128,7 +128,6 @@
  "1 place in books this version lacks was skipped.": "Se omitió 1 pasaje de libros que esta versión no tiene.",
  "{n} places in books this version lacks were skipped.": "Se omitieron {n} pasajes de libros que esta versión no tiene.",
  "Open it in the Branded 4 Life Study Bible:": "Ábrelo en la Biblia de estudio Branded 4 Life:",
- "Copied “{name}”. Paste it in a message.": "Se copió “{name}”. Pégalo en un mensaje.",
  "My notes": "Mis notas",
  "1 thing": "1 elemento",
  "{n} things": "{n} elementos",
@@ -8015,5 +8014,11 @@
  "Satellite": "Satélite",
  "3D: hills and buildings": "3D: cerros y edificios",
  "The satellite pictures cover the United States.": "Las imágenes de satélite cubren Estados Unidos.",
- "Search every place for “{words}”": "Buscar “{words}” en todos los lugares"
+ "Search every place for “{words}”": "Buscar “{words}” en todos los lugares",
+ "Choose a picture to send": "Elige una imagen para enviar",
+ "Send this picture": "Enviar esta imagen",
+ "Make a video": "Hacer un video",
+ "Make it your own": "Hazla a tu gusto",
+ "Just the words": "Solo las palabras",
+ "Just the link": "Solo el enlace"
 }

@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { clipOf } from './sound/clipAt';
+  import { shareCreation } from './share/share';
   import { season } from '../rooms/easter';
   import { MOMENTS, historyFor, smallHours } from './moments/moments';
   import { dayNumber as kidDay } from './kids';
@@ -93,7 +95,6 @@
 
   /** The verse of the day, the same one the verse box and the add-on show (data/daily.json). */
   let verse: { ref: string; text: string; place: Place | null } | null = $state(null);
-  let sharedVerse = $state(false);
 
   const now = new Date();
   const word = MOMENTS.words[kidDay(now) % MOMENTS.words.length];
@@ -221,13 +222,7 @@
     if (!v) return;
     const text = `“${v.text}” ${v.ref}${around && aroundOpen ? `\n\n${aroundText(around)}` : ''}`;
     const url = `${location.origin}${at('')}`;
-    try {
-      if (navigator.share) await navigator.share({ text, url });
-      else {
-        await navigator.clipboard.writeText(`${text}\n${url}`);
-        sharedVerse = true;
-      }
-    } catch {}
+    await shareCreation({ words: v.text, reference: v.ref, text: `${text}\n${url}` }, { place: v.place, onclip: v.place ? () => { clipOf(v.place!); openPage('listen/clip'); } : undefined });
   }
 
   /** "JER 29:11", when it is one of the hundred verses quoted by themselves. */
@@ -270,7 +265,7 @@
           <span class="acts">
             {#if around}<button class="soft" aria-expanded={aroundOpen} onclick={() => (aroundOpen = !aroundOpen)}>{t('Read around it')}</button>{/if}
             {#if v.place}<button class="soft" onclick={() => v.place && go(v.place)}>{t('Read in context')}</button>{/if}
-            <button class="soft round" onclick={shareVerse} aria-label={sharedVerse ? t('Copied') : t('Share the verse')}>
+            <button class="soft round" onclick={shareVerse} aria-label={t('Share the verse')}>
               <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" /></svg>
             </button>
           </span>

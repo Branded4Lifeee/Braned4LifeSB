@@ -1,5 +1,6 @@
 <script lang="ts">
   // The games (src/games), over the whole screen. The app shows the same ones.
+  import { shareText } from './share/share';
   import { onMount, untrack } from 'svelte';
   import { mountGames, type Mounted } from '../games/hub';
   import { settings, type Place } from './settings.svelte';
@@ -48,14 +49,8 @@
           say,
           hush,
           async share(text) {
-            const all = `${text}\n${location.origin}${at('games')}`;
-            try {
-              if (navigator.share) return await navigator.share({ text: all }), false;
-              await navigator.clipboard.writeText(all);
-              return true;
-            } catch {
-              return false;
-            }
+            // Most games name their own address; one is enough.
+            return shareText(text.includes('https://') ? text : `${text}\n${location.origin}${at('games')}`);
           },
           buzz: (ms) => void navigator.vibrate?.(ms),
           calm: calm(),

@@ -5,6 +5,8 @@ import '../data/bible_repository.dart';
 import '../data/user_data.dart';
 import '../device/device.dart';
 import '../lists/lists_screen.dart';
+import '../share/creation.dart';
+import '../share/share_sheet.dart';
 import '../siege/siege_screen.dart';
 import 'art_studio.dart';
 import 'verse_picture.dart';
@@ -38,7 +40,11 @@ class MarkBar extends StatefulWidget {
     this.onXray,
     this.onKeep,
     this.ref,
+    this.repository,
   });
+
+  /// Finds the engraving for the verse's picture, where it is given.
+  final BibleRepository? repository;
 
   /// Opens the page that makes a video of the verse, where there is one.
   final VoidCallback? onClip;
@@ -126,6 +132,32 @@ class _MarkBarState extends State<MarkBar> {
           }
         }
 
+        final [verseOnly, referenceOnly] = widget.quote.split('\n— ');
+        void openStudio(Device device) {
+          final navigator = Navigator.of(context);
+          navigator.push(
+            MaterialPageRoute<void>(
+              fullscreenDialog: true,
+              builder: (_) => ArtStudioScreen(
+                verse: verseOnly,
+                reference: referenceOnly,
+                device: device,
+                onCard: () => navigator.push(
+                  MaterialPageRoute<void>(
+                    builder: (_) => VersePictureScreen(
+                      verse: verseOnly,
+                      reference: referenceOnly,
+                      original: original,
+                      language: language,
+                      device: device,
+                    ),
+                  ),
+                ),
+              ),
+            ),
+          );
+        }
+
         void copy() => Clipboard.setData(ClipboardData(text: quote));
         return Column(
           mainAxisSize: MainAxisSize.min,
@@ -168,7 +200,19 @@ class _MarkBarState extends State<MarkBar> {
                       tooltip: t('Share verse'),
                       label: t('Share'),
                       icon: Icons.share_outlined,
-                      onTap: () => device.share(quote),
+                      onTap: () => showShareSheet(
+                        context,
+                        device: device,
+                        creation: Creation(
+                          verseOnly,
+                          reference: referenceOnly,
+                          text: quote,
+                        ),
+                        repository: widget.repository,
+                        at: passage,
+                        onClip: onClip,
+                        onStudio: () => openStudio(device),
+                      ),
                     )
                   else
                     _Big(
@@ -278,31 +322,7 @@ class _MarkBarState extends State<MarkBar> {
                 IconButton(
                   tooltip: t('Verse art'),
                   icon: const Icon(Icons.image_outlined),
-                  onPressed: () {
-                    final [verse, reference] = quote.split('\n— ');
-                    final navigator = Navigator.of(context);
-                    navigator.push(
-                      MaterialPageRoute<void>(
-                        fullscreenDialog: true,
-                        builder: (_) => ArtStudioScreen(
-                          verse: verse,
-                          reference: reference,
-                          device: device,
-                          onCard: () => navigator.push(
-                            MaterialPageRoute<void>(
-                              builder: (_) => VersePictureScreen(
-                                verse: verse,
-                                reference: reference,
-                                original: original,
-                                language: language,
-                                device: device,
-                              ),
-                            ),
-                          ),
-                        ),
-                      ),
-                    );
-                  },
+                  onPressed: () => openStudio(device),
                 ),
             ]),
           ],

@@ -242,8 +242,10 @@ export async function paint(canvas: HTMLCanvasElement, d: Design): Promise<void>
   ctx.shadowColor = 'transparent';
 
   const after = top + block + 34;
+  // Words with no reference, such as a title, stand without the rule.
   ctx.fillStyle = accent;
   const rule = 70;
+  if (!d.reference) ctx.fillStyle = 'transparent';
   if (centred) ctx.fillRect(W / 2 - rule / 2, after, rule, 3);
   else ctx.fillRect(margin, after, rule, 3);
   ctx.font = `600 ${Math.round(Math.max(30, size * 0.46))}px ${family}`;

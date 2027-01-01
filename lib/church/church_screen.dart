@@ -10,6 +10,7 @@ import '../share/share_links.dart';
 import '../study/sermon_presenter.dart';
 import '../study/sermons_screen.dart';
 import 'service.dart';
+import '../share/share_sheet.dart';
 
 const _icons = {
   PartKind.song: Icons.music_note,
@@ -242,7 +243,7 @@ class _ServiceScreenState extends State<ServiceScreen> {
         s.share = id;
         saveService(widget.settings, s);
       }
-      await device?.share('$title\n${shareLink(id)}');
+      if (mounted) await shareText(context, '$title\n${shareLink(id)}');
     } on Object catch (e) {
       messenger.showSnackBar(
         SnackBar(

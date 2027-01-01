@@ -15,6 +15,8 @@ import '../device/device.dart';
 import '../share/share_links.dart';
 import 'studies_screen.dart' show SharedLinkScreen;
 import 'study_pdf.dart';
+import '../share/creation.dart';
+import '../share/share_sheet.dart';
 
 /// Puts a study up under a new branded4life.net/s/ link and returns its id.
 /// Tests replace it, so that nothing is sent.
@@ -94,7 +96,15 @@ Future<void> showShareStudy(
     final text =
         '${study.title}\nOpen it in the Branded 4 Life Study Bible: $link';
     if (device != null) {
-      await guard(() => device.share(text), 'The phone could not send that.');
+      if (!context.mounted) return;
+      await guard(
+        () => showShareSheet(
+          context,
+          device: device,
+          creation: Creation(study.title, text: text, link: link),
+        ),
+        'The phone could not send that.',
+      );
     } else {
       await Clipboard.setData(ClipboardData(text: text));
       say('Link copied. Paste it into a message.');

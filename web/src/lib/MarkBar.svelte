@@ -5,6 +5,7 @@
   import { onDestroy } from 'svelte';
   import { getMark, saveMark, NO_MARK, learn, forget, isLearning, lists, createList, addItem, type Mark } from './user/store';
   import { aroundOf, aroundText } from './page/around.svelte';
+  import { shareCreation } from './share/share';
   import { saving } from './user/status.svelte';
 
   let {
@@ -41,7 +42,6 @@
   let added = $state('');
   const QUESTIONS = $derived([t('What does this say about God?'), t('What does it say about people?'), t('What will I do about it?')]);
   let answers = $state(['', '', '']);
-  const canShare = typeof navigator !== 'undefined' && 'share' in navigator;
   let timer: ReturnType<typeof setTimeout> | null = null;
 
   $effect(() => {
@@ -116,11 +116,7 @@
     panel = null;
   }
 
-  async function share() {
-    try {
-      await navigator.share({ text: `${text}\n— ${title}${extra}` });
-    } catch {}
-  }
+  const share = () => shareCreation({ words: text, reference: title, text: `${text}\n— ${title}${extra}` }, { place: { book, chapter, verse }, onclip: onclip && (() => { flush(); onclip(); }) });
 
   // The verse art studio, loaded only when it is first opened.
   let studio: typeof import('./art/ArtStudio.svelte').default | null = $state(null);
@@ -175,8 +171,8 @@
       <button class="big" onclick={() => { flush(); onstudy(); }}>
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M2 5c3-1.5 7-1.5 10 1 3-2.5 7-2.5 10-1v14c-3-1.5-7-1.5-10 1-3-2.5-7-2.5-10-1z" /></svg>{t('Study')}
       </button>
-      <button class="big" onclick={canShare ? share : copy}>
-        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" /></svg>{canShare ? t('Share') : copied ? t('Copied') : t('Copy')}
+      <button class="big" onclick={share}>
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M12 3v13M7 8l5-5 5 5M5 14v5a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-5" /></svg>{t('Share')}
       </button>
       <button class="big" class:on={mark.bookmarked} aria-pressed={mark.bookmarked} onclick={() => store({ ...mark, bookmarked: !mark.bookmarked })}>
         <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z" /></svg>{t('Bookmark')}
@@ -188,7 +184,7 @@
       <button class="tool" class:on={learning} aria-pressed={learning} onclick={toggleLearn}>{t('Learn')}</button>
       <button class="tool" class:on={panel === 'list'} aria-expanded={panel === 'list'} onclick={openLists}>{t('List')}</button>
       <button class="tool" class:on={panel === 'reflect'} aria-expanded={panel === 'reflect'} onclick={() => (panel = panel === 'reflect' ? null : 'reflect')}>{t('Reflect')}</button>
-      {#if canShare}<button class="tool" onclick={copy}>{copied ? t('Copied') : t('Copy')}</button>{/if}
+      <button class="tool" onclick={copy}>{copied ? t('Copied') : t('Copy')}</button>
       <button class="tool" disabled={drawing} onclick={picture}>{drawing ? t('Drawing…') : t('Verse art')}</button>
       {#if onxray}<button class="tool" onclick={() => { flush(); onxray(); }}>{t('Verse X-ray')}</button>{/if}
       {#if onclip}<button class="tool" onclick={() => { flush(); onclip(); }}>{t('Clip that')}</button>{/if}

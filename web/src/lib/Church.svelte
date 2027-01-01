@@ -1,6 +1,7 @@
 <script lang="ts">
   // Church mode: plan the order of service, put it on the projector a screen
   // at a time, and share it as a link the church can follow (church.ts).
+  import { shareLink } from './share/share';
   import { t } from './i18n/index.svelte';
   import type { Book } from './data';
   import type { Place } from './settings.svelte';
@@ -28,7 +29,6 @@
   let link = $state('');
   let linking = $state(false);
   let problem = $state('');
-  let copied = $state(false);
   const still = calm();
 
   const kindName = (k: ItemKind) => t(KINDS.find((x) => x.kind === k)?.name ?? '');
@@ -110,12 +110,7 @@
     linking = false;
   }
   async function send() {
-    if (navigator.share) await navigator.share({ title: draft?.title, url: link }).catch(() => {});
-    else {
-      await navigator.clipboard?.writeText(link);
-      copied = true;
-      setTimeout(() => (copied = false), 1800);
-    }
+    await shareLink(draft?.title.trim() || t('Order of service'), link);
   }
 
   async function drop() {
@@ -211,7 +206,7 @@
       <h2 class="sub">{t('Share with the church')}</h2>
       <p class="quiet">{t('Anyone with the link sees the order and can open each reading. Changes you make here update the same link.')}</p>
       {#if link}
-        <div class="link"><code>{link}</code><button onclick={send}>{copied ? t('Copied') : t('Send')}</button></div>
+        <div class="link"><code>{link}</code><button onclick={send}>{t('Send')}</button></div>
       {/if}
       <button class="cta small" disabled={linking} onclick={share}>{linking ? t('Making the link…') : draft.share ? t('Update the link') : t('Make a link')}</button>
       {#if problem}<p class="fail" role="alert">{problem}</p>{/if}

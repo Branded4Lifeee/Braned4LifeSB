@@ -351,6 +351,9 @@ void main() {
       expect(find.text('Copy a study code'), findsNothing);
       await tester.tap(find.text('Send a link'));
       await tester.pumpAndSettle();
+      expect(find.text('Send this picture'), findsOneWidget);
+      await tester.tap(find.text('Just the link'));
+      await tester.pumpAndSettle();
       // A branded4life.net link, never a b4l-study code.
       final text = (calls.last.arguments as Map)['text'] as String;
       expect(text, contains('https://branded4life.net/s/abcde12345'));

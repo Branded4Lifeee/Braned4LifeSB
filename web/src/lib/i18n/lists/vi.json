@@ -128,7 +128,6 @@
  "1 place in books this version lacks was skipped.": "Đã bỏ qua 1 chỗ trong những sách bản này không có.",
  "{n} places in books this version lacks were skipped.": "Đã bỏ qua {n} chỗ trong những sách bản này không có.",
  "Open it in the Branded 4 Life Study Bible:": "Mở trong Kinh Thánh học tập Branded 4 Life:",
- "Copied “{name}”. Paste it in a message.": "Đã sao chép “{name}”. Hãy dán vào tin nhắn.",
  "My notes": "Ghi chú của tôi",
  "1 thing": "1 mục",
  "{n} things": "{n} mục",
@@ -8015,5 +8014,11 @@
  "Satellite": "Vệ tinh",
  "3D: hills and buildings": "3D: đồi núi và tòa nhà",
  "The satellite pictures cover the United States.": "Ảnh vệ tinh có ở Hoa Kỳ.",
- "Search every place for “{words}”": "Tìm “{words}” ở mọi nơi"
+ "Search every place for “{words}”": "Tìm “{words}” ở mọi nơi",
+ "Choose a picture to send": "Chọn một hình để gửi",
+ "Send this picture": "Gửi hình này",
+ "Make a video": "Làm một video",
+ "Make it your own": "Tự thiết kế",
+ "Just the words": "Chỉ lời văn",
+ "Just the link": "Chỉ đường liên kết"
 }

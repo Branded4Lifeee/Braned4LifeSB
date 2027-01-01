@@ -47,7 +47,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
                 else activity.window.clearFlags(on)
                 result.success(null)
             }
-            "sharePicture" -> sharePicture(call.argument<String>("name"), result)
+            "sharePicture" -> sharePicture(call.argument<String>("name"), call.argument<String>("text"), result)
             "shareFile" -> shareFile(
                 call.argument<String>("name"),
                 call.argument<String>("type"),
@@ -215,7 +215,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
         )
     }
 
-    private fun sharePicture(name: String?, result: MethodChannel.Result) {
+    private fun sharePicture(name: String?, text: String?, result: MethodChannel.Result) {
         if (name == null || !java.io.File(ShareProvider.folder(activity), name).isFile) {
             result.error("file", "No picture to send", null)
             return
@@ -225,6 +225,7 @@ class DeviceChannel(private val activity: Activity) : MethodChannel.MethodCallHa
             .setType("image/png")
             .putExtra(Intent.EXTRA_STREAM, uri)
             .addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
+        if (text != null) send.putExtra(Intent.EXTRA_TEXT, text)
         // Carries the permission through the list of apps.
         send.clipData = ClipData.newUri(activity.contentResolver, "Verse", uri)
         val chooser = Intent.createChooser(send, null)

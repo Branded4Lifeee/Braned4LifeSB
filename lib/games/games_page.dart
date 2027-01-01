@@ -21,6 +21,7 @@ import '../moments/stage.dart';
 import '../page/look.dart';
 import '../offline/extras.dart';
 import '../settings.dart';
+import '../share/share_sheet.dart';
 
 /// The page the games run in.
 abstract class GamesWindow {
@@ -215,11 +216,11 @@ class _GamesPageState extends State<GamesPage> {
       case ('hush', _):
         unawaited(MomentHooks.speech?.stop());
       case ('share', final String text):
-        final all = '$text\nhttps://branded4life.net/StudyBible/games';
-        unawaited(
-          DeviceScope.of(context)?.share(all) ??
-              Clipboard.setData(ClipboardData(text: all)),
-        );
+        // Most games name their own address; one is enough.
+        final all = text.contains('https://')
+            ? text
+            : '$text\nhttps://branded4life.net/StudyBible/games';
+        unawaited(shareText(context, all));
       case ('api', final Map<String, Object?> asked):
         unawaited(_api(asked));
       case ('signIn', _):

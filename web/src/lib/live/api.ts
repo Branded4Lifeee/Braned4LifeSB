@@ -1,6 +1,7 @@
 // Live together: calls to worker/things.ts and worker/rooms.ts, and what they
 // answer (notes/LIVE.md).
 import { at } from '../base';
+import { shareLink } from '../share/share';
 import { msg } from '../i18n/msg';
 import { getValue, setValue } from '../user/store';
 
@@ -100,16 +101,8 @@ export const linkTo = (key: string) => `${location.origin}${at(`live/${key}`)}`;
 /** Sends a link with the phone's own share sheet, or copies it. True when copied. */
 export async function send(url: string, title: string): Promise<boolean> {
   if (inApp) return (tellApp('share', `${title}\n${url}`), false);
-  if (navigator.share) {
-    try {
-      await navigator.share({ title, url });
-      return false;
-    } catch (e) {
-      if ((e as Error).name === 'AbortError') return false;
-    }
-  }
-  await navigator.clipboard.writeText(url);
-  return true;
+  await shareLink(title, url);
+  return false;
 }
 
 // In the Android app these pages run inside the app (lib/live/live_page.dart),

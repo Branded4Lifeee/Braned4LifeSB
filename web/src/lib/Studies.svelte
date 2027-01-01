@@ -1,6 +1,7 @@
 <script lang="ts">
   // Your studies: make a study from your notes, a theme or by hand, write a note
   // on each passage, share it by link, and follow studies shared with you step by step.
+  import { shareLink as sendOut } from './share/share';
   import { onMount } from 'svelte';
   import { t, lang } from './i18n/index.svelte';
   import { chapter, type Book } from './data';
@@ -101,7 +102,6 @@
   let link = $state('');
   let busy = $state(false);
   let problem = $state('');
-  let copied = $state(false);
   $effect(() => {
     void opened;
     reading = !!study?.from;
@@ -180,17 +180,7 @@
   }
   async function send() {
     if (!link || !study) return;
-    if (navigator.share) {
-      try {
-        await navigator.share({ title: study.title, url: link });
-        return;
-      } catch {
-        /* closed */
-      }
-    }
-    await navigator.clipboard?.writeText(link);
-    copied = true;
-    setTimeout(() => (copied = false), 2000);
+    await sendOut(study.title, link);
   }
   async function remove() {
     if (!study || !confirm(t('Delete “{title}”? Its link stops working too.', { title: study.title }))) return;
@@ -312,7 +302,7 @@
       <p class="quiet">{t('Anyone with the link can open this study and follow it. Changes you make here reach them when you update the link.')}</p>
       <p class="link">{link.replace(/^https?:\/\//, '')}</p>
       <div class="line">
-        <button class="primary" onclick={send}>{copied ? t('Link copied') : t('Send the link')}</button>
+        <button class="primary" onclick={send}>{t('Send the link')}</button>
         <button class="plain" disabled={busy} onclick={share}>{busy ? t('Updating…') : t('Update the link')}</button>
       </div>
       <label class="listed" class:on={listed}>

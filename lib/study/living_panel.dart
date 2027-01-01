@@ -284,6 +284,7 @@ class _LivingPanelState extends State<LivingPanel> {
         ),
         const Divider(),
         MarkBar(
+          repository: repository,
             userData: widget.userData,
             passage: widget.passage,
             quote: _quote(),

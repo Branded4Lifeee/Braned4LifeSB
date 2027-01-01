@@ -17,6 +17,7 @@ import '../settings.dart';
 import '../share/share_links.dart';
 import '../ui/gallery.dart';
 import 'sermon_presenter.dart';
+import '../share/share_sheet.dart';
 
 /// One set of notes.
 class Sermon {
@@ -311,7 +312,7 @@ class _SermonEditorState extends State<SermonEditor> {
         id = await makeShare(widget.settings, 'sermon', title, body);
         widget.settings.setSermonShare(widget.sermon.id, id);
       }
-      await device?.share('$title\n${shareLink(id)}');
+      if (mounted) await shareText(context, '$title\n${shareLink(id)}');
     } on Object catch (e) {
       messenger.showSnackBar(
         SnackBar(

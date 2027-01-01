@@ -18,9 +18,9 @@ class Device {
       channel.invokeMethod<void>('share', {'text': text});
 
   /// Opens the phone's list of apps to send the picture of that [name] in the
-  /// app's share folder to.
-  Future<void> sharePicture(String name) =>
-      channel.invokeMethod<void>('sharePicture', {'name': name});
+  /// app's share folder to, with [text] beside it, such as a link.
+  Future<void> sharePicture(String name, [String? text]) => channel
+      .invokeMethod<void>('sharePicture', {'name': name, 'text': ?text});
 
   /// Opens the phone's list of apps to send the file of that [name] in the
   /// app's share folder to. [type] is its kind, such as application/pdf.

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { shareLink } from './share/share';
   import { accountState } from './user/account.svelte';
   // Under any plan: share it with a group by link, see who has finished the
   // group's day, and catch up on days missed.
@@ -16,7 +17,6 @@
   let today: Finished | null = $state(null);
   let busy = $state(false);
   let problem = $state('');
-  let copied = $state(false);
   let start = $state(isoDay());
   let name = $state('');
   let savedName = $state('');
@@ -107,17 +107,7 @@
   async function send() {
     if (!id) return;
     const url = groupLink(id);
-    if (navigator.share) {
-      try {
-        await navigator.share({ title: t('Reading plan'), url });
-        return;
-      } catch {
-        /* closed */
-      }
-    }
-    await navigator.clipboard?.writeText(url);
-    copied = true;
-    setTimeout(() => (copied = false), 2000);
+    await shareLink(t('Reading plan'), url);
   }
   async function saveName() {
     if (!id) return;
@@ -192,7 +182,7 @@
       {/await}
     {/if}
     <div class="line">
-      <button class="primary" onclick={send}>{copied ? t('Link copied') : t('Send the link')}</button>
+      <button class="primary" onclick={send}>{t('Send the link')}</button>
     </div>
     <form
       class="name"

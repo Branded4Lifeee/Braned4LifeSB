@@ -15,6 +15,7 @@ import 'widget_look.dart';
 /// way back from signing in with another site.
 enum WidgetOpen {
   passage,
+  share,
   resume,
   today,
   memory,
@@ -32,7 +33,7 @@ class WidgetTarget {
 
   final WidgetOpen open;
 
-  /// Set when [open] is [WidgetOpen.passage].
+  /// Set when [open] is [WidgetOpen.passage] or [WidgetOpen.share].
   final Passage? passage;
 
   /// The shared words, when [open] is [WidgetOpen.shared], or the link back
@@ -70,13 +71,16 @@ class WidgetTarget {
           : null;
     }
     if (open == WidgetOpen.sos) return null;
-    if (open != WidgetOpen.passage) return WidgetTarget(open);
+    if (open != WidgetOpen.passage && open != WidgetOpen.share) {
+      return WidgetTarget(open);
+    }
     final id = from['book'];
     final chapter = from['chapter'];
     final verse = from['verse'];
     final book = repository.books.where((book) => book.id == id).firstOrNull;
     if (book == null || chapter is! int) return null;
     if (chapter < 1 || chapter > book.chapters) return null;
+    if (open == WidgetOpen.share && (verse is! int || verse < 1)) return null;
     return WidgetTarget(
       open,
       Passage(book.id, chapter, verse is int && verse > 0 ? verse : null),

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { shareLink as sendOut } from './share/share';
   import { t as tr } from './i18n/index.svelte';
   // Sermon notes: typed on this device, with every typed verse opened out under its paragraph.
   import { untrack } from 'svelte';
@@ -185,7 +186,6 @@
   let link = $state('');
   let linking = $state(false);
   let linkProblem = $state('');
-  let linkCopied = $state(false);
   async function shareLink() {
     const s = cur();
     if (!s || !s.text.trim()) return;
@@ -213,12 +213,7 @@
   }
   async function sendLink() {
     const s = cur();
-    if (navigator.share) await navigator.share({ title: s?.title, url: link }).catch(() => {});
-    else {
-      await navigator.clipboard?.writeText(link);
-      linkCopied = true;
-      setTimeout(() => (linkCopied = false), 1800);
-    }
+    await sendOut(s?.title || tr('Untitled'), link);
   }
 
   async function share() {
@@ -275,7 +270,7 @@
         <div class="linked" role="status">
           {#if link}
             <span class="url">{link.replace(/^https?:\/\//, '')}</span>
-            <button class="go" onclick={sendLink}>{linkCopied ? tr('Copied') : tr('Send the link')}</button>
+            <button class="go" onclick={sendLink}>{tr('Send the link')}</button>
             <small>{tr('Anyone with the link can read these notes with the verses written out. Share again after changes to update it.')}</small>
           {:else}
             <small>{linkProblem}</small>

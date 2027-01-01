@@ -45,6 +45,9 @@ import '../update/update_views.dart';
 import '../update/updates.dart';
 import '../i18n/i18n.dart';
 import '../live/pairs.dart';
+import '../share/creation.dart';
+import '../sound/clip.dart';
+import '../share/share_sheet.dart';
 
 /// Where the app opens: today's reading over its picture, and under it only
 /// what is waiting for the reader.
@@ -443,7 +446,18 @@ class TodayScreen extends StatelessWidget {
                           _Glass(
                             round: true,
                             tooltip: t('Share'),
-                            onTap: () => device.share('“$text” $ref'),
+                            onTap: () => showShareSheet(
+                              context,
+                              device: device,
+                              creation: Creation(
+                                text,
+                                reference: ref,
+                                text: '“$text” $ref',
+                              ),
+                              repository: repository,
+                              at: at,
+                              onClip: () => openClip(context, repository, at),
+                            ),
                             child: const Icon(Icons.ios_share, size: 18),
                           ),
                         ],

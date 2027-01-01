@@ -27,6 +27,7 @@ import '../rooms/rooms_store.dart' show readRoomFile;
 import '../settings.dart';
 import '../siege/siege_engine.dart' show SiegeEngine;
 import 'push.dart';
+import '../share/share_sheet.dart';
 
 const _site = 'https://branded4life.net/StudyBible/';
 
@@ -234,10 +235,7 @@ class _LivePageState extends State<LivePage> {
       case ('awake', final bool on):
         unawaited(SiegeEngine.stayOn(on));
       case ('share', final String text):
-        unawaited(
-          DeviceScope.of(context)?.share(text) ??
-              Clipboard.setData(ClipboardData(text: text)),
-        );
+        unawaited(shareText(context, text));
     }
   }
 
