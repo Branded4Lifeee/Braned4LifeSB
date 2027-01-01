@@ -265,20 +265,6 @@ class _RoomHomeState extends State<RoomHome> {
           LargePicture(id: picture, look: look),
           RoomScenery(look: look),
           Positioned(
-            top: top + 8,
-            right: 10,
-            child: IconButton(
-              tooltip: t('Change the theme'),
-              style: IconButton.styleFrom(
-                backgroundColor: const Color(0x99110000),
-                foregroundColor: Colors.white,
-                minimumSize: const Size(48, 48),
-              ),
-              icon: const Icon(Icons.palette_outlined),
-              onPressed: () => pickRoomLook(context, widget.settings),
-            ),
-          ),
-          Positioned(
             left: 18,
             right: 18,
             bottom: 6,
@@ -289,7 +275,15 @@ class _RoomHomeState extends State<RoomHome> {
                   header: true,
                   child: Text(
                     title,
-                    style: roomTitle(look, 58).copyWith(height: 0.95),
+                    // A long name is set smaller, or it runs up over the picture.
+                    style: roomTitle(
+                      look,
+                      title.length > 36
+                          ? 38
+                          : title.length > 20
+                          ? 46
+                          : 58,
+                    ).copyWith(height: 0.95),
                   ),
                 ),
                 const SizedBox(height: 10),
@@ -313,6 +307,21 @@ class _RoomHomeState extends State<RoomHome> {
                 const SizedBox(height: 18),
                 Wrap(spacing: 10, runSpacing: 10, children: buttons),
               ],
+            ),
+          ),
+          // Last, so a long title never covers it.
+          Positioned(
+            top: top + 8,
+            right: 10,
+            child: IconButton(
+              tooltip: t('Change the theme'),
+              style: IconButton.styleFrom(
+                backgroundColor: const Color(0x99110000),
+                foregroundColor: Colors.white,
+                minimumSize: const Size(48, 48),
+              ),
+              icon: const Icon(Icons.palette_outlined),
+              onPressed: () => pickRoomLook(context, widget.settings),
             ),
           ),
         ],
